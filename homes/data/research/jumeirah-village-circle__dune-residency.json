@@ -1,0 +1,187 @@
+{
+  "building_name": "Dune Residency",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:49:39Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-dune-residency.html",
+    "websearch_queries": [
+      "\"Dune Residency\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Dune Residency\" reddit dubai apartment review",
+      "\"Dune Residency\" dubai expat forum review",
+      "\"Dune Residency\" \"site:youtube.com\" tour review",
+      "\"Dune Residency\" Jumeirah Village Circle maintenance management complaint",
+      "\"Dune Residency\" dubai living tenant review pros cons",
+      "\"Dune Residency\" Jumeirah Village Circle parking elevator noise",
+      "\"Dune Residency\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Dune Residency, Jumeirah Village Circle'da Dune Properties'in 2019'da tamamladığı 20 katlı bir bina. Bölgenin kendisi sakinlerce çok beğeniliyor: parklar, yürüyüş yolları, Circle Mall, bol kafe ve market var; köpek gezdirmeye uygun, ailelere elverişli bir yaşam alanı. Tek büyük şikayet bölgeye giriş-çıkıştaki yoğun saat trafiği.\n\nBinanın kendisi için bağımsız yorum çok az ve olan az sayıdaki yorum olumsuz. Lived.ae sitesindeki doğrulanmış bir kiracı binaya 5 üzerinden 2.6 vermiş; yönetim, değer ve kalite puanlarını 1/5 olarak işaretlemiş. Aynı kiracı 2025'te aylarca sıcak su olmadığını, klimanın soğutmadığını, fatura kalemlerinin şeffaf olmadığını ve sık sık gece yarısı çalan yanlış yangın alarmlarını şikayet etmiş. Ayrıca komşuların yemek/sigara kokusunun daireye sızdığını söylemiş — kokuya hassas bir hane için bu önemli bir uyarı.\n\nOlanaklar tarafında sauna ve jakuzili spor salonu, açık havuz, dört katlı kapalı otopark (her daireye en az bir yer), kapalı devre kamera güvenliği ve kedi/köpek izni var. Yani fiziksel imkanlar iyi, ancak yönetim/bakım kalitesi ve bina içi koku sorunu ciddi soru işareti. Gezide mutlaka sıcak su, klima soğutması ve daire içinde komşu kokusu kontrol edilmeli.",
+  "overall_assessment": "Konum (JVC) güçlü ve yaşam olanakları zengin, bina fiziksel olarak iyi donanımlı (havuz, spor salonu+sauna+jakuzi, dört katlı kapalı otopark, kedi/köpek izinli). Ancak binaya özel tek doğrulanmış kiracı yorumu 2.6/5 ile düşük; yönetim ve kalite 1/5. Sıcak su kesintisi, soğutmayan klima, şeffaf olmayan fatura, gece yarısı yanlış yangın alarmları ve komşu yemek/sigara kokusunun daireye sızması rapor edilmiş. Koku şikayeti nedeniyle kokuya/böceğe hassas hane için riskli; gezide bizzat teyit şart.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Four-level covered parking (minimum one space per unit)",
+          "source": "https://www.bayut.com/buildings/dune-residency/"
+        },
+        {
+          "quote": "Parking: Yes (included with units)",
+          "source": "https://propsearch.ae/dubai/dune-residency"
+        },
+        {
+          "quote": "the building has four-level parking, and provides covered parking",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-dune-residency"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pet owners, as it is pet-friendly",
+          "source": "https://www.bayut.com/buildings/dune-residency/"
+        },
+        {
+          "quote": "Dune Residency is pet-friendly, offering amenities such as pet walking areas and nearby parks",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/dune-residency"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There’s a park almost every kilometre (JVC bölge yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-dune-residency.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "expect smells from neighbors cooking or smoking into your home",
+          "source": "https://www.lived.ae/property/dune-residency"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24-hour CCTV security system",
+          "source": "https://www.bayut.com/buildings/dune-residency/"
+        },
+        {
+          "quote": "24/7 security services ... ongoing maintenance support",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-dune-residency"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options, all kinds of cuisines, plus salons, small shops ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-dune-residency.html"
+        },
+        {
+          "quote": "Circle Mall 0.6 km away; nearby gyms, pharmacies, restaurants, salons",
+          "source": "https://propsearch.ae/dubai/dune-residency"
+        },
+        {
+          "quote": "JVC has matured significantly since 2020 with well-established supermarkets, nurseries, gyms, and cafes",
+          "source": "https://www.lived.ae/property/dune-residency"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-dune-residency.html"
+        },
+        {
+          "quote": "issues with mixed-use occupancy (some units operating as short-term rentals)",
+          "source": "https://www.lived.ae/property/dune-residency"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Aylarca sıcak su yok + soğutmayan klima",
+      "body": "Doğrulanmış kiracı 2025'te aylarca sıcak su olmadığını ve klimanın soğutmadığını, faturanın da şeffaf olmadığını belirtmiş. Yönetim puanı 1/5.",
+      "source_url": "https://www.lived.ae/property/dune-residency"
+    },
+    {
+      "kind": "red",
+      "title": "Komşu yemek/sigara kokusu daireye sızıyor",
+      "body": "Kiracı, komşuların yemek ve sigara kokusunun daireye geçtiğini söylemiş. Kokuya hassas hane için risk.",
+      "source_url": "https://www.lived.ae/property/dune-residency"
+    },
+    {
+      "kind": "red",
+      "title": "Gece yarısı çalan yanlış yangın alarmları",
+      "body": "Sık sık ve uygunsuz saatlerde çalan yanlış yangın alarmları rahatsızlık veriyor.",
+      "source_url": "https://www.lived.ae/property/dune-residency"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + dört katlı kapalı otopark",
+      "body": "Bina pet-friendly; her daireye en az bir kapalı otopark yeri. Spor salonu (sauna+jakuzi), havuz, kamera güvenliği mevcut.",
+      "source_url": "https://www.bayut.com/buildings/dune-residency/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı ve yürünebilir JVC konumu",
+      "body": "Parklar, Circle Mall (0.6 km), bol kafe/market; ailelere ve evcil hayvan sahiplerine uygun olgun mahalle.",
+      "source_url": "https://propsearch.ae/dubai/dune-residency"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060672760009766,
+    "lng": 55.216224670410156
+  },
+  "year_completed": 2015,
+  "year_evidence": "une Properties. The tower was launched in 2015 and completed in 2019. Beside",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.921320Z",
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

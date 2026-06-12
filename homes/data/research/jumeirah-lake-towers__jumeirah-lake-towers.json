@@ -1,0 +1,167 @@
+{
+  "building_name": "Jumeirah Lake Towers",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-12T10:32:11Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jumeirah-lake-towers.html",
+    "websearch_queries": [
+      "\"Jumeirah Lake Towers\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Jumeirah Lake Towers\" reddit dubai apartment review",
+      "\"Jumeirah Lake Towers\" dubai expat forum review",
+      "\"Jumeirah Lake Towers\" \"site:youtube.com\" tour review",
+      "\"Jumeirah Lake Towers\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Jumeirah Lake Towers\" dubai living tenant review pros cons",
+      "\"Jumeirah Lake Towers\" Jumeirah Lake Towers parking elevator noise",
+      "\"Jumeirah Lake Towers\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: 'Jumeirah Lake Towers' tek bir bina değil — 26 küme içinde 87 ayrı kuleden oluşan koca bir mahalle (semt). PropertyFinder bu kaydı yanlış isimle açmış; tek bir binanın yorumu yok. Bu yüzden aşağıdaki puanlar semt geneli için geçerli, belirli bir binayı temsil etmez. Hangi kulede daire bakılacaksa onun ayrıca araştırılması gerekir.\n\nSemt olarak JLT canlı, yürünebilir, metroya (iki istasyon) ve Sheikh Zayed Yolu'na yakın; üç yapay göl çevresinde marketler, kafeler, restoranlar, spor salonları var. Kedi/köpek izinli mahallelerden biri olarak biliniyor, bu 3 kedili hane için artı. İş yerine (Mazaya BB1) çok yakın — Mazaya zaten JLT içinde.\n\nEN ÖNEMLİ RİSK: JLT, Dubai'nin EN ÇOK HAMAMBÖCEĞİ ŞİKAYETİ gelen bölgelerinden biri. Gulf News ve ServiceMarket verisine göre yıllık 1.600 böcek ilaçlama çağrısının çoğu JLT, Jumeirah Village ve Al Barsha'dan geliyor; sebep olarak yüksek nüfus yoğunluğu gösteriliyor. 3 kediyle ve koku/böcek sıfır tolerans kuralıyla bu ciddi bir uyarı: seçilecek bina/daire mutlaka alt kat drenajı, çöp odası konumu ve mutfak boru hatları açısından yerinde kontrol edilmeli.",
+  "overall_assessment": "Jumeirah Lake Towers bir bina değil, DMCC'nin geliştirdiği 87 kuleli karma kullanımlı bir semt (ilk kule ~2006). Konum, canlılık ve kedi/köpek izni açısından güçlü; ancak Dubai'nin en yoğun hamamböceği şikayeti gelen bölgelerinden biri olması, koku/böcek hassasiyeti olan hane için belirgin bir risk oluşturuyor. Karar semt değil, somut kule bazında verilmeli.",
+  "developer": "Dubai Multi Commodities Centre (DMCC)",
+  "year_completed": 2006,
+  "developer_year": "DMCC (master developer); ilk kule (Saba Tower) ~2006'da tamamlandı, semt 87 kule/26 küme olarak organik büyüdü",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "while most towers have allocated spaces, visitors struggle to find parking in the evenings and on weekends",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+        },
+        {
+          "quote": "Parking is another concern... visitors struggle to find parking in the evenings and on weekends",
+          "source": "https://www.propertyfinder.ae/blog/living-jlt/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is also among the pet-friendly communities in Dubai",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+        },
+        {
+          "quote": "The JLT area has been designed with a network of footpaths connecting all residential buildings... pet-friendly",
+          "source": "https://www.propertyfinder.ae/blog/living-jlt/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Jumeirah Lakes Towers is one of the most cockroach-infested areas in Dubai, according to the number of pest control calls made in the past 12 months",
+          "source": "https://gulfnews.com/uae/revealed-dubais-most-pest-infested-areas-1.2132816"
+        },
+        {
+          "quote": "most of the 1,600 calls made to them over the past year came from residents in JLT, Jumeirah Village and Al Barsha",
+          "source": "https://www.dubaiexpatblog.com/most-pest-infested-areas-dubai.html"
+        },
+        {
+          "quote": "Pest infestation is common in JLT as it is one of the most densely populated neighbourhoods of Dubai, which explains why the maximum requests for pest control were made from these areas",
+          "source": "https://www.urbancompany.com/dubai-pest-control-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Shops, supermarkets, gyms, healthcare clinics, salons, cafés, and restaurants are spread across the clusters",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+        },
+        {
+          "quote": "JLT offers quick travel to most parts of the city with Sheikh Zayed Road cutting beside the community and two metro stations",
+          "source": "https://www.propertyfinder.ae/blog/living-jlt/"
+        },
+        {
+          "quote": "comprising 87 high-rise towers organized into 26 clusters surrounding three artificial lakes... integrates residential apartments, commercial offices, hotels, retail spaces, and leisure facilities",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Lake_Towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "People working in DIFC, Internet City, or Business Bay often choose JLT Dubai because of the daily ease of travel",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+        },
+        {
+          "quote": "one of the most densely populated neighbourhoods of Dubai",
+          "source": "https://gulfnews.com/uae/revealed-dubais-most-pest-infested-areas-1.2132816"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bu bir bina değil, semt",
+      "body": "Jumeirah Lake Towers 87 kule / 26 kümeden oluşan bir mahalle. PF kaydı yanlış isim. Somut kule bazında ayrı araştırma şart.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Lake_Towers"
+    },
+    {
+      "kind": "red",
+      "title": "Dubai'nin en çok hamamböceği şikayeti gelen bölgelerinden",
+      "body": "Gulf News ve ServiceMarket verisi: yıllık 1.600 böcek ilaçlama çağrısının çoğu JLT'den. Yüksek nüfus yoğunluğu sebep gösteriliyor. 3 kedili hane + koku/böcek sıfır tolerans kuralı için ciddi uyarı.",
+      "source_url": "https://gulfnews.com/uae/revealed-dubais-most-pest-infested-areas-1.2132816"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli mahalle",
+      "body": "JLT, Dubai'nin kedi/köpek izinli mahallelerinden biri olarak biliniyor; yürüyüş yolları binaları birbirine bağlıyor.",
+      "source_url": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "İş yerine çok yakın + metro",
+      "body": "İki metro istasyonu, Sheikh Zayed Yolu kenarda. Mazaya Business Avenue BB1 zaten JLT içinde — işe ulaşım çok kolay.",
+      "source_url": "https://www.propertyfinder.ae/blog/living-jlt/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

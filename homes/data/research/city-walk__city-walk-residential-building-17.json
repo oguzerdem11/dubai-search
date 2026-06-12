@@ -1,0 +1,195 @@
+{
+  "building_name": "City Walk Residential Building 17",
+  "community": "City Walk",
+  "fetched_at": "2026-06-11T03:55:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-17.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 17\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 17\" reddit dubai apartment review",
+      "\"City Walk Residential Building 17\" dubai expat forum review",
+      "\"City Walk Residential Building 17\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 17\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 17\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 17\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 17\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 5.0,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "City Walk 17, Meraas'ın yaptığı (2017) alçak katlı (7 katlı) bir aile binası. Sakin yorumu çok az: PropertyFinder'da tek bir değerlendirme var, o da 5/5 ('Çok güzel bina, dost canlısı komşular, güvenlik, havuz cankurtaranı ve resepsiyon var'). Binayı Driven Properties yönetiyor; havuzdan Burj Khalifa manzarası ve çalışan bir spor salonu olduğu belirtiliyor. Tek yorum olduğu için bu puanı temkinli okuyun.\n\nİyi yanları: City Walk genel olarak Dubai'nin en yürünebilir, en canlı bölgelerinden — restoranlar, mağazalar, klinikler (Valiant Clinic) ve marketler yürüme mesafesinde. Her binada resepsiyon, 7/24 güvenlik, havuz, spor salonu ve çocuk oyun alanı standart. Bölge kedi/köpek izinli (özel evcil hayvan alanları var) ama kesin kural için bina yönetimine teyit ettirin. Otopark bodrum katında, daireyle birlikte geliyor. Koku/böcek/küf gibi bir şikayet hiçbir kaynakta çıkmadı.\n",
+  "overall_assessment": "Meraas yapımı (2017), 7 katlı, aile odaklı bakımlı bir bina; tek sakin yorumu 5/5 ve hiçbir koku/böcek/küf sinyali yok.  Resepsiyon, 7/24 güvenlik, havuz, spor salonu ve evcil hayvan dostu bölge avantajları güçlü.  Veri tabanı zayıf (tek yorum) olduğu için temkinli değerlendirilmeli.",
+  "developer": "Meraas Holding",
+  "year_completed": 2017,
+  "developer_year": "Meraas Holding (2017) — iştiraki Citywalk Residential 1 üzerinden geliştirildi; inşaat Mayıs 2014 - Haziran 2017.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Available (basement level dedicated to parking); units include parking spaces",
+          "source": "https://propsearch.ae/dubai/city-walk-building-17"
+        },
+        {
+          "quote": "Each building has a designated pool, gym, concierge, 24-hour security, children's playgrounds, and parking for residents and guests.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "Guest Parking: 5.0/5 (resident review)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-17"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "City Walk is pet-friendly with designated pet areas and facilities for pet owners, though it's advisable to check with individual property management regarding pet policies.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "City Walk pet-friendly community with designated pet areas",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "City Walk is perfect for expats and families, pet-friendly lifestyle community",
+          "source": "https://city-walk-central-park.ae/blog/why-city-walk-dubai-is-perfect-for-expats-and-families/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No mentions of pest issues, mold, smell problems were found; sole resident review rates Maintenance 5.0/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-17"
+        },
+        {
+          "quote": "Well-managed by Driven Properties; clean, well-maintained low-rise building",
+          "source": "https://propsearch.ae/dubai/city-walk-building-17"
+        },
+        {
+          "quote": "City Walk modern, well-maintained Meraas development, no recurring cleanliness complaints reported",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very nice building with friendly neighbors, security, lifeguards and concierge.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-17"
+        },
+        {
+          "quote": "Each building has a designated pool, gym, concierge, 24-hour security, children's playgrounds",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "City Walk buildings feature concierge and 24-hour security services",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "City Walk is a rarity in Dubai that boasts some level of walkability, with landscaped walkways, pedestrian-friendly design and wide boulevards... supermarkets, pharmacies, coffee shops, boutiques, restaurants, nurseries on residents' doorsteps.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "Stylish restaurants, upscale shopping and family attractions all at a short walking distance.",
+          "source": "https://meraas.com/en/master-development/city-walk"
+        },
+        {
+          "quote": "Just a short walk away from Valiant Clinic, City Walk's largest healthcare facility; vibrant urban shopping & dining destination.",
+          "source": "https://www.citywalk.ae/en"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a very family-friendly community with residents usually being young families.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "City Walk Building 17 is highly sought after by families and known for its kid-friendly amenities and community spaces.",
+          "source": "https://aqardxb.com/en/property/city-walk-building-17/"
+        },
+        {
+          "quote": "City Walk Dubai is perfect for expats and families living there.",
+          "source": "https://city-walk-central-park.ae/blog/why-city-walk-dubai-is-perfect-for-expats-and-families/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Resepsiyon + 7/24 güvenlik + cankurtaran",
+      "body": "Tek sakin yorumu binayı dost canlısı komşular, güvenlik, havuz cankurtaranı ve resepsiyon ile övüyor; Driven Properties iyi yönetiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-17"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bölge",
+      "body": "City Walk evcil hayvan dostu; özel evcil hayvan alanları var. Kesin kural için bina yönetimine teyit ettirin.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, yürünebilir konum",
+      "body": "Restoran, mağaza, klinik ve marketler yürüme mesafesinde; Dubai'nin en yürünebilir bölgelerinden. DIFC, Jumeirah, Dubai Mall'a birkaç dakika.",
+      "source_url": "https://www.bayut.com/mybayut/living-city-walk/"
+    },
+    {
+      "kind": "red",
+      "title": "Hafta sonu trafiği + kısıtlı misafir otoparkı",
+      "body": "Popüler bir yaşam merkezi olduğu için hafta sonları trafik yoğunlaşıyor, giriş-çıkış zorlaşıyor ve misafir otoparkı sınırlı.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.202058792114258,
+    "lng": 55.26314163208008
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.7,
+    "scores_mean": 4.5,
+    "pf_mean": 5.0,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 5,
+    "pf_review_count": 1,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.70 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=5 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

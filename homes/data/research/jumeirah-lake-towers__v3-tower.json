@@ -1,0 +1,202 @@
+{
+  "building_name": "V3 Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:17:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html",
+    "websearch_queries": [
+      "\"V3 Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"V3 Tower\" reddit dubai apartment review",
+      "\"V3 Tower\" dubai expat forum review",
+      "\"V3 Tower\" \"site:youtube.com\" tour review",
+      "\"V3 Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"V3 Tower\" dubai living tenant review pros cons",
+      "\"V3 Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"V3 Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "V3 Tower, JLT'nin V kümesinde 2009'da Nakheel tarafından bitirilmiş 39 katlı, 292 daireli bir bina. Sakin yorumları genel olarak olumlu: bağımsız bir yorum sitesinde (FlatReviews) 3.7/5 puanla, otopark, güvenlik, temizlik ve gürültüsüzlük 5 üzerinden 5 alıyor. TripAdvisor'da kalan bir kişi daireyi 'çok geniş, manzaralı, tüm odalar ailenin rahatça kalabileceği büyüklükte' diye övmüş; binada zemin katta 7/24 market, çatıda havuz, spor salonu, sauna ve jakuzi olduğunu belirtmiş.\n\nİyi yanı: kedi/köpek izinli bir bina ve bölge — JLT Dubai'nin en kedi/köpek dostu mahallelerinden biri, V kümesinde yeni bir köpek parkı var, göl çevresinde yürüyüş yolu mevcut. Bina yönetimi evcil hayvanların servis asansörü kullanmasını istiyor (yani izin açıkça var). Her daireye bir kapalı otopark yeri ayrılmış. Resepsiyon (concierge) ve kapalı devre kamera ile güvenlik mevcut.\n\nRiskler: Hiçbir kaynakta hamamböceği/küf/koku şikayeti çıkmadı, ancak bina 2009 yapımı olduğu için daire kalitesi sahibine göre değişebilir (JLT genel yorumu: 'eski binalarda daire kalitesi vurgun-kaçırır'). Geçmişte bodrum otoparkını su basması üzerine yönetim araçları üst seviyeye çektirmiş — yağmurda bodrum su baskını ihtimali gezide sorulmalı. Bir kişi 1 yatak odalı dairede depo/storage olmamasından şikayet etmiş.",
+  "overall_assessment": "V3 Tower olumlu sinyalleri olan, kedi/köpek dostu, otoparkı ve güvenliği iyi puanlanan bir JLT binası. Koku/böcek konusunda hiçbir negatif kanıt yok (temizlik aksine olumlu anılıyor), ancak 2009 yapımı olması ve geçmişteki bodrum su baskını notu nedeniyle gezide daire içi durumu ve bodrum drenajı yerinde kontrol edilmeli. Bölge canlılığı ve ulaşımı (metro, tramvay, Sheikh Zayed Yolu) güçlü.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is covered parking in V3 Tower JLT with one dedicated spot for each apartment.",
+          "source": "https://www.bayut.com/buildings/v3-tower/"
+        },
+        {
+          "quote": "Own parking and guest parking each received 5-star ratings across all reviews",
+          "source": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+        },
+        {
+          "quote": "V3 Tower includes essential facilities such as covered parking, high-speed elevators, 24/7 security",
+          "source": "https://propsearch.ae/dubai/v3-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pet-friendly rating given 5 stars by all residents",
+          "source": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+        },
+        {
+          "quote": "Residents are requested to use the Service Elevator exclusively when taking pets in and out of the building.",
+          "source": "https://www.my-community.com/community/v3tower"
+        },
+        {
+          "quote": "JLT is almost always their first answer... Since V3 Tower is in Cluster V, residents have access to the newer dog park.",
+          "source": "https://petsinthecity.me/2026-dubai-pet-friendly-apt-guide-for-jlt-marina-downtown/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No mentions of pest problems, odors, cockroaches, or mold in the provided content.",
+          "source": "https://www.bayut.com/buildings/v3-tower/"
+        },
+        {
+          "quote": "Pest/Cockroach/Smell: No mentions found in any of the three reviews; 'cleanness' highlighted as building strengths",
+          "source": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+        },
+        {
+          "quote": "The maintenance staff takes care of the building's daily processes... the building is well-maintained despite being older than some JLT alternatives.",
+          "source": "https://propsearch.ae/dubai/v3-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge staff for guest services; Ground-floor supermarket (Fresh Deals)",
+          "source": "https://www.bayut.com/buildings/v3-tower/"
+        },
+        {
+          "quote": "the building's security is handled by trained staff aided by a CCTV system",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d7372667-r916557944-Jumeirah_Lake_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "essential facilities such as covered parking, high-speed elevators, 24/7 security",
+          "source": "https://propsearch.ae/dubai/v3-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks... a really lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... very walkable and pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html"
+        },
+        {
+          "quote": "easy access to the Dubai Metro, which makes commuting much easier... plenty of cafés, restaurants, and small grocery stores in every cluster",
+          "source": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities... the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html"
+        },
+        {
+          "quote": "JLT is a great family friendly and vibrant area... the coziness and solitude of a quiet family friendly area plus the comfort and convenience.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-v3-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina ve bölge",
+      "body": "Sakin yorumlarında evcil hayvan dostluğu 5/5; bina yönetimi evcil hayvanların servis asansörü kullanmasını isteyerek izni açıkça onaylıyor. V kümesinde yeni köpek parkı var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + güvenlik iyi",
+      "body": "Her daireye bir kapalı otopark yeri ayrılmış; otopark, güvenlik ve gürültüsüzlük sakin yorumlarında 5/5 puanlanmış. Resepsiyon ve kapalı devre kamera mevcut.",
+      "source_url": "https://www.bayut.com/buildings/v3-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Geçmişte bodrum otopark su baskını",
+      "body": "Yönetim duyurusunda bodrum katlarında biriken yağmur suyu nedeniyle sakinlerin araçlarını üst bodrum seviyelerine çekmeleri istenmiş. Gezide drenaj ve bodrum su baskını riski sorulmalı.",
+      "source_url": "https://www.my-community.com/community/v3tower"
+    },
+    {
+      "kind": "red",
+      "title": "Bina 2009 yapımı — daire kalitesi değişken",
+      "body": "JLT genel yorumu: eski binalarda daire kalitesi sahibin bakımına göre 'vurgun-kaçırır'. 1 yatak odalı dairede depo olmadığı şikayeti var. Daire içi durumu gezide kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3029/v3-tower-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078100204467773,
+    "lng": 55.15189743041992
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 12,
+    "pf_review_count": 6,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Nakheel Properties",
+  "developer_evidence": "and fitness options. It is a project of Nakheel Properties completed in 2009. [Jumeirah Lake Tower",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/v3-tower/",
+  "year_completed": 2009,
+  "year_evidence": "project of Nakheel Properties completed in 2009. [Jumeirah Lake Towers (JLT)]",
+  "developer_year": "Nakheel Properties (2009)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.904600Z"
+}

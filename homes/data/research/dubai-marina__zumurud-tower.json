@@ -1,0 +1,189 @@
+{
+  "building_name": "Zumurud Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:47:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html",
+    "websearch_queries": [
+      "\"Zumurud Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Zumurud Tower\" reddit dubai apartment review",
+      "\"Zumurud Tower\" dubai expat forum review",
+      "\"Zumurud Tower\" \"site:youtube.com\" tour review",
+      "\"Zumurud Tower\" Dubai Marina maintenance management complaint",
+      "\"Zumurud Tower\" dubai living tenant review pros cons",
+      "\"Zumurud Tower\" Dubai Marina parking elevator noise",
+      "\"Zumurud Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Zumurud Tower, Dubai Marina yürüyüş yolunun (Marina Walk) tam üzerinde, JBR'a birkaç dakika mesafede çok canlı bir konumda. Sakinlerin bir kısmı binayı çok övüyor: 'Havuz, spor salonu, sauna ve Türk hamamı bina yönetimi tarafından kusursuz işletiliyor', 'güvenlik ve yönetim çok yardımsever', 'temizlik mükemmel' diyenler var. Üst kattaki deniz manzaralı havuz çok beğeniliyor.\n\nAncak ciddi bir uyarı var: bina 2010 yapımı, görece eski ve nem/küf sorunu riski yüksek. Bir sakin açıkça 'bina eski olduğu için küf ve nem sorunları olsa şaşırmam, Marina bölgesinin yaygın derdi' diyor. Başka bir kaynakta 'su sarnıçlarında ve musluklarda sarı su', 'eski klima kanallarından gelen nem daireyi ıslak yapıyor', 'balkon giderleri her 2 ayda bir tıkanıyor', 'bina göllerle çevrili olduğu için duvarlar etkileniyor, böcek riski var' gibi şikayetler geçiyor. Bu drenaj/nem/böcek sinyalleri koku-böcek puanını ciddi düşürüyor.\n\nİkinci risk yönetim/depozito anlaşmazlıkları: 'taşındıktan sonra bina yöneticisi hep zorluk çıkardı, hasar görmemiş eşyalar için ücret kesti, telefonda çok kabaydı' diyen sakinler var. FlatReviews puanı 2.4/5 (7 yorum) ile PropertyFinder'ın 3.9/5'inden (12 yorum) belirgin düşük — yani deneyim oturana göre çok değişiyor. Ses yalıtımı zayıf ('komşuları kolayca duyuyorsun'), havuz küçük. Gezide drenajı/giderleri koklayın, kaçıncı kat olduğunu ve klima kanallarının yaşını sorun.",
+  "overall_assessment": "Konum olarak Marina'nın en iyilerinden, olanaklar (havuz, spor, sauna, hamam, jakuzi, ayrılmış otopark, 7/24 güvenlik) tam; ancak 2010 yapımı eski bina olarak nem/küf/sarı su/gider tıkanması ve böcek riski sinyalleri ve yönetim/depozito anlaşmazlıkları belirgin. Puanlar oturana göre 2.4–3.9 arası geniş bir aralıkta; koku-böcek riski eleyici seviyede.",
+  "developer": "Bin Hamoodah Group (Zumurud Real Estate)",
+  "year_completed": 2010,
+  "developer_year": "Bin Hamoodah Group / Zumurud Real Estate (2010) — 31 katlı, 322 daire, Khatib & Alami mimari tasarımı",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents of Zumurud Tower get at least one reserved parking space for their vehicle. Larger apartments get two or more slots.",
+          "source": "https://www.bayut.com/buildings/zumurud-tower/"
+        },
+        {
+          "quote": "It includes everything from secured parking, gym and swimming pool.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        },
+        {
+          "quote": "Parking and traffic cited as negatives; tram construction works caused disruption.",
+          "source": "https://flatreviews.com/dubai/reviews/2965/zumurud-tower-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets Policy: Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/zumurud-tower/"
+        },
+        {
+          "quote": "Zumurud Tower is a pet-friendly building, and the complex allows for pet-friendly living.",
+          "source": "https://famproperties.com/faqs/zumurud-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Given that the building is relatively old, I wouldn't be surprised if there are issues with mold and humidity, a common problem in the Marina area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        },
+        {
+          "quote": "yellow water in cisterns and taps will make your life miserable; moisture from old AC ducts causing apartments to become wet and moist; balcony drains clogging every 2 months",
+          "source": "https://flatreviews.com/dubai/reviews/2965/zumurud-tower-resident-reviews"
+        },
+        {
+          "quote": "The building needs urgent maintenance to avoid insects, as it's surrounded with lakes which affect the walls due to the water around all the towers.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-zumurud-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 security monitoring with CCTV cameras; lobby with guest services",
+          "source": "https://www.bayut.com/buildings/zumurud-tower/"
+        },
+        {
+          "quote": "the security and management are fantastic people, always kind and ready to help the residents.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Excellent location located directly on Dubai Marina Walk just a few minutes from Jbr.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... The Marina Walk is a genuine highlight.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        },
+        {
+          "quote": "ideal for those who want easy access to Dubai's hottest public Beach and entertainment amenities, such as The Marina walk, Dubai Marina Mall, and Blue water island.",
+          "source": "https://flatreviews.com/dubai/reviews/2965/zumurud-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the people who live here are of a high standard... I recommend this building for investments real estate.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe which adds to unique touch.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf / nem / drenaj riski (eski bina)",
+      "body": "2010 yapımı bina; sakinler küf ve nem, sarnıçta sarı su, eski klima kanallarından nem, balkon giderlerinin her 2 ayda bir tıkanması ve göllerle çevrili olduğu için duvarlarda böcek riski bildiriyor. Gezide drenaj ve giderleri koklayın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2965/zumurud-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim / depozito anlaşmazlıkları",
+      "body": "Sakinler bina yöneticisinin taşınma sonrası zorluk çıkardığını, hasar görmemiş eşyalar için ücret kestiğini ve telefonda kaba davrandığını yazıyor. Üçüncü taraf 'Zumurud Management' yardımsever bulunmamış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2965/zumurud-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Ses yalıtımı zayıf",
+      "body": "'Ses yalıtımı kötü; komşularınızı kolayca duyabiliyorsunuz.' Havuz da küçük tarafta.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "İyi yönetilen olanaklar + güvenlik",
+      "body": "Bir sakin: 'Havuz, spor salonu, sauna ve hamam bina yönetimi tarafından kusursuz işletiliyor, bakım ve temizlik kusursuz, güvenlik ve yönetim çok yardımsever.' Üst kattaki deniz manzaralı havuz çok beğeniliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-zumurud-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + ayrılmış otopark",
+      "body": "Bayut: pet-friendly bina; her daireye en az bir ayrılmış otopark, 7/24 kameralı güvenlik, 5 yüksek hızlı asansör, çocuk havuzu, BBQ alanı.",
+      "source_url": "https://www.bayut.com/buildings/zumurud-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.070220947265625,
+    "lng": 55.13376235961914
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

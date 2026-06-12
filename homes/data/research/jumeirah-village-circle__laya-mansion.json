@@ -1,0 +1,165 @@
+{
+  "building_name": "Laya Mansion",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:37:59Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html",
+    "websearch_queries": [
+      "\"Laya Mansion\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Laya Mansion\" reddit dubai apartment review",
+      "\"Laya Mansion\" dubai expat forum review",
+      "\"Laya Mansion\" \"site:youtube.com\" tour review",
+      "\"Laya Mansion\" Jumeirah Village Circle maintenance management complaint",
+      "\"Laya Mansion\" dubai living tenant review pros cons",
+      "\"Laya Mansion\" Jumeirah Village Circle parking elevator noise",
+      "\"Laya Mansion\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Laya Mansion, Jumeirah Village Circle (JVC) bölgesinde 2020'de tamamlanmış küçük bir bina (5 kat + 2 bodrum otopark, yaklaşık 45 daire). Yapan firma Akshara Global / LAYA Developers. PropertyFinder yorum sayfasında binaya özel puan veya yorum YOK; mevcut yorumların hepsi binanın değil, genel JVC mahallesinin yorumları. Bu yüzden bina hakkında bağımsız sakin görüşü çok sınırlı — gezide yerinde kontrol şart.\n\nMahalle tarafı olumlu: sakinler JVC'yi sakin, yeşil, yürünebilir ve kedi/köpekli yaşam için uygun buluyor; Circle Mall, market ve restoranlar yakın. En sık şikayet giriş-çıkış trafiği (dar çıkış, yoğun saatte sıkışma) ve süregelen inşaat gürültüsü. Bina özelinde, bir inceleme toplama sitesinde (wheree) bakım sorunları öne çıkıyor: resepsiyon aydınlatmasının çalışmaması, spor salonunun kirli kalması, yangın alarmı arızaları, su kesintisi/düzensiz su, kapı kart sisteminde arızalar ve sık değişen güvenlik ekibi. Bu iddialar tek toplayıcı kaynaktan geldiği için orta-düşük güvenilirlikte; teyit edilmeli.\n\nKoku/böcek/hamamböceği konusunda hiçbir somut kanıt bulunamadı (ne olumlu ne olumsuz) — bu yüzden o kriter boş bırakıldı, gezide bizzat koklayıp sorulmalı. Otopark var (2 bodrum kat + vale park), bölge canlı ve aile dostu. Genel tablo: konum iyi ama bina bakımı hakkında uyarı işaretleri var ve binaya özel doğrulanmış yorum eksik.",
+  "overall_assessment": "Konum (JVC, District 15) güçlü: sakin, yeşil, yürünebilir, kedi/köpek dostu mahalle; market, Circle Mall ve restoranlar yakın; tek belirgin mahalle dezavantajı giriş-çıkış trafiği ve inşaat. Bina küçük ve yeni-sayılır (2020, Akshara Global/LAYA Developers), 2 bodrum otopark + vale park, havuz, spor salonu, sauna, 7/24 güvenlik ve yangın alarmı gibi olanaklar listeleniyor. Ancak binaya özgü PropertyFinder puanı/yorumu yok ve tek bir inceleme toplayıcı kaynak bakım sorunları (resepsiyon ışığı, kirli salon, yangın alarmı, su, kapı kart sistemi, değişen güvenlik) bildiriyor — bu sinyaller doğrulanmamış ve gezide yerinde kontrol gerektiriyor. Koku/böcek verisi hiç yok.",
+  "developer": "Akshara Global Real Estate Development (LAYA Developers)",
+  "year_completed": 2020,
+  "developer_year": "Akshara Global Real Estate Development / LAYA Developers (2020)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "5 storeys plus 2 basement levels (parking) ... Parking included with units; 2 basement levels dedicated to parking",
+          "source": "https://propsearch.ae/dubai/laya-mansion"
+        },
+        {
+          "quote": "Amenities: Shared Pool, Valet Parking",
+          "source": "https://famproperties.com/faqs/laya-mansion"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's ... loads of dog-friendly spots ... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html"
+        },
+        {
+          "quote": "All kind of pets are allowed at Laya Residences including dogs, cats, rabbits ... (same developer Akshara Global as Laya Mansion; binaya özel teyit edilmedi)",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/laya-residences"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "amenities including ... 24-hour security ... fire alarm",
+          "source": "https://jumeirahvillagecircle.com/laya-mansion-2/"
+        },
+        {
+          "quote": "residents have raised concerns about malfunctions in the door card system and changing security teams ... nonfunctional light reception area",
+          "source": "https://laya-mansion.wheree.com/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html"
+        },
+        {
+          "quote": "Circle Mall JVC, home to 80 boutiques, 40 restaurants, hypermarkets, a clinic ... just a 5-minute drive away",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-laya-mansion"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html"
+        },
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere ... a high quality of life",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-laya-mansion"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina bakımında şikayetler (doğrulanmamış)",
+      "body": "Bir inceleme toplama sitesinde bina için bakım sorunları bildiriliyor: resepsiyon aydınlatması çalışmıyor, spor salonu kirli, yangın alarmı arızaları ve düzensiz/kesintili su. Tek kaynak olduğu için güvenilirlik orta-düşük; gezide yerinde teyit edilmeli.",
+      "source_url": "https://laya-mansion.wheree.com/"
+    },
+    {
+      "kind": "red",
+      "title": "Güvenlik/giriş sistemi sorunları",
+      "body": "Kapı kart (giriş) sisteminde arızalar ve sık değişen güvenlik ekibi sakinlerin güvenini sarsmış (aynı toplayıcı kaynak, doğrulanmadı).",
+      "source_url": "https://laya-mansion.wheree.com/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği ve inşaat",
+      "body": "Mahalle yorumlarında en sık dile getirilen sorun yoğun saatlerdeki dar çıkış ve trafik ile süregelen inşaat gürültüsü.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu, yeşil ve yürünebilir mahalle",
+      "body": "JVC parklar, köpek gezdirme alanları ve yürüyüş rotalarıyla evcil hayvanlı yaşam için elverişli; sakinler bunu en sevdikleri yön olarak anlatıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-laya-mansion.html"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark ve olanaklar mevcut",
+      "body": "2 bodrum otopark katı + vale park; havuz, spor salonu, sauna, BBQ alanı ve 7/24 güvenlik listeleniyor.",
+      "source_url": "https://propsearch.ae/dubai/laya-mansion"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.80 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

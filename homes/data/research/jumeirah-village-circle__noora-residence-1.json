@@ -1,0 +1,187 @@
+{
+  "building_name": "Noora Residence 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:02:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html",
+    "websearch_queries": [
+      "\"Noora Residence 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Noora Residence 1\" reddit dubai apartment review",
+      "\"Noora Residence 1\" dubai expat forum review",
+      "\"Noora Residence 1\" \"site:youtube.com\" tour review",
+      "\"Noora Residence 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Noora Residence 1\" dubai living tenant review pros cons",
+      "\"Noora Residence 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Noora Residence 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": 5.0,
+    "gym_pool": 3.0,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Noora Residence 1, Jumeirah Village Circle bölgesinde sakin, küçük ölçekli (5 katlı, 81 daire) bir bina. PropertyFinder yorum sitesinde 3.9/5 puan almış (7 değerlendirme). Binaya özel tek sakin yorumu olumlu: 'Çok güzel, sessiz bir yaşam alanı.' Yorumların çoğu binaya değil JVC bölgesine ait — bölge yeşil, yürünebilir, kedi/köpek izinli parklar bol, içinde Circle Mall ve marketler var. En sık şikayet trafik: giriş/çıkışlar dar, sabah-akşam sıkışıyor ve bölgede sürekli inşaat var.\n\nBina yönetimi (güvenlik/personel) tarafı PropertyFinder'da 5/5 ile çok iyi puanlanmış; kapalı devre kamera ile güvenlik var. Misafir otoparkı 4/5. Havuz/spor salonu tarafı ortalama (3/5) — havuz, sauna, buhar odası, jakuzi ve spor salonu mevcut ama sakinler çok parlak bulmamış. Kedi/köpek izinli olması 3 kediniz için olumlu bir sinyal.\n",
+  "overall_assessment": "Noora Residence 1, JVC içinde sessiz ve uygun fiyatlı küçük bir bina. PropertyFinder'da 3.9/5; güvenlik personeli çok iyi (5/5), otopark iyi (4/5), spor/havuz ortalama (3/5). Kedi/köpek izinli ve kapalı otoparklı olması ailenize uygun. Ana risk koku/böcek/temizlik konusunda kanıt eksikliği ve JVC'nin kronik trafik sorunu; geziden önce binayı bizzat koklayıp temizliğini görmek gerekiyor.",
+  "developer": "International Merchant House Real Estate Dev. LLC",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "International Merchant House Real Estate Dev. LLC. Tamamlanma yılı kaynaklar arasında çelişkili: bazı kaynaklar 2014, PropertyFinder bina yaşını '12 yıl' (yaklaşık 2012-2014) gösteriyor. Kesin yıl doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking available (scored 4.0/5 by residents)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+        },
+        {
+          "quote": "covered parking in Noora Residence JVC. Residents of the building can use parking slots as per the size of their apartments",
+          "source": "https://www.bayut.com/buildings/noora-residence-1/"
+        },
+        {
+          "quote": "Most flats come with covered parking, security, and access to shared gyms and pools",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-jumeirah-village-circle-noora-residence.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in the building",
+          "source": "https://www.bayut.com/buildings/noora-residence-1/"
+        },
+        {
+          "quote": "Pet-friendly (mentioned in reviews as 'dog-friendly spots')",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There's a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Very nice quiet residence to live in.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        },
+        {
+          "quote": "no specific cleanliness or pest complaints documented",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+        },
+        {
+          "quote": "No reviews yet received for Noora Residence (Cleanliness 0.00 rating — veri yok)",
+          "source": "https://famproperties.com/reviews/noora-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "well-decorated lobby of Noora Residence JVC with guest services; security staff monitors it using CCTV cameras",
+          "source": "https://www.bayut.com/buildings/noora-residence-1/"
+        },
+        {
+          "quote": "Security/Staff: Yes (scored 5.0/5 by residents)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces ... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        },
+        {
+          "quote": "JVC is self-contained with a mall within the community, dining options and supermarkets",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts ... ideal for families. The community has plenty of parks and greenery, creating a pleasant environment for residents.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi/köpek kabul ediyor; çevrede köpek dostu parklar ve yeşil alanlar bol. 3 kediniz için olumlu.",
+      "source_url": "https://www.bayut.com/buildings/noora-residence-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenlik 5/5",
+      "body": "PropertyFinder yorum sitesinde güvenlik/personel 5/5; kapalı devre kamera ile izleniyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-noora-residence-noora-residence-1"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat sorunu",
+      "body": "Sakinler bölgenin dar giriş/çıkışları ve sürekli inşaat nedeniyle yoğun trafikten şikayetçi: 'çıkış çok dar ve trafiği artırıyor', 'inşaat hiç durmuyor'. Bir sakin bu yüzden taşınmayı planladığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-noora-residence-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Koku/böcek için kanıt yok",
+      "body": "Binaya özel temizlik, koku veya böcek yorumu hiçbir kaynakta bulunamadı (famproperties temizlik puanı 0/veri yok). Gezide drenajı koklamak ve daireyi böcek açısından kontrol etmek şart.",
+      "source_url": "https://famproperties.com/reviews/noora-residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059778213500977,
+    "lng": 55.205322265625
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.9,
+    "scores_mean": 3.833,
+    "pf_mean": 4.0,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 7,
+    "pf_review_count": 7,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.90 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "building_name": "Shams 4",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:02:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html",
+    "websearch_queries": [
+      "\"Shams 4\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Shams 4\" reddit dubai apartment review",
+      "\"Shams 4\" dubai expat forum review",
+      "\"Shams 4\" \"site:youtube.com\" tour review",
+      "\"Shams 4\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Shams 4\" dubai living tenant review pros cons",
+      "\"Shams 4\" Jumeirah Beach Residence parking elevator noise",
+      "\"Shams 4\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": 4.4,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina sakinleri Shams 4'ü JBR sahil bölgesinin en temiz ve en iyi bakımlı binalarından biri olarak gösteriyor. Site puanı 4.5/5 (11 değerlendirme) ile yüksek. Yorumlarda 'binanın en temizi', 'çok aile dostu', 'temiz, iyi bakımlı, kolay ulaşım' ifadeleri öne çıkıyor. Spor salonu kapının hemen önünde, market (Al Maya) bina içinde, plaja iki adım mesafede. Deniz manzaralı, geniş daireler aile için ideal. Koku, böcek, küf veya asansör arızasına dair HİÇBİR şikâyet bulunamadı — bu, üç kedili bir hane için olumlu bir işaret.\n\nANCAK çok kritik bir sorun var: Shams 4 birden fazla kaynakta KEDİ/KÖPEK İZNİ VERMİYOR. Bina yönetimi (juristic office) özel izin vermedikçe evcil hayvan yasak; istisna yalnızca engelli rehber köpeklerine tanınıyor. Üç kedili hane için bu, binayı doğrudan eleyen bir engel — taşınmadan önce yönetimden yazılı istisna izni alınmadan riskli.\n\nDiğer dikkat noktaları bölgenin geneliyle ilgili: JBR sürekli kalabalık ve canlı; misafir/ziyaretçi otoparkı neredeyse hep ücretli ve pahalı, hafta sonları trafik yoğun. Her daireye 1 kapalı otopark yeri veriliyor (sakin için sorun yok, sorun misafir park yerinde). Sessizlik arayan biri için fazla hareketli; sahil hayatını seven için mükemmel.",
+  "overall_assessment": "Shams 4, JBR'nin en temiz ve en iyi bakımlı binalarından biri olarak öne çıkıyor; site puanı 4.5/5, sakinler temizlik ve aile dostu ortamı övüyor, koku/böcek şikâyeti yok. Konum (plaja sıfır, market ve spor salonu bina içinde) güçlü. En büyük engel kesin evcil hayvan yasağı: üç kedili hane için bu, yönetimden özel yazılı izin alınmadıkça binayı eleyen bir kuraldır. İkincil zayıflık, bölge genelindeki pahalı misafir otoparkı ve yoğun turist trafiği.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Each unit includes one dedicated parking space. Additional guest and visitor parking is available on a paid or street basis.",
+          "source": "https://www.bayut.com/buildings/shams-4/"
+        },
+        {
+          "quote": "Each apartment gets a slot for parking in Shams 4 JBR. Guests and visitors can settle for paid/street parking.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-beach-residence-jbr/shams/shams-4/"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive... getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are not permitted at this residence.",
+          "source": "https://www.bayut.com/buildings/shams-4/"
+        },
+        {
+          "quote": "No pets are allowed at Shams 4 unless specifically permitted by the juristic office, with exceptions made for service or guide dogs.",
+          "source": "https://www.asia.villas/projects/united-arab-emirates/dubai/jumeirah-beach-residence-jbr/shams/shams-4"
+        },
+        {
+          "quote": "Pet policies can vary significantly between buildings; check with building management / juristic office for exceptions.",
+          "source": "https://nobrokerhood.com/blog/apartment-pet-policies-in-dubai"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The cleanest building is Shams 4, and well maintained.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "Clean, well maintained, easy access. Highly recommended.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "No mentions of pests, cockroaches, mold, or maintenance issues in resident reviews.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock security with surveillance cameras and guards, on-site maintenance, and concierge services.",
+          "source": "https://www.bayut.com/buildings/shams-4/"
+        },
+        {
+          "quote": "Easy to go out and inside the building... security must be competitive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "High-speed elevators and round-the-clock security.",
+          "source": "https://www.bayut.com/buildings/shams-4/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you literally walk out of your building and you're on a wide sandy beach with all kinds of activity around you.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "Gym is right in front of the door, al maya supermarket right there, and 2 seconds to the beach.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very family oriented. Clean, well maintained... Perfect for family with kids as well as bachelors.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mix crowds... filled with beaches and easy access to tram and metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+        },
+        {
+          "quote": "A vibrant community suited to both singles and families... appeal for both expats and tourists.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek yasağı",
+      "body": "Birden fazla kaynak Shams 4'te evcil hayvana izin verilmediğini belirtiyor; bina yönetiminin özel izni dışında yasak, istisna yalnızca engelli rehber köpekleri. Üç kedili hane için eleyici — yazılı istisna izni alınmadan riskli.",
+      "source_url": "https://www.bayut.com/buildings/shams-4/"
+    },
+    {
+      "kind": "red",
+      "title": "Pahalı misafir otoparkı + yoğun trafik",
+      "body": "Her daireye 1 kapalı park yeri var ama misafir/ziyaretçi otoparkı neredeyse hep ücretli ve pahalı; hafta sonları ve tatillerde bölge trafiği yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+    },
+    {
+      "kind": "green",
+      "title": "JBR'nin en temiz binalarından",
+      "body": "Sakinler binayı 'en temiz', 'iyi bakımlı', 'aile dostu' olarak tanımlıyor. Site puanı 4.5/5 (11 değerlendirme). Koku/böcek/küf şikâyeti yok.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-shams-4.html"
+    },
+    {
+      "kind": "green",
+      "title": "Plaja sıfır + bina içi olanaklar",
+      "body": "Plaja iki adım, bina içinde spor salonu, havuz, market (Al Maya), tramvay/metro yakın, 7/24 güvenlik ve resepsiyon hizmeti.",
+      "source_url": "https://www.bayut.com/buildings/shams-4/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072790145874023,
+    "lng": 55.12982940673828
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.16,
+    "scores_mean": 4.0,
+    "pf_mean": 4.4,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 19,
+    "pf_review_count": 11,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.16 → GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Dubai Properties",
+  "developer_evidence": "ential\n*   Location: JBR\n*   Developer: Dubai Properties and TECOM Group\n*   Date of completion:",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/shams-4/",
+  "year_completed": 2007,
+  "year_evidence": "-jbr/) (JBR). The project was completed in 2007. The beachfront property offe",
+  "developer_year": "Dubai Properties (2007)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.876887Z"
+}

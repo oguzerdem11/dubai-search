@@ -1,0 +1,226 @@
+{
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:16:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html",
+    "websearch_queries": [
+      "\"Elite Residence\" Dubai Marina review smell pest cockroach mold",
+      "\"Elite Residence\" reddit dubai apartment review",
+      "\"Elite Residence\" dubai expat forum review",
+      "\"Elite Residence\" \"site:youtube.com\" tour review",
+      "\"Elite Residence\" Dubai Marina maintenance management complaint",
+      "\"Elite Residence\" dubai living tenant review pros cons",
+      "\"Elite Residence\" Dubai Marina parking elevator noise",
+      "\"Elite Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler binayı Marina'nın en iyilerinden biri olarak görüyor. PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4/5. 'Marina'da 5 yıldır yaşıyorum, deneyimlediğim en iyi binalardan biri', 'Bina temiz, bakımlı, iç ve dış havuz gibi harika olanaklar var, daireler geniş, açık mutfak ve tüm beyaz eşya mevcut' diyenler çoğunlukta. Temizlik, güvenlik ve 7/24 resepsiyon övülüyor.\n\nDikkat edilecek gerçek sorunlar var: misafir otoparkı YOK ('misafir getiremiyorsunuz çünkü park edecek yer yok'). Asansörlerde güvenilirlik şikayeti var ('asansörlerin çoğu bir noktada arızalı oluyor, hepsi aynı anda nadiren çalışıyor'). Bir sakin 'garaj çıkışını yaya olarak kullanırsanız kötü koku var' demiş — bu daire içi değil, garaj çıkışına özel. Klima zayıf ('24 dereceden aşağı inmiyor ama yine de yüksek soğutma faturası ödüyoruz'). Komşu Barasti barından hafta sonu müzik gürültüsü gelebiliyor.\n\nKedi/köpek izinli bir bina (emlak sitelerinde teyitli), fakat evcil hayvanla servis asansörü kullanma zorunluluğu gibi katı kurallar var. 3 kedi için: koku/böcek açısından hamamböceği/küf raporu YOK, temizlik genel olarak iyi — tek uyarı garaj çıkış kokusu. Gezi sırasında garaj çıkışını koklayın, klimanın gerçekten soğutup soğutmadığını test edin, kaç asansörün çalıştığını sorun.",
+  "overall_assessment": "Elite Residence, Dubai Marina'nın en yüksek ve prestijli binalarından (Tameer Holdings, 2012, ~380 m). Temizlik, bakım, 7/24 resepsiyon ve güvenlik güçlü yanları; kedi/köpek izinli. Zayıf yanlar: misafir otoparkı yok, asansör güvenilirliği değişken, klima zayıf, hafta sonu Barasti gürültüsü ve garaj çıkışında lokal koku. Sakinlerin genel kanısı pozitif — Marina'nın iyi adaylarından biri.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Parking for visitors is non-existent but I guess that's the standard set in most of the buildings in Marina.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "788 parking spaces available; residents receive one space per unit.",
+          "source": "https://www.bayut.com/buildings/elite-residence/"
+        },
+        {
+          "quote": "zero guest parking and there is no flexibility / You can never have guests over because there is no way they can park.",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Elite Residence is a pet-friendly residential building.",
+          "source": "https://www.bayut.com/buildings/elite-residence/"
+        },
+        {
+          "quote": "Petty rules such as using a slow service elevator when walking your pet is mandatory.",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "Elite Residence, Dubai Marina — listed as pet-friendly property.",
+          "source": "https://www.petfriendly.io/property/elite-residence-dubai-marina/BC-4541741"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cleanliness is perfectly maintained / clean environment.",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "The building is clean, well maintained with great facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Bad smell if you use the exit from the garage as a pedestrian.",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is also a 24-hour security team on duty to ensure the safety of residents.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Concierge is onsite 24/7 / Security and front of house make this a nice environment.",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "24-hour concierge and maintenance services.",
+          "source": "https://www.bayut.com/buildings/elite-residence/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Dubai Marina is a lively and vibrant place to live... Marina Walk has plenty of places to eat, drink, and spend time.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Love the gym and the swimming pools and the proximity to everything!",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Spacious apartments, good crowd and decent elevators.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Emlak sitelerinde (Bayut, petfriendly.io) Elite Residence kedi/köpek izinli olarak teyitli. Tek kısıt: evcil hayvanla servis asansörü kullanma zorunluluğu var.",
+      "source_url": "https://www.bayut.com/buildings/elite-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik",
+      "body": "7/24 resepsiyon ve güvenlik ekibi onsite. Sakinler güvenlik personelini 'kolay ulaşılır ve güler yüzlü' buluyor, bina 'çok güvenli' hissettiriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Temiz ve bakımlı bina",
+      "body": "Sakinler temizlik ve bakımı geniş ölçüde övüyor: 'temiz, bakımlı, geniş daireler, iç ve dış havuz'. 788 araçlık kapalı otopark, sakine 1 yer.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Tekrarlanan şikayet: misafir/ziyaretçi otoparkı yok. 'Misafir getiremiyorsunuz çünkü park edecek yer yok.' (Sakine ait yer var, sorun ziyaretçi tarafı.)",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör güvenilirliği değişken",
+      "body": "'Asansörlerin çoğu bir noktada arızalı oluyor, hepsi aynı anda nadiren çalışıyor.' Bazı sakinler ise asansörleri 'düzgün' bulmuş — daireye/zamana göre değişiyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Garaj çıkışında koku",
+      "body": "Bir sakin 'garaj çıkışını yaya olarak kullanırsanız kötü koku var' demiş. Daire içi değil, garaj çıkışına özel. Hamamböceği/küf raporu yok.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima zayıf, yüksek soğutma faturası",
+      "body": "'Klima 24 dereceden aşağı inmiyor, gerçekten çalışmıyor ama yine de yüksek soğutma faturası ödüyoruz.' Gezi sırasında klimayı test edin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Barasti gürültüsü (hafta sonu)",
+      "body": "Karşıdaki Barasti barından hafta sonu müzik gürültüsü gelebiliyor: 'Güzel deniz manzarası Barasti'den gelen müzikle mahvoluyor.' Daire konumuna bağlı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 4,
+    "evidence": 22,
+    "pf_review_count": 12,
+    "high_conf_count": 5,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | 4 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Nakheel",
+  "developer_evidence": "k\n*   Dubai Marina Walk\n\nThe project by Nakheel, Ibn Battuta Mall, is known to be one o",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/elite-residence/",
+  "year_completed": 2012,
+  "year_evidence": "penthouse. The skyscraper was completed in 2012. \n\nThe project by Gemstone De",
+  "developer_year": "Nakheel (2012)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.796631Z"
+}

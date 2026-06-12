@@ -1,0 +1,194 @@
+{
+  "building_name": "Burj Vista Tower 1",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:46:26Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-vista-tower-1.html",
+    "websearch_queries": [
+      "\"Burj Vista Tower 1\" Downtown Dubai review smell pest cockroach mold",
+      "\"Burj Vista Tower 1\" reddit dubai apartment review",
+      "\"Burj Vista Tower 1\" dubai expat forum review",
+      "\"Burj Vista Tower 1\" \"site:youtube.com\" tour review",
+      "\"Burj Vista Tower 1\" Downtown Dubai maintenance management complaint",
+      "\"Burj Vista Tower 1\" dubai living tenant review pros cons",
+      "\"Burj Vista Tower 1\" Downtown Dubai parking elevator noise",
+      "\"Burj Vista Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 4.8,
+    "staff_security": 4.6,
+    "gym_pool": 4.8,
+    "child_friendly": 4.6,
+    "peace_and_quiet": 4.6,
+    "traffic_accessibility": 4.6,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Burj Vista Tower 1, Emaar'ın 2018'de tamamladığı 65 katlı, 520 daireli prestijli bir Downtown Dubai kulesi. Burj Khalifa ve fıskiye manzarası, Dubai Mall ve metroya köprüyle direkt bağlantı en güçlü yanları. Yorum sitesindeki sakinler bakım ve güvenliği çok beğeniyor (PropertyFinder ortalaması 4.6/5, 7 değerlendirme; bakım 4.8, güvenlik 4.6). Resepsiyon (7/24 concierge), sonsuzluk havuzu, spor salonu, tenis/basketbol gibi olanaklar teyitli.\n\nAncak ciddi bir uyarı var: birden fazla kaynakta 'binanın her yerinde garip kokular' ve 'bozuk atık/tesisat borusundan gelen pis koku, tıkanmış çöp bacası' şikayetleri geçiyor. 3 kedili bir hane için bu koku riski en hassas konu — gezide drenaj ve çöp bacası mutlaka kontrol edilmeli. Ayrıca ziyaretçi otoparkı yok ve bir sakin otopark güvenliğini 'berbat' diye nitelendirmiş; ziyaretçiler Opera vb. yakındaki ücretli otoparkları kullanmak zorunda.\n\nKedi/köpek konusunda Emaar'ın genel politikası 'bina yönetimi izni olmadan evcil hayvan yasak' yönünde; kiralama öncesi bina yönetimine kesin teyit ettirilmeli. Lüks ve konum açısından üst sınıf bir bina ama koku şikayetleri ve evcil hayvan belirsizliği 3 kedili hane için dikkatle değerlendirilmeli.",
+  "overall_assessment": "Konum, manzara ve olanaklar bakımından Downtown'un en güçlü kulelerinden biri (PropertyFinder 4.6/5); bakım ve güvenlik çok iyi puanlı, resepsiyon ve havuz teyitli. Ancak tekrar eden koku/tesisat şikayetleri ve evcil hayvan politikasının belirsizliği, 3 kedili hane için en kritik iki risk; gezide drenaj/çöp bacası ve bina yönetiminden evcil hayvan izni mutlaka doğrulanmalı.",
+  "developer": "Emaar Properties",
+  "year_completed": 2018,
+  "developer_year": "Emaar Properties (2018)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can park their cars for free in a parking facility maintained by Burj Vista",
+          "source": "https://www.bayut.com/buildings/burj-vista-1/"
+        },
+        {
+          "quote": "parking security and situation is absolutely dreadful",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "there is no visitors parking at all, so visitors need to pay park at the nearby parking lots at Opera",
+          "source": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pets are allowed at Burj Vista unless specifically permitted by the juristic office, with exceptions made for service or guide dogs",
+          "source": "https://www.bayut.com/buildings/burj-vista/"
+        },
+        {
+          "quote": "Interested tenants or homeowners will have to inquire about the pet policy in Burj Vista 1",
+          "source": "https://www.bayut.com/buildings/burj-vista-1/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are strange smells throughout the building",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "foul smell from broken utility duct ... garbage duct jammed",
+          "source": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+        },
+        {
+          "quote": "There are strange smells throughout the building",
+          "source": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-dubai2.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service in Burj Vista 1, which will aid them with various requirements",
+          "source": "https://www.bayut.com/buildings/burj-vista-1/"
+        },
+        {
+          "quote": "Security is so friendly and has a direct access to Dubai mall and Metro Dubai",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "Security is good and maintenance very efficient",
+          "source": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "direct bridge access to the Dubai Metro and Dubai Mall, making it the most accessible building in the downtown area",
+          "source": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+        },
+        {
+          "quote": "Best place to enjoy Dubai city luxurious lifestyle and amenities. It is a busy area so expect more traffic",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "The only downside is it gets busy with tourists, especially during weekends",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is very glitz and glam... it's not somewhere you move to for value, it's more about the experience",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "Downtown Dubai offers an unmatched lifestyle for those prioritizing location, views, and access to world-class attractions",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+        },
+        {
+          "quote": "premium apartments with spectacular Burj Khalifa views",
+          "source": "https://www.bayut.com/buildings/burj-vista-1/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Binada koku şikayetleri",
+      "body": "Birden fazla sakin 'binanın her yerinde garip kokular' ve 'bozuk tesisat borusundan gelen pis koku, tıkanmış çöp bacası' bildirdi. 3 kedili hane için gezide drenaj ve çöp bacası kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-vista-burj-vista-1"
+    },
+    {
+      "kind": "red",
+      "title": "Ziyaretçi otoparkı yok + otopark güvenliği şikayeti",
+      "body": "Binada ziyaretçi otoparkı bulunmuyor; ziyaretçiler yakındaki ücretli otoparklara (Opera) park ediyor. Bir sakin otopark güvenliğini 'berbat' olarak niteledi.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası belirsiz/kısıtlı",
+      "body": "Emaar genel politikası bina yönetimi izni olmadan evcil hayvanı yasaklıyor; Bayut kiralama öncesi yönetime teyit önermekte. 3 kedi için kesin izin alınmalı.",
+      "source_url": "https://www.bayut.com/buildings/burj-vista/"
+    },
+    {
+      "kind": "green",
+      "title": "Bakım ve güvenlik yüksek puanlı",
+      "body": "PropertyFinder ortalaması 4.6/5; bakım 4.8, spor/havuz 4.8, güvenlik 4.6. 7/24 resepsiyon, sonsuzluk havuzu, spor salonu teyitli.",
+      "source_url": "https://www.bayut.com/buildings/burj-vista-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Dubai Mall ve metroya direkt bağlantı",
+      "body": "Bina köprüyle Dubai Mall ve metroya doğrudan bağlı; Downtown'un en erişilebilir binalarından biri olarak nitelendiriliyor.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/burj-vista-tower-1-city-view-downtown-dubai-mint-stay.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.029,
+    "scores_mean": 3.667,
+    "pf_mean": 4.571,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 7,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

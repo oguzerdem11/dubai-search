@@ -1,0 +1,151 @@
+{
+  "building_name": "Dubai Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T12:09:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dubai-marina.html",
+    "websearch_queries": [
+      "\"Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"Dubai Marina\" reddit dubai apartment review",
+      "\"Dubai Marina\" dubai expat forum review",
+      "\"Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"Dubai Marina\" dubai living tenant review pros cons",
+      "\"Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu kayıt tek bir bina değil, bütün 'Dubai Marina' semtinin (mahallesinin) adıdır — PropertyFinder yanlışlıkla semt adını bina gibi kaydetmiş. Bu yüzden tek bir binaya ait yönetim, otopark, asansör, koku/böcek gibi bina-içi puanları çıkaramıyorum; bu konularda elimde kanıt yok ve uydurmuyorum (null bıraktım). Gerçek değerlendirme için ilanın hangi spesifik kulede olduğu netleşmeli (ör. Elite Residence, Marina Crown, DEC Tower).\n\nSemt geneli için söylenebilecekler kanıtlı: Dubai Marina, Emaar Properties'in geliştirdiği, dünyanın en büyük yapay marinalarından birinin etrafına kurulu 3,5 km'lik bir sahil bölgesi. Yürüme yolu (Marina Walk), metro, restoran ve gece hayatıyla şehrin en canlı ve yürünebilir bölgelerinden biri — bu yönü çok güçlü. Buna karşılık giriş/çıkışlarda yoğun trafik (5 dakikalık yol bazen 30 dakikaya çıkabiliyor), ziyaretçi için kısıtlı açık otopark ve Dubai'nin en pahalı bölgelerinden olması başlıca dezavantajlar.\n\nKedi/köpek konusu bina bina değişiyor: Bayut açıkça 'bazı binalar evcil hayvana izin vermiyor, kuralları kontrol edin' diyor. 3 kediniz olduğu için bu kayıt üzerinden karar verilemez — mutlaka somut binanın kuralı sorulmalı.",
+  "overall_assessment": "Bu, bina değil semt kaydı olduğu için bina-seviyesi puanlama yapılamaz. Semt geneli kanıtlı veriler: Emaar tarafından geliştirilen (1. faz 2003) yapay marina bölgesi; çok canlı, yürünebilir, metro+gece hayatı güçlü; ancak trafik sıkışıklığı, kısıtlı ziyaretçi otoparkı ve yüksek fiyat dezavantaj. Evcil hayvan ve koku/böcek durumu binaya göre değiştiğinden, somut kule belirlenmeden değerlendirme tamamlanamaz.",
+  "developer": "Emaar Properties",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Emaar Properties — tek bina değil topluluk; 2000'de duyuruldu, 1. faz (ilk 6 kule) 2003'te tamamlandı, çoğu kule 2008–2011 arası. Kaynak: en.wikipedia.org/wiki/Dubai_Marina",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "While residents find covered parking in their towers, visitors can face difficulty finding public parking in Dubai Marina.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Some buildings in Dubai Marina aren't pet-friendly, so check the rules if you have a furry companion.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The combination of sea breeze carrying salt particles, construction dust from ongoing developments, and Dubai's desert environment creates challenges, and regular housekeeping simply isn't enough to tackle deep-seated grime.",
+          "source": "https://www.lived.ae/blog/most-reviewed-apartments-dubai"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Dubai Marina is a hub for nightlife, with chic bars, nightclubs and fine-dining restaurants... 'Dubai Marina Walk,' described as 'a scenic walkway ideal for a stroll or jog.'",
+          "source": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+        },
+        {
+          "quote": "The area benefits from being walkable, with metro stations nearby and constant flow of dining spots, nightlife places, and waterfront promenades used daily.",
+          "source": "https://www.dubailivin.com/guides-living-in-dubai-marina-pros-and-cons/"
+        },
+        {
+          "quote": "features one of the largest man-made marinas in the world over 3.5 km of waterfront",
+          "source": "https://en.wikipedia.org/wiki/Dubai_Marina"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the neighborhood appeals to young professionals, families, or investors seeking luxury urban living.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+        },
+        {
+          "quote": "Dubai Marina remains one of the priciest residential areas in the city as of 2026.",
+          "source": "https://www.dubailivin.com/guides-living-in-dubai-marina-pros-and-cons/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina değil semt kaydı",
+      "body": "'Dubai Marina' tek bir bina değil, koca bir mahalledir. PropertyFinder semt adını bina gibi kaydetmiş. Bina-içi puanlar (otopark, asansör, koku/böcek, yönetim) çıkarılamaz; ilanın hangi spesifik kulede olduğu netleşmeli.",
+      "source_url": "https://en.wikipedia.org/wiki/Dubai_Marina"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik sıkışıklığı",
+      "body": "Giriş/çıkış noktalarında yoğun trafik; 5 dakikalık yol akşam 16:00–19:00 arası 30 dakikaya çıkabiliyor.",
+      "source_url": "https://www.dubailivin.com/guides-living-in-dubai-marina-pros-and-cons/"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan binaya göre değişir",
+      "body": "Bazı Marina binaları kedi/köpeğe izin vermiyor. 3 kedi için somut binanın kuralı mutlaka sorulmalı.",
+      "source_url": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı ve yürünebilir",
+      "body": "Marina Walk yürüme yolu, metro, restoran ve gece hayatı; şehrin en canlı bölgelerinden biri.",
+      "source_url": "https://www.bayut.com/mybayut/pros-cons-dubai-marina/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

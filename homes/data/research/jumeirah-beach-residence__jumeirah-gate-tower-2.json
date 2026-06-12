@@ -1,0 +1,162 @@
+{
+  "building_name": "Jumeirah Gate Tower 2",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T10:30:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-jumeirah-gate-tower-2.html",
+    "websearch_queries": [
+      "\"Jumeirah Gate Tower 2\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Jumeirah Gate Tower 2\" reddit dubai apartment review",
+      "\"Jumeirah Gate Tower 2\" dubai expat forum review",
+      "\"Jumeirah Gate Tower 2\" \"site:youtube.com\" tour review",
+      "\"Jumeirah Gate Tower 2\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Jumeirah Gate Tower 2\" dubai living tenant review pros cons",
+      "\"Jumeirah Gate Tower 2\" Jumeirah Beach Residence parking elevator noise",
+      "\"Jumeirah Gate Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nEmlak ve seyahat sitelerindeki müşteri puanları temizlik (Booking.com 7.6/10) ve personel (8.5/10) açısından olumlu; Address markasının tüm Dubai binalarında bakım ve temizlik standardı yüksek tutuluyor. Otopark her daireye en az bir tahsisli yer veriyor (3 bodrum kat), 7/24 resepsiyon/vale ve kapalı devre kamera mevcut. Bina kedi/köpek izinli olarak geçiyor. Koku/böcek konusunda doğrudan şikâyet bulunamadı; sadece bir kaynak 'ara sıra hava kalitesi' notu düşmüş.\n",
+  "overall_assessment": "Emaar'ın 2020'de tamamladığı, JBR sahilindeki 77 katlı lüks Address markalı ikiz kuleden biri; temizlik ve personel puanları yüksek, kedi/köpek izinli, daire başına tahsisli otopark ve 7/24 resepsiyon mevcut.  Koku/böcek şikâyeti bulunamadı ancak uzun dönem konut sakini yorumu da yok (mevcut puanlar otel misafiri kaynaklı).",
+  "developer": "Emaar Properties",
+  "year_completed": 2020,
+  "developer_year": "Emaar Properties (2020)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each unit gets at least one dedicated parking slot; main car parking is located in three basement levels.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "Parking is a significant challenge in JBR, almost always paid with expensive tickets (misafir otoparkı için bölge geneli sorun).",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in The Address Residences Jumeirah Resort and Spa, making it a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "Pet-friendly building (kedi/köpek izinli).",
+          "source": "https://modernvet.com/health-library/pet-friendly-hotels-in-jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cleanliness rated 7.6/10; immaculate cleanliness throughout the property earns frequent praise (Address markası standardı yüksek).",
+          "source": "https://www.booking.com/hotel/ae/address-jumeirah-resort.en-gb.html"
+        },
+        {
+          "quote": "Guests often commend the rooms, though some note occasional air quality issues (ara sıra hava kalitesi notu — koku/böcek şikâyeti bulunamadı).",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21410295-Reviews-Address_Beach_Resort-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour valet service and guest services with ground floor reception; on-site security guards.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "Staff rated 8.5/10 — top-notch and professional reception/concierge.",
+          "source": "https://www.booking.com/hotel/ae/address-jumeirah-resort.en-gb.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The area is energetic and fun with music, people walking by, deliveries, and beach activity pretty much every day; beachfront with restaurants.",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "Beachfront location at the end of JBR Beach with private beach access, rooftop café and dining options; location rated 10.0/10 on Booking.",
+          "source": "https://www.booking.com/hotel/ae/address-jumeirah-resort.en-gb.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Premium luxury beachfront serviced and residential apartments (1–5 BR + penthouses), Address-branded upscale resort lifestyle.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "One of Dubai's most coveted neighbourhoods; high-end waterfront residences.",
+          "source": "https://www.engelvoelkers.com/ae/en/resources/area-guide/jumeirah-beach-residence-jbr-area-guide"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Lüks bakım + yüksek temizlik standardı",
+      "body": "Emaar'ın Address markalı binası; Booking.com temizlik 7.6/10, personel 8.5/10. Tüm Address Dubai binalarında bakım/temizlik yüksek tutuluyor.",
+      "source_url": "https://www.booking.com/hotel/ae/address-jumeirah-resort.en-gb.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + daire başına tahsisli otopark",
+      "body": "Bina pet-friendly; her daireye en az 1 tahsisli otopark (3 bodrum kat), 7/24 resepsiyon/vale ve kapalı devre kamera.",
+      "source_url": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+    },
+    {
+      "kind": "red",
+      "title": "JBR trafiği + pahalı misafir otoparkı",
+      "body": "Bölge tek şeritli yol nedeniyle sürekli yoğun; misafir otoparkı pahalı ve sıkışık. Bina sakini için tahsisli yer var ama ziyaretçi için sorun.",
+      "source_url": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

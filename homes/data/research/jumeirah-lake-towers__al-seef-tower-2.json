@@ -1,0 +1,208 @@
+{
+  "building_name": "Al Seef Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:14:23Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html",
+    "websearch_queries": [
+      "\"Al Seef Tower 2\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Al Seef Tower 2\" reddit dubai apartment review",
+      "\"Al Seef Tower 2\" dubai expat forum review",
+      "\"Al Seef Tower 2\" \"site:youtube.com\" tour review",
+      "\"Al Seef Tower 2\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Al Seef Tower 2\" dubai living tenant review pros cons",
+      "\"Al Seef Tower 2\" Jumeirah Lake Towers parking elevator noise",
+      "\"Al Seef Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Al Seef Tower 2, JLT'nin Cluster U bölgesinde yer alan 2008 yapımı bir bina (geliştirici Deyaar). FlatReviews sitesinde 3 değerlendirme var ve ortalama 4.3/5 — hepsi olumlu. Sakinler binayı 'çok iyi bakımlı', güvenliği 'mükemmel' ve daireleri 'çok geniş, ferah, ölü köşesi olmayan iyi planlı' diye anıyor. Mutfakların büyüklüğü ayrıca övülüyor. Hiçbir kaynakta koku, böcek, hamamböceği veya küf şikayetine rastlanmadı; bakımın 'Dubai standartlarına göre iyi durumda' olduğu söyleniyor.\n\nDikkat edilecek noktalar: Bina tamamen camdan olduğu için pencere ve balkon kapıları küçük çocuklar için güvenli değil (sizin için kritik değil — kedileriniz var). Otopark daire başına bir yer veriyor; bir sakin ek araç ve misafir otoparkı konusunda zorluk/ücret yaşadığını belirtmiş, gezide teyit edilmeli. JLT geneli evcil hayvan dostu ve resmi olarak bina da 'pet-friendly' işaretli, ancak kedi izni için ev sahibine/bina yönetimine yazılı teyit ettirin.\n\nKonum güçlü: metro ve tramvay yakın, göl kenarı yürüyüş yolları, çok sayıda market ve restoran, kuryeler sorunsuz teslimat yapıyor. 7/24 resepsiyon, kapalı devre kamera ve nöbetçi bakım personeli mevcut. Karma uluslararası bir sakin profili (genç profesyoneller + aileler).",
+  "overall_assessment": "Al Seef Tower 2, JLT Cluster U'da Deyaar tarafından 2008'de tamamlanmış, 40 katlı ve 210 daireli iyi bakımlı bir bina. Bağımsız sakin yorumları (FlatReviews 4.3/5) bakım ve güvenliği övüyor, koku/böcek/küf gibi olumsuz sinyal yok; daireler geniş ve iyi planlı. Evcil hayvan dostu, 7/24 resepsiyon ve güvenlik mevcut, kurye teslimatı kolay. Tek belirgin not otopark düzeni (daire başı tek yer, ek araç sorunu) ve cam cephenin çocuk güvenliği — bunlar gezide teyit edilmeli.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Al Seef Towers have three-level basement parking for residents. Visitors and guests can park their cars outside the buildings.",
+          "source": "https://www.propertydigger.com/building/al-seef-towers-283/"
+        },
+        {
+          "quote": "Three-level basement parking with one spot per unit.",
+          "source": "https://www.bayut.com/buildings/al-seef-tower-2/"
+        },
+        {
+          "quote": "Parking permits until we moved were not in place; high costs for additional vehicles, some spaces sold separately.",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/al-seef-tower-2/"
+        },
+        {
+          "quote": "JLT is designated as pet-friendly, though interested people should still confirm with the landlord about pet policy in Al Seef Towers.",
+          "source": "https://www.propertydigger.com/building/al-seef-towers-283/"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building maintenance described as 'in good shape per Dubai standards.'",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        },
+        {
+          "quote": "The building was very well maintained and security was amazing.",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        },
+        {
+          "quote": "The buildings are well-maintained with a strong security system; no maintenance, pest control, or odor complaints mentioned.",
+          "source": "https://www.bayut.com/buildings/al-seef-towers-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The 24-hour concierge service in Al Seef Towers assists residents with apartment related issues or requirements.",
+          "source": "https://www.propertydigger.com/building/al-seef-towers-283/"
+        },
+        {
+          "quote": "24-hour concierge service.",
+          "source": "https://www.bayut.com/buildings/al-seef-tower-2/"
+        },
+        {
+          "quote": "Excellent delivery services accessible; every online grocery store and restaurant delivering to the house.",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks, and kids playing around the parks. It gives the area a really lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... very walkable and pet-friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html"
+        },
+        {
+          "quote": "Great choice of restaurants nearby; many expats prefer JLT because they can walk from their apartment to their office.",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html"
+        },
+        {
+          "quote": "Mixed international community atmosphere.",
+          "source": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-al-seef-tower-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi bakım ve güvenlik",
+      "body": "Bağımsız sakin yorumlarında bina 'çok iyi bakımlı', güvenlik 'mükemmel' olarak anılıyor. FlatReviews ortalaması 4.3/5 (3 yorum, hepsi olumlu).",
+      "source_url": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu + JLT iki köpek parkı",
+      "body": "Bina pet-friendly işaretli; JLT topluluğunda iki ayrı köpek parkı ve göl kenarı yürüyüş yolu var. Kedi izni için ev sahibine yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/al-seef-tower-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + 7/24 resepsiyon",
+      "body": "Daireler JLT'nin en geniş planlarından; 7/24 resepsiyon, kapalı devre kamera, nöbetçi bakım personeli ve kurye-dostu teslimat altyapısı mevcut.",
+      "source_url": "https://www.propertydigger.com/building/al-seef-towers-283/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark düzeni — ek araç/misafir sorunu",
+      "body": "Daire başına bir otopark yeri veriliyor; bir sakin ek araç ücreti ve misafir/permit düzeninde zorluk yaşadığını belirtmiş. Gezide otopark tahsisini netleştirin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Cam cephe — çocuk güvenliği",
+      "body": "Bina tamamen camdan; pencere ve balkon kapıları küçük çocuklar için güvenli değil (kediler için de yükseklik riski — pencere/balkon önlemi alın).",
+      "source_url": "https://flatreviews.com/dubai/reviews/1456/al-seef-2-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.079500198364258,
+    "lng": 55.15150451660156
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Deyaar",
+  "developer_evidence": "0 ready apartments. It was developed by Deyaar in 2008. You can find luxurious 2 and 3",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/al-seef-tower-2/",
+  "year_completed": 2009,
+  "year_evidence": ". This high-rise building was completed in 2009 and offers around 376 units o",
+  "developer_year": "Deyaar (2009)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.878378Z"
+}

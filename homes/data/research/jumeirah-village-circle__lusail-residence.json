@@ -1,0 +1,154 @@
+{
+  "building_name": "Lusail Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T12:09:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html",
+    "websearch_queries": [
+      "\"Lusail Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Lusail Residence\" reddit dubai apartment review",
+      "\"Lusail Residence\" dubai expat forum review",
+      "\"Lusail Residence\" \"site:youtube.com\" tour review",
+      "\"Lusail Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Lusail Residence\" dubai living tenant review pros cons",
+      "\"Lusail Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Lusail Residence\" dubai marina jbr review long term"
+    ],
+    "other": [
+      "https://famproperties.com/faqs/lusail-residence",
+      "https://propsearch.ae/dubai/lusail-residence",
+      "https://www.useholo.com/en/blog/pros-and-cons-of-living-in-jvc"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Lusail Residence, JVC District 13'te bulunan, 2024'ün son çeyreğinde tamamlanmış yepyeni 7 katlı bir bina. Geliştiricisi MAK Developers. Bina o kadar yeni ki PropertyFinder yorum sayfasında binaya özel TEK bir sakin yorumu bile yok ('İlk yorumu sen yaz' durumunda) — yani bakım kalitesi, koku/böcek durumu, otopark ve asansör hakkında güvenilir sakin geri bildirimi henüz oluşmamış. Bu büyük bir belirsizlik: iyi de olabilir kötü de, ama kanıt yok.\n\nElimizdeki tek somut bilgi mahalle (JVC) seviyesinde. JVC sakinleri bölgeyi sakin, yeşil ve yürünebilir buluyor; her kilometrede bir park var, kedi/köpek izinli alanlar bol ('a lot of pets', 'dog-friendly spots'), Circle Mall ve çok sayıda market/restoran yürüme mesafesinde. Binanın zemin katında da kuaför, eczane, kafe, çamaşırhane gibi günlük ihtiyaç dükkanları var. Olumsuz tarafta, JVC'nin en büyük şikayeti giriş-çıkışlardaki yoğun trafik ve süren inşaat gürültüsü — Dubai genelinde en çok gürültü şikayeti gelen bölgelerden biri.\n\nÖzetle: konum ve mahalle canlı, kedi/köpek için uygun bir bölge, ama BİNANIN kendisine dair (koku, böcek, bakım, otopark, resepsiyon) hiç doğrulanmış veri yok. Gezide bizzat kontrol etmek şart.",
+  "overall_assessment": "Lusail Residence, 2024 sonunda teslim edilmiş, MAK Developers yapımı yepyeni 7 katlı bir bina. Binaya özel hiç sakin yorumu bulunmuyor; tüm puanlanabilir kanıtlar yalnızca JVC mahalle seviyesinde (canlı, yeşil, kedi/köpek dostu, ama trafik ve inşaat gürültüsü sorunlu). Bina kalitesi belirsiz — gezide drenaj kokusu, böcek, otopark ve resepsiyon mutlaka yerinde kontrol edilmeli.",
+  "developer": "MAK Developers",
+  "year_completed": 2024,
+  "developer_year": "MAK Developers (2024)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Nice, peaceful and calm location. Lots of parks... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots, and it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+        },
+        {
+          "quote": "JVC is widely considered a pet-friendly community with parks and green spaces",
+          "source": "https://www.useholo.com/en/blog/pros-and-cons-of-living-in-jvc"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Circle Mall is super convenient... so many food options, all kinds of cuisines, plus salons, small shops",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+        },
+        {
+          "quote": "Ground floor retail outlets (typing centre, salon, pharmacy, café, laundry); Qesad Park 0.3 km, Dhafar Park 0.4 km",
+          "source": "https://propsearch.ae/dubai/lusail-residence"
+        },
+        {
+          "quote": "JVC offers plenty of parks, a community mall, cafes and restaurants within the neighbourhood",
+          "source": "https://www.useholo.com/en/blog/pros-and-cons-of-living-in-jvc"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "calm and peaceful atmosphere, making it a great place to live... great for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (2024 teslim)",
+      "body": "MAK Developers yapımı, 2024'ün son çeyreğinde tamamlanmış 7 katlı bina. Yeni yapı = eski bina aşınması/küf riski düşük (ama henüz test edilmemiş).",
+      "source_url": "https://propsearch.ae/dubai/lusail-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu canlı mahalle",
+      "body": "JVC parklar, köpek dostu alanlar, Circle Mall ve bol restoran ile canlı ve yürünebilir; binanın zemin katında günlük ihtiyaç dükkanları var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel hiç sakin yorumu yok",
+      "body": "PropertyFinder yorum sayfasında binaya ait tek yorum bile yok ('ilk yorumu sen yaz'). Bakım, koku, böcek, otopark, asansör hakkında doğrulanmış veri yok — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lusail-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat gürültüsü",
+      "body": "Mahalle sakinleri giriş-çıkış trafiğinden ve süren inşaattan şikayetçi; JVC Dubai'de en çok gürültü şikayeti gelen bölgelerden biri.",
+      "source_url": "https://www.useholo.com/en/blog/pros-and-cons-of-living-in-jvc"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

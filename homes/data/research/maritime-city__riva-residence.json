@@ -1,0 +1,131 @@
+{
+  "building_name": "Riva Residence",
+  "community": "Maritime City",
+  "fetched_at": "2026-06-12T11:53:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/maritime-city-riva-residence.html",
+    "websearch_queries": [
+      "\"Riva Residence\" Maritime City review smell pest cockroach mold",
+      "\"Riva Residence\" reddit dubai apartment review",
+      "\"Riva Residence\" dubai expat forum review",
+      "\"Riva Residence\" \"site:youtube.com\" tour review",
+      "\"Riva Residence\" Maritime City maintenance management complaint",
+      "\"Riva Residence\" dubai living tenant review pros cons",
+      "\"Riva Residence\" Maritime City parking elevator noise",
+      "\"Riva Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 4.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Riva Residence çok yeni bir bina — geliştirici Vakson Group, teslim tarihi 2025 sonu (Maritime City bölgesi, Port Rashid ile tersane bölgesi arasında, denize ve plaja yakın). Bu yüzden gerçek sakin deneyimi neredeyse hiç yok: emlak sitesinde sadece 1 değerlendirme var (5 üzerinden 4.7). Reddit, expat forumu veya bağımsız kiracı yorumu bulunamadı. Yani koku, böcek, asansör, yönetim kalitesi gibi konularda kanıtlanmış bilgi YOK — bina yeni olduğu için henüz şikayet birikmemiş olabilir ama bu 'sorunsuz' anlamına da gelmez.\n\nTek olan emlak sitesi yorumu olumlu: ferah daireler, deniz manzarası, gömme dolaplar ve beyaz eşya, iş merkezi, markalı spor salonu ekipmanı, iyi havuz ve jakuzi. Olanaklar tarafında havuz, çocuk havuzu, spor salonu, çocuk oyun alanı, BBQ, lounge, otopark (dairelere dahil) ve 24/7 resepsiyon hizmeti reklamda belirtiliyor. Bina 2025 ENR (Engineering News-Record) Merit ödülü almış.\n",
+  "overall_assessment": "Riva Residence, Maritime City'de Vakson Group tarafından 2025 sonunda teslim edilen çok yeni bir kule (yaklaşık 30 kat, ~152-158 daire). Gerçek sakin geri bildirimi yok denecek kadar az (emlak sitesinde 1 yorum, 4.7/5). Olanaklar zengin (havuz, jakuzi, spor salonu, çocuk alanları, BBQ, resepsiyon, dahili otopark) ama koku/böcek, evcil hayvan politikası ve demografi hakkında kanıtlanmış veri bulunamadı. Karar için yetersiz kanıt — bölge ve bina yerinde görülmeli, evcil hayvan kuralı yönetime teyit ettirilmeli.",
+  "developer": "Vakson Group (Vakson First Property Development LLC)",
+  "year_completed": 2025,
+  "developer_year": "Vakson Group (Vakson First Property Development LLC) — teslim 2025 sonu (Q4/H2 2025)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Guest parking is available and rated 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/maritime-city-riva-residence.html"
+        },
+        {
+          "quote": "Parking (included with units)",
+          "source": "https://propsearch.ae/dubai/riva-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24/7 concierge services",
+          "source": "https://dubairealestateproperties.com/vakson-group/riva-residence-dubai-maritime-city"
+        },
+        {
+          "quote": "Lounge, Multi-purpose hall",
+          "source": "https://propsearch.ae/dubai/riva-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "located in the busy Maritime City on 249 hectares between Port Rashid and Dubai's Dry Docks World, within walking distance to schools, retail options, Suqeim Public Park, and the beach",
+          "source": "https://dubairealestateproperties.com/vakson-group/riva-residence-dubai-maritime-city"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina ve zengin olanaklar",
+      "body": "2025 sonu teslim, havuz, jakuzi, spor salonu, çocuk havuzu/oyun alanı, BBQ, lounge ve dahili otopark. 2025 ENR Merit ödülü aldı.",
+      "source_url": "https://propsearch.ae/dubai/riva-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Gerçek sakin yorumu yok — karar için yetersiz kanıt",
+      "body": "Bina çok yeni olduğu için bağımsız kiracı/sakin yorumu (Reddit, expat forum, Bayut) bulunamadı. Emlak sitesinde sadece 1 yorum var, o da pazarlama tonunda. Koku/böcek, asansör, yönetim kalitesi kanıtlanamadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/maritime-city-riva-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası bilinmiyor",
+      "body": "Kedi/köpek izni hakkında hiçbir bilgi bulunamadı. 3 kedi için bina yönetimine yazılı teyit ettirilmesi şart.",
+      "source_url": "https://propsearch.ae/dubai/riva-residence"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.086,
+    "scores_mean": 3.667,
+    "pf_mean": 4.714,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 1,
+    "pf_review_count": 1,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.09 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=1 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

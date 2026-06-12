@@ -1,0 +1,176 @@
+{
+  "building_name": "Marina Wharf 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:23:50Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html",
+    "websearch_queries": [
+      "\"Marina Wharf 2\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Wharf 2\" reddit dubai apartment review",
+      "\"Marina Wharf 2\" dubai expat forum review",
+      "\"Marina Wharf 2\" \"site:youtube.com\" tour review",
+      "\"Marina Wharf 2\" Dubai Marina maintenance management complaint",
+      "\"Marina Wharf 2\" dubai living tenant review pros cons",
+      "\"Marina Wharf 2\" Dubai Marina parking elevator noise",
+      "\"Marina Wharf 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Wharf 2, Dubai Marina'nın yürüyüş yolu (Marina Promenade) kenarında, denize ve restoranlara çok yakın, 29 katlı bir bina. PropertyFinder yorum sitesinde 10 değerlendirme var ve ortalama 4/5 — sakinler binayı 'modern, iyi bakımlı, geniş lobi, parlak beyaz iç tasarım' diye övüyor. Bina girişi doğrudan yürüyüş yoluna açılıyor; koşu/yürüyüş sevenler için ideal deniyor. Otopark geniş ve her daireye 1 yer ayrılmış, çatıda büyük havuz, donanımlı spor salonu, 7/24 resepsiyon ve güvenlik var.\n\nKoku, böcek, hamamböceği, küf veya drenaj sorununa dair HİÇBİR şikayet bulunamadı — bu olumlu. Ancak Dubai Marina genelinde nem yüksek olduğu için (özellikle Mayıs-Ekim) her binada drenaj/böcek riski teorik olarak var; gezide yine de mutfak/banyo giderlerini koklamak iyi olur. Bir sakin binayı 'bekarlar için mükemmel' diye tanımlamış; profil daha çok genç profesyonel ve bekar ağırlıklı görünüyor, aile dokusu hakkında net veri yok.\n\nGenel olarak: konum güçlü, bakım iyi, somut bir kırmızı bayrak yok. Trafik/kalabalık Marina'nın genel dezavantajı (hafta sonu turist yoğunluğu). 3 kedili bir hane için kedi/köpek izni yazılı kaynakta bulunamadı — bina yönetimine MUTLAKA teyit ettirilmeli.",
+  "overall_assessment": "Dheeraj & East Coast tarafından yapılmış, 2010'da tamamlanmış (bir sakin 2018 teslim dediyse de Bayut/propsearch 2010 diyor) 29 katlı bina. PropertyFinder'da 4/5 (10 yorum), olumlu sakin geri bildirimi, iyi bakım, geniş otopark, çatı havuzu, 7/24 resepsiyon ve güvenlik. Koku/böcek/küf şikayeti yok. En büyük belirsizlik: kedi/köpek politikası yazılı kaynakta yok — yönetime teyit gerekli.",
+  "developer": "Dheeraj & East Coast LLC",
+  "year_completed": 2010,
+  "developer_year": "Dheeraj & East Coast LLC (2010 — Bayut ve propsearch teslim yılını 2010 veriyor; bir PropertyFinder sakini 2018 teslim demiş, çelişki notu)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Each unit is allotted one parking space; underground parking in Marina Wharf, Tower 2.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-2/"
+        },
+        {
+          "quote": "Large, empty parking.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "Large, empty parking is available.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-marina-wharf-2.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The tower was handed over in 2018 and is well maintained.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "Marina Wharf 2 was handed over and is well maintained.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-2/"
+        },
+        {
+          "quote": "Cosy apartments with excellent interior finishing (Legrand electrical sockets, Honeywell AC thermostat).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-2/"
+        },
+        {
+          "quote": "Security staff is available 24/7.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-2/"
+        },
+        {
+          "quote": "Nice, wide lobby with large sofas.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "I love the location with one entrance for pedestrians directly from the Marina Promenade, perfect for joggers and walkers.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "Super close to the beach and all the restaurants and activities in the marina.",
+          "source": "https://famproperties.com/reviews/marina-wharf-2"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A perfect place for singles in Dubai.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi bakımlı, modern bina",
+      "body": "Sakinler binayı geniş lobi, parlak beyaz iç tasarım ve kaliteli iç işçilik (Legrand priz, Honeywell AC termostat) ile övüyor; iyi bakımlı deniyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + tam olanak",
+      "body": "Yer altı otoparkta her daireye 1 yer, çatıda büyük havuz, donanımlı spor salonu, 7/24 resepsiyon ve güvenlik.",
+      "source_url": "https://www.bayut.com/buildings/marina-wharf-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Yürüyüş yoluna doğrudan giriş",
+      "body": "Bina girişi doğrudan Marina Promenade yürüyüş yoluna açılıyor; denize ve restoranlara çok yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07239532470703,
+    "lng": 55.13238525390625
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.6,
+    "scores_mean": 4.6,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 0,
+    "evidence": 16,
+    "pf_review_count": 10,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.60 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

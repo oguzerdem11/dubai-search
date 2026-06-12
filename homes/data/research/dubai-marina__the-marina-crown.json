@@ -1,0 +1,169 @@
+{
+  "building_name": "the Marina Crown",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:02:23Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-marina-crown.html",
+    "websearch_queries": [
+      "\"the Marina Crown\" Dubai Marina review smell pest cockroach mold",
+      "\"the Marina Crown\" reddit dubai apartment review",
+      "\"the Marina Crown\" dubai expat forum review",
+      "\"the Marina Crown\" \"site:youtube.com\" tour review",
+      "\"the Marina Crown\" Dubai Marina maintenance management complaint",
+      "\"the Marina Crown\" dubai living tenant review pros cons",
+      "\"the Marina Crown\" Dubai Marina parking elevator noise",
+      "\"the Marina Crown\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 19
+  },
+  "pf_breakdown": {
+    "maintenance": 3.8,
+    "staff_security": 4.2,
+    "gym_pool": 3.8,
+    "child_friendly": 3.9,
+    "peace_and_quiet": 3.5,
+    "traffic_accessibility": 3.4,
+    "guest_parking": 3.4
+  },
+  "recommendation": "Marina Crown, Dubai Marina'nın en iyi konumlarından birinde: Carrefour marketi binanın hemen altında, Marina yürüyüş yolu, tramvay durağı ve Barasti plajı yürüme mesafesinde. Bina 2006'da tamamlanmış, 52 katlı ve 207 metre yüksekliğinde. Ortak alanlar (resepsiyon, giriş holü, asansörler, spor salonu) son yıllarda yenilenmiş ve yeni taşınan bazı sakinler 'temiz ve konforlu' diyor. 2025'te yasadışı alt kiralamayı önlemek için yüz tanıma giriş sistemi kurulmuş.\n\nAncak en ciddi sorun KOKU ve BÖCEK: birden fazla sakin yazlarında dairelere, ortak alanlara ve balkonlara 'çok kötü kanalizasyon/lağım kokusu' geldiğini söylüyor — 'oturmak imkansız'. Bir sakin 'iki kere ilaçlama yaptırdım, daha fazla böcekle kaldım' diyor; küf ve hamamböceği şikayetleri var. Soğutma (chiller) ünitesinden yıl boyu su damlaması, boruların düzenli patlaması ve klima sızıntıları rapor edilmiş. Otoparkta da su birikiyor ve çöp kokuyor.\n\n3 kediniz için sıfır tolerans gereken koku/böcek kriterinde bu bina riskli. Konum mükemmel ama bakım geçmişi temiz değil — gezmeden ve mevcut durumu (özellikle yaz kokusu ve böcek) yerinde teyit etmeden karar verilmemeli.",
+  "overall_assessment": "Marina Crown, konum açısından Dubai Marina'nın en güçlü binalarından biri (Carrefour altta, tramvay ve plaj yakın) ve ortak alanları yenilenmiş. Genel PF puanı 3.7/5 (19 yorum). Ancak tekrarlayan kanalizasyon kokusu, küf, hamamböceği ve otopark su/çöp kokusu şikayetleri kalite eleyici eşiğinin altında kalıyor. Konumu sevenler için cazip ama bakım/hijyen riski yüksek.",
+  "developer": "Emaar Properties",
+  "year_completed": 2006,
+  "developer_year": "Geliştirici bazı emlak portallarında Emaar Properties olarak geçiyor ancak bu TEYİTSİZ (çelişkili kaynak — SkyscraperCenter ve propsearch geliştiriciyi belirtmiyor, sadece mimar olarak Artec Architectural & Engineering Consultants veriliyor). Tamamlanma: Kasım 2006 (inşaat 2004'te başladı), bu bilgi SkyscraperCenter, propsearch ve flatreviews'da tutarlı — yüksek güven.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The parking is full of water most of the time and smells bad",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-crown"
+        },
+        {
+          "quote": "you can smell the garbages in the parking",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "bad sewage smell comes in summers in the apartments, common areas and balconies",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "I got pest control done twice and I ended up with more — moulding, pest control is horrible",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "very bad sewage smell comes in summers; water keeps dripping from chiller all year round",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Recently renovated in the common area like Reception desk, entrance hall, elevators, gym etc.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-crown"
+        },
+        {
+          "quote": "security is useless... you can receive business cards for home massages under your door",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The location of Marina Crown is one of the best of Dubai Marina and Carrefour supermarket is just there at the corner (open 24/7)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-crown"
+        },
+        {
+          "quote": "very close to marina walk, to Barasti beach, to Media City and also to the tram station",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yazın kanalizasyon kokusu",
+      "body": "Birden fazla sakin yaz aylarında dairelere, ortak alanlara ve balkonlara çok kötü lağım/kanalizasyon kokusu geldiğini, oturmanın imkansız olduğunu bildiriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve küf sorunu",
+      "body": "Sakin: 'İki kere ilaçlama yaptırdım, daha fazla böcekle kaldım.' Küf ve hamamböceği şikayetleri mevcut.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otoparkta su ve çöp kokusu",
+      "body": "Otopark çoğu zaman su dolu ve kötü kokuyor; çöp kokusu otoparka yayılıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-crown"
+    },
+    {
+      "kind": "red",
+      "title": "Boru patlaması ve klima sızıntısı",
+      "body": "Borular düzenli patlıyor (asansörleri devre dışı bırakıyor), klima üniteleri çok sızdırıyor, soğutmadan yıl boyu su damlıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum",
+      "body": "Carrefour binanın altında (7/24), Marina yürüyüş yolu, tramvay durağı ve Barasti plajı yürüme mesafesinde.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-crown"
+    },
+    {
+      "kind": "green",
+      "title": "Ortak alan yenilemesi + yüz tanıma giriş",
+      "body": "Resepsiyon, giriş holü, asansörler ve spor salonu yenilenmiş. 2025'te yasadışı alt kiralamayı önlemek için yüz tanıma giriş sistemi kuruldu.",
+      "source_url": "https://propsearch.ae/dubai/marina-crown"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078367233276367,
+    "lng": 55.140411376953125
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.286,
+    "scores_mean": 3.0,
+    "pf_mean": 3.714,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 23,
+    "pf_review_count": 19,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

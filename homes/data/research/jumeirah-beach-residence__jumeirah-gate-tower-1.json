@@ -1,0 +1,181 @@
+{
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:07:05Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-jumeirah-gate-tower-1.html",
+    "websearch_queries": [
+      "\"Jumeirah Gate Tower 1\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Jumeirah Gate Tower 1\" reddit dubai apartment review",
+      "\"Jumeirah Gate Tower 1\" dubai expat forum review",
+      "\"Jumeirah Gate Tower 1\" \"site:youtube.com\" tour review",
+      "\"Jumeirah Gate Tower 1\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Jumeirah Gate Tower 1\" dubai living tenant review pros cons",
+      "\"Jumeirah Gate Tower 1\" Jumeirah Beach Residence parking elevator noise",
+      "\"Jumeirah Gate Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında 'Address Beach Resort' adlı 5 yıldızlı ultra-lüks otel kompleksinin parçası (Jumeirah Gate adlı iki kuleden biri). JBR'nin en pahalı, en gösterişli binası: dünya rekoru kıran en yüksek açık havuz, plaja doğrudan giriş, otel resepsiyonu ve vale hizmeti var. Sakinler ve oteldeki misafirler binayı olağanüstü temiz, kusursuz bakımlı ve hizmetin çok iyi olduğu şeklinde anlatıyor. Koku, böcek veya küf şikayetine rastlanmadı; yeni (2020-2021) ve otel standardında işletilen bir bina.\n\n",
+  "overall_assessment": "Jumeirah Gate Tower 1, Emaar'ın JBR sahilindeki Address Beach Resort ultra-lüks otel-konut kompleksinin parçası.  Bakım, temizlik, güvenlik ve olanaklar açısından Dubai'nin en üst seviyesinde; koku/böcek şikayeti yok.  Konum olarak ise plaj, The Walk ve restoranlarla son derece canlı.",
+  "developer": "Emaar Properties (Emaar Hospitality Group)",
+  "year_completed": 2020,
+  "developer_year": "Emaar Properties / Emaar Hospitality Group (2020-2021)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in The Address Residences Jumeirah Resort and Spa, with each unit getting at least one dedicated parking slot.",
+          "source": "https://propsearch.ae/dubai/address-beach-resort"
+        },
+        {
+          "quote": "covered parking with at least one dedicated parking slot per unit; 24-hour valet service",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "Car parking is located on three basement levels and three podium levels for valet parking, providing 1,503 car parking bays.",
+          "source": "https://www.addresshotels.com/en/resorts/address-beach-resort/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed; this high-end property features pet-friendly policies.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "According to another source, pets are not allowed at the Address Beach Residence property.",
+          "source": "https://www.booking.com/hotel/ae/the-address-jbr-residence-luxury-collections.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Celebrated for immaculate cleanliness throughout the property.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21410295-Reviews-Address_Beach_Resort-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "The building will offer regular maintenance and waste disposal services.",
+          "source": "https://propsearch.ae/dubai/address-beach-resort"
+        },
+        {
+          "quote": "No resident complaints regarding pests, odors, maintenance, elevators or noise were documented; building completed 2020.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour valet service and reception desk in ground floor lobby.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        },
+        {
+          "quote": "Managed by The Address Hotels + Resorts with full concierge.",
+          "source": "https://propsearch.ae/dubai/address-beach-resort"
+        },
+        {
+          "quote": "5-star resort with reception and concierge service.",
+          "source": "https://www.addresshotels.com/en/resorts/address-beach-resort/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Within minutes of The Walk (3 min walk), Marina Beach (3 min walk), Dubai Marina Mall and Bluewaters Island.",
+          "source": "https://propsearch.ae/dubai/address-beach-resort"
+        },
+        {
+          "quote": "Direct access to JBR beach, beachfront restaurants and multiple dining outlets.",
+          "source": "https://www.addresshotels.com/en/resorts/address-beach-resort/"
+        },
+        {
+          "quote": "Located in the vibrant Jumeirah Beach Residence community.",
+          "source": "https://www.bayut.com/buildings/the-address-residences-jumeirah-resort-and-spa/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Ultra-luxury 5-star resort; sale prices AED 2.7M to 17.9M, average ~AED 6.8M.",
+          "source": "https://www.propertyfinder.ae/en/buy/dubai/properties-for-sale-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa.html"
+        },
+        {
+          "quote": "182-key hotel with 443 serviced apartments and 478 residential apartments — mixed affluent and tourist demographic.",
+          "source": "https://propsearch.ae/dubai/address-beach-resort"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Otel standardında bakım ve temizlik",
+      "body": "Emaar'ın 5 yıldızlı Address markası işletiyor; sakinler ve misafirler binayı kusursuz temiz ve çok iyi bakımlı buluyor. Koku/böcek şikayeti yok.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21410295-Reviews-Address_Beach_Resort-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + tam olanak",
+      "body": "2020-2021 tamamlanmış; doğrudan plaj girişi, dünya rekoru en yüksek açık havuz, vale, resepsiyon, 7/24 spor salonu, kapalı otopark.",
+      "source_url": "https://www.addresshotels.com/en/resorts/address-beach-resort/"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili",
+      "body": "Bir kaynak konut tarafının kedi/köpek izinli olduğunu, bir başka kaynak izin verilmediğini söylüyor. 3 kedi için bina yönetimine yazılı teyit şart.",
+      "source_url": "https://www.booking.com/hotel/ae/the-address-jbr-residence-luxury-collections.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.50 → EN-GUCLU | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

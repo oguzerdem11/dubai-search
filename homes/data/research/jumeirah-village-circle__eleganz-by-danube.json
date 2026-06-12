@@ -1,0 +1,164 @@
+{
+  "building_name": "Eleganz by Danube",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:40:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html",
+    "websearch_queries": [
+      "\"Eleganz by Danube\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Eleganz by Danube\" reddit dubai apartment review",
+      "\"Eleganz by Danube\" dubai expat forum review",
+      "\"Eleganz by Danube\" \"site:youtube.com\" tour review",
+      "\"Eleganz by Danube\" Jumeirah Village Circle maintenance management complaint",
+      "\"Eleganz by Danube\" dubai living tenant review pros cons",
+      "\"Eleganz by Danube\" Jumeirah Village Circle parking elevator noise",
+      "\"Eleganz by Danube\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Eleganz, Danube Properties firmasının yeni teslim ettiği (2023 sonu–2024) bir bina; Jumeirah Village Circle bölgesinde, eşyalı stüdyo, 1 ve 2 yatak odalı daireler sunuyor. Bina çok yeni olduğu için PropertyFinder'da binaya özel henüz bir sakin puanı veya yorumu yok — yalnızca JVC bölgesinin geneline dair 6 yorum mevcut. Bu yüzden binanın kendi bakım/temizlik kalitesi hakkında doğrudan kanıt YOK; gezide yerinde teyit şart.\n\nBölge yorumları olumlu: sakin ve huzurlu bir mahalle, çok sayıda park ve yeşil alan, Circle Mall ve Nesto market gibi günlük ihtiyaçlar yürüme mesafesinde, bol kafe ve restoran. Sakinler bölgenin kedi/köpek dostu olduğunu, her kilometrede bir park ve köpek gezdirme alanı bulunduğunu vurguluyor. Binanın kendi içinde havuz, otopark, BBQ alanı, sağlıklı yaşam/spor merkezi, çocuk kreşi ve resepsiyonlu lobi mevcut.\n\nEn sık dile getirilen bölge sorunu trafik: JVC'nin giriş-çıkışları dar ve yoğun saatlerde sıkışıyor; bazı sakinler bölgenin pahalılaştığını ve dairelerin kiraya göre küçük olduğunu söylüyor. Bina yeni olduğu için koku/böcek/küf gibi bir şikâyet kaydı bulunamadı, ancak bu 'sorun yok' kanıtı değil 'henüz veri yok' demek — yeni binalarda ilk yıl sorunları teslimden sonra çıkabilir.",
+  "overall_assessment": "Danube Properties'in JVC'de yeni teslim ettiği (2023–2024) eşyalı bir bina; havuz, otopark, spor merkezi, kreş, BBQ ve resepsiyonlu lobi gibi olanaklara sahip. Bölge kedi/köpek dostu, yeşil ve günlük ihtiyaçlara yakın; ana zaafı yoğun saat trafiği. Binaya özel sakin yorumu henüz oluşmadığından bakım, koku ve böcek konusunda doğrudan kanıt yok — değerlendirmeler bölge geneli ve geliştirici/ilan bilgisine dayanıyor, gezide yerinde doğrulama gerekiyor.",
+  "developer": "Danube Properties",
+  "year_completed": 2024,
+  "developer_year": "Danube Properties (2023 sonu – 2024 teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents of Eleganz will benefit from amenities such as a Swimming Pool, Parking, Playgrounds, and dedicated Dog parks.",
+          "source": "https://danubeproperties.com/portfolio/eleganz/"
+        },
+        {
+          "quote": "Spacious lobbies are equipped on the ground floors of the apartment buildings, providing a concierge service and leisure areas.",
+          "source": "https://thecapitaldubai.com/projects/eleganz/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "amenities such as a Swimming Pool, Parking, Playgrounds, and dedicated Dog parks",
+          "source": "https://danubeproperties.com/portfolio/eleganz/"
+        },
+        {
+          "quote": "There's always something going on... loads of dog-friendly spots... The community was good with the walk-friendly capabilities, the parks to the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        },
+        {
+          "quote": "Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina 2023–2024'te teslim edilmiş yeni bir yapı; binaya özel koku/böcek/küf şikâyeti içeren herhangi bir sakin yorumu bulunamadı. Bu kanıt yokluğu olumlu sonuç değildir, gezide yerinde teyit gerekir.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Spacious lobbies are equipped on the ground floors of the apartment buildings, providing a concierge service and leisure areas for residents and guests.",
+          "source": "https://thecapitaldubai.com/projects/eleganz/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are so many food options, all kinds of cuisines... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        },
+        {
+          "quote": "self-contained... You'll find a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni teslim bina (2023–2024)",
+      "body": "Danube Properties tarafından 2023 sonu/2024 başında teslim edilmiş yeni yapı; havuz, otopark, spor merkezi, kreş, BBQ ve resepsiyonlu lobi mevcut. Eşyalı daireler sunuluyor.",
+      "source_url": "https://daviesandharrison.com/en/resources/eleganz-2br-duplex-at-eleganz-jvc-by-danube-2024-handover"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC sakinleri köpek gezdirme alanları ve kedi/köpek dostu parkları övüyor; binanın kendi içinde köpek parkı (dog park) bulunuyor.",
+      "source_url": "https://danubeproperties.com/portfolio/eleganz/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birden fazla sakin yoğun saatlerde JVC giriş-çıkışlarının dar ve sıkışık olduğunu söylüyor: 'the traffic has gotten extremely bad and the exit is too narrow'. Yeni çıkışlar master planda ama henüz açılmadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "Bina çok yeni olduğu için PropertyFinder'da binaya özel puan/yorum henüz oluşmamış (sadece bölge geneli 6 yorum). Bakım, koku, böcek ve gerçek yönetim kalitesi hakkında doğrudan kanıt yok — gezide yerinde teyit şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-eleganz-by-danube.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

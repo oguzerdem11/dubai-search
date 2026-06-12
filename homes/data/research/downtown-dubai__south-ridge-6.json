@@ -1,0 +1,194 @@
+{
+  "building_name": "South Ridge 6",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:49:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-6.html",
+    "websearch_queries": [
+      "\"South Ridge 6\" Downtown Dubai review smell pest cockroach mold",
+      "\"South Ridge 6\" reddit dubai apartment review",
+      "\"South Ridge 6\" dubai expat forum review",
+      "\"South Ridge 6\" \"site:youtube.com\" tour review",
+      "\"South Ridge 6\" Downtown Dubai maintenance management complaint",
+      "\"South Ridge 6\" dubai living tenant review pros cons",
+      "\"South Ridge 6\" Downtown Dubai parking elevator noise",
+      "\"South Ridge 6\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.2,
+    "staff_security": 4.3,
+    "gym_pool": 4.2,
+    "child_friendly": 4.2,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.2
+  },
+  "recommendation": "South Ridge 6, Emaar'ın 2008'de Downtown Dubai'de tamamladığı 6 kuleli South Ridge sitesinin bir parçası (44 katlı). Sakinler binadan genel olarak memnun: PropertyFinder yorum sitesinde 4/5 puan var ve sakinler 'aradığın her şey var — alan, kalite, işçilik, manzara, konum ve güvenlik', 'mahremiyet çok iyi, sanki 5 yıldızlı bir otelin içindeyim' diyor. Site içindeki park ve süpermarket özellikle övülüyor, iki büyük havuz, spor salonu, squash ve badminton kortları gibi olanaklar yüksek standartta. Bina kedi/köpek izinli ve sakinler ortak alanlarda köpeklerini gezdiriyor.\n\nDikkat edilmesi gereken noktalar: misafir otoparkı zayıf nokta (puan 3.2/5, bir sakin 'misafirler için park bazen sıkıntı olabilir' demiş) — günlük kullanım için kapalı otopark mevcut ama misafir yeri sınırlı. Bakım tarafında dış yüklenici M-Plus'ın yavaş ve pahalı olduğu, işi tek seferde bitiremeyebileceği yönünde bir şikayet var. Bir sakin resepsiyon/güvenlik hizmetini olumsuz olarak işaretlemiş, havuz zemininin küçük çocuklar için fazla kaygan olduğu da belirtilmiş.\n",
+  "overall_assessment": "Emaar yapımı, 2008 tamamlanmış, bakımı iyi (4. 2/5) ve sakin memnuniyeti yüksek olgun bir Downtown binası.  Koku/böcek şikayeti yok, kedi/köpek izinli, olanaklar zengin.  Zayıf yönleri misafir otoparkı (3. 2/5), yavaş bakım yüklenicisi ve yüksek yaşam maliyeti.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008) — South Ridge sitesi 6 kule, 44 kat, ~997 daire; inşaat 2005'te başladı, Aralık 2008'de tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking rated lowest at 3.2/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+        },
+        {
+          "quote": "sometimes parking can be a hassle for the guests (Hamza, July 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        },
+        {
+          "quote": "underground parking with dedicated guest spaces",
+          "source": "https://www.bayut.com/buildings/south-ridge-6/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/south-ridge-6/"
+        },
+        {
+          "quote": "residents walk their dogs in common areas (Elizabeth, July 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No reviews mentioned pest, cockroach, or smell issues.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        },
+        {
+          "quote": "No reviews specifically addressed pests, smell, or pets.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+        },
+        {
+          "quote": "page includes Ratings & Reviews but no smell/pest/maintenance complaints present",
+          "source": "https://www.bayut.com/buildings/south-ridge-6/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge services are available",
+          "source": "https://www.bayut.com/buildings/south-ridge-6/"
+        },
+        {
+          "quote": "Negatives included Security/concierge (Peter, November 2015)",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        },
+        {
+          "quote": "Building security staff rated 4.3/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart... home to Burj Khalifa, The Dubai Mall, and the Dubai Fountain",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-6.html"
+        },
+        {
+          "quote": "easy access to metro and mall, high end restaurants and recreational activities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-6.html"
+        },
+        {
+          "quote": "Great building and complex, particularly the super market and park (Blaise H.)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "perfect for both families and professionals... expensive area to live in",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-6.html"
+        },
+        {
+          "quote": "I feel like im inside the 5star hotel... The privacy is very good",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+        },
+        {
+          "quote": "A quiet place to live despite occasional sports car racing around nearby Business Bay roads (Mark, March 2015)",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi/köpek izinli; sakinler ortak alanlarda köpeklerini geziyor. 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/south-ridge-6/"
+    },
+    {
+      "kind": "green",
+      "title": "Koku/böcek şikayeti yok",
+      "body": "PropertyFinder, Bayut ve FlatReviews kaynaklarının hiçbirinde hamamböceği, böcek, küf veya koku şikayeti bulunmadı. Olgun Emaar binası, bakım puanı 4.2/5.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin olanaklar + iyi bakım",
+      "body": "İki büyük havuz, spor salonu, squash ve badminton kortları, buhar odası; site içi park ve süpermarket. Bakım 4.2/5, güvenlik 4.3/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge-south-ridge-6"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zayıf",
+      "body": "Misafir otoparkı puanı 3.2/5; bir sakin 'misafirler için park bazen sıkıntı' demiş. Günlük kapalı otopark var ama misafir yeri sınırlı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yavaş bakım yüklenicisi",
+      "body": "Dış bakım yüklenicisi M-Plus'ın yavaş, pahalı ve işi tek seferde bitiremeyebildiği şikayeti var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.917,
+    "scores_mean": 3.833,
+    "pf_mean": 4.043,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.92 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

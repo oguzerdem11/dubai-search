@@ -1,0 +1,201 @@
+{
+  "building_name": "Sadaf 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:07:14Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html",
+    "websearch_queries": [
+      "\"Sadaf 1\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Sadaf 1\" reddit dubai apartment review",
+      "\"Sadaf 1\" dubai expat forum review",
+      "\"Sadaf 1\" \"site:youtube.com\" tour review",
+      "\"Sadaf 1\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Sadaf 1\" dubai living tenant review pros cons",
+      "\"Sadaf 1\" Jumeirah Beach Residence parking elevator noise",
+      "\"Sadaf 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sadaf 1, JBR'nin (Jumeirah Beach Residence) 8 binalık Sadaf kümesinin parçası, deniz kenarında 38 katlı bir kule. Sakinler binayı temiz, 7/24 güvenlikli ve resepsiyon hizmetli buluyor; bakım yorumları genelde 5/5. Konum çok canlı: plaj, sahil yürüyüş yolu (Boardwalk), restoran ve kafeler yürüme mesafesinde, tramvay ve metro yakın.\n\nEN BÜYÜK SORUN — KEDİ/KÖPEK YASAĞI: JBR'nin tamamında (36 kulenin hepsi, Sadaf dahil) geliştirici Dubai Properties tarafından uygulanan KESİN bir evcil hayvan yasağı var. Kural birebir şöyle: 'sakin, dairesinde akvaryum dışında HİÇBİR türden evcil hayvan bulunduramaz.' İhlalde önce yazılı uyarı, sonra güvenlik ve Dubai Belediyesi devreye giriyor; geliştirici 'kuralın gevşetilmesi olası değil' demiş. 3 kedisi olan bir hane için bu bina doğrudan eleyici.\n\nDİĞER DİKKAT NOKTALARI: Otopark sakinlerin en çok şikayet ettiği konu — misafir otoparkı sürekli sorun, çevrede ücretli ve pahalı, trafik gün boyu yoğun. Bir sakin (Robert) otoparkta KOKU olduğunu belirtmiş. Bölge turist yoğunluğu yüzünden özellikle akşamları çok kalabalık ve gürültülü; sakin bir yaşam arayan için uygun değil.",
+  "overall_assessment": "Sadaf 1 konum, güvenlik ve bakım açısından güçlü; ancak JBR genelindeki uygulanabilir kedi/köpek yasağı 3 kedili bu hane için binayı eleyici kılıyor. Ayrıca otoparkta koku şikayeti ve misafir otoparkı sorunu mevcut. Canlılık ve plaj erişimi mükemmel olsa da, evcil hayvan kuralı tek başına bu binayı listeden çıkarıyor.",
+  "developer": "Dubai Properties",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Dubai Properties (JBR kompleksi yaklaşık 2007-2010 arası tamamlandı; Sadaf 1 binasının kesin yılı için kaynaklar çelişkili — bir kaynak 2010, başka bir kaynak 2015 diyor, doğrulanamadı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Underground parking spaces (4-bedroom units get 2 spaces).",
+          "source": "https://www.bayut.com/buildings/sadaf-1/"
+        },
+        {
+          "quote": "Robert: 'finishes, noise, smell in the parking, traffic all day long'; Anna: 'I wish something will be done for guests parking for JBR visitors, as it is always an issue.'",
+          "source": "https://flatreviews.com/dubai/reviews/1506/sadaf-resident-reviews"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR maintains a strict no-pet policy across all 36 residential towers: 'an owner or resident shall not allow pets of any kind in his unit, save for aquariums.' Enforced by Dubai Properties with warnings and municipal intervention.",
+          "source": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+        },
+        {
+          "quote": "Pets are not allowed at the Sadaf 1 property.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-sadaf-sadaf-1"
+        },
+        {
+          "quote": "Sadaf 1, one of eight buildings comprising Sadaf in JBR — JBR master community pet ban applies.",
+          "source": "https://propsearch.ae/dubai/sadaf-1"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Robert cited 'finishes, noise, smell in the parking, traffic all day long' as concerns.",
+          "source": "https://flatreviews.com/dubai/reviews/1506/sadaf-resident-reviews"
+        },
+        {
+          "quote": "Due to high humidity in JBR, fungus/mould infestation can be a chronic area-wide issue requiring treatment.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+        },
+        {
+          "quote": "Residents praise the building as clean and well-maintained, security 'building is always clean properly' — no in-apartment pest reports found.",
+          "source": "https://www.bayut.com/buildings/sadaf-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services; round-the-clock security staff.",
+          "source": "https://www.bayut.com/buildings/sadaf-1/"
+        },
+        {
+          "quote": "Asma: 'security agents are working 24 hours and the building is always clean properly'; Vijayalakshmi: 'round the clock security.'",
+          "source": "https://flatreviews.com/dubai/reviews/1506/sadaf-resident-reviews"
+        },
+        {
+          "quote": "JBR towers have 24-hour security and lobby/reception services.",
+          "source": "https://propsearch.ae/dubai/sadaf-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... right on the water, walk out of your building onto a wide sandy beach. The Boardwalk stretches along with cafés, restaurants, ice cream spots — everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining options and easy access to the beach.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-sadaf-sadaf-1"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mixed crowds, filled with beaches and easy access to tram and metro.",
+          "source": "https://flatreviews.com/dubai/reviews/1506/sadaf-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mixed crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+        },
+        {
+          "quote": "Most apartments are big and most liked by families... kids get to play in the parks and walking areas — but lots of tourist footfall makes it very busy at night.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+        },
+        {
+          "quote": "JBR suited to both singles and families, ideal for expats and tourists.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-sadaf-sadaf-1"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek yasağı (tüm JBR genelinde uygulanır)",
+      "body": "Dubai Properties, JBR'nin 36 kulesinin hepsinde akvaryum dışında her türlü evcil hayvanı yasaklıyor. İhlalde uyarı + güvenlik + Dubai Belediyesi devreye giriyor. Geliştirici kuralın gevşetilmeyeceğini söylemiş. 3 kedili hane için doğrudan eleyici.",
+      "source_url": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+    },
+    {
+      "kind": "red",
+      "title": "Otoparkta koku + misafir otoparkı sorunu",
+      "body": "Sakin Robert otoparkta koku olduğunu belirtmiş; Anna misafir otoparkının sürekli sorun olduğunu söylemiş. Bölge genelinde otopark ücretli ve pahalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1506/sadaf-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Turist kalabalığı + gece gürültüsü",
+      "body": "JBR turist yoğunluğu yüzünden özellikle akşamları çok kalabalık ve gürültülü; tramvay/araba ve sahil yürüyüş yolu gürültüsü weekend'lerde artıyor. Sakin bir yaşam arayan için uygun değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sadaf-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 güvenlik + resepsiyon + temiz bakım",
+      "body": "Sakinler binayı temiz, 7/24 güvenlikli ve resepsiyon hizmetli buluyor; bakım yorumları çoğunlukla 5/5. Yer altı otopark, havuz, spor salonu, çocuk oyun alanı, merkezi soğutma mevcut.",
+      "source_url": "https://www.bayut.com/buildings/sadaf-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — plaj + ulaşım",
+      "body": "Bina çıkışında geniş kumlu plaj, sahil yürüyüş yolu, restoran/kafeler; tramvay ve metro yakın. Dubai Marina ve Palm Jumeirah'a yürüme/araç mesafesi kısa.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-sadaf-sadaf-1"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080326080322266,
+    "lng": 55.13821792602539
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 12,
+    "pf_review_count": 6,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

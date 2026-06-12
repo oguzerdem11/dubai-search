@@ -1,0 +1,161 @@
+{
+  "building_name": "Oaks Liwa Heights",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T18:57:05Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-oaks-liwa-heights.html",
+    "websearch_queries": [
+      "\"Oaks Liwa Heights\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Oaks Liwa Heights\" reddit dubai apartment review",
+      "\"Oaks Liwa Heights\" dubai expat forum review",
+      "\"Oaks Liwa Heights\" \"site:youtube.com\" tour review",
+      "\"Oaks Liwa Heights\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Oaks Liwa Heights\" dubai living tenant review pros cons",
+      "\"Oaks Liwa Heights\" Jumeirah Lake Towers parking elevator noise",
+      "\"Oaks Liwa Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Oaks Liwa Heights, Sheikh Zayed Yolu kenarında, göl manzaralı Jumeirah Lake Towers bölgesinde 41 katlı bir bina. Burası klasik bir kiralık daire binası değil; otel-daire (eşyalı, resepsiyonlu) olarak işletiliyor. 168 eşyalı 1 ve 2 odalı dairesi var. PropertyFinder yorum sitesinde bu binaya özel sakin yorumu YOK (0 yorum). Bu yüzden uzun süreli kiracı deneyimi hakkında doğrudan kanıt sınırlı.\n\nOtel-daire olduğu için en zengin geri bildirim seyahat yorum sitesi TripAdvisor'dan geliyor: 356 yorumda ortalama 4,3/5 — genel olarak temizlik ve personel övülüyor, konum (metro ve restoranlara yürüme mesafesi) beğeniliyor. Ancak iki ayrı misafir net şikayet bırakmış: birinde 'duşta küf', diğerinde 'lavabo altında nem sorunu ve hoş olmayan koku'. Bu küf/koku sinyalleri tek tük olsa da kayda değer, çünkü hane 3 kedili ve koku/böcek toleransı sıfır. Ayrıca bir kadın misafir bölgeyi 'erkek ağırlıklı, çok sayıda yerli' diye tarif etmiş.\n\nİyi yanlar somut ve teyitli: bodrumda ÜCRETSİZ kapalı otopark, 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera, ısıtmalı havuz, spor salonu, squash kortu, çocuk havuzu. Gezide mutlaka uzun süreli (yıllık) kiralama şartlarını, kedi izni olup olmadığını ve dairede/banyoda nem-küf-koku olup olmadığını yerinde kontrol edin; otel-daire modelinde yıllık kira ve evcil hayvan kuralı standart dairelerden farklı olabilir.",
+  "overall_assessment": "Oaks Liwa Heights, JLT Cluster W'de 41 katlı bir otel-daire binası; olanaklar (ücretsiz kapalı otopark, 7/24 resepsiyon ve güvenlik, havuz, spor salonu) güçlü ve konum iyi. Binaya özel uzun dönem kiracı yorumu bulunmuyor; eldeki geri bildirim ağırlıkla otel misafirlerinden (TripAdvisor 4,3/5, 356 yorum). Bu yorumlar arasında küf ve lavabo altı koku şikayetleri var — 3 kedili hane için bu nokta yerinde mutlaka doğrulanmalı. Evcil hayvan politikası binaya özel teyit edilemedi.",
+  "developer_year": "Yapım ~2008 (PropertyFinder: bina yaşı ~18 yıl); geliştirici doğrulanamadı",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Free onsite parking is available in the basement of the tower.",
+          "source": "https://www.bayut.com/buildings/oaks-liwa-heights/"
+        },
+        {
+          "quote": "offers 'free parking'",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "the vibrant community houses a pet-friendly JLT Park ... but specific pet policies for Oaks Liwa Heights apartments are not detailed",
+          "source": "https://www.bayut.com/buildings/oaks-liwa-heights/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "shower has mold",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "damp problem under the sink with an unpleasant odour",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Oaks Liwa Heights has a 24-hour concierge service so there's always an attendant available",
+          "source": "https://www.bayut.com/buildings/oaks-liwa-heights/"
+        },
+        {
+          "quote": "24/7 security personnel, CCTV surveillance, and secure access controls",
+          "source": "https://www.bayut.com/buildings/oaks-liwa-heights/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Oaks is in a fantastic location, with plenty of great restaurants and bars all within walking distance, and it's easy to get to the Metro",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-w-oaks-liwa-heights"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "One solo female traveler felt uncomfortable, noting the area is 'male dominated' with 'lots of locals'",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-w-oaks-liwa-heights"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf ve koku şikayeti (otel yorumları)",
+      "body": "TripAdvisor misafir yorumlarında bir kişide 'duşta küf', başka birinde 'lavabo altında nem sorunu ve hoş olmayan koku' geçiyor. Tek tük olsa da 3 kedili hane için yerinde mutlaka kontrol edilmeli.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otel-daire modeli — uzun dönem kiracı yorumu yok",
+      "body": "Bina otel-daire olarak işletiliyor; PropertyFinder'da binaya özel sakin yorumu yok (0 yorum). Yıllık kira şartları ve evcil hayvan kuralı standart dairelerden farklı olabilir, teyit gerek.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-w-oaks-liwa-heights"
+    },
+    {
+      "kind": "green",
+      "title": "Ücretsiz kapalı otopark + 7/24 resepsiyon ve güvenlik",
+      "body": "Bodrumda ücretsiz kapalı otopark, 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera teyitli. Kargo/teslimat ve güvenlik açısından güçlü.",
+      "source_url": "https://www.bayut.com/buildings/oaks-liwa-heights/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar zengin + konum iyi",
+      "body": "Isıtmalı havuz, spor salonu, squash kortu, çocuk havuzu; restoran ve metroya yürüme mesafesi. TripAdvisor'da 4,3/5 (356 yorum) genel memnuniyet.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1158696-Reviews-Oaks_Liwa_Heights-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077316284179688,
+    "lng": 55.15049743652344
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

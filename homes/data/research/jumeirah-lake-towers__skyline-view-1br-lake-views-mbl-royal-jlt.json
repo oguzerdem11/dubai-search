@@ -1,0 +1,185 @@
+{
+  "building_name": "MBL Royal",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T04:38:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-skyline-view-1br-lake-views-mbl-royal-jlt.html",
+    "websearch_queries": [
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" reddit dubai apartment review",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" dubai expat forum review",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" \"site:youtube.com\" tour review",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" dubai living tenant review pros cons",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" Jumeirah Lake Towers parking elevator noise",
+      "\"Skyline-View 1BR Lake Views | MBL Royal, JLT\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 5.0,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "MBL Royal, JLT'nin K kümesinde MAG firmasının yaptığı yeni ve lüks bir kule. İnşaat 2021'de başlamış, daire teslimleri 2024 sonunda yapılmış — yani bina çok yeni. Toplam 330 daire var; hepsinde balkon, göl ve Jumeirah Adası manzarası bulunuyor. Sonsuzluk havuzu, çocuk havuzu, açık jakuzi, spa, 500 m² büyüklüğünde spor salonu, çocuk oyun alanı ve mangal alanları gibi olanaklar mevcut.\n\nSakin yorumu çok az: PropertyFinder yorum sitesinde sadece 1 değerlendirme var, o da 5/5 ('JLT'nin en lüks kulesi, en büyük spor salonu 500 m²'). Yani gerçek uzun süreli kiracı geri bildirimi neredeyse yok — puanlar tek kişinin görüşüne dayanıyor, temkinli yaklaşmak gerek. Bina yeni olduğu için koku/böcek şikayeti bulunamadı ama bu 'sorun yok' anlamına da gelmiyor; sadece henüz veri yok.\n\nEn kritik nokta: kedi/köpek politikası çelişkili. Bazı ilanlar 'talep üzerine izinli, ek ücret olabilir' derken bazıları 'izin yok' diyor. 3 kediniz olduğu için bunu mutlaka bina yönetimine yazılı teyit ettirin — sözleşme öncesi netleşmeden ilerlemeyin. Resepsiyon (concierge) masası ve kapalı/yer altı otoparkı var, bu yönler olumlu.",
+  "overall_assessment": "MBL Royal, 2024 sonunda teslim edilmiş çok yeni bir MAG lüks kulesi (JLT Cluster K, ~40-44 kat, 330 daire). Olanaklar güçlü (büyük spor salonu, sonsuzluk havuzu, spa, resepsiyon, kapalı otopark) ve konum JLT'nin canlı merkezinde. En büyük zayıflık güvenilir sakin yorumu olmaması (PF'de tek 5/5 yorum) ve kedi/köpek politikasının çelişkili olması — 3 kedi için bu mutlaka önceden teyit edilmeli.",
+  "developer": "MAG Property Development (MAG Group)",
+  "year_completed": 2024,
+  "developer_year": "MAG Property Development (MAG Group) — inşaat Ağustos 2021'de başladı, daire teslimleri 2024 sonunda yapıldı.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The complex offers underground parking, and covered parking is available to residents.",
+          "source": "https://www.mblroyal.com/"
+        },
+        {
+          "quote": "Guest Parking: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        },
+        {
+          "quote": "MBL Royal by MAG Group — covered/underground parking for residents",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-royal/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed on request, though charges may apply. However, some other listings indicate pets are not allowed.",
+          "source": "https://www.mblroyal.com/"
+        },
+        {
+          "quote": "MBL Royal pet policy varies by listing",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-lake-towers-jlt/jlt-cluster-k/mbl-royal/"
+        },
+        {
+          "quote": "MBL Royal residential project listing details",
+          "source": "https://www.propertyfinder.ae/en/new-projects/mag-property-development/mbl-royal"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Overall Rating: 5/5, Maintenance: 5.0/5 — luxury tower handed over end of 2024, no pest/smell complaints found",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        },
+        {
+          "quote": "The most luxury tower in jlt with biggest gym 500 sqm",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        },
+        {
+          "quote": "New MAG luxury tower, completed Oct 2024, premium finishes",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-royal/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The lobby includes a concierge desk, and residents have access to a concierge at their disposal.",
+          "source": "https://www.mblroyal.com/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        },
+        {
+          "quote": "high-speed passenger elevators, concierge service, lobby lounge areas",
+          "source": "https://www.hausandestates.com/projects/mbl-royal/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JLT area has well-developed infrastructure with 5 hotels, 3 universities, supermarkets, medical centers, retail outlets and restaurants, parks and running tracks.",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-royal/"
+        },
+        {
+          "quote": "Located in the heart of JLT's vibrant and bustling community with elegant dining options and cafés.",
+          "source": "https://opr.ae/projects/mag-mbl-royal-residence-for-sale-jumeirah-lake-towers-jlt-dubai"
+        },
+        {
+          "quote": "Traffic Accessibility: 5.0/5; 10-minute walk to Al Maya supermarket and dining options.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Long-term rentals: 97.86% — predominantly long-term resident/professional community in JLT.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+        },
+        {
+          "quote": "JLT is a mixed-use professional community with universities and offices nearby.",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-royal/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok yeni lüks bina",
+      "body": "MAG firmasının yaptığı kule 2024 sonunda teslim edilmiş — 330 daire, 500 m² spor salonu, sonsuzluk havuzu, spa, resepsiyon, kapalı otopark.",
+      "source_url": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-royal/"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası çelişkili",
+      "body": "Bazı kaynaklar 'talep üzerine ek ücretle izinli', bazıları 'izin yok' diyor. 3 kedi için bina yönetimine yazılı teyit ettirilmeli.",
+      "source_url": "https://www.mblroyal.com/"
+    },
+    {
+      "kind": "red",
+      "title": "Güvenilir sakin yorumu yok",
+      "body": "PropertyFinder'da sadece 1 değerlendirme var (5/5). Uzun süreli kiracı geri bildirimi neredeyse yok — puanlara temkinli yaklaşılmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-k-mbl-royal"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067145127733,
+    "lng": 55.140350942483
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.4,
+    "scores_mean": 4.0,
+    "pf_mean": 5.0,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 1,
+    "pf_review_count": 1,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.40 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=1 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

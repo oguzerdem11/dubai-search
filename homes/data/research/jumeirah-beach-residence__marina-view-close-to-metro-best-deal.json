@@ -1,0 +1,139 @@
+{
+  "building_name": "MARINA VIEW | CLOSE TO METRO | BEST DEAL",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T00:47:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-marina-view-close-to-metro-best-deal.html",
+    "websearch_queries": [
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" reddit dubai apartment review",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" dubai expat forum review",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" \"site:youtube.com\" tour review",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" Jumeirah Beach Residence maintenance management complaint",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" dubai living tenant review pros cons",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" Jumeirah Beach Residence parking elevator noise",
+      "\"MARINA VIEW | CLOSE TO METRO | BEST DEAL\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu kayıt gerçek bir binanın adı değil, bir emlak ilanının pazarlama başlığıdır ('Marina manzarası | Metroya yakın | En iyi fırsat'). Hangi JBR kulesi olduğu belirtilmemiş, bu yüzden binaya özel sakin yorumu, otopark, asansör veya yönetim bilgisi bulunamadı. PropertyFinder'da bu isimle bir bina sayfası yok.\n\nJBR (Jumeirah Beach Residence) topluluğu geneli için: Sahil kenarında 40 kuleli, çok canlı bir bölge — restoranlar, plaj, tramvay ve metro yürüme mesafesinde. Yaşam açısından Dubai'nin en hareketli yerlerinden. Ancak topluluk genel puanı düşük-orta (Flat Reviews'da 25 yorumla 3.4/5) ve bazı sakinler hamamböceği, lağım kokusu, banyo tıkanması ve zayıf bina bakımından şikayet ediyor; başka sakinler ise bakımın iyi olduğunu söylüyor — yani kuleye ve daireye göre çok değişiyor.\n\nSomut karar verebilmek için ilanın HANGİ kule olduğu (Amwaj, Bahar, Murjan, Rimal, Sadaf, Shams vb.) netleştirilmeli; ondan sonra o kuleye özel araştırma yapılabilir. Bu haliyle değerlendirme yapılamaz.",
+  "overall_assessment": "İlan başlığı pazarlama metni olduğu için bina kimliği belirsiz; sadece JBR topluluk geneli kanıt var. JBR canlılık açısından çok güçlü ama bakım/koku konusunda kuleye göre değişen, ortalama 3.4/5'lik karışık bir geçmişe sahip. Hangi kule olduğu öğrenilmeden sağlıklı değerlendirme mümkün değil.",
+  "developer": "Dubai Properties",
+  "year_completed": 2010,
+  "developer_year": "JBR topluluğu Dubai Properties (Dubai Holding iştiraki) tarafından geliştirildi, 2010'da tamamlandı (kaynak: Wikipedia). Bu, ilanın hangi kule olduğu bilinmediği için topluluk geneli bilgidir, binaya özel değildir.",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One review mentions bathroom clogging, broken exhaust, sewage odor, and cockroaches crawling.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Common pest problems in Jumeirah Beach Residence include bed bugs, cockroaches, mosquitoes, and rodents.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community offering a lively atmosphere with plenty of dining options, easy access to JBR Beach and Bluewaters, ideal for evening walks along the waterfront.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "JBR is within walking distance to Dubai Marina, Dubai Tram and Dubai Metro; a lovely clean beach with plenty of activities and restaurants.",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "A guide to Jumeirah Beach Residence — waterfront community, dining, beach and attractions.",
+          "source": "https://www.visitdubai.com/en/explore-dubai/dubai-neighbourhoods/jumeirah-beach-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is a vibrant community suited to both singles and families.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "Jumeirah Beach Residence (JBR) Community Insights — lifestyle and property overview.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina kimliği belirsiz — ilan başlığı pazarlama metni",
+      "body": "'MARINA VIEW | CLOSE TO METRO | BEST DEAL' gerçek bina adı değil; hangi JBR kulesi olduğu belli değil. Binaya özel araştırma yapılamadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-marina-view-close-to-metro-best-deal.html"
+    },
+    {
+      "kind": "red",
+      "title": "JBR genelinde hamamböceği/koku şikayetleri",
+      "body": "Topluluk yorumlarında hamamböceği, lağım kokusu, banyo tıkanması ve karışık bina bakımı bildirilmiş. Topluluk ortalaması 3.4/5 (25 yorum).",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, sahil ve metro yürüme mesafesi",
+      "body": "Plaj, restoranlar, tramvay/metro yürüme mesafesinde; Dubai'nin en hareketli bölgelerinden. Geliştirici Dubai Properties, 2010 tamamlanma.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

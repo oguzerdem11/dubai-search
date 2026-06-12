@@ -1,0 +1,193 @@
+{
+  "building_name": "Al Bateen Residences",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:32:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html",
+    "websearch_queries": [
+      "\"Al Bateen Residences\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Al Bateen Residences\" reddit dubai apartment review",
+      "\"Al Bateen Residences\" dubai expat forum review",
+      "\"Al Bateen Residences\" \"site:youtube.com\" tour review",
+      "\"Al Bateen Residences\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Al Bateen Residences\" dubai living tenant review pros cons",
+      "\"Al Bateen Residences\" Jumeirah Beach Residence parking elevator noise",
+      "\"Al Bateen Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sahil kenarında, özel plajı ve havuzu olan, manzarası çok beğenilen lüks bir kule. Uzun süredir oturanlar konumu ve olanakları çok seviyor; 6 yıldır oturan bir aile 'çocuklarımız bahçede oynuyor, çok güvenli ve aile dostu' diyor. Binaya bağlı DoubleTree by Hilton otelinin olanaklarından (kafe teslimatı, indirimler) da yararlanılıyor.\n\nAncak ciddi bir uyarı var: birden fazla sakin apartman içinde ve otoparkta LAĞIM/DRENAJ KOKUSU bildirmiş. Bir sakin 'her sabah 7 ve akşam 7'de dayanılmaz lağım kokusu geliyor, bir yatak odası kullanılamaz halde, çatlamış kanalizasyon boruları iki yıldır silikonla kapatılmaya çalışılıyor' demiş (1/5 puan). Bir başkası otoparkta 'yağlı kokulu su 2 cm yükseldi, arabaların boyasına zarar verdi' yazmış. Bu kokulu/böcek riski 3 kedili haneniz için en kritik eleyici — gezide drenajı mutlaka koklayın.\n\nYönetim tarafında da şikayet var: 'acil tavan sızıntısında bile mühendisi daireye sokmuyorlar, üçüncü firma aramak zorunda kalıyorsunuz, yönetim hiç esnek değil'. Birkaç yıl önce yeni yönetim firması gelmiş ve durum düzelmiş diyenler de var, ama yapısal kanalizasyon sorunu kalıcı olabilir. Konum ve manzara mükemmel, fakat koku riski yüzünden temkinli olunmalı.",
+  "overall_assessment": "JBR'nin sahil kenarındaki en gözde kulelerinden, özel plaj + büyük havuz + Hilton otel olanaklarıyla konum ve yaşam tarzı açısından çok güçlü. Buna karşılık birden fazla bağımsız sakin yorumu apartman içi ve otoparkta tekrarlayan lağım/drenaj kokusu ile otopark su baskını bildirdiği için, koku/böcek hassasiyeti olan bir hane için yüksek riskli. Yeni yönetimle bazı şeyler düzelmiş görünse de yapısal kanalizasyon sorunu temkin gerektiriyor.",
+  "developer": "Al Ain Properties",
+  "year_completed": 2014,
+  "developer_year": "Al Ain Properties (yaklaşık 2014 tamamlandı; bazı kaynaklar 2013 diyor). 51 katlı, ~300 daire + 4 çatı katı. Skyscraper Center ve Al Ain Holding kaynakları geliştiriciyi Al Ain Properties olarak doğruluyor.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Designated parking in Al Bateen Residence plus separate visitor car parking; free parking available.",
+          "source": "https://www.bayut.com/buildings/al-bateen-towers/"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive (JBR geneli).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "Constant never ending water problem in the parking garage causing oily water and vehicle paint damage.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Some Marriott Homes & Villas listings show pets allowed; other Booking.com listings indicate pets are not allowed — conflicting info.",
+          "source": "https://homes-and-villas.marriott.com/en/properties/40241749-jbr-luxury-jbr-%C2%B7-private-beach-%C2%B7-al-bateen-%C2%B7-sea-view"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Persistent sewage odors at 7am and 7pm, unbearable stench making one bedroom unusable; cracked internal sewage pipes filled with silicone despite two years of attempted repairs.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "My apartment has a very bad smell which is caused by the sewerage; oily stinky water in parking with disgusting smell.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Reports of sewage stench in many apartments, with lots of attempted solutions yielding no results.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 Concierge and Security services are offered to residents.",
+          "source": "https://www.bayut.com/buildings/al-bateen-towers/"
+        },
+        {
+          "quote": "We get hotel facilities too which is a bonus, especially coffee shop deliveries and discounts in the FnB outlets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "Reception area probably needs an upgrade, but the location and positioning of the tower is ideal.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai; you walk out of your building onto a wide sandy beach with cafés, restaurants, ice cream spots — lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community with plenty of dining options, easy access to JBR Beach and Bluewaters, ideal for evening walks along the waterfront.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "Both tram and metro stations are nearby; restaurants and gyms around the marina are quickly accessible.",
+          "source": "https://www.luxhabitat.ae/developments/dubai/al-bateen/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very safe and family oriented; our kids love the community and they're always down playing in the garden.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "I have been living in Al Bateen for the last 5 years and we are definitely happy with our kid. One of the best districts in Dubai.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mixed crowds, filled with beaches and easy access to tram and metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Lağım/drenaj kokusu (tekrarlayan)",
+      "body": "Birden fazla sakin apartman içinde sabah-akşam dayanılmaz lağım kokusu, çatlamış kanalizasyon boruları ve iki yıl süren başarısız tamirat bildirmiş. 3 kedili hane için en kritik risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su baskını",
+      "body": "Otoparkta tekrarlayan yağlı kokulu su birikimi 2 cm'ye çıkıp araba boyalarına zarar vermiş; AC sızıntısından araç hasarı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim esnek değil",
+      "body": "Acil tavan sızıntısında bile binanın mühendisi daireye girmiyor, sakin üçüncü firma bulmak zorunda; yönetim yardımcı değil deniyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Özel plaj + Hilton otel olanakları",
+      "body": "Dubai'nin doğrudan plaj erişimi olan az sayıdaki binasından; 32 m havuz, plaj, otel kafe teslimatı ve indirimler sakinlere açık.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni yönetimle iyileşme",
+      "body": "6 yıldır oturan sakin: ilk 18 ayda bakım sorunları vardı ama çözüldü; birkaç yıl önce gelen yeni yönetim firmasından beri her şey neredeyse kusursuz.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-bateen-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072954177856445,
+    "lng": 55.128089904785156
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

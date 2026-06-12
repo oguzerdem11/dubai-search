@@ -1,0 +1,185 @@
+{
+  "building_name": "Marina View",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:01:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html",
+    "websearch_queries": [
+      "\"Marina View\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina View\" reddit dubai apartment review",
+      "\"Marina View\" dubai expat forum review",
+      "\"Marina View\" \"site:youtube.com\" tour review",
+      "\"Marina View\" Dubai Marina maintenance management complaint",
+      "\"Marina View\" dubai living tenant review pros cons",
+      "\"Marina View\" Dubai Marina parking elevator noise",
+      "\"Marina View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 3.0,
+    "guest_parking": 1.0
+  },
+  "recommendation": "Marina View, Dubai Marina'nın merkezinde New City Developers tarafından 2007'de tamamlanmış iki bloktan oluşan (A bloğu 23 kat, B bloğu 11 kat, toplam 410 daire) eski ama köklü bir konut projesi. PropertyFinder yorum sitesinde bina-özel veri çok az (sadece 1 yorum, 3.9/5) — bakım, güvenlik, havuz/spor ve çocuk dostu kategorilerinde 5/5 verilmiş; ama huzur ve trafik 3/5, misafir otoparkı ise 1/5 ile zayıf. Marina genelinde sakinler bölgeyi çok canlı ve yürünebilir buluyor (deniz kenarı yürüyüş yolu, restoranlar, metro/tram), fakat trafiğin yoğun saatlerde ciddi sorun olduğunu söylüyor.\n\nÖNEMLİ KARIŞIKLIK UYARISI: İnternette 'Marina View Hotel Apartments' (Sunday Marina View, Al Marsa Caddesi, 224 odalı otel-daire) adlı AYRI bir işletme var ve TripAdvisor'da hamamböceği, küf, nemli koku ve kötü temizlik şikayetleri ALAN BU OTEL. Bu şikayetler bizim ilgilendiğimiz 410 daireli konut kulesine ait DEĞİL — iki farklı bina. Bu yüzden koku/böcek puanı düşük güvenle bırakıldı; gezide mutlaka konut bloğunda (otel-dairede değil) drenaj ve böcek durumu yerinde kontrol edilmeli.\n\nBina; resepsiyon (7/24 ön büro), bodrum otoparkında daireye ayrılmış yer, merkezi soğutma, kapalı devre kamera, ısı kontrollü havuz, spor salonu ve spa sunuyor. Bina yaşı (yaklaşık 19 yıl) ve yüksek aidat (toplam 13.09 AED/ft²) dikkat edilmesi gereken noktalar. Konut bloğu için kedi/köpek politikası net teyit edilemedi — bina yönetimine yazılı olarak sorulmalı.",
+  "overall_assessment": "Marina denizine ve yürüyüş yoluna yakın, 2007 yapımı köklü bir konut kulesi (410 daire, resepsiyon + bodrum otopark + merkezi soğutma + havuz/spor). Bina-özel sakin yorumu çok az olduğundan değerlendirme büyük ölçüde Marina geneli ve emlak sitesi olanak verisine dayanıyor. İnternetteki hamamböceği/küf şikayetleri AYRI bir otel-daire işletmesine (Marina View Hotel Apartments) ait olup bu konut kulesiyle karıştırılmamalı. Otopark, resepsiyon ve canlılık güçlü; bina yaşı, yüksek aidat ve teyit edilemeyen pet politikası ile misafir otoparkının zayıflığı zayıf yönler.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007 — A bloğu 23 kat, B bloğu 11 kat, toplam 410 daire)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: dedicated spot in the basement for residents; street parking for guests",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Guest Parking: 1.0/5 (misafir otoparkı zayıf)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet policy varies / multiple Marina View listings — some allow pets, some do not; mostly short-stay hotel-apartment data, residential policy not confirmed",
+          "source": "https://dubaimarinalife.com/guide-to-pet-ownership-rules-and-facilities-in-dubai-marina/"
+        },
+        {
+          "quote": "Pet policy not mentioned in building guide",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "PF building-reviews: pest/odor concerns for Marina View tower NOT mentioned (bina-özel şikayet yok)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        },
+        {
+          "quote": "Cockroach/mold reviews belong to 'Marina View Hotel Apartments' (Sunday Marina View, 224 rooms) — AYRI otel-daire, konut kulesi DEĞİL",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d2403719-Reviews-Marina_View_Hotel_Apartments-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Bayut building guide: no resident pest/mold complaints listed for the residential tower",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "concierge with 24-hour front desk; intercom service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... there's always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        },
+        {
+          "quote": "Dubai Marina is good for relaxing around the water in cafes and restaurants... Metro, tram and bus facilities are available.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "İsim karışıklığı — otel-daire şikayetleri",
+      "body": "İnternetteki hamamböceği/küf/kötü temizlik yorumları AYRI bir işletmeye ait: 'Marina View Hotel Apartments' (Sunday Marina View, Al Marsa Caddesi, 224 oda). Bu, ilgilendiğimiz 410 daireli konut kulesi DEĞİL. Karıştırılmamalı; gezide konut bloğu yerinde kontrol edilmeli.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d2403719-Reviews-Marina_View_Hotel_Apartments-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı çok zayıf",
+      "body": "PropertyFinder yorum sitesinde misafir otoparkı 1/5. Sakinler için bodrumda ayrılmış yer var ama misafir park yeri sorunlu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yaşı ve yüksek aidat",
+      "body": "2007 yapımı (yaklaşık 19 yıllık) bina. Toplam aidat 13.09 AED/ft² ile yüksek tarafta — eski binada bakım maliyeti dikkat gerektirir.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Tam donanımlı olanaklar + resepsiyon",
+      "body": "7/24 ön büro (resepsiyon), ısı kontrollü havuz, spor salonu, spa, jakuzi, çocuk oyun alanı, merkezi soğutma ve kapalı devre kamera mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, yürünebilir konum",
+      "body": "Marina Walk yürüyüş yolu, restoranlar, metro/tram/otobüs ayağında. Genç profesyoneller ve aileler için tavsiye edilen canlı bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07924461364746,
+    "lng": 55.14272689819336
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.063,
+    "scores_mean": 4.2,
+    "pf_mean": 3.857,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 3,
+    "pf_review_count": 1,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.06 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=3 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

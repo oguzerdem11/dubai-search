@@ -1,0 +1,194 @@
+{
+  "building_name": "Jumeirah Beach Residence",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T10:25:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-jumeirah-beach-residence.html",
+    "websearch_queries": [
+      "\"Jumeirah Beach Residence\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Jumeirah Beach Residence\" reddit dubai apartment review",
+      "\"Jumeirah Beach Residence\" dubai expat forum review",
+      "\"Jumeirah Beach Residence\" \"site:youtube.com\" tour review",
+      "\"Jumeirah Beach Residence\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Jumeirah Beach Residence\" dubai living tenant review pros cons",
+      "\"Jumeirah Beach Residence\" Jumeirah Beach Residence parking elevator noise",
+      "\"Jumeirah Beach Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 25
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "ÖNEMLİ NOT: 'Jumeirah Beach Residence' tek bir bina değil — Shams, Amwaj, Rimal, Bahar, Sadaf ve Murjan adlı 6 bloktan oluşan ve 40 kuleyi kapsayan dev bir sahil sitesidir. Bu yüzden aşağıdaki değerlendirme tüm bölge geneli içindir; kesin karar için ilanın hangi spesifik kulede olduğu öğrenilip o kule ayrıca araştırılmalıdır.\n\nEN KRİTİK ENGEL — EVCİL HAYVAN YASAĞI: Birden fazla kaynak (Expat Echo Dubai ve sakin yorum sitesi FlatReviews) JBR sitesinde evcil hayvan beslemenin yasak olduğunu açıkça yazıyor. 'Hiçbir evcil hayvana izin verilmez' ifadesi doğrudan geçiyor. Hanede 3 kedi olduğu için bu tek başına eleyici bir durumdur — kuledeki yönetime bizzat teyit ettirilmeden bu bölge düşünülmemeli.\n\nSAKİNLER NE DİYOR (FlatReviews'da 25 değerlendirme, ortalama 3.4/5): Sakinler ciddi koku ve bakım şikayetleri yazmış: sabah 7 ve akşam 7'de dayanılmaz kanalizasyon kokusu, yatak odasını kullanılamaz hale getiren ağır koku; otoparkta yağlı-pis su birikintisinden gelen iğrenç koku ve araçlara damlayan klima suyu; haftalarca tıkalı kalan çöp bacaları; sık sık bozulan ve kirli asansörler. TripAdvisor yorumlarında gece geç saatlere kadar (sabah 4-5'e dek) süren gürültü ve umursamayan güvenlik şikayeti var. Genel pest aramalarında JBR'nin yüksek nemli sahil konumu nedeniyle hamamböceği ve küf riskinin kronik olduğu belirtiliyor.\n\nİYİ TARAFLAR: Konum mükemmel — doğrudan plaja yürüme mesafesi, 1.7 km'lik The Walk yürüyüş yolu, bol restoran/kafe/mağaza, çok canlı sosyal hayat. Sheikh Zayed Yolu'na ve Dubai Marina/JLT iş bölgelerine yakın. Aileler için canlı bir ortam. Ancak hafta sonu ve tatillerde turist yoğunluğu, trafik sıkışıklığı ve gürültü öne çıkan dezavantajlar.",
+  "overall_assessment": "Jumeirah Beach Residence (JBR), Dubai Properties tarafından geliştirilmiş, 2002'de başlatılıp 2010'da tamamlanmış, 40 kuleli (35 konut + 5 otel) büyük bir sahil sitesidir — tek bir bina değildir. Konum ve yaşam tarzı açısından Dubai'nin en canlı bölgelerinden biri olsa da, sakin yorumları kanalizasyon kokusu, otopark kokusu/sızıntısı, yavaş bakım ve gürültü konularında yoğun şikayet içeriyor (ortalama 3.4/5). En kritik nokta, sitenin evcil hayvan yasağı olması; 3 kedili hane için bu eleyici bir engeldir ve mutlaka spesifik kule yönetimine teyit ettirilmelidir.",
+  "developer": "Dubai Properties",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties / Dubai Holding (Ağustos 2002 başlatıldı, 2010 tamamlandı) — Kaynak: Wikipedia",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Basement flooding with oily stinky water causing car damage; AC water leaking onto vehicles; one of the dirtiest parkings; guest parking limited, visitors charged 20 AED/hour",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Having visitors over and asking them to pay for the only parking available in the area 20AED per hour is outrageous",
+          "source": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "JBR is notorious for traffic with very few in-and-out points causing congestion",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jbr/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "No Pets Allowed in Jumeirah Beach Residence",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "JBR itself is a pet-free community where dogs and other pets are not allowed to be kept in apartments and common areas",
+          "source": "https://www.bringfido.com/lodging/152448"
+        },
+        {
+          "quote": "Pet Policy: No pets allowed explicitly mentioned in resident reviews",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "unbearable stench of sewage - 7am and 7pm with thick vile odors making bedrooms unusable; parking garage very disgusting smell from oily stinky water",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "bathroom clogging, broken exhaust, sewage odor, and cockroaches crawling, with management denying knowledge",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "In high humidity areas like JBR, fungus/mould infestation might be a chronic issue; common pests include cockroaches, bed bugs, rodents",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Security described as unhelpful, only allowed to sit at front desk; no maintenance communication book at security desk",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "JBR offers upscale amenities and a front-desk/security presence in residential towers",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jbr/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The Walk is a bustling 1.7 km promenade packed with restaurants, cafes, retail stores and seasonal events; direct beach access, active social life",
+          "source": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Lively beachfront promenade with plenty of dining, shops, entertainment, water sports; vibrant yet relaxed atmosphere",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "JBR hosts street markets, live music and family-friendly festivals",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jbr/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Great spot for families especially in cooler months; freehold area popular with international residents",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "JBR can accommodate about 15,000 people; mixed residential and tourist beachfront community",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "Upscale beachfront community with diverse housing and an active social life",
+          "source": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (3 kedi için eleyici)",
+      "body": "Birden fazla kaynak JBR sitesinde evcil hayvan beslemenin yasak olduğunu yazıyor. Hanede 3 kedi olduğu için bu tek başına eleyici. Spesifik kule yönetimine teyit ettirilmeli.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu şikayetleri",
+      "body": "Sakinler sabah 7 ve akşam 7'de yatak odasını kullanılamaz hale getiren dayanılmaz kanalizasyon kokusu ve otoparkta pis su kokusu bildiriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve küf riski",
+      "body": "TripAdvisor yorumunda banyo tıkanması + hamamböceği; yüksek nem nedeniyle küf kronik sorun olarak geçiyor.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sızıntısı ve gürültü",
+      "body": "Otoparkta su baskını/araç hasarı; gece geç saatlere kadar süren gürültü ve umursamayan güvenlik şikayetleri.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve canlılık",
+      "body": "Doğrudan plaja yürüme mesafesi, 1.7 km The Walk promenadı, bol restoran/kafe, çok canlı sosyal hayat, iş bölgelerine yakınlık.",
+      "source_url": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.667,
+    "scores_mean": 2.667,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 31,
+    "pf_review_count": 25,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "building_name": "South Ridge 5",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:56:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html",
+    "websearch_queries": [
+      "\"South Ridge 5\" Downtown Dubai review smell pest cockroach mold",
+      "\"South Ridge 5\" reddit dubai apartment review",
+      "\"South Ridge 5\" dubai expat forum review",
+      "\"South Ridge 5\" \"site:youtube.com\" tour review",
+      "\"South Ridge 5\" Downtown Dubai maintenance management complaint",
+      "\"South Ridge 5\" dubai living tenant review pros cons",
+      "\"South Ridge 5\" Downtown Dubai parking elevator noise",
+      "\"South Ridge 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.8,
+    "gym_pool": 4.5,
+    "child_friendly": 4.5,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 3.8,
+    "guest_parking": 3.3
+  },
+  "recommendation": "South Ridge 5, Emaar'ın 2008'de bitirdiği 6 kuleli prestijli bir Downtown projesinin parçası. Genel puanı yüksek (12 yorumda 4.2/5) ve sakinlerin en çok övdüğü konu bakım kalitesi ile güvenlik. Altı yıllık bir sakin 'bakım tüm site boyunca üst düzey kaldı, spor salonu ve havuz pratik ve şık anlamda gördüğüm en iyisi' diyor; başka biri 'çoğu komşum yıllardır burada, geçici nüfuslu bir yer değil' diyerek oturmuş bir komşuluk ortamına işaret ediyor. Güvenlik 7/24 ve resepsiyon hizmeti tam (kurye/paket teslim için çok uygun).\n\nİki önemli uyarı var. Birincisi GÜRÜLTÜ: bir sakin özellikle Al Asayel caddesine bakan daireler için 'gürültü hem gündüz hem gece sürekli, sadece sokağı değil komşu dairede olan her şeyi bile duyabiliyorsun' diye sert uyarıyor ve 'Kule 5'ten kaçının' diyor. Aynı yorumda o dairede 'kokulu buzdolabı, yağlı mutfak, çizik yüzeyler, tozlu halı ve berbat temizlik' tarif ediliyor — ama bu bina geneli değil, o spesifik dairenin teslim/temizlik sorunu gibi görünüyor; hamamböceği/küf/drenaj şikâyeti hiçbir kaynakta yok. İkincisi OTOPARK: yer var ama ücretli/sayaçlı ve 1500 sqft (yaklaşık 140 m²) altındaki dairelere sadece bir park yeri veriliyor; misafir otoparkı puanı düşük (3.3/5).\n\nEn kritik belirsizlik EVCİL HAYVAN. Bayut'un South Ridge 5 bina sayfası açıkça 'binada evcil hayvan yasak' yazıyor; buna karşın site geneli yorumlarında sakinlerin yeşil alanlarda köpek gezdirdiği ve bölgenin kedi/köpek dostu sayıldığı belirtiliyor. Bu çelişki 3 kedi için tek başına eleyici olabilir — mutlaka gezide bina yönetimine net olarak teyit ettirilmeli.",
+  "overall_assessment": "Emaar'ın 2008'de tamamladığı, Downtown'da Burj Khalifa manzaralı, bakımı ve güvenliği övülen oturmuş bir kule. Artıları: stabil bakım, 7/24 güvenlik ve resepsiyon, az nüfuslu sakin profili, canlı merkezi konum. Eksileri: cadde tarafı dairelerde ciddi gürültü, sayaçlı/kısıtlı otopark (küçük dairelere tek yer) ve en önemlisi kaynaklar arası çelişen evcil hayvan politikası (Bayut 'yasak' derken site yorumları köpek gezdirmeden bahsediyor). 3 kedili hane için evcil hayvan kuralı yönetime teyit ettirilmeden karar verilmemeli; cadde dışına bakan üst kat daire tercih edilmeli.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is plenty of parking, but it is metered - and apartments under 1500 sqft only get one parking spot, which is annoying.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+        },
+        {
+          "quote": "Four levels of basement parking plus public spaces nearby.",
+          "source": "https://www.bayut.com/buildings/south-ridge-5/"
+        },
+        {
+          "quote": "Guest Parking: 3.3/5 - Criticized as metered; sometimes parking can be a hassle for the guests.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed in the building.",
+          "source": "https://www.bayut.com/buildings/south-ridge-5/"
+        },
+        {
+          "quote": "Pets are allowed in this complex, and South Ridge is known to be a pet-friendly development; residents have small dogs and cats.",
+          "source": "https://www.bayut.com/buildings/south-ridge-towers/"
+        },
+        {
+          "quote": "Multiple residents mentioned dog-walking in the green areas, suggesting pets are accommodated.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Apartment looks perfect on the photos and in reality it was mediocre - stinky fridge, greasy kitchen, scratchy surface, dusty carpets... The cleaning service of the room was appallingly bad as well.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+        },
+        {
+          "quote": "The maintenance has remained stellar throughout the community maintaining a high standard.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-5"
+        },
+        {
+          "quote": "No mentions of pests, cockroaches, mold, or smell in any reviews provided.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services with reception lobby.",
+          "source": "https://www.bayut.com/buildings/south-ridge-5/"
+        },
+        {
+          "quote": "Staff/Security: 4.8/5 - Staffs and security is 24/7 on time.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-5"
+        },
+        {
+          "quote": "24-hour security with CCTV coverage.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The location is also perfect as you are downtown without the downtown traffic - very easy to get in and out via Biz bay and Asayel road. The Park in front makes a huge difference.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+        },
+        {
+          "quote": "Surrounded by some of the city's most premium spots, upscale restaurants and clubs, right next to Burj Khalifa, with The Dubai Mall just there.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-5"
+        },
+        {
+          "quote": "Full views of Burj Khalifa and proximity to the world's biggest shopping and dining spots.",
+          "source": "https://www.bayut.com/buildings/south-ridge-towers/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This place is less transient, most of my neighbours have been around for years as well.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+        },
+        {
+          "quote": "The area is vibrant and perfect for both families and professionals.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-5"
+        },
+        {
+          "quote": "Long-term residents from across Europe and the region (Hungary, Sweden, Cyprus, Egypt) reviewing multi-year stays.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — teyit şart",
+      "body": "Bayut'un South Ridge 5 bina sayfası 'binada evcil hayvan yasak' diyor; ancak site geneli yorumları sakinlerin köpek gezdirdiğini ve bölgenin kedi/köpek dostu sayıldığını söylüyor. 3 kedili hane için bu çelişki kritik — gezide bina yönetimine net teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/south-ridge-5/"
+    },
+    {
+      "kind": "red",
+      "title": "Cadde tarafı dairelerde sürekli gürültü",
+      "body": "Bir sakin: 'Kule 5'ten, özellikle Al Asayel caddesine bakan odalardan kaçının. Gürültü gece gündüz sürekli; sadece sokağı değil komşu daireyi bile duyabiliyorsun.' Cadde dışına bakan üst kat tercih edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sayaçlı ve kısıtlı",
+      "body": "Park yeri var (4 kat bodrum) ama ücretli/sayaçlı; 1500 sqft (~140 m²) altındaki dairelere sadece 1 park yeri veriliyor. Misafir otoparkı puanı düşük (3.3/5).",
+      "source_url": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Bakım ve güvenlik üst düzey",
+      "body": "Altı yıllık sakin bakımın tüm sitede stabil yüksek kaldığını söylüyor; güvenlik 4.8/5, 7/24 resepsiyon ve kapalı devre kamera mevcut. Önündeki park günlük yaşamı iyileştiriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-5"
+    },
+    {
+      "kind": "green",
+      "title": "Oturmuş, az nüfuslu komşuluk + canlı merkezi konum",
+      "body": "Sakinler yıllardır oturan, geçici olmayan bir profil çiziyor; Burj Khalifa ve Dubai Mall'a yürüme mesafesinde, Business Bay üzerinden trafiğe takılmadan giriş-çıkış kolay.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-5.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.069,
+    "scores_mean": 4.0,
+    "pf_mean": 4.171,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.07 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

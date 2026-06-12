@@ -1,0 +1,186 @@
+{
+  "building_name": "Binghatti Apex",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:07:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html",
+    "websearch_queries": [
+      "\"Binghatti Apex\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Apex\" reddit dubai apartment review",
+      "\"Binghatti Apex\" dubai expat forum review",
+      "\"Binghatti Apex\" \"site:youtube.com\" tour review",
+      "\"Binghatti Apex\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Apex\" dubai living tenant review pros cons",
+      "\"Binghatti Apex\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Apex\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Apex henüz inşaat halinde olan yeni bir bina — teslim tarihi 2026 baharı (Nisan/Q2). Yani bugün itibarıyla içinde oturan kimse yok, dolayısıyla binanın kendisi hakkında 'sakinler ne diyor' türünden gerçek bir yorum bulunmuyor. PropertyFinder sayfasındaki 6 yorumun tamamı binayla ilgili değil, genel olarak Jumeirah Village Circle (JVC) mahallesiyle ilgili. Bu yüzden koku/böcek, otopark düzeni, resepsiyon hizmeti gibi yaşanmışlığa dayalı konuları henüz kanıtla doğrulayamıyoruz — bunları taşınmadan önce yönetime sormak şart.\n\nMahalle tarafında tablo olumlu: JVC sakinleri bölgeyi sakin, yeşil, yürünebilir ve kedi/köpek dostu buluyor; Circle Mall, marketler ve kafeler mahalle içinde, günlük ihtiyaç için dışarı çıkmaya gerek kalmıyor. En sık dile getirilen şikâyet sabah-akşam giriş-çıkış trafiği ve devam eden inşaat gürültüsü. Binayı yapan firma Binghatti, Dubai'de hızlı ve zamanında teslim eden, itibarı yüksek bir geliştirici (bağımsız değerlendirme sitelerinde 4.3/5).\n\nÖzetle: yeni ve temiz bir bina olması artı; ama hiçbir oturma geçmişi olmadığı için koku/böcek ve yönetim kalitesi henüz belirsiz. JVC ayrıca kullanıcının asıl hedef bölgesi (Marina/JBR) değil, daha sakin ve araba bağımlı bir mahalle. Gezi/teslim sırasında: kedi izni yazılı teyit ettirilmeli, otopark dairenize dahil mi sorulmalı, resepsiyonun 7/24 kargo alıp almadığı öğrenilmeli.",
+  "overall_assessment": "Binghatti Apex, JVC District 10'da Binghatti Developers tarafından yapılan, 2026 baharında teslim edilecek 43 katlı yeni bir kule (yaklaşık 528 konut: stüdyo ve 1 yatak odası + 15 ofis + 9 dükkân). Bina henüz oturuma açılmadığı için sakin temelli kanıt yok; mevcut tüm yorumlar JVC mahallesine ait. Mahalle pet-dostu, yeşil ve kendine yeten yapıda fakat trafik ve sürekli inşaat olumsuz yönleri. Geliştirici itibarı güçlü ve zamanında teslim geçmişi var. Koku/böcek ve yönetim kalitesi yaşanmışlık olmadığından doğrulanamıyor; taşınma öncesi yönetime teyit gerekiyor.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2026,
+  "developer_year": "Binghatti Developers (2026 teslim, Q2/Nisan)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The tower comprises a basement, ground floor with lobby and retail spaces, five parking levels, four office floors, and thirty-three residential floors.",
+          "source": "https://dubricks.com/project/binghatti-apex"
+        },
+        {
+          "quote": "Parking in JVC is relatively easy, with most residential buildings coming with dedicated parking spots and ample street parking for visitors.",
+          "source": "https://excelproperties.ae/blog/pros-and-cons-of-living-in-jvc-dubai"
+        },
+        {
+          "quote": "Binghatti Apex spec: basement level dedicated to parking, multiple parking floors.",
+          "source": "https://propsearch.ae/dubai/binghatti-apex"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is known for parks and walkways popular among pet owners; cats and small-to-medium dogs are preferred in multi-residential buildings. Owners of dogs or cats are pleased with the friendly pet policy.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        },
+        {
+          "quote": "JVC features expansive green spaces, off-leash zones and pet-welcoming services; 30 parks and a central park for walks.",
+          "source": "https://svarndevelopment.com/blogs/jvc-pet-friendly-guide"
+        },
+        {
+          "quote": "There are loads of dog-friendly spots... it just makes day-to-day life nicer (JVC resident review).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Building Status: Under development/off-plan; estimated handover April 2026 — no occupancy history, therefore no resident reports of smell or pests yet.",
+          "source": "https://propsearch.ae/dubai/binghatti-apex"
+        },
+        {
+          "quote": "Binghatti is recognized as one of the fastest builders in the region, known for delivering projects on time without compromising quality (developer score 96/100, 4.3/5).",
+          "source": "https://bluewhale.properties/en/articles/binghatti"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Ground floor with lobby and retail spaces (building spec) — reception/courier handling not yet confirmed as building is unoccupied.",
+          "source": "https://dubricks.com/project/binghatti-apex"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes (JVC resident review).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+        },
+        {
+          "quote": "JVC is self-contained: shops, cafés, and recreational facilities all within the neighborhood, so there's rarely a need to go elsewhere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+        },
+        {
+          "quote": "JVC area guide: Circle Mall, supermarkets and dining options serve the community.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is a family-oriented community known for its welcoming atmosphere, parks and walkways.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it (JVC resident review).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+        },
+        {
+          "quote": "Some districts are calm and peaceful, making them ideal for families (JVC resident review).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina, güçlü geliştirici",
+      "body": "2026 baharında teslim edilecek sıfır bina. Yapımcı Binghatti, Dubai'de hızlı ve zamanında teslim eden, bağımsız sitelerde 4.3/5 puanlı itibarlı bir firma. Yeni olması koku/böcek riskini düşürür ama henüz kanıtla doğrulanamaz.",
+      "source_url": "https://bluewhale.properties/en/articles/binghatti"
+    },
+    {
+      "kind": "green",
+      "title": "JVC kedi/köpek dostu mahalle",
+      "body": "JVC 30+ park, köpek dostu alanlar ve veteriner/peyk hizmetleriyle Dubai'nin en pet-dostu bölgelerinden. Yine de kira sözleşmesinde kedi izni yazılı teyit ettirilmeli — her binanın kendi kuralı olabilir.",
+      "source_url": "https://svarndevelopment.com/blogs/jvc-pet-friendly-guide"
+    },
+    {
+      "kind": "red",
+      "title": "Sakin yorumu YOK — bina henüz boş",
+      "body": "Bina oturuma açılmadığı için koku/böcek, yönetim ve resepsiyon kalitesi hakkında gerçek yaşanmışlık verisi yok. PropertyFinder'daki 6 yorum binaya değil, JVC mahallesine ait. Bu konular taşınmadan önce yönetime teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-apex.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat gürültüsü",
+      "body": "Sakinler giriş-çıkış noktalarında sabah-akşam ağır trafikten ve süren inşaat gürültüsünden şikâyetçi. Ayrıca toplu taşıma zayıf — araba bağımlı bölge. Kullanıcının hedef bölgesi (Marina/JBR) değil.",
+      "source_url": "https://excelproperties.ae/blog/pros-and-cons-of-living-in-jvc-dubai"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.065427780151367,
+    "lng": 55.20225143432617
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ass=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project is a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-apex",
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=6 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

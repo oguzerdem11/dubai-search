@@ -1,0 +1,209 @@
+{
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:31:17Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html",
+    "websearch_queries": [
+      "\"Princess Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Princess Tower\" reddit dubai apartment review",
+      "\"Princess Tower\" dubai expat forum review",
+      "\"Princess Tower\" \"site:youtube.com\" tour review",
+      "\"Princess Tower\" Dubai Marina maintenance management complaint",
+      "\"Princess Tower\" dubai living tenant review pros cons",
+      "\"Princess Tower\" Dubai Marina parking elevator noise",
+      "\"Princess Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Princess Tower, Dubai Marina'nın simgesi sayılan, 2012'de dünyanın en yüksek konut kulesi olmuş 101 katlı dev bir bina. Konumu mükemmel — Marina yürüyüş yoluna ve restoranlara 2 dakika, metro/tramvaya çok yakın. Olanaklar Dubai'nin en iyilerinden: kapalı ve açık havuz, çocuk havuzu, jakuzi, sauna, iki ayrı spor salonu, oyun odaları. Ancak bina için 3 kediyle yaşayacak bir aileye GÜVENLE önerilemeyecek ciddi şikayetler var.\n\nEn kritik sorun temizlik ve koku: birden fazla sakin 'çok fazla küf, kıyafetlerim çabuk kirleniyor', 'içerisi pis kokuyor' diyor. Bir sakin alt katlara yayılan dayanılmaz çöp kokusundan şikayetçi. Üç kedi için koku/böcek riski sıfır tolerans olduğundan bu bina bu kriterde eler. Ayrıca dairelerin çoğunun bölünmüş/paylaşımlı (partition) olması binayı kalabalıklaştırmış, asansörler yavaş.\n\nEvcil hayvan politikası ÇELİŞKİLİ: bazı kaynaklar 'evcil hayvan yasak' diyor, bazı kiralık ilanlarda küçük köpeklere izin veriliyor. Bu netleştirilmeden bağlanılmamalı. Otopark 6 bodrum katında 900+ yerle geniş ama geçişler çok dar, manevra zor ve misafir otoparkı yok. Gezi sırasında küf/koku mutlaka burundan kontrol edilmeli ve evcil hayvan iznini bina yönetimine yazılı teyit ettirmeli.",
+  "overall_assessment": "Konum ve olanaklar olağanüstü, ama küf + içeride pis koku + alt katlara yayılan çöp kokusu şikayetleri birden fazla bağımsız kaynakta tekrar ediyor; bölünmüş/paylaşımlı daire yoğunluğu binayı kalabalıklaştırmış. Üç kedili bir aile için koku/böcek kriterinde elenir, ayrıca evcil hayvan politikası çelişkili olduğundan teyit gerektirir.",
+  "developer": "Tameer Holdings Investment",
+  "year_completed": 2012,
+  "developer_year": "Tameer Holdings Investment (2012) — tamamlandığında dünyanın en yüksek konut kulesi (413,4 m, 101 kat, 763 daire).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Six levels of basement parking with over 900 slots",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        },
+        {
+          "quote": "No park for loading and parking is hard to get to, very narrow passage",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "The garage is hard to navigate. It's a very cramped up space; no guest parking at the building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The tower has a no pets policy (noted negatively by residents)",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "Pet-friendly",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        },
+        {
+          "quote": "Some units allow 2 dogs under 10 kg for an additional fee",
+          "source": "https://www.bringfido.com/lodging/900537"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "This building is very old and dirty! SO much mold, my clothes got dirty very quickly... and stinky inside!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Garbage smell spewing to all lower floors, unbearable on lower floors",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "Maintenance and cleanliness standards vary, with some residents reporting significant concerns about mold and building conditions",
+          "source": "https://www.mintaga.com/places/princess-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Great facilities, friendly staff and very well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "CCTV surveillance and high-tech firefighting system; staff described as great and very friendly",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Marina Walk and Barasti are a 2 minute walk; location very good in terms of traffic compared to other marina apartments",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Princess tower is one of nicest buildings in Dubai Marina but the traffic around is ridiculous",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Too crowded, most apartments are partitions or shared",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Overall rating 3.6/5 across 19 resident reviews; mixed long-term tenant experiences",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf ve pis koku",
+      "body": "Birden fazla sakin yoğun küf ('kıyafetlerim çabuk kirleniyor') ve içeride pis koku bildiriyor. Üç kedili aile için koku/böcek kriterinde eleyici risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlara yayılan çöp kokusu",
+      "body": "Bir sakin çöp kokusunun tüm alt katlara yayıldığını ve dayanılmaz olduğunu söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Çelişkili evcil hayvan politikası",
+      "body": "Bazı kaynaklar 'evcil hayvan yasak' diyor, bazı ilanlar küçük köpeklere izin veriyor. 3 kedi için bina yönetimine yazılı teyit şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Dar otopark, misafir otoparkı yok",
+      "body": "900+ yer var ama geçişler çok dar, manevra zor; misafir otoparkı yok.",
+      "source_url": "https://www.bayut.com/buildings/princess-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Paylaşımlı/bölünmüş daire yoğunluğu",
+      "body": "Dairelerin çoğu partition/paylaşımlı; bina kalabalık, asansörler yavaş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Üst düzey olanaklar",
+      "body": "Kapalı/açık havuz, çocuk havuzu, jakuzi, sauna, iki spor salonu, oyun odaları — Dubai'nin en iyileri arasında.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum",
+      "body": "Marina yürüyüş yoluna ve Barasti'ye 2 dakika, metro/tramvaya yakın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

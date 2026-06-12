@@ -1,0 +1,181 @@
+{
+  "building_name": "Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T04:36:11Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-livbnb-stylish-2b-in-shams-with-marina-view-walk-to-beach.html",
+    "websearch_queries": [
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" reddit dubai apartment review",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" dubai expat forum review",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" \"site:youtube.com\" tour review",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" dubai living tenant review pros cons",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" Jumeirah Beach Residence parking elevator noise",
+      "\"Livbnb- Stylish 2B in Shams with Marina View | Walk to Beach\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu aslında bir bina değil, 'Shams' kulesindeki (Jumeirah Beach Residence / The Walk) günlük kiralık bir tatil dairesi ilanı (Livbnb işletmesi). Yani uzun dönem kiralama için doğrudan bir ev sahibiyle değil, kısa dönem turist dairesi işleten bir şirketle muhatap olunuyor. Gerçek bina: Shams, JBR — geliştiren Dubai Properties Group, yaklaşık 2009 tamamlanmış.\n\nSakinler ne diyor: Shams ve genel JBR yorumları bakım konusunda olumsuz. En kritik nokta sizin için: birçok dairede banyolardan kanalizasyon kokusu geliyor ('7am ve 7pm, dayanılmaz lağım kokusu' — sakin yorumu), bodrum otoparkı su basıyor ve klima suyu arabaların üstüne damlıyor. Bir sakin 'sürekli yanlış yangın alarmı, her yerde pis koku, su sızıntıları' diyor. Bu, 3 kediniz olan bir hane için ciddi bir koku/hijyen riski.\n\nEn büyük engel: Birden fazla JBR/Shams yorumu açıkça 'evcil hayvan yasak' (no pets allowed) diyor. 3 kediniz için bu tek başına eleyici olabilir — gezi öncesi bina yönetimine kedi iznini mutlaka yazılı teyit ettirin. Artıları: JBR çok canlı (plaj, restoranlar, The Walk yürüyüş yolu), resepsiyon/lobi ve kapalı devre kamera güvenliği var, her daireye otopark veriliyor. Ama misafir otoparkı yok ve sokakta yer bulmak zor.",
+  "overall_assessment": "Shams (JBR) konum olarak çok canlı ve plaja yürüme mesafesinde, fakat sakin yorumları kanalizasyon kokusu, otopark su baskını ve yavaş bakımı tekrar tekrar dile getiriyor; ayrıca birden fazla kaynak 'evcil hayvan yasak' diyor. 3 kedili bir hane için hem koku/hijyen hem de evcil hayvan politikası ciddi risk taşıyor. İlanın kendisi günlük kiralık tatil dairesi formatında olduğundan uzun dönem kira için uygunluğu da ayrıca teyit gerektirir.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2009,
+  "developer_year": "Dubai Properties Group (TECOM Group ortaklığı, yaklaşık 2009 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The complex offers parking for every apartment in each building as per its size. There is no guest parking in the complex.",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        },
+        {
+          "quote": "The parking has a lot of problems, like flooding, or leaking ac water on top of your car",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Basement parking area...horrendous condition...dirtiest and messiest parkings...smell, probably from restaurants",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very bad maintenance, no guest parking, no pets allowed, construction sites everywhere",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "No pets allowed",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The apartment fills with the unbearable stench of sewage - 7am and 7pm...mind boggling, thick vile stench",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "several apartments have smell coming out of their bathrooms because sewage tanks have issues that even affect higher floors",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d10868404-Reviews-Jbr_Shams_1-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "stench everywhere, dirty windows, water leakages, broken pool beds and a parking garage full of stinky oily water",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Security is provided with CCTV cameras monitoring... a high-end lobby for its guests",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has a total of six residential blocks... located on The Walk, a 1.7 km beachfront promenade with restaurants and shops",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "Shams 4, Jumeirah Beach Residence Tower Guide",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-shams-shams-4"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Shams JBR by Dubai Properties Group — apartments and penthouses, popular beachfront residential and holiday-let area",
+          "source": "https://metropolitan.realestate/jbr/shams-jbr/"
+        },
+        {
+          "quote": "Construction noise...24 HOUR PERMIT! THEY WORK AT ODD HOURS... Constant honking of cars will last until 2am",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu (üst katları bile etkiliyor)",
+      "body": "Birden fazla sakin banyo/lağım kokusundan şikayetçi: 'sabah 7 ve akşam 7'de dayanılmaz lağım kokusu'. 3 kedili hane için ciddi hijyen riski.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasak (no pets allowed)",
+      "body": "Sakin yorumları binada/JBR'da evcil hayvan yasağı olduğunu söylüyor. 3 kedi için eleyici olabilir — yönetime yazılı teyit şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su baskını ve sızıntı",
+      "body": "Bodrum otoparkı su basıyor, klima suyu araçların üstüne damlıyor, 'pis yağlı su dolu garaj' şikayetleri var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İlan günlük kiralık tatil dairesi (Livbnb)",
+      "body": "Bu bir uzun dönem kira ilanı değil, kısa dönem turist dairesi işletmesi. Uzun dönem uygunluğu ayrıca teyit gerektirir.",
+      "source_url": "https://metropolitan.realestate/jbr/shams-jbr/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı konum + plaja yürüme mesafesi",
+      "body": "JBR / The Walk — plaj, restoranlar, alışveriş ayağınızın altında. Resepsiyon/lobi ve kamera güvenliği mevcut.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072742839005,
+    "lng": 55.131304264069
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "building_name": "City Walk Residential Building 10",
+  "community": "City Walk",
+  "fetched_at": "2026-06-10T23:57:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-10.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 10\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 10\" reddit dubai apartment review",
+      "\"City Walk Residential Building 10\" dubai expat forum review",
+      "\"City Walk Residential Building 10\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 10\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 10\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 10\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 10\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "City Walk, Meraas firmasının yaptığı üst gelir grubuna hitap eden, yürünebilir, restoran-mağaza-sinema dolu canlı bir yaşam bölgesi. Building 10 yedi katlı, 2016'da bitmiş; binada havuz, spa, iyi donanımlı spor salonu, kapalı devre kamera ve resepsiyon/lobi var. İş yerine (JLT, Mazaya BB1) uzaklığı diğer adaylardan fazla — burası Dubai Marina değil, şehir merkezine yakın bir bölge.\n\nEn büyük artısı konum ve yaşam kalitesi: yürüyerek kafe, market, eğlence her şeye ulaşılıyor, bina yönetimi köklü bir geliştiriciye (Meraas) ait ve genel bakım izlenimi iyi. Otopark geniş ve yer altında, valeli. Bölge varlıklı profesyonellerin ve ailelerin tercih ettiği prestijli bir muhit.\n",
+  "overall_assessment": "City Walk Building 10, Meraas yapımı 2016 tamamlanmış 7 katlı prestijli bir bina; havuz, spor salonu, kapalı devre kamera, geniş yer altı otoparkı ve resepsiyon mevcut. Bölge son derece canlı ve varlıklı bir muhit, ancak iş yerine mesafe Marina'ya göre uzak, maliyet yüksek ve gürültü/kalabalık bölgenin bilinen dezavantajı. Bina özelinde sakin yorumu ve koku/böcek verisi bulunamadığı için bu kalemler gezide yerinde doğrulanmalı; kedi izni bina yönetimine teyit ettirilmeli.",
+  "developer": "Meraas Holding",
+  "year_completed": 2016,
+  "developer_year": "Meraas Holding (2016)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find spacious parking in Building 10, Al Wasl.",
+          "source": "https://www.bayut.com/buildings/building-10/"
+        },
+        {
+          "quote": "nearly 2,000 spaces available in the underground car park with valet service",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet-friendly apartments for rent in City Walk are available; many Blueground City Walk apartments are pet-friendly.",
+          "source": "https://www.propertyfinder.ae/en/ltp/pet-friendly-apartments-for-rent-in-city-walk"
+        },
+        {
+          "quote": "Dubai has no unified law requiring landlords to allow pets; the decision is left to building management — must check each complex.",
+          "source": "https://www.nobrokerhood.com/ae/blog/apartment-pet-policies-in-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "CCTV cameras are installed in Building 10 to facilitate the security team. The lobby in Building 10 allows guests to wait for their host.",
+          "source": "https://www.bayut.com/buildings/building-10/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "City Walk offers restaurants, cafes, gyms, cinemas and entertainment venues, with pedestrian-friendly design and wide boulevards.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "The area is busy with foot traffic all the time due to tourist destinations, outdoor restaurants, retail stores and concerts at the Coca-Cola arena.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "City Walk is an exclusive Meraas lifestyle community merging high-end retailers, restaurants, hotels and wellness centres.",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The area serves some of the most affluent people in the city.",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        },
+        {
+          "quote": "City Walk is considered one of the most expensive communities in Dubai.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Köklü geliştirici + tam olanak seti",
+      "body": "Meraas yapımı (2016), 7 katlı. Havuz, spa, iyi donanımlı spor salonu, kapalı devre kamera ve resepsiyon/lobi binada mevcut; geniş yer altı otoparkı valeli.",
+      "source_url": "https://www.bayut.com/buildings/building-10/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, yürünebilir prestijli bölge",
+      "body": "Restoran, kafe, sinema, market yürüme mesafesinde; varlıklı bir muhit. Eğlence ve sosyal hayat açısından Marina'ya rakip.",
+      "source_url": "https://propsearch.ae/dubai/city-walk"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü ve kalabalık",
+      "body": "Bölge etkinlikler, konserler (Coca-Cola Arena yakın), turist akını ve hafta sonu trafiğiyle gürültülü ve kalabalık olarak biliniyor. Gezide pencereden gelen sesi dinle, kaçıncı kat ve hangi cephe olduğunu sor.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi izni binaya teyit edilmeli",
+      "body": "Dubai'de pet izni bina yönetiminin kararı. City Walk'ta kedi/köpek izinli ilanlar var ama 3 kedi için Building 10 yönetimine yazılı teyit ettir.",
+      "source_url": "https://www.propertyfinder.ae/en/ltp/pet-friendly-apartments-for-rent-in-city-walk"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.2044620513916,
+    "lng": 55.26216125488281
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

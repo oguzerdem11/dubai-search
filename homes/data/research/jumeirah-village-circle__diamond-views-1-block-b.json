@@ -1,0 +1,181 @@
+{
+  "building_name": "Diamond Views 1 Block B",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:32:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-diamond-views-1-block-b.html",
+    "websearch_queries": [
+      "\"Diamond Views 1 Block B\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Diamond Views 1 Block B\" reddit dubai apartment review",
+      "\"Diamond Views 1 Block B\" dubai expat forum review",
+      "\"Diamond Views 1 Block B\" \"site:youtube.com\" tour review",
+      "\"Diamond Views 1 Block B\" Jumeirah Village Circle maintenance management complaint",
+      "\"Diamond Views 1 Block B\" dubai living tenant review pros cons",
+      "\"Diamond Views 1 Block B\" Jumeirah Village Circle parking elevator noise",
+      "\"Diamond Views 1 Block B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina iş yerinin (Mazaya BB1, JLT) yakınında ama hedeflediğiniz canlı sahil bölgelerinde (Dubai Marina/JBR/Bluewaters) DEĞİL — Jumeirah Village Circle denen, daha sessiz ve aile ağırlıklı bir iç bölgede. Diamond Developers firması yapmış, 2010'da tamamlanmış 5 katlı alçak bir bina. Bağımsız yorum sitesinde (FlatReviews) 7 değerlendirmeyle 5 üzerinden 3.3 puan almış — orta seviye.\n\nSakinler ne diyor: En çok şikayet bakım ve yapı kalitesi üzerine. Bir kiracı 'çamaşır odasında su baskını' ve '2 gün su kesintisi' yaşadığını, başka biri 'duvarlar kağıt kadar ince, yandaki dairedeki herkesin yürüyüşünü duyuyorum, çocuklar gece 2'de bağırıyor' demiş. Bir başkası klima sorunları ve kötü ev sahibinden şikayetçi. Olumlu tarafta 'paranın karşılığını veriyor' ve 'sessiz çevre' yorumları var. ÖNEMLİ: Bu yorumların hepsi 2014-2016 arası eski; binanın bugünkü durumu farklı olabilir, gezide bizzat görmek şart.\n\nKedileriniz için iyi haber: emlak sitesi 'Diamond Views 1'de evcil hayvan serbest' diyor ve bir sakin yan komşusunun köpeğinden bahsediyor — yani hayvan yasağı yok. Otopark her daireye 1 kapalı yer veriyor, 7/24 güvenlik ve resepsiyon (ön masada görevli) var. En büyük dezavantaj: çevrede restoran/kafe yok, en yakın market arabayla gidilecek mesafede — canlılık beklentinize ters düşer.",
+  "overall_assessment": "Diamond Views 1, JVC'nin sessiz aile bölgesinde 2010 yapımı orta segment bir bina. Evcil hayvan serbest, kapalı otopark ve resepsiyon mevcut; ancak eski sakin yorumları su baskını, klima ve ince duvar/gürültü gibi yapı-bakım sorunlarına işaret ediyor (veriler 2014-2016 eski). Hamamböceği/koku şikayeti bu binaya özgü doğrulanamadı — JVC genel pest içeriği vardı ama bu binaya atfedilemedi. Hedeflenen canlı sahil bölgesi değil, çevrede yeme-içme seçeneği zayıf.",
+  "developer": "Diamond Developers",
+  "year_completed": 2010,
+  "developer_year": "Diamond Developers (2010)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each apartment gets one parking space, whereas townhouses come with two parking spaces each.",
+          "source": "https://www.bayut.com/buildings/diamond-views-1/"
+        },
+        {
+          "quote": "one reserved parking space per apartment, two reserved parking spaces per townhouse and 24-hour security services.",
+          "source": "https://www.bayut.com/area-guides/district-14/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Diamond Views I.",
+          "source": "https://www.bayut.com/buildings/diamond-views-1/"
+        },
+        {
+          "quote": "neighbor's dog yaps incessantly at all hours",
+          "source": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "7 sakin yorumunun hiçbirinde hamamböceği/koku şikayeti yok; ancak yorumlar 2014-2016 eski. Su baskını/bakım sorunları var ama koku-böcek değil.",
+          "source": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+        },
+        {
+          "quote": "No complaints about pests, odors, or maintenance issues mentioned.",
+          "source": "https://www.bayut.com/buildings/diamond-views-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Both buildings have a grand lobby. The front desks always have a concierge to assist visitors and residents.",
+          "source": "https://www.bayut.com/buildings/diamond-views-1/"
+        },
+        {
+          "quote": "24-hour security team and also has advanced security systems, as well as CCTV monitoring.",
+          "source": "https://www.bayut.com/buildings/diamond-views-1/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "no restaurants or cafes nearby",
+          "source": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+        },
+        {
+          "quote": "closest supermarket is a drive away",
+          "source": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+        },
+        {
+          "quote": "Districts 13, 14, and 16 are quieter ... District 14 ... famous for their silent lifestyle.",
+          "source": "https://www.bayut.com/area-guides/district-14/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC District 14 is very rich in terms of nationalities and sub-communities ... offers the perfect lifestyle for families, as it is very close to many schools and parks.",
+          "source": "https://www.bayut.com/area-guides/district-14/"
+        },
+        {
+          "quote": "good value for money and peaceful surroundings",
+          "source": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yapı/bakım sorunları (eski yorum)",
+      "body": "Bir kiracı çamaşır odasında su baskını ve 2 gün su kesintisi, başka biri klima sorunları bildirmiş. Yorumlar 2014-2016 eski — gezide bizzat kontrol edin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İnce duvar / gürültü",
+      "body": "'Duvarlar kağıt kadar ince, yan dairedeki herkesin yürüyüşünü duyuyorum, gece 2'de çocuk bağırması' yorumu var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Çevrede canlılık zayıf",
+      "body": "Restoran/kafe yok, en yakın market arabayla. Sizin tercih ettiğiniz canlı sahil bölgesi değil.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1012/diamond-views-1-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan serbest",
+      "body": "Emlak sitesi 'Diamond Views 1'de evcil hayvan serbest' diyor; bir sakin komşu köpeğinden bahsediyor. 3 kediniz için engel yok.",
+      "source_url": "https://www.bayut.com/buildings/diamond-views-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark + güvenlik + resepsiyon",
+      "body": "Her daireye 1 kapalı otopark, 7/24 güvenlik, kapalı devre kamera ve ön masada görevli resepsiyon mevcut.",
+      "source_url": "https://www.bayut.com/buildings/diamond-views-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.053247451782227,
+    "lng": 55.20228958129883
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

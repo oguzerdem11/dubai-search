@@ -1,0 +1,158 @@
+{
+  "building_name": "Neva Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:48:50Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html",
+    "websearch_queries": [
+      "\"Neva Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Neva Residences\" reddit dubai apartment review",
+      "\"Neva Residences\" dubai expat forum review",
+      "\"Neva Residences\" \"site:youtube.com\" tour review",
+      "\"Neva Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Neva Residences\" dubai living tenant review pros cons",
+      "\"Neva Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Neva Residences\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/neva-residences",
+    "developer_page": "https://www.propertyfinder.ae/en/new-projects/tiger-properties/neva-residences"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Neva Residences çok yeni bir bina — Tiger Properties tarafından yapıldı, teslimi Aralık 2025/Mart 2026. Bu yüzden binanın kendisine ait gerçek sakin yorumu HENÜZ YOK. PropertyFinder'da görünen 6 yorum aslında binayla ilgili değil, Jumeirah Village Circle bölgesi geneli hakkında. Yani binanın bakımı, asansörü, kokusu, böcek durumu, yönetimi konusunda hiçbir kanıtlı veri bulunamadı. Bu büyük bir risk: binanın gerçekte nasıl yönetildiğini ancak yerinde görerek anlayabilirsiniz.\n\nBölge (JVC) hakkında sakinler genel olarak olumlu: sakin, yeşil, yürünebilir, her kilometrede bir park, kedi/köpek dostu alanlar, Circle Mall ve bol market/kafe var. Olumsuz taraf: giriş-çıkışlarda yoğun saatlerde ciddi trafik, dar çıkışlar, devam eden inşaatlar ve gürültü. Bir sakin 'evler ödenen kiraya göre çok küçük, bölge pahalılaştı, taşınmayı düşünüyorum' demiş. Ayrıca JVC, iş yerinize (JLT) Marina/JBR'ye göre daha uzak ve toplu taşıma seçeneği zayıf — araba şart.\n\nÖzetle: olanaklar kâğıt üzerinde iyi (kapalı otopark, havuz, spor salonu, çocuk oyun alanı, eşyalı daireler) ama bina kanıtlanmamış. Gezide yönetimi, kokuyu, böceği ve gerçek metrekareyi mutlaka yerinde kontrol edin.",
+  "overall_assessment": "Neva Residences, Tiger Properties'in JVC District 16'da yaptığı 22 katlı, 391 daireli yeni bir bina (teslim Aralık 2025-Mart 2026). Binaya özel sakin yorumu, bakım/koku/böcek verisi henüz mevcut değil — bu yüzden risk değerlendirmesi büyük ölçüde 'bilinmiyor' durumunda. Bölge JVC olumlu sinyaller veriyor (sakin, yeşil, kedi/köpek dostu, mall ve marketler yakın) ama trafik, inşaat gürültüsü ve toplu taşıma eksikliği şikayet konusu. İş yerine (JLT) mesafe Marina'ya göre daha uzak. Gezi öncesi 'kanıtsız bina' uyarısıyla yaklaşılmalı.",
+  "developer": "Tiger Properties",
+  "year_completed": 2026,
+  "developer_year": "Tiger Properties (2026 — inşaat Ocak 2023 başladı, teslim Aralık 2025, tamamlanma Mart 2026)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities include barbecue facilities, covered parking, a gymnasium, a kids' play area, a swimming pool and a walking track.",
+          "source": "https://propsearch.ae/dubai/neva-residences"
+        },
+        {
+          "quote": "There is a fully equipped gym, a swimming pool, a children's play area, a walking trail, and a barbecue area.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/tiger-properties/neva-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        },
+        {
+          "quote": "The community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming ... so many food options, all kinds of cuisines, plus salons, small shops ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        },
+        {
+          "quote": "The community is well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery, creating a pleasant environment for residents.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + eşyalı daireler",
+      "body": "2026'da teslim edilmiş yepyeni bina (Tiger Properties, 22 kat, 391 daire). Daireler eşyalı, kapalı otopark, havuz, spor salonu, çocuk oyun alanı ve yürüyüş parkuru var.",
+      "source_url": "https://propsearch.ae/dubai/neva-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Bölge kedi/köpek dostu",
+      "body": "JVC sakinleri bölgenin yürünebilir, yeşil ve evcil hayvan dostu olduğunu, her kilometrede park ve köpek dolaştırma alanı bulunduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK — kanıtsız",
+      "body": "Bina yeni teslim olduğu için bakım, koku, böcek, asansör ve yönetim hakkında hiçbir gerçek sakin geri bildirimi bulunamadı. PF'deki yorumlar binayı değil, JVC bölgesini anlatıyor. Gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat gürültüsü",
+      "body": "Sakinler giriş-çıkışta yoğun saat trafiğinden, dar çıkışlardan, devam eden inşaatlardan ve toplu taşıma eksikliğinden şikayetçi. Bir sakin evlerin kiraya göre küçük olduğunu, taşınmayı düşündüğünü söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-neva-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069103240966797,
+    "lng": 55.21466064453125
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/tiger-properties\">Tiger Properties</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/neva-residences",
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "building_name": "Luxury 2BR | JBR Beach | Sea View",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T14:16:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-luxury-2br-jbr-beach-sea-view.html",
+    "websearch_queries": [
+      "\"Luxury 2BR | JBR Beach | Sea View\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Luxury 2BR | JBR Beach | Sea View\" reddit dubai apartment review",
+      "\"Luxury 2BR | JBR Beach | Sea View\" dubai expat forum review",
+      "\"Luxury 2BR | JBR Beach | Sea View\" \"site:youtube.com\" tour review",
+      "\"Luxury 2BR | JBR Beach | Sea View\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Luxury 2BR | JBR Beach | Sea View\" dubai living tenant review pros cons",
+      "\"Luxury 2BR | JBR Beach | Sea View\" Jumeirah Beach Residence parking elevator noise",
+      "\"Luxury 2BR | JBR Beach | Sea View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu ilan belirli bir binanın değil, genel bir reklam başlığının (\"JBR sahil, deniz manzaralı lüks 2+1\") kaydı. JBR aslında 40 kuleden (Amwaj, Bahar, Murjan, Rimal, Sadaf, Shams kümeleri) oluşan bir sahil bölgesi; bu yüzden tek bir binaya ait kesin yorum/bakım geçmişi çıkarılamıyor. Hangi kuleye bakıldığı netleşmeden değerlendirme bölge geneliyle sınırlı kalıyor.\n\nEN ÖNEMLİ UYARI: JBR bölgesi EVCİL HAYVAN YASAĞI olan bir yer. Üç farklı kaynak (Expat Echo Dubai, Emirates 24/7 haberi ve bölge kuralları) bina yönetiminin akvaryum dışında hiçbir evcil hayvana izin vermediğini, sakinlere kedi/köpeklerini çıkarmaları için resmi uyarı gönderildiğini ve tekrarda belediyeye/güvenliğe devredildiğini doğruluyor. 3 kediniz olduğu için bu bölge sizin için en baştan elenir.\n\nBölge canlılık açısından Dubai'nin en hareketli sahil noktalarından: The Walk yürüyüş yolu, plaj, restoranlar, tramvay ve metro yakın. Ancak sakin yorumlarında bazı kulelerde hamamböceği, lağım kokusu, gece 01:00'de çöp kamyonu gürültüsü ve zayıf havalandırma şikayetleri var (kuleden kuleye değişiyor). Sahil ve manzara cazip olsa da kedi yasağı bu bölgeyi sizin haneniz için kullanılamaz kılıyor.",
+  "overall_assessment": "JBR, Dubai Properties tarafından geliştirilen, 2010'da tamamlanan büyük bir sahil yerleşimi; canlılık ve konum güçlü ancak bölge genelinde uygulanan kesin evcil hayvan yasağı 3 kedili hane için eleyici. Belirli kule bilgisi olmadığı için bakım/koku verisi bölge geneliyle sınırlı ve karışık.",
+  "developer": "Dubai Properties",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties (Dubai Holding iştiraki), 2002'de başlatıldı, 2010'da tamamlandı. JBR 40 kuleden oluşan tek fazlı en büyük konut projesiydi.",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a pet free community... an owner or resident shall not allow pets of any kind in his unit, save for aquariums.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "A 'final' reminder to remove pets from their apartments has been served on residents of the 36 residential towers in JBR by Dubai Properties Group.",
+          "source": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+        },
+        {
+          "quote": "The residential towers themselves do not allow pets.",
+          "source": "https://www.propertyfinder.ae/blog/jbr-parking/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One review mentions bathroom clogging, broken exhaust, sewage odor, and cockroaches crawling in the apartment.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Garbage collection occurring around 1:00 a.m.; garbage management is noted as a big problem; very bad AC system with poor air circulation.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Walkable access to Dubai Marina, The Walk at JBR, direct connectivity via Dubai Tram and Metro; 1.7 km white sand beach with dining, boutiques and outdoor activities.",
+          "source": "https://www.tripadvisor.in/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "JBR is one of the most popular beachfront living areas in Dubai.",
+          "source": "https://www.espace.ae/living-in-dubai/jumeirah-beach-residence-area-guide/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Vibrant beachfront community; mix of long-term residents and tourist short-lets, upscale international profile.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (eleyici)",
+      "body": "JBR bölgesi akvaryum dışında hiçbir evcil hayvana izin vermiyor; bina yönetimi sakinlere kedilerini çıkarmaları için uyarı gönderiyor, tekrarda belediye/güvenliğe devrediyor. 3 kedili hane için kesin eleyici.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Bazı kulelerde koku/böcek ve gece gürültüsü",
+      "body": "Sakin yorumlarında hamamböceği, lağım kokusu, gece 01:00 çöp kamyonu gürültüsü ve zayıf havalandırma şikayetleri var; kuleden kuleye değişiyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Belirsiz bina",
+      "body": "Bu kayıt belirli bir kule değil, genel reklam başlığı. JBR 40 kuleden oluşuyor; bina-özel veri çıkarılamadı.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve canlılık güçlü",
+      "body": "Plaj, The Walk yürüyüş yolu, restoranlar, tramvay ve metro yakın; Dubai'nin en canlı sahil bölgelerinden.",
+      "source_url": "https://www.espace.ae/living-in-dubai/jumeirah-beach-residence-area-guide/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072222279941,
+    "lng": 55.126414561542
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.25,
+    "scores_mean": 3.25,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

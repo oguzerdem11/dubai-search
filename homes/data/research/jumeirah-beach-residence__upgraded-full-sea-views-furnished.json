@@ -1,0 +1,160 @@
+{
+  "building_name": "Upgraded | Full Sea Views | Furnished",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:15:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-upgraded-full-sea-views-furnished.html",
+    "websearch_queries": [
+      "\"Upgraded | Full Sea Views | Furnished\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Upgraded | Full Sea Views | Furnished\" reddit dubai apartment review",
+      "\"Upgraded | Full Sea Views | Furnished\" dubai expat forum review",
+      "\"Upgraded | Full Sea Views | Furnished\" \"site:youtube.com\" tour review",
+      "\"Upgraded | Full Sea Views | Furnished\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Upgraded | Full Sea Views | Furnished\" dubai living tenant review pros cons",
+      "\"Upgraded | Full Sea Views | Furnished\" Jumeirah Beach Residence parking elevator noise",
+      "\"Upgraded | Full Sea Views | Furnished\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 25
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu kayıt gerçek bir bina değil — PropertyFinder ilan başlığı ('Upgraded | Full Sea Views | Furnished' = 'Yenilenmiş | Tam Deniz Manzarası | Eşyalı') yanlışlıkla bina adı olarak alınmış. Hangi kuleye ait olduğu belirsiz; aşağıdaki değerlendirme JBR (Jumeirah Beach Residence) bölgesinin geneli için geçerlidir, bu spesifik daire için DEĞİL. Gerçek bina adı (Rimal, Bahar, Sadaf, Murjan, Amwaj, Shams gibi kümeden hangi kule) öğrenilmeden bina-seviyesi puan verilemez.\n\nJBR genelinde sakinler (FlatReviews'da ortalama 3,4/5, 25 değerlendirme) iki ayrı şeyden bahsediyor: konum ve canlılık mükemmel (plaj, yürüyüş yolu 'The Walk', restoranlar kapı önünde), ama bina bakımı ve kanalizasyon kokusu ciddi şikayet konusu. Bir sakin 'sabah 7 ve akşam 7'de dayanılmaz kanalizasyon kokusu' yazmış; başkaları otoparkta su baskını ve 'yağlı pis kokulu su' bildirmiş.\n\nKARAR: Bu ilan, doğru bina adı tespit edilip o kulenin yorumları ayrıca araştırılmadan değerlendirilemez. Gezi öncesi mutlaka satıcıdan/ilan sahibinden hangi JBR kulesi ve kaçıncı kat olduğu öğrenilmeli; sonra o bina için ayrı research yapılmalı.",
+  "overall_assessment": "Kayıt gerçek bina değil, JBR ilan başlığı. JBR bölgesi konum/canlılık açısından Dubai'nin en iyilerinden (plaj, The Walk, restoran, ulaşım) ancak bölge genelinde kanalizasyon kokusu, zayıf bakım ve otopark su baskını şikayetleri yaygın (FlatReviews 3,4/5). Geliştirici Dubai Properties, 2002 lansman, ~2007 teslim. Spesifik kule bilinmeden bina-seviyesi puan güvenilir değil; doğru kule adı öğrenilip ayrıca araştırılmalı.",
+  "developer": "Dubai Properties",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties (2002 lansman, yaklaşık 2007 teslim — bazı kaynaklar 2010 diyor, kümeye göre değişir)",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "flooded parking, AC water dripping on cars; one of the dirtiest parkings I've ever seen",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Parking garage flooding with oily stinky water",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "no pets allowed (bir sakin yorumu; JBR'da politika kuleye göre değişir, teyit gerek)",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "unbearable stench of sewage - 7am and 7pm... thick vile stench",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "One tenant reported bathroom clogging, broken exhaust, sewage odor, and cockroaches crawling in their unit",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "common pest problems in JBR include bed bugs, cockroaches, mosquitoes, and rodents",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "security are not helpful... answer is always, I am not allowed; no maintenance communication system at security desks",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "1.7 km long waterfront community on the Persian Gulf coast; The Walk promenade, beach, restaurants and retail at ground level",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "JBR lifestyle: beachfront promenade, dining and attractions",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents include families, couples, and singles from Australia, UK, Canada, India, Egypt and other nations",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina değil — yanlış ad",
+      "body": "'Upgraded | Full Sea Views | Furnished' bir ilan başlığı, bina adı değil. Hangi JBR kulesi olduğu belirsiz. Bina-seviyesi araştırma doğru kule adı öğrenilmeden yapılamaz.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-upgraded-full-sea-views-furnished.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu (bölge geneli)",
+      "body": "JBR sakinleri sabah/akşam dayanılmaz kanalizasyon kokusu ve dairede hamamböceği bildirmiş. Kalite eleyici risk — gezide drenajı koklamak şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su baskını ve kötü bakım",
+      "body": "Otoparkta su baskını, araçlara klima suyu damlaması, zayıf bina bakımı şikayetleri yaygın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve canlılık üst düzey",
+      "body": "Plaj, The Walk yürüyüş yolu, restoranlar ve mağazalar kapı önünde — Dubai'nin en canlı sahil bölgelerinden.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 27,
+    "pf_review_count": 25,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

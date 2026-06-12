@@ -1,0 +1,161 @@
+{
+  "building_name": "Binghatti Orchid",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:06:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html",
+    "websearch_queries": [
+      "\"Binghatti Orchid\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Orchid\" reddit dubai apartment review",
+      "\"Binghatti Orchid\" dubai expat forum review",
+      "\"Binghatti Orchid\" \"site:youtube.com\" tour review",
+      "\"Binghatti Orchid\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Orchid\" dubai living tenant review pros cons",
+      "\"Binghatti Orchid\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Orchid\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/binghatti-orchid/ (404 — bina sayfası henüz açılmamış)",
+    "lived_ae": "https://www.lived.ae/property/binghatti-orchid (404 — doğrulanmış kiracı yorumu yok)",
+    "famproperties_faq": "https://famproperties.com/faqs/binghatti-orchid",
+    "booking_com": "https://www.booking.com/hotel/ae/binghatti-orchid-glamorous-one-bedroom-in-jvc.html"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Orchid çok yeni bir bina — 19 Aralık 2024'te teslim edildi. Bu yüzden binanın kendisi hakkında henüz hiç sakin yorumu yok. PropertyFinder yorum sayfasındaki 6 yorum binayla ilgili değil, sadece Jumeirah Village Circle bölgesi hakkında. Yani binanın bakımı, böcek/koku durumu, yönetim kalitesi hakkında kanıtlı bilgi yok — bunları ancak gezide yerinde görerek anlarsınız.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, güvenli, yeşil ve yürünebilir; içinde Circle Mall, marketler, kafeler ve her kilometrede bir park var. Birçok kişi 'her ihtiyacın ayağına geliyor' diyor ve bölgenin kedi/köpek dostu olduğunu, park alanlarında köpek gezdirme yerleri bulunduğunu belirtiyor. En sık şikayet ise giriş-çıkış saatlerindeki trafik ve dar çıkış yolları; bir sakin 'kiralar çok pahalılaştı, evler kiraya göre çok küçük, taşınmayı düşünüyorum' demiş.\n\nDikkat edilmesi gereken iki nokta var. Birincisi: Booking.com'daki kısa dönem kiralık ilanında 'evcil hayvan yasak' yazıyor — ama bu ilanı işleten kişinin kendi kuralı olabilir, binanın resmi kuralı olmayabilir. 3 kediniz için bu KESİNLİKLE bina yönetimine sorulmalı. İkincisi: bina çok yeni olduğu için 'kötü yorum yok' demek 'iyi bina' demek değil — sadece henüz test edilmemiş demek. Yeni binalarda ilk yıl bakım ve teslim kusurları (su sızıntısı, klima, asansör ayarı) çıkabilir.",
+  "overall_assessment": "Binghatti Developers tarafından yapılan, Aralık 2024'te teslim edilmiş yeni bir kule (JVC District 10, yaklaşık 303 daire). Binaya özel sakin geri bildirimi henüz yok; mevcut yorumların tamamı JVC bölgesi geneliyle ilgili. Bölge sakin, yeşil ve olanak açısından zengin ama giriş-çıkış trafiği zayıf yönü. Evcil hayvan politikası çelişkili (kısa dönem ilanında yasak yazıyor) ve mutlaka bina yönetimine doğrulatılmalı; bakım/böcek/koku konusunda kanıt olmadığı için gezide yerinde kontrol şart.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2024,
+  "developer_year": "Binghatti Developers — 19 Aralık 2024 teslim edildi (JVC District 10, ~25 katlı, yaklaşık 303 daire).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The property offers free private parking, and there is one private parking spot per unit.",
+          "source": "https://www.booking.com/hotel/ae/binghatti-orchid-glamorous-one-bedroom-in-jvc.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Binghatti Orchid according to the property's policies listed on Booking.com.",
+          "source": "https://www.booking.com/hotel/ae/binghatti-orchid-glamorous-one-bedroom-in-jvc.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks ... loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina 19 Aralık 2024 teslim — koku/böcek/küf ile ilgili hiçbir sakin yorumu bulunamadı (kanıt yok, bina çok yeni).",
+          "source": "https://famproperties.com/faqs/binghatti-orchid"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "You'll find a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood, so there's rarely a need to go elsewhere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+        },
+        {
+          "quote": "Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes... There's always something going on, but it never feels too busy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (Aralık 2024)",
+      "body": "Binghatti Developers tarafından 19 Aralık 2024'te teslim edildi. Her şey yeni — modern olanaklar (havuz, jakuzi, sauna/buhar odası, spor salonu, tenis kortu). Eski binalardaki yıpranma sorunları henüz yok.",
+      "source_url": "https://famproperties.com/faqs/binghatti-orchid"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — DOĞRULAT",
+      "body": "Booking.com kısa dönem ilanında 'evcil hayvan yasak' yazıyor; ancak bu ilanı işleten kişinin kendi kuralı olabilir, binanın resmi kuralı olmayabilir. JVC bölgesi genelde kedi/köpek dostu. 3 kediniz için bina yönetimine MUTLAKA yazılı teyit aldırın.",
+      "source_url": "https://www.booking.com/hotel/ae/binghatti-orchid-glamorous-one-bedroom-in-jvc.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için bakım, böcek/koku, yönetim kalitesi hakkında kanıtlı bilgi yok. 'Kötü yorum yok' = 'iyi bina' değil; sadece henüz test edilmemiş. Yeni binalarda ilk yıl teslim kusurları (sızıntı, klima, asansör) çıkabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Sakinler bölgenin en zayıf yönü olarak yoğun saatlerdeki giriş-çıkış trafiğini ve dar çıkış yollarını gösteriyor. Bir sakin sürekli inşaat ve artan kiralar nedeniyle taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-orchid.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.061275482177734,
+    "lng": 55.20249557495117
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-orchid",
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

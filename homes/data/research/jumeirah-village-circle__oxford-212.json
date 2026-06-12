@@ -1,0 +1,166 @@
+{
+  "building_name": "Oxford 212",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:15:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html",
+    "websearch_queries": [
+      "\"Oxford 212\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Oxford 212\" reddit dubai apartment review",
+      "\"Oxford 212\" dubai expat forum review",
+      "\"Oxford 212\" \"site:youtube.com\" tour review",
+      "\"Oxford 212\" Jumeirah Village Circle maintenance management complaint",
+      "\"Oxford 212\" dubai living tenant review pros cons",
+      "\"Oxford 212\" Jumeirah Village Circle parking elevator noise",
+      "\"Oxford 212\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Oxford 212, Jumeirah Village Circle'da (JVC) İman Developers'ın 2023'te tamamladığı yeni, 7 katlı küçük bir bina. Yeni olduğu için bina-spesifik sakin yorumu çok az — PropertyFinder yorum sayfasındaki 6 değerlendirme binayı değil, JVC bölgesini anlatıyor. Bu yüzden binanın içiyle ilgili (asansör, bakım, koku, böcek, resepsiyon) doğrulanmış bilgi YOK; gezide birebir kontrol şart.\n\nBölge tarafında JVC sakinleri çoğunlukla olumlu: sakin, yeşil, yürünebilir, içinde Circle Mall + Nesto market + bol kafe-restoran olan kendine yeten bir mahalle. En çok övülen yan, parkların çokluğu ve kedi/köpek dostu olması (sakinler 'dog-friendly spots' ve 'pet-friendly perks' diyor). En çok şikâyet edilen konu giriş-çıkıştaki trafik: tek ve dar çıkış nedeniyle sabah/akşam saatlerinde yoğunluk yaşanıyor, bir sakin bu yüzden taşınmayı düşündüğünü yazmış. Toplu taşıma da zayıf, araba şart.\n",
+  "overall_assessment": "Oxford 212, İman Developers'ın 2023'te bitirdiği yeni bir JVC binası.  Olanaklar iyi ve bölge yaşanabilir, yeşil ve kedi/köpek dostu; ancak bina yeni olduğu için bağımsız sakin yorumu yok — bakım, koku, böcek, asansör ve resepsiyon konularında doğrulanmış kanıt bulunamadı, bu konular gezide birebir kontrol edilmeli.  Bölgenin en bilinen sorunu giriş-çıkış trafiği ve toplu taşıma eksikliği.",
+  "developer": "Iman Developers",
+  "year_completed": 2023,
+  "developer_year": "Iman Developers (2023 — inşaat Ağustos 2021'de başladı, Şubat 2023'te tamamlandı; 7 katlı, 212 daire)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: Yes, dedicated parking included",
+          "source": "https://propsearch.ae/dubai/oxford-212"
+        },
+        {
+          "quote": "The apartment features parking on-site, an outdoor swimming pool, and an elevator.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/iman-developers/oxford-212"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        },
+        {
+          "quote": "The community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Yapılan aramalarda Oxford 212 binasına özel koku, küf, hamamböceği veya drenaj şikâyeti bulunamadı; bina 2023'te tamamlandı, geçmiş veri yok.",
+          "source": "https://propsearch.ae/dubai/oxford-212"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Double-height elegantly styled lobby (çift kat yüksekliğinde lobi var ama 7/24 resepsiyon/concierge doğrulanamadı).",
+          "source": "https://propsearch.ae/dubai/oxford-212"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023) + iyi olanaklar",
+      "body": "İman Developers tarafından 2023'te tamamlandı. Soğutmalı havuz, jimnastik salonu, çocuk oyun alanı, açık hava sineması, BBQ, çift kat lobi ve kapalı otopark mevcut. Yeni olması koku/böcek geçmişinin henüz oluşmamış olması anlamına gelebilir (avantaj ama garanti değil).",
+      "source_url": "https://www.imandevelopers.com/iman-properties/oxford-212"
+    },
+    {
+      "kind": "green",
+      "title": "JVC kedi/köpek dostu bölge",
+      "body": "Sakinler bölgenin kilometrede bir park, köpek gezdirme alanları ve 'pet-friendly perks' sunduğunu yazıyor. Ancak binanın kendi evcil hayvan kuralı doğrulanamadı — yönetime teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği + zayıf toplu taşıma",
+      "body": "JVC sakinleri tek/dar çıkış nedeniyle sabah-akşam yoğun trafikten şikâyetçi; bir sakin bu yüzden taşınmayı düşündüğünü yazmış. Metro/otobüs zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oxford-212.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-spesifik sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için bakım, asansör, koku, böcek ve resepsiyon hakkında bağımsız doğrulanmış yorum bulunamadı. Bu konular gezide birebir kontrol edilmeli (drenajı kokla, asansörü dene, resepsiyon var mı sor).",
+      "source_url": "https://propsearch.ae/dubai/oxford-212"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067638397216797,
+    "lng": 55.206661224365234
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/iman-developers\">Iman Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/oxford-212",
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

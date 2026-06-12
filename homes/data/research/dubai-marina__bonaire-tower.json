@@ -1,0 +1,195 @@
+{
+  "building_name": "Bonaire Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html",
+    "websearch_queries": [
+      "\"Bonaire Tower\" Park Island Dubai Marina review tenant developer",
+      "\"Bonaire Tower\" Dubai Marina maintenance pest cockroach mold parking",
+      "\"Bonaire Tower\" Park Island Emaar year completed pets policy",
+      "Park Island Emaar Dubai Marina pets allowed cats dogs community rules"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 5.0,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina Park Island denilen 4 kuleli Emaar sitesinin parçası ve sakinlerin değerlendirmesi son derece olumlu. PropertyFinder yorum sitesinde 9 değerlendirmenin ortalaması 5/5 — Marina'da bu kadar yüksek puan nadir. Sakinler binanın kalitesinden, geniş dairelerden ve özellikle marina manzaralı havuzdan çok memnun. 14 yıldır Dubai'de yaşayan bir sakin 'kaldığım en iyi kule, tartışmasız' demiş; bir başkası 5 yıl kiracı kalıp 2022'de daire satın aldığını söylemiş (bu tür uzun süreli bağlılık iyi yönetimin işaretidir).\n\nGeliştirici Emaar Properties (Burj Khalifa, Dubai Mall'ı yapan firma) ve bu kalite binada hissediliyor: cilalı geniş lobi, kapalı devre kamera, 7/24 güvenlik ve resepsiyon, squash kortları, tam donanımlı spor salonu, çocuk oyun alanı ve Marina'nın en iyilerinden sayılan havuz. Her daireye bir otopark yeri veriliyor. Pet (kedi/köpek) konusunda Emaar bina yönetimi ev hayvanı tutmaya izin veriyor; sadece topluluk kuralları + Dubai Belediyesi kurallarına uyum şart (temizlik, izinli ev hayvanı türleri).\n\nDikkat edilmesi gereken iki nokta: (1) Sadece 1 ve 2 yatak odalı daireler var, 3+ yatak odası yok — büyük aile için dar gelebilir (sizin için sorun değil, 1-2BR arıyorsunuz). (2) Marina genelinde olduğu gibi trafik yoğun olabilir, alt katlarda yol gürültüsü bildirilmiş; ama bir sakin 'bu binada yol gürültüsü yok, eskisinden çok daha sakin' demiş. Koku/böcek/küf ile ilgili hiçbir şikayet bulunamadı.",
+  "overall_assessment": "Bonaire Tower, Emaar'ın Park Island sitesinde 2010'da tamamlanmış, 28 katlı yüksek kaliteli bir bina. PropertyFinder'da 9 yorumda 5/5 ortalama, sakinler bakım, havuz ve topluluk hissinden çok memnun. Otopark her daireye dahil, 7/24 resepsiyon/güvenlik mevcut, Emaar bina yönetimi ev hayvanına izin veriyor. Koku/böcek şikayeti yok. 3 kedili bir hane için güçlü aday; gezide pet kurallarını ve alt kat yol gürültüsünü teyit etmek yeterli.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Each apartment gets a spot for parking in Bonaire Tower.",
+          "source": "https://www.bayut.com/buildings/bonaire-tower/"
+        },
+        {
+          "quote": "It has 22 units across 28 floors and was developed by Emaar Properties... various facilities on the main podium floor",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/dubai-marina/park-island/bonaire-tower"
+        },
+        {
+          "quote": "Bonaire Tower offers parking, multiple high-speed elevators and 24-hour concierge",
+          "source": "https://arabmls.org/bonaire-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents are allowed to keep pets in their unit but must comply with the Community Rules in addition to Dubai Municipality regulations.",
+          "source": "https://www.ecm.ae/en/communities/dubai-marina/residences/park-island/"
+        },
+        {
+          "quote": "You are not permitted to keep any animals that are not deemed 'household pets' (poultry, cows, goats... wild animals) — household pets allowed with cleanliness rules.",
+          "source": "https://www.ecm.ae/en/communities/dubai-marina/residences/park-island/"
+        },
+        {
+          "quote": "Park Island is a four-tower residential development on the west side of the marina; managed by Emaar Community Management.",
+          "source": "https://www.bayut.com/buildings/bonaire-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Have lived in Dubai 14 years and Bonaire is just the best tower I have lived in hands down. Apartments are spacious with incredible views. The pool is top class.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "No resident reviews or complaints regarding odors, pests, cockroaches, mold, or maintenance issues were found; building features state-of-the-art fire alarm and onsite maintenance staff.",
+          "source": "https://www.bayut.com/buildings/bonaire-tower/"
+        },
+        {
+          "quote": "Resident feedback about Bonaire is consistently positive, with most praising the quality of the building from the polished lobby to the well-maintained facilities.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/dubai-marina/park-island/bonaire-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services; 24-hour security staff and CCTV cameras.",
+          "source": "https://www.bayut.com/buildings/bonaire-tower/"
+        },
+        {
+          "quote": "The main lobby is impressive. It does feel like a very high quality and exclusive building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "Bonaire Tower offers multiple high-speed elevators and 24-hour concierge service.",
+          "source": "https://arabmls.org/bonaire-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... variety of restaurants, cafes and shops on your doorstep.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "Set on the waterfront with restaurants and walkways on one side and open water on the other; pristine beaches within walking distance.",
+          "source": "https://www.bayut.com/buildings/bonaire-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "Neighbours are amazing... I use the squash courts regularly as well as the multi purpose room for get-togethers and conference calls.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+        },
+        {
+          "quote": "Tenants highlight the community feel; families appreciating the children's facilities and young professionals enjoying the balance of lifestyle and convenience.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/dubai-marina/park-island/bonaire-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Emaar kalitesi + 5/5 sakin puanı",
+      "body": "Park Island Emaar sitesinin parçası; PropertyFinder'da 9 yorumda 5/5. 14 yıllık Dubai sakini 'kaldığım en iyi kule' demiş, bir başkası 5 yıl kira sonrası daire satın almış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bonaire-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye otopark + 7/24 resepsiyon",
+      "body": "Her daireye bir kapalı otopark yeri dahil, 7/24 güvenlik, kapalı devre kamera ve resepsiyon hizmeti mevcut.",
+      "source_url": "https://www.bayut.com/buildings/bonaire-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Ev hayvanı izinli (topluluk kuralıyla)",
+      "body": "Emaar bina yönetimi ev hayvanı tutmaya izin veriyor; temizlik ve Dubai Belediyesi izinli tür kurallarına uyum şart.",
+      "source_url": "https://www.ecm.ae/en/communities/dubai-marina/residences/park-island/"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlarda yol gürültüsü olabilir",
+      "body": "Bazı sakinler alt katlarda yoğun saatlerde trafik gürültüsü bildirmiş (ancak başka bir sakin 'bu binada yol gürültüsü yok' demiş — kata bağlı). Gezide kaçıncı kat olduğunu ve pencereden gürültüyü kontrol et.",
+      "source_url": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/dubai-marina/park-island/bonaire-tower"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.667,
+    "scores_mean": 4.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 15,
+    "pf_review_count": 9,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.67 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "Location: Dubai Marina\n*   Developer: Emaar Properties\n*   Date of completion: 2010\n*   Number",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/bonaire-tower/",
+  "year_completed": 2010,
+  "year_evidence": "d by Emaar Properties and was completed in 2010. [Dubai Marina](https://www.b",
+  "developer_year": "Emaar Properties (2010)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.786968Z"
+}

@@ -1,0 +1,143 @@
+{
+  "building_name": "Movenpick Jumeirah Lakes Towers",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:34:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-movenpick-jumeirah-lakes-towers.html",
+    "websearch_queries": [
+      "\"Movenpick Jumeirah Lakes Towers\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Movenpick Jumeirah Lakes Towers\" reddit dubai apartment review",
+      "\"Movenpick Jumeirah Lakes Towers\" dubai expat forum review",
+      "\"Movenpick Jumeirah Lakes Towers\" \"site:youtube.com\" tour review",
+      "\"Movenpick Jumeirah Lakes Towers\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Movenpick Jumeirah Lakes Towers\" dubai living tenant review pros cons",
+      "\"Movenpick Jumeirah Lakes Towers\" Jumeirah Lake Towers parking elevator noise",
+      "\"Movenpick Jumeirah Lakes Towers\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında bir OTEL — Mövenpick Hotel Jumeirah Lakes Towers (Accor zinciri). Uzun süreli kiralık daire değil, otel ve günlük/aylık konaklama sunan bir tesis. Bu yüzden uzun süreli oturan kiracılardan gelen yorum (bakım, böcek, koku, asansör gibi günlük yaşam geri bildirimi) bulunamadı. PropertyFinder'da bu bina için hiç sakin değerlendirmesi yok.\n\nElimizdeki tüm yorumlar otel müşterilerinden geliyor (TripAdvisor, Booking, Expedia). Bunlar genel olarak olumlu: odalar temiz ve konforlu, personel güler yüzlü, kahvaltı iyi, metro istasyonu hemen yanında ve konum çok merkezi. Olumsuz tek belirgin nokta, yakındaki caminin hoparlöründen gelen ezan sesinin odalarda net duyulması ve havuz servisinde bekleme. Otel olduğu için temizlik/housekeeping standardı yüksek görünüyor.\n",
+  "overall_assessment": "Mövenpick Jumeirah Lakes Towers, JLT Cluster A'da 43 katlı bir otel binasıdır (residential apartman değil).  Otel müşteri yorumları olumlu (temizlik, personel, konum, metro yakınlığı) fakat uzun süreli oturan kiracı geri bildirimi yok.  Cami hoparlöründen gelen ses tek dikkat çeken şikayet.",
+  "developer": "Laguna Tower Residence",
+  "year_completed": "2013",
+  "developer_year": "Laguna Tower Residence / mimari danışman RNL Design. Otel 2013'te açıldı (propsearch'te tamamlanma Mart 2021 olarak da geçiyor, çelişkili). JLT Cluster A, 43 kat.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Parking available with units; hotel has dedicated guest/valet parking.",
+          "source": "https://propsearch.ae/dubai/movenpick-hotel-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Rooms are often praised for cleanliness and comfort; housekeeping standards high.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d5667617-Reviews-Movenpick_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Cleanliness highly rated across guest reviews.",
+          "source": "https://www.booking.com/reviews/ae/hotel/mapvenpick-jumeirah-lakes-towers.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Hotel with 24-hour front desk / reception staff.",
+          "source": "https://movenpick.accor.com/en/middle-east/uae/dubai/dubai-jumeirah-lakes-towers.html"
+        },
+        {
+          "quote": "Staff extremely nice and accommodating, attentive service.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d5667617-Reviews-Movenpick_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Right next to a metro station making it super convenient; one of the most dynamic locations in Dubai - Jumeirah Lakes Towers, just off Sheikh Zayed Road.",
+          "source": "https://movenpick.accor.com/en/middle-east/uae/dubai/dubai-jumeirah-lakes-towers.html"
+        },
+        {
+          "quote": "Location convenient to Dubai's attractions; lakes, restaurants and bars in adjacent properties.",
+          "source": "https://propsearch.ae/dubai/movenpick-hotel-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Cami hoparlör sesi odalarda duyuluyor",
+      "body": "Otel müşterileri yakındaki caminin ezan sesinin odalarda net duyulduğunu belirtmiş — gürültüye duyarlıysanız dikkat.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d5667617-Reviews-Movenpick_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Metro istasyonuna bitişik, çok merkezi konum",
+      "body": "JLT Cluster A, Sheikh Zayed Yolu kenarında; metro istasyonu hemen yanında. Çevrede göl, restoran ve barlar.",
+      "source_url": "https://movenpick.accor.com/en/middle-east/uae/dubai/dubai-jumeirah-lakes-towers.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek temizlik ve personel memnuniyeti",
+      "body": "Otel müşteri yorumları temizlik, konfor ve güler yüzlü personel açısından çok olumlu.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/mapvenpick-jumeirah-lakes-towers.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.065885543823242,
+    "lng": 55.13824462890625
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.25,
+    "scores_mean": 4.25,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.25 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

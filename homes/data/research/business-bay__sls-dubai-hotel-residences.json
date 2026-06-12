@@ -1,0 +1,174 @@
+{
+  "building_name": "SLS Dubai Hotel & Residences",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:34:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-sls-dubai-hotel-residences.html",
+    "websearch_queries": [
+      "\"SLS Dubai Hotel & Residences\" Business Bay review smell pest cockroach mold",
+      "\"SLS Dubai Hotel & Residences\" reddit dubai apartment review",
+      "\"SLS Dubai Hotel & Residences\" dubai expat forum review",
+      "\"SLS Dubai Hotel & Residences\" \"site:youtube.com\" tour review",
+      "\"SLS Dubai Hotel & Residences\" Business Bay maintenance management complaint",
+      "\"SLS Dubai Hotel & Residences\" dubai living tenant review pros cons",
+      "\"SLS Dubai Hotel & Residences\" Business Bay parking elevator noise",
+      "\"SLS Dubai Hotel & Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "SLS Dubai, Business Bay'de 2020'de tamamlanmış 75 katlı bir otel-rezidans kulesi. World of Wonders firması yaptı; içinde otel odaları, otel daireleri ve normal kiralık daireler bir arada (toplam 946 birim). Sheikh Zayed Yolu ve Dubai Kanalı kenarında, Dubai Mall ve Downtown'a 12-15 dakika; resepsiyon (24 saat), kapalı otopark (her daireye bir yer), birden fazla havuz, spa ve Technogym salonu var. Lüks ve bakımlı bir yapı; otel tarafındaki yorumlar genelde 'tertemiz oda, dikkatli hizmet' diyor, ciddi koku/böcek/küf şikayeti bulunamadı.\n\nANCAK bu bina sizin için uygun değil: tesis kedi kabul etmiyor. Resmî evcil hayvan kuralında yalnızca tek bir küçük köpeğe (max 9 kg, 1.000 AED depozito) izin var, kediler açıkça yasak. Sizin 3 kediniz olduğu için bu kesin eleyici bir engel.\n\nAyrıca burası klasik bir konut binası değil, ağırlıklı otel/serviced-apartment mantığında işliyor; aidat ve yaşam maliyeti yüksek, ortam 'iş odaklı, geçici' ve güçlü bir komşuluk/aile topluluğu hissi zayıf. Tüm Business Bay yorumcuları yoğun saatlerde trafiğin sıkıştığını söylüyor. Konum ve olanaklar çok iyi olsa da kedi yasağı tek başına bu binayı listeden çıkarıyor.",
+  "overall_assessment": "SLS Dubai, konum ve olanak açısından güçlü (Downtown'a yakın, çok sayıda havuz/spa/salon, her daireye otopark, 24 saat resepsiyon) lüks bir otel-rezidans karması olsa da, hane için kesin eleyici bir engel taşıyor: tesis kedi kabul etmiyor (yalnızca tek küçük köpeğe izin). 3 kedili hane için uygun değil. Ayrıca otel ağırlıklı işletme modeli, yüksek maliyet ve zayıf topluluk hissi ek dezavantajlar.",
+  "developer": "World of Wonders Real Estate Development",
+  "year_completed": 2020,
+  "developer_year": "World of Wonders Real Estate Development (2020)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Five basement levels with one parking bay per unit; two-bedroom duplexes receive two bays. Visitor parking available outside the tower.",
+          "source": "https://www.bayut.com/buildings/sls-dubai-hotel-residence/"
+        },
+        {
+          "quote": "The property offers free parking.",
+          "source": "https://www.expedia.com/Dubai-Hotels-SLS-Dubai-Hotel-Residences.h63852448.Hotel-Information"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "SLS Dubai does not allow cats. SLS Dubai welcomes small dogs, with only one dog per room permitted with a maximum weight of 9 kg.",
+          "source": "https://www.bringfido.com/lodging/1344144"
+        },
+        {
+          "quote": "Pets must be kept on a leash in public areas and are not permitted in restaurants, bars, or by the pool, in line with Dubai Municipality regulations.",
+          "source": "https://www.booking.com/hotel/ae/sls-dubai-residences.html"
+        },
+        {
+          "quote": "Pet policy lists small dog allowance only (refundable deposit AED 1,000), no cat allowance.",
+          "source": "https://www.travelmyth.co.uk/Middle-East/Hotels/dog_friendly"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Guests commend the spotless rooms, attentive service, and extensive amenities — no drainage, mold or cockroach complaints surfaced in searches.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d23169343-Reviews-SLS_Dubai_Hotel_Residences-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are available in the main lobby; 24-hour CCTV security along with regular maintenance services.",
+          "source": "https://www.bayut.com/buildings/sls-dubai-hotel-residence/"
+        },
+        {
+          "quote": "SLS Dubai has 24-hour CCTV security along with regular maintenance services.",
+          "source": "https://www.bayut.com/mybayut/sls-dubai-hotel-residences-guide/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are loads of cafés, gyms, and restaurants, and the canal side is genuinely a highlight, especially in the cooler months when it's great for a walk or even cycling.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-sls-dubai-hotel-residences.html"
+        },
+        {
+          "quote": "One of the most central and vibrant locations of Dubai - mix of commercial and residential buildings. Plenty of restaurants, cafes and hotels.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-business-bay/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It can feel a little... transactional. A lot of people are there for work, so it doesn't always have that strong 'community' vibe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-sls-dubai-hotel-residences.html"
+        },
+        {
+          "quote": "Mixed-use building that houses a hotel and modern apartments — primarily professionals, tourists and short-stay residents.",
+          "source": "https://www.bayut.com/mybayut/sls-dubai-hotel-residences-guide/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi yasak — kesin eleyici",
+      "body": "Tesisin resmî evcil hayvan kuralı sadece tek bir küçük köpeğe (max 9 kg) izin veriyor, kediler açıkça kabul edilmiyor. Hane 3 kedili olduğundan bu bina uygun değil.",
+      "source_url": "https://www.bringfido.com/lodging/1344144"
+    },
+    {
+      "kind": "red",
+      "title": "Otel ağırlıklı işletme + yüksek maliyet",
+      "body": "946 birimin büyük kısmı otel odası ve otel dairesi; serviced-apartment modeli, aidat/yaşam maliyeti yüksek, kalıcı konut topluluğu hissi zayıf.",
+      "source_url": "https://www.bayut.com/buildings/sls-dubai-hotel-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun saat trafiği",
+      "body": "Tüm Business Bay yorumcuları yoğun saatlerde bölgeden çıkışın zor, trafiğin sıkışık olduğunu belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-sls-dubai-hotel-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark + 24 saat resepsiyon",
+      "body": "Her daireye bir kapalı otopark yeri (2 yatak odalı dubleksler 2 yer), ana lobide 24 saat resepsiyon ve kapalı devre kamera güvenliği.",
+      "source_url": "https://www.bayut.com/buildings/sls-dubai-hotel-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve bakımlı yapı (2020)",
+      "body": "2020 tamamlanmış, çok sayıda havuz/spa/Technogym salonu olan lüks kule; otel yorumları temizlik ve hizmeti övüyor.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d23169343-Reviews-SLS_Dubai_Hotel_Residences-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.4,
+    "scores_mean": 3.4,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 8,
+    "pf_review_count": 0,
+    "high_conf_count": 4,
+    "reason": "aggregate=3.40 → ORTA | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

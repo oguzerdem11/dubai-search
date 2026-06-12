@@ -1,0 +1,172 @@
+{
+  "building_name": "Luma 22",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:38:54Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html",
+    "websearch_queries": [
+      "\"Luma 22\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Luma 22\" reddit dubai apartment review",
+      "\"Luma 22\" dubai expat forum review",
+      "\"Luma 22\" \"site:youtube.com\" tour review",
+      "\"Luma 22\" Jumeirah Village Circle maintenance management complaint",
+      "\"Luma 22\" dubai living tenant review pros cons",
+      "\"Luma 22\" Jumeirah Village Circle parking elevator noise",
+      "\"Luma 22\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Luma 22, Eylül 2024'te TownX firması tarafından tamamlanmış YEPYENİ bir bina (5 katlı, District 10 JVC). Bu kadar yeni olduğu için binaya özel sakin yorumu henüz neredeyse yok — PropertyFinder yorum sayfasındaki 6 değerlendirme aslında binanın kendisi hakkında değil, Jumeirah Village Circle bölgesi geneli hakkında. Yani 'sakinler bu binada ne yaşadı' sorusunun cevabı henüz oluşmamış; gerçek bakım kalitesi, böcek/koku durumu zamanla belli olacak.\n\nBölge (JVC) hakkında yorumlar genelde olumlu: yeşil alanlar, yürünebilir sokaklar, her kilometrede bir park, kedi/köpek gezdirmeye uygun noktalar, Circle Mall ve Nesto market gibi günlük ihtiyaçları karşılayan yerler öne çıkıyor. Bir sakin 6 yıldır JVC'de yaşadığını ve parkların yeni yenilendiğini (basketbol, padel, kriket sahaları) anlatıyor. Olumsuz yan ise giriş-çıkışlardaki yoğun trafik: dar çıkış noktaları ve süregelen inşaat sebebiyle sabah-akşam saatlerinde sıkışıklık yaşanıyor; bir sakin 'kiralar çok pahalandı, evler kiraya göre çok küçük, taşınmayı düşünüyorum' demiş.\n",
+  "overall_assessment": "Luma 22 sıfır kilometre denecek kadar yeni bir bina (TownX, Eylül 2024) olduğu için bina düzeyinde sakin geri bildirimi ve böcek/koku gibi geçmiş kayıtları yok; değerlendirme şu an çoğunlukla olumlu olan JVC bölge yorumlarına ve teyitli olanaklara dayanıyor.  Ortalama kira ~74.",
+  "developer": "TownX Real Estate Development",
+  "year_completed": 2024,
+  "developer_year": "TownX Real Estate Development (2024 — inşaat Aralık 2022'de başladı, Eylül 2024'te tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find underground car parking in Luma 22 Jumeirah Village Circle",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        },
+        {
+          "quote": "free on-site private parking is available",
+          "source": "https://www.booking.com/hotel/ae/modern-spacious-2-br-with-pool-amp-gym-luma-22-jvc.html"
+        },
+        {
+          "quote": "underground car parking",
+          "source": "https://topaddress.ae/en/projects/luma-22-jvc-townx/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pets are allowed at the property (kısa dönem tatil ilanı kuralı — binanın genel politikası DEĞİL)",
+          "source": "https://www.booking.com/hotel/ae/modern-spacious-2-br-with-pool-amp-gym-luma-22-jvc.html"
+        },
+        {
+          "quote": "There are loads of dog-friendly spots... pet-friendly perks (JVC bölge geneli, bina değil)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are available to facilitate guests and visitors",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        },
+        {
+          "quote": "an attractive lobby space... concierge services",
+          "source": "https://www.propertyfinder.ae/en/new-projects/townx-real-estate-development-l-l-c/luma-22"
+        },
+        {
+          "quote": "24-hour security with assistance from the trained staff and a CCTV",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "how green and walkable it is. There's a park almost every kilometre... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        },
+        {
+          "quote": "Whatever you need is there, shopping, cafes, and all",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        },
+        {
+          "quote": "well-served by local supermarkets and the new mall",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        },
+        {
+          "quote": "self-contained... a wide range of amenities—shops, cafés, and recreational facilities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Sıfır kilometre bina (2024)",
+      "body": "TownX firması Eylül 2024'te tamamladı. Yepyeni — eski bina sorunları (kaplama yıpranması, eskimiş tesisat) yok. Havuz, spor salonu, podyum bahçesi, çocuk oyun alanı, yer altı otopark, 7/24 güvenlik ve kamera, resepsiyon teyitli.",
+      "source_url": "https://www.bayut.com/buildings/luma-22/"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası doğrulanmadı",
+      "body": "Bir kısa dönem (tatil) kiralama ilanı 'evcil hayvan kabul edilmiyor' yazıyor; ancak bu o dairenin tatil kuralı, binanın genel politikası değil. 3 kediniz için bina yönetimine mutlaka teyit ettirin.",
+      "source_url": "https://www.booking.com/hotel/ae/modern-spacious-2-br-with-pool-amp-gym-luma-22-jvc.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Sakinler bölgenin en büyük şikayetinin dar çıkış noktaları ve süregelen inşaat kaynaklı sabah-akşam trafiği olduğunu söylüyor. Bir sakin kiraların pahalandığını ve taşınmayı düşündüğünü belirtmiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.066688537597656,
+    "lng": 55.20631408691406
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

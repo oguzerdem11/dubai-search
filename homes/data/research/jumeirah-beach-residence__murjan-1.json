@@ -1,0 +1,201 @@
+{
+  "building_name": "Murjan 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:14:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html",
+    "websearch_queries": [
+      "\"Murjan 1\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Murjan 1\" reddit dubai apartment review",
+      "\"Murjan 1\" dubai expat forum review",
+      "\"Murjan 1\" \"site:youtube.com\" tour review",
+      "\"Murjan 1\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Murjan 1\" dubai living tenant review pros cons",
+      "\"Murjan 1\" Jumeirah Beach Residence parking elevator noise",
+      "\"Murjan 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina 3 kediniz için uygun DEĞİL. Jumeirah Beach Residence (JBR) bölgesinin tamamı evcil hayvan yasaklı bir bölge: bölgenin ana sahibi olan Dubai Properties Group, 36 kuledeki tüm sakinlere 'evcil hayvanları evden çıkarın' bildirimi gönderdi, uymayanları Dubai Belediyesi'ne şikayet ediyor ve belediye görevlileri dairelere kontrole gelebiliyor. Yani kedileri gizli bile besleseniz, ihbar/denetim riski ve tahliye tehlikesi var. Tek istisna görme engelli rehber köpekleri. Bu kuralla birlikte 3 kedili bir hane için bu bina baştan eleniyor.\n\nİkinci büyük sorun temizlik ve haşere: Uzun süreli bir sakin (5 yıl oturmuş) otoparkta 'neredeyse yengeç boyutunda hamamböcekleri' olduğunu, binada hamamböceği, karınca ve örümceğin çok yaygın olduğunu yazıyor. Bina 2007'de yapılmış ve içi epey eskimiş; daire içleri bakımsız, asansörler çok yavaş, balkon güvenliği denetimi yok diyor. Sizin kuralınıza göre koku/böcek şikayeti olan bina otomatik eleniyor (kedi sağlığı için sıfır tolerans).\n\nİyi yanları da var ama bunlar yasakları telafi etmiyor: Konum JBR'nin en merkezi noktalarından biri, plaja 10 dakika yürüme, The Walk'a yakın. Murjan 1, JBR'de büyük yeşil misafir otoparkı olan tek bina; ayrıca Carrefour/kreş erişimi ve JBR güvenlik ofisi de bu binanın bodrumunda. Aile için çocuk dostu, canlı bir ortam. Ama kedi yasağı + haşere ikilisi bu binayı sizin için kullanılamaz yapıyor.",
+  "overall_assessment": "Murjan 1, JBR'nin en merkezi ve sosyal binalarından biri; plaj, restoranlar, tramvay/metro ve The Walk'a yürüme mesafesinde, çocuk dostu ve canlı bir aile ortamı sunuyor. Ancak iki eleyici sorun var: Birincisi, JBR bölgesinin tamamı ana geliştirici Dubai Properties Group tarafından uygulanan kesin evcil hayvan yasağına tabi (uymayanlar Belediye'ye şikayet ediliyor) — 3 kedili hane için doğrudan eleyici. İkincisi, otoparkta çok büyük hamamböcekleri ve binada yaygın karınca/örümcek şikayeti var; 2007 yapımı bina içten epey eskimiş, asansörler yavaş. Bu nedenle konum ve olanaklar güçlü olsa da bu hane için bina elenmiştir.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group (2007 — inşaat 2004'te başlamış, Skyscraper Center). Bir sakin '2005'te yapıldı' diyor; resmi kaynaklar 2007 tamamlanma veriyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Each unit is allotted one parking slot in the building, with dedicated covered parking available.",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        },
+        {
+          "quote": "Murjan is the only building with a large Green Parking. None of the JBR buildings have a large Green Parking for guests.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "The parking area has cockroaches almost the size of crabs ... guest parking is paid.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-murjan-murjan-1"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A final reminder to remove pets from apartments was served on residents of the 36 residential towers in Jumeirah Beach Residence by Dubai Properties Group, with those failing to comply being reported to authorities.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "JBR is a pet free community where dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "In instances of repeated violations, the matter is escalated to the security team and Dubai Municipality; municipality representatives have visited apartments to address this issue.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cleanliness needs to be sorted out, cockroaches, ants, spiders are all too common. The parking area has cockroaches almost the size of crabs.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "Cleanliness needs to be addressed, with cockroaches, ants, and spiders being too common in the building.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-murjan-murjan-1"
+        },
+        {
+          "quote": "The building is well maintained with resident access cards required to enter for security (karşıt görüş — bazı sakinler bakımı olumlu buluyor).",
+          "source": "https://propsearch.ae/dubai/murjan-1"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour security and concierge services.",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        },
+        {
+          "quote": "The JBR security office is also located in basement of Murjan 1.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "The building is well maintained with resident access cards required to enter for security.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai ... you walk out of your building and you're on a wide sandy beach. The Boardwalk stretches along the beach with cafés, restaurants, ice cream spots and casual hangouts. Everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "Murjan cluster of JBR is an ideal area for the beach loving people, it's a 10 Min walk to the beach, with close access to 'THE WALK'.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community ... lively atmosphere with plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "It is a very child friendly building and location and is wonderful for families and couples.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community suited to both singles and families ... appeal for both expats and tourists.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bölge genelinde evcil hayvan yasağı (eleyici)",
+      "body": "JBR'nin tamamı evcil hayvan yasaklı. Ana geliştirici Dubai Properties Group 36 kuledeki sakinlere kedi/köpekleri çıkarma bildirimi gönderdi, uymayanları Dubai Belediyesi'ne şikayet ediyor ve denetime geliyor. 3 kediniz için bu bina baştan eleniyor.",
+      "source_url": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+    },
+    {
+      "kind": "red",
+      "title": "Otoparkta çok büyük hamamböcekleri + yaygın haşere",
+      "body": "5 yıl oturan bir sakin otoparkta 'neredeyse yengeç boyutunda hamamböcekleri' olduğunu, binada hamamböceği/karınca/örümceğin çok yaygın olduğunu yazıyor. Temizlik yetersiz. Kedi sağlığı açısından risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Eski bina + yavaş asansör",
+      "body": "Bina 2007 yapımı, içi epey eskimiş; daire içleri bakımsız, asansörler 'sonsuza kadar' yavaş, balkon güvenliği denetimi yok diyen sakin var. Hafta sonları trafikten binaya giriş-çıkış zor, alt katlar çok gürültülü.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "JBR'nin tek büyük yeşil misafir otoparkı + merkezi konum",
+      "body": "Murjan 1, JBR'de büyük yeşil misafir otoparkına sahip tek bina. Carrefour/kreş erişimi ve JBR güvenlik ofisi bu binanın bodrumunda; plaja 10 dakika yürüme, The Walk'a yakın. Her dairenin 1 kapalı otopark yeri var.",
+      "source_url": "https://www.bayut.com/buildings/murjan-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanak seti + 7/24 resepsiyon/güvenlik",
+      "body": "Havuz, jakuzi, buhar/sauna içeren spor salonu, çocuk oyun alanı, BBQ, merkezi A/C, 7/24 güvenlik ve resepsiyon, kartlı giriş ve yangın güvenliği kontrolleri. Aile için çocuk dostu.",
+      "source_url": "https://www.bayut.com/buildings/murjan-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08126449584961,
+    "lng": 55.139801025390625
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 22,
+    "pf_review_count": 12,
+    "high_conf_count": 5,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "building_name": "Marina Living | Modern interiors | Prime Dubai Marina location",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T14:01:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-living-modern-interiors-prime-dubai-marina-location.html",
+    "websearch_queries": [
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" reddit dubai apartment review",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" dubai expat forum review",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" \"site:youtube.com\" tour review",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" Dubai Marina maintenance management complaint",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" dubai living tenant review pros cons",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" Dubai Marina parking elevator noise",
+      "\"Marina living | Modern interiors | Prime Dubai Marina location\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu çok yeni bir bina — geliştirici Continental Investments (LMD markası), mimar LACASA, teslimi 2025 sonu / 2026 başı. Yani henüz içine yeni yeni taşınılıyor; PropertyFinder, Bayut ve Dubizzle'da tek bir sakin yorumu bile yok. Dolayısıyla koku, böcek, küf, asansör veya bakım gibi konularda gerçek bir kanıt YOK — bunları sadece binayı gezerken yerinde kontrol ederek öğrenebilirsiniz.\n\nBina kağıt üzerinde modern ve donanımlı görünüyor: çatıda sonsuzluk havuzu, spor salonu, kapalı (üstü örtülü) otopark, 7/24 güvenlik ve resepsiyon, buhar odası/sauna, çocuk oyun alanı, BBQ alanı ve padel kortu reklamlarda geçiyor. 1 ve 2 yatak odalı daireler var, Dubai Marina'nın hareketli su kenarı bölgesinde. Sıfır bina olması bir avantaj olabilir (yıpranma yok, tesisat yeni), ama aynı zamanda 'bilinmeyen' demek — yönetim kalitesi, gerçek otopark yeterliliği ve böcek durumu henüz test edilmedi.\n",
+  "overall_assessment": "Marina Living, Continental Investments (LMD) tarafından geliştirilen, 2025 sonu / 2026 başı teslim edilen sıfır bir Dubai Marina kulesidir; bu nedenle sakin yorumu, puanı veya bakım/koku/böcek geçmişi henüz oluşmamıştır.  Olanaklar (çatı havuzu, spor salonu, kapalı otopark, 7/24 resepsiyon ve güvenlik, padel, sauna) emlak kaynaklarında teyitli ancak hiçbiri sakin deneyimiyle doğrulanmamıştır.  Karar için yerinde gezi ve yönetime doğrudan teyit şart.",
+  "developer": "Continental Investments (LMD)",
+  "year_completed": 2026,
+  "developer_year": "Continental Investments / LMD markası (mimar: LACASA Architects). Teslim 2025 sonu – 2026 başı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking (dedicated)",
+          "source": "https://www.bayut.com/buildings/marina-living-dubai-marina/"
+        },
+        {
+          "quote": "There will be dedicated covered parking in Marina Living.",
+          "source": "https://marinadubai.ae/developments/marina-living"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security and concierge services",
+          "source": "https://www.bayut.com/buildings/marina-living-dubai-marina/"
+        },
+        {
+          "quote": "Marina Living will offer 24-hour security and concierge services",
+          "source": "https://propsearch.ae/dubai/marina-living"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Located in the prime, waterfront heart of Dubai Marina with rooftop pool, BBQ deck and paddle court",
+          "source": "https://marinadubai.ae/developments/marina-living"
+        },
+        {
+          "quote": "Marina Living is a residential complex in the heart of the prestigious Dubai Marina area",
+          "source": "https://dubai-property.investments/property/marina-living/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Sıfır bina, yeni tesisat",
+      "body": "2025 sonu / 2026 başı teslim edildi. Yıpranma yok; havuz, spor salonu, sauna, padel kortu, çocuk oyun alanı ve BBQ alanı gibi olanaklar yeni.",
+      "source_url": "https://propsearch.ae/dubai/marina-living"
+    },
+    {
+      "kind": "red",
+      "title": "Hiç sakin yorumu yok — koku/böcek doğrulanamıyor",
+      "body": "Bina çok yeni olduğu için PropertyFinder/Bayut/Dubizzle'da tek yorum bile yok. Koku, böcek, küf ve bakım kalitesi sadece yerinde gezilerek öğrenilebilir.",
+      "source_url": "https://www.bayut.com/buildings/marina-living-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası bilinmiyor",
+      "body": "Hiçbir kaynakta evcil hayvan kuralı geçmiyor. 3 kedi için bina yönetimine (resepsiyon) sözleşme öncesi yazılı izin sorulmalı.",
+      "source_url": "https://marinadubai.ae/developments/marina-living"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.073221,
+    "lng": 55.132774
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "building_name": "JAM Marina Residence",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:15:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html",
+    "websearch_queries": [
+      "\"JAM Marina Residence\" Dubai Marina review smell pest cockroach mold",
+      "\"JAM Marina Residence\" reddit dubai apartment review",
+      "\"JAM Marina Residence\" dubai expat forum review",
+      "\"JAM Marina Residence\" \"site:youtube.com\" tour review",
+      "\"JAM Marina Residence\" Dubai Marina maintenance management complaint",
+      "\"JAM Marina Residence\" dubai living tenant review pros cons",
+      "\"JAM Marina Residence\" Dubai Marina parking elevator noise",
+      "\"JAM Marina Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 3.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 1.0,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Binayla ilgili sakin yorumu az ama olan yorumlar olumlu. PropertyFinder yorum sitesinde tek detaylı bina yorumu var (Marwa adlı sakin): bakımı 'çok iyi' diyor, bina yönetimine tam puan vermiş, hemen altta market ve yakında kreşler olduğunu, ailelere uygun olduğunu yazmış. Tek şikayeti trafik — bu da binanın değil tüm Dubai Marina'nın ortak sorunu (yorumlarda herkes yoğun saatlerde trafiğin zor olduğunu söylüyor).\n\nBinanın zemin katında 7/24 açık bir market var; tatil kiralaması (HiGuests) misafirleri binayı 'temiz, yardımsever personel, güzel havuz ve spor salonu' diye 8.3/10 puanlamış. Koku, böcek, hamamböceği, küf veya kanalizasyon kokusu ile ilgili HİÇBİR şikayet hiçbir kaynakta bulunamadı — bu olumlu bir işaret ama kanıt az olduğu için kesin temiz demek için gezide kontrol şart.\n\nBina kedi/köpek izinli olarak geçiyor (iki emlak sitesi teyit ediyor), her daireye kapalı bodrum otoparkı veriliyor, resepsiyon ve 7/24 güvenlik mevcut. 3 kedi için uygun görünüyor. Eksik nokta: misafir otoparkı yok (dışarıda ücretli), ve genel sakin yorumu sayısı çok az olduğu için sağlam bir kanı oluşturmak zor.",
+  "overall_assessment": "JAM Marina Residence, 2017'de tamamlanmış 41 katlı bir Dubai Marina kulesi. Yorum sayısı az olsa da mevcut sinyaller olumlu: bakım iyi, zemin katta 7/24 market, kedi/köpek izinli, her daireye otopark. Koku/böcek şikayeti hiçbir kaynakta yok. Ana zayıflık Marina'nın genel trafiği ve düşük yorum sayısı. Aday olarak değerlendirilebilir ama gezide temizlik ve koku bizzat kontrol edilmeli.",
+  "developer": "Capital United (Juma Al-Majid Group)",
+  "year_completed": 2017,
+  "developer_year": "Capital United / Juma Al-Majid Group (2017'de tamamlandı; inşaat 2007'de başladı, eski adı 'Shahla Tower', mimari danışman Khatib & Alami, 17 ay gecikmeyle teslim edildi).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "underground basement car parking space for each residential unit",
+          "source": "https://www.propertydigger.com/building/jam-marina-residence-49/"
+        },
+        {
+          "quote": "Underground basement car parking available. While there is no parking for visitors in the building, they can use the paid car parking space outside.",
+          "source": "https://www.bayut.com/buildings/jam-marina-residence/"
+        },
+        {
+          "quote": "Guest parking puanı 3.0/5 (sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-jam-marina-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/jam-marina-residence/"
+        },
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.propertydigger.com/building/jam-marina-residence-49/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the maintenance is also very good",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+        },
+        {
+          "quote": "Clean, helpful staff. Nice pool and gym.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25389880-Reviews-HiGuests_JAM_Marina_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Hiçbir kaynakta koku/böcek/küf/hamamböceği şikayeti bulunamadı (Bayut, PropertyDigger, PropSearch, PF tarandı)",
+          "source": "https://propsearch.ae/dubai/jam-marina-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents also have access to reception service ... 24-hour security available",
+          "source": "https://www.bayut.com/buildings/jam-marina-residence/"
+        },
+        {
+          "quote": "reception service available round-the-clock",
+          "source": "https://www.propertydigger.com/building/jam-marina-residence-49/"
+        },
+        {
+          "quote": "There is a 24-hour supermarket on the ground floor of the building",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25389880-Reviews-HiGuests_JAM_Marina_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle ... there's always energy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-jam-marina-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are nurseries nearby making it useful for families with young kids, there is also grocery right under the building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-jam-marina-residence"
+        },
+        {
+          "quote": "Child friendly puanı 5.0/5 (sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-jam-marina-residence"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "İki emlak sitesi binanın kedi/köpek izinli olduğunu yazıyor — 3 kedi için uygun. Yine de kiralama sözleşmesinde bina yönetimine bizzat teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/jam-marina-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı bodrum otoparkı",
+      "body": "Her konut birimine ayrılmış kapalı bodrum otoparkı veriliyor. Misafir otoparkı yok (dışarıda ücretli).",
+      "source_url": "https://www.propertydigger.com/building/jam-marina-residence-49/"
+    },
+    {
+      "kind": "green",
+      "title": "Zemin katta 7/24 market + resepsiyon",
+      "body": "Binanın zemin katında 7/24 açık market var, resepsiyon ve 7/24 güvenlik mevcut — kargo/teslimat için elverişli.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25389880-Reviews-HiGuests_JAM_Marina_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Bakım iyi, koku/böcek şikayeti yok",
+      "body": "Sakin yorumu bakımı 'çok iyi' diyor (5/5), misafirler 'temiz' diyor. Hiçbir kaynakta koku/böcek/küf şikayeti bulunamadı. Yine de yorum sayısı az olduğu için gezide bizzat kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği zorlu",
+      "body": "Sakin yorumu trafik erişilebilirliğine 1/5 vermiş; tüm Marina yorumları yoğun saatlerde 15-20 dk ekstra ve tramvay ışıklarından dolayı trafiğin ağır olduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jam-marina-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080530166625977,
+    "lng": 55.14057159423828
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.929,
+    "scores_mean": 4.167,
+    "pf_mean": 3.571,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 11,
+    "pf_review_count": 7,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.93 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

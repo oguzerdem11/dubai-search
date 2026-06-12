@@ -1,0 +1,196 @@
+{
+  "building_name": "Rimal 5",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T10:26:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html",
+    "websearch_queries": [
+      "\"Rimal 5\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Rimal 5\" reddit dubai apartment review",
+      "\"Rimal 5\" dubai expat forum review",
+      "\"Rimal 5\" \"site:youtube.com\" tour review",
+      "\"Rimal 5\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Rimal 5\" dubai living tenant review pros cons",
+      "\"Rimal 5\" Jumeirah Beach Residence parking elevator noise",
+      "\"Rimal 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina kedi sahipleri için en kritik noktada takılıyor: birden fazla bağımsız emlak sitesi (emlak sitesi Bayut ve PropertyDigger) Rimal 5'in açıkça 'kedi/köpek izni OLMAYAN' bir bina olduğunu yazıyor. Genel JBR bölgesinde ve aynı kümedeki bazı kardeş binalarda (örn. Rimal 1) hayvan izni varken Rimal 5 özellikle yasaklı görünüyor. 3 kediniz olduğu için bu tek başına neredeyse eleyici bir engel — kiralamadan önce bina yönetimine mutlaka yazılı teyit ettirin.\n\nSakin yorumları bina kalitesi açısından da uyarı veriyor. Bir kiracı (flatreviews sitesinde, 2014) binada 'sürekli geri gelen kötü kokular' ve 'kanalizasyon/drenaj sorunları' yaşadığını, yönetimle bunun için uzun süre uğraştığını yazmış. PropertyFinder yorumlarında daire içlerinin 'çok eski' olduğu, bazı banyolarda sorun çıktığı, ayrıca alt katlarda 10-12 kişinin kaldığı paylaşımlı dairelerin bulunduğu ve binanın 'aile dostu ve temiz olmadığı' belirtiliyor. Bakım için şikayet var: 'bir asansörün tamiri haftalar alıyor.'\n\nİyi tarafı: konum birinci sınıf. Doğrudan JBR sahilinde, plaja yürüme mesafesinde, restoranlar, tramvay ve metro yakın; yüksek kattan deniz/Marina manzarası çok beğeniliyor. Ancak yüksek katlarda gece gürültüsü (araba, havai fişek, müzik) ve bölgenin sürekli kalabalık/turistik olması şikayet konusu. Özetle konum çok güçlü ama hayvan yasağı + koku/drenaj + eski daire/bakım sorunları bu binayı kedili bir hane için riskli kılıyor.",
+  "overall_assessment": "Rimal 5, Dubai Properties Group tarafından yapılmış (JBR Rimal kümesi 2007'de tamamlandı), 39 katlı sahil binası. Konum olarak JBR'nin en canlı, plaja sıfır noktalarından; ulaşım ve sosyal hayat mükemmel. Ancak kedi/köpek izni yok (birden fazla kaynak teyitli), geçmişte koku/kanalizasyon şikayetleri var, daireler eski ve bakım yavaş, alt katlarda paylaşımlı/kalabalık daireler bulunuyor. 3 kedili bir hane için hayvan yasağı başlı başına eleyici; koku/drenaj geçmişi de ek risk.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group (2007 — JBR Rimal kümesi)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Complimentary for residents; visitors incur fees. Larger units receive multiple spaces.",
+          "source": "https://www.bayut.com/buildings/rimal-5/"
+        },
+        {
+          "quote": "Busy area and getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "'parking for guests' identified as a negative factor in the community.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Unfortunately, Rimal 5 is not a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/rimal-5/"
+        },
+        {
+          "quote": "Rimal 5 is not a pet-friendly building... Rimal 5 specifically maintains a no-pets policy.",
+          "source": "https://www.propertydigger.com/building/rimal-5-496/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One negative... has been the bad smells plaguing my building. This has been an on and off struggle with the management company.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "'Some sewerage problems' listed as a negative.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "There are shared apartments especially at lower floors, 10-12 people living at one apartment, so, not family-friendly and clean. The maintenance is poor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Security stopped me multiple times... at the elevator each and every day — indicates staffed security presence at building entrance/lobby.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "Rimal 5 JBR is centrally air-conditioned... with a full time maintenance staff available.",
+          "source": "https://www.bayut.com/buildings/rimal-5/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you walk out of your building and you're on a wide sandy beach... The Boardwalk... cafés, restaurants, ice cream spots and casual hangouts.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "Both tram and metro stations are nearby and the walk, restaurants and gyms around the marina are quickly accessible.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "The community is right on the water... wide sandy beach with all kinds of activity around you.",
+          "source": "https://www.bayut.com/buildings/rimal-5/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "There are shared apartments especially at lower floors, 10-12 people living at one apartment, so, not family-friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        },
+        {
+          "quote": "with the huge amount of tourist footfall in the area everyday, it gets quite crowded and busy during the night.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni YOK",
+      "body": "Birden fazla emlak sitesi Rimal 5'in hayvan izni olmayan bir bina olduğunu yazıyor. 3 kedili hane için neredeyse eleyici — kiralamadan önce bina yönetimine yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/rimal-5/"
+    },
+    {
+      "kind": "red",
+      "title": "Kötü koku ve kanalizasyon/drenaj sorunu",
+      "body": "Bir kiracı binada 'sürekli geri gelen kötü kokular' ve 'kanalizasyon sorunları' yaşadığını, yönetimle uzun süre uğraştığını yazmış (2014). Gezide drenajı koklayın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf bakım — asansör tamiri haftalar sürüyor",
+      "body": "Sakin: 'Bakım kötü, bir asansörün tamiri haftalar alıyor.' Daireler eski, bazı banyolarda sorun var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlarda kalabalık/paylaşımlı daireler",
+      "body": "Bir dairede 10-12 kişinin kaldığı paylaşımlı daireler bildiriliyor; 'aile dostu ve temiz değil' deniyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yüksek katlarda gece gürültüsü",
+      "body": "Sakin: 'Yüksek kattaysanız gece çok gürültülü oluyor — arabalar, gece geç havai fişekler, müzik.' Deniz manzarası primine rağmen Marina manzaralı daire öneriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-5.html"
+    },
+    {
+      "kind": "green",
+      "title": "Birinci sınıf sahil konumu",
+      "body": "Doğrudan JBR plajında; restoranlar, tramvay, metro yürüme mesafesinde. Yüksek kattan deniz/Marina manzarası çok beğeniliyor.",
+      "source_url": "https://www.bayut.com/buildings/rimal-5/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.833,
+    "scores_mean": 2.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 4,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

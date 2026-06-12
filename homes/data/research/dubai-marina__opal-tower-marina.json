@@ -1,0 +1,162 @@
+{
+  "building_name": "Opal Tower Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html",
+    "websearch_queries": [
+      "\"Opal Tower Marina\" \"Dubai Marina\" review tenant",
+      "\"Opal Tower\" Dubai Marina maintenance pest cockroach mold review",
+      "\"Opal Tower\" Dubai Marina developer year built completion Select Group"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Opal Tower Marina, 31 katlı, 2010'da tamamlanmış Dubai Marina'nın eski binalarından biri. Geliştiricisi Mismak Properties. PropertyFinder yorum sayfasında bina özelinde puan yok (6 yorum ağırlıkla bölge geneli hakkında). Daire içleri övülüyor: mermer zemin, geniş balkonlar, gömme beyaz eşya, denize bakan büyük daireler ve 2 yatak odalılarda hizmetli odası mevcut.\n\nDikkat edilmesi gereken noktalar var: bir sakin başka dairelerden gelen yemek kokusunun havalandırma kanalından geldiğini, yönetimin kanalı kapatarak çözdüğünü söylüyor. Bir başka yorumda güneşlenme yataklarında 'küf' (mold) olduğu ve eşyaların seyrek yenilendiği belirtiliyor. Otopark için sakinler kendi otoparklarına 5 üzerinden tam puan verse de 'garaj pis tutuluyor' eleştirisi var. Pencereler yılda sadece 1-2 kez temizleniyor, havuz bakımı zayıf. Binanın banka tarafından kiraya verildiği, her yıl kiracıyı çıkarmak/kirayı artırmak için bahane aradığı şikayeti de var. Yakındaki camiden gelen hoparlör sesi hafif uykulu kişiler için sorun olabiliyor.\n\nOlumlu taraf: kedi/köpek izinli olarak işaretlenmiş (sakinler bu kategoriye tam puan vermiş), Marina Walk'un canlılığı ve ulaşım kolaylığı (metro/tram/otobüs) öne çıkıyor. Daireler büyük ve genel olarak temiz. Küf ve koku sinyalleri nedeniyle kalite açısından temkinli yaklaşılmalı; gezide drenaj, havalandırma ve garaj mutlaka kontrol edilmeli.",
+  "overall_assessment": "Opal Tower Marina, 2010 yapımı, Mismak Properties geliştirmesi 31 katlı bir Marina binası. Daireler geniş ve kaliteli; konum ve canlılık güçlü. Ancak havalandırmadan yemek kokusu, güneşlik küfü ve pis garaj gibi bakım/temizlik sinyalleri var. Kedi/köpek izinli ve canlı bir bölge olması artı; koku/küf sinyalleri nedeniyle smell_pest puanı temkinli. Resepsiyon/kurye hizmeti için doğrudan kanıt bulunamadı.",
+  "developer": "Mismak Properties",
+  "year_completed": 2010,
+  "developer_year": "Mismak Properties (2010)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Both reviewers gave 5-star ratings for own parking availability, but 'Parking garage is kept filthy.'",
+          "source": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+        },
+        {
+          "quote": "The parking garage is kept filthy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly category received 5-star ratings from both reviewers.",
+          "source": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One reviewer mentioned 'a lot of mold' on sun beds due to infrequent replacement.",
+          "source": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+        },
+        {
+          "quote": "One resident did report having a problem with food smells from other apartments; maintenance came and blocked off a vent.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. There's always energy.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-opal-tower-marina"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe; highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+        },
+        {
+          "quote": "Reviewers from Canada (2011) and United States (2014) — international resident mix.",
+          "source": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Havalandırmadan yemek kokusu",
+      "body": "Bir sakin başka dairelerden gelen yemek kokusunun havalandırma kanalından geldiğini bildirdi; yönetim kanalı kapatarak çözdü. Gezide havalandırma/drenaj koklanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+    },
+    {
+      "kind": "red",
+      "title": "Güneşlik küfü + zayıf havuz/pencere bakımı",
+      "body": "Güneşlenme yataklarında küf, pencereler yılda 1-2 kez temizleniyor, havuz bakımı seyrek. Genel bakım/temizlik sinyalleri zayıf.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Pis otopark garajı",
+      "body": "Sakinler kendi otoparklarına tam puan verse de garajın pis tutulduğu eleştiriliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Banka kiralaması — kiracı baskısı",
+      "body": "Bina banka tarafından kiraya veriliyor; her yıl kiracıyı çıkarmak ya da kirayı artırmak için bahane aradığı şikayeti var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opal-tower-marina.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Pet-friendly kategorisi sakinlerden tam puan aldı. 3 kedi için olumlu sinyal (gezide bina yönetimine teyit ettir).",
+      "source_url": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş, kaliteli daireler",
+      "body": "Mermer zemin, geniş balkonlar, gömme beyaz eşya, denize bakan büyük daireler; 2 yatak odalılarda hizmetli odası mevcut.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2556/opal-tower-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

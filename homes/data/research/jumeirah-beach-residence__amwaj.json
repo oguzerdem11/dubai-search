@@ -1,0 +1,201 @@
+{
+  "building_name": "Amwaj",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T03:52:43Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html",
+    "websearch_queries": [
+      "\"Amwaj\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Amwaj\" reddit dubai apartment review",
+      "\"Amwaj\" dubai expat forum review",
+      "\"Amwaj\" \"site:youtube.com\" tour review",
+      "\"Amwaj\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Amwaj\" dubai living tenant review pros cons",
+      "\"Amwaj\" Jumeirah Beach Residence parking elevator noise",
+      "\"Amwaj\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Amwaj, JBR'nin (Jumeirah Beach Residence) altı konut kümesinden biri; deniz kenarında, plaja sıfır, restoran ve kafelerin içinde son derece canlı bir konum. Sakinler bölgeyi 'plaj yaşamı', 'kafe kültürü' ve 'enerjik atmosfer' diye övüyor; tram ve metro yürüme mesafesinde. Aile, bekar, profesyonel ve turist karışımı dengeli bir nüfus var.\n\nİki ciddi uyarı var. Birincisi böcek/koku: JBR alan yorumlarında (PropertyFinder, 3.8/5, 146 değerlendirme) 'hamamböceği, karınca, örümcek çok yaygın; otopark alanında neredeyse yengeç boyunda hamamböcekleri' deniyor. Bu bina-özel değil bölge geneli bir şikayet ama 3 kediniz için sıfır tolerans gerektiğinden riskli; gezide otoparkı ve çöp alanını mutlaka koklayın. İkincisi kedi izni: Amwaj kümesi emlak sitesinde 'kedi/köpek izinli' görünüyor, ANCAK JBR genelinde geçmişte 6.400 daireyi kapsayan bir 'evcil hayvan yasağı' uygulanmıştı. Bu çelişki nedeniyle sözleşme öncesi bina yönetimine kedi iznini YAZILI teyit ettirin.\n\nİyi yanlar: kapalı tahsisli otopark (her daireye en az 1 yer), 7/24 kamera ve güvenlik, resepsiyon ve karşılama hizmeti, havuz, donanımlı spor salonu, çocuk oyun alanı. Kurye/teslimat için resepsiyon var, sorun beklenmez. Ana sorun misafir otoparkı: bölgede ücretli ve pahalı, trafik yoğun.",
+  "overall_assessment": "Konum ve olanaklar açısından güçlü (plaja sıfır, canlı, kapalı otopark, resepsiyon, güvenlik), fakat JBR genelinde belgelenmiş hamamböceği/koku şikayetleri 3 kedili bir hane için ciddi risk; ayrıca kedi izni emlak sitesinde izinli görünse de JBR'nin geçmiş evcil hayvan yasağı nedeniyle yönetimden yazılı teyit şart. Bina-özel yorum azlığı (PF'de yalnızca bölge yorumları) güveni düşürüyor.",
+  "developer": "Dubai Properties (Dubai Holding)",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties / Dubai Holding (JBR projesi 2002'de başladı, 2010'da tamamlandı). Not: Bayut sayfası geliştiriciyi 'Emaar' olarak gösteriyor ancak JBR'nin ana geliştiricisi Dubai Properties'tir.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "At least one space per apartment; some units include two spaces. (Amwaj 3 covered/allocated resident parking)",
+          "source": "https://www.bayut.com/buildings/amwaj-3/"
+        },
+        {
+          "quote": "Parking: Single space for 1-bedroom units; multiple spaces for larger apartments (no guest parking)",
+          "source": "https://www.bayut.com/buildings/amwaj-4/"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive. Getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents are allowed to keep pets in Amwaj 3.",
+          "source": "https://www.bayut.com/buildings/amwaj-3/"
+        },
+        {
+          "quote": "For 6,400 apartments in Jumeirah Beach Residence (JBR) there is a clear 'no pet policy'.",
+          "source": "https://gulfnews.com/uae/pet-owners-hit-hard-with-more-buildings-imposing-bans-1.1354923"
+        },
+        {
+          "quote": "tenants must have written permission from their landlord or building management to keep a pet.",
+          "source": "https://www.nobrokerhood.com/ae/blog/apartment-pet-policies-in-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cockroaches, ants, spiders are all too common. The parking area has cockroaches almost the size of crabs.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        },
+        {
+          "quote": "Buildings described as 'OLD' and 'extremely dated' with poor maintenance",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        },
+        {
+          "quote": "Housekeeping services / central air-conditioning (managed serviced cluster, professional cleaning)",
+          "source": "https://www.bayut.com/buildings/amwaj-3/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "High-end lobby with cafeteria and guest services; Concierge",
+          "source": "https://www.bayut.com/buildings/amwaj-4/"
+        },
+        {
+          "quote": "24-hour security with CCTV and key-card access; Concierge and guest services",
+          "source": "https://www.bayut.com/buildings/amwaj-3/"
+        },
+        {
+          "quote": "deliveries, beach activity pretty much every day (high delivery traffic, staffed lobby)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you literally walk out of your building and you're on a wide sandy beach with all kinds of activity around you.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+        },
+        {
+          "quote": "vibrant, lifestyle-driven community... plenty of dining options, easy access to JBR Beach and Bluewaters",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+        },
+        {
+          "quote": "Both tram and metro stations are nearby and the walk, restaurants and gyms around the marina are quickly accessible.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+        },
+        {
+          "quote": "Attracts families, professionals, tourists and short-term residents",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        },
+        {
+          "quote": "ideal for both expats and tourists... suited to both singles and families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bölge genelinde hamamböceği şikayeti",
+      "body": "JBR alan yorumlarında 'hamamböceği, karınca, örümcek çok yaygın; otoparkta yengeç boyunda hamamböcekleri' deniyor. Bina-özel değil bölge geneli, ama 3 kedi için riskli. Gezide otopark ve çöp alanını koklayın.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi izni çelişkili — yazılı teyit şart",
+      "body": "Amwaj emlak sitesinde 'kedi/köpek izinli' görünüyor ancak JBR genelinde geçmişte 6.400 daireyi kapsayan evcil hayvan yasağı uygulanmıştı. Sözleşme öncesi bina yönetiminden YAZILI kedi izni alın.",
+      "source_url": "https://gulfnews.com/uae/pet-owners-hit-hard-with-more-buildings-imposing-bans-1.1354923"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı pahalı ve zor",
+      "body": "Bölgede misafir/sokak otoparkı neredeyse her zaman ücretli ve pahalı, trafik yoğun. Sakin için kapalı tahsisli yer var ama misafirleriniz zorlanır.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Plaja sıfır, çok canlı konum",
+      "body": "Binadan çıkınca doğrudan kumsal, JBR Walk, restoranlar, tram ve metro yürüme mesafesinde. Bluewaters ve Dubai Marina'ya yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-amwaj.html"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanak seti",
+      "body": "Kapalı tahsisli otopark, 7/24 kamera ve güvenlik, resepsiyon/karşılama, havuz, donanımlı spor salonu, çocuk oyun alanı, merkezi soğutma.",
+      "source_url": "https://www.bayut.com/buildings/amwaj-3/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.074161529541016,
+    "lng": 55.13154983520508
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 6,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

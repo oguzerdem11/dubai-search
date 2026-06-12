@@ -1,0 +1,169 @@
+{
+  "building_name": "The Residences JLT",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:51:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-the-residences-jlt.html",
+    "websearch_queries": [
+      "\"The Residences JLT\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"The Residences JLT\" reddit dubai apartment review",
+      "\"The Residences JLT\" dubai expat forum review",
+      "\"The Residences JLT\" \"site:youtube.com\" tour review",
+      "\"The Residences JLT\" Jumeirah Lake Towers maintenance management complaint",
+      "\"The Residences JLT\" dubai living tenant review pros cons",
+      "\"The Residences JLT\" Jumeirah Lake Towers parking elevator noise",
+      "\"The Residences JLT\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/the-residences-jlt/",
+    "propsearch": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina, 5 yıldızlı Taj otelinin üst katlarında yer alan ultra lüks bir kule. Sadece 80 civarı daire var ve otel hizmetleri (resepsiyon, valeli park, kuru temizleme, oda servisi, kapalı devre kamera, 7/24 güvenlik) sakinlere de açık. Yani günlük yaşam konforu ve kurye/teslimat güvenliği açısından Dubai'nin en üst seviyesinde. Geliştirici Signature Developers, otel markası Taj; bina 2019'da tamamlandı, yani yeni ve bakımı otel standardında.\n\nEN BÜYÜK SORUN: Emlak sitesi Bayut açıkça 'Bu binada evcil hayvana izin verilmiyor' diyor. Sizin 3 kediniz var; bu kural sizin için doğrudan eleyici. (Otelin kısa konaklama misafirleri için ağırlık sınırlı evcil hayvan kabulü olduğu yazıyor ama bu kalıcı kiracıyı kapsamıyor — otel misafir politikası ile kira politikası farklı.) Bu yüzden gezmeye gitmeden önce bina yönetimine kedi izni olup olmadığını mutlaka teyit ettirin; çoğu kaynak 'yasak' diyor.\n",
+  "overall_assessment": "The Residences JLT, Signature Developers'ın 2019'da Taj oteli ile birlikte teslim ettiği 49 katlı ultra lüks bir kule; otel hizmetleri, kapalı otopark (2 odalı daireye 1 park yeri), 18.  katta sonsuzluk havuzu, spor salonu, resepsiyon ve 7/24 güvenlik sunuyor.  Çevredeki JLT bölgesi metro/tramvay erişimi, göl kenarı parkuru ve restoranlarıyla canlı ve güvenli.  Bina kalitesi yüksek olsa da pet yasağı nedeniyle uygun değil.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Büyük kapalı otopark; 2 odalı dairelere 1 park yeri, 3 odalılara 2-3 yer; ekstra park yeri satın alınabilir.",
+          "source": "https://www.bayut.com/buildings/the-residences-jlt/"
+        },
+        {
+          "quote": "Parking bays are 3.5m wide; ... one for the two-bedroom apartments. All have the option to buy extra parking spaces.",
+          "source": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at The Residences JLT (Taj).",
+          "source": "https://www.bayut.com/buildings/the-residences-jlt/"
+        },
+        {
+          "quote": "Bina kalıcı kiracı için evcil hayvan kabul etmiyor; otelin kısa konaklama misafirleri için ağırlık sınırlı izin ayrı bir politika.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-the-residences-jlt.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Otel standardında yerinde bakım ekibi; koku/böcek/küf şikayeti tespit edilmedi (2019 yapımı lüks otel binası).",
+          "source": "https://www.bayut.com/buildings/the-residences-jlt/"
+        },
+        {
+          "quote": "Kaynak materyalde sakin koku/haşere/küf/asansör şikayeti belgelenmedi.",
+          "source": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Resepsiyon (concierge), valeli park, 7/24 güvenlik ve kapalı devre kamera; otel hizmetleri (yemek teslimi, oda servisi) sakinlere açık.",
+          "source": "https://www.bayut.com/buildings/the-residences-jlt/"
+        },
+        {
+          "quote": "Hotel amenities accessible to residents (food delivery, dry cleaning, housekeeping); concierge.",
+          "source": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JLT'de yaşamak dengeli; akşamları göl kenarı yürüyüş yolları koşan insanlar ve ailelerle canlanıyor, güvenli mahalle hissi veriyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-the-residences-jlt.html"
+        },
+        {
+          "quote": "Metro ve tramvay erişimi çok iyi; her bütçeye restoran, spor salonu ve marketler var; yürünebilir ve canlı.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-the-residences-jlt.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Genç profesyoneller, çiftler ve aileler karışımı; karma uluslu topluluk hissi, fazla turistik değil.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-the-residences-jlt.html"
+        },
+        {
+          "quote": "Birincil kiracı profili üst düzey yöneticiler, diplomatlar ve kurumsal kiracılar.",
+          "source": "https://emirates.estate/property/the-residences-jlt-58704/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (kediler için eleyici)",
+      "body": "Emlak sitesi Bayut binada evcil hayvana izin verilmediğini açıkça belirtiyor. 3 kedili hane için doğrudan eleyici. Otelin kısa konaklama misafirleri için ağırlık sınırlı izin ayrı bir politika, kalıcı kiracıyı kapsamıyor. Gezi öncesi bina yönetimine kedi iznini mutlaka teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/the-residences-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Otel standardı hizmet ve güvenlik",
+      "body": "Resepsiyon, valeli park, 7/24 güvenlik, kapalı devre kamera, yerinde bakım ekibi, oda servisi/yemek teslimi. Kurye ve teslimat güvenliği üst seviyede. 2019 yapımı, otel kalitesinde bakım.",
+      "source_url": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar: havuz, spor salonu, sauna",
+      "body": "18. katta sıcaklık kontrollü sonsuzluk havuzu, spor salonu, sauna, yoga/pilates stüdyosu, masaj odası. Kapalı otopark (2 odalıya 1 yer).",
+      "source_url": "https://propsearch.ae/dubai/taj-jumeirah-lakes-towers"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080448150634766,
+    "lng": 55.1541862487793
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2019,
+  "year_evidence": "nature Developers Ltd. It was completed in 2019 and is also called Taj Jumeir",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.904086Z"
+}

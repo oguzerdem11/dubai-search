@@ -1,0 +1,179 @@
+{
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:45:45Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html",
+    "websearch_queries": [
+      "\"Seven Palm\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Seven Palm\" reddit dubai apartment review",
+      "\"Seven Palm\" dubai expat forum review",
+      "\"Seven Palm\" \"site:youtube.com\" tour review",
+      "\"Seven Palm\" Palm Jumeirah maintenance management complaint",
+      "\"Seven Palm\" dubai living tenant review pros cons",
+      "\"Seven Palm\" Palm Jumeirah parking elevator noise",
+      "\"Seven Palm\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 5.0,
+    "gym_pool": 4.0,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Seven Palm, Palm Jumeirah'da deniz kıyısında, Seven Tides firmasının yaptığı yeni bir bina (2022-2023). İki kuleden oluşuyor; biri otel, biri konut. En güçlü yanı çatıdaki dev sonsuzluk havuzu, doğrudan plaj erişimi ve Nakheel Mall ile West Beach yürüme mesafesinde. Yorum sitelerinde genel puanı 5 üzerinden 4.3 (9 değerlendirme), konum ve havuz çok övülüyor.\n\nAncak ciddi uyarılar var. Bir sakin yorumu binayı 'hiç lüks değil' diye tanımlamış: duvarlar çok ince (komşunun ışık düğmesine bastığı bile duyuluyor), işçilik kötü ve kirli hissettiriyor, banyo çok küçük ve 'su taşıyor', balkon dar. Hem bu sakin yorumunda hem de tatil kiralama yorumlarında banyo/duş su tahliyesi (drenaj) sorunu ve nemli oda şikayeti tekrar ediyor. Drenaj ve nem, koku/böcek riski açısından dikkat gerektiren konular — gezide mutlaka banyo giderini ve nem kokusunu kontrol ettirin.\n",
+  "overall_assessment": "Yeni ve gösterişli bir deniz kıyısı binası — havuz, plaj ve konum birinci sınıf.  Buna karşılık ince duvarlar (ses yalıtımı zayıf), banyo su tahliyesi/nem şikayetleri ve yoğun kısa dönem turist kiralaması ciddi eksiler.",
+  "developer": "Seven Tides International",
+  "year_completed": 2022,
+  "developer_year": "Seven Tides International (yapımı 2017'de başladı, konut teslimi ~2022; otel bölümü NH Collection markasıyla 2023'te açıldı).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "secure underground parking ... two basement levels which are used for parking",
+          "source": "https://www.luxhabitat.ae/developments/dubai/seven-palm-residences/"
+        },
+        {
+          "quote": "all the amenities that anyone needs (restaurants, gym, pool, underground parking etc...)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "covered parking, security, shared gyms and pools ... concierge services",
+          "source": "https://propsearch.ae/dubai/seven-palm"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the bathroom is a shame (the water overflows, very small)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "Shower drainage problems with water backing up ... water overflowing onto bathroom floors",
+          "source": "https://www.booking.com/reviews/ae/hotel/seven-palm-residences-palm-jumeirah-by-happy-season.html"
+        },
+        {
+          "quote": "the downstairs bedroom was damp",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d33246132-Reviews-Seven_Hotel_Apartments_the_Palm_Jumeirah-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Most flats feature ... security ... concierge services, lobbies",
+          "source": "https://propsearch.ae/dubai/seven-palm"
+        },
+        {
+          "quote": "It's actually two buildings, one is a hotel the other one is residential ... Restaurants and bars are nearby in the hotel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "Staff/security is rated 5 out of 5",
+          "source": "https://www.booking.com/reviews/ae/hotel/seven-palm-residences-palm-jumeirah-by-happy-season.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "5 minutes to Nakheel Mall, direct beach access, very nice view from infinity pool, lots of restaurant and bar near by",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "West Beach promenade and Nakheel Mall are just steps away",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "the most posh restaurants, beach clubs, gyms and cafés within the Palm's reach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Palm Jumeirah is a place you live if you only prefer premium living, the one percent",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "perfect for families as well as professionals",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+        },
+        {
+          "quote": "167 Verified Apartment Reviews of Seven Palm Residences Palm Jumeirah by Happy Season (heavy short-term holiday-rental operation, transient guests)",
+          "source": "https://www.booking.com/reviews/ae/hotel/seven-palm-residences-palm-jumeirah-by-happy-season.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + birinci sınıf havuz ve plaj",
+      "body": "2022-2023 teslim, Seven Tides yapımı. Çatıda bölgenin en büyük sonsuzluk havuzlarından biri, doğrudan plaj erişimi, Nakheel Mall ve West Beach yürüme mesafesinde. Sakinler havuzu ve konumu 'Dubai'nin en iyilerinden' diye övüyor.",
+      "source_url": "https://www.luxhabitat.ae/developments/dubai/seven-palm-residences/"
+    },
+    {
+      "kind": "red",
+      "title": "İnce duvar / zayıf ses yalıtımı",
+      "body": "Bir sakin: 'Komşunun evini, hatta ışık düğmesine bastığını bile duyabiliyoruz. İşçilik berbat: özensiz ve kirli hissettiriyor.' Sessizlik isteyen için ciddi sorun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+    },
+    {
+      "kind": "red",
+      "title": "Banyo su tahliyesi (drenaj) ve nem şikayeti",
+      "body": "Birden fazla kaynakta banyoda suyun taşması / duş giderinin geri tepmesi ve nemli oda şikayeti var. Drenaj ve nem koku/böcek riskini artırır — gezide gideri ve nem kokusunu kontrol ettirin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-seven-palm.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun kısa dönem turist kiralaması",
+      "body": "Bina Booking/Expedia üzerinden çok sayıda işletmeci tarafından günlük kiralanıyor (yüzlerce tatil yorumu). Sürekli değişen turist trafiği, sakin ve kalıcı bir komşuluk isteyen uzun dönem kiracı için olumsuz.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/seven-palm-residences-palm-jumeirah-by-happy-season.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.133,
+    "scores_mean": 4.0,
+    "pf_mean": 4.333,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 9,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

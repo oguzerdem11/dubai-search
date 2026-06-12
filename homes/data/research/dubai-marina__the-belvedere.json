@@ -1,0 +1,195 @@
+{
+  "building_name": "The Belvedere",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:47:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html",
+    "websearch_queries": [
+      "\"The Belvedere\" Dubai Marina review smell pest cockroach mold",
+      "\"The Belvedere\" reddit dubai apartment review",
+      "\"The Belvedere\" dubai expat forum review",
+      "\"The Belvedere\" \"site:youtube.com\" tour review",
+      "\"The Belvedere\" Dubai Marina maintenance management complaint",
+      "\"The Belvedere\" dubai living tenant review pros cons",
+      "\"The Belvedere\" Dubai Marina parking elevator noise",
+      "\"The Belvedere\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "The Belvedere, Dubai Marina'nın eski binalarından (2005 tamamlanma, yalnızca 7 katlı, alçak bir bina). Geliştiricisi ETA STAR. Bina; spor salonu, havuz, sauna, jakuzi, buhar odası, çocuk oyun alanı, bahçe ve 7/24 resepsiyon/güvenlik sunuyor. Her daireye bodrumda otopark veriliyor ve kedi/köpek izinli olduğu birden çok kaynakta belirtiliyor — bu üç kedili bir hane için olumlu.\n\nEn ciddi uyarı koku konusunda: bir sakin yorumunda bina için 'berbat, ağır koku — sigara ve köri karışımı' ve 'garajda araba yıkamadan kalan büyük su birikintileri' ifadeleri var. Bu hem koku hem de drenaj/temizlik sinyali; üç kedili, kokuya hassas bir hane için ciddi risk demektir. Aynı yorumda bakım ekibinin binada yaşayıp sakinlerin olanaklarını kullandığı, dairelerin dar olduğu (çamaşır makinesi balkonda) ve yakındaki cami nedeniyle trafiğin yoğunlaştığı da belirtiliyor.\n\nÖte yandan başka bir sakin binayı 'mükemmel, ferah, zemin katta özel bahçe' diye övmüş. Genel Dubai Marina yorumları çok canlı, yürünebilir ve dünya çapında çeşitli bir bölge olduğunu, ancak trafiğin (özellikle kışın turist sezonunda ve cami çevresinde) yorucu olabileceğini söylüyor. Gezide mutlaka koku ve garaj drenajı kontrol edilmeli; yorumlar 2014 tarihli olduğundan güncel durum yerinde teyit edilmeli.",
+  "overall_assessment": "The Belvedere, kedi/köpek izinli olması, her daireye otopark vermesi ve 7/24 resepsiyon sunmasıyla aile için cazip yönlere sahip eski (2005) alçak bir Marina binası. Ancak en güçlü sakin sinyali olumsuz: ağır koku (sigara+köri) ve garajda su birikmesi şikâyeti, üç kedili kokuya hassas bir hane için kritik risk oluşturuyor. Veriler az ve eski (2014); karar öncesi bina yerinde koku/drenaj açısından mutlaka denetlenmeli.",
+  "developer": "ETA STAR Property Developers LLC",
+  "year_completed": 2005,
+  "developer_year": "ETA STAR Property Developers LLC (2005)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Every apartment of the building is given parking space as per its size; basement parking.",
+          "source": "https://www.bayut.com/buildings/the-belvedere-dubai-marina/"
+        },
+        {
+          "quote": "Ample parking spaces are available for residents and visitors.",
+          "source": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+        },
+        {
+          "quote": "Parking and high-speed elevators listed among building facilities.",
+          "source": "https://famproperties.com/faqs/the-belvedere"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in The Belvedere, Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/the-belvedere-dubai-marina/"
+        },
+        {
+          "quote": "Pets are allowed; the community is known for being pet-friendly, with ample walking space and nearby parks.",
+          "source": "https://famproperties.com/faqs/the-belvedere"
+        },
+        {
+          "quote": "Pets are allowed in The Belvedere, Dubai Marina.",
+          "source": "https://www.propertystellar.com/buildings/dubai/the-belvedere-dubai-marina"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Smells horrible, foul, cigarettes and curry combined.",
+          "source": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+        },
+        {
+          "quote": "Huge pools in the garage from car washing.",
+          "source": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+        },
+        {
+          "quote": "Despite being in a bustling area, apartments often offer soundproofing for a tranquil environment (no pest/cleanliness complaint noted in building overview).",
+          "source": "https://www.bayut.com/buildings/the-belvedere-dubai-marina/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Belvedere, Dubai Marina offers 24-hour concierge service.",
+          "source": "https://www.bayut.com/buildings/the-belvedere-dubai-marina/"
+        },
+        {
+          "quote": "24/7 security and surveillance, contributing to a very safe environment.",
+          "source": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+        },
+        {
+          "quote": "Security with CCTV monitoring and 24-hour concierge among amenities.",
+          "source": "https://famproperties.com/faqs/the-belvedere"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Most neighbors Asian, quite a few bachelors. Close to mosque and unfinished construction.",
+          "source": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe; highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-belvedere.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Koku ve garaj drenaj şikâyeti",
+      "body": "Bir sakin binayı 'berbat, ağır koku — sigara ve köri karışımı' diye tarif etmiş ve garajda araba yıkamadan kalan büyük su birikintilerinden söz etmiş. Koku + drenaj sinyali, üç kedili kokuya hassas hane için ciddi risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Dar daire planı ve cami trafiği",
+      "body": "Aynı yorumda dairelerin dar olduğu (çamaşır makinesi balkonda) ve yakındaki cami nedeniyle çevre trafiğinin yoğunlaştığı belirtiliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + her daireye otopark",
+      "body": "Birden çok kaynak binanın kedi/köpek izinli olduğunu ve her daireye bodrumda otopark verildiğini belirtiyor; 7/24 resepsiyon ve güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/the-belvedere-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Zemin katta özel bahçeli daireler",
+      "body": "Bir sakin binayı 'mükemmel, ferah, zemin katta özel bahçe' diye övmüş; havuz, sauna, jakuzi, buhar odası, çocuk oyun alanı gibi olanaklar mevcut.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3822/the-belvedere-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06808853149414,
+    "lng": 55.13067626953125
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

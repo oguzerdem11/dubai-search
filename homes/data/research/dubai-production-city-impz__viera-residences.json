@@ -1,0 +1,136 @@
+{
+  "building_name": "Viera Residences",
+  "community": "Dubai Production City (IMPZ)",
+  "fetched_at": "2026-06-12T11:37:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-production-city-impz-viera-residences.html",
+    "websearch_queries": [
+      "\"Viera Residences\" Dubai Production City (IMPZ) review smell pest cockroach mold",
+      "\"Viera Residences\" reddit dubai apartment review",
+      "\"Viera Residences\" dubai expat forum review",
+      "\"Viera Residences\" \"site:youtube.com\" tour review",
+      "\"Viera Residences\" Dubai Production City (IMPZ) maintenance management complaint",
+      "\"Viera Residences\" dubai living tenant review pros cons",
+      "\"Viera Residences\" Dubai Production City (IMPZ) parking elevator noise",
+      "\"Viera Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 5.0,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina HENÜZ YENİ TESLİM EDİLMİŞ bir proje — geliştirici Vantage Ventures, inşaat Mart 2024'te başladı, teslim 2026'nın ilk çeyreği olarak planlandı. Yani içinde uzun süre yaşamış kiracı yok; PropertyFinder yorum sitesinde sadece 1 tane çok genel yorum var ('Sakin ve huzurlu yer, yatırım için geleceği parlak bir bölge') ve bu yorum binayla değil bölgeyle ilgili. Koku/böcek, asansör, bina yönetimi gibi gerçek yaşanmışlık verisi BULUNMUYOR.\n\nEn önemli uyarı: bu bina sizin hedef bölgenizde DEĞİL. Dubai Production City (IMPZ), Dubai Marina / JBR / Bluewaters tarafından oldukça uzakta, sakin-banliyö tipi bir üretim/ofis bölgesi. Aradığınız 'canlı, denize yakın yaşam' tariflerine uymuyor; tek yorum bile bölgeyi 'sakin' diye anlatıyor.\n\nİyi tarafı: bina yepyeni (144 daire, 11 kat), her daireye kapalı otopark tanımlı, havuz/spor salonu/sauna/çocuk oyun alanı gibi olanaklar var (geliştirici tanıtımına göre). Ama tüm bunlar henüz reklam vaadi — gerçek bakım kalitesi yaşanmadan belli olmaz. Karar vermeden önce bölgenin iş yerinize (JLT) uzaklığını ve teslim sonrası ilk sakin yorumlarını beklemek mantıklı.",
+  "overall_assessment": "Yeni teslim edilmiş off-plan bina (Vantage Ventures, ~2026). Gerçek sakin yorumu yok, sadece 1 genel bölge yorumu mevcut. Hedef bölge (Marina/JBR/Bluewaters) dışında, sakin/banliyö konumda. Koku-böcek, otopark kalitesi, kurye, demografi gibi yaşanmışlık kriterleri için kanıt yok; çoğu skor null bırakıldı. Otopark ve olanaklar sadece geliştirici tanıtımına dayanıyor.",
+  "developer": "Vantage Ventures Real Estate Development",
+  "year_completed": 2026,
+  "developer_year": "Vantage Ventures Real Estate (2026 — Q1 teslim, inşaat Mart 2024 başladı; ana yüklenici Evan Lim Penta Construction)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "All units in Viera Residences come with 1 parking space; each unit is assigned a parking lot.",
+          "source": "https://www.drivenproperties.com/dubai/off-plan-projects/viera-residences-by-zed-capital"
+        },
+        {
+          "quote": "Parking: Yes (included with units).",
+          "source": "https://propsearch.ae/dubai/viera-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina yeni teslim; hiçbir sakin yorumunda koku/böcek/küf verisi yok — yaşanmışlık geçmişi bulunmuyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-production-city-impz-viera-residences.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amenities include 24-hour concierge (geliştirici tanıtımı — teslim sonrası teyit edilmeli).",
+          "source": "https://www.drivenproperties.com/dubai/off-plan-projects/viera-residences-by-zed-capital"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Nice and calm place. one of the Prime and future Area for Property Investments",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-production-city-impz-viera-residences.html"
+        },
+        {
+          "quote": "Dubai Production City (IMPZ) — sakin, banliyö tipi üretim/ofis bölgesi; Marina/JBR canlı yaşam alanından uzak.",
+          "source": "https://propsearch.ae/dubai/viera-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yaşanmışlık verisi yok (yeni teslim)",
+      "body": "Bina 2026 başında teslim edilmiş off-plan proje. İçinde uzun süre yaşamış kiracı olmadığı için bakım, koku-böcek, asansör, yönetim gibi konularda gerçek geri bildirim yok. PropertyFinder'da yalnızca 1 genel bölge yorumu var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-production-city-impz-viera-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hedef bölge dışında — iş yerine uzak",
+      "body": "Dubai Production City (IMPZ), aranan Marina/JBR/Bluewaters bölgelerinde değil; sakin/banliyö konumda ve JLT'deki iş yerine mesafe ayrıca kontrol edilmeli. Tek yorum bile bölgeyi 'sakin' diye tanımlıyor.",
+      "source_url": "https://propsearch.ae/dubai/viera-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + tanımlı otopark ve olanaklar",
+      "body": "144 daire / 11 kat, her daireye kapalı otopark tanımlı; havuz, spor salonu, sauna, çocuk oyun alanı (geliştirici tanıtımı). Geliştirici Vantage Ventures, ana yüklenici Evan Lim Penta Construction.",
+      "source_url": "https://www.drivenproperties.com/dubai/off-plan-projects/viera-residences-by-zed-capital"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 1,
+    "pf_review_count": 1,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.00 → ORTA | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=1 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

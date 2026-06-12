@@ -1,0 +1,187 @@
+{
+  "building_name": "Bahar 5",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:29:36Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html",
+    "websearch_queries": [
+      "\"Bahar 5\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Bahar 5\" reddit dubai apartment review",
+      "\"Bahar 5\" dubai expat forum review",
+      "\"Bahar 5\" \"site:youtube.com\" tour review",
+      "\"Bahar 5\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Bahar 5\" dubai living tenant review pros cons",
+      "\"Bahar 5\" Jumeirah Beach Residence parking elevator noise",
+      "\"Bahar 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": 3.0,
+    "staff_security": 3.3,
+    "gym_pool": 3.3,
+    "child_friendly": 3.0,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 4.3,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Bahar 5, JBR'nin (Jumeirah Plaj Konutları) deniz kenarındaki yedi kuleli Bahar kümesinden biri; 46 katlı, 2007'de Dubai Properties tarafından tamamlanmış. Konum açısından çok güçlü: doğrudan plaja çıkış, yürüme mesafesinde tramvay ve metro, sayısız restoran ve sahil yürüyüş yolu. Sakinler bölgenin canlılığını övüyor — 'denize bir adım', 'yürüyüş ve kahve için harika yer' diyorlar. Site puanı 5 üzerinden 3.4 (9 değerlendirme), yani orta seviye.\n\nEn büyük uyarı binanın profili: bir sakin 'Kesinlikle aileler için değil, özellikle çocuklu olanlar için. Bazı daireler emlak şirketleri tarafından işletiliyor, çoğu paylaşımlı hatta pansiyon gibi. Birkaç yıl yaşadım, 3 yıldızlı bir otelde yaşıyormuş gibi hissettiriyorsunuz, sürekli garip insanlar girip çıkıyor' diyor. Bu, çift ve 3 kedi için sakinlik ve istikrar açısından risk. Bina enerjik, sessiz değil — müzik, kalabalık, turist akını gece geç saatlere kadar sürüyor.\n\nOtopark sürekli şikayet konusu: 'Otopark en büyük sorun, neredeyse her zaman ücretli ve cezalar pahalı.' Misafir otoparkı puanı 3.0, bakım 3.0 — ikisi de vasat. Koku/böcek/küf konusunda doğrudan bir şikayet bulunamadı (bu yüzden o kriter düşük güvenle değerlendirildi), ama bakım puanının düşüklüğü ve 'paylaşımlı daire/pansiyon' yorumları gezide yakından kontrol edilmeli. Resepsiyon ve 7/24 kamera mevcut, kurye/teslimat açısından sorun beklenmiyor.",
+  "overall_assessment": "Konum ve canlılık olarak JBR'nin en iyilerinden, ama bina kalitesi orta (3.4/5) ve 'aileler için değil, paylaşımlı/pansiyon havası, garip giriş-çıkış' yorumları sakin bir çift + 3 kedi için demografik risk yaratıyor. Otopark ücretli ve pahalı, bakım vasat. Koku/böcek konusunda somut kanıt yok ama bakımın düşüklüğü gezide drenaj/temizlik kontrolünü gerektirir.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        },
+        {
+          "quote": "Busy area and getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+        },
+        {
+          "quote": "basement parking for residents with separate visitor parking; Guest Parking puanı 3.0",
+          "source": "https://www.bayut.com/buildings/bahar-5/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Koku, küf, hamamböceği veya drenaj sorununa dair doğrudan şikayet bulunamadı (9 yorumda yok).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        },
+        {
+          "quote": "Bakım puanı 3.0 — vasat; temizlik/drenaj gezide kontrol edilmeli.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-concierge services with lobby access",
+          "source": "https://www.bayut.com/buildings/bahar-5/"
+        },
+        {
+          "quote": "24-hour CCTV video surveillance; Staff/Security puanı 3.3",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you literally walk out of your building and you're on a wide sandy beach with all kinds of activity around you.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+        },
+        {
+          "quote": "Nice ambience, easy access for taxi or limousine, wide selection of restaurants. A great place to go for a walk and a coffee.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Definitely not for families especially with kids. Some apartments are managed by real estate company. Looks like many apartments are shared or even hostels. Lived there for a couple of years, feels like you live in a 3 star hotel, strange people are moving in and out.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        },
+        {
+          "quote": "Suitable for young professionals: 7/10 jbr is really expensive but delivers the standards",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Paylaşımlı daire / pansiyon havası",
+      "body": "Bir sakin binayı '3 yıldızlı otel' gibi tanımlıyor, dairelerin çoğunun paylaşımlı veya pansiyon olduğunu, sürekli garip insanların girip çıktığını söylüyor. Sakin bir çift + 3 kedi için istikrar riski.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark ücretli ve pahalı",
+      "body": "Sakinler otoparkı en büyük sorun olarak gösteriyor: neredeyse her zaman ücretli, cezalar pahalı, misafir otoparkı puanı 3.0.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım vasat (3.0/5)",
+      "body": "Bakım ve misafir otoparkı puanları 3.0 ile düşük; gezide drenaj, temizlik ve ortak alan durumu kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-bahar-bahar-5"
+    },
+    {
+      "kind": "green",
+      "title": "Plaja sıfır + ulaşım kolay",
+      "body": "Doğrudan JBR plajına çıkış, yürüme mesafesinde tramvay ve metro, sahil yürüyüş yolu, çok sayıda restoran. Bölge canlılığı çok yüksek.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-5.html"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon + 7/24 kamera",
+      "body": "7/24 resepsiyon hizmeti, lobi, kapalı devre kamera gözetimi, havuz, spor salonu ve çocuk oyun alanı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/bahar-5/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078840255737305,
+    "lng": 55.135868072509766
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.629,
+    "scores_mean": 3.8,
+    "pf_mean": 3.371,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 15,
+    "pf_review_count": 9,
+    "high_conf_count": 3,
+    "reason": "aggregate=3.63 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Dubai Properties",
+  "developer_evidence": "he residential building is developed by Dubai Properties Group and is a part of [Bahar JBR](http",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/bahar-5/",
+  "year_completed": 2007,
+  "year_evidence": "tower started in 2004 and was completed in 2007. Bahar 5 offers spacious stud",
+  "developer_year": "Dubai Properties (2007)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.858017Z"
+}

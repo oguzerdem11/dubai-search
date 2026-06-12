@@ -1,0 +1,160 @@
+{
+  "building_name": "Grande",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:39:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-grande.html",
+    "websearch_queries": [
+      "\"Grande\" Downtown Dubai review smell pest cockroach mold",
+      "\"Grande\" reddit dubai apartment review",
+      "\"Grande\" dubai expat forum review",
+      "\"Grande\" \"site:youtube.com\" tour review",
+      "\"Grande\" Downtown Dubai maintenance management complaint",
+      "\"Grande\" dubai living tenant review pros cons",
+      "\"Grande\" Downtown Dubai parking elevator noise",
+      "\"Grande\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Grande, Emaar'ın 2022'de bitirdiği yeni ve lüks bir kule; Dubai Operası'nın hemen yanında, Burj Khalifa ve Dubai Çeşmesi manzaralı. Bina yeni olduğu için bakım kalitesi genel olarak yüksek; Downtown bölgesi sürekli temiz tutuluyor ve kaldırımlar bakımlı. Otopark beş bodrum katında, kapalı ve geniş.\n\nEn büyük dezavantaj gürültü: bölge turist yoğun, gece bile inşaat ve eğlence gürültüsü olduğu, trafiğin (sabah 8-9, akşam 5-7) yoğun olduğu sakin yorumlarında geçiyor. Bir başka yorumda binanın yaşına göre daha hızlı eskidiği ve spor salonunda bozuk/servis dışı aletler olduğu belirtilmiş. Bina ayrıca çok sayıda kısa dönem (günlük/tatil) kiralık daireye ev sahipliği yapıyor (Booking, Expedia, Hotels.com listeleri) — bu, sürekli değişen misafir trafiği demek, uzun dönem oturan için gürültü/yoğunluk anlamına gelebilir.\n",
+  "overall_assessment": "Grande, Emaar tarafından 2022'de tamamlanmış, Opera District'te ~74-78 katlı yeni ve prestijli bir kule.  Konum ve manzara (Burj Khalifa, Dubai Operası, çeşme) birinci sınıf, bakım iyi, otopark beş bodrum katında geniş.  Ancak Downtown'un yapısal gürültü/trafik sorunu, yoğun kısa dönem kiralama trafiği ve özellikle 2BR için yıllık ~700. 000 AED kira, bu binayı kullanıcının 90.  Kedi/köpek politikası teyit edilmedi.",
+  "developer": "Emaar Properties",
+  "year_completed": 2022,
+  "developer_year": "Emaar Properties (Emaar Development) — inşaat Ekim 2017'de başladı, Haziran 2022'de tamamlandı. Ana yüklenici: China State Construction Engineering Corporation; mimari danışman: WSP Parsons Brinckerhoff.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The substructure contains five basement levels which are used for parking.",
+          "source": "https://propsearch.ae/dubai/grande-at-the-opera-district"
+        },
+        {
+          "quote": "Free on-site private parking is available.",
+          "source": "https://www.booking.com/hotel/ae/grande.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binanın resmi kedi/köpek politikasına dair doğrudan kanıt bulunamadı. İnternetteki 'pets not allowed' ifadesi binanın değil, bir günlük-kiralama operatörünün misafir kuralı.",
+          "source": "https://www.booking.com/hotel/ae/grande.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is consistently well-maintained... the streets and sidewalks are always impeccably clean. (Bina 2022 yapımı, koku/böcek/küf/hamamböceği şikayetine rastlanmadı — kanıt yokluğu, kesinlik düşük.)",
+          "source": "https://www.propertyfinder.ae/blog/living-downtown-dubai-pros-cons/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Lobi/resepsiyon varlığına dair binaya özgü doğrudan kanıt bulunamadı (Emaar kulesi, lüks segment — resepsiyon olması beklenir ama teyit edilmedi).",
+          "source": "https://www.ecm.ae/en/communities/downtown-dubai/residences/grande/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Home to the Burj Khalifa, Downtown Dubai offers a concentration of iconic attractions, drawing visitors from all around the globe.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-downtown-dubai/"
+        },
+        {
+          "quote": "Grande is nestled... overlooking the Opera District... a front-row seat to The Dubai Fountain show.",
+          "source": "https://properties.emaar.com/en/properties/grande-signature-residences/"
+        },
+        {
+          "quote": "Reliable supermarket chains like Carrefour, Spinneys, and Lulu are strategically placed... convenient access to residents.",
+          "source": "https://www.propertyfinder.ae/blog/living-downtown-dubai-pros-cons/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai... its properties are comparable to the best in the market (üst gelir, uluslararası, prestijli profil).",
+          "source": "https://www.propertyfinder.ae/blog/living-downtown-dubai-pros-cons/"
+        },
+        {
+          "quote": "Çok sayıda kısa dönem/tatil kiralama dairesi (Booking, Expedia, Hotels.com listeleri) — yüksek misafir/turist sirkülasyonu, kalıcı komşuluk düşük.",
+          "source": "https://www.expedia.com/Dubai-Hotels-Grande-Signature-Residences-Downtown.h121038233.Hotel-Information"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve prestijli bina (2022, Emaar)",
+      "body": "Emaar tarafından Haziran 2022'de tamamlanmış yeni kule. Konum (Dubai Operası yanı, Burj Khalifa manzarası) ve bakım kalitesi üst düzey; otopark beş bodrum katında geniş.",
+      "source_url": "https://propsearch.ae/dubai/grande-at-the-opera-district"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü ve trafik",
+      "body": "Sakin yorumlarında bölgenin gece dahil gürültülü olduğu, eğlence ve inşaat sesleri ile sabah 8-9 / akşam 5-7 yoğun trafik belirtiliyor. Sessizlik isteyen için zorlayıcı.",
+      "source_url": "https://www.propertyfinder.ae/blog/living-downtown-dubai-pros-cons/"
+    },
+    {
+      "kind": "red",
+      "title": "Spor salonu bakım sorunu / hızlı eskime yorumu",
+      "body": "Bir kiracı yorumunda binanın yaşına göre daha hızlı eskidiği ve spor salonunda çok sayıda servis dışı alet bulunduğu söyleniyor.",
+      "source_url": "https://www.propertyfinder.ae/blog/living-downtown-dubai-pros-cons/"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası teyit edilmedi",
+      "body": "Binanın resmi pet kuralı bulunamadı; 3 kedi için kritik. İlgilenilirse Emaar bina yönetimine (800 36227) doğrudan sorulmalı.",
+      "source_url": "https://www.ecm.ae/en/communities/downtown-dubai/residences/grande/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.25,
+    "scores_mean": 4.25,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 4,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.25 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 4 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

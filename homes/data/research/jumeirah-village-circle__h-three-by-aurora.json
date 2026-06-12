@@ -1,0 +1,149 @@
+{
+  "building_name": "H Three by Aurora",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T11:17:56Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-h-three-by-aurora.html",
+    "websearch_queries": [
+      "\"H Three by Aurora\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"H Three by Aurora\" reddit dubai apartment review",
+      "\"H Three by Aurora\" dubai expat forum review",
+      "\"H Three by Aurora\" \"site:youtube.com\" tour review",
+      "\"H Three by Aurora\" Jumeirah Village Circle maintenance management complaint",
+      "\"H Three by Aurora\" dubai living tenant review pros cons",
+      "\"H Three by Aurora\" Jumeirah Village Circle parking elevator noise",
+      "\"H Three by Aurora\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina ÇOK YENİ — yapımı Mayıs 2023'te başlamış, teslim tahmini Aralık 2024. Yani 2026 ortası itibarıyla yeni oturulmaya başlanmış bir bina. Bu yüzden henüz hiçbir bağımsız sakin yorumu yok: PropertyFinder yorum sayfası boş, famproperties 'Henüz yorum alınmadı' diyor, Bayut/Dubizzle'da da sakin değerlendirmesi yok. Yani gerçek hayattaki bakım, koku, böcek, asansör gibi konularda KANITLI veri YOK — sadece geliştiricinin tanıtım bilgisi var.\n\nİyi taraf: Binayı yapan firma Aurora Real Estate Development (2013 kurulmuş). Aynı firmanın hemen yanındaki önceki binası Hyati Residence, 2018'de 'Premium-Affordable Residential Development' ödülü almış ve sakinler 'çok temiz ve bakımlı bina', 'JVC'nin en iyi binalarından' diye yorum yapmış. H Three aslında o projenin 3. fazı. Yani aynı ekip, benzer kalite beklenebilir ama bu bir GARANTİ değil — H Three'nin kendi sakin deneyimi henüz oluşmadı.\n",
+  "overall_assessment": "H Three by Aurora, JVC District 11'de Aurora Real Estate Development'ın yaptığı çok yeni (teslim ~Aralık 2024) bir bina.  Henüz bağımsız sakin yorumu olmadığı için bakım/koku/böcek/güvenlik gibi yaşanmışlık verileri kanıtsız; tek güvenilir sinyal, aynı geliştiricinin komşu binası Hyati Residence'ın (ödüllü, temiz, iyi yönetilen diye övülen) itibarı.  Yeni bina olması koku/böcek açısından şu an avantaj ama doğrulanmamış.",
+  "developer": "Aurora Real Estate Development",
+  "year_completed": "2024",
+  "developer_year": "Aurora Real Estate Development (tahmini teslim Aralık 2024, yapım Mayıs 2023'te başladı — kaynak binayah/dubricks). H Three, Aurora'nın ödüllü Hyati Residence projesinin 3. fazı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "robust access control systems and CCTV surveillance ... gymnasium, swimming pool and Jacuzzi (geliştirici özellik listesi)",
+          "source": "https://dxbinteract.com/projects/h-three-by-aurora"
+        },
+        {
+          "quote": "There is underground parking in Hyati Residence, JVC (aynı geliştiricinin komşu binası)",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet-friendly facility (Hyati Residence, aynı geliştirici Aurora)",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        },
+        {
+          "quote": "pets are welcome in Hyati Avenue (aynı geliştirici, JVC)",
+          "source": "https://www.bayut.com/buildings/hyati-avenue/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No reviews yet recieved for H Three By Aurora — koku/böcek hakkında negatif kanıt YOK, bina çok yeni (teslim ~2024)",
+          "source": "https://famproperties.com/reviews/h-three-by-aurora-apartments-for-sale"
+        },
+        {
+          "quote": "Very nice and clean building / One of the best buildings in jvc, highly maintained (aynı geliştiricinin Hyati Residence binası)",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "located just seconds away from Circle Mall",
+          "source": "https://dxbinteract.com/projects/h-three-by-aurora"
+        },
+        {
+          "quote": "in the heart of Jumeirah Village Circle (JVC) District 11",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-11/h-three-by-aurora/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "premium-affordable development ... 145 studio, 1 and 2 bedroom apartments (aile/orta segment profili)",
+          "source": "https://dxboffplan.com/properties/h-three-by-aurora-jvc-dubai/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok yeni bina (2024 teslim)",
+      "body": "Yapım Mayıs 2023, teslim tahmini Aralık 2024. Yeni olması koku/böcek/eskime açısından şu an avantaj — ama henüz yaşanmışlık verisi yok.",
+      "source_url": "https://dubricks.com/project/h3-by-aurora"
+    },
+    {
+      "kind": "green",
+      "title": "Geliştirici itibarı iyi (Aurora / Hyati Residence)",
+      "body": "Aurora'nın komşu binası Hyati Residence 2018 'Premium-Affordable' ödülü aldı; sakinler temiz ve iyi yönetilen diye yorumladı. H Three o projenin 3. fazı.",
+      "source_url": "https://www.bayut.com/buildings/hyati-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Hiç sakin yorumu yok — veri boşluğu",
+      "body": "PropertyFinder, famproperties, Bayut, Dubizzle hepsinde H Three için sıfır bağımsız sakin değerlendirmesi var. Bakım/koku/böcek/asansör/güvenlik konuları yerinde gezide bizzat doğrulanmalı.",
+      "source_url": "https://famproperties.com/reviews/h-three-by-aurora-apartments-for-sale"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.60 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

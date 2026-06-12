@@ -1,0 +1,194 @@
+{
+  "building_name": "Time Place Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:33:39Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html",
+    "websearch_queries": [
+      "\"Time Place Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Time Place Tower\" reddit dubai apartment review",
+      "\"Time Place Tower\" dubai expat forum review",
+      "\"Time Place Tower\" \"site:youtube.com\" tour review",
+      "\"Time Place Tower\" Dubai Marina maintenance management complaint",
+      "\"Time Place Tower\" dubai living tenant review pros cons",
+      "\"Time Place Tower\" Dubai Marina parking elevator noise",
+      "\"Time Place Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.4,
+    "staff_security": 4.5,
+    "gym_pool": 2.9,
+    "child_friendly": 3.5,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 4.3,
+    "guest_parking": 3.5
+  },
+  "recommendation": "İki ayrı yorum sitesi bu bina için ÇOK FARKLI tablo çiziyor — bu yüzden çok dikkatli olmak gerekiyor. PropertyFinder yorum sitesinde bina 3.8/5 puan almış (12 değerlendirme): konum çok övülmüş, güvenlik ve personel mükemmel (4.5/5), bakım iyi görünüyor (4.4/5), otopark bol deniliyor. Birkaç sakin 'temiz, bakımlı, dost canlısı personel, yenilenmiş kapalı havuz ve jakuzi, iki sauna, donanımlı spor salonu' diye yazmış.\n\nANCAK bağımsız bir başka yorum sitesinde (flatreviews) aynı bina 3.3/5 almış ve çok ciddi koku/küf şikayetleri var: 'her katta, her koridorda ve birçok dairede küf büyüyor' (ABD'li sakin, 2014), 'havalandırmadan sık sık berbat kokular geliyor', 'drenaj deliği sürekli kanalizasyon gibi kokuyor' (İspanyol sakin, 2017), 'banyo zemininde siyah kurtçuklar' ve 2019'da bir sakin 'mutfak tavanından klima sızıntısı, kötü kokulu tuvaletler, şiddetli yağmurda pencerelerden su giriyor' demiş. Bu koku/küf/drenaj şikayetleri 2014-2019 arası birbirinden bağımsız 3 kişiden geldiği için ciddiye alınmalı.\n\nÖzetle: konum ve güvenlik harika ama bina yaşlı (2009-2010 civarı) ve nem/havalandırma/drenaj sorunları var. 3 kedili bir hane için koku-böcek riski yüksek. Eğer gezilecekse mutlaka koridorda küf kokusu, dairede havalandırma menfezlerinin kokusu ve banyo drenajı kontrol edilmeli.",
+  "overall_assessment": "Dubai Marina'nın merkezinde, metro ve tramvaya yakın, konumu ve güvenliği çok beğenilen ama 2009-2010 civarı yapımı, nem ve havalandırma sorunları olan bir bina. PropertyFinder'da 3.8/5 olumlu görünse de bağımsız yorumlarda yıllar içinde tekrar eden küf, drenaj kokusu ve klima sızıntısı şikayetleri var; bu yüzden koku-böcek riski yüksek kabul edilmeli.",
+  "developer": "Abraj Constructions",
+  "year_completed": 2010,
+  "developer_year": "Abraj Constructions (yaklaşık 2009-2010; kaynaklar 2008-2010 arası değişiyor, 35 katlı ~158 m, ~289 daire)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "plenty of parking via underground, building parking lot, and street, low traffic",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "parking entrance is narrow. There is no visitor parking in the building but there are always available public parking lots outside except weekend afternoon and evening",
+          "source": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+        },
+        {
+          "quote": "Guest Parking: 3.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "mold growing on every floor in every hallway and in many apartments ... funky to horrible smells coming through the vents very often",
+          "source": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+        },
+        {
+          "quote": "drainage hole always smells like canalization ... black worms all over bathroom floor ... smell coming out of ventilation in bedroom for 4-5 hours",
+          "source": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+        },
+        {
+          "quote": "Good Tower, great location, Gym & pool are an issue and the humidity in the building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "security is good, the building is very clean, well-maintained and responsive",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "Staff/Security: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+        },
+        {
+          "quote": "security described as 'Fort Knox' level",
+          "source": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "Great location, close to metro, two grocery stores, mini-mart, and a Life pharmacy are across the street",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "Traffic Accessibility: 4.3/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+        },
+        {
+          "quote": "Child Friendly: 3.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yaygın küf ve havalandırma kokusu",
+      "body": "Birden fazla sakin yıllar içinde 'her katta ve birçok dairede küf', 'havalandırmadan berbat kokular', bina içinde yüksek nem bildirmiş. 3 kedili hane için koku-böcek riski yüksek.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Drenaj kokusu ve banyoda kurtçuk",
+      "body": "Bir sakin (2017) drenaj deliğinin sürekli kanalizasyon gibi koktuğunu ve banyo zemininde siyah kurtçuklar gördüğünü yazmış. Klasik drenaj/böcek sinyali.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima sızıntısı ve pencereden su",
+      "body": "2019 yorumu: mutfak tavanından klima sızıntısı, kötü kokulu tuvaletler, şiddetli yağmurda pencerelerden içeri su girmesi. Yapı/izolasyon sorunu işareti.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3000/time-place-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Havuz ve spor salonu zayıf",
+      "body": "PF kategorisinde havuz/spor 2.9/5. Havuz kapalı ve küçük, yüzülemiyor; bazı sakinler 'çocuk havuzu gibi' demiş. Yakın zamanda yenilenmiş yorumları da var (çelişkili).",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik ve temizlik",
+      "body": "Güvenlik/personel 4.5/5; sakinler binayı çok temiz, bakımlı ve hızlı yanıt veren olarak tanımlamış, güvenliği 'Fort Knox' seviyesi demiş.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-time-place-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve düşük soğutma ücreti",
+      "body": "Metroya yakın, karşıda iki market ve eczane, geniş balkonlu marina manzarası. Soğutma (chiller) bina aidatına dahil olduğundan klima maliyeti çok düşük.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-time-place-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0804443359375,
+    "lng": 55.144317626953125
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.686,
+    "scores_mean": 3.6,
+    "pf_mean": 3.814,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "building_name": "Rose 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:10:16Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html",
+    "websearch_queries": [
+      "\"Rose 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Rose 1\" reddit dubai apartment review",
+      "\"Rose 1\" dubai expat forum review",
+      "\"Rose 1\" \"site:youtube.com\" tour review",
+      "\"Rose 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Rose 1\" dubai living tenant review pros cons",
+      "\"Rose 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Rose 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Rose 1, DAMAC firmasının 2010'da bitirdiği 5 katlı alçak bir bina; Jumeirah Village Circle'ın District 12 bölgesinde, Emirates Gardens 1 sitesinin parçası. Bina Dubai Marina gibi gökdelen değil, daha sakin ve aile ağırlıklı bir muhit. Sakin yorumları az ama net: bir kiracı (Şubat 2025) 'sıkı bir aile binası, yönetimi çok iyi, bakım ve güvenlik iyi, 14 yaşında olmasına rağmen yeni gibi duruyor' diyor. Buna karşılık bir başkası (Şubat 2024) daire içindeki bakımdan şikayetçi: 'mutfak dolapları paslanmış ve kırık, lavabo sürekli tıkanıyor, yer karoları köşelerden çatlamış' ve binanın 'personel lojmanı gibi işletildiğini, kiracıların evde iyileştirme yapmasını kısıtladığını' söylüyor.\n\nKoku veya haşere (hamamböceği/küf) ile ilgili hiçbir şikayet bulunamadı — bu önemli, çünkü JVC'de bazı komşu binalarda bu sorun var ama Rose 1 için kanıt yok. Tek mutfak/lavabo tıkanması şikayeti var, o da haşere değil tesisat konusu; yine de gezide kontrol edilmeli. Olanaklar iyi: havuz, sauna ve buhar odası, spor salonu, barbekü alanı, çocuk oyun alanı, 7/24 güvenlik, kapalı devre kamera ve resepsiyonlu lobi mevcut. Kedi/köpek izinli (emlak sitesi teyitli). Otopark için her daireye site içinde ayrılmış kapalı park yeri var, ayrıca bina dışında ücretsiz açık park alanı bulunuyor.\n\nGenel olarak bina sakin ve aile dostu, fiyat/konum olarak makul; ama JVC'nin bilinen iki dezavantajı geçerli: metro yok, toplu taşıma zayıf (araba şart) ve giriş-çıkışta yoğun saatlerde ciddi trafik var. Daire içi bakım kalitesi daireden daireye değişiyor gibi — gezide dolaplara, lavaboya ve karolara mutlaka bakılmalı.",
+  "overall_assessment": "Rose 1, JVC District 12'de DAMAC yapımı (2010) 5 katlı, aile ağırlıklı bir bina. İki sakin yorumundan biri yönetim/bakımı övüyor, diğeri daire içi bakım (paslı dolap, tıkalı lavabo, çatlak karo) ve katı kuralları eleştiriyor; ortalama puan 3/5. Koku/haşere şikayeti yok. Olanaklar tam (havuz, spor salonu, sauna, güvenlik, resepsiyon, kapalı otopark), kedi/köpek izinli. Ana dezavantaj JVC geneli: metro yok, trafik yoğun, araba zorunlu.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010 — inşaat Şubat 2008'de başladı, Ocak 2010'da tamamlandı; ana geliştirici arazi Nakheel)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "residents can find covered parking in DAMAC Emirate Garden, JVC, with every apartment getting dedicated parking spaces",
+          "source": "https://propsearch.ae/dubai/emirates-gardens-1-rose"
+        },
+        {
+          "quote": "Large area outside the tower with free public parking spaces near the building",
+          "source": "https://www.bayut.com/buildings/rose-1-jvc/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Rose 1, Jumeirah Village Circle",
+          "source": "https://www.bayut.com/buildings/rose-1-jvc/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There’s a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "good maintainance good security, building is almost 14 years old but looks like new",
+          "source": "https://flatreviews.com/dubai/reviews/1080/emirates-gardens-1-rose-resident-reviews"
+        },
+        {
+          "quote": "No mentions of pest/smell/cleanliness concerns appear in the building guide",
+          "source": "https://www.bayut.com/buildings/rose-1-jvc/"
+        },
+        {
+          "quote": "sink is always clogged and broken (tesisat şikayeti — haşere değil, gezide kontrol)",
+          "source": "https://flatreviews.com/dubai/reviews/1080/emirates-gardens-1-rose-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "well-decorated lobby with a 24-hour concierge facility",
+          "source": "https://www.bayut.com/buildings/rose-1-jvc/"
+        },
+        {
+          "quote": "24-hour security service with CCTV cameras",
+          "source": "https://www.bayut.com/buildings/rose-1-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html"
+        },
+        {
+          "quote": "The ground level of the building is adorned with shops and restaurants",
+          "source": "https://propsearch.ae/dubai/emirates-gardens-1-rose"
+        },
+        {
+          "quote": "the lack of public transport options and the heavy exit traffic during peak hours are things to keep in mind",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Strictly family building with very good management",
+          "source": "https://flatreviews.com/dubai/reviews/1080/emirates-gardens-1-rose-resident-reviews"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... calm and peaceful atmosphere, ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Aile binası, yönetim iyi",
+      "body": "Şubat 2025 sakin yorumu: 'sıkı bir aile binası, yönetimi çok iyi, bakım ve güvenlik iyi, 14 yaşında ama yeni gibi.'",
+      "source_url": "https://flatreviews.com/dubai/reviews/1080/emirates-gardens-1-rose-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + kapalı otopark",
+      "body": "Emlak sitesi teyitli: evcil hayvan izinli, her daireye site içinde ayrılmış kapalı park yeri.",
+      "source_url": "https://www.bayut.com/buildings/rose-1-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Koku/haşere şikayeti yok",
+      "body": "Rose 1 için hamamböceği, küf veya kötü koku şikayeti bulunamadı; JVC'deki bazı komşu binaların aksine bu bina temiz görünüyor.",
+      "source_url": "https://www.bayut.com/buildings/rose-1-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "Daire içi bakım değişken",
+      "body": "Şubat 2024 sakin yorumu: 'mutfak dolapları paslı/kırık, lavabo sürekli tıkalı, karolar çatlak' ve bina 'personel lojmanı gibi işletiliyor, iyileştirme yasak.' Gezide daire içine dikkat.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1080/emirates-gardens-1-rose-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Metro yok, trafik yoğun (JVC geneli)",
+      "body": "Toplu taşıma zayıf, araba zorunlu; giriş-çıkış yoğun saatlerde ciddi trafik. Sakin yorumlarında tekrar eden ortak şikayet.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05184555053711,
+    "lng": 55.21530532836914
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

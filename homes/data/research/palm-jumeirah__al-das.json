@@ -1,0 +1,192 @@
+{
+  "building_name": "Al Das",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:35:33Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html",
+    "websearch_queries": [
+      "\"Al Das\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Al Das\" reddit dubai apartment review",
+      "\"Al Das\" dubai expat forum review",
+      "\"Al Das\" \"site:youtube.com\" tour review",
+      "\"Al Das\" Palm Jumeirah maintenance management complaint",
+      "\"Al Das\" dubai living tenant review pros cons",
+      "\"Al Das\" Palm Jumeirah parking elevator noise",
+      "\"Al Das\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Al Das, Palm Jumeirah'ın gövde (trunk) kısmındaki Shoreline Apartments adlı 20 binalı sitenin parçası; Nakheel firmasının yaptığı 10 katlı, plaja doğrudan çıkışı olan bir bina. PropertyFinder yorum sitesinde 4.6/5 ile yüksek puanlı (6 değerlendirme). Tek doğrudan Al Das yorumu olumlu: 'Aileler için harika bir bina, plaja ve Golden Mile'a kolay erişim, gürültü hiç sorun değil.' Bölge genel olarak çok lüks, sakin, temiz plajlı ve güvenli olarak tarif ediliyor; ailelere ve profesyonellere uygun bulunuyor.\n\nDikkat edilmesi gereken noktalar bina özelinden çok Palm Jumeirah ve Shoreline geneliyle ilgili. Palm Jumeirah toplu taşımaya uzak (metro yok, monoray + araba bağımlılığı), giriş noktalarında yoğun saatlerde trafik sıkışıyor, kira ve günlük masraflar yüksek/premium; bazı sakinler 'şehrin canlı bölgelerine göre biraz izole hissettiriyor' diyor. Shoreline genelinde eski tarihli (2013-2014) yorumlarda inşaat kalitesi/su sızıntısı ve garajda gaz kokusu şikayetleri var; ayrıca otoparkta 1 yatak odası için tek yer veriliyor, ikinci araç ve misafir otoparkı zor ve ek ücretli (yıllık ~10.000 AED).\n",
+  "overall_assessment": "Al Das, Nakheel'in 2007'de teslim ettiği, Palm Jumeirah Shoreline sitesinde plaj erişimli, pet izinli, kapalı otopark ve resepsiyon/güvenlik olanaklı 10 katlı bir bina; PropertyFinder'da 4.6/5 ile iyi puanlı ve tek doğrudan yorum aile dostu/sessiz diyor. Ana riskler bina özelinden çok bölge geneli: toplu taşıma zayıflığı, araba bağımlılığı, yüksek maliyet ve izole his; Shoreline genelinde eski sızıntı/garaj kokusu ve misafir otoparkı sıkıntısı şikayetleri mevcut. Doğrudan Al Das için hamamböceği/küf kanıtı bulunamadı; veri çoğunlukla site geneli ve PF üzerinden olduğu için bina-özel güven seviyesi sınırlı.",
+  "developer": "Nakheel Properties (PJSC)",
+  "year_completed": 2007,
+  "developer_year": "Nakheel PJSC (2007 — inşaat 2004'te başladı, Shoreline Apartments master projesi olarak teslim edildi)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Underground parking with dedicated covered parking spots; 1-bedroom units get one space, larger units up to two.",
+          "source": "https://www.bayut.com/buildings/al-das/"
+        },
+        {
+          "quote": "Only 1 parking for 1 bedroom, and very difficult to park the second one or even for guests (extra parking ~10,000 AED/year).",
+          "source": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+        },
+        {
+          "quote": "One or two basement parkings depending on flat; some parking spaces for visitors available.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-palm-jumeirah-shoreline-apartments-al-das.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is described as pet-friendly.",
+          "source": "https://www.bayut.com/buildings/al-das/"
+        },
+        {
+          "quote": "Pets are welcomed in Shoreline buildings; proximity to Al Ittihad Park and a 2.7 km running track for dog walking.",
+          "source": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+        },
+        {
+          "quote": "The building we are in accepts dogs so our landlord had no problem with us having 2 dogs.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-palm-jumeirah-shoreline-apartments-al-das.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Al Das özelinde tek yorum: 'Great place for family... Noise is not an issue at all' — koku/böcek/küf şikayeti yok.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html"
+        },
+        {
+          "quote": "The construction quality of the Shoreline Apartments is horrible. I was constantly having leaks... suspected gas leak in the garage (2013, Shoreline geneli, Al Das'a özel değil).",
+          "source": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+        },
+        {
+          "quote": "Bayut Al Das sayfasında bakım/koku/haşere sorunu bildirilmemiş; bina temizliğini bakım personeli üstleniyor.",
+          "source": "https://www.bayut.com/buildings/al-das/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Front-desk concierge provides reception services in a high-end lobby; gated area with CCTV and on-site guards.",
+          "source": "https://www.bayut.com/buildings/al-das/"
+        },
+        {
+          "quote": "24 hour security and concierge. It's almost like living in a hotel.",
+          "source": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+        },
+        {
+          "quote": "Shoreline complex features reception/concierge and maintenance services among common facilities.",
+          "source": "https://www.dubaiholdingcommunities.ae/communities/shoreline-apartments"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Great place for family with easy access to beach and the golden mile.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html"
+        },
+        {
+          "quote": "Polished lifestyle with posh restaurants, beach clubs, gyms and cafés... but it can feel a bit isolated compared to the more lively areas; public transport isn't ideal, residents rely on cars or taxis.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html"
+        },
+        {
+          "quote": "Lowest connectivity ranking due to lack of direct Metro access; reliance on Monorail and private cars, high traffic near entry points.",
+          "source": "https://www.lived.ae/communities/palm-jumeirah"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Well maintained, secure, and perfect for families as well as professionals; premium and relaxing atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html"
+        },
+        {
+          "quote": "A place you live if you prefer premium living, the one percent — luxury, views, iconic waterfront lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-al-das.html"
+        },
+        {
+          "quote": "Moderately family-friendly community with decent greenery and walking paths near Al Ittihad Park.",
+          "source": "https://www.lived.ae/communities/palm-jumeirah"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Özel plaj + olanaklar",
+      "body": "Plaja doğrudan erişim, havuz, spor salonu, zemin katta klinik, resepsiyon ve 7/24 güvenlik + kapalı devre kamera. Aile dostu, sessiz bina.",
+      "source_url": "https://www.bayut.com/buildings/al-das/"
+    },
+    {
+      "kind": "green",
+      "title": "Pet (kedi/köpek) izinli",
+      "body": "Bina pet izinli; Al Ittihad Park ve koşu parkuruna yakın, evcil hayvan sahipleri için elverişli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir/ikinci araç otoparkı zor + ek ücretli",
+      "body": "1 yatak odasına tek otopark; ikinci araç ve misafir park yeri zor, ek otopark yıllık ~10.000 AED.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+    },
+    {
+      "kind": "red",
+      "title": "Shoreline geneli eski sızıntı/garaj kokusu şikayeti",
+      "body": "2013-2014 tarihli Shoreline yorumlarında inşaat kalitesi, su sızıntıları ve garajda gaz/koku şüphesi belirtilmiş (Al Das'a özel doğrulanmadı, site geneli).",
+      "source_url": "https://flatreviews.com/dubai/reviews/2240/shoreline-apartments"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

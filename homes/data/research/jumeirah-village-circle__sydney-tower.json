@@ -1,0 +1,191 @@
+{
+  "building_name": "Sydney Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T14:23:17Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html",
+    "websearch_queries": [
+      "\"Sydney Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Sydney Tower\" reddit dubai apartment review",
+      "\"Sydney Tower\" dubai expat forum review",
+      "\"Sydney Tower\" \"site:youtube.com\" tour review",
+      "\"Sydney Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Sydney Tower\" dubai living tenant review pros cons",
+      "\"Sydney Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Sydney Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sydney Tower, JVC'nin 18. bölgesinde 2018'de tamamlanmış 25 katlı, 158 daireli özel bir bina. Binanın PropertyFinder yorum sitesinde kendi puanı yok — gelen yorumların hepsi binanın değil, JVC bölgesinin geneli hakkında. Bölge için sakinler 'sakin, yeşil, yürünebilir, kedi/köpek dostu, Circle Mall ve marketler yakın' diyor; ana şikayet sabah/akşam çıkış trafiği.\n\nBinanın somut artıları: zemin katında Aswaq marketi, resepsiyon (7/24), 7/24 güvenlik ve kapalı devre kamera, hem sakin hem misafir için podyum otoparkı, iki ayrı spor salonu, havuz, BBQ bahçesi. Bunlar emlak sitelerinde (Bayut, Propsearch) teyitli.\n\nEn önemli uyarı: 2019'da binanın hemen yanındaki inşaat sebebiyle ciddi gürültü şikayetleri yaşanmış; The National haberine göre iki kiracı sözleşmesini iptal edip taşınmış, bina yönetimi belediyeye 7 şikayet iletmiş. Bu çevresel/geçici bir sorundu ama gezide çevredeki inşaat durumu mutlaka kontrol edilmeli. Koku/böcek/küf konusunda binaya özel hiçbir şikayet bulunamadı (kanıt yok, temiz çıkmadı diye değil — yorum azlığından).",
+  "overall_assessment": "Sydney Tower, 2018 tamamlanmış görece yeni bir bina; olanaklar ve hizmet altyapısı (resepsiyon, güvenlik, otopark, market) iyi görünüyor ve JVC'nin kedi/köpek dostu, yaşayan bir bölge olması artı. Ancak binaya özel sakin yorumu neredeyse yok, bu yüzden iç bakım/koku/böcek hakkında güvenilir veri toplanamadı; tek somut olumsuz sinyal 2019'daki çevre inşaat gürültüsü vakası. Genel olarak orta-iyi aday, ama veri eksikliği nedeniyle gezide yerinde doğrulama şart.",
+  "developer": "Mr Mhamed Bakri ve Mr Majed Hawayy (özel geliştiriciler)",
+  "year_completed": 2018,
+  "developer_year": "Özel geliştiriciler Mr Mhamed Bakri & Mr Majed Hawayy (2018, Q1 2015 başladı – Q4 2018 bitti, 25 kat / 158 daire, District 18)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Sydney Tower offers podium parking spaces for both residents and guests.",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        },
+        {
+          "quote": "Parking: Yes (units include parking).",
+          "source": "https://propsearch.ae/dubai/sydney-tower"
+        },
+        {
+          "quote": "Good for those on a budget who drive; lack of public transport options.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-18-sydney-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Sydney Tower Dubai is located in a pet-friendly area where you can spend quality time with your pet in nearby parks.",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+        },
+        {
+          "quote": "JVC has dog-friendly spots throughout the community.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-18-sydney-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel koku/böcek/küf şikayeti bulunamadı; PF yorumları yalnızca JVC bölgesi geneli hakkında.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+        },
+        {
+          "quote": "Resident reviews/complaints: None provided in the source document (Bayut bina rehberi).",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "round-the-clock concierge services.",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        },
+        {
+          "quote": "This building also has a 24-hour security staff and CCTV cameras installed on all the common-used sites.",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        },
+        {
+          "quote": "Ground floor supermarket (Aswaaq Supermarket) within the building.",
+          "source": "https://propsearch.ae/dubai/sydney-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-18-sydney-tower"
+        },
+        {
+          "quote": "Aswaaq Mart 10m away, schools, hospitals, mosques nearby; Circle Mall nearby.",
+          "source": "https://www.bayut.com/buildings/sydney-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+        },
+        {
+          "quote": "Some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-18-sydney-tower"
+        },
+        {
+          "quote": "It just has this easy, comfortable vibe... never feels too busy or overwhelming.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon + güvenlik + kamera",
+      "body": "Bina 7/24 resepsiyon hizmeti, 24 saat güvenlik personeli ve ortak alanlarda kapalı devre kamera, ayrıca yangın söndürme sistemine sahip. Kurye/paket teslimi açısından elverişli.",
+      "source_url": "https://www.bayut.com/buildings/sydney-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Misafir dahil podyum otoparkı + zemin katta market",
+      "body": "Hem sakinler hem misafirler için podyum otoparkı, zemin katında Aswaq marketi, iki spor salonu, havuz, buhar odası ve BBQ bahçesi mevcut.",
+      "source_url": "https://propsearch.ae/dubai/sydney-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bölge",
+      "body": "JVC, neredeyse her kilometrede park ve köpek dostu alanlarla bilinen, evcil hayvan dostu bir bölge. Bina bu bölgenin 18. district'inde.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sydney-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "2019 çevre inşaat gürültüsü — 2 kiracı taşınmış",
+      "body": "The National haberine göre 2019'da binanın yanındaki inşaat sebebiyle yoğun gürültü yaşandı; bina yönetimi belediyeye 7 şikayet iletti ve iki kiracı sözleşmesini iptal edip taşındı. Geçici/çevresel bir sorundu ama gezide çevredeki güncel inşaat durumu kontrol edilmeli.",
+      "source_url": "https://www.thenationalnews.com/uae/environment/tired-dubai-tenants-hit-developers-with-more-than-2-500-noise-complaints-1.920847"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.052490234375,
+    "lng": 55.200958251953125
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

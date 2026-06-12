@@ -1,0 +1,207 @@
+{
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:29:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html",
+    "websearch_queries": [
+      "\"New Dubai Gate 1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"New Dubai Gate 1\" reddit dubai apartment review",
+      "\"New Dubai Gate 1\" dubai expat forum review",
+      "\"New Dubai Gate 1\" \"site:youtube.com\" tour review",
+      "\"New Dubai Gate 1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"New Dubai Gate 1\" dubai living tenant review pros cons",
+      "\"New Dubai Gate 1\" Jumeirah Lake Towers parking elevator noise",
+      "\"New Dubai Gate 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.5,
+    "count": 18
+  },
+  "pf_breakdown": {
+    "maintenance": 3.0,
+    "staff_security": 3.5,
+    "gym_pool": 3.3,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 3.7,
+    "guest_parking": 3.3
+  },
+  "recommendation": "Sakinler binayı 5 üzerinden 3.5 puanlamış (18 değerlendirme). En sık şikayet bakım ve nem: 'Nem ve su sızıntısı her baktığınız yerde var', 'Bina çok eski, bakımsız', 'Klimalar %60 kapasitede bile çalışmıyor, sıcaklık 28 derecenin altına inmiyor.' Bir sakin çamaşır makinesi gideri üzerinden eve sıçan girdiğini yazmış — 3 kediniz için bu ciddi bir uyarı.\n\nOtopark da sorunlu: 'Misafir otoparkı yok, araç için yer bulmak zor.' Bina sakinleri için kapalı otopark mevcut ama yer sıkıntısı var. Güvenlik personeli hakkında sert eleştiri var: 'Hayal edebileceğiniz en kötü tavır, 3 kez polis çağırmak zorunda kaldım.'\n\nİyi taraf: konum. Jumeirah Lake Towers metro, tramvay, Sheikh Zayed Yolu'na yakın, göl çevresinde yürüyüş parkuru, restoranlar, marketler ve iki köpek parkı var — bölge kedi/köpek izinli ve canlı. Ancak bina içi bakım ve nem/böcek sorunu, koku-böcek kuralımız için kritik eşiğin altında.",
+  "overall_assessment": "New Dubai Gate 1, Bonyan International Investment Group tarafından 2010'da tamamlanmış 42 katlı eski bir bina (JLT Cluster Q). Bölge (JLT) yaşam kalitesi yüksek ve canlı; metro/tramvay erişimi, göl yürüyüş parkuru ve köpek parkları güçlü artılar. Ancak bina içi şikayetler ağır: yaygın nem/sızıntı, zayıf klima, sıçan girişi, misafir otoparkı yokluğu ve güvenlik personeli sorunu. Nem ve böcek sinyalleri 3 kedi için tolere edilemez seviyede; bu nedenle bina riskli sınıfta.",
+  "developer": "Bonyan International Investment Group Holding LLC",
+  "year_completed": 2010,
+  "developer_year": "Bonyan International Investment Group Holding LLC (2010, 42 kat, 588 daire — JLT Cluster Q)",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's no parking for visitors. It's hard to find a spot to park your car",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "Guest Parking puanı 3.3/5; sakinler misafir otoparkı olmadığını belirtiyor",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "Covered Parking amenity listed but residents report difficulty finding spots",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-1/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "Pet-friendly area with nearby parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Mold and leakage can be found anywhere you look!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "I had a rat which came into the apartment via washing machine drain",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "The building is not well-maintained. It looks old and messy, with things falling apart",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities include Security; building has covered parking and 24h security presence",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-1/"
+        },
+        {
+          "quote": "Security staff have the worst attitude imaginable, I almost had to call the police 3 times",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "Staff/Security puanı 3.5/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "easy access to the Dubai Metro, which makes commuting much easier",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a nice mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        },
+        {
+          "quote": "the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yaygın nem ve su sızıntısı",
+      "body": "Birden fazla sakin binanın her yerinde nem ve sızıntı olduğunu, binanın eski ve bakımsız olduğunu bildiriyor. Bakım puanı 3.0/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kemirgen (sıçan) girişi",
+      "body": "Bir sakin çamaşır makinesi gideri üzerinden daireye sıçan girdiğini yazmış — 3 kedili hane için ciddi hijyen/böcek riski.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf klima ve misafir otoparkı yok",
+      "body": "Klimalar tam çalışmıyor (sıcaklık 28 derecenin altına inmiyor), misafir otoparkı yok, sakinler için bile yer bulmak zor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Güvenlik personeli tutum sorunu",
+      "body": "Bir sakin güvenlik personelinin tavrı yüzünden defalarca polis çağırmak zorunda kaldığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı ve kedi/köpek izinli bölge (JLT)",
+      "body": "Jumeirah Lake Towers metro/tramvay erişimi, göl yürüyüş parkuru, restoranlar ve iki köpek parkı ile canlı, güvenli ve evcil hayvan dostu bir bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yenilenmiş havuz ve spor salonu",
+      "body": "Bazı sakinler spor salonu ve havuzun yenilendiğini, BBQ ve çocuk oyun alanı gibi olanakların iyi durumda olduğunu belirtmiş.",
+      "source_url": "https://www.bayut.com/buildings/new-dubai-gate-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.394,
+    "scores_mean": 3.333,
+    "pf_mean": 3.486,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 26,
+    "pf_review_count": 18,
+    "high_conf_count": 4,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

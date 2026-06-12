@@ -1,0 +1,201 @@
+{
+  "building_name": "Silverene Tower B",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:44:12Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-tower-b.html",
+    "websearch_queries": [
+      "\"Silverene Tower B\" Dubai Marina review smell pest cockroach mold",
+      "\"Silverene Tower B\" reddit dubai apartment review",
+      "\"Silverene Tower B\" dubai expat forum review",
+      "\"Silverene Tower B\" \"site:youtube.com\" tour review",
+      "\"Silverene Tower B\" Dubai Marina maintenance management complaint",
+      "\"Silverene Tower B\" dubai living tenant review pros cons",
+      "\"Silverene Tower B\" Dubai Marina parking elevator noise",
+      "\"Silverene Tower B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Silverene Tower B, Palma Holding'in 2011'de tamamladığı ikiz kulelerden biri (27 katlı). Marina'nın tam kalbinde — denize, Marina Mall'a, Carrefour'a ve metro/tramvaya yürüme mesafesi. PropertyFinder yorum sitesinde 4.5/5 (12 değerlendirme) ile iyi puanlı; sakinler konumu, temizliği, güler yüzlü resepsiyon ve güvenlik ekibini çok övüyor. Bir sakin 'Marina'nın en üst seviye kulelerinden, mükemmel olanaklar' diyor, bir başkası 'çok temiz ve bakımlı, daireler ışık dolu, ısı/ses/toz yalıtımı iyi' yorumunu yapmış.\n\nAncak ciddi bir karşı görüş var. Bir sakin 'Gürültü gürültü gürültü' başlığıyla yazıyor: teslimat kamyonları gece gündüz gelip gidiyor, iç duvarlar yeterince yalıtımlı değil, komşunun sesi duyuluyor ve uyku kaçıyor. Aynı kişi misafir otoparkı olmamasından ve çevredeki tıkalı trafikten şikayetçi ve 'Silverene'i hiç tavsiye etmiyorum' diyor. Bağımsız yorum sitesinde (FlatReviews, 4.2/5) daha eski sakinler duş giderinden gelen kötü koku, sık küflenen ve daha sık temizlenmesi gereken klima üniteleri, drenaj/sızıntı/elektrik sorunları ve zaman zaman bozulan güvenlik kapıları bildiriyor.\n\nÖzetle: konum ve olanaklar üstün, bina genel olarak bakımlı ama 3 kedili bir hane için iki risk öne çıkıyor — duş gideri kokusu/küflenen klima (koku-böcek açısından dikkat) ve zayıf ses yalıtımı. Gezide drenaj kokusunu ve klimayı mutlaka kontrol et, bina yönetimine pet (kedi) politikasını ve depozitoyu teyit ettir.",
+  "overall_assessment": "Marina'nın merkezinde, Palma Holding yapımı (2011) bakımlı bir kule; konum, olanaklar ve resepsiyon/güvenlik ekibi güçlü yanları. Buna karşılık duş gideri kokusu, sık küflenen klima üniteleri ve zayıf duvar ses yalıtımı tekrar eden şikayetler. Misafir otoparkı yok (vale 20 AED/saat), çevre trafiği yoğun. Konfor isteyen ama koku/ses hassasiyeti olan bir hane için gezide dikkatli kontrol gerektiren orta-iyi seviye bir aday.",
+  "developer": "Palma Holding",
+  "year_completed": 2011,
+  "developer_year": "Palma Holding (2011) — RMJM mimari, 598 daireli ikiz kule projesi; B kulesi 27 katlı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "no guest parking available",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "Guests must use valet parking at 20 AED/hour; limited parking at street level",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "Basement parking for residents; open spaces for visitors",
+          "source": "https://www.bayut.com/buildings/silverene-tower-b/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/silverene-tower-b/"
+        },
+        {
+          "quote": "Silverene Tower is a pet-friendly project; some apartments allow residents to bring their pets, though there may be additional fees or deposits",
+          "source": "https://www.silverenedubai.com/"
+        },
+        {
+          "quote": "Pet-friendly project in Dubai Marina",
+          "source": "https://metropolitan.realestate/dubai-marina/silverene-towers/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "bad smell that comes from the shower drain; AC units can be moldy often and need to be cleaned more frequently",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "the air conditioning units which can be moldy often and need to be cleaned more frequently than any other apartment; problems with the drainage, risers, A.C, leaks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-a.html"
+        },
+        {
+          "quote": "Very clean and well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour guest services / concierge; 24-hour CCTV system and security staff",
+          "source": "https://www.bayut.com/buildings/silverene-tower-b/"
+        },
+        {
+          "quote": "The whole team from the reception to the security are very friendly and polite",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "delivery service trucks come and go whenever they want, doesn't matter if it's during a deep night or not",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "Amazing location, ideally located for Marina Promenade, Dubai Marina Mall and Carrefour and even across the bridge to JBR",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "Walking distance to the beach/marina mall/metro/superstore",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents from all over the globe; highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        },
+        {
+          "quote": "One of the top end towers in Dubai Marina with fantastic facilities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Duş gideri kokusu + küflenen klima",
+      "body": "Sakinler duş giderinden gelen kötü koku ve sık küflenen, daha sık temizlenmesi gereken klima ünitelerinden şikayetçi. 3 kedili hane için gezide drenaj ve klima mutlaka koklanmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf ses yalıtımı + gece teslimat gürültüsü",
+      "body": "Bir sakin 'Gürültü gürültü gürültü' başlığıyla: iç duvarlar yeterince yalıtımlı değil, komşu sesi duyuluyor, teslimat kamyonları gece gündüz geliyor. Çevre trafiği de yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Misafirler için otopark yok; vale 20 AED/saat, sokak otoparkı kısıtlı. Sık misafir ağırlayan haneler için zorluk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güler yüzlü resepsiyon + güvenlik, temiz bakım",
+      "body": "Sakinler resepsiyon ve güvenlik ekibini çok övüyor; bina temiz ve bakımlı, daireler ışık dolu, ısı/ses/toz yalıtımı iyi diyen yorumlar da var. 24 saat kamera ve güvenlik.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-silverene-silverene-tower-b.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + merkezi konum",
+      "body": "Bina pet izinli (depozito olabilir). Denize, Marina Mall'a, Carrefour'a, metro/tramvaya yürüme mesafesi; Sheikh Zayed Yolu'na tek sinyalle erişim.",
+      "source_url": "https://www.bayut.com/buildings/silverene-tower-b/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07495880126953,
+    "lng": 55.13854217529297
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

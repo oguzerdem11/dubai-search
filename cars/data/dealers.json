@@ -1,0 +1,1244 @@
+{
+ "1556": {
+  "name": "Altamayoz Al Aali Generalading",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Sharjah merkezli bagimsiz 2.el bayi (Dubicars'ta ~36 arac, AED 15.5K-200K); resmi distributor degil, Google reyting web'de bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/sharjah-altamayoz-al-aali-general-trading-llc-1556"
+ },
+ "1623": {
+  "name": "Private Seller",
+  "channel": "private",
+  "official": false,
+  "trust": 3,
+  "rating": "bulunamadi",
+  "note": "Bireysel satici (kurumsal bayi degil); tanim geregi private kanal, reyting yok.",
+  "source": "bulunamadi"
+ },
+ "2707": {
+  "name": "CARZOO USED CARS",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadi",
+  "note": "Al Quoz merkezli bagimsiz bayi (~46 arac); kendi sitesinde olumlu yorumlar var ama bagimsiz Google reyting bulunamadi, bazi listelemeleri FZE/export odakli.",
+  "source": "https://www.dubicars.com/dealers/dubai-carzoo-used-cars-2707"
+ },
+ "2515": {
+  "name": "Al Aayan Used Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Sharjah merkezli bagimsiz 2.el bayi (~49 arac, AED 19K-170K); resmi distributor degil, Google reyting web'de bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/sharjah-al-aayan-used-cars-2515"
+ },
+ "1157": {
+  "name": "Honey Gidosha Used Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "karisik (web yorumlari, kesin Google skoru bulunamadi)",
+  "note": "Buyuk bagimsiz bayi (~198 arac, 'certified pre-owned' iddiasi) ama karisik/sikayetli: bir musteri 100K km gosterilen aracin gercekte 400K km cikip motor sorunu yasadigini bildirmis.",
+  "source": "https://www.dubicars.com/dealers/sharjah-honey-gidosha-used-cars-1157"
+ },
+ "96": {
+  "name": "Gulf Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "karisik/negatif (DealerRater + listeleme siteleri)",
+  "note": "Bagimsiz luks 2.el bayi (Dubai); 'en kotu musteri hizmeti, telefona cikmiyorlar, evrak teslim edilmedi' tarzi negatif yorumlar agir basiyor.",
+  "source": "https://www.dealerrater.com/dealer/Gulf-Motors-review-6112/"
+ },
+ "1402": {
+  "name": "Wahat Al Sharq",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Sharjah merkezli bagimsiz 2.el bayi (~41 arac, AED 19.5K-369K); resmi distributor degil, Google reyting web'de bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/sharjah-wahat-al-sharq-1402"
+ },
+ "2305": {
+  "name": "Deal Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Ajman merkezli bagimsiz bayi (~206 arac, Wrangler/LX570/Patrol agirlikli); resmi distributor degil, Google reyting web'de bulunamadi (luks 'Auto Deals Dubai' ile karistirilmamali).",
+  "source": "https://www.dubicars.com/dealers/ajman-deal-cars-2305"
+ },
+ "2614": {
+  "name": "Belhasa Used Car Trading",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "olumlu (web yorumlari, kesin Google skoru bulunamadi)",
+  "note": "Saif Belhasa Holding catisinda kurumsal 2.el platformu (~75 arac, kaza gecmissiz/inspected/certified iddiasi, 5 yila kadar 0 pesinatli finansman); olumlu musteri geri bildirimleri.",
+  "source": "https://saifbelhasaholding.com/automotive/belhasa-used-cars/"
+ },
+ "3189": {
+  "name": "MotorX Group",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Web'de dogrulanamadi; 'MotorX Group' adiyla Dubai/UAE 2.el bayi listelemesi veya reyting bulunamadi (benzer 'X Motors Trading' farkli/luks bir bayi).",
+  "source": "bulunamadi"
+ },
+ "2475": {
+  "name": "Asan Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ajman'da bağımsız showroom (Al Jurf), 72 araç AED 19k-225k retail listeleme; Google reytingi web'de doğrulanamadı ama Dubicars'ta düzenli bayi.",
+  "source": "https://www.dubicars.com/dealers/ajman-asan-motors-2475"
+ },
+ "3211": {
+  "name": "Al Tayer - Ford & Lincoln",
+  "channel": "official",
+  "official": true,
+  "trust": 10,
+  "rating": "bulunamadı",
+  "note": "Al Tayer Motors UAE'nin resmi Ford ve Lincoln distribütörü (1982 kuruldu, ~3000 personel, çok şehirde servis ağı).",
+  "source": "https://www.altayermotors.com/ford/"
+ },
+ "2390": {
+  "name": "Moon Car Care",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "karışık/negatif yorumlar (kesin Google skoru bulunamadı)",
+  "note": "Ras Al Khor sanayi bölgesinde, kazalı/total-loss aracı kazasız diye sattığı yönünde ciddi şikayetler; gri pazar profili.",
+  "source": "https://www.dubicars.com/dealers/dubai-moon-car-care-2390"
+ },
+ "2090": {
+  "name": "Expat Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "çoğunlukla pozitif (kesin Google skoru bulunamadı)",
+  "note": "50+ yıl tecrübeli köklü bağımsız bayi, mekanik muayene+geçmiş kontrolü yapıyor; çoğunlukla iyi yorum, az sayıda odometre/kaza şikayeti var.",
+  "source": "https://www.expat-motors.com/"
+ },
+ "3197": {
+  "name": "Linda Cars Hub",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "4.8/5, 450+ yorum (Google)",
+  "note": "2018 kurulu, 3+ şubeli kurumsal 2.el platformu; yüksek reyting ve şeffaflık vurgusu, sadece az sayıda negatif yorum.",
+  "source": "https://www.lindacars.com/"
+ },
+ "72": {
+  "name": "Swaidan Motors",
+  "channel": "official",
+  "official": true,
+  "trust": 8,
+  "rating": "bulunamadı",
+  "note": "Al Naboodah/Swaidan Trading grubunun parçası (HAVAL/Peugeot/Goodyear resmi distribütörü); Certified Pre-Owned programı sunuyor.",
+  "source": "https://www.swaidanmotors.com/"
+ },
+ "2918": {
+  "name": "Park Lane Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "5 yıldız (Google, kesin yorum sayısı bulunamadı)",
+  "note": "Meydan/DIP'te 25+ yıllık köklü bağımsız CPO bayisi, sıkı muayene + agency/MP 3-Star garanti, Dubizzle Showroom Award sahibi.",
+  "source": "https://parklanemotorcars.com/"
+ },
+ "1408": {
+  "name": "Soltan Auto",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor / Al Aweer Dubai Auto Zone'da, import-export odaklı (shipping & clearance hizmetleri); gri pazar profili, doğrulanmış reyting yok.",
+  "source": "https://soltanauto.com/"
+ },
+ "2491": {
+  "name": "EG Auto",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Bağımsız bayi, ağırlıklı Hilux/Hiace/DMax gibi ticari araçlar (~51 araç); Google reytingi web'de doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-eg-auto-2491"
+ },
+ "3278": {
+  "name": "Al Habtoor Motors Pre-Owned",
+  "channel": "official",
+  "official": true,
+  "trust": 8,
+  "rating": "bulunamadı",
+  "note": "Al Habtoor Motors UAE'nin tek Mitsubishi distribütörü; resmi Certified Pre-Owned programı (111-nokta kontrol, 5 yıl garanti, 14 gün iade).",
+  "source": "https://habtoormotors.com/certified-pre-owned/"
+ },
+ "2607": {
+  "name": "FOX L T D USED AUTOMOBILE TRADING",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor merkezli bağımsız 2.el bayi (15 araç, AED 40k-1.8M); DubiCars/OneClickDrive'da listeli ama Google yorum/reyting web'de doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-fox-l-t-d-used-automobile-trading-2607"
+ },
+ "2683": {
+  "name": "Perfect Automobiles Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "HiDubai'de olumlu yorumlar (sayısal Google reytingi bulunamadı)",
+  "note": "2019 kuruluşlu Ras Al Khor bağımsız bayisi (109 araç, ekonomik 2.el odaklı); HiDubai'de olumlu müşteri yorumları var.",
+  "source": "https://www.hidubai.com/businesses/perfect-automobiles-trading-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-2-dubai/reviews"
+ },
+ "1837": {
+  "name": "Alpha Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "AUTO.AE 0.0 (0 yorum), ArabWheels 0 yorum, Facebook 'Not yet rated'",
+  "note": "DUCAMZ (Al Docamz) export bölgesi yakını bağımsız bayi (62 araç); birden fazla platformda sıfır yorum, zayıf doğrulanabilir itibar.",
+  "source": "https://www.hidubai.com/businesses/alpha-motors-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai"
+ },
+ "3159": {
+  "name": "Ali & Sons - Inter Emirates Motors - MG",
+  "channel": "official",
+  "official": true,
+  "trust": 10,
+  "rating": "resmi distribütör (marka showroom)",
+  "note": "Ali & Sons iştiraki Inter Emirates Motors, Mart 2021'den beri MG'nin UAE resmi distribütörü; 6 showroom + 5 servis merkezi.",
+  "source": "https://www.ali-sons.com/en-automotive/mg"
+ },
+ "3277": {
+  "name": "Al Qassim Used Cars Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "olumlu müşteri yorumları (sayısal Google reytingi bulunamadı)",
+  "note": "Sharjah showroomlu bağımsız lüks/premium 2.el bayisi (124 araç); YallaMotor/DubiCars'da güvenilir bayi olarak listeli, olumlu geri bildirim.",
+  "source": "https://www.dubicars.com/dealers/dubai-al-qassim-used-cars-trading-3277"
+ },
+ "2729": {
+  "name": "hiCar",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "olumlu yorumlar (100+ personel, garantili approved pre-owned; sayısal Google reytingi bulunamadı)",
+  "note": "100+ çalışanlı kurumsal 'approved pre-owned' platformu; muayene+garanti modeli, güçlü olumlu müşteri yorumları.",
+  "source": "https://www.hicar.ae/about-us/"
+ },
+ "1224": {
+  "name": "Dubai 2000",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "olumlu müşteri yorumları (sayısal Google reytingi bulunamadı)",
+  "note": "Sharjah Souq Al Haraj merkezli bağımsız bayi; profesyonel/hızlı hizmet için olumlu yorumlar mevcut.",
+  "source": "https://dubai2000cars.ae/"
+ },
+ "3158": {
+  "name": "HT - Alane Tarain",
+  "channel": "private",
+  "official": false,
+  "trust": 3,
+  "rating": "bulunamadı",
+  "note": "DubiCars 'HT -' önekli bireysel trader (HT - Ahmed Kamal, HT - Hamza gibi kişi adlı plaka satıcıları kalıbı); kurumsal showroom değil, bağımsız itibar/reyting yok.",
+  "source": "https://www.dubicars.com/dealers"
+ },
+ "2363": {
+  "name": "CARS24",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "4.5/5, 753 yorum (Birdeye - Cars24 MRL Dubai)",
+  "note": "Büyük kurumsal e-ticaret 2.el platformu (150+ noktada muayene, sertifikalı araç); Birdeye'de 4.5/5 ve 753 yorum, karışık ama genelde olumlu.",
+  "source": "https://reviews.birdeye.com/cars24-mrl-test-drive-service-centre-in-dubai-used-cars-in-uae-servicing-in-dubai-171577701116712"
+ },
+ "3053": {
+  "name": "Grand Prix Motors Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı (sayısal Google reytingi)",
+  "note": "Business Bay merkezli ama açıkça import/export odaklı (LHD/RHD, UAE'den Uzak Doğu ve Afrika'ya ihracat, 773 araç) - gri pazar/export profili.",
+  "source": "https://www.hidubai.com/businesses/grand-prix-motors-trading-transport-vehicle-services-used-car-dealers-business-bay-dubai"
+ },
+ "3068": {
+  "name": "True Value Automobile",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "4.5/5, 307 yorum (Google)",
+  "note": "2012'de kurulmus Ras Al Khor merkezli bagimsiz ikinci-el bayi; 307 yorumda 4.5 reyting ile temiz ve iyi reputasyona sahip.",
+  "source": "https://www.dubicars.com/dealers/dubai-true-value-automobile-3068 ; https://bestserviceuae.com/garage/true-value-automobiles-llc/"
+ },
+ "3231": {
+  "name": "HT - Mehdi Ali",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars 'HT -' trader-hesap isimlendirmesine uyan bagimsiz tuccar; spesifik reyting/yorum web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers (HT - dealer pattern)"
+ },
+ "3295": {
+  "name": "Al Rostamani Trading Company",
+  "channel": "official",
+  "official": true,
+  "trust": 10,
+  "rating": "bulunamadı",
+  "note": "AW Rostamani Group uyesi; UAE'de Suzuki ve Citroen (ayrica MG/ZNA) icin yetkili/resmi distributor.",
+  "source": "https://en.wikipedia.org/wiki/AW_Rostamani_Group ; https://www.linkedin.com/company/al-rostamani-trading-company/"
+ },
+ "3284": {
+  "name": "Infinity Drive",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars'ta ~40 ikinci-el araclik bagimsiz bayi (BMW/Lexus/Ford karisik envanter); spesifik Google reytingi web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-infinity-drive-3284"
+ },
+ "64": {
+  "name": "Top Line Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "olumlu yorumlar (sayisal Google reytingi bulunamadı)",
+  "note": "Automarket Dubai'de premium/luks ve spor araba satan bagimsiz bayi; musteri yorumlari olumlu, pre-check uyguluyor.",
+  "source": "https://www.dubicars.com/dealers/dubai-top-line-motors-64 ; https://www.dubaireview.ae/listing/top-line-motors/"
+ },
+ "3126": {
+  "name": "HT - Adel",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars 'HT -' trader-hesap isimlendirmesine uyan bagimsiz tuccar; spesifik reyting/yorum web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers (HT - dealer pattern)"
+ },
+ "1514": {
+  "name": "Saad Idan Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Al Aweer Auto Market (Ras Al Khor) showroom 30'da 30+ yillik kokli bagimsiz bayi; Google sayisal reytingi web'de surfacelenemedi.",
+  "source": "https://www.dubicars.com/dealers/dubai-saad-idan-motors-1514 ; http://www.saadidanmotors.com/"
+ },
+ "1414": {
+  "name": "Al Hamoor Al Thahabi Used Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Dubai/Sharjah'ta ekonomik segment ikinci-el bayi (Hyundai/Kia/Nissan, 9k-85k AED); spesifik reyting/yorum web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-al-hamoor-al-thahabi-used-cars-1414"
+ },
+ "2169": {
+  "name": "RMA Motors",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "4.9/5, ~995 yorum (Google); Trustpilot 5/5, 493 yorum",
+  "note": "Buyuk kurumsal sertifikali ikinci-el (CPO) platformu; coklu platformda yuksek reyting ve guclu musteri memnuniyeti.",
+  "source": "https://www.rmamotors.com/ ; https://www.trustpilot.com/review/rmamotors.com"
+ },
+ "3235": {
+  "name": "Global Motors -1",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars'ta birden cok 'Global Motors' varyanti var; '-1' varyantinin tam id eslesmesi ve reytingi web'de dogrulanamadi, bagimsiz bayi varsayildi.",
+  "source": "https://www.dubicars.com/dealers/dubai-global-motors-2919 (varyant)"
+ },
+ "3017": {
+  "name": "Humera Automobile - 2",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "Ras Al Khor Ducamz FZCO/FZE, Afrika-Asya'ya re-export odakli gri pazar bayisi; Dubicars'ta 'export-only' etiketi dogrulandi.",
+  "source": "https://www.dubicars.com/dealers/dubai-humera-automobile-2-3017"
+ },
+ "3226": {
+  "name": "Al Saif Used Cars Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "Umm Al Quwain'de kucuk bagimsiz bayi (Dubicars listesi var), Google reytingi web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers/umm-al-quwain-al-saif-used-cars-trading-3226"
+ },
+ "323": {
+  "name": "Oasis Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "Facebook %98 tavsiye, 27 yorum",
+  "note": "1997 kurulus, Ras Al Khor Ducamz free-zone showroom; Orta Dogu'ya import-export odakli ancak olumlu musteri yorumlari mevcut.",
+  "source": "https://www.dubicars.com/dealers/dubai-oasis-cars-323"
+ },
+ "2163": {
+  "name": "GTA Used Cars Trading 1",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "karisik (Dubaireview'de pozitif+negatif yorumlar)",
+  "note": "Bagimsiz preowned bayi (gtacars.ae, 700+ arac); yorumlar karisik - arac durumu/iletisim sikayetleri var.",
+  "source": "https://www.dubicars.com/dealers/dubai-gta-used-cars-trading-1-2163"
+ },
+ "1005": {
+  "name": "Cleopatra Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (ArabWheels'te 0 yorum)",
+  "note": "Cleopatra Cars Trading kendini 'leading exporter of pre-owned & new vehicles' olarak tanimliyor; export odakli, dogrulanmis Google reytingi yok.",
+  "source": "https://www.dubicars.com/dealers/dubai-cleopatra-motors-1005"
+ },
+ "3205": {
+  "name": "Zeus Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "olumlu yorumlar (sayisal Google reyting dogrulanamadi)",
+  "note": "Al Quoz'da bagimsiz bayi (zeusmotors.ae); BMW/Porsche/Range Rover gibi temiz araclar, RTA destegi ve satis sonrasi konusunda olumlu musteri geri donusleri.",
+  "source": "https://www.dubicars.com/dealers/dubai-zeus-motors-3205"
+ },
+ "2409": {
+  "name": "GTA Used Cars Trading 3",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "karisik (Dubaireview'de pozitif+negatif yorumlar)",
+  "note": "GTA Cars'in ayni markasinin baska sube/Dubicars kaydi (bkz id 2163); bagimsiz preowned bayi, karisik yorumlar.",
+  "source": "https://www.dubicars.com/dealers/dubai-gta-used-cars-trading-1-2163"
+ },
+ "2930": {
+  "name": "Humera Automobile - 1",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "Humera Automobile'in ayni isletmesinin baska kaydi (bkz id 3017); Ras Al Khor Ducamz export-only gri pazar bayisi.",
+  "source": "https://www.dubicars.com/dealers/dubai-humera-automobile-322"
+ },
+ "3272": {
+  "name": "Arion Motors",
+  "channel": "official",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadi",
+  "note": "Kaiyi (Cin markasi) resmi alt-bayisi ama esas olarak yeni Cin araclari satiyor; ayrica preowned kismi var. Buyuk marka distributoru olmadigi icin official=false, channel resmi sub-dealer oldugu icin official; ikinci el icin bagimsiz seviyesinde guven.",
+  "source": "https://www.dubicars.com/dealers/dubai-arion-motors-3272"
+ },
+ "158": {
+  "name": "Auto Max Used Cars Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (4.8/1449 Automax Group adina, farkli tuzel kisilik olabilir)",
+  "note": "Ras Al Khor DUCAMZ Showroom 352 FZE, Asya/Afrika'ya export-only araclar; bulunan 4.8 reyting 'Automax Group L.L.C' adina olup bu DUCAMZ ihracatcisiyla ayni oldugu dogrulanamadi.",
+  "source": "https://www.automaxcars.me/"
+ },
+ "3251": {
+  "name": "Le Potenza",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Hedefli aramalara ragmen Dubai'de bu isimle bir bayi/showroom web'de dogrulanamadi.",
+  "source": "bulunamadı"
+ },
+ "3005": {
+  "name": "United Group",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Bu spesifik isim/ID dogrulanamadi; 'United Motors' (farkli bayi, ID 402) ile karistirilmamali, reyting bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-united-motors-402"
+ },
+ "1978": {
+  "name": "Chiron Used Cars Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Auto Market'te bagimsiz bayi (36 arac), Google reyting bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-chiron-used-cars-trading-1978"
+ },
+ "3240": {
+  "name": "Al Shaali Moto - BAIC",
+  "channel": "official",
+  "official": true,
+  "trust": 10,
+  "rating": "bulunamadı",
+  "note": "BAIC markasinin UAE resmi distributoru (ayrica CFMOTO ve Al Shaali EV resmi distributoru).",
+  "source": "https://www.alshaalimoto.com/"
+ },
+ "124": {
+  "name": "Leader Automobile",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Dubicars'ta listelenen kucuk bagimsiz bayi (19 arac), Google reyting/yorum bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-leader-automobile-124"
+ },
+ "1564": {
+  "name": "Dresden Used Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "5/5, 1 yorum (2GIS)",
+  "note": "Ras Al Khor merkezli import/export odakli (22 yil, ~360bin arac cirosu), entegre nakliye ile gri-pazar/ihracat profili.",
+  "source": "https://dresdenmotors.com/about-us-dresden-motors/"
+ },
+ "3161": {
+  "name": "Greenlight Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Dubai'deki bu bayi web'de net dogrulanamadi (sonuclar UK bayisine ait), reyting bulunamadi.",
+  "source": "bulunamadı"
+ },
+ "139": {
+  "name": "U.S Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Dubicars'ta bagimsiz bayi (35 arac, Wrangler/Patrol/Corolla), Google reyting/yorum bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-us-motors-139"
+ },
+ "3011": {
+  "name": "HT - KC",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Dubicars'taki 'HT-' on ekli Ras Al Khor bayi grubunun (cogu ihracat odakli alt-bayi) bir parcasi; tam 'HT - KC' ismi dogrulanamadi ama profil gri/ihracat yonlu.",
+  "source": "https://www.dubicars.com/dealers/dubai-ht-hk-2884"
+ },
+ "3037": {
+  "name": "HK USED AUTOMOBILE TRADING",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor merkezli, Land Cruiser/Prado/pickup agirlikli ihracat profili (97 arac), klasik gri-pazar gostergesi, reyting bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-hk-used-automobile-trading-3037"
+ },
+ "2861": {
+  "name": "Target Motors 3",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Target Motors FZE'nin DUCAMZ (Ras Al Khor) showroom kollarından biri; firma 'satış ve ihracat' odaklı, Asya/Afrika'ya vergisiz araç export eden gri pazar/re-export bayisi.",
+  "source": "https://www.dubicars.com/dealers/dubai-target-motors-3-2861"
+ },
+ "2719": {
+  "name": "Target Motors 2",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Target Motors FZE'nin ikinci showroom kaydı; aynı export-odaklı re-export operasyonu (Ras Al Khor / DUCAMZ, Toyota/Nissan/Honda ihracatı).",
+  "source": "https://uae.yallamotor.com/auto-companies/target-motors-fze-9094"
+ },
+ "1278": {
+  "name": "Titanium Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "DUCAMZ Showroom 285'te bağımsız ikinci-el bayi; muayeneli envanter (Kia/VW/MG), 75K Instagram takipçi, açık şikayet bulunmadı ama Google reytingi doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-titanium-cars-1278"
+ },
+ "160": {
+  "name": "Novi Automax Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "1997'den beri faaliyet gösteren bağımsız yeni/ikinci-el premium bayi (Jeep/Dodge/RAM), finansman+test sürüşü sunuyor; ayrı bir export-only FZE kolu da var ama ana firma resmi distribütör değil.",
+  "source": "https://www.dubicars.com/dealers/dubai-novi-automax-motors-llc-160"
+ },
+ "1897": {
+  "name": "S.K Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "25 yıllık önde gelen araç ihracatçısı, 2014 Dubai 're-exporter' ödüllü; dünya çapına gönderim yapan Ras Al Khor gri pazar/export bayisi.",
+  "source": "https://www.hidubai.com/businesses/s-k-motors-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai-6"
+ },
+ "2538": {
+  "name": "STYLE MOTORS",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3'te bağımsız yeni/ikinci-el/lüks araç bayisi (~49 araç); resmi distribütör değil, belirgin şikayet veya reyting doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-style-motors-fze-2538"
+ },
+ "3145": {
+  "name": "Torque Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Showroom 344; merkezi Dubai olup Katar ve MENA'ya araç ihracatına odaklı export bayisi (EV + Çin markaları ağırlıklı).",
+  "source": "https://www.dubicars.com/dealers/dubai-torque-motors-3145"
+ },
+ "2488": {
+  "name": "Pegasus Automobile",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3'te 'güvenilir export + global teslimat' vurgulu bayi; dünya çapına ihracat yapan gri pazar operasyonu, resmi distribütör değil.",
+  "source": "https://www.dubicars.com/dealers/dubai-pegasus-automobile-2488"
+ },
+ "2860": {
+  "name": "Target Motors 1",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Target Motors FZE ana showroom kaydı (DUCAMZ Showroom No.06); vergisiz araç export, dünya çapına gönderim yapan re-export bayisi.",
+  "source": "https://2gis.ae/dubai/firm/70000001089256505"
+ },
+ "2289": {
+  "name": "World Center Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Showroom 147'de bağımsız yeni/ikinci-el bayi (~120 araç, düşük fiyat + iyi müşteri hizmeti vurgusu); 'export deals' de sunuyor ama ana iş yerel satış, resmi distribütör değil.",
+  "source": "https://www.dubicars.com/dealers/dubai-world-center-motors-2289"
+ },
+ "3294": {
+  "name": "Address Motors",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Hedefli aramalara (isim, dubicars/hidubai, ID 3294) ragmen web'de dogrulanamadi, herhangi bir resmi listing/yorum bulunamadi.",
+  "source": "bulunamadı"
+ },
+ "2846": {
+  "name": "Pillar Motors",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Birden fazla aramada (isim, dubicars/hidubai, Ras Al Khor) hicbir kayit veya yorum bulunamadi, web'de dogrulanamadi.",
+  "source": "bulunamadı"
+ },
+ "2516": {
+  "name": "777 Cars Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ducamz/Ras Al Khor adresli, 'worldwide delivery' sunan export odakli bagimsiz bayi; Facebook'ta neredeyse yorum yok (gri pazar/export).",
+  "source": "https://www.777cars.com/about-us"
+ },
+ "3308": {
+  "name": "GMA Star Used Automobile Trading For Export",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Isminde acikca 'For Export' gecen, sadece 8 araclik export amacli satici; Google reytingi bulunamadi (gri pazar/export).",
+  "source": "https://www.dubicars.com/dealers/dubai-gma-star-used-automobile-trading-for-export-3308"
+ },
+ "2685": {
+  "name": "Al Madina Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Dubai Auto Zone (DUCAMZ), Ras Al Khor adresli; kendini 'UAE'nin onde gelen sifir araba ihracatcisi' olarak tanitiyor, export odakli (gri pazar).",
+  "source": "https://almadinacars.com/"
+ },
+ "68": {
+  "name": "SilkWay Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 3,
+  "rating": "karisik yorumlar (HiDubai)",
+  "note": "Ras Al Khor'da 128 araclik bagimsiz bayi; HiDubai yorumlari karisik — reklam edilen opsiyon/garantilerin teslimde cikmamasi ve aracin baskasina satilmasi gibi sikayetler var.",
+  "source": "https://www.hidubai.com/businesses/silk-way-cars-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai-2/reviews"
+ },
+ "2555": {
+  "name": "CGM Auto",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor'da 378 araclik genis envanterli yerlesik bagimsiz bayi (dunya capinda nakliye de sunuyor); spesifik Google reytingi bulunamadi.",
+  "source": "https://cgmauto.com/about-us/"
+ },
+ "2931": {
+  "name": "AK MOTORS",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "DubiCars'ta dogrulanmis, 72 araclik premium odakli (BMW/Patrol/Range Rover) bagimsiz bayi; spesifik Google reytingi bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-ak-motors-2931"
+ },
+ "2639": {
+  "name": "Bloom Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Kendini Ras Al Khor merkezli 'import ve export sirketi' olarak tanitiyor, Orta Dogu/Dogu Afrika'ya toptan satis yapan export odakli bayi (gri pazar).",
+  "source": "https://www.bloom-cars.com/about-us/"
+ },
+ "298": {
+  "name": "Bin Dalmouk Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor'da yerlesik, hem sifir hem ikinci el satan, servis gecmisi sunan bagimsiz bayi; spesifik Google reytingi bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-bin-dalmouk-motors-298"
+ },
+ "2902": {
+  "name": "Najem Auto",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "Ras Al Khor / Dubai Auto Zone (Showroom 287) merkezli, araclari tum dunyaya ihrac eden export-odakli bayi; resmi marka distributoru degil.",
+  "source": "https://www.dubicars.com/dealers/dubai-najem-auto-fze-2902"
+ },
+ "939": {
+  "name": "Steerwell Auto",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "Trustpilot 4.5+/5 (12 ay yorumlari, kesin sayi yok)",
+  "note": "Kendini 'Top Export car dealers In Dubai' olarak tanitan, dunya capinda alicilara Dubai pazarindan arac saglayan ihracat-odakli bayi.",
+  "source": "https://steerwellauto.com/"
+ },
+ "2433": {
+  "name": "Al Rawnaq Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (yorumlar genel olarak olumlu)",
+  "note": "Ras Al Khor Dubai Auto Zone'da luks ve salvage arac ihracina odakli premium export sirketi; resmi distributor degil.",
+  "source": "https://alrawnaqmotors.com/about/"
+ },
+ "2561": {
+  "name": "Empire",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (DealerRater'da karisik yorumlar)",
+  "note": "Empire Motors FZCO, DUCAMZ / Ras Al Khor Dubai Auto Zone (Showroom 223) merkezli export bolgesi bayisi; karisik musteri yorumlari mevcut.",
+  "source": "https://www.dubicars.com/dubai-empire-motors-fze-2561"
+ },
+ "2717": {
+  "name": "Al Kuwait Used Cars Exhibition",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "5.0/5, 101 yorum (Day of Dubai)",
+  "note": "Ras Al Khor merkezli, 679 araclik genis stoklu ve lojistik/ihracat hizmeti veren export-odakli bayi; reytingi iyi olsa da resmi distributor degil.",
+  "source": "https://dayofdubai.com/directory/al-kuwait-used-car-exhibition"
+ },
+ "1792": {
+  "name": "Mohamed Hakim Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (2GIS'te 5/5 ama 1 yorum)",
+  "note": "Ras Al Khor Industrial 3 / DUCAMZ Automarket merkezli, Instagram'da 'car exporter' olarak tanimli ihracat bayisi (2022 kurulus).",
+  "source": "https://www.hidubai.com/businesses/mohamed-hakim-motors-fzco-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai"
+ },
+ "3047": {
+  "name": "Titan Auto",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi",
+  "note": "DubiCars'ta ~24 araclik kucuk bagimsiz bayi; Dubai konumuna ozel guvenilir Google reytingi web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-titan-auto-3047"
+ },
+ "1290": {
+  "name": "Al Asaad Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (HiDubai'de 0 yorum)",
+  "note": "Ras Al Khor Industrial 3 merkezli, yilda ~8000 vergisiz arac ihrac eden export sirketi (Hyundai/Kia agentligi iddiasi var ama resmi distributor dogrulanmadi).",
+  "source": "https://www.hidubai.com/businesses/al-asaad-motors-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai-2"
+ },
+ "85": {
+  "name": "Laith Alobaidi Cars Trading Co",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi (Trustindex'te genel olumlu yorumlar)",
+  "note": "UAE'nin onde gelen luks arac ihracatcilarindan (Mercedes/BMW/Range Rover/Porsche); olumlu yorumlu ama export-odakli, resmi marka distributoru degil.",
+  "source": "https://alobaidi-cars.com/"
+ },
+ "3270": {
+  "name": "Mik Auto Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadi (haritada 'No reviews yet')",
+  "note": "Jebel Ali bolgesinde kucuk bagimsiz bayi; Google reytingi/musteri yorumu web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-mik-auto-trading-3270"
+ },
+ "2534": {
+  "name": "Mikki Middle East Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "1980'den beri vergisiz araç ihracatına odaklı (Afrika/Asya/Avrupa), resmi marka distribütörü değil — gri/export pazarı.",
+  "source": "https://mikicars.com/en/about-us/"
+ },
+ "2521": {
+  "name": "Nubia Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Dubai Silicon Oasis merkezli araç ihracat firması (Lexus/Toyota/Prado/zırhlı araç), 'export from Dubai' odaklı — gri pazar.",
+  "source": "https://nubiacars.com/about-us/"
+ },
+ "3218": {
+  "name": "Planet Sky New Automobile Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3 (Samari Retail) merkezli new automobile trading; export bölgesinde konumlu, resmi distribütör değil — gri/export.",
+  "source": "https://2gis.ae/dubai/firm/70000001089216849"
+ },
+ "3165": {
+  "name": "Ayman Khamis Motors Automobiles Trading",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars'ta listeli bağımsız ikinci el bayi (Toyota Hilux/Land Cruiser pickup ağırlıklı), Google reyting web'de doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-ayman-khamis-motors-automobiles-trading-3165"
+ },
+ "2545": {
+  "name": "Pinnacle Automotive International",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "FZC (serbest bölge) statüsü ve export-favori modeller (Hiace/Hilux/Prado) — gri/export odaklı, resmi distribütör değil.",
+  "source": "https://www.dubicars.com/dealers/dubai-pinnacle-automotive-international-fzc-2545"
+ },
+ "2018": {
+  "name": "New Auto",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "271 araçlık geniş envanterli bağımsız çok-markalı ikinci el bayi (Mitsubishi ağırlıklı); resmi Mitsubishi distribütörü değil.",
+  "source": "https://www.dubicars.com/dealers/dubai-new-auto-2018"
+ },
+ "2859": {
+  "name": "Target Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3 merkezli, açıkça vergisiz araç ihracatı + dünya çapında nakliye (Asya/Afrika) yapan FZE — gri pazar.",
+  "source": "https://targetmotorsfze.com/"
+ },
+ "2570": {
+  "name": "My Way Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3 merkezli FZE; müşteri yorumları 'exporters' diye geçiyor — ihracat odaklı gri pazar.",
+  "source": "https://www.hidubai.com/businesses/my-way-motors-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai"
+ },
+ "2469": {
+  "name": "InterCars",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "DubiCars'ta listeli FZE, küçük envanter (11 araç: Sprinter/Patrol/Duster); reyting ve net kanal web'de doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-intercars-fze-2469"
+ },
+ "259": {
+  "name": "Legend Motors",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "bulunamadı",
+  "note": "Legend Holding Group bünyesinde 2010'dan beri 120.000+ araç satmış büyük kurumsal çok-markalı platform/exporter — corporate.",
+  "source": "https://legendmotorsuae.com/"
+ },
+ "1475": {
+  "name": "Farago Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "Facebook: %86 öneri / 736 yorum (Google reytingi bulunamadı)",
+  "note": "Ras Al Khor DUCAMZ merkezli, 90+ ülkeye vergisiz araç ihracatı yapan export-odaklı gri pazar satıcısı.",
+  "source": "https://faragomotors.net/ , https://www.dubicars.com/dealers/dubai-farago-motors-1475"
+ },
+ "1743": {
+  "name": "Al Karama Motors Exhibition",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "DUCAMZ / Ras Al Khor merkezli, 22 yıllık ihracat-odaklı (Toyota Land Cruiser/Hilux export) gri pazar satıcısı.",
+  "source": "https://alkaramamotors.com/ , https://www.dubicars.com/dubai-al-karama-motors-exhibition-1743"
+ },
+ "2024": {
+  "name": "Story Auto Middle East",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor merkezli, Mercedes/Range Rover/Bentley dünya çapına ihracat yapan luks export-odaklı gri pazar satıcısı.",
+  "source": "https://storyauto-middleeast.com/ , https://www.dubicars.com/dealers/dubai-story-auto-middle-east-2024"
+ },
+ "1673": {
+  "name": "Arabia One International",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "2GIS: 5/5 (sadece 1 yorum), Facebook/ArabWheels: reytingsiz",
+  "note": "2012 kurulu, uluslararasi musteriler icin uctan uca ihracat (sourcing/lojistik) yapan export-odaklı gri pazar satıcısı.",
+  "source": "https://www.dubicars.com/dealers/dubai-arabia-one-international-1673 , https://www.arabwheels.ae/used-cars/dealers/arabia-one-international-showroom-in-uae"
+ },
+ "3184": {
+  "name": "Star X Auto Trade",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Web'de bulunan Star X Auto Jebel Ali yedek parca/yag tedarikcisi cikti; ikinci-el araba saticisi oldugu dogrulanamadı.",
+  "source": "http://starxauto.com/ , https://www.dubicars.com/dealers"
+ },
+ "2908": {
+  "name": "Mohd Fairoos",
+  "channel": "private",
+  "official": false,
+  "trust": 3,
+  "rating": "bulunamadı",
+  "note": "Sirket profili olmayan, sahis ismiyle Dubicars'ta listelenen bireysel satici gorunumunde.",
+  "source": "https://www.dubicars.com/"
+ },
+ "2836": {
+  "name": "Autocars",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Dubicars'ta dogrulanmis bagimsiz bayi (43 arac, Toyota Hilux/Hyundai Staria/MAN dahil karisik envanter); ozel reyting bulunamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-autocars-2836"
+ },
+ "834": {
+  "name": "Al Tass Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Dubai merkezli, dunya capina sifir araba sourcing/ihracat yapan export-odaklı gri pazar satıcısı (210 arac envanter).",
+  "source": "https://www.altassmotors.com/ , https://www.dubicars.com/dealers/dubai-al-tass-motors-834"
+ },
+ "1258": {
+  "name": "Shayan Royal General Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "1995 kurulu Deira merkezli, Orta Dogu/Afrika/Uzak Dogu'ya sifir araba ihracati yapan export-odaklı gri pazar satıcısı (362 arac).",
+  "source": "https://shayanroyal.com/ , https://www.dubicars.com/dealers/dubai-shayan-royal-general-trading-1258"
+ },
+ "2365": {
+  "name": "Maqbool Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "2GIS: 5/5 (sadece 1 yorum)",
+  "note": "2001 kurulu, Ras Al Khor/Ducamz'da coklu showroom isleten finansman+servis sunan yerleşik bagimsiz ikinci-el bayisi.",
+  "source": "https://www.maqboolmotors.com/ , https://www.dubicars.com/dealers/dubai-maqbool-motors-2365 , https://www.hidubai.com/businesses/maqbool-motors-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai-2"
+ },
+ "2345": {
+  "name": "Atlantis Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "5/5, 1 yorum (2GIS); ArabWheels 0 yorum",
+  "note": "Ras Al Khor'da buyuk envanterli (533 arac) bagimsiz ikinci-el bayi; resmi distributor degil, anlamli Google reytingi bulunamadi ama temiz/aktif gorunuyor.",
+  "source": "https://www.dubicars.com/dealers/dubai-atlantis-motors-2345"
+ },
+ "2581": {
+  "name": "Sport Auto",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadi",
+  "note": "1.300+ arac stoklu buyuk bagimsiz Dubicars bayisi; resmi marka distributoru degil ve Google reytingi web'de bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-sport-auto-2581"
+ },
+ "252": {
+  "name": "Segrex Auto",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "Facebook 5 yorum %100 tavsiye; Google reytingi bulunamadi",
+  "note": "segrex.com 'Dubai'den dunyaya araba ihrac ediyoruz' diyen Ras Al Khor merkezli ihracat odakli gri pazar saticisi.",
+  "source": "https://www.segrex.com/"
+ },
+ "2805": {
+  "name": "Nahar Baghdad Cars Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "5/5, 1 yorum (2GIS)",
+  "note": "Ras Al Khor merkezli, Urdun/Irak/S.Arabistan/Libya showroomlariyla dunya capinda ihracat yapan gri pazar saticisi.",
+  "source": "https://www.naharbaghdadcompany.com/"
+ },
+ "2039": {
+  "name": "Jory Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "Kendini 'UAE'nin onde gelen sifir araba ihracatcisi' olarak tanitan, Maldivler/Cibuti/Moritanya gibi ulkelerde bayi sayfalari olan Ras Al Khor ihracat saticisi.",
+  "source": "https://www.jorymotors.com/about-us/"
+ },
+ "3209": {
+  "name": "Auto Trade Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadi",
+  "note": "Dubicars'ta 49 arac (Hyundai/Toyota/BMW) listeleyen bagimsiz ikinci-el bayi; resmi distributor degil, Google reytingi bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-auto-trade-motors-3209"
+ },
+ "3220": {
+  "name": "Bormela Cars",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "DUCAMZ (Ras Al Khor ihracat bolgesi) Showroom 98'de, 2024'te kurulan, dunya capinda bayilere ithalat/ihracat yapan gri pazar saticisi.",
+  "source": "https://bormelacars.com/about-us/"
+ },
+ "3134": {
+  "name": "Signature Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "Karma Google yorumlari (cogu olumlu, 1 ciddi sikayet)",
+  "note": "Dubai merkezli bagimsiz luks/ikinci-el bayi ve ihracat uzmani; resmi distributor degil, Google yorumlari agirlikli olumlu ama bir ciddi sikayet mevcut.",
+  "source": "https://www.dubicars.com/dealers/dubai-signature-motors-3134"
+ },
+ "2511": {
+  "name": "Golden Coast Auto",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadi",
+  "note": "DWC-LLC, 2018'de Afrika pazari icin kurulmus, Jebel Ali uzerinden Venezuela'ya ihracat kaydi olan gri pazar/ihracat saticisi.",
+  "source": "https://app.tradeatlas.com/en/firms/golden-coast-auto-dwc-llc/468a4e00e0458768"
+ },
+ "2380": {
+  "name": "Tayla Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "4.5+ dogrulanmis rozet (Dubicars, son 12 ay)",
+  "note": "DUCAMZ FreeZone Showroom 226'da, 2006'dan beri 'araba ihracat fiyatlari' ile ithalat/ihracat yapan gri pazar saticisi; reytingi iyi (4.5+) olsa da kanal ihracat odakli.",
+  "source": "https://taylamotors.com/about/"
+ },
+ "3271": {
+  "name": "Al Marid Motors FZE",
+  "channel": "gray",
+  "official": false,
+  "trust": 3,
+  "rating": "4.7/5, 1000+ yorum (Facebook/Google/Instagram birleşik, kendi beyanı)",
+  "note": "Ducamz/Ras Al Khor merkezli export-odakli bagimsiz bayi; yuksek reyting iddiasi var ama resmi distributor degil ve gri pazar lokasyonunda, trust independent-zayif olarak ayarlandi.",
+  "source": "https://www.dubicars.com/dealers/dubai-al-marid-motors-fze-3271"
+ },
+ "3130": {
+  "name": "World Of Challenge Cars",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Sadece 7 araclik kucuk bagimsiz bayi (Patrol/Land Cruiser/Jimny); web'de musteri reyting/yorum bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-world-of-challenge-cars-3130"
+ },
+ "2666": {
+  "name": "White Waves Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial 3'te kendini 'export expert' olarak tanitan gri pazar/ihracat odakli bayi.",
+  "source": "https://www.hidubai.com/businesses/white-waves-motors-fze-transport-vehicle-services-used-car-dealers-ras-al-khor-industrial-3-dubai"
+ },
+ "2492": {
+  "name": "Hussein Ghulam Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor'da 'dunya capinda arac ihracati' yapan 12k+ envanterli gri pazar/export bayisi; dogrulanmis musteri reytingi yok.",
+  "source": "https://www.dubicars.com/dealers/dubai-hussein-ghulam-motors-2492"
+ },
+ "3287": {
+  "name": "Passion Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Ras Al Khor Industrial Area 3'te ~21 araclik bagimsiz bayi; gri pazar lokasyonu, Google reytingi bulunamadi.",
+  "source": "https://www.dubicars.com/dealers/dubai-passion-motors-3287"
+ },
+ "227": {
+  "name": "Milele Motors",
+  "channel": "corporate",
+  "official": false,
+  "trust": 6,
+  "rating": "%100 tavsiye, 9 yorum (Facebook); genel olumlu",
+  "note": "1980'lerden beri faaliyet gosteren, Japonya/Avustralya/UK/UAE subeli buyuk kurumsal tax-free arac ihracat platformu (Milele Group).",
+  "source": "https://milele.com/"
+ },
+ "2773": {
+  "name": "Iconic Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Kendi sitesinde 'tum dunyaya re-export' yaptigini belirten ihracat/gri pazar odakli bayi; dogrulanmis Google reytingi yok.",
+  "source": "https://iconicmotorsdubai.com/"
+ },
+ "2235": {
+  "name": "Someet Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Sadece DubiCars'ta listelenen bagimsiz bayi (Someet Motors FZE); musteri yorumu/reyting web'de dogrulanamadi.",
+  "source": "https://www.dubicars.com/dubai-someet-motors-fze-2235"
+ },
+ "1955": {
+  "name": "Power Wagen Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "olumlu yorumlar (sayisal Google reytingi netlesmedi)",
+  "note": "New Auto Market'te ~46 araclik bagimsiz bayi; 'durust/iyi fiyat' yonlu olumlu musteri yorumlari mevcut.",
+  "source": "https://www.dubicars.com/dealers/dubai-power-wagen-motors-1955"
+ },
+ "3148": {
+  "name": "Advanced Global AEA Automobiles",
+  "channel": "unknown",
+  "official": false,
+  "trust": 4,
+  "rating": "bulunamadı",
+  "note": "Web'de dogrulanamadi; isim/listing aramalarda cikmadi.",
+  "source": "bulunamadı"
+ },
+ "2568": {
+  "name": "Swiss group Team",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "DUCAMZ Ras Al Khor (Dubai resmi export oto bölgesi) adresli, sıfır Toyota Land Cruiser/Prado ihracatçısı — gri pazar/export odaklı.",
+  "source": "https://swisstoyota.com/ ; https://www.dubicars.com/dealers/dubai-swiss-group-team-2568"
+ },
+ "2851": {
+  "name": "Precious Oceanic Trading",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "Kendini 25 yıllık lüks araç ihracat şirketi olarak tanımlıyor; GCC/ABD/Kore/Avrupa spec araç export ediyor — gri/export.",
+  "source": "https://www.dubicars.com/dealers/dubai-precious-oceanic-trading-llc-2851"
+ },
+ "1368": {
+  "name": "MW Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Mohamed Waheed Motors — 2000'den beri Mercedes satan bağımsız bayi; resmi Mercedes distribütörü değil (Dubai resmisi Gargash), web'de olumlu müşteri yorumları var ama Google reytingi doğrulanamadı.",
+  "source": "https://mwmotors.net/ ; https://www.dubicars.com/dealers/sharjah-mw-motors-1368"
+ },
+ "1382": {
+  "name": "Mercury Global",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "1998 kurulu, 100+ ülkeye sıfır araç ihracatçısı (Chad/Laos listeleri export odağını doğruluyor) — gri pazar/export.",
+  "source": "https://www.mercuryglobaldubai.com/ ; https://www.dubicars.com/dubai-mercury-global-1382"
+ },
+ "2919": {
+  "name": "Global Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Bağımsız 2.el bayi, 79 araç (Toyota Hilux/Land Cruiser/Prado ağırlıklı); açık export/RAK işareti yok, Google reytingi doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-global-motors-2919"
+ },
+ "2793": {
+  "name": "Al Bouroj Motors",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Bağımsız bayi, Toyota Hilux/Land Cruiser/Prado odaklı geniş envanter; resmi distribütör değil, Google reytingi doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/dubai-al-bouroj-motors-2793"
+ },
+ "2896": {
+  "name": "P 2 P Motors",
+  "channel": "gray",
+  "official": false,
+  "trust": 2,
+  "rating": "bulunamadı",
+  "note": "10+ yıllık araç ihracat (export) işletmesi, geniş export stoğu; kendi web sitesinde 'car export' vurgusu — gri/export odaklı.",
+  "source": "https://p2pmotors.com/ ; https://www.dubicars.com/dealers/dubai-p-2-p-motors-llc-2896"
+ },
+ "2619": {
+  "name": "Zeno Motors (QBEST CARS)",
+  "channel": "independent",
+  "official": false,
+  "trust": 5,
+  "rating": "bulunamadı",
+  "note": "Ajman/Sharjah merkezli bağımsız 2.el bayi, 45 araç (Kore/Alman modelleri: BMW 520i, Hyundai, Kia); Google reytingi doğrulanamadı.",
+  "source": "https://www.dubicars.com/dealers/ajman-zeno-motors-qbest-cars-2619"
+ }
+}

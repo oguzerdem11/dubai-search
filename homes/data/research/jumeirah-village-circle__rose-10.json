@@ -1,0 +1,197 @@
+{
+  "building_name": "Rose 10",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:42:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html",
+    "websearch_queries": [
+      "\"Rose 10\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Rose 10\" reddit dubai apartment review",
+      "\"Rose 10\" dubai expat forum review",
+      "\"Rose 10\" \"site:youtube.com\" tour review",
+      "\"Rose 10\" Jumeirah Village Circle maintenance management complaint",
+      "\"Rose 10\" dubai living tenant review pros cons",
+      "\"Rose 10\" Jumeirah Village Circle parking elevator noise",
+      "\"Rose 10\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.7,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Rose 10, JVC bölgesinde ASF Investments tarafından yapılmış 26 katlı bir bina (2019). PropertyFinder yorum sitesinde puanı düşük: 2,7/5 (7 değerlendirme). Binada uzun süre yaşamış bir sakin hem artıları hem de ciddi eksileri tek tek yazmış: artı olarak çift camlı pencerelerle sessizlik, binada yaşayan bir bakım ekibinin bulunması, binanın tek bir yönetim şirketince işletilmesi (ev sahibiyle tek tek uğraşmazsınız), çoğunlukla aile yaşaması (bekar parti kalabalığı yok) ve ana banyolarda küvet bulunması.\n\nAncak ciddi temizlik ve böcek sorunları var: sakin, binanın 1,5 yaşından sonra koridorlarda HAMAMBÖCEĞİ görülmeye başladığını, asansörlerin kirli olduğunu ve otoparka sürekli çöp atıldığını söylüyor. 3 yıl sonra genel temizliğin belirgin biçimde düştüğünü, bunun da yönetim şirketinin bu tür ayrıntılara dikkatsizliğini gösterdiğini belirtiyor. 3 kedili bir hane için koridor hamamböceği sorunu kritik bir risktir.\n\nÇevre (JVC) genel olarak sevilen, yürünebilir, yeşil, kedi/köpek dostu, Circle Mall ve marketlerle kendine yeten bir bölge; tek şikayet giriş-çıkışlardaki yoğun saat trafiği. Bina pet-friendly ve kapalı otoparklı; fakat misafir otoparkı yok, gelen ziyaretçiler sokağa park ediyor. Gezi sırasında koridorları, asansörü ve otopark temizliğini bizzat görmeden karar vermeyin.",
+  "overall_assessment": "Bölge (JVC) yaşam kalitesi yüksek, aile dostu ve yürünebilir; ancak Rose 10'un kendisi düşük PF puanı (2,7/5) ve sakinin doğrudan bildirdiği koridor hamamböceği + kirli asansör + otoparka çöp atılması sorunlarıyla temizlik/böcek açısından zayıf görünüyor. 3 kedili hane için bu pest sorunu eleyici risk taşıyor.",
+  "developer": "ASF Investments LLC",
+  "year_completed": 2019,
+  "developer_year": "ASF Investments LLC (2019, inşaat 2017'de başladı; master geliştirici Nakheel)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking in Rose 10 is available; the building doesn't have guest parking, so visitors must park on the street.",
+          "source": "https://www.bayut.com/buildings/rose-10/"
+        },
+        {
+          "quote": "parking spaces available outside the building - this is beneficial if you have 2 cars",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "garbage thrown in the parking all the time",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Rose 10 is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/rose-10/"
+        },
+        {
+          "quote": "loads of dog-friendly spots... the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "Rose 10 is a pet-friendly building (so suitable for those looking for an apartment that allows pets).",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/rose-10"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "cockroaches in corridors (this appeared after 1.5 years of the building age) - this also reflects on residents and can affect you as they roam for shelter before winter",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "dirty elevators - also reflects on the crowd and the attention of management company to such details",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "cleanliness of building after 3 years is different; cockroaches appeared after 1.5 years of the building's age",
+          "source": "https://www.bayut.com/buildings/rose-10/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The security staff monitors the building using CCTV cameras; maintenance personnel reside in the building — but no concierge/reception desk is mentioned.",
+          "source": "https://www.bayut.com/buildings/rose-10/"
+        },
+        {
+          "quote": "the building doesn't have guest parking, so visitors must park on the street",
+          "source": "https://www.bayut.com/buildings/rose-10/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "There is also a mall within the community... several dining options available, offering a variety of cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "Available markets around gives access to on spot groceries",
+          "source": "https://propsearch.ae/dubai/rose-10"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "mainly families so you wont be bothered by bachelors parties",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Koridorlarda hamamböceği",
+      "body": "Sakin, binanın 1,5 yaşından sonra koridorlarda hamamböceği görülmeye başladığını ve kışa doğru daire içlerine sığınmak için dolaştıklarını söylüyor. 3 kedili hane için kritik risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+    },
+    {
+      "kind": "red",
+      "title": "Düşen temizlik + kirli asansör",
+      "body": "3 yıl sonra bina temizliği belirgin düşmüş; asansörler kirli, otoparka sürekli çöp atılıyor — yönetim şirketinin ayrıntılara dikkatsizliği.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Binada misafir otoparkı yok; gelen ziyaretçiler sokağa park etmek zorunda.",
+      "source_url": "https://www.bayut.com/buildings/rose-10/"
+    },
+    {
+      "kind": "green",
+      "title": "Pet-friendly bina",
+      "body": "Bayut ve FazWaz teyitli: Rose 10 kedi/köpek izinli bir bina; JVC'nin kendisi de köpek dostu, parklı bir bölge.",
+      "source_url": "https://www.bayut.com/buildings/rose-10/"
+    },
+    {
+      "kind": "green",
+      "title": "Tek yönetim + binada bakım ekibi",
+      "body": "Bina tek bir yönetim şirketince işletiliyor (ev sahibiyle tek tek uğraşma yok) ve bakım ekibi binada yaşadığı için yerinde müdahale ediyor. Çift camlı pencerelerle sessizlik artısı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-10.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.058042526245117,
+    "lng": 55.21043014526367
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

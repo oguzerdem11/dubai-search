@@ -1,0 +1,218 @@
+{
+  "building_name": "West Avenue Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:31:16Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html",
+    "websearch_queries": [
+      "\"West Avenue Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"West Avenue Tower\" reddit dubai apartment review",
+      "\"West Avenue Tower\" dubai expat forum review",
+      "\"West Avenue Tower\" \"site:youtube.com\" tour review",
+      "\"West Avenue Tower\" Dubai Marina maintenance management complaint",
+      "\"West Avenue Tower\" dubai living tenant review pros cons",
+      "\"West Avenue Tower\" Dubai Marina parking elevator noise",
+      "\"West Avenue Tower\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews",
+    "bayut_buildings": "https://www.bayut.com/buildings/west-avenue/"
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "West Avenue Tower, Dubai Marina'nın merkezinde, Marina yürüyüş yolu ve alışveriş merkezine yürüme mesafesinde, sakinlerin genel olarak beğendiği bir bina (PropertyFinder yorum sitesinde 3.8/5, 11 değerlendirme). Üç yıl kalan bir kiracı 'Marina'nın en iyilerinden, muhteşem manzara, harika komşular, üstün bina yönetimi' diyor; bir diğeri 'her şey yüksek standartta bitirilmiş, tüm personel güler yüzlü' diye yazıyor. Kedi/köpek izinli olması ve her daireye en az bir kapalı otopark verilmesi 3 kedili hane için önemli artılar.\n\nAncak koku ve böcek tarafında ciddi uyarılar var: birden çok sakin mutfak ve misafir banyosu giderinden 'kükürt/lağım kokusu' geldiğini, bunun için defalarca bakım çağırmak zorunda kaldıklarını söylüyor; ayrıca 'karınca sorunu' şikayeti var. 3 kediniz olduğu için drenaj kokusu ve böcek riski mutlaka yerinde kontrol edilmeli. Bunun yanında yan binadaki (Silverene) inşaat nedeniyle balkonlarda gürültü, pencere yalıtımının zayıf olması ve misafir otoparkı bulunmaması diğer eksiler.\n\nAsansörler kartla çalışıyor ve güvenlik prosedürü sıkı (misafirler resepsiyona kimlik bırakıyor, asansör kata programlanıyor) — kimi sakin bunu güvenli, kimi 'fazla kapalı/hapishane gibi' buluyor. Konum ve yönetim güçlü; karar öncesi gezide koku/böcek ve gürültü en kritik kontrol noktaları.",
+  "overall_assessment": "Select Group tarafından 2014'te tamamlanan 32 katlı, ~276 daireli bir Marina binası. Konum, manzara ve yönetim güçlü; kedi/köpek izinli ve kapalı otopark var. En önemli risk gider/drenaj kokusu ve karınca şikayetleri (3 kedili hane için kritik), ayrıca komşu inşaat gürültüsü ve misafir otoparkı yokluğu. Genel olarak iyi ama koku/böcek yerinde teyit edilmeden öne çıkarılmamalı.",
+  "developer": "Select Group",
+  "year_completed": 2014,
+  "developer_year": "Select Group (2014)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Every apartment is given at least one parking space",
+          "source": "https://www.bayut.com/buildings/west-avenue/"
+        },
+        {
+          "quote": "No parking for guests (con)",
+          "source": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+        },
+        {
+          "quote": "heavy traffic (all across the bridges in the Marina) in the rush hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in the West Avenue Dubai Marina",
+          "source": "https://www.bayut.com/buildings/west-avenue/"
+        },
+        {
+          "quote": "the building allows pets (Rebecca)",
+          "source": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+        },
+        {
+          "quote": "most of the residential buildings has swimming pool and play areas (Dubai Marina community)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "bad smell sometimes from drain",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        },
+        {
+          "quote": "The drain hole in the kitchen frequently smells of sulphur; Foul smell coming from the guest bathroom drain pipes",
+          "source": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+        },
+        {
+          "quote": "Ants Problem listed as con (Cheryl-Anne)",
+          "source": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "lobby in West Avenue Tower where guests can relax",
+          "source": "https://www.bayut.com/buildings/west-avenue/"
+        },
+        {
+          "quote": "all visitors need to leave Emirates ID at the front desk",
+          "source": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+        },
+        {
+          "quote": "CCTV cameras with monitoring staff",
+          "source": "https://www.bayut.com/buildings/west-avenue/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        },
+        {
+          "quote": "Marina walk and the Mall are in a very close proximity",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        },
+        {
+          "quote": "close to many shops and restaurants and only walking distance to the beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        },
+        {
+          "quote": "Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        },
+        {
+          "quote": "wonderful neighbors, superior building management",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gider/drenaj kokusu",
+      "body": "Birden fazla sakin mutfak ve misafir banyosu giderinden kükürt/lağım kokusu geldiğini, bunun için defalarca bakım çağırdığını söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Karınca sorunu",
+      "body": "Bir sakin binada karınca sorunu olduğunu eksi olarak belirtmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İnşaat gürültüsü ve zayıf pencere yalıtımı",
+      "body": "Yan binadaki (Silverene) inşaat nedeniyle balkonlar gürültülü; pencere yalıtımı zayıf, ses geçiriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Sakinler binada misafir otoparkı bulunmadığını şikayet ediyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2794/west-avenue-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bayut ve sakin yorumu binada evcil hayvana izin verildiğini teyit ediyor — 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/west-avenue/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark",
+      "body": "Her daireye en az bir kapalı otopark veriliyor.",
+      "source_url": "https://www.bayut.com/buildings/west-avenue/"
+    },
+    {
+      "kind": "green",
+      "title": "Üstün bina yönetimi ve konum",
+      "body": "Uzun süredir kalan sakinler muhteşem manzara, iyi bakım ve üstün bina yönetiminden övgüyle bahsediyor; Marina yürüyüş yolu ve alışveriş merkezine yürüme mesafesinde.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-west-avenue-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07428550720215,
+    "lng": 55.13895034790039
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 19,
+    "pf_review_count": 11,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/select-group\">Select Group</a> through its subsidiary <a href=\"https://propsearch.ae/dubai",
+  "developer_source_url": "https://propsearch.ae/dubai/west-avenue-tower"
+}

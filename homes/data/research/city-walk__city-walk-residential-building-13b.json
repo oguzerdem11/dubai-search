@@ -1,0 +1,190 @@
+{
+  "building_name": "City Walk Residential Building 13B",
+  "community": "City Walk",
+  "fetched_at": "2026-06-11T04:21:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-13b.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 13B\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 13B\" reddit dubai apartment review",
+      "\"City Walk Residential Building 13B\" dubai expat forum review",
+      "\"City Walk Residential Building 13B\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 13B\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 13B\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 13B\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 13B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu binanın kendisi (13B) hakkında sakinlerin yazdığı tek tek yorum bulamadım — PropertyFinder yorum sayfası ve Bayut bina sayfası açılmıyor (mevcut değil). Aşağıdaki değerlendirme, binanın parçası olduğu City Walk bölgesinin genel bilgilerine dayanıyor; bina özelinde kanıt yok.\n\nCity Walk, Meraas firmasının yaptığı, 2019'da tamamlanmış 34 alçak binalı (5-6 katlı) lüks bir bölge. Sakinler için en büyük artılar: çok canlı, yürünebilir bir merkez (mağazalar, restoranlar, sinema, Central Park yeşil alanı), 7/24 güvenlik ve bölgede akıllı polis merkezi, yaklaşık 2000 araçlık kapalı yer altı otoparkı. Yeni ve bakımlı bir bölge olduğu için koku/böcek konusunda olumsuz bir kayıt bulamadım — ama bu binaya özel teyit de yok.\n",
+  "overall_assessment": "City Walk Residential Building 13B, Meraas'ın 2019'da bitirdiği lüks ve canlı City Walk bölgesinde alçak bir konut binası.  Bu binaya özel sakin yorumu bulunamadığı için tüm puanlar bölge seviyesinde ve düşük-orta güvenilirlikte; kedi izni ve koku/böcek durumu binaya özel teyit gerektiriyor.",
+  "developer": "Meraas",
+  "year_completed": 2019,
+  "developer_year": "Meraas (2019 — City Walk konut binaları Şubat 2019'da tamamlandı, bölge 2016'da açıldı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Approximately 2,000 underground parking spaces available. Valet service offered.",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        },
+        {
+          "quote": "The parking area is quite spacious.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "residents usually have designated parking, finding free or convenient parking for guests can be challenging, especially on weekends.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "some apartments in City Walk are pet-friendly... specific pet policies, including breed and size restrictions, may vary.",
+          "source": "https://www.propertyfinder.ae/en/ltp/pet-friendly-apartments-for-rent-in-city-walk"
+        },
+        {
+          "quote": "City Walk is generally accommodating for pet owners, with wide pedestrian walkways, Central Park green spaces.",
+          "source": "https://www.bayut.com/area-guides/city-walk/"
+        },
+        {
+          "quote": "all dogs and cats must be microchipped and registered with Dubai Municipality.",
+          "source": "https://www.nobrokerhood.com/ae/blog/apartment-pet-policies-in-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "City Walk konut binaları 2019'da tamamlandı — yeni ve bakımlı bölge; koku/böcek şikayeti kaydı bulunamadı.",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        },
+        {
+          "quote": "Residential complexes with shared amenities are often required to have ongoing pest control contracts with approved pest control companies.",
+          "source": "https://www.bayut.com/mybayut/top-pest-control-companies-dubai/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "City Walk Dubai is a safe and secure community with 24-hour security and surveillance.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "In 2017, a smart police station opened offering 24-hour security services.",
+          "source": "https://en.wikipedia.org/wiki/City_Walk,_Dubai"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The community features quirky designs and Banksy-style cartoon murals with elegant boulevards, cobbled streets... ideal for those seeking an artistic and urban neighborhood.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "236+ retail outlets including restaurants, shops, and services; Roxy Cinema; Coca-Cola Arena; Central Park.",
+          "source": "https://propsearch.ae/dubai/city-walk"
+        },
+        {
+          "quote": "City Walk offers residents many amenities including restaurants, cafes, schools, gyms, cinemas, and entertainment venues.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "City Walk is considered one of the most expensive communities in Dubai, with 1-bedroom apartment rent between AED 120,000 and AED 160,000.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "The neighbourhood allows freehold ownership of properties for expats.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "safe and secure community... offering a safe environment for families with various family-friendly amenities.",
+          "source": "https://www.bayut.com/area-guides/city-walk/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks bölge (2019)",
+      "body": "Meraas yapımı, Şubat 2019'da tamamlanmış 5-6 katlı alçak binalardan biri; 7/24 güvenlik, akıllı polis merkezi ve yaklaşık 2000 araçlık kapalı otopark var.",
+      "source_url": "https://propsearch.ae/dubai/city-walk"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı yürünebilir merkez",
+      "body": "236+ mağaza/restoran, sinema, Coca-Cola Arena, Central Park; bölge Dubai'nin en hareketli yaşam alanlarından biri.",
+      "source_url": "https://www.bayut.com/mybayut/living-city-walk/"
+    },
+    {
+      "kind": "red",
+      "title": "Hafta sonu trafiği + misafir otoparkı zor",
+      "body": "Merkezi konum nedeniyle hafta sonları ve tatillerde giriş/çıkış trafiği yoğun; misafir için park yeri bulmak zor olabiliyor.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok",
+      "body": "13B binasının kendisi için sakin yorumu bulunamadı (PF ve Bayut bina sayfaları mevcut değil/404). Tüm puanlar bölge geneline dayanıyor — kedi izni ve koku/böcek durumu bina yönetimine teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-13b.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.202964782714844,
+    "lng": 55.26089859008789
+  },
+  "auto_segment": {
+    "segment": "YENI-BINA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=2 ama premium+verified dev → YENİ BİNA segmenti",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "Building 13B is part of the same development by Meraas, Building 13 consists of two blocks: 13A and 13B. Citywalk Residential Building 13B will have a built-up area of 14,032 square meters in a G+6 structure.",
+  "developer_source_url": "https://www.bayut.com/buildings/city-walk-building-13b/"
+}

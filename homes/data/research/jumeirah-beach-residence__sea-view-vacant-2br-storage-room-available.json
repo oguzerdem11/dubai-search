@@ -1,0 +1,172 @@
+{
+  "building_name": "Sea View | Vacant 2BR | +Storage Room |Available",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T00:58:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-view-vacant-2br-storage-room-available.html",
+    "websearch_queries": [
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" reddit dubai apartment review",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" dubai expat forum review",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" \"site:youtube.com\" tour review",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" dubai living tenant review pros cons",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" Jumeirah Beach Residence parking elevator noise",
+      "\"Sea View | Vacant 2BR | +Storage Room |Available\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu kayıttaki isim gerçek bir bina adı değil — bir ilan başlığı ('Deniz manzaralı, boş 2 yatak odalı, depo odalı'). Jumeirah Beach Residence (JBR) içinde tam olarak hangi kulede olduğu belli değil, bu yüzden binaya özel sakin yorumu, puan ya da bakım bilgisi bulunamadı. Karar vermeden önce ilanın gerçek kule adının (örneğin Murjan, Sadaf, Bahar, Rimal, Shams, Amwaj gibi 6 kümeden hangisi) öğrenilmesi şart.\n\nGenel olarak JBR topluluğu için sakin yorumları karışık (FlatReviews sitesinde 25 değerlendirme ortalaması 3.4/5). Olumlu yanlar: doğrudan plaja açılan canlı bir yer, 1.7 km'lik sahil yürüyüş yolu (The Walk), yüzlerce dükkan/restoran, aileye ve genç çalışanlara uygun hareketli bir muhit. Olumsuz yanlar ciddi: bazı sakinler lağım kokusu ('sabah 7 ve akşam 7'de daire katlanılmaz lağım kokusuyla doluyor'), otoparkta su sızıntısı ve kötü koku, sık bozulan ve yavaş asansörler, zayıf bina bakımı ve misafir otoparkı olmamasından şikayet ediyor.\n\n3 kedili bir hane için koku/lağım/hamamböceği şikayetleri kırmızı bayrak. Hangi kule olduğu netleşene kadar bu ilan değerlendirilemez; gezide drenaj kokusu, otopark sızıntısı ve evcil hayvan iznini bizzat kontrol etmek gerekir.",
+  "overall_assessment": "Kayıt gerçek bir binayı değil, bir ilan başlığını temsil ediyor; JBR içindeki kule kimliği bilinmediği için binaya özel hiçbir puan güvenle verilemiyor. Topluluk geneli (Dubai Properties yapımı, ~40 kule, plaj cepheli, çok canlı) iyi konumlu ama bazı kulelerde lağım kokusu, otopark sızıntısı, asansör arızası ve hamamböceği şikayetleri var. Gerçek kule adı belirlenmeden ilerlenmemeli.",
+  "developer": "Dubai Properties",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Dubai Properties (JBR ana geliştiricisi). İlanın ait olduğu spesifik kule belirsiz olduğu için o kulenin tamamlanma yılı doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Multiple leak at the parking area, my brand new car has been damaged",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "parking garage full of stinky oily water ... very bad maintenance, no guest parking",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Most residential towers offer dedicated parking spaces for residents, with paid visitor parking available at nearby facilities",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "no pets allowed (tek bir sakin yorumu — JBR'de evcil hayvan izni kuleden kuleye ve ev sahibine göre değişir, spesifik kule bilinmediği için doğrulanamadı)",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "apartment fills with the unbearable stench of sewage - 7am and 7pm",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "My apartment has a very bad smell which is caused by the sewerage",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "bathroom clogging, broken exhaust, sewage odor, and cockroaches",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Security described as unhelpful: 'their answer is always, I am not allowed' (resepsiyon/güvenlik var ama hizmet zayıf yorumlanıyor; spesifik kule lobisi doğrulanamadı)",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a bustling lifestyle destination featuring The Walk (1.7 km promenade with 300+ shops and dining outlets), The Beach, direct beach access, cinemas, gyms, spas, and watersports",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "JBR is one of Dubai Marina's most desirable beachfront developments featuring 40 residential towers that line a 1.7-kilometre stretch of the Persian Gulf",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence"
+        },
+        {
+          "quote": "vibrant waterfront area with restaurants, cafés and entertainment venues",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ideal for families and young professionals alike, with a family-friendly environment",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "attracts tourists, property investors and home renters alike; popular among frequent commuters and expats",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina adı değil — ilan başlığı",
+      "body": "Kayıt 'Sea View | Vacant 2BR | +Storage Room' bir ilan başlığı; JBR'deki gerçek kule (Murjan/Sadaf/Bahar/Rimal/Shams/Amwaj kümelerinden hangisi) belirsiz. Binaya özel hiçbir puan güvenli değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-view-vacant-2br-storage-room-available.html"
+    },
+    {
+      "kind": "red",
+      "title": "Lağım kokusu ve hamamböceği şikayetleri (JBR geneli)",
+      "body": "Bazı JBR sakinleri sabah 7/akşam 7 lağım kokusu, banyo tıkanması ve hamamböceği bildiriyor. 3 kedili hane için ciddi risk — gezide bizzat koklanmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su sızıntısı ve asansör arızası",
+      "body": "Otoparkta yağlı/kokulu su sızıntısı ve araç hasarı, sık bozulan asansörler ve yavaş bakım (2 haftaya varan) şikayetleri var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı plaj cepheli konum",
+      "body": "The Walk yürüyüş yolu, plaj erişimi, 300+ dükkan/restoran, sinema ve spor olanakları — canlı bölge tercihine birebir uygun.",
+      "source_url": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.25,
+    "scores_mean": 3.25,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

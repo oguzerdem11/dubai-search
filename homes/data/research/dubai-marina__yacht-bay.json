@@ -1,0 +1,187 @@
+{
+  "building_name": "Yacht Bay",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:09:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html",
+    "websearch_queries": [
+      "\"Yacht Bay\" Dubai Marina review smell pest cockroach mold",
+      "\"Yacht Bay\" reddit dubai apartment review",
+      "\"Yacht Bay\" dubai expat forum review",
+      "\"Yacht Bay\" \"site:youtube.com\" tour review",
+      "\"Yacht Bay\" Dubai Marina maintenance management complaint",
+      "\"Yacht Bay\" dubai living tenant review pros cons",
+      "\"Yacht Bay\" Dubai Marina parking elevator noise",
+      "\"Yacht Bay\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Yacht Bay, Dubai Marina'nın küçük ve butik kulelerinden biri (16 kat, 174 daire) ve PropertyFinder yorum sitesinde 12 değerlendirme üzerinden 4.4/5 gibi yüksek bir puana sahip. Sakinler binayı 'Dubai standartlarına göre eski ama çok iyi bakılmış', güvenlik ve bakım ekibini 'güler yüzlü' olarak tanımlıyor. Bir sakin '5 yıldızlı otel gibi bitirilmiş', havuz ve çevresinin yenilendiğini (2018 Temmuz), tüm olanakların kusursuz durumda tutulduğunu yazmış. Otopark tamamen yer altında ve uzaktan kumandalı erişimli.\n\nKonum çok güçlü: DMCC metrosu binanın 100 metre önünde, arka tarafı Marina yürüyüş yoluna açılıyor, Dubai Marina Mall 5 dakika yürüme mesafesinde, 24 saat açık market birkaç bina ötede. Daireler dikdörtgen düzenli planlara sahip (Marina'da çok bulunmaz) ve manzaraları güzel. Havuz, ayrı çocuk havuzu, spor salonu, sauna ve jakuzi mevcut — ancak bir sakin jakuzinin bazen çalışmadığını söylüyor, spor salonu küçük ama temiz.\n\nDikkat edilecek nokta: bina 2007 yapımı, yani Marina'nın eski kulelerinden. Yorumlarda koku/böcek/küf gibi bir şikayet bulunamadı, aksine temizlik ve bakım övülüyor; ama bina yaşı nedeniyle gezide drenaj, banyo ve mutfak tesisatı yakından kontrol edilmeli. Marina geneli gibi trafik yoğun olabiliyor.",
+  "overall_assessment": "Yacht Bay, küçük ölçekli ve iyi yönetilen, konum olarak metro/tram/mall'a çok yakın bir Marina kulesi. 4.4/5 yüksek puan ve tutarlı 'iyi bakım' geri bildirimi olumlu; koku/böcek şikayeti yok. Bina 2007 yapımı olduğundan tesisat ve yaşa bağlı detaylar gezide teyit edilmeli. Genel olarak güçlü bir aday görünümünde.",
+  "developer": "Star Group Global",
+  "year_completed": 2007,
+  "developer_year": "Star Group Global (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "All parking is underground with remote access.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "Dedicated spots are available for parking; covered parking.",
+          "source": "https://www.bayut.com/buildings/yacht-bay/"
+        },
+        {
+          "quote": "Allocated spaces for residents, visitor parking managed in the surrounding marina area.",
+          "source": "https://dubaiwisdom.com/yacht-bay-tower-dubai/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is located in a pet-friendly community.",
+          "source": "https://www.bayut.com/buildings/yacht-bay/"
+        },
+        {
+          "quote": "The community welcomes pets, allowing residents to enjoy waterfront living with their furry friends.",
+          "source": "https://dubaiwisdom.com/yacht-bay-tower-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Great apartments (old by Dubai standards) but well maintained ... The gym is small but well maintained and kept clean and in good order. The pool is ... well maintained, kept clean.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "It is clear the management company are extremely thorough in maintaining all facilities, as all are in exceptional condition.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "Widely respected for its longevity and consistent maintenance.",
+          "source": "https://dubaiwisdom.com/yacht-bay-tower-dubai/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock concierge services available; security guards and CCTV.",
+          "source": "https://www.bayut.com/buildings/yacht-bay/"
+        },
+        {
+          "quote": "24/7 security and CCTV surveillance across common areas, along with concierge and guest services.",
+          "source": "https://dubaiwisdom.com/yacht-bay-tower-dubai/"
+        },
+        {
+          "quote": "Well maintained and with friendly security and maintenance team.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community ... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "The building can boast of a great location with Metro and Tram linkage at footstep ... Dubai marina mall 5 mins walking.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "DMCC metro is 100m from the front and the back has across street access to Marina side walk.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Tutarlı iyi bakım",
+      "body": "Sakinler bina yaşına rağmen (2007) bakımın çok iyi olduğunu, güvenlik ve bakım ekibinin güler yüzlü olduğunu, havuz/spor salonunun temiz tutulduğunu belirtiyor. Yönetim firması olanakları titizlikle koruyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yer altı otopark + metro 100m",
+      "body": "Tüm otopark yer altında ve uzaktan kumandalı. DMCC metrosu binanın 100 metre önünde, arka cephe Marina yürüyüş yoluna açılıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli topluluk",
+      "body": "Bina pet-friendly (kedi/köpek izinli) bir toplulukta yer alıyor; emlak siteleri sakinlerin evcil hayvanlarıyla yaşayabildiğini teyit ediyor.",
+      "source_url": "https://www.bayut.com/buildings/yacht-bay/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yaşı — gezide tesisat kontrolü",
+      "body": "Bina 2007 yapımı, 'Dubai standartlarına göre eski'. Koku/böcek şikayeti bulunamadı ama yaş nedeniyle gezide banyo/mutfak drenajı koklanmalı, jakuzinin çalışıp çalışmadığı sorulmalı (bir sakin bazen çalışmadığını söyledi).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-yacht-bay.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07135581970215,
+    "lng": 55.136878967285156
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

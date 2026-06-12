@@ -1,0 +1,52 @@
+# Generated HTML (build_panel.py output, regen edilir, 60MB)
+homes/frontend/
+cars/frontend/
+
+# Generated parsed JSONs (parse.py output, regen edilir, 65MB+)
+homes/data/parsed/listings.json
+homes/data/parsed/scored.json
+homes/data/parsed/*.json
+
+# Raw scrape outputs (BIFROST / scrape_all.py, 70MB+ each)
+homes/data/pf_listings.json
+homes/data/bayut_listings.json
+homes/data/dubizzle_listings.json
+homes/data/building_reviews.json
+homes/data/active_status.json
+homes/data/search_pages/
+homes/data/raw/
+homes/data/dubizzle_html/
+homes/data/photo_hashes/
+homes/data/research_raw/
+
+# Distance cache (regen edilir, OSRM)
+homes/data/distances/
+
+# Archive klasörleri (rotated, çok büyür)
+data/_archive/
+homes/data/_archive/
+homes/data/research/_archive/
+homes/_archive/
+cars/_archive/
+
+# Node / Python
+**/node_modules/
+**/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+homes/logs/
+cars/logs/
+
+# OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Geçici
+*.tmp
+*.bak

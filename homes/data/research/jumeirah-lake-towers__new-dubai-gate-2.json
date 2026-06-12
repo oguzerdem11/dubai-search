@@ -1,0 +1,175 @@
+{
+  "building_name": "New Dubai Gate 2",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:33:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-new-dubai-gate-2.html",
+    "websearch_queries": [
+      "\"New Dubai Gate 2\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"New Dubai Gate 2\" reddit dubai apartment review",
+      "\"New Dubai Gate 2\" dubai expat forum review",
+      "\"New Dubai Gate 2\" \"site:youtube.com\" tour review",
+      "\"New Dubai Gate 2\" Jumeirah Lake Towers maintenance management complaint",
+      "\"New Dubai Gate 2\" dubai living tenant review pros cons",
+      "\"New Dubai Gate 2\" Jumeirah Lake Towers parking elevator noise",
+      "\"New Dubai Gate 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina sizin için kritik bir engelle eleniyor: birden fazla emlak kaynağı (Bayut) New Dubai Gate 2'nin EV HAYVANI KABUL ETMEYEN bir bina olduğunu yazıyor. Sizin 3 kedinizle bu binaya taşınmanız mümkün görünmüyor — bu yüzden listenin altında. JLT bölgesinin geneli kedi/köpek dostu olsa da, bu spesifik binanın yönetim kuralı pet yasağı koymuş. Taşınmadan önce mutlaka bina yönetimine (resepsiyon) bizzat teyit ettirin; eğer son dönemde kural değiştiyse yeniden değerlendirilebilir.\n\nBina kalitesi aslında fena değil: 2017'de Bonyan International Investment Group tarafından tamamlanmış, 35 katlı, 442 daireli görece yeni bir kule. Sakinler binanın temiz, güvenli ve iyi bakımlı olduğunu, resepsiyon ve güvenlik personelinin yardımcı olduğunu söylüyor. Üst katlarda otoyol ve JBR plajı manzarası var. Koku, böcek veya küf konusunda spesifik bir şikayet bulamadım — ama bu binaya özel detaylı yorum azlığından kaynaklanıyor olabilir, gezide bizzat kontrol edin.\n\nKonum çok güçlü: JLT, metro (DMCC istasyonu) ve Sheikh Zayed Yolu'na yakın, göl çevresinde yürüyüş/koşu parkuru, çok sayıda market ve restoran var. Bölge canlı, güvenli ve farklı milletlerden genç profesyonel + ailelerin yaşadığı dengeli bir topluluk. Tek ama büyük sorun, ev hayvanı yasağı.",
+  "overall_assessment": "New Dubai Gate 2, JLT Cluster A'da 2017 yapımı, Bonyan International tarafından inşa edilmiş, iyi bakımlı ve konum olarak güçlü (metro + Sheikh Zayed Yolu + göl parkuru) bir bina. Ancak Bayut kaynaklarına göre ev hayvanı kabul etmiyor; 3 kedili hane için bu eleyici bir engel. Bölge geneli pet dostu olsa da bu binanın kuralı tersine; taşınma öncesi yönetime mutlaka teyit ettirilmeli.",
+  "developer": "Bonyan International Investment Group LLC",
+  "year_completed": 2017,
+  "developer_year": "Bonyan International Investment Group LLC (2017)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Four basement levels dedicated for parking with paid visitor parking available in Cluster A.",
+          "source": "https://www.propertydigger.com/building/new-dubai-gate-2-545/"
+        },
+        {
+          "quote": "Four basement parking levels; covered parking and 24-hour security.",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Not pet-friendly - The building does not allow pets.",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+        },
+        {
+          "quote": "New Dubai Gate 2 is not pet-friendly, so cats and other pets are not allowed in this building.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-lake-towers-jlt/jlt-cluster-a/new-dubai-gate-2/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Well maintained in terms of cleanliness, safety and security; one tenant of 3 years reports it's well maintained.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2"
+        },
+        {
+          "quote": "24-hour security and maintenance services; central air-conditioning.",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+        },
+        {
+          "quote": "Round-the-clock security, maintenance, and HVAC services.",
+          "source": "https://www.propertydigger.com/building/new-dubai-gate-2-545/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 concierge and guest services; high-speed elevators; 24-hour security.",
+          "source": "https://www.propertydigger.com/building/new-dubai-gate-2-545/"
+        },
+        {
+          "quote": "Helpful security and reception; 24-hour security.",
+          "source": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JLT has good public transport with metro and tram; lakeside walkways come alive in evenings with runners, families and kids.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2.html"
+        },
+        {
+          "quote": "Lots of cafés, restaurants and small grocery stores in every cluster; easy access to Dubai Metro and Sheikh Zayed Road.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A mix of people - young professionals, couples and families - gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2.html"
+        },
+        {
+          "quote": "Community vibe with a mix of nationalities; safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Ev hayvanı yasağı",
+      "body": "Bayut kaynakları binanın ev hayvanı (kedi/köpek dahil) kabul etmediğini belirtiyor. 3 kedili hane için eleyici engel. Yönetime bizzat teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+    },
+    {
+      "kind": "green",
+      "title": "İyi bakım ve güvenlik",
+      "body": "Sakinler binanın temiz, güvenli ve iyi bakımlı olduğunu, resepsiyon/güvenliğin yardımcı olduğunu söylüyor. 7/24 güvenlik, bakım ve merkezi soğutma var.",
+      "source_url": "https://www.bayut.com/buildings/new-dubai-gate-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü konum — metro + göl parkuru",
+      "body": "DMCC metro istasyonu ve Sheikh Zayed Yolu'na yakın; göl çevresinde yürüyüş/koşu parkuru, çok sayıda market ve restoran. Canlı ve güvenli bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark — 4 bodrum kat",
+      "body": "Binada 4 bodrum kat kapalı otopark; Cluster A'da ücretli ziyaretçi otoparkı mevcut.",
+      "source_url": "https://www.propertydigger.com/building/new-dubai-gate-2-545/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.065736770629883,
+    "lng": 55.137451171875
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

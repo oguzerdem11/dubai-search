@@ -1,0 +1,161 @@
+{
+  "building_name": "District 13",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:26Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html",
+    "websearch_queries": [
+      "\"District 13\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"District 13\" reddit dubai apartment review",
+      "\"District 13\" dubai expat forum review",
+      "\"District 13\" \"site:youtube.com\" tour review",
+      "\"District 13\" Jumeirah Village Circle maintenance management complaint",
+      "\"District 13\" dubai living tenant review pros cons",
+      "\"District 13\" Jumeirah Village Circle parking elevator noise",
+      "\"District 13\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.64,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — 'District 13' tek bir bina değil, Jumeirah Village Circle (JVC) içindeki bir alt-bölgenin (mahalle) adıdır. Bayut ve Propsearch verilerine göre bu alt-bölgede yaklaşık 125 ayrı bina var (örneğin Reef Residence, The Square Tower vb.). Dolayısıyla aşağıdaki yorumlar belirli bir binaya değil, tüm JVC mahallesine ait genel değerlendirmelerdir. Hangi binadaki dairenin değerlendirildiğini bilmeden bakım, koku/böcek, otopark gibi bina-seviyesi kriterleri güvenle puanlamak mümkün değil.\n\nSakinler ne diyor (PropertyFinder sitesinde 6 değerlendirme, ortalama 3.64/5): JVC sakinleri mahalleyi sakin, yeşil ve yürünebilir buluyor — neredeyse her kilometrede bir park, kedi/köpek dostu alanlar ve yenilenen spor tesisleri (basketbol, padel, kriket) var. Circle Mall, marketler (Nesto) ve çok sayıda kafe/restoran mahalle içinde. En sık şikayet: giriş-çıkışlardaki dar yollar ve sabah-akşam yoğun trafik; ayrıca süregelen inşaat ve yükselen kiralar. Bir sakin 6 yıldır JVC'de yaşadığını ve mahalleyi sevdiğini söylüyor; bir diğeri ise trafik ve artan maliyetler yüzünden taşınmayı planladığını yazıyor.\n\nÖneri: Bu kayıt bir bina değil mahalle olduğu için, ilanın hangi spesifik binaya ait olduğunu netleştirip o bina için ayrı araştırma yapılmalı. Mevcut haliyle yalnızca mahalle-seviyesi genel sinyaller var.",
+  "overall_assessment": "District 13, Nakheel'in geliştirdiği JVC içindeki aile odaklı bir alt-bölge; tek bir bina değil. Mahalle yeşil, sakin ve yürünebilir, mahalle içinde okul, market, Circle Mall ve kafeler bulunuyor; ana dezavantaj giriş-çıkış trafiği ve süregelen inşaat. Kedi/köpek izinli bir bölge (Dubai Belediyesi kaydı şart, büyük/yasaklı köpek ırkları kısıtlı). Bina-seviyesi bakım, koku/böcek, otopark ve kurye verisi bu kayıtta yok çünkü kayıt bir binaya değil mahalleye işaret ediyor.",
+  "developer": "Nakheel",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Nakheel",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots ... There’s a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+        },
+        {
+          "quote": "JVC is popular among pet owners ... Dog and cat ownership is allowed, but with clear expectations: Registration with Dubai Municipality",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        },
+        {
+          "quote": "the pet-friendly perks",
+          "source": "https://www.bayut.com/area-guides/district-13/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There’s always something going on ... so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+        },
+        {
+          "quote": "there is also a mall within the community, so daily needs can be met without having to travel outside",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+        },
+        {
+          "quote": "District 13 is a family-centric sub-community offering an urban lifestyle to residents",
+          "source": "https://www.bayut.com/area-guides/district-13/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "District 13 is a family-centric sub-community ... designed to cater for the whole family",
+          "source": "https://www.bayut.com/area-guides/district-13/"
+        },
+        {
+          "quote": "ideal for families. The community has plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina değil mahalle adı (veri kalitesi)",
+      "body": "'District 13' tek bir bina değil, JVC içinde ~125 binanın bulunduğu bir alt-bölge. Tüm yorumlar mahalle-seviyesi; bina-spesifik araştırma için ilanın gerçek bina adı netleştirilmeli.",
+      "source_url": "https://propsearch.ae/dubai/jvc-district-13/buildings"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği",
+      "body": "Sakinler sabah-akşam yoğun saatlerde dar giriş-çıkışlarda ağır trafik ve süregelen inşaattan şikayetçi; bir sakin bu yüzden taşınmayı planladığını yazıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeşil, yürünebilir, kedi/köpek dostu",
+      "body": "Neredeyse her kilometrede park, kedi/köpek dostu alanlar, yenilenen spor tesisleri; mahalle içinde Circle Mall, marketler ve çok sayıda kafe/restoran.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.04859161376953,
+    "lng": 55.213077545166016
+  },
+  "merge_history": [
+    {
+      "ts": "2026-06-11T14:16:29.237395Z",
+      "source": "merge_developer_year.py",
+      "external_source": "phase2",
+      "confidence": "med"
+    }
+  ],
+  "verified_dev_year": true,
+  "developer_evidence": "umeirah Village Circle is a mixed-use district by developer <a href=\"https://propsearch.ae/dubai-property-developers/nakheel\">Nakheel</a>, located at the intersection of Al Khail Road (E44) and She",
+  "developer_source_url": "https://propsearch.ae/dubai/district-13",
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=6 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

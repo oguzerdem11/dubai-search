@@ -1,0 +1,147 @@
+{
+  "building_name": "Golfville Block A",
+  "community": "Dubai Hills Estate",
+  "fetched_at": "2026-06-12T12:01:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-hills-estate-golfville-block-a.html",
+    "websearch_queries": [
+      "\"Golfville Block A\" Dubai Hills Estate review smell pest cockroach mold",
+      "\"Golfville Block A\" reddit dubai apartment review",
+      "\"Golfville Block A\" dubai expat forum review",
+      "\"Golfville Block A\" \"site:youtube.com\" tour review",
+      "\"Golfville Block A\" Dubai Hills Estate maintenance management complaint",
+      "\"Golfville Block A\" dubai living tenant review pros cons",
+      "\"Golfville Block A\" Dubai Hills Estate parking elevator noise",
+      "\"Golfville Block A\" dubai marina jbr review long term"
+    ],
+    "lived_ae": "https://www.lived.ae/property/golfville-dubai-hills-estate",
+    "propsearch": "https://propsearch.ae/dubai/golfville"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Golfville Block A, Emaar'ın Dubai Hills Estate'te golf sahası kenarına yaptığı yeni (2023 tamamlanmış) bir bina. Olanaklar kağıt üzerinde çok güçlü: havuz, spor salonu, iç-dış sinema, ortak çalışma odaları, kütüphane, oyun odası, market ve kapalı otopark. Bölge sakin, yeşil ve aile dostu — Dubai Hills Park ve AVM yürüme/kısa araba mesafesinde.\n\nAncak bu Block A için bulunabilen TEK gerçek sakin yorumu çok kötü ve doğrudan böcek sorununa işaret ediyor. Lived.ae sitesinde 24 Mayıs 2026'da bir kiracı (Daire 107, Block A) binaya 5 üzerinden 1 puan vermiş: dairenin önceki kiracıdan sonra temizlenmeden, son derece kirli teslim edildiğini, ciddi bir hamamböceği istilası olduğunu, kira başında bildirilen büyük bir arızanın tamamen göz ardı edildiğini ve çıkışta depozitosunun haksız yere kesildiğini anlatıyor. 3 kediniz olduğu için hamamböceği/koku konusunda bu projemizde sıfır tolerans var — bu yorum tek başına bile binayı riskli kılıyor.\n\nÖzetle: marka (Emaar) ve olanaklar iyi olsa da, eldeki tek somut kiracı deneyimi böcek + temizlik + yönetim sorunu üçlüsünü işaret ediyor. Yorum tek kaynak olduğu için kesin hüküm vermek erken; ama kedilerinizle taşınmadan önce mutlaka daireyi bizzat görüp böcek/koku kontrolü yapın ve bina yönetiminin haşere ilaçlama programını yazılı isteyin.",
+  "overall_assessment": "Emaar'ın 2023'te tamamladığı, golf sahası ve park manzaralı, olanak yönünden zengin (havuz, gym, sinema, ortak çalışma, market, kapalı otopark) bir genç bina; konum Dubai Hills Estate olduğu için sakin, yeşil ve aile odaklı. Buna karşılık Block A'ya ait bulunan tek doğrulanmış sakin yorumu (Lived.ae, 1/5) ciddi hamamböceği istilası, kirli teslim ve göz ardı edilen bakım talebi bildiriyor; bu da 3 kedili hane için kritik bir kırmızı bayrak.",
+  "developer": "Emaar Properties",
+  "year_completed": 2023,
+  "developer_year": "Emaar Properties (2023, Ekim — bazı kaynaklar 2024 diyor)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: Yes (mentioned in transaction records); covered parking.",
+          "source": "https://propsearch.ae/dubai/golfville"
+        },
+        {
+          "quote": "Properties typically provide covered parking.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/dubai-hills-estate/golfville/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Many units allow pets, making it a welcoming environment for pet owners.",
+          "source": "http://golfville-dubai-hills.ae/features.php"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The property lacked Wi-Fi and had a serious cockroach infestation.",
+          "source": "https://www.lived.ae/property/golfville-dubai-hills-estate"
+        },
+        {
+          "quote": "The apartment was handed over in an extremely dirty condition without being cleaned after previous tenants.",
+          "source": "https://www.lived.ae/property/golfville-dubai-hills-estate"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Positioned near the Dubai Hills 18-hole championship golf course and Dubai Hills Park, with community-focused amenities such as lounge and co-working spaces; indoor-outdoor cinema, games room, protein cafe, convenience store.",
+          "source": "https://propsearch.ae/dubai/golfville"
+        },
+        {
+          "quote": "The building emphasizes collaborative living with shared community spaces.",
+          "source": "https://www.lived.ae/property/golfville-dubai-hills-estate"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Set within the prestigious Dubai Hills Estate community, known for its golf course and green spaces; units feature views over the golf course and park.",
+          "source": "https://propsearch.ae/dubai/golfville"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği istilası bildirildi (Block A)",
+      "body": "24 Mayıs 2026 tarihli doğrulanmış kiracı yorumu (Daire 107, Block A): 'serious cockroach infestation'. 3 kedili hane için kritik — gezide böcek/koku kontrolü ve yönetimin ilaçlama programını yazılı iste.",
+      "source_url": "https://www.lived.ae/property/golfville-dubai-hills-estate"
+    },
+    {
+      "kind": "red",
+      "title": "Kirli teslim + göz ardı edilen bakım + haksız depozito kesintisi",
+      "body": "Aynı kiracı: daire önceki kiracıdan sonra temizlenmeden son derece kirli teslim edilmiş, kira başında bildirilen büyük arıza tamamen göz ardı edilmiş, çıkışta depozito haksız yere kesilmiş. Bina 5/5 üzerinden 1 puan almış (tek yorum).",
+      "source_url": "https://www.lived.ae/property/golfville-dubai-hills-estate"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, zengin olanaklar",
+      "body": "Havuz, spor salonu, iç-dış sinema, ortak çalışma odaları, kütüphane, oyun odası, market, kapalı otopark. Golf sahası ve Dubai Hills Park kenarında, sakin aile bölgesi.",
+      "source_url": "https://propsearch.ae/dubai/golfville"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

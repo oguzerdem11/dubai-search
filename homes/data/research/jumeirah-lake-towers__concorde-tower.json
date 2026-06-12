@@ -1,0 +1,204 @@
+{
+  "building_name": "Concorde Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:37:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html",
+    "websearch_queries": [
+      "\"Concorde Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Concorde Tower\" reddit dubai apartment review",
+      "\"Concorde Tower\" dubai expat forum review",
+      "\"Concorde Tower\" \"site:youtube.com\" tour review",
+      "\"Concorde Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Concorde Tower\" dubai living tenant review pros cons",
+      "\"Concorde Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Concorde Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Concorde Tower, JLT'nin merkezinde (Cluster H) 45 katlı, 2008'de tamamlanmış eski sayılabilecek bir kule. Bina kedi/köpek izinli ve sakinlerin çoğunun evcil hayvanı var — bu açıdan rahat. JLT bölgesi metro, tramvay, göl kenarı yürüyüş yolu ve restoranlarıyla çok canlı ve aileye uygun.\n\nAncak bina kalitesi açısından ciddi uyarılar var. Bir tatil kiracısı (TripAdvisor, 2018) daireyi 'mutfak ve banyoda hamamböcekleriyle dolu, iğrenç' diye anlatıp 10 günlük rezervasyonunu 5 günde bırakmış. Bağımsız sakin yorumlarında (flatreviews) bakım servisinin 'çok yavaş' olduğu, mutfak dolaplarının bir yıldır değiştirilmediği, banyo tavanından 'kötü inşaat yüzünden bol su damladığı', asansörlerin bazen durduğu ve geç geldiği, yangın alarmının sebepsiz çaldığı, klima sesinin çok yüksek olduğu söyleniyor.\n\nOtopark bodrumda mevcut ama 'atanan yer dar bir köşedeydi' ve '3 kat aşağı inmek gerekiyor' şikayetleri var. Güvenlik 7/24 ve resepsiyon/concierge mevcut — kargo teslimi açısından iyi. Özetle: konum ve evcil hayvan politikası güçlü, ama bina yaşı, hamamböceği geçmişi ve yavaş bakım ciddi risk. Gezide mutlaka mutfak/banyo köşelerini ve drenajı kontrol et.",
+  "overall_assessment": "Konum (JLT canlılığı, metro, göl, evcil hayvan dostu) çok güçlü ancak bina 2008 yapımı ve kalite olarak 'iyiyi de kötüyü de bulabilirsin' kategorisinde. En büyük kırmızı bayrak hamamböceği şikayeti ve yavaş bakım/inşaat kusurları (tavandan su damlaması, gürültülü klima). Evcil hayvan ve kargo açısından rahat, koku/böcek riski yüzünden gezi öncesi dikkatli inceleme şart.",
+  "developer": "32 Group",
+  "year_completed": 2008,
+  "developer_year": "32 Group (2008, kullanıma açılış 2009)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "basement parking for residents; three floors underground dedicated to residential and visitor parking",
+          "source": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+        },
+        {
+          "quote": "The assigned parking space I got was terrible (in a tight corner) ... drive 3 floors down",
+          "source": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+        },
+        {
+          "quote": "Residents and office occupants will find basement parking in Concorde Tower",
+          "source": "https://propsearch.ae/dubai/concorde-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+        },
+        {
+          "quote": "Pets are welcomed (almost everyone living in this building has one)",
+          "source": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+        },
+        {
+          "quote": "JLT ... it's also pet friendly ... two dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Terrible, full of cockroaches!! ... cockroaches in the kitchen and in the bathroom!!! So damn disgusting!!!",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d7372667-r624959829-Jumeirah_Lake_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "bathroom ceiling once started dripping (a lot of) water due to bad construction",
+          "source": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+        },
+        {
+          "quote": "Building Management pest control team carries out routine pest control treatment in the building common areas",
+          "source": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour front desk and concierge services",
+          "source": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+        },
+        {
+          "quote": "Friendly security guards",
+          "source": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+        },
+        {
+          "quote": "Security and maintenance staff are present round the clock",
+          "source": "https://propsearch.ae/dubai/concorde-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks ... lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html"
+        },
+        {
+          "quote": "lake area is filled with restaurants, gyms and salons ... easy access to the metro, Marina and Sheikh Zayed Road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html"
+        },
+        {
+          "quote": "JLT ... well connected to both Sheikh Zayed Road as well as metro, alongwith a lot of shopping marts",
+          "source": "https://www.bayut.com/area-guides/jumeirah-lake-towers/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "mix of people living here — young professionals, couples, and families — gives JLT a nice community vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html"
+        },
+        {
+          "quote": "community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-concorde-tower.html"
+        },
+        {
+          "quote": "studio, 1 and 2-bedroom apartments along with offices",
+          "source": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti",
+      "body": "TripAdvisor'da bir kiracı daireyi mutfak ve banyoda hamamböcekleriyle dolu diye anlatıp 10 günlük rezervasyonunu 5 günde terk etmiş.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d7372667-r624959829-Jumeirah_Lake_Towers-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yavaş bakım + inşaat kusurları",
+      "body": "Sakinler bakımın çok yavaş olduğunu, mutfak dolaplarının bir yıldır değişmediğini ve banyo tavanından kötü inşaat yüzünden su damladığını söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör ve yangın alarmı sorunları",
+      "body": "Asansörler bazen tamamen durmuş, geç geliyor (45 katlı bina); yangın alarmı sebepsiz çalıyor, klima sesi çok yüksek.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3211/concorde-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina evcil hayvan dostu, sakinlerin çoğunun evcil hayvanı var; JLT'de iki köpek parkı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik",
+      "body": "24 saat resepsiyon/concierge ve güvenlik personeli mevcut — kargo teslimi için elverişli.",
+      "source_url": "https://www.bayut.com/buildings/concorde-tower-jlt/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069778442382812,
+    "lng": 55.144168853759766
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 6,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "Concorde Tower by 32 Group in Jumeirah Lake Towers, Dubai",
+  "developer_source_url": "https://metropolitan.realestate/jumeirah-lake-towers/concorde-tower/"
+}

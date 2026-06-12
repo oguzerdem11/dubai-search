@@ -1,0 +1,162 @@
+{
+  "building_name": "Boulevard Point",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:38:58Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-boulevard-point.html",
+    "websearch_queries": [
+      "\"Boulevard Point\" Downtown Dubai review smell pest cockroach mold",
+      "\"Boulevard Point\" reddit dubai apartment review",
+      "\"Boulevard Point\" dubai expat forum review",
+      "\"Boulevard Point\" \"site:youtube.com\" tour review",
+      "\"Boulevard Point\" Downtown Dubai maintenance management complaint",
+      "\"Boulevard Point\" dubai living tenant review pros cons",
+      "\"Boulevard Point\" Downtown Dubai parking elevator noise",
+      "\"Boulevard Point\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Boulevard Point, Emaar firmasının 2020'de tamamladığı, Dubai Mall'a köprüyle bağlı 63 katlı lüks bir kule. Burj Khalifa manzarası, sonsuzluk havuzu, spor salonu, çocuk oyun alanı, 7/24 güvenlik ve resepsiyon hizmeti var. Binanın kendisine ait sakin yorumu emlak sitelerinde henüz yok (yorum sayfası boş), bu yüzden bina içi yaşam kalitesi hakkında doğrudan kanıt sınırlı. Eldeki yorumlar Downtown Dubai bölgesi geneline ait ve genelde olumlu: konum mükemmel, manzara etkileyici, metro ve alışveriş çok yakın.\n\nDikkat edilecek yan: Downtown Dubai pahalı bir bölge — sadece kira değil, market gibi günlük masraflar da yüksek. Yorumlarda en çok geçen olumsuz nokta turist yoğunluğu ve tepe saatlerde trafik. Koku, böcek, küf veya bakım sorununa dair hiçbir şikayet bulunamadı; bu 2020 yapımı yeni bir Emaar kulesi için olumlu sinyal ama 'kanıtlı temiz' demek için yeterli yorum yok — gezide yerinde teyit gerekli.\n",
+  "overall_assessment": "Boulevard Point, Downtown Dubai'nin merkezinde, Emaar yapımı (2020), Dubai Mall'a köprüyle bağlı prestijli bir lüks kule.  Olanaklar üst düzey (havuz, spor salonu, resepsiyon, kapalı otopark, 7/24 güvenlik) ve konum/canlılık açısından şehrin en güçlü noktalarından.  Ana zayıflık: binaya özel sakin yorumu neredeyse yok, dolayısıyla koku/böcek/bakım gibi kritik kriterlerde doğrudan kanıt sınırlı; ek olarak bölge pahalı ve turist yoğunluğu yüksek.",
+  "developer": "Emaar Properties",
+  "year_completed": 2020,
+  "developer_year": "Emaar Properties (2020)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Secure, covered parking spaces within podium levels; visitor parking available; well-maintained and monitored.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+        },
+        {
+          "quote": "Yes - basement levels provide parking spaces (71 storeys plus 4 basement levels).",
+          "source": "https://propsearch.ae/dubai/boulevard-point"
+        },
+        {
+          "quote": "Residents are provided with secure, covered parking spaces within the building's podium levels, and visitor parking is also available.",
+          "source": "https://properties.emaar.com/en/properties/boulevard-point/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Generally considered pet-friendly, with recommendation to verify specific policies with management.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Not Mentioned in Content: Maintenance issues or complaints; Pest/mold/smell concerns. (2020 yapımı, şikayet bulunamadı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services mentioned; elegant entrance lobby.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+        },
+        {
+          "quote": "24-hour security, concierge services, ... and the elegant entrance lobby.",
+          "source": "https://www.bayut.com/floorplans/dubai/downtown-dubai/boulevard-point/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart, offering an upscale, cosmopolitan lifestyle in the center of it all... Burj Khalifa, The Dubai Mall, Dubai Fountain.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-boulevard-point.html"
+        },
+        {
+          "quote": "Connected to the Dubai mall and address fountain views; Location is 10/10.",
+          "source": "https://www.bayut.com/floorplans/dubai/downtown-dubai/boulevard-point/"
+        },
+        {
+          "quote": "Directly connected to The Dubai Mall via a dedicated bridge; metro station 8-minute walk away.",
+          "source": "https://properties.emaar.com/en/properties/boulevard-point/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Premium urban lifestyle... perfect for both families and professionals... It's an expensive area to live in.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-boulevard-point.html"
+        },
+        {
+          "quote": "Premium apartments with spectacular Burj Khalifa views; upscale, cosmopolitan lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks Emaar kulesi",
+      "body": "Emaar Properties tarafından 2020'de tamamlandı, 63 kat. Dubai Mall'a köprüyle bağlı; havuz, spor salonu, resepsiyon, kapalı otopark, 7/24 güvenlik mevcut.",
+      "source_url": "https://properties.emaar.com/en/properties/boulevard-point/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı merkezi konum",
+      "body": "Burj Khalifa ve Dubai Mall yanı başında, metro 8 dakika yürüme. Restoran, kafe ve alışveriş çok yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-boulevard-point"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok",
+      "body": "Emlak sitesi yorum sayfası boş (0 bina yorumu). Koku/böcek/bakım gibi kritik kriterler doğrudan teyit edilemedi; gezide yerinde kontrol gerekli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-boulevard-point.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

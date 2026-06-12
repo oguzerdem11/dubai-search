@@ -1,0 +1,174 @@
+{
+  "building_name": "Marina First Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T12:09:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html",
+    "websearch_queries": [
+      "\"Marina First Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina First Tower\" reddit dubai apartment review",
+      "\"Marina First Tower\" dubai expat forum review",
+      "\"Marina First Tower\" \"site:youtube.com\" tour review",
+      "\"Marina First Tower\" Dubai Marina maintenance management complaint",
+      "\"Marina First Tower\" dubai living tenant review pros cons",
+      "\"Marina First Tower\" Dubai Marina parking elevator noise",
+      "\"Marina First Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.9,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 3.0,
+    "staff_security": 4.0,
+    "gym_pool": 3.0,
+    "child_friendly": 3.0,
+    "peace_and_quiet": 2.0,
+    "traffic_accessibility": 3.0,
+    "guest_parking": 2.0
+  },
+  "recommendation": "Marina First Tower, Dubai Marina'nın girişinde, denize ve Marina yürüyüş yoluna yakın konumda bir bina. PropertyFinder yorum sitesinde genel puanı 2.9/5 (7 değerlendirme) — orta-altı bir seviye. En zayıf iki başlık dikkat çekiyor: huzur/sessizlik 2/5 ve misafir otoparkı 2/5. Bir sakin aynen şöyle yazmış: 'Eskiden mükemmeldi — kenarda, sakindi. Şimdi kötü planlanmış yol çalışmaları ve inşaatlarla sıkışık hale geldi. Yine de kalmak için güzel bir bina.' Yani binanın kendisi beğeniliyor ama çevredeki yol çalışmaları ve trafik gürültü/ulaşım sorununu büyütmüş.\n\nİyi tarafları: emlak siteleri (Bayut, PropertyStellar) binanın kedi/köpek izinli olduğunu (boyut kısıtı olabilir), her daireye en az bir ücretsiz kapalı otopark verildiğini, havuz, spor salonu, 7/24 güvenlik, resepsiyon (lobi) ve merkezi soğutma bulunduğunu yazıyor. Bu yönüyle 3 kedili bir hane için pet politikası ve resepsiyon/kurye tarafı uygun görünüyor.\n\nKoku/böcek/küf konusunda binaya özel HİÇBİR şikayet kanıtı bulunamadı — ne PF yorumlarında ne de aramalarda. Bu 'temiz' demek değil, sadece 'kanıt yok' demek; Dubai Marina genelinde hamamböceği ortak drenaj hattı üzerinden yayılabildiği için gezide mutfak/banyo giderini koklamak şart. Geliştirici firma bilgisi hiçbir kaynakta teyit edilemedi.",
+  "overall_assessment": "Orta seviye bir aday. Bina sakinleri konumu ve yapıyı seviyor ama yol çalışmaları kaynaklı gürültü (huzur 2/5) ve misafir otoparkı (2/5) zayıf. Pet izni, dairelere ücretsiz kapalı otopark, havuz, spor salonu, resepsiyon ve 7/24 güvenlik olumlu ve 3 kedili hane için uygun. Koku/böcek konusunda binaya özel kanıt bulunamadı (ne olumlu ne olumsuz) — bu yüzden bu kriter düşük güvenle işaretlendi ve gezide yerinde koklama/kontrol şart. Tamamlanma yılı kaynaklarda 2008 olarak geçiyor; kat sayısı kaynaklar arasında çelişkili (Bayut/PropertyStellar 9 kat, bir liste 79 kat) — gezide teyit edilmeli. Geliştirici firma teyit edilemedi.",
+  "developer": "DenedimAmaYok",
+  "year_completed": 2008,
+  "developer_year": "Geliştirici teyit edilemedi. Tamamlanma yılı 2008 (Bayut ve PropertyStellar teyitli). Kat sayısı çelişkili: 9 (Bayut/PropertyStellar) veya 79 (bir liste) — gezide doğrulanmalı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Misafir otoparkı 2/5 — sakin puanı düşük.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "Underground parking in Marina First Tower... Each apartment comes with at least one free parking space.",
+          "source": "https://www.bayut.com/buildings/marina-first-tower/"
+        },
+        {
+          "quote": "Available parking spaces are ample for residents and visitors.",
+          "source": "https://www.propertystellar.com/buildings/dubai/marina-first-tower-dubai-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Marina First Tower, Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/marina-first-tower/"
+        },
+        {
+          "quote": "Marina First Tower allows pets, but there are some restrictions on size.",
+          "source": "https://www.propertystellar.com/buildings/dubai/marina-first-tower-dubai-marina"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "PF yorumlarında koku, küf, hamamböceği veya böcek şikayeti GEÇMİYOR (7 yorum tarandı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "Binaya özel koku/böcek şikayeti aramalarda bulunamadı; sadece Dubai Marina geneli için ortak drenaj hattı riski var.",
+          "source": "https://www.bayut.com/buildings/marina-first-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Personel/Güvenlik 4/5 — sakin puanı.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "Well-decorated lobby of Marina First Tower... dedicated concierge service to assist with residents' needs.",
+          "source": "https://www.bayut.com/buildings/marina-first-tower/"
+        },
+        {
+          "quote": "High-speed elevators, 24/7 security... dedicated concierge service.",
+          "source": "https://www.propertystellar.com/buildings/dubai/marina-first-tower-dubai-marina"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "Dubai Marina is good for relaxing around the water in cafes and restaurants. Metro, tram and bus facilities are available.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yol çalışması ve gürültü",
+      "body": "Sakin yorumu: 'Eskiden kenarda sakindi, şimdi kötü planlanmış yol çalışmaları ve inşaatla sıkıştı.' PF huzur/sessizlik puanı 2/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zayıf",
+      "body": "PF misafir otoparkı puanı 2/5. Daireye ücretsiz kapalı otopark var ama misafirler için yer sıkıntısı sinyali.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-first-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + ücretsiz kapalı otopark",
+      "body": "Bayut ve PropertyStellar: bina pet izinli (boyut kısıtı olabilir), her daireye en az bir ücretsiz kapalı otopark, havuz, spor salonu, resepsiyon, 7/24 güvenlik, merkezi soğutma.",
+      "source_url": "https://www.bayut.com/buildings/marina-first-tower/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.543,
+    "scores_mean": 4.0,
+    "pf_mean": 2.857,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.54 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

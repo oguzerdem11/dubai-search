@@ -1,0 +1,159 @@
+{
+  "building_name": "Vacant | Marina View | Unfurnished",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:43:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vacant-marina-view-unfurnished.html",
+    "websearch_queries": [
+      "\"Vacant | Marina View | Unfurnished\" Dubai Marina review smell pest cockroach mold",
+      "\"Vacant | Marina View | Unfurnished\" reddit dubai apartment review",
+      "\"Vacant | Marina View | Unfurnished\" dubai expat forum review",
+      "\"Vacant | Marina View | Unfurnished\" \"site:youtube.com\" tour review",
+      "\"Vacant | Marina View | Unfurnished\" Dubai Marina maintenance management complaint",
+      "\"Vacant | Marina View | Unfurnished\" dubai living tenant review pros cons",
+      "\"Vacant | Marina View | Unfurnished\" Dubai Marina parking elevator noise",
+      "\"Vacant | Marina View | Unfurnished\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 3.2,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — bu kaydın ismi gerçek bir bina adı değil; bir ilan başlığı parçası ('Boş daire | Marina manzarası | Eşyasız'). Otomatik veri ayıklaması bina adını yanlış almış. Büyük olasılıkla 'Marina View Tower' (A veya B kulesi, Dubai Marina) ilanına işaret ediyor; ama hangi kule olduğu kesin değil. Bu yüzden aşağıdaki bilgiler genel 'Marina View Towers' yorumlarından alınmıştır ve doğrudan bu ilana ait olduğu garanti değildir.\n\nGenel tablo: Bina New City Developers tarafından 2007'de tamamlanmış, eski sayılır. Sakin yorumlarında bina puanı 5 üzerinden 3.7 (sadece 7 yorum). Olumlu yanlar: güvenlik görevlileri nazik, kendi (kapalı) otoparkı var, gürültü düşük, konum Marina içinde canlı. Olumsuz yanlar: spor salonu kötü/bakımsız, bir sakin drenaj (gider) sorunundan şikayetçi, bazı görevliler kaba diye geçiyor. Ayrı olarak Marina View Tower B kulesi için emlak sitelerinde hamamböceği (kalorifer böceği) istilası şikayetleri var — 3 kedili haneniz için bu ciddi bir uyarı.\n\nSonuç: Bu kaydı tek başına değerlendirmek doğru değil. İlanın gerçekte hangi 'Marina View Tower' (A mı B mi) olduğu netleştirilmeli; B kulesiyse hamamböceği geçmişi nedeniyle dikkatli olunmalı.",
+  "overall_assessment": "İsim ayıklama hatası içeren bir kayıt: 'Vacant | Marina View | Unfurnished' bir bina değil, ilan başlığıdır ve muhtemelen Dubai Marina'daki Marina View Tower (A/B) binasına aittir. Eldeki kanıt genel Marina View Towers yorumlarıdır (New City Developers, 2007, 3.7/5, 7 yorum): kendi otoparkı ve nazik güvenlik artı; bakımsız spor salonu, bir drenaj şikayeti ve özellikle B kulesinde hamamböceği istilası eksi. Hangi kuleye ait olduğu doğrulanmadan kesin karar verilemez; veri bütünlüğü için bu kayıt elenmeli veya gerçek bina adıyla yeniden araştırılmalı.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ample parking with dedicated basement spots for residents",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Own parking rated positively in multiple reviews",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Drain problems noted by one resident",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "unstoppable cockroach infestation in Marina View Tower B; the gym is dirty and infested",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-marina-view-tower-b.html"
+        },
+        {
+          "quote": "old building that gets brown water in taps; water supply problems",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front-desk help and maintenance services; intercom service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Security guards are really lovely; staff is friendly and always ready to help",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina View Tower, Dubai Marina — temperature-controlled pools, health club, near Marina Walk and tram",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Noise levels rated highly overall across reviews",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents from Germany, UK, Australia, Malaysia, Uzbekistan, India, and Europe; mix of singles and couples",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "İsim ayıklama hatası — bina adı değil ilan başlığı",
+      "body": "'Vacant | Marina View | Unfurnished' gerçek bir bina adı değil, ilan başlığı parçası ('Boş | Marina manzarası | Eşyasız'). Muhtemelen Marina View Tower A veya B'ye ait. Hangi kule olduğu doğrulanmadan değerlendirme güvenilir değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vacant-marina-view-unfurnished.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği istilası (Marina View Tower B)",
+      "body": "Emlak sitesi yorumlarında Marina View Tower B kulesi için durdurulamayan hamamböceği istilası ve kirli/bakımsız spor salonu şikayetleri var. 3 kedili hane için ciddi uyarı; bu ilanın B kulesi olup olmadığı netleştirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-marina-view-tower-b.html"
+    },
+    {
+      "kind": "red",
+      "title": "Eski bina — su ve drenaj sorunu",
+      "body": "2007 yapımı eski bina; musluklarda kahverengi su, habersiz su kesintileri ve bir sakinin drenaj (gider) şikayeti raporlanmış.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Kendi otoparkı + 7/24 resepsiyon",
+      "body": "Kapalı basement otoparkı, 7/24 resepsiyon/danışma, kapalı devre kamera ve intercom mevcut; güvenlik görevlileri sakinlerce olumlu değerlendiriliyor.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.56,
+    "scores_mean": 3.8,
+    "pf_mean": 3.2,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 7,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

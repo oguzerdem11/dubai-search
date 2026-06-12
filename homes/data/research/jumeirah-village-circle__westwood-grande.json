@@ -1,0 +1,175 @@
+{
+  "building_name": "Westwood Grande",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:45:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html",
+    "websearch_queries": [
+      "\"Westwood Grande\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Westwood Grande\" reddit dubai apartment review",
+      "\"Westwood Grande\" dubai expat forum review",
+      "\"Westwood Grande\" \"site:youtube.com\" tour review",
+      "\"Westwood Grande\" Jumeirah Village Circle maintenance management complaint",
+      "\"Westwood Grande\" dubai living tenant review pros cons",
+      "\"Westwood Grande\" Jumeirah Village Circle parking elevator noise",
+      "\"Westwood Grande\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/",
+    "gulfnews_handover": "https://gulfnews.com/business/property/imtiaz-developments-marks-early-handover-of-westwood-grande-in-jvc-dubai-1.1734087113361"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina 2024 sonunda Imtiaz adlı firma tarafından yeni teslim edildi (planlanandan erken). Çok yeni olduğu için binanın kendisine ait sakin yorumu henüz yok — emlak sitesinde görünen 6 yorumun tamamı bina hakkında değil, JVC mahallesi geneli hakkında. Yani 'sakinler ne diyor' kısmını bina için kanıtlayamıyoruz; gezide yerinde görmek şart.\n\nMahalle (JVC) için sakinler şunu söylüyor: sakin, yeşil, çok sayıda park var, kedi/köpek için uygun yürüyüş alanları çok, Circle Mall ve marketler (Nesto) yakın, her türlü kafe-restoran ayağında. Tek tekrarlanan şikayet: giriş-çıkışta yoğun saatte trafik ve çıkışın dar olması; ayrıca bölgede sürekli inşaat var ve bir sakin 'evler ödenen kiraya göre çok küçük, taşınmayı düşünüyorum' demiş.\n\nBina yeni olduğu için olanaklar iyi: kapalı otopark (sakin + misafir), 7/24 resepsiyon ve misafir hizmeti, 7/24 güvenlik + kapalı devre kamera, spor salonu, çatıda havuz, çocuk oyun alanı, BBQ ve peyzaj bahçesi. Daire tipleri stüdyo (yaklaşık 38-41 m²) ve 1+1 (yaklaşık 74-86 m²) — sizin ≥70 m² eşiğinize sadece 1+1 daireler uyar, stüdyolar küçük kalır. Koku/böcek konusunda yeni bina lehine bir durum var ama kanıtlı yorum olmadığı için emin değiliz; gezide drenajı ve mutfak-banyo giderlerini koklamak gerek.",
+  "overall_assessment": "Westwood Grande, JVC'de 2024'te erken teslim edilmiş yeni bir bina (Imtiaz Developments, 19 kat). Olanaklar güçlü (kapalı otopark, 7/24 resepsiyon ve güvenlik, çatı havuzu, spor salonu) ve mahalle yeşil, kedi/köpek dostu, ihtiyaçlar ayağında. Ancak binaya özel sakin yorumu henüz yok; tüm kanıtlar mahalle düzeyinde, bu yüzden koku/böcek ve bakım kalitesi yerinde teyit edilmeli. JVC'nin bilinen zaafı giriş-çıkış trafiği ve sürekli inşaat. 1+1 daireler m² eşiğine uyar, stüdyolar küçük kalır.",
+  "developer": "Imtiaz Developments",
+  "year_completed": 2024,
+  "developer_year": "Imtiaz Developments (2024, erken teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking for residents and guests",
+          "source": "https://www.propertyfinder.ae/en/new-projects/imtiaz-developments/westwood-grande"
+        },
+        {
+          "quote": "Parking: covered parking available for residents",
+          "source": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        },
+        {
+          "quote": "the community was good ... from the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "2024'te erken teslim edilen yeni bina; koku/böcek/küf şikayeti içeren hiçbir sakin yorumu bulunamadı (binaya özel yorum henüz yok).",
+          "source": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 concierge and guest services",
+          "source": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/"
+        },
+        {
+          "quote": "24-hour security services, a video surveillance system",
+          "source": "https://www.propertyfinder.ae/en/new-projects/imtiaz-developments/westwood-grande"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        },
+        {
+          "quote": "a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina, erken teslim",
+      "body": "Imtiaz Developments tarafından 2024'te planlanandan iki ay önce teslim edildi; 19 katlı, modern havalandırma/ısıtma sistemi, çatıda havuz ve spor salonu mevcut.",
+      "source_url": "https://gulfnews.com/business/property/imtiaz-developments-marks-early-handover-of-westwood-grande-in-jvc-dubai-1.1734087113361"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu mahalle",
+      "body": "JVC sakinleri her kilometrede park, çok sayıda köpek yürüyüş alanı ve kedi/köpek dostu olanaklar olduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon + güvenlik + kapalı otopark",
+      "body": "7/24 resepsiyon ve misafir hizmeti, 7/24 güvenlik, kapalı devre kamera ve sakin+misafir için kapalı otopark teyitli.",
+      "source_url": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği ve sürekli inşaat",
+      "body": "Birden fazla sakin yoğun saatlerde giriş-çıkış trafiğinin ağır olduğunu, çıkışın dar olduğunu ve bölgede durmayan inşaat olduğunu söylüyor; bir sakin evlerin kiraya göre küçük olduğunu belirtip taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westwood-grande.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok — yerinde teyit şart",
+      "body": "Bina çok yeni olduğu için emlak ve yorum sitelerinde binanın kendisine ait sakin değerlendirmesi bulunamadı; koku/böcek, bakım kalitesi ve asansör performansı gezide yerinde test edilmeli.",
+      "source_url": "https://www.bayut.com/buildings/westwood-grande-by-imtiaz/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05470848083496,
+    "lng": 55.1983528137207
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

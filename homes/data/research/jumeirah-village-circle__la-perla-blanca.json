@@ -1,0 +1,178 @@
+{
+  "building_name": "La Perla Blanca",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:38:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html",
+    "websearch_queries": [
+      "\"La Perla Blanca\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"La Perla Blanca\" reddit dubai apartment review",
+      "\"La Perla Blanca\" dubai expat forum review",
+      "\"La Perla Blanca\" \"site:youtube.com\" tour review",
+      "\"La Perla Blanca\" Jumeirah Village Circle maintenance management complaint",
+      "\"La Perla Blanca\" dubai living tenant review pros cons",
+      "\"La Perla Blanca\" Jumeirah Village Circle parking elevator noise",
+      "\"La Perla Blanca\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "La Perla Blanca, JVC bölgesi District 15'te bulunan yeni sayılabilecek (Ağustos 2021 tamamlanmış) 5 katlı küçük bir bina. Geliştiricisi GHD Developments, toplam 191 daire. Binanın kendisine ait sakin yorumu YOK — PropertyFinder yorum sayfasında bu bina için sıfır değerlendirme var, internette de bu Dubai binasına özel kiracı yorumu, hamamböceği/koku/küf şikâyeti bulunamadı. Yani bina hakkındaki puanlar büyük ölçüde 'şikâyet bulunamadı + yeni bina' sinyaline dayanıyor, kesin değil.\n\nBölge (JVC) hakkında ise bol yorum var ve genel olarak olumlu: sakin, yeşil, yürünebilir, çok sayıda park, kafe ve Circle Mall yakın. Birçok sakin bölgenin kedi/köpek dostu olduğunu, her kilometrede park ve köpek gezdirme alanı bulunduğunu söylüyor. En sık şikâyet trafik — JVC giriş/çıkışları dar, sabah-akşam yoğun saatte sıkışıyor ve bölgede sürekli inşaat var.\n\nDİKKAT: Bu bina özelinde kedi/köpek izni ÇELİŞKİLİ. Bir kaynak 'evcil hayvan dostu' derken, başka bir kaynak 'evcil hayvan ve hizmet hayvanı yasak' diyor. 3 kediniz için bu en kritik nokta — kiralamadan önce bina yönetimine MUTLAKA yazılı teyit ettirin. Otopark bodrumda mevcut, güvenlik ve havuz/spor salonu olanakları ilanlarda geçiyor ama bina yönetiminden teyit edilmeli.",
+  "overall_assessment": "Ağustos 2021'de GHD Developments tarafından tamamlanmış, JVC District 15'te 5 katlı, 191 daireli yeni bir bina. Bina özelinde doğrulanmış sakin yorumu, koku/böcek/bakım şikâyeti bulunamadı; bu yüzden değerlendirme bölge (JVC) yorumlarına ve binanın yeni oluşuna dayanıyor. JVC genelde sakin, yeşil, kedi/köpek dostu ve olanak açısından zengin; başlıca sorun trafik ve sürekli inşaat. Bu bina için en kritik belirsizlik evcil hayvan politikasının çelişkili olması — 3 kedi için bina yönetiminden yazılı teyit şart.",
+  "developer": "GHD Developments",
+  "year_completed": 2021,
+  "developer_year": "GHD Developments (2021) — inşaat 2018'de başladı, Ağustos 2021'de tamamlandı; mimar Federal Engineering Consultants, ana yüklenici Dubai Walls Constructions.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The substructure contains one basement level which is used for parking. Garage with 2 car's parking space is also there for the residential units.",
+          "source": "https://propsearch.ae/dubai/la-perla-blanca"
+        },
+        {
+          "quote": "basement parking",
+          "source": "https://dubricks.com/project/la-perla-blanca"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "One source lists the property as pets friendly, while another indicates no pets are allowed — conflicting policy.",
+          "source": "https://propsearch.ae/dubai/la-perla-blanca"
+        },
+        {
+          "quote": "No pets and no service animals are allowed at this property.",
+          "source": "https://dubricks.com/project/la-perla-blanca"
+        },
+        {
+          "quote": "loads of dog-friendly spots... the pet-friendly perks (JVC bölge yorumu — bina değil)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina için PropertyFinder'da 0 yorum — koku/böcek şikâyeti yok. Be the first to review La Perla Blanca.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        },
+        {
+          "quote": "Ağustos 2021'de tamamlanmış yeni bina; aramada bu Dubai binasına ait hamamböceği/küf/koku şikâyeti bulunamadı.",
+          "source": "https://propsearch.ae/dubai/la-perla-blanca"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24/7 security, intercom systems, key card security access (ilan açıklamalarından — yönetimden teyit edilmeli).",
+          "source": "https://dubricks.com/project/la-perla-blanca"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. So many food options, salons, small shops... Circle Mall is super convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        },
+        {
+          "quote": "Plenty of parks and green spaces... shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        },
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options. Big Nakheel mall additionally coming. Metro station (Gold line) coming up by 2029.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        },
+        {
+          "quote": "Some districts are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili",
+      "body": "Bir kaynak binayı evcil hayvan dostu gösterirken başka bir kaynak 'evcil hayvan ve hizmet hayvanı yasak' diyor. 3 kedi için kiralamadan önce bina yönetiminden yazılı teyit alın.",
+      "source_url": "https://dubricks.com/project/la-perla-blanca"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde sakin yorumu yok",
+      "body": "PropertyFinder'da bu bina için 0 değerlendirme. Koku/böcek/bakım hakkında doğrulanmış sakin geri bildirimi bulunamadı — puanlar bölge yorumlarına ve binanın yeni oluşuna dayanıyor, belirsizlik yüksek.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat",
+      "body": "Bölge sakinleri en çok dar giriş/çıkışlardan kaynaklanan sabah-akşam trafiğinden ve sürekli inşaattan şikâyet ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2021)",
+      "body": "GHD Developments tarafından Ağustos 2021'de tamamlanmış 5 katlı, 191 daireli bina; sonsuzluk havuzu, çatı terası ve su fıskiyesi mevcut.",
+      "source_url": "https://propsearch.ae/dubai/la-perla-blanca"
+    },
+    {
+      "kind": "green",
+      "title": "Yeşil, yürünebilir, olanaklı bölge",
+      "body": "JVC sakinleri bölgeyi sakin, yeşil, parkları bol, kafe/market açısından zengin ve genel olarak kedi/köpek dostu buluyor; Circle Mall yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-perla-blanca.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.50 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

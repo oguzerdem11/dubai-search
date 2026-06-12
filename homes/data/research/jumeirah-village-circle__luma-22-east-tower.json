@@ -1,0 +1,167 @@
+{
+  "building_name": "Luma 22 East Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:43:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22-east-tower.html",
+    "websearch_queries": [
+      "\"Luma 22 East Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Luma 22 East Tower\" reddit dubai apartment review",
+      "\"Luma 22 East Tower\" dubai expat forum review",
+      "\"Luma 22 East Tower\" \"site:youtube.com\" tour review",
+      "\"Luma 22 East Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Luma 22 East Tower\" dubai living tenant review pros cons",
+      "\"Luma 22 East Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Luma 22 East Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Luma 22 East Tower, JVC (Jumeirah Village Circle) bölgesinde TownX firmasının yaptığı YENİ bir bina — Eylül 2024'te tamamlanmış, 5 katlı. Yeni olduğu için PropertyFinder yorum sitesinde henüz hiç değerlendirme yok; bu yüzden gerçek sakin deneyimine dair doğrudan kanıt elimizde yok. İlan tarafında bol seçenek var (Luma 22 genelinde 170+ kiralık ilan, ortalama yıllık ~72 bin AED).\n\nBina teknik olarak iyi donanımlı: kapalı (yeraltı) otopark, çatıda havuz, tam donanımlı spor salonu (kadın/erkek ayrı), 7/24 güvenlik + kapalı devre kamera, 7/24 resepsiyon, bahçe ve çocuk oyun alanı — hepsi emlak sitesinde teyitli. Bölge olarak JVC, Dubai'nin en kedi/köpek dostu sayılan yerlerinden; çok sayıda park ve köpek alanı var. Aileler, genç profesyoneller ve evcil hayvan sahipleri için uygun bir muhit.\n\nDİKKAT: İki önemli nokta var. (1) Bina çok yeni ve hiç bağımsız sakin yorumu bulunamadı — koku/böcek konusunda binaya özel kanıt YOK; gezide drenajı koklamak, mutfak/banyo giderlerini kontrol etmek şart. (2) Konum hedef bölgenin (Dubai Marina/JBR/Bluewaters) DIŞINDA — JVC iç bölgede, iş yerine (Mazaya BB1, JLT) mesafe Marina'ya göre daha uzun olabilir; gezide ulaşım süresini mutlaka ölç.",
+  "overall_assessment": "Luma 22 East Tower, JVC'de TownX tarafından Eylül 2024'te tamamlanmış yeni bir bina. Olanaklar güçlü (yeraltı otopark, havuz, spor salonu, 7/24 güvenlik+kamera, resepsiyon) ve bölge evcil hayvan dostu, ailelere uygun. Ancak bina yeni olduğundan hiçbir bağımsız sakin yorumu/PF puanı bulunamadı; koku-böcek ve bakım kalitesi binaya özel olarak doğrulanamadı. Konum da hedef bölge dışında (JVC, Marina değil). Gezide drenaj/böcek kontrolü ve iş yerine mesafe ölçümü kritik.",
+  "developer": "TownX Real Estate Development",
+  "year_completed": 2024,
+  "developer_year": "TownX Real Estate Development (2024)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Underground car parking available for residents",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC is widely considered one of the most pet-friendly communities in Dubai; almost all parks allow leashed dogs and many buildings have dedicated pet wash stations.",
+          "source": "https://svarndevelopment.com/blogs/jvc-pet-friendly-guide"
+        },
+        {
+          "quote": "JVC appeals to families, young professionals, and pet owners who value open spaces.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-jvc-jumeirah-village-circle-community-guide"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Maintenance and service staff keep the building in a clean condition. No mentions of pests, odors, mold or cleanliness issues in the guide. (Bina 2024'te tamamlanmış yeni yapı.)",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        },
+        {
+          "quote": "JVC'nin yüksek apartman yoğunluğu nedeniyle hamamböcekleri kolay yayılabilir (bölge geneli risk uyarısı, binaya özel değil).",
+          "source": "https://pestcontroldubai.ae/pest-control-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are available to facilitate guests and visitors.",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        },
+        {
+          "quote": "24-hour security with assistance from trained staff and a CCTV monitoring system.",
+          "source": "https://www.bayut.com/buildings/luma-22/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything residents need is nearby with many food options and cuisines, plus salons and shops, with Circle Mall being conveniently located; green and walkable area with a park roughly every kilometre.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-jumeirah-village-circle-district-10-luma-22.html"
+        },
+        {
+          "quote": "Vibrant, family-friendly, self-sufficient community with a neighborhood feel; schools, supermarkets, gyms, parks, restaurants and healthcare within JVC.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-jvc-jumeirah-village-circle-community-guide"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC attracts families, singles and couples; appeals to families, young professionals and pet owners, with a 2026 influx of European and Asian expats.",
+          "source": "https://www.servicedapartments.ae/living-in-jvc-pros-cons-2026-rents/"
+        },
+        {
+          "quote": "Family-friendly atmosphere with reputable schools like JSS International School within the community.",
+          "source": "https://800homes.ae/blogs/jumeirah-village-circle-jvc-living-investing-guide/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024) — tam donanım",
+      "body": "TownX tarafından Eylül 2024'te tamamlandı: yeraltı otopark, çatı havuzu, spor salonu, 7/24 güvenlik+kamera, resepsiyon, bahçe ve çocuk oyun alanı. Yeni yapı olduğu için aşınma/eskime sorunu beklenmez.",
+      "source_url": "https://www.bayut.com/buildings/luma-22/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu bölge (JVC)",
+      "body": "JVC Dubai'nin en kedi/köpek dostu muhitlerinden; çok sayıda park ve köpek alanı var. 3 kedi için bölge uygun (ancak binaya özel evcil hayvan kuralı geziye sorulmalı).",
+      "source_url": "https://svarndevelopment.com/blogs/jvc-pet-friendly-guide"
+    },
+    {
+      "kind": "red",
+      "title": "Hiç bağımsız sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için PropertyFinder yorum sitesinde puan/yorum bulunamadı; koku, böcek ve bakım kalitesi binaya özel olarak doğrulanamadı. Gezide drenajı koklayın, mutfak/banyo giderlerini kontrol edin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-22-east-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hedef bölge dışında (JVC, Marina değil)",
+      "body": "Bina Dubai Marina/JBR/Bluewaters dışında, iç bölge JVC'de. İş yerine (Mazaya BB1, JLT) ulaşım süresi Marina'ya göre uzayabilir — gezide gerçek yol süresini ölçün.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067148208618164,
+    "lng": 55.20684814453125
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

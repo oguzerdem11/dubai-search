@@ -1,0 +1,202 @@
+{
+  "building_name": "Murjan 2",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:15:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html",
+    "websearch_queries": [
+      "\"Murjan 2\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Murjan 2\" reddit dubai apartment review",
+      "\"Murjan 2\" dubai expat forum review",
+      "\"Murjan 2\" \"site:youtube.com\" tour review",
+      "\"Murjan 2\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Murjan 2\" dubai living tenant review pros cons",
+      "\"Murjan 2\" Jumeirah Beach Residence parking elevator noise",
+      "\"Murjan 2\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/murjan-2/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews",
+    "propsearch": "https://propsearch.ae/dubai/murjan",
+    "booking": "https://www.booking.com/reviews/ae/hotel/murjan-2-jumeirah-beach-residence.html",
+    "expat_pets": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/",
+    "emirates247_pets": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Murjan 2, JBR'nin (deniz kıyısı bölgesi) tam başında, plaja ve yürüyüş yoluna 3 dakika mesafede konumlanan 2007 yapımı 30 katlı bir kule. Sakinler konumu çok seviyor: 'Deniz aşıkları için harika yer', daireler çevredeki binalardan daha ferah, 8 havuz ve 2 spor salonuna (biri ücretsiz büyük salon, biri UFC Gym) erişim var. PropertyFinder yorum sitesinde genel puan 4.3/5 (7 değerlendirme), tatil kiralama sitesi Booking'de temizlik 9.1/10 ile yüksek. Yani temizlik/koku/böcek tarafında somut bir şikayet bulamadım.\n\nEN ÖNEMLİ UYARI: JBR'nin tamamı kedi ve köpek YASAĞI olan bir bölge. Bina yönetimi pet bulunduran daireye uyarı gönderiyor, tekrarında güvenlik ve Dubai Belediyesi'ne bildiriyor. 3 kediniz olduğu için bu bina sizin için uygun değil — kesin eleyici.\n\nDiğer dezavantajlar: Otopark JBR'de en büyük sorun; sokak otoparkı neredeyse hep ücretli ve pahalı, misafir otoparkı zor. Bölge çok canlı ama sakin değil — turist kalabalığı, gece yürüyüş yolları doluyor, trafik yoğun. Eski yorumlarda (2014-2015) asansörlerin kirli olduğu ve klima/su sızıntısı bakım şikayetleri var ama bunlar genel Murjan kümesi için ve eski tarihli.",
+  "overall_assessment": "Konum, manzara ve sosyal yaşam açısından Dubai'nin en iyilerinden biri; 2007 yapımı, ferah daireler ve zengin olanaklar sunuyor. Ancak JBR genelindeki kesin kedi/köpek yasağı, 3 kedili bir hane için bu binayı eleyici kılıyor. Otopark sıkıntısı ve yoğun turist kalabalığı da ikincil olumsuzluklar.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "Busy area and getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "Residents can use the basement parking in Murjan 2 Dubai.",
+          "source": "https://www.bayut.com/buildings/murjan-2/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a pet-free community, and dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Dubai's JBR community residents cannot have pets at home.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "When violations are identified, residents are sent warning notifications... escalated to security team and Dubai Municipality.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cleanliness 9.1 (Booking apartment reviews, 32 reviews).",
+          "source": "https://www.booking.com/reviews/ae/hotel/murjan-2-jumeirah-beach-residence.html"
+        },
+        {
+          "quote": "PropertyFinder genel puan 4.3/5, koku/böcek/küf şikayeti yorumlarda geçmiyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "Maintenance is awful. The elevators always seem dirty. (2014 — genel Murjan, eski tarihli bakım şikayeti)",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with trained staff and a CCTV system.",
+          "source": "https://www.bayut.com/buildings/murjan-2/"
+        },
+        {
+          "quote": "Ground-floor retail: Life Pharmacy, restaurants, laundry, currency exchange — lobi/giriş aktif.",
+          "source": "https://propsearch.ae/dubai/murjan"
+        },
+        {
+          "quote": "Apartment amenities work perfectly, with internet... (Booking sakin yorumu).",
+          "source": "https://www.booking.com/reviews/ae/hotel/murjan-2-jumeirah-beach-residence.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... The Boardwalk... cafés, restaurants, ice cream spots and casual hangouts. Everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "Location 9.5 (Booking apartment reviews).",
+          "source": "https://www.booking.com/reviews/ae/hotel/murjan-2-jumeirah-beach-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        },
+        {
+          "quote": "JBR... ideal for evening walks along the waterfront... appeal for both expats and tourists.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "JBR kedi/köpek yasağı — eleyici",
+      "body": "JBR bölgesinin tamamında ev hayvanı yasak. Yönetim pet bulunduran daireye uyarı gönderiyor, tekrarında güvenlik ve Dubai Belediyesi'ne bildiriyor. 3 kedili hane için kesin eleyici.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sorunu — ücretli ve zor",
+      "body": "JBR'de otopark en büyük sorun; sokak otoparkı neredeyse hep ücretli ve pahalı, misafir otoparkı zor. Binanın bodrum otoparkı var ama bölge geneli sıkışık.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Birinci sınıf konum + ferah daireler",
+      "body": "Plaja ve yürüyüş yoluna 3 dakika; daireler çevredeki binalardan ferah; 8 havuz ve 2 spor salonuna erişim (biri ücretsiz büyük salon, biri UFC Gym). Booking temizlik 9.1/10.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/murjan-2-jumeirah-beach-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.081954956054688,
+    "lng": 55.13886260986328
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.333,
+    "scores_mean": 3.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 7,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.33 → ORTA | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Dubai Properties",
+  "developer_evidence": "ilable nearby. Murjan 2 is a project of Dubai Properties Group completed in 2007. *   Type of bu",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/murjan-2/",
+  "year_completed": 2007,
+  "year_evidence": "ect of Dubai Properties Group completed in 2007. *   Type of building: Reside",
+  "developer_year": "Dubai Properties (2007)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.860406Z"
+}

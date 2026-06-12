@@ -1,0 +1,162 @@
+{
+  "building_name": "High Floor | Beach Living | Sea View",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T19:33:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-high-floor-beach-living-sea-view.html",
+    "websearch_queries": [
+      "\"High Floor | Beach Living | Sea View\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"High Floor | Beach Living | Sea View\" reddit dubai apartment review",
+      "\"High Floor | Beach Living | Sea View\" dubai expat forum review",
+      "\"High Floor | Beach Living | Sea View\" \"site:youtube.com\" tour review",
+      "\"High Floor | Beach Living | Sea View\" Jumeirah Beach Residence maintenance management complaint",
+      "\"High Floor | Beach Living | Sea View\" dubai living tenant review pros cons",
+      "\"High Floor | Beach Living | Sea View\" Jumeirah Beach Residence parking elevator noise",
+      "\"High Floor | Beach Living | Sea View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu bir bina ismi değil — ilan başlığı (‘Yüksek Kat | Sahil Yaşamı | Deniz Manzarası’ anlamında bir reklam etiketi). Gerçekte hangi kulede olduğu belirsiz. Jumeirah Beach Residence (JBR) 6 kümeden (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan) oluşan 40 kuleli bir sahil sitesidir. İlanın hangi spesifik kuleye ait olduğu netleşmeden bina-seviyesi değerlendirme yapılamaz; ilana tıklayıp gerçek kule ismini öğrenmek şart.\n\nEN KRİTİK NOKTA — KEDİLER: JBR ana site kurallarına göre evcil hayvan YASAK bir topluluk olarak geçiyor (birden çok kaynak: Expat Echo Dubai, Emirates247, jumeirah-beach-residence.com). Bazı bireysel binalar/mobilyalı kiralıklar (ör. Blueground) kedi/köpeğe izin verse de, ana site kuralı ‘pet-free’ olduğu için 3 kediyle taşınmadan önce o spesifik kulenin yönetimine YAZILI teyit ettirmek zorunlu. Teyit alınamazsa bu ilan elenmelidir.\n\nİyi yanları: Deniz manzarası ve plaja sıfır konum, 1.7 km’lik ‘The Walk’ yürüyüş yolu, kafeler, gece hayatı — canlılık çok yüksek. Güvenlik iyi reputasyona sahip. Her dairede 1 otopark hakkı, geniş kapalı otopark var. Olumsuz: hafta sonu/tatil günleri turist kalabalığı ve gürültü; daireler arası ses yalıtımı zayıf olabilir (üst katlarda komşu gürültüsü şikayetleri).",
+  "overall_assessment": "Bu kayıt gerçek bir bina değil, JBR'de yüksek katlı deniz manzaralı bir ilanın pazarlama başlığıdır; spesifik kule belirlenmeden bina-seviyesi puanlama güvenilir değildir. Topluluk seviyesinde JBR canlı, güvenli ve plaja sıfır bir sahil sitesi olarak öne çıkıyor; ancak 3 kedili hane için en büyük risk ana sitenin evcil hayvan yasağı kuralıdır — bu ilan ancak ilgili kulenin pet politikası yazılı teyit edilirse değerlendirmeye alınmalıdır.",
+  "developer": "Dubai Properties (Dubai Holding)",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties / Dubai Holding (proje 2002'de başladı, 2010'da tamamlandı) — site geneli; spesifik kulenin geliştirici/yılı kule belirlendikten sonra teyit edilmeli",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residential complex is equipped with a large parking lot, with apartment owners entitled to 1 parking space while penthouse owners have 2.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "As of early 2026, parking at JBR is managed through a mix of RTA public zones and private operators at The Beach JBR, with automatic number plate recognition and Salik integration.",
+          "source": "https://www.propertyfinder.ae/blog/jbr-parking/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is a pet free community, according to the master community rules. Dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Dubai's JBR community residents cannot have pets at home.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "Many of Blueground's apartments for rent in JBR are pet-friendly — yani kurallar binadan binaya değişebiliyor, ana kural yasak.",
+          "source": "https://www.theblueground.com/m/furnished-apartments/dubai-are/s/jumeirah-beach-residence"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pest control hizmet sağlayıcıları JBR'yi hamamböceği vb. için aktif hedef pazar gösteriyor; ancak spesifik kule/sakin şikayeti teyit edilmedi — bina-seviyesi koku/böcek verisi yok.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR stretches along a 1.7-kilometer pathway known as The Walk, adorned with beachfront cafes, top-notch hotels, a vibrant nightlife scene and shopping.",
+          "source": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Renowned as the world's largest single-phase residential and commercial project, providing a year-round resort-like lifestyle by the beach.",
+          "source": "https://www.luxhabitat.ae/areas/dubai/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR's design caters specifically to couples and young families, providing a year-round resort-like lifestyle; the community is considered one of the safest in Dubai.",
+          "source": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "From locals to foreigners, everyone heads towards these places on weekends, making the community packed; on weekdays it transforms into a peaceful oasis.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Ana sitede evcil hayvan yasağı (3 kedi için kritik)",
+      "body": "JBR ana topluluk kurallarına göre evcil hayvan yasak bir site. Bazı binalar/mobilyalı kiralıklar izin verse de bu istisna. 3 kediyle taşınmadan ilgili kulenin yönetiminden YAZILI 'kedi izinli' teyidi alınmalı; alınamazsa ilan elenir.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Belirsiz bina — ilan başlığı, gerçek kule değil",
+      "body": "'High Floor | Beach Living | Sea View' bir pazarlama başlığı. JBR'de 6 kümede 40 kule var; hangi kule olduğu ilana tıklanmadan bilinemez. Bina-seviyesi puanlar bu yüzden güvenilir değil.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    },
+    {
+      "kind": "red",
+      "title": "Hafta sonu kalabalık ve ses yalıtımı",
+      "body": "Tatil ve hafta sonları turist yoğunluğu nedeniyle gürültülü olabiliyor; bazı dairelerde halı olmaması nedeniyle komşu sesi sorun edilmiş, yönetim şikayetleri çözmemiş.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Plaja sıfır, çok canlı, güvenli",
+      "body": "1.7 km The Walk sahil yolu, kafeler, plaj, gece hayatı; Dubai'nin en güvenli topluluklarından biri olarak biliniyor. Her dairede 1 otopark.",
+      "source_url": "https://www.propertyfinder.ae/blog/living-in-jumeirah-beach-residence/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072742839005,
+    "lng": 55.131304264069
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.75,
+    "scores_mean": 3.75,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

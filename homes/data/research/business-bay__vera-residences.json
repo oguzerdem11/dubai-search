@@ -1,0 +1,175 @@
+{
+  "building_name": "Vera Residences",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:52:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-vera-residences.html",
+    "websearch_queries": [
+      "\"Vera Residences\" Business Bay review smell pest cockroach mold",
+      "\"Vera Residences\" reddit dubai apartment review",
+      "\"Vera Residences\" dubai expat forum review",
+      "\"Vera Residences\" \"site:youtube.com\" tour review",
+      "\"Vera Residences\" Business Bay maintenance management complaint",
+      "\"Vera Residences\" dubai living tenant review pros cons",
+      "\"Vera Residences\" Business Bay parking elevator noise",
+      "\"Vera Residences\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/vera-residences/",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-vera-residences",
+    "famproperties_faq": "https://famproperties.com/faqs/vera"
+  },
+  "pf_overall_rating": {
+    "score": 4.8,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 4.7,
+    "staff_security": 4.7,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 4.7,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 4.3
+  },
+  "recommendation": "Vera Residences, DAMAC'ın 2022'de tamamladığı 29 katlı yeni bir bina. PropertyFinder yorum sitesinde puanı yüksek görünüyor (4.8/5, 8 değerlendirme): sakinler havuz, spor salonu ve saunadan, ayrıca Dubai Mall'a 15 dakika yürüme mesafesinden ve büyük balkonlardan memnun. Bina yeni olduğu için bakım ve güvenlik notları da iyi (her ikisi de 4.7/5).\n\nİki önemli uyarı var. Birincisi: misafir otoparkı YOK — bir sakin açıkça 'misafir otoparkı yok' demiş ve site puanında bu kategori en düşük (4.3/5). Daire sahipleri için kapalı otopark ve vale hizmeti mevcut, ama size gelen misafir araç park edemez. İkincisi: internette rastlanan bir sakin yorumunda çöp odalarında geceleri hamamböceği görüldüğü ve daha güçlü ilaçlama gerektiği belirtilmiş; aynı yorumda bir dönem bina yöneticisinin bulunmadığı da söylenmiş. Bu tek bir yorum ve doğrulaması zayıf, ama 3 kediniz olduğu için gezide mutlaka çöp odası/çöp bacasını koklamanız ve ilaçlama sıklığını sormanız gerekir.\n\nKonum çok canlı ve merkezi (Business Bay, Dubai Kanalı kenarı, Downtown'a yakın), ama iş yerinize (JLT/Mazaya BB1) Marina hedef bölgenize göre daha uzak kalır ve yoğun saatlerde Business Bay trafiği ağır olabilir.",
+  "overall_assessment": "DAMAC'ın 2022 yapımı yeni bir kulesi; olanaklar tam (havuz, spor salonu, sauna/buhar, resepsiyon, kapalı + vale otopark, yer kat süpermarket) ve site puanı yüksek. Ana riskler: misafir otoparkının olmaması ve doğrulaması zayıf tek bir hamamböceği/çöp odası şikayeti. Bina pet-friendly görünüyor ancak kısa dönem kiralama ilanlarında 'evcil hayvan yasak' diyenler de var — bu yüzden bina yönetimine kedi izni mutlaka yazılı teyit ettirilmeli. Konum canlı ama JLT'deki iş yerine Marina'ya kıyasla daha uzak.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2022,
+  "developer_year": "DAMAC Properties (2022)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Covered parking in Vera Residences by DAMAC; valet parking listed among amenities",
+          "source": "https://famproperties.com/faqs/vera"
+        },
+        {
+          "quote": "Guest Parking: 4.3/5 — en düşük kategori",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-vera-residences"
+        },
+        {
+          "quote": "No guests parking - D.K.A.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-vera-residences.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The project is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/vera-residences/"
+        },
+        {
+          "quote": "Some listings indicate that pets are not allowed; however, other listings show that pets are allowed with a pet fee — discrepancy between units",
+          "source": "https://www.booking.com/hotel/ae/vera-residences-business-bay-dubai.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Garbage rooms have many roaches at night; stronger and more continuous fumigation needed (internette rastlanan sakin yorumu — Dubai/Florida karışıklığı nedeniyle doğrulaması zayıf)",
+          "source": "https://www.bayut.com/buildings/vera-residences/"
+        },
+        {
+          "quote": "Peace and Quiet: 4.7/5; yorumlarda koku/böcek şikayeti yok — küçük örneklem (3-8 yorum)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-vera-residences"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services; lobby in building; CCTV security system",
+          "source": "https://www.bayut.com/buildings/vera-residences/"
+        },
+        {
+          "quote": "Concierge Service, Lobby in Building, Security amenities listesinde",
+          "source": "https://famproperties.com/faqs/vera"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the most central and vibrant locations of Dubai - mix of commercial and residential buildings. Plenty of restaurants, cafes and hotels. The Dubai Canal within the area is great for evening walks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-vera-residences.html"
+        },
+        {
+          "quote": "Close to Dubai mall - 15 minutes' walk, beautiful views, huge balcony - D.K.A.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-vera-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's very work-driven, but also quite residential, so you get a mix of both. A lot of people are there for work, so it doesn't always have that strong 'community' vibe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-vera-residences.html"
+        },
+        {
+          "quote": "For families and bachelors it's ideal for being the middle of the city and burj views",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-vera-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina, tam olanaklı (DAMAC 2022)",
+      "body": "29 katlı, 2022 yapımı. Isı kontrollü havuz, donanımlı spor salonu, sauna/buhar odası, kapalı + vale otopark, resepsiyon, kapalı devre kamera, merkezi A/C ve yer kat süpermarket. Site puanı 4.8/5.",
+      "source_url": "https://www.bayut.com/buildings/vera-residences/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Sakin açıkça 'misafir otoparkı yok' demiş; site puanında bu kategori en düşük (4.3/5). Daire sahibine kapalı otopark var ama gelen misafir araç park edemez.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-vera-residences"
+    },
+    {
+      "kind": "red",
+      "title": "Çöp odası hamamböceği şikayeti (doğrulaması zayıf)",
+      "body": "İnternette rastlanan bir sakin yorumunda çöp odalarında geceleri hamamböceği görüldüğü ve daha güçlü ilaçlama gerektiği belirtilmiş. Tek kaynak ve Florida'daki aynı isimli binayla karışma ihtimali var — gezide çöp odası/çöp bacasını koklayıp ilaçlama sıklığını sorun. 3 kedi için kritik.",
+      "source_url": "https://www.bayut.com/buildings/vera-residences/"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — yazılı teyit şart",
+      "body": "Bayut binayı 'pet-friendly' diyor, ancak bazı kısa dönem kiralama ilanlarında 'evcil hayvan yasak' yazıyor. Bina yönetimine 3 kedi için izni yazılı teyit ettirin.",
+      "source_url": "https://www.booking.com/hotel/ae/vera-residences-business-bay-dubai.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.309,
+    "scores_mean": 4.0,
+    "pf_mean": 4.771,
+    "smell": 3,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 12,
+    "pf_review_count": 8,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

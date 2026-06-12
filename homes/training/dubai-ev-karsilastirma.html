@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dubai Kiralık Ev Karşılaştırma Paneli</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+<style>
+  :root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f7f6f3;
+    --bg-tertiary: #efede8;
+    --bg-info: #e6f1fb;
+    --bg-danger: #fcebeb;
+    --bg-success: #eaf3de;
+    --bg-warning: #faeeda;
+    --text-primary: #1a1a1a;
+    --text-secondary: #6b6b6b;
+    --text-tertiary: #999999;
+    --text-info: #0c447c;
+    --text-danger: #791f1f;
+    --text-success: #27500a;
+    --text-warning: #633806;
+    --border: rgba(0,0,0,0.12);
+    --border-strong: rgba(0,0,0,0.25);
+    --radius-md: 8px;
+    --radius-lg: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem 1.75rem;
+    border: 0.5px solid var(--border);
+  }
+  .panel-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; padding-bottom: 12px; border-bottom: 0.5px solid var(--border); }
+  .panel-title { font-size: 20px; font-weight: 500; margin: 0; display: flex; align-items: center; gap: 8px; }
+  .info-btn { background: var(--bg-secondary); border: 0.5px solid var(--border); border-radius: 50%; width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font-size: 14px; color: var(--text-secondary); padding: 0; }
+  .info-btn:hover { background: var(--bg-info); color: var(--text-info); }
+  .panel-meta { font-size: 13px; color: var(--text-secondary); margin-top: 4px; }
+  .info-panel { background: var(--bg-secondary); border-radius: var(--radius-lg); padding: 1rem 1.25rem; margin-bottom: 1rem; display: none; }
+  .info-panel.open { display: block; }
+  .info-panel h3 { font-size: 14px; font-weight: 500; margin: 0 0 8px; }
+  .info-panel p { font-size: 13px; color: var(--text-secondary); margin: 0 0 10px; line-height: 1.6; }
+  .info-panel ul { font-size: 13px; color: var(--text-secondary); margin: 0 0 10px; padding-left: 18px; line-height: 1.7; }
+  .info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+  .info-row { background: var(--bg-primary); border-radius: var(--radius-md); padding: 6px 10px; font-size: 12px; display: flex; justify-content: space-between; }
+  .info-row span:first-child { color: var(--text-secondary); }
+  .scale-grid { display: grid; grid-template-columns: 40px 1fr; gap: 6px 10px; margin: 6px 0; font-size: 12px; }
+  .scale-num { font-weight: 500; text-align: center; background: var(--bg-primary); border-radius: var(--radius-md); padding: 2px 0; }
+  .must-have-banner { background: var(--bg-info); border-radius: var(--radius-md); padding: 10px 12px; margin-bottom: 1rem; font-size: 12px; color: var(--text-info); display: flex; gap: 8px; align-items: flex-start; line-height: 1.6; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem; align-items: center; }
+  .filter-label { font-size: 13px; color: var(--text-secondary); }
+  select { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-md); padding: 6px 10px; font-size: 13px; cursor: pointer; }
+  .empty-state { background: var(--bg-secondary); border-radius: var(--radius-lg); padding: 2rem 1.5rem; text-align: center; }
+  .empty-icon { font-size: 28px; color: var(--text-tertiary); margin-bottom: 10px; }
+  .empty-title { font-size: 15px; font-weight: 500; margin: 0 0 6px; }
+  .empty-desc { font-size: 13px; color: var(--text-secondary); margin: 0; line-height: 1.6; }
+  .building-card { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1rem 1.25rem; margin-bottom: 12px; }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .card-name { font-size: 16px; font-weight: 500; margin: 0 0 2px; }
+  .card-loc { font-size: 13px; color: var(--text-secondary); margin: 0; }
+  .score-badge { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 12px; text-align: center; min-width: 70px; }
+  .score-num { font-size: 22px; font-weight: 500; line-height: 1; }
+  .score-total { font-size: 11px; color: var(--text-secondary); }
+  .distance-section { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 10px; margin-bottom: 10px; }
+  .distance-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 4px 0; }
+  .distance-row + .distance-row { border-top: 0.5px solid var(--border); }
+  .distance-label { color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+  .distance-values { display: flex; gap: 10px; }
+  .dist-value { display: flex; align-items: center; gap: 4px; font-weight: 500; }
+  .criteria-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+  .crit-cell { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 10px; }
+  .crit-label { font-size: 11px; color: var(--text-secondary); margin-bottom: 4px; display: flex; align-items: center; gap: 4px; }
+  .crit-value { font-size: 14px; font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
+  .confidence { font-size: 10px; padding: 2px 6px; border-radius: var(--radius-md); font-weight: 400; }
+  .conf-high { background: var(--bg-success); color: var(--text-success); }
+  .conf-med { background: var(--bg-warning); color: var(--text-warning); }
+  .conf-low { background: var(--bg-danger); color: var(--text-danger); }
+  .flags-row { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .flag { font-size: 12px; padding: 6px 10px; border-radius: var(--radius-md); display: flex; gap: 6px; align-items: flex-start; line-height: 1.5; }
+  .flag-red { background: var(--bg-danger); color: var(--text-danger); }
+  .flag-green { background: var(--bg-success); color: var(--text-success); }
+  .verdict { margin-top: 10px; padding-top: 10px; border-top: 0.5px solid var(--border); font-size: 13px; }
+  .verdict-label { font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="panel-header">
+    <div>
+      <p class="panel-title">
+        Dubai kiralık ev karşılaştırma paneli
+        <button class="info-btn" id="info-toggle" aria-label="Puanlama bilgisi"><i class="ti ti-info-circle"></i></button>
+      </p>
+      <p class="panel-meta" id="meta-text">Henüz bina eklenmedi · Profil: 3 kedi, araba var, canlı muhit</p>
+    </div>
+    <div style="font-size: 12px; color: var(--text-secondary);">v2.0</div>
+  </div>
+
+  <div class="info-panel" id="info-panel">
+    <h3>Puanlama sistemi nasıl çalışıyor?</h3>
+    <p>Her bina 6 kriter üzerinden 0-5 arası puanlanır. Toplam skor 30 üzerindendir. Bazı kriterler eleyicidir.</p>
+
+    <h3 style="margin-top: 14px;">Eleyici (must-have) kriterler</h3>
+    <ul>
+      <li>Minimum 70 m² (1+1 için)</li>
+      <li>Minimum 2 banyo (biri kedi kumu için)</li>
+      <li>Pet allowance (3 kedi için izin)</li>
+    </ul>
+
+    <h3 style="margin-top: 14px;">Puan ölçeği (0-5)</h3>
+    <div class="scale-grid">
+      <div class="scale-num">5</div><div>Mükemmel — çok övülen, hiç şikayet yok</div>
+      <div class="scale-num">4</div><div>İyi — çoğunlukla olumlu yorumlar</div>
+      <div class="scale-num">3</div><div>Orta — karışık yorumlar</div>
+      <div class="scale-num">2</div><div>Sorunlu — birden çok şikayet</div>
+      <div class="scale-num">1</div><div>Ciddi sorunlu</div>
+      <div class="scale-num">0</div><div>Eleyici sorun var</div>
+    </div>
+
+    <h3 style="margin-top: 14px;">Güven seviyesi</h3>
+    <ul>
+      <li><strong>Yüksek</strong> — birden çok güvenilir kaynaktan teyit edildi</li>
+      <li><strong>Orta</strong> — birkaç yorum var ama eski veya çelişkili</li>
+      <li><strong>Düşük</strong> — çok az veri var, doğrulanmaya muhtaç</li>
+    </ul>
+
+    <h3 style="margin-top: 14px;">6 puanlama kriteri</h3>
+    <div class="info-grid">
+      <div class="info-row"><span>Otopark</span><span>Var/yok, ek ücret</span></div>
+      <div class="info-row"><span>Pet allowance</span><span>Bina + sahip izni</span></div>
+      <div class="info-row"><span>Koku/böcek</span><span>Şikayet var mı</span></div>
+      <div class="info-row"><span>Kurye</span><span>Girişe izin var mı</span></div>
+      <div class="info-row"><span>Canlılık</span><span>Yürüme mesafesi</span></div>
+      <div class="info-row"><span>Demografi</span><span>Avrupalı oranı</span></div>
+    </div>
+
+    <h3 style="margin-top: 14px;">Mesafe bilgisi</h3>
+    <p>Her bina için Mazaya BB1 (Business Bay) ve gerekirse Dubai Marina'ya mesafe gösterilir. Araba mesafesi normal trafik içindir — rush hour (07-09 / 17-19) bu süreyi 2x'e çıkarabilir.</p>
+  </div>
+
+  <div class="must-have-banner">
+    <i class="ti ti-shield-check" style="font-size: 16px;"></i>
+    <span><strong>Eleyici kriterler:</strong> Min 70 m² · Min 2 banyo · Pet allowance (3 kedi). Bu kriterleri karşılamayan binalar elenir.</span>
+  </div>
+
+  <div class="filters">
+    <span class="filter-label">Sırala:</span>
+    <select id="sort-select">
+      <option value="score-desc">Skora göre (yüksek → düşük)</option>
+      <option value="score-asc">Skora göre (düşük → yüksek)</option>
+      <option value="distance-work">İş yerine yakınlık</option>
+      <option value="name">İsme göre</option>
+    </select>
+  </div>
+
+  <div id="building-list"></div>
+
+  <div id="empty-state" class="empty-state">
+    <div class="empty-icon"><i class="ti ti-building-skyscraper"></i></div>
+    <p class="empty-title">İlanları paylaşmaya başla</p>
+    <p class="empty-desc">İlanlar eklendikçe burada görünecek. Üstteki ⓘ butonuna tıklayarak puanlama sistemini görebilirsin.</p>
+  </div>
+</div>
+
+<script>
+  // Buildings data — populated as new listings are evaluated
+  const buildings = [];
+
+  function totalScore(b) {
+    const s = b.scores;
+    return s.parking + s.pet + s.smell + s.courier + s.vibrancy + s.demographics;
+  }
+  function confClass(c) { return c === 'high' ? 'conf-high' : c === 'med' ? 'conf-med' : 'conf-low'; }
+  function confLabel(c) { return c === 'high' ? 'Yüksek' : c === 'med' ? 'Orta' : 'Düşük'; }
+
+  function buildCard(b, rank) {
+    const total = totalScore(b);
+    const criteria = [
+      { key: 'parking', label: 'Otopark', icon: 'ti-parking' },
+      { key: 'pet', label: 'Pet', icon: 'ti-paw' },
+      { key: 'smell', label: 'Koku/böcek', icon: 'ti-bug' },
+      { key: 'courier', label: 'Kurye', icon: 'ti-package' },
+      { key: 'vibrancy', label: 'Canlılık', icon: 'ti-walk' },
+      { key: 'demographics', label: 'Demografi', icon: 'ti-users' }
+    ];
+    const critHTML = criteria.map(c => {
+      return '<div class="crit-cell"><div class="crit-label"><i class="ti ' + c.icon + '"></i>' + c.label + '</div><div class="crit-value"><span>' + b.scores[c.key] + '/5</span><span class="confidence ' + confClass(b.confidence[c.key]) + '">' + confLabel(b.confidence[c.key]) + '</span></div></div>';
+    }).join('');
+
+    let distHTML = '<div class="distance-section">';
+    if (b.distances?.work) {
+      distHTML += '<div class="distance-row"><span class="distance-label"><i class="ti ti-briefcase"></i>Mazaya BB1 (iş)</span><span class="distance-values"><span class="dist-value"><i class="ti ti-walk"></i>' + b.distances.work.walk + '</span><span class="dist-value"><i class="ti ti-car"></i>' + b.distances.work.drive + '</span></span></div>';
+    }
+    if (!b.isInMarina && b.distances?.marina) {
+      distHTML += '<div class="distance-row"><span class="distance-label"><i class="ti ti-anchor"></i>Dubai Marina</span><span class="distance-values"><span class="dist-value"><i class="ti ti-walk"></i>' + b.distances.marina.walk + '</span><span class="dist-value"><i class="ti ti-car"></i>' + b.distances.marina.drive + '</span></span></div>';
+    }
+    distHTML += '</div>';
+
+    const redHTML = (b.redFlags || []).map(f => '<div class="flag flag-red"><i class="ti ti-alert-triangle"></i><span>' + f + '</span></div>').join('');
+    const greenHTML = (b.greenFlags || []).map(f => '<div class="flag flag-green"><i class="ti ti-check"></i><span>' + f + '</span></div>').join('');
+
+    const specs = [];
+    if (b.size) specs.push(b.size + ' m²');
+    if (b.bathrooms) specs.push(b.bathrooms + ' banyo');
+    if (b.price) specs.push(b.price);
+    const specText = specs.length ? ' · ' + specs.join(' · ') : '';
+
+    return '<div class="building-card"><div class="card-top"><div><p class="card-name">#' + rank + ' · ' + b.name + '</p><p class="card-loc">' + b.location + specText + '</p></div><div class="score-badge"><div class="score-num">' + total + '</div><div class="score-total">/ 30</div></div></div>' + distHTML + '<div class="criteria-grid">' + critHTML + '</div><div class="flags-row">' + redHTML + greenHTML + '</div>' + (b.verdict ? '<div class="verdict"><span class="verdict-label">Önerim:</span> ' + b.verdict + '</div>' : '') + '</div>';
+  }
+
+  function renderBuildings() {
+    const list = document.getElementById('building-list');
+    const empty = document.getElementById('empty-state');
+    const meta = document.getElementById('meta-text');
+    const sortBy = document.getElementById('sort-select').value;
+    let filtered = buildings.slice();
+    if (sortBy === 'score-desc') filtered.sort((a, b) => totalScore(b) - totalScore(a));
+    else if (sortBy === 'score-asc') filtered.sort((a, b) => totalScore(a) - totalScore(b));
+    else if (sortBy === 'distance-work') filtered.sort((a, b) => (a.distances?.work?.drive || 999) - (b.distances?.work?.drive || 999));
+    else if (sortBy === 'name') filtered.sort((a, b) => a.name.localeCompare(b.name));
+    if (buildings.length === 0) {
+      empty.style.display = 'block';
+      list.innerHTML = '';
+      meta.textContent = 'Henüz bina eklenmedi · Profil: 3 kedi, araba var, canlı muhit';
+      return;
+    }
+    empty.style.display = 'none';
+    meta.textContent = buildings.length + ' bina · Profil: 3 kedi, araba var, canlı muhit';
+    list.innerHTML = filtered.map((b, i) => buildCard(b, i + 1)).join('');
+  }
+
+  document.getElementById('sort-select').addEventListener('change', renderBuildings);
+  document.getElementById('info-toggle').addEventListener('click', () => {
+    document.getElementById('info-panel').classList.toggle('open');
+  });
+  renderBuildings();
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+{
+  "building_name": "23 Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T11:02:25Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html",
+    "bayut_buildings": "https://www.bayut.com/buildings/23-marina/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews",
+    "wikipedia": "https://en.wikipedia.org/wiki/23_Marina",
+    "websearch_queries": [
+      "\"23 Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"23 Marina\" reddit dubai apartment review",
+      "\"23 Marina\" dubai expat forum review",
+      "\"23 Marina\" \"site:youtube.com\" tour review",
+      "\"23 Marina\" Dubai Marina maintenance management complaint",
+      "\"23 Marina\" dubai living tenant review pros cons",
+      "\"23 Marina\" Dubai Marina parking elevator noise",
+      "\"23 Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 15
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.7,
+    "gym_pool": 3.7,
+    "child_friendly": 3.9,
+    "peace_and_quiet": 3.1,
+    "traffic_accessibility": 3.5,
+    "guest_parking": 2.9
+  },
+  "recommendation": "23 Marina, 2012'de açıldığında dünyanın en yüksek tamamen konut binası olan 88 katlı bir gökdelen. Sakinler bakımı (5 üzerinden 4.3) ve güvenlik/personeli (4.7) çok övüyor; daireler geniş, dört cepheden manzara alıyor, 3 kapalı + 2 açık havuz, sauna, jakuzi ve koşu parkuru var. 7 yıldır oturan bir sakin 'bölgenin en iyisi' diyor. Koku veya böcek şikâyeti hiçbir kaynakta görünmüyor; bir sakin zemin katta restoran/dükkân olmamasını özellikle koku istemediği için tercih sebebi saymış.\n\nAncak bu hane için en kritik sorun şu: bina KEDİ/KÖPEK İZNİ VERMİYOR. Hem emlak sitesi (Bayut) hem sakin yorumları binanın evcil hayvana kapalı olduğunu doğruluyor. 3 kedili bir aile için bu doğrudan eleyici bir engel.\n\nBunun yanında iki ek dezavantaj var: misafir otoparkı hiç yok (sakinlerin en düşük puan verdiği başlık, 2.9/5) ve son yıllarda çevredeki inşaatlar (yeni Cavalli Tower, Dubai Harbour köprüsü) ile gürültü artmış, huzur puanı 3.1'e düşmüş. Bir sakin dairelerin bekârlara paylaşımlı kiraya verilmeye başlamasından da şikâyetçi. Kendi otoparkınız tahsisli ve iyi (574 yer), iş yerine yakınlık ve canlı Marina konumu güçlü yanları.",
+  "overall_assessment": "Bakımı, güvenliği ve geniş daireleriyle Marina'nın saygın binalarından biri; koku/böcek açısından temiz sinyaller veriyor. Fakat kedi/köpek yasağı bu hane için kesin engel, ayrıca misafir otoparkı yokluğu ve artan inşaat gürültüsü ek olumsuzluklar.",
+  "developer": "Hircon International (ETA Star + Hiranandani ortaklığı)",
+  "year_completed": 2012,
+  "developer_year": "Hircon International (ETA Star Property Developers ve Hiranandani Constructions ortaklığı) — 2012'de tamamlandı, 88 kat, 392.8 m; açıldığında dünyanın en yüksek tamamen konut binasıydı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Own Parking generally rated well (5 stars by most reviewers)",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        },
+        {
+          "quote": "574 dedicated spaces available",
+          "source": "https://www.bayut.com/buildings/23-marina/"
+        },
+        {
+          "quote": "It does not have any visitor parking, which is a minus. (Guest Parking 2.9/5)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "23 Marina Building Dubai is not a pet-friendly tower",
+          "source": "https://www.bayut.com/buildings/23-marina/"
+        },
+        {
+          "quote": "The building has a firm no-pet policy that applies to all units; cats, dogs, and other animals are not permitted in any of the apartments.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "Pet friendly category was rated but no comments indicating pets are welcomed.",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "super clean tall windows all year around ... Maintenance is good",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "We were looking for a building without store and restaurant in ground floor because we hate the traffic and smell of restaurant kitchen.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "No mentions of pests/cockroaches/smell/mold found in the reviews.",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour guest services (concierge) available; 24-hour CCTV surveillance",
+          "source": "https://www.bayut.com/buildings/23-marina/"
+        },
+        {
+          "quote": "Very professional and courteous staff; the security is cautious and always friendly",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        },
+        {
+          "quote": "Staff / Security 4.7/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle ... variety of restaurants, cafés and shops on your doorstep",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "easy access to Marina, Jumeirah and SZR ... near enough to walk",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This building is very well-maintained and family friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "during the past few years renting the units for sharing by bachelors ... Gym and pool are not family friendly any more",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+        },
+        {
+          "quote": "The community is very diverse with residents from all over the globe",
+          "source": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek yasağı",
+      "body": "Bina hiçbir dairede evcil hayvana izin vermiyor; hem emlak sitesi hem sakin yorumları doğruluyor. 3 kedili hane için kesin engel.",
+      "source_url": "https://www.bayut.com/buildings/23-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Sakinlerin en düşük puan verdiği başlık (2.9/5). Ziyaretçiler için tahsisli yer bulunmuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+    },
+    {
+      "kind": "red",
+      "title": "İnşaat gürültüsü ve azalan huzur",
+      "body": "Yeni Cavalli Tower ve Dubai Harbour köprüsü inşaatları yüzünden gürültü artmış; huzur puanı 3.1/5. Bir sakin bu nedenle taşındığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü bakım ve güvenlik",
+      "body": "Bakım 4.3/5, güvenlik/personel 4.7/5. Resepsiyon ve asansörler yakın zamanda yenilenmiş; daireler geniş ve dört cepheden manzaralı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-23-marina.html"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin olanaklar",
+      "body": "3 kapalı + 2 açık havuz, jakuzi, sauna, buhar odası, koşu parkuru, çocuk oyun alanı, 60. katta panoramik spor salonu.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4272/23-marina-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.691,
+    "scores_mean": 3.667,
+    "pf_mean": 3.729,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 23,
+    "pf_review_count": 15,
+    "high_conf_count": 4,
+    "reason": "aggregate=3.69 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

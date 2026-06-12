@@ -1,0 +1,195 @@
+{
+  "building_name": "Stella Maris",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:59:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html",
+    "websearch_queries": [
+      "\"Stella Maris\" Dubai Marina review smell pest cockroach mold",
+      "\"Stella Maris\" reddit dubai apartment review",
+      "\"Stella Maris\" dubai expat forum review",
+      "\"Stella Maris\" \"site:youtube.com\" tour review",
+      "\"Stella Maris\" Dubai Marina maintenance management complaint",
+      "\"Stella Maris\" dubai living tenant review pros cons",
+      "\"Stella Maris\" Dubai Marina parking elevator noise",
+      "\"Stella Maris\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Stella Maris, Dubai Marina'nın yeni ve lüks binalarından biri (2022 tamamlandı, 53 katlı). PropertyFinder yorum sitesinde 7 değerlendirmeyle 4.7/5 gibi yüksek bir puanı var. Sakinler binayı 'muhteşem bina, premium konum, Marina'ya ve yürüyüş yoluna doğrudan erişim' diye övüyor. Olanaklar zengin: kadın/erkek ayrı spor salonu, sauna, sinema odası, çocuk alanı, Marina manzaralı yetişkin havuzu, çocuk havuzu ve güzel bir resepsiyon lobisi. Booking.com'daki kısa kiralama yorumlarında temizlik puanı 8.3/10 — yeni bina olduğu için bakım/temizlik şu an iyi durumda.\n\nİki noktaya dikkat etmek gerek. Birincisi otopark: binada 6 kat ayrılmış otopark var ama bazı kullanıcılar 'otoparka ulaşmak biraz dar ve sıkışık olabiliyor' diyor — gezide rampaları ve manevra alanını gör. İkincisi kedi/köpek: birden çok ilan 'evcil hayvana izin verilmiyor' diyor; 3 kedi için bu eleyici olabilir, bu yüzden bina yönetimine MUTLAKA teyit ettir (kanıt dolaylı, kesin değil).\n\nKoku/böcek konusunda Stella Maris'e özel ciddi bir şikayet bulunamadı — bina yeni. Ancak kısa kiralama misafirleri birkaç dairede 'duş gideri tıkanması' bildirmiş; gezide banyo drenajını ve kokusunu kontrol et. Dubai Marina geneli nem yüzünden hamamböceği riski taşıdığından, daire içi gideri koklamak yine de faydalı olur.",
+  "overall_assessment": "Stella Maris yeni (2022), Bloom Holding yapımı premium bir Marina kulesi; yüksek PF puanı, zengin olanaklar ve Marina yürüyüş yoluna doğrudan erişimle güçlü bir aday. Ana riskler: evcil hayvan politikasının net olmaması (3 kedi için kritik — teyit şart) ve dar otopark erişimi. Koku/böcek için binaya özel ciddi sinyal yok, sadece izole duş gideri tıkanması bildirimleri var.",
+  "developer": "Bloom Holding",
+  "year_completed": 2022,
+  "developer_year": "Bloom Holding (2022)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "six dedicated floors for parking in Stella Maris Bloom",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "Parking can be tight and congested",
+          "source": "https://www.booking.com/reviews/ae/hotel/stella-maris.html"
+        },
+        {
+          "quote": "parking is described as a bit tight to get to and can be congested",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-stella-maris"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Stella Maris according to multiple property listings",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Pet policy not stated in building guide",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "no specific pet allowance in rental listings",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "modern, very clean ... 8.3 for cleanliness",
+          "source": "https://www.booking.com/reviews/ae/hotel/stella-maris.html"
+        },
+        {
+          "quote": "Blocked shower drains and lack of beach towels reported by some guests",
+          "source": "https://www.hotels.com/ho2970098944/stella-maris-tower-dubai-united-arab-emirates/"
+        },
+        {
+          "quote": "No pest/mold/smell complaints documented in building guide (new 2022 tower)",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a concierge lobby ... beautiful lobby",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "beautiful lobby, Lovely surroundings areas",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "private club, concierge services listed amenities",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-stella-maris"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "direct access to Marina and promenade ... Lovely surroundings",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Excellent location near restaurants and metro station ... 8.5 for location",
+          "source": "https://www.booking.com/reviews/ae/hotel/stella-maris.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Premium location ... ultra luxury tower",
+          "source": "https://www.booking.com/reviews/ae/hotel/stella-maris.html"
+        },
+        {
+          "quote": "Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks bina",
+      "body": "2022'de tamamlanmış, Bloom Holding yapımı 53 katlı kule. Kadın/erkek ayrı spor salonu, sauna, sinema, çocuk alanı, Marina manzaralı havuz ve resepsiyon lobisi. PropertyFinder yorum sitesinde 4.7/5.",
+      "source_url": "https://www.bayut.com/buildings/stella-maris/"
+    },
+    {
+      "kind": "green",
+      "title": "Marina yürüyüş yoluna doğrudan erişim",
+      "body": "Sakin yorumu: 'Premium konum, Marina'ya ve yürüyüş yoluna doğrudan erişim, her açıdan manzara harika.' Bölge canlı ve restoran/metro yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni belirsiz — teyit şart",
+      "body": "Birden çok kiralama ilanı evcil hayvana izin verilmediğini belirtiyor. 3 kedi için bu eleyici olabilir; bina yönetimine mutlaka sorulmalı (kanıt dolaylı).",
+      "source_url": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-dubai-marina-stella-maris.html"
+    },
+    {
+      "kind": "red",
+      "title": "Dar otopark erişimi",
+      "body": "6 kat otoparka rağmen kullanıcılar otoparka ulaşmanın dar ve sıkışık olabildiğini söylüyor. Gezide rampa ve manevra alanı kontrol edilmeli.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/stella-maris.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.070011138916016,
+    "lng": 55.1324462890625
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

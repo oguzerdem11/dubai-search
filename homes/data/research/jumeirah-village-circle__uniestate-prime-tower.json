@@ -1,0 +1,171 @@
+{
+  "building_name": "UniEstate Prime Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:42:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html",
+    "websearch_queries": [
+      "\"UniEstate Prime Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"UniEstate Prime Tower\" reddit dubai apartment review",
+      "\"UniEstate Prime Tower\" dubai expat forum review",
+      "\"UniEstate Prime Tower\" \"site:youtube.com\" tour review",
+      "\"UniEstate Prime Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"UniEstate Prime Tower\" dubai living tenant review pros cons",
+      "\"UniEstate Prime Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"UniEstate Prime Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.3,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu binadaki en ciddi şikayet havalandırma ve koku. Bir sakin, binanın hava sirkülasyon sisteminin çok kötü olduğunu, komşuların yemek kokusunun (kızarmış soğan, köri, acı biber) durdurulamaz şekilde içeri girdiğini ve her sabah 5.30'da bu kokudan uyandığını, öksürüp gözlerinin yaşardığını yazmış. Aynı sakin binada spor salonu veya havuz olmadığını da söylüyor — oysa geliştirici tanıtımında havuz, spor salonu, buhar odası ve jakuzi olduğu iddia ediliyor; bu çelişki gezide mutlaka yerinde teyit edilmeli. 3 kedili bir hane için kapalı alanda sürekli yemek kokusu hem konfor hem hayvan sağlığı açısından risk.\n\nOlumlu tarafta personelin güler yüzlü olduğu ve binanın sürekli temiz tutulduğu belirtiliyor. Bina 2019-2020'de Uniestate Properties tarafından tamamlanmış, görece yeni. Kapalı/tahsisli otopark, geniş giriş lobisi, 7/24 güvenlik ve dahili telefon mevcut. Konum olarak JVC kendi içinde yeterli: Circle Mall, marketler, kafeler, parklar yürüme mesafesinde ve bölge kedi/köpek dostu olarak biliniyor.\n\nAna risk koku/havalandırma. JVC genelinde tek olumsuzluk giriş-çıkışlardaki yoğun trafik. Bina özelinde bağımsız yorum sayısı çok az olduğu için (PropertyFinder'da binaya dair tek somut yorum koku şikayeti) kanıt zayıf; gezide daire içinde koku ve havalandırmayı bizzat test etmeden karar verilmemeli.",
+  "overall_assessment": "UniEstate Prime Tower, JVC District 10'da Uniestate Properties tarafından 2019-2020'de tamamlanmış görece yeni bir bina. Konum, temizlik ve güvenlik olumlu; ancak binaya dair en somut sakin yorumu kötü hava sirkülasyonu ve durdurulamaz komşu yemek kokusunu işaret ediyor ki bu 3 kedili bir hane için ciddi bir eleyici risk. Geliştirici tanıtımı havuz/spor salonu olduğunu söylese de bir sakin bunların olmadığını yazıyor — çelişki yerinde teyit gerektiriyor.",
+  "developer": "Uniestate Properties",
+  "year_completed": 2019,
+  "developer_year": "Uniestate Properties (2019-2020 tamamlanma; inşaat 2017'de başladı, kaynaklara göre Aralık 2019 veya Temmuz 2020'de teslim. Bina 2008'de Roland Developments tarafından 'German Supreme Tower 1' adıyla başlatılmış ama yapılmamış, sonradan yeniden markalanmış).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "studio, 1, and 2-bedroom apartments with assigned parking spaces ... car parking areas with covered parking",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/uniestate-prime-tower"
+        },
+        {
+          "quote": "The project includes studio, 1, and 2-bedroom apartments with assigned parking spaces.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-uniestate-prime-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots ... the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-uniestate-prime-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "VERY bad air circulation system, the smell of the neighbours cooking is unstoppable. I wake up at 5.30 every morning by the smell of frying onions and curry. I can't stop coughing or crying from the smell of fried chilli.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "large entrance lobby with sitting areas for visitors ... 24x7 Security and InterCom",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-uniestate-prime-tower"
+        },
+        {
+          "quote": "The tower has 24x7 Security and InterCom.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-10/uniestate-prime-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        },
+        {
+          "quote": "self-contained ... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        },
+        {
+          "quote": "JVC ... around 15 minutes from Marina, around 10 minutes from Dubai Hills Mall ... proximity to Circle Mall",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/uniestate-prime-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "calm and peaceful ... making them ideal for families ... plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kötü havalandırma + komşu yemek kokusu",
+      "body": "Bir sakin, binanın hava sirkülasyonunun çok kötü olduğunu, komşuların kızartma/köri/acı biber kokusunun durdurulamaz şekilde içeri sızdığını, her sabah 5.30'da bu kokudan uyanıp öksürdüğünü ve gözlerinin yaşardığını yazıyor. 3 kedili hane için ciddi konfor/sağlık riski.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Havuz/spor salonu çelişkisi",
+      "body": "Geliştirici tanıtımı havuz, spor salonu, buhar odası ve jakuzi olduğunu söylüyor; ancak bir sakin 'No Gym or pool' (spor salonu veya havuz yok) yazmış. Gezide bizzat teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Temiz bina + güler yüzlü personel",
+      "body": "Aynı sakin, personelin nazik ve dost canlısı olduğunu, binanın sürekli temiz tutulduğunu belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-uniestate-prime-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Görece yeni bina + tahsisli kapalı otopark",
+      "body": "Uniestate Properties tarafından 2019-2020'de tamamlandı; 7/24 güvenlik, dahili telefon, geniş lobi ve tahsisli kapalı otopark mevcut.",
+      "source_url": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/uniestate-prime-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06515884399414,
+    "lng": 55.208858489990234
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

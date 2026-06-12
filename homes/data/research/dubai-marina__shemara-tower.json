@@ -1,0 +1,189 @@
+{
+  "building_name": "Shemara Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T03:55:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html",
+    "websearch_queries": [
+      "\"Shemara Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Shemara Tower\" reddit dubai apartment review",
+      "\"Shemara Tower\" dubai expat forum review",
+      "\"Shemara Tower\" \"site:youtube.com\" tour review",
+      "\"Shemara Tower\" Dubai Marina maintenance management complaint",
+      "\"Shemara Tower\" dubai living tenant review pros cons",
+      "\"Shemara Tower\" Dubai Marina parking elevator noise",
+      "\"Shemara Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": 4.7,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina kalitesi ve konum açısından Marina'nın en iyilerinden biri: Emaar yapımı, Marina Promenade adlı altı bloklu kompleksin parçası (2008). Sakinler binayı çok övüyor — PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4,4/5. Tramvay durağı binanın hemen önünde, JBR plajı ve Marina yürüyüş yolu yürüme mesafesinde. Havuz, spor salonu, squash kortu, kütüphane, sauna ve zemin katta 7/24 market (eve teslimatlı) var. Güvenlik/personel puanı 4,7/5 ile çok yüksek. Koku, böcek, küf gibi hijyen şikâyetine rastlanmadı; bina temiz ve bakımlı görünüyor.\n\nANCAK ÇOK ÖNEMLİ BİR ENGEL VAR: Marina Promenade kompleksi evcil hayvana izin VERMİYOR. Bunu iki ayrı kaynak (emlak sitesi Bayut ve bina yönetimi bilgisi) açıkça teyit ediyor. Bir başka kaynak 'köpek dostu' dese de ağırlıklı bilgi 'pet yok' yönünde. Üç kedili bir hane için bu bina büyük ihtimalle uygun değil — kiralamadan önce bina yönetimine kedi izni mutlaka yazılı olarak sorulmalı.\n\nDiğer bir not: Marina genel olarak çok canlı ama trafik yoğun; özellikle kış aylarında (Kasım–Şubat) turist kalabalığı ve tramvay ışıkları nedeniyle giriş-çıkış zorlaşıyor. Marina manzaralı cephede akşamları rüzgâr ve hafif gürültü olabiliyor.",
+  "overall_assessment": "Shemara Tower, Emaar'ın 2008'de tamamladığı yüksek kaliteli Marina Promenade kompleksinin parçası; konum, olanaklar ve güvenlik açısından üst düzey ve sakinlerden çok olumlu yorum alıyor (4,4/5). Tek ama belirleyici sorun: kompleks evcil hayvana izin vermiyor, bu da üç kedili hane için neredeyse eleyici bir engel. Pet izni yazılı teyit edilmediği sürece aday listesinde alt sıralarda kalmalı.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008) — Marina Promenade altı bloklu kompleksinin bir kulesi",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents receive dedicated, covered parking spots.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "Excellent location and easy access by car, taxi, tram and metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "Residents will be provided with dedicated, covered parking spots; visitors can park underneath the building complexes.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade-shemara-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Promenade does not allow pets.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "Residents are not allowed to have pets anywhere in Marina Promenade.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade-shemara-tower"
+        },
+        {
+          "quote": "The tower is dog-friendly (çelişkili kaynak — diğer iki kaynak pet yasağı diyor, teyit gerek).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "High quality, good location and good views. Community has pool gym squash and even a library.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "It's hard to find such a perfect EMAAR complex far from construction and in excellent environment.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "24-hour on-site maintenance; no resident complaints about pests, odors or mold found.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24 hours concierge services; round-the-clock security with CCTV surveillance and key-card access control.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "Supermarket 24/7 is just on the basement of this complex with delivery options.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "Marina Promenade is a secure environment ... with great facilities and close connections with tram and metro stations.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade-shemara-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Tram station right outside the building and JBR on your doorstep.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "Walking distance to JBR beach and Dubai Marina restaurants, shops and cafes.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade-shemara-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Promenade is a secure environment with responsible neighbours who share a sense of civic and community pride.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade-shemara-tower"
+        },
+        {
+          "quote": "The residence mix is mainly Europeans – couples and families.",
+          "source": "https://arabmls.org/shemara-tower-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (kedi için kritik)",
+      "body": "Marina Promenade kompleksi evcil hayvana izin vermiyor — iki kaynak teyit ediyor. Üç kedili hane için neredeyse eleyici. Bir kaynak 'köpek dostu' dese de ağırlık pet yasağı yönünde. Kiralamadan önce bina yönetiminden kedi izni yazılı alınmalı.",
+      "source_url": "https://www.bayut.com/buildings/marina-promenade/"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği ve kış kalabalığı",
+      "body": "Marina'ya giriş-çıkış zor; tramvay ışıkları ve özellikle Kasım–Şubat turist sezonu trafiği ağırlaştırıyor. Marina cephesinde akşamları rüzgâr/gürültü olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-shemara-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bakım ve güvenlik kalitesi",
+      "body": "Emaar yapımı (2008), 7/24 bakım, kapalı devre kamera, kart geçişli güvenlik, resepsiyon. Personel/güvenlik puanı 4,7/5. Havuz, spor salonu, squash, sauna, kütüphane ve zemin katta 7/24 teslimatlı market.",
+      "source_url": "https://www.bayut.com/buildings/marina-promenade/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07430648803711,
+    "lng": 55.132694244384766
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.18,
+    "scores_mean": 3.833,
+    "pf_mean": 4.7,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.18 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

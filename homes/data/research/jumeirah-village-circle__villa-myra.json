@@ -1,0 +1,171 @@
+{
+  "building_name": "Villa Myra",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:36:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html",
+    "websearch_queries": [
+      "\"Villa Myra\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Villa Myra\" reddit dubai apartment review",
+      "\"Villa Myra\" dubai expat forum review",
+      "\"Villa Myra\" \"site:youtube.com\" tour review",
+      "\"Villa Myra\" Jumeirah Village Circle maintenance management complaint",
+      "\"Villa Myra\" dubai living tenant review pros cons",
+      "\"Villa Myra\" Jumeirah Village Circle parking elevator noise",
+      "\"Villa Myra\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Villa Myra, JVC'nin 15. bölgesinde 5 katlı küçük bir bina; geliştiricisi G&G Partners ve La Ploma Ltd, 2010 yılının Aralık ayında tamamlanmış. Stüdyo, 1-2-3 yatak odalı daireler ve dubleksler var. Yıllık kira 58.000 ile 140.000 AED arasında değişiyor.\n\nBu binaya ÖZEL sakin yorumu (koku, böcek, küf, bakım, asansör hakkında) hiçbir kaynakta bulunamadı — PropertyFinder'da görünen 6 yorumun tamamı bina değil, JVC bölgesi geneliyle ilgili. Yani 'sorun yok' diyemeyiz; sadece 'kanıt yok'. Bu yüzden gezi sırasında binayı yerinde değerlendirmek kritik. Bölge yorumları olumlu: sakin, güvenli, yeşil, çok yürünebilir, her kilometrede bir park, kedi/köpek dostu alanlar, Circle Mall ve bol kafe/market mevcut. Tek tekrarlayan şikayet: sabah-akşam giriş/çıkış trafiği ve dar çıkışlar, ayrıca süregelen inşaat.\n\nKonum olarak JVC, Mazaya BB1 iş yerine (JLT) makul yakınlıkta bir bölge; ancak ilan hedef bölgeniz olan Dubai Marina/JBR/Bluewaters dışında. Bina küçük ve düşük katlı olduğundan kalabalık/asansör yükü Marina kulelerine göre daha az olabilir, ama olanaklar da daha sınırlı (havuz, gym, 24 saat güvenlik var; resepsiyon teyitsiz).",
+  "overall_assessment": "Villa Myra, JVC District 15'te 2010 yapımı 5 katlı butik bir bina (G&G Partners / La Ploma Ltd). Havuz, spor salonu, kapalı/yer altı sakin otoparkı ve ayrı misafir otoparkı ile 24 saat güvenlik mevcut. Binaya özel sakin geri bildirimi bulunamadı; eldeki tüm yorumlar JVC bölge geneli olup olumlu (sakin, güvenli, yeşil, pet dostu, Circle Mall yakın) ancak giriş/çıkış trafiği ve inşaat gürültüsünden şikayet ediyor. Hedef bölge (Marina/JBR/Bluewaters) dışında. Bina seviyesinde kanıt zayıf olduğundan değerlendirme temkinli; gezide yerinde teyit şart.",
+  "developer": "G&G Partners ve La Ploma Ltd",
+  "year_completed": 2010,
+  "developer_year": "G&G Partners ve La Ploma Ltd (Aralık 2010)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the parking facility is also available there, which is underground for the residents, and the visitors have separate parking for them",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/villa-myra/"
+        },
+        {
+          "quote": "Facilities include a swimming pool, gymnasium, car parking and 24-hour security.",
+          "source": "https://propsearch.ae/dubai/villa-myra"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        },
+        {
+          "quote": "the community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        },
+        {
+          "quote": "Many apartments set a maximum of one or two pets per unit; pets generally not allowed in pool zones, fitness centers, or children's play areas",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Villa Myra'ya özel koku/böcek/küf/drenaj şikayeti hiçbir kaynakta (PF, propsearch, Bayut, mintaga, propertydigger) bulunamadı — negatif kanıt yok, ama bina-seviyesi olumlu kanıt da yok.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Facilities include ... 24-hour security.",
+          "source": "https://propsearch.ae/dubai/villa-myra"
+        },
+        {
+          "quote": "The building features High-Speed Elevators for resident and guest access.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/villa-myra/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        },
+        {
+          "quote": "a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC genelinde her kilometrede park, köpek yürüyüş alanları ve pet dostu çevre var. Sakinler bunu en sevdikleri özellik olarak belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+    },
+    {
+      "kind": "green",
+      "title": "Ayrı sakin ve misafir otoparkı",
+      "body": "Sakinler için yer altı kapalı otopark, misafirler için ayrı otopark mevcut. 24 saat güvenlik var.",
+      "source_url": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/villa-myra/"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş/çıkış trafiği ve inşaat",
+      "body": "JVC sakinleri sabah-akşam zirve saatlerinde dar çıkışlardan kaynaklanan yoğun trafikten ve süregelen inşaattan şikayet ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-seviyesi yorum eksikliği",
+      "body": "Villa Myra'ya özel sakin yorumu hiçbir sitede bulunamadı; koku/böcek/bakım hakkında bina düzeyinde veri yok. Gezide yerinde teyit şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-villa-myra.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.058374404907227,
+    "lng": 55.19762420654297
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

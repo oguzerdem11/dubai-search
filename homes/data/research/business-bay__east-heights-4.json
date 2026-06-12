@@ -1,0 +1,198 @@
+{
+  "building_name": "East Heights 4",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:40:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-east-heights-4.html",
+    "websearch_queries": [
+      "\"East Heights 4\" Business Bay review smell pest cockroach mold",
+      "\"East Heights 4\" reddit dubai apartment review",
+      "\"East Heights 4\" dubai expat forum review",
+      "\"East Heights 4\" \"site:youtube.com\" tour review",
+      "\"East Heights 4\" Business Bay maintenance management complaint",
+      "\"East Heights 4\" dubai living tenant review pros cons",
+      "\"East Heights 4\" Business Bay parking elevator noise",
+      "\"East Heights 4\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "East Heights 4 aslında 'Executive Tower B' adlı binadır — Business Bay'deki 12 kuleli Executive Towers sitesinin bir parçası. Geliştirici Dubai Properties Group, 2009'da tamamlanmış, 47 katlı, 253 daireli. Konum çok merkezi: Downtown Dubai, Dubai Mall ve Sheikh Zayed Yolu'na çok yakın, kanal kenarı yürüyüş için güzel. Ancak iş yeriniz Mazaya BB1 (JLT) tarafında olduğundan bu bina hedef bölgenizin (Dubai Marina/JBR) dışında kalıyor; mesafeyi gezi öncesi mutlaka kontrol edin.\n\nSakin yorumları genel olarak olumlu (site genelinde 5 yıldız verenler var) ama tekrar eden bir şikayet var: daire içi malzeme kalitesi ve bakım. 'Dairelerin musluk ve dolaplarında baya bakım gerekiyor', 'bakım daha iyi olabilir' ve 'havuz ve inşaat gürültüsü' gibi notlar var. Hamamböceği/küf/koku gibi binaya özel ciddi bir şikayete RASTLANMADI — ancak Business Bay bölgesi kanal nemi nedeniyle genel olarak böcek riski taşır, bu yüzden gezide mutfak/banyo drenajını koklamak şart.\n\nKedi/köpek konusu KARIŞIK: Bayut, Executive Tower B'de evcil hayvana izin verildiğini yazıyor (köpek için yönetime sorun deniyor), ama bir sakin 'yönetim siteye evcil hayvan almıyor' demiş. 3 kediniz için bu çelişki kritik — bina yönetimine yazılı teyit ettirmeden ilerlemeyin. Güvenlik 7/24 + kart geçişli, resepsiyon var, asansörler hızlı; otopark kapalı ama yoğun saatte sıkışık olabilir.",
+  "overall_assessment": "Executive Tower B (East Heights 4), Dubai Properties Group'un 2009'da bitirdiği merkezi ve canlı bir Business Bay kulesi; konum ve olanaklar (kapalı otopark, hızlı asansör, 7/24 güvenlik+resepsiyon, havuz, spor salonu, soğutma servisi) güçlü, ama daire içi bitiş/bakım kalitesi orta ve evcil hayvan politikası çelişkili. Binaya özel böcek/koku şikayeti bulunamadı; bölgesel nem kaynaklı böcek riski gezide kontrol edilmeli. Hedef bölge (Marina/JBR) dışında olması ve iş yerine mesafe ayrıca değerlendirilmeli.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2009,
+  "developer_year": "Dubai Properties Group (2009)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking in Executive Tower B is available for residents",
+          "source": "https://www.bayut.com/buildings/executive-tower-b/"
+        },
+        {
+          "quote": "There is covered parking in Executive Towers for residents... parking can be an issue despite the availability of paid parking spaces in the neighbourhood",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "The parking and traffic can get bit intense especially during peak hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-east-heights-4.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Executive Tower B Business Bay Dubai",
+          "source": "https://www.bayut.com/buildings/executive-tower-b/"
+        },
+        {
+          "quote": "Pets are allowed in Executive Tower B... though you may have to check with the management before bringing in a dog",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "the management is not allowing pets in the community",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel hamamböceği/küf/koku şikayetine PF, Bayut ve flatreviews kaynaklarında rastlanmadı.",
+          "source": "https://flatreviews.com/dubai/reviews/26/business-bay"
+        },
+        {
+          "quote": "Business Bay frequently experiences small cockroach infestations in kitchens and storage areas due to humidity and food waste... high humidity levels near the Dubai Water Canal",
+          "source": "https://dubaiclean.com/complete-guide-to-pest-control-services-in-business-bay-keeping-your-home-safe-in-dubais-climate/"
+        },
+        {
+          "quote": "Frequent on-site maintenance ensures the finest conditions at all times",
+          "source": "https://www.bayut.com/buildings/executive-tower-b/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security provision, as well as key card security access",
+          "source": "https://www.bayut.com/buildings/executive-tower-b/"
+        },
+        {
+          "quote": "Facilities: Gym, swimming pool, play area, sports facilities, concierge",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "security is very good and 24/7",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the most central and vibrant locations of Dubai - mix of commercial and residential buildings. Plenty of restaurants, cafes and hotels... The Dubai Canal within the area is great for evening walks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-east-heights-4.html"
+        },
+        {
+          "quote": "almost next door to The Dubai Mall... There are loads of cafés, gyms, and restaurants, and the canal side is genuinely a highlight",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-east-heights-4"
+        },
+        {
+          "quote": "Metro station (6 minutes), restaurants, supermarkets, schools nearby",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "for families and bachelors its ideal for being the middle of the city",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-east-heights-4.html"
+        },
+        {
+          "quote": "a very good combination of both family oriented and at the same time suitable for bachelors",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "it's very work-driven... A lot of people are there for work, so it doesn't always have that strong 'community' vibe",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-east-heights-4"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli (teyit gerek)",
+      "body": "Bayut, Executive Tower B'de evcil hayvana izin verildiğini belirtiyor (köpek için yönetime danışılması öneriliyor). Ancak bir sakin 'yönetim siteye evcil hayvan almıyor' demiş — 3 kedi için yönetimden yazılı teyit ŞART.",
+      "source_url": "https://www.bayut.com/buildings/executive-tower-b/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 güvenlik + resepsiyon + hızlı asansör",
+      "body": "Kart geçişli 7/24 güvenlik, resepsiyon (concierge) ve yüksek hızlı asansörler + ayrı yük asansörü mevcut; yoğun saatte bile akışı iyi yönetiyor.",
+      "source_url": "https://www.bayut.com/buildings/executive-towers/"
+    },
+    {
+      "kind": "red",
+      "title": "Daire içi bakım / malzeme kalitesi orta",
+      "body": "Sakinler dairelerin musluk ve dolaplarının baya bakım gerektirdiğini, bakımın daha iyi olabileceğini söylüyor. Gezide musluk, dolap, klima ve genel bitişi kontrol edin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/26/business-bay"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgesel böcek riski (kanal nemi)",
+      "body": "Binaya özel böcek şikayeti yok ama Business Bay bölgesi kanal nemi nedeniyle mutfak/depo böcek riski taşır. Gezide mutfak ve banyo drenajını koklayın, köşeleri kontrol edin.",
+      "source_url": "https://dubaiclean.com/complete-guide-to-pest-control-services-in-business-bay-keeping-your-home-safe-in-dubais-climate/"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun saat trafiği",
+      "body": "Sakinler yoğun saatlerde Business Bay'den çıkmanın zor olduğunu, metronun kalabalık olduğunu belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-east-heights-4.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 5,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

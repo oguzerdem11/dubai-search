@@ -1,0 +1,144 @@
+{
+  "building_name": "Preatoni Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-12T10:15:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-preatoni-tower.html",
+    "websearch_queries": [
+      "\"Preatoni Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Preatoni Tower\" reddit dubai apartment review",
+      "\"Preatoni Tower\" dubai expat forum review",
+      "\"Preatoni Tower\" \"site:youtube.com\" tour review",
+      "\"Preatoni Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Preatoni Tower\" dubai living tenant review pros cons",
+      "\"Preatoni Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Preatoni Tower\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/flat-reviews/2939/preatoni-tower-resident-review",
+    "bayut_buildings": "https://www.bayut.com/buildings/preatoni-tower/",
+    "propsearch": "https://propsearch.ae/dubai/preatoni-tower",
+    "reddit": "https://www.reddit.com/r/dubai/ (Review of Preatoni Tower JLT tartışması)"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina sizin iş yerinize (Mazaya BB1, JLT) çok yakın — aynı bölgede, bu büyük bir artı. Bina 2018'de tamamlanmış, görece yeni; kapalı otopark, spor salonu, büyük havuz, jakuzi, buhar odası, çocuk oyun alanı, resepsiyonlu geniş lobi ve 7/24 kamera güvenliği var. Olanaklar iyi.\n\nAncak ciddi uyarılar var. İnternette bulunabilen tek sakin yorumu (Şubat 2021, Rusya'dan bir kiracı) binaya 5 üzerinden 1 puan vermiş ve 'buraya taşınmayın' demiş. Sebep: Ekim ayında TÜM binanın soğutması (klima) kapatılmış, kiracı yüksek katta güneş gören dairesinde tüm kış boyunca her gün 28-30 dereceyi yaşamış. Sorunu bina yönetimine, bina sahibine ve resmi kuruma (RERA) iletmiş ama kimse çözmemiş. Aynı kiracı view, otopark, güvenlik, gürültü gibi diğer başlıklara 5 puan vermiş — yani asıl sorun soğutmanın merkezi kesilmesi.\n\nİkinci uyarı: Bina inşaat döneminde hukuki sorunlar yaşamış (ilk geliştirici 2008 finansal krizinde batmış, proje el değiştirmiş, 'Dubai Star Tower' iken Preatoni adını almış). Bir Reddit kullanıcısı 2021 civarında dairelerin maliklere resmi tesliminin yapılmadığını ve hukuki statünün netleşmediğini belirtmiş. Buraya bakacaksanız: kiraladığınız dairenin tapu/teslim durumunu sözleşme öncesi MUTLAKA avukata/emlakçıya teyit ettirin, ve soğutma ücretinin (chiller) kime ait olduğunu ve kesinti geçmişini bina yönetimine sorun.",
+  "overall_assessment": "Preatoni Tower, JLT L kümesinde 2018'de tamamlanmış 45 katlı karma bir bina; iş yerinize çok yakın ve olanakları (otopark, havuz, spor salonu, resepsiyon) tatmin edici. Buna karşılık bulunabilen tek bağımsız sakin yorumu son derece olumsuz (1/5) — tüm binayı etkileyen merkezi soğutma kesintisi ve çözülemeyen yönetim sorunu anlatılıyor. Ayrıca inşaat/hukuki teslim geçmişi temiz değil. Olanak ve konum iyi olsa da yönetim güvenilirliği ve hukuki durum gezi sırasında bizzat doğrulanmadan risk taşıyor.",
+  "developer": "Preatoni Property Group",
+  "year_completed": 2018,
+  "developer_year": "Preatoni Property Group (2018) — eski adı Dubai Star Tower; ilk geliştirici Alternative Capital Invest (Alman fon) 2008 krizinde batınca 2014'te İtalyan Preatoni grubu devralıp tamamladı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking spaces ... ample supply of covered parking ... limited street parking near the building",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        },
+        {
+          "quote": "Kiracı park kategorisine 5/5 puan verdi",
+          "source": "https://flatreviews.com/dubai/flat-reviews/2939/preatoni-tower-resident-review"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Aramalarda koku, küf, hamamböceği veya böcek ile ilgili HİÇBİR şikayet bulunamadı; tek olumsuz yorum klima/soğutma kesintisiyle ilgili.",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Spacious lobby with concierge services",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        },
+        {
+          "quote": "24-hour video security system",
+          "source": "https://propsearch.ae/dubai/preatoni-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JLT L cluster — restoranlar, göller ve metro çevresi canlı bölge",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        },
+        {
+          "quote": "The location is not so good. For that price you can get something in Lake Terrace / Lake View which is closer to the metro.",
+          "source": "https://propsearch.ae/dubai/preatoni-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tüm binada merkezi soğutma kesintisi",
+      "body": "Şubat 2021 sakin yorumu: Ekim ayında tüm binanın kliması kapatılmış, kiracı tüm kış 28-30°C yaşamış; yönetim, bina sahibi ve RERA çözmemiş. Binaya 1/5 puan, 'buraya taşınmayın' demiş.",
+      "source_url": "https://flatreviews.com/dubai/flat-reviews/2939/preatoni-tower-resident-review"
+    },
+    {
+      "kind": "red",
+      "title": "İnşaat/hukuki teslim geçmişi sorunlu",
+      "body": "İlk geliştirici (Alternative Capital Invest) 2008 krizinde batmış, proje el değiştirmiş. Bir Reddit kullanıcısı ~2021'de dairelerin maliklere resmi tesliminin yapılmadığını ve hukuki statünün belirsiz olduğunu yazmış — sözleşme öncesi tapu/teslim durumu teyit edilmeli.",
+      "source_url": "https://propsearch.ae/dubai/preatoni-tower"
+    },
+    {
+      "kind": "green",
+      "title": "İş yerine çok yakın + iyi olanaklar",
+      "body": "JLT içinde, Mazaya BB1'e yürüme mesafesinde. 2018 yapımı; kapalı otopark, büyük havuz, jakuzi, buhar odası, spor salonu, çocuk oyun alanı, resepsiyonlu lobi, 7/24 kamera güvenliği.",
+      "source_url": "https://www.bayut.com/buildings/preatoni-tower/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.75,
+    "scores_mean": 3.75,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

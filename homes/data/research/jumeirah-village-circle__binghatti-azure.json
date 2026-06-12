@@ -1,0 +1,181 @@
+{
+  "building_name": "Binghatti Azure",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:42:43Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-azure.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-16-binghatti-azure",
+    "bayut_buildings": "https://www.bayut.com/buildings/binghatti-azure/",
+    "famproperties": "https://famproperties.com/reviews/binghatti-azure",
+    "developer_official": "https://www.binghatti.com/en/projects/binghatti-azure",
+    "websearch_queries": [
+      "\"Binghatti Azure\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Azure\" reddit dubai apartment review",
+      "\"Binghatti Azure\" dubai expat forum review",
+      "\"Binghatti Azure\" \"site:youtube.com\" tour review",
+      "\"Binghatti Azure\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Azure\" dubai living tenant review pros cons",
+      "\"Binghatti Azure\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Azure\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Azure çok yeni bir bina — 2024 sonu / 2025'te teslim edildi, geliştiricisi Binghatti Developers. Bu yüzden binanın kendisi hakkında henüz tek bir sakin yorumu yok: PropertyFinder, Bayut ve famproperties'te bina için 'henüz yorum yok' yazıyor (0 değerlendirme). Bulabildiğimiz tüm geri bildirimler binaya ait değil, çevredeki Jumeirah Village Circle (JVC) mahallesine ait genel yorumlar. Yani koku, böcek, asansör, bakım gibi konularda binaya özel KANIT YOK — ne iyi ne kötü yönde. Yeni bina olması böcek/küf riskini teorik olarak azaltır ama bunu doğrulayan bir sakin yorumu da yok.\n\nMahalle (JVC) hakkında sakinler genel olarak olumlu: 'sakin, güvenli, yeşil ve yürünebilir bir yer', 'her kilometrede bir park var, köpek gezdirmeye uygun', 'Circle Mall ve marketler içeride, dışarı çıkmaya gerek kalmıyor' diyorlar. Olumsuz taraf: giriş-çıkışta sabah/akşam yoğun trafik ve sürekli devam eden inşaat. Bir sakin 'kiralar çok arttı, evler kiraya göre küçük, taşınmayı düşünüyorum' demiş. Toplu taşıma zayıf, araba sahibi olanlara uygun bir bölge.\n\nBinanın olanakları (geliştirici + Bayut teyitli): yetişkin ve çocuk havuzu, tam donanımlı spor salonu, BBQ alanı, çocuk oyun alanı, 4 katlı kapalı otopark, 24/7 güvenlik-temizlik-bakım, geniş giriş lobisi, hızlı asansörler, balkon ve gömme dolaplar. JVC köpek/kedi dostu bir bölge ve ilan kaynakları 'pets welcome' (evcil hayvan kabul) diyor. Gezi sırasında binaya özel verinin olmaması nedeniyle yerinde kontrol kritik: drenajı/koridoru kokla, kaçıncı kat olduğunu sor, otoparkta koku var mı bak, resepsiyona kargo/kedi politikasını teyit ettir.",
+  "overall_assessment": "Binghatti Azure 2024 sonu–2025'te teslim edilmiş yepyeni bir JVC binası; bu nedenle binaya özel sakin yorumu hiç yok ve tüm değerlendirme mahalle (JVC) seviyesinde kanıta ve geliştirici teyitli olanak listesine dayanıyor. JVC sakin, yeşil, yürünebilir ve evcil hayvan dostu bir bölge olarak övülüyor; başlıca şikayet giriş-çıkış trafiği ve süregelen inşaat. Bina kapalı otopark, havuz, spor salonu, 7/24 güvenlik ve geniş lobi sunuyor. Koku/böcek/bakım konusunda hem olumlu hem olumsuz kanıt yokluğu nedeniyle bu skorlar düşük güvenle verildi — kesin karar için yerinde gezi şart.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Four podium parking levels; covered parking",
+          "source": "https://www.bayut.com/buildings/binghatti-azure/"
+        },
+        {
+          "quote": "Each apartment features ... covered parking",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-16-binghatti-azure.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "secure lobby access and pets welcome",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-16-binghatti-azure.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There's a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-16-binghatti-azure"
+        },
+        {
+          "quote": "from the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-azure.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel sakin yorumu yok (0 değerlendirme); koku/böcek/küf şikayeti bulunamadı. 2024-2025 teslim yeni bina.",
+          "source": "https://famproperties.com/reviews/binghatti-azure"
+        },
+        {
+          "quote": "No mention of maintenance problems, elevator issues, pest concerns, mold, smell, noise, or cockroach problems",
+          "source": "https://www.bayut.com/buildings/binghatti-azure/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Spacious lobby for guest services; 24/7 security",
+          "source": "https://www.bayut.com/buildings/binghatti-azure/"
+        },
+        {
+          "quote": "secure lobby access",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-16-binghatti-azure.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. There's always something going on, but it never feels too busy or overwhelming.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-16-binghatti-azure"
+        },
+        {
+          "quote": "a mall within the community ... several dining options available, offering a variety of cuisines",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-azure.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-azure.html"
+        },
+        {
+          "quote": "We've been living in JVC for about 6 years now ... ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-16-binghatti-azure"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024-2025 teslim)",
+      "body": "Binghatti Developers tarafından yapıldı, 2024 sonu / 2025'te teslim edildi. Yeni yapı; kapalı otopark, havuz, spor salonu, 7/24 güvenlik-bakım, geniş lobi. Eski bina kaynaklı aşınma/böcek geçmişi yok.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-azure/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan kabul + köpek dostu bölge",
+      "body": "İlan kaynakları 'pets welcome' diyor; JVC mahallesi köpek gezdirmeye uygun, her kilometrede park var. 3 kedi için olumlu sinyal (ama bina yönetimine teyit ettir).",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-16-binghatti-azure"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder, Bayut ve famproperties'te bina için 0 değerlendirme. Koku/böcek/bakım/asansör hakkında binaya özel kanıt yok — karar için yerinde gezi şart.",
+      "source_url": "https://famproperties.com/reviews/binghatti-azure"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği + inşaat",
+      "body": "Sakinler 'çıkış çok dar, sabah/akşam trafik çok kötü' ve 'sürekli inşaat var' diyor. Toplu taşıma zayıf, araba şart. Bir sakin kiraların aşırı arttığını ve taşınmayı düşündüğünü söylemiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-azure.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.068410873413086,
+    "lng": 55.21212387084961
+  },
+  "year_completed": 2025,
+  "year_evidence": "(JVC), Dubai. The project was completed in 2025 and offers studio, 1 and 2-be",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.914403Z",
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

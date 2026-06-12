@@ -1,0 +1,207 @@
+{
+  "building_name": "Lake Point Tower (PropertyFinder ilanı 'FiveX – Elegant 2BR JLT' başlığıyla; FiveX kiralama şirketi, gerçek bina Lake Point Tower)",
+  "community": "Jumeirah Lake Towers — Lake Almas West (Cluster N)",
+  "fetched_at": "2026-06-11T04:50:07Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-fivex-elegant-2br-jlt-flexible-terms-all-inclusive.html",
+    "websearch_queries": [
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" reddit dubai apartment review",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" dubai expat forum review",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" \"site:youtube.com\" tour review",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" Jumeirah Lake Towers maintenance management complaint",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" dubai living tenant review pros cons",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" Jumeirah Lake Towers parking elevator noise",
+      "\"FiveX – Elegant 2BR JLT / Flexible Terms / All-Inclusive\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 22
+  },
+  "pf_breakdown": {
+    "maintenance": 3.3,
+    "staff_security": 3.8,
+    "gym_pool": 3.4,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 3.3,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.6
+  },
+  "recommendation": "Bu ilan aslında 'FiveX' adlı bir kiralama yönetim şirketinin, JLT (Jumeirah Lake Towers) bölgesindeki Lake Point Tower binasında kiraya verdiği 2 odalı bir daire. Gerçek bina adı Lake Point Tower; FiveX yalnızca dairenin işletmecisi. Bina, Lake Almas West gölü kenarında, metro istasyonuna 2 dakika yürüme mesafesinde, marketlere ve restoranlara yakın canlı bir konumda.\n\nSakinler binayı orta seviyede değerlendiriyor (emlak sitesinde 22 değerlendirme ortalaması 5 üzerinden 3.6; başka bir yorum sitesinde 8 değerlendirme ortalaması 3.1). En çok şikayet edilen konu asansörler: 'Asansörler çok yavaş, 4 asansörden sadece 1-2 tanesi çalışıyor', 'Asansör sorunları sık ve çok sinir bozucu' diyenler var. Ayrıca koridor tavanında su sızıntısı, yazın klima sorunu ve en küçük dumanda çalıp asansörleri kilitleyen aşırı hassas yangın alarmı şikayetleri mevcut. Bina 2008 yapımı, yani biraz eski; daire kalitesi büyük ölçüde dairenin sahibinin bakımına bağlı değişiyor.\n\nİyi tarafları: Otopark JLT'nin diğer binalarının aksine sorun değil ('Parking is not an issue unlike most JLT towers' diyen sakin var) ve daireyle birlikte 1 araç için kapalı ücretsiz otopark veriliyor. Bina kedi/köpek izinli, havuz, spor salonu, sauna, resepsiyon ve 7/24 güvenlik mevcut. Geçmişte yoğun bekar paylaşımı ve kaçak bölme sorunu yaşanmış ama bina yönetimi Haziran 2020'den itibaren bunları temizlemiş; şimdi daha çok aileler oturuyor.",
+  "overall_assessment": "Lake Point Tower, JLT'nin göl kenarında, metroya yürüme mesafesinde canlı konumlu, 2008 yapımı 45 katlı eski-orta yaş bir binası. Otopark ve kedi/köpek izni artıları; asansör arızaları, koridor su sızıntısı, yazın klima sorunu ve binanın yaşı eksileri. Koku/böcek konusunda ciddi bir şikayet bulunamadı ama bina eskiliği ve sızıntı nedeniyle drenaj/küf riski gezide mutlaka kontrol edilmeli. Genel: temiz aday değil ama elenecek kadar da kötü değil — orta seviye, gezide asansör ve daire iç bakımı görülmeli.",
+  "developer": "Gulf General Investment Company (GGICO)",
+  "year_completed": 2008,
+  "developer_year": "Gulf General Investment Company / GGICO (2008) — 45 kat, 414 daire, Lake Almas West (Cluster N)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking is not an issue unlike most JLT towers",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "Free covered parking for one vehicle included with the apartment",
+          "source": "https://fivexdubai.com/room/2br-jlt-lakepoint"
+        },
+        {
+          "quote": "Guest Parking 3.6/5; Parking available (facilities table checkmark)",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-Friendly ✔️ (facilities)",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        },
+        {
+          "quote": "Pet-friendly area with dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "Pets are allowed (listed in amenities)",
+          "source": "https://fivexdubai.com/room/2br-jlt-lakepoint"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Some water leakages in the roof of the corridors",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "Building is little old and not well maintained; pest control treatment carried out in all common areas",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "AC seems to be a problem during summers",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 security and concierge; Lobby in building",
+          "source": "https://fivexdubai.com/room/2br-jlt-lakepoint"
+        },
+        {
+          "quote": "Concierge and Guest Services ✔️; Security Services ✔️",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        },
+        {
+          "quote": "Intercom Security System; 24-Hour Security",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Lake-Point-Tower-229.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Convenient location with nearby supermarkets and restaurants; good access to public transport and Sheikh Zayed Road; Traffic Accessibility 3.9/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "2 minutes walking distance from DMCC Metro Station; minutes from Dubai Marina and JBR Beach",
+          "source": "https://fivexdubai.com/room/2br-jlt-lakepoint"
+        },
+        {
+          "quote": "JLT consists of 80 towers along three artificial lakes — large mixed-use lakeside community",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Lake_Towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Family-friendly community atmosphere; one review mentions 'Lot of Asian families live here'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "Large numbers of apartments were sublet with sharing arrangements leading to overcrowding; since June 2020 management started to weed out illegal partitions",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "Severe visitor restrictions reported; security treated guests poorly per one resident",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Asansör arızaları sık",
+      "body": "Sakinler 4 asansörden sadece 1-2'sinin çalıştığını, asansörlerin çok yavaş olduğunu ve arızaların sık tekrarlandığını söylüyor. Yüksek katta bekleme süresi sorun olabilir.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koridor su sızıntısı ve yaz klima sorunu",
+      "body": "Koridor tavanlarında su sızıntısı ve yazın klima yetersizliği bildirildi. Bina 2008 yapımı; sızıntı küf/koku riski doğurabilir, gezide kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Aşırı hassas yangın alarmı",
+      "body": "En küçük duman belirtisinde çalan ve tüm asansörleri kilitleyen yangın alarmının çok sık devreye girdiği şikayet ediliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark sorun değil",
+      "body": "JLT'nin çoğu binasının aksine otopark sıkıntısı yaşanmıyor; daireyle birlikte 1 araç için kapalı ücretsiz otopark veriliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + göl kenarı canlı konum",
+      "body": "Bina kedi/köpek izinli, çevrede köpek parkları var; metroya 2 dakika, marketlere ve restoranlara yakın. Havuz, spor salonu, sauna, resepsiyon, 7/24 güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/lake-point-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Kaçak paylaşım temizliği yapıldı",
+      "body": "Geçmişteki yoğun bekar paylaşımı/kaçak bölme sorunu Haziran 2020'den itibaren yönetim tarafından temizlenmiş; artık daha aile ağırlıklı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.063355,
+    "lng": 55.137683
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.623,
+    "scores_mean": 3.667,
+    "pf_mean": 3.557,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 22,
+    "pf_review_count": 22,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

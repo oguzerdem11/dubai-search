@@ -1,0 +1,179 @@
+{
+  "building_name": "Hanover Square",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:45:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html",
+    "websearch_queries": [
+      "\"Hanover Square\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hanover Square\" reddit dubai apartment review",
+      "\"Hanover Square\" dubai expat forum review",
+      "\"Hanover Square\" \"site:youtube.com\" tour review",
+      "\"Hanover Square\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hanover Square\" dubai living tenant review pros cons",
+      "\"Hanover Square\" Jumeirah Village Circle parking elevator noise",
+      "\"Hanover Square\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/hanover-square/",
+    "famproperties_reviews": "https://famproperties.com/reviews/hanover-square",
+    "guest_review": "https://www.rentbyowner.com/property/hanover-square/BC-11118380",
+    "jvc_area_guide": "https://www.servicedapartments.ae/living-in-jvc-pros-cons-2026-rents/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina için bina-özel sakin yorumu neredeyse hiç yok. PropertyFinder'da 6 yorum görünüyor ama hepsi Jumeirah Village Circle mahallesi geneli hakkında — binanın kendisini değerlendiren puan ya da yorum yok. Bayut ve famproperties yorum sayfaları da boş. Yani bina kalitesi hakkında güvenilir, çok kaynaklı bir tablo çıkaramadık; bu bir belirsizlik riski.\n\nBulabildiğimiz tek doğrudan sakin geri bildirimi bir konuk yorumu: zemin kat dairesi işlek bir yolun ve otobüs durağının yanında olduğu için gece ve sabah erken saatlerde dayanılmaz gürültü, gece boyu süren delme/inşaat sesi; ayrıca pencere dibindeki çitten gelen sürekli sivrisinekler ve her gün sivrisinek ısırığı şikayeti var. Hamamböceği, küf veya drenaj kokusu gibi ağır bir sorun kaydına rastlamadık ama sivrisinek sinyali, özellikle alt katlar için dikkat gerektiriyor.\n",
+  "overall_assessment": "Hanover Square, JVC District 10'da 2016'da ACW Holdings tarafından tamamlanmış 5 katlı, 418 daireli otel tipi servisli bir bina; kapalı otopark, havuz, spor salonu, 7/24 resepsiyon ve güvenlik gibi olanaklar net biçimde teyitli. Ancak binaya özel sakin değerlendirmesi neredeyse yok (PF/Bayut/famproperties yorumları ya mahalle geneli ya boş), bu yüzden bina içi bakım/temizlik kalitesi belirsiz. Tek doğrudan konuk yorumu zemin kat için yol/otobüs durağı gürültüsü ve çitten gelen sürekli sivrisinek sorununu işaret ediyor; ağır böcek/küf/koku kaydı yok. JVC bölgesi canlı, yürünebilir ve kedi/köpek izinli olması artı; karar için bina içi durumun yerinde gezilerek doğrulanması şart.",
+  "developer": "ACW Holdings Ltd",
+  "year_completed": 2016,
+  "developer_year": "ACW Holdings Ltd (2016)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking space for each apartment.",
+          "source": "https://www.bayut.com/buildings/hanover-square/"
+        },
+        {
+          "quote": "Covered parking space for each apartment and 24-hour security and maintenance coverage.",
+          "source": "https://www.hanoversquaredubai.com/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly community.",
+          "source": "https://www.bayut.com/buildings/hanover-square/"
+        },
+        {
+          "quote": "There's loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are constant mosquitoes from the hedge next to the windows, with guests experiencing mosquito bites every day.",
+          "source": "https://www.rentbyowner.com/property/hanover-square/BC-11118380"
+        },
+        {
+          "quote": "No reviews yet received for Hanover Square (bina-özel hamamböceği/küf/koku kaydı bulunamadı).",
+          "source": "https://famproperties.com/reviews/hanover-square"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Hanover Square has front desk and concierge services... 24-hour reception.",
+          "source": "https://www.bayut.com/buildings/hanover-square/"
+        },
+        {
+          "quote": "Room service, daily housekeeping, concierge, laundry and dry cleaning... 24-hour reception.",
+          "source": "https://www.servicedapartments.ae/living-in-jvc-pros-cons-2026-rents/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are so many food options, all kinds of cuisines, plus salons, small shops... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing... a quiet, convenient, and well-equipped place with a high quality of life.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html"
+        },
+        {
+          "quote": "A reasonable place to live with a good central location... well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-hanover-square"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hanover-square.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Zemin kat gürültüsü ve gece inşaatı",
+      "body": "Bir konuk yorumu: zemin kat dairesi işlek yol ve otobüs durağı yanında, gece/sabah erken dayanılmaz gürültü; gece boyu süren delme/inşaat sesi. Alt katlar için risk.",
+      "source_url": "https://www.rentbyowner.com/property/hanover-square/BC-11118380"
+    },
+    {
+      "kind": "red",
+      "title": "Pencere dibinde sürekli sivrisinek",
+      "body": "Konuk yorumu: pencere yanındaki çitten gelen sürekli sivrisinekler, her gün ısırık. Hamamböceği/küf değil ama alt katlarda böcek/sivrisinek dikkati gerektiriyor.",
+      "source_url": "https://www.rentbyowner.com/property/hanover-square/BC-11118380"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel sakin yorumu yok",
+      "body": "PropertyFinder yorumları (6 adet) mahalle geneli; Bayut ve famproperties yorum sayfaları boş. Bina içi bakım/temizlik kalitesi doğrulanamadı — belirsizlik riski.",
+      "source_url": "https://famproperties.com/reviews/hanover-square"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + tam olanak seti",
+      "body": "Her daire için kapalı otopark, havuz + jakuzi, spor salonu, sauna/buhar, 7/24 resepsiyon + resepsiyon hizmeti (concierge), 7/24 güvenlik + kapalı devre kamera, merkezi soğutma.",
+      "source_url": "https://www.bayut.com/buildings/hanover-square/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.068262100219727,
+    "lng": 55.20476531982422
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

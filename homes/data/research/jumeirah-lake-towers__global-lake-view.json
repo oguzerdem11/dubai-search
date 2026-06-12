@@ -1,0 +1,202 @@
+{
+  "building_name": "Global Lake View",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:17:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-global-lake-view.html",
+    "websearch_queries": [
+      "\"Global Lake View\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Global Lake View\" reddit dubai apartment review",
+      "\"Global Lake View\" dubai expat forum review",
+      "\"Global Lake View\" \"site:youtube.com\" tour review",
+      "\"Global Lake View\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Global Lake View\" dubai living tenant review pros cons",
+      "\"Global Lake View\" Jumeirah Lake Towers parking elevator noise",
+      "\"Global Lake View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": 3.7,
+    "staff_security": 4.0,
+    "gym_pool": 3.9,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.5
+  },
+  "recommendation": "Global Lake View, Jumeirah Lake Towers'ın göl kenarındaki 34 katlı kulelerinden biri. Nakheel'in yaptığı 2010 binası; konum çok övülüyor (markete, eczaneye, göle ve metroya yürüme mesafesi), bina son dönemde büyük bir bakım atılımından geçmiş ve sakinler 'bakım gözle görülür şekilde düzeldi' diyor. Site yorum puanı 3.8/5 (11 değerlendirme) — orta-iyi seviye.\n\nAncak iki ciddi uyarı var. Bir sakin 'bina yönetimi kötü, sızıntılar var ve klima menfezlerinden lağım/kanalizasyon kokusu geliyor; bir yıl kaldım ve çok çektim' diye yazmış. Ayrı bir sakin de daireye taşındığı ilk hafta hamamböceği gördüğünü belirtmiş. 3 kediniz olduğu için koku ve böcek konusu bu binada mutlaka yerinde test edilmeli — bu yüzden koku/böcek puanı düşük tutuldu.\n\nİyi tarafı: bina kedi/köpek izinli (JLT genel olarak Dubai'nin en hayvan dostu bölgelerinden, göl çevresinde iki köpek parkı var), her daireye en az bir kapalı otopark yeri veriliyor, resepsiyon + 7/24 kameralı güvenlik + havuz/spor salonu/sauna mevcut. Bölge canlılığı ve ulaşım çok güçlü. Karar: gezmeye değer ama daireyi seçmeden önce klima menfezini koklayın ve böcek geçmişini sorun.",
+  "overall_assessment": "Konum, olanaklar ve bölge canlılığı açısından güçlü bir JLT binası (3.8/5, Nakheel 2010); kedi/köpek izinli, kapalı otopark ve resepsiyon mevcut. Ana risk koku ve böcek: klima menfezlerinden lağım kokusu + sızıntı şikayeti ve ilk haftada hamamböceği bildirimi var, bu yüzden 3 kedili hane için yerinde drenaj/böcek kontrolü şart.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Every apartment is given at least one car parking space; underground covered parking.",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        },
+        {
+          "quote": "Guest parking rated lowest (3.5/5) among all categories",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "Own parking: 5/5 stars, Guest parking: 5/5 stars",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building welcomes animals, as it is pet-friendly",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly, so you always get your steps in",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "building has poor management, leakages and sewer smell coming from AC vents. I stayed there for a year and suffered",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "Finishing, found some cockroaches within the first week",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        },
+        {
+          "quote": "The Tower has gone through major maintenance response improvement recently",
+          "source": "https://www.lived.ae/property/global-lake-view"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge: Guest services with maintained lobby; CCTV monitoring with vigilant staff",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        },
+        {
+          "quote": "The building has vigilant security staff that monitors it using CCTV cameras... concierge services and well-maintained common areas",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Global-Lake-View-219.html"
+        },
+        {
+          "quote": "Staff/Security: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "Excellent location, near all supermarkets, pharmacies and lake",
+          "source": "https://www.lived.ae/property/global-lake-view"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        },
+        {
+          "quote": "the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Klima menfezinden lağım kokusu + sızıntı",
+      "body": "Bir sakin bir yıl kaldıktan sonra 'bina yönetimi kötü, sızıntılar var ve klima menfezlerinden kanalizasyon kokusu geliyor, çok çektim' demiş. Gezide klima menfezini koklayın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-east-global-lake-view.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği bildirimi",
+      "body": "Bir sakin daireye taşındığı ilk hafta hamamböceği gördüğünü yazmış. 3 kedili hane için böcek geçmişi mutlaka sorulmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Bakım son dönemde belirgin iyileşti",
+      "body": "Sakinler binanın yeni yönetimle büyük bir bakım atılımından geçtiğini, durumun gözle görülür düzeldiğini belirtiyor.",
+      "source_url": "https://www.lived.ae/property/global-lake-view"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + her daireye kapalı otopark",
+      "body": "Bina kedi/köpek izinli; JLT çevresinde iki köpek parkı var. Her daireye en az bir kapalı otopark yeri veriliyor.",
+      "source_url": "https://www.bayut.com/buildings/global-lake-view/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071245193481445,
+    "lng": 55.140804290771484
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.903,
+    "scores_mean": 4.0,
+    "pf_mean": 3.757,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 17,
+    "pf_review_count": 11,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Nakheel",
+  "developer_evidence": "ilding is developed by master developer Nakheel, which has also developed popular commu",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/global-lake-view/",
+  "year_completed": 2010,
+  "year_evidence": "Lake View started in 2004 and completed in 2010. [Jumeirah Lake Towers](https",
+  "developer_year": "Nakheel (2010)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.883111Z"
+}

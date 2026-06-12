@@ -1,0 +1,178 @@
+{
+  "building_name": "Binghatti Tulip",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:24:50Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html",
+    "websearch_queries": [
+      "\"Binghatti Tulip\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Tulip\" reddit dubai apartment review",
+      "\"Binghatti Tulip\" dubai expat forum review",
+      "\"Binghatti Tulip\" \"site:youtube.com\" tour review",
+      "\"Binghatti Tulip\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Tulip\" dubai living tenant review pros cons",
+      "\"Binghatti Tulip\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Tulip\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Tulip, JVC 11. bölgede bulunan 37 katlı yeni bir bina. Teslimi 2024 sonunda (Q4 2024) yapıldı, yani çok yeni — bu yüzden henüz neredeyse hiç sakin yorumu yok. PropertyFinder ve lived.ae'de binaya özel tek bir gerçek değerlendirme bulunamadı (\"henüz yorum yok\"). Elimizdeki yorumların tamamı binayı değil, genel JVC bölgesini anlatıyor.\n\nBölge hakkında sakinler genelde olumlu: sakin, yeşil, çok sayıda park, restoran ve market, içinde Circle Mall var, yürünebilir ve kedi/köpek dostu bir mahalle olarak tarif ediliyor. Ortak şikayet ise giriş-çıkışlardaki trafik (özellikle sabah-akşam yoğun saatler) ve süregelen inşaat gürültüsü; bir sakin son iki yılda trafiğin çok arttığını ve fiyatların yükseldiğini söyleyip taşınmayı planladığını yazmış.\n\nEn kritik nokta: binanın evcil hayvan politikası net değil. Serviste daire işleten kısa dönem operatörlerinin (SilverDoor, Silkhaus) ilanlarında \"evcil hayvan kabul edilmiyor\" yazıyor; ancak bu operatörlerin kendi kuralı olabilir, binanın resmi kuralı olmayabilir. 3 kedi için bu mutlaka bina yönetimine teyit ettirilmeli. Bina yeni olduğu için koku/böcek konusunda olumsuz bir kanıt yok, ama bu da \"sorun yok\" anlamına gelmez — yeni olduğu için henüz test edilmemiş demektir.",
+  "overall_assessment": "Binghatti Tulip 2024 sonunda teslim edilmiş çok yeni bir bina; binaya özel gerçek sakin yorumu yok, bu yüzden bakım, temizlik, koku/böcek ve asansör gibi konularda kanıtlı veri bulunmuyor. Olanaklar (kapalı otopark + vale, havuz, spor salonu, resepsiyon/lobi, 7/24 kamera güvenlik) tanıtım kaynaklarında belirtiliyor. Bölge JVC genel olarak sakin, yeşil ve olanakları bol; ana dezavantaj trafik ve inşaat. Karar için en kritik eksik, evcil hayvan politikasının netleştirilmesi.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2024,
+  "developer_year": "Binghatti Developers (2024)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get covered parking in Binghatti Tulip, along with valet service.",
+          "source": "https://www.silverdoor.com/binghatti-tulip-dubai-73858"
+        },
+        {
+          "quote": "Covered parking with valet service.",
+          "source": "https://www.bayut.com/buildings/binghatti-tulip-jvc/"
+        },
+        {
+          "quote": "All apartments come with parking included as standard.",
+          "source": "https://off-planproperties.ae/projects/binghatti-tulip-jvc/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed. (Not: bu kayıt serviste daire işleten kısa dönem operatör ilanından geliyor olabilir, binanın resmi kuralı teyit edilmedi.)",
+          "source": "https://www.silverdoor.com/binghatti-tulip-dubai-73858"
+        },
+        {
+          "quote": "There's always something going on... loads of dog-friendly spots (JVC bölgesi genelinde kedi/köpek dostu olduğu söyleniyor — bina kuralı ayrı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel koku/böcek/küf şikayeti bulunamadı; bina 2024 sonunda teslim edilmiş, yeni olduğu için olumsuz kanıt yok ama kanıtlanmış temizlik de yok.",
+          "source": "https://www.lived.ae/property/binghatti-tulip"
+        },
+        {
+          "quote": "The project has maintenance staff for quick service. The security team monitors the building using CCTV cameras.",
+          "source": "https://www.bayut.com/buildings/binghatti-tulip-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Well-furnished lobby with concierge services.",
+          "source": "https://www.bayut.com/buildings/binghatti-tulip-jvc/"
+        },
+        {
+          "quote": "The development features dedicated concierge services.",
+          "source": "https://www.silverdoor.com/binghatti-tulip-dubai-73858"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+        },
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options. Overall good... Big Nakheel mall is additionally coming. Metro station (Gold line) is coming up by 2029.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası belirsiz — teyit şart",
+      "body": "Serviste daire işleten kısa dönem operatörlerinin (SilverDoor) ilanında 'evcil hayvan kabul edilmiyor' yazıyor. Bu operatörün kendi kuralı mı yoksa bina yönetiminin kuralı mı olduğu net değil. 3 kedi için bina yönetimine mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.silverdoor.com/binghatti-tulip-dubai-73858"
+    },
+    {
+      "kind": "red",
+      "title": "Çok yeni bina — sakin yorumu yok",
+      "body": "Bina 2024 sonunda teslim edilmiş. PropertyFinder ve lived.ae'de binaya özel gerçek değerlendirme bulunamadı ('henüz yorum yok'). Bakım, koku/böcek, asansör gibi konularda kanıt olmadan güvenmeyin; gezide yerinde kontrol şart.",
+      "source_url": "https://www.lived.ae/property/binghatti-tulip"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgede trafik ve inşaat şikayeti",
+      "body": "Bir JVC sakini son iki yılda giriş-çıkış trafiğinin çok arttığını, çıkışın dar olduğunu ve süregelen inşaatın bitmediğini, fiyatların yükseldiğini söyleyip taşınmayı planladığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar geniş",
+      "body": "Kapalı otopark + vale, havuz, spor salonu, spa/jakuzi, BBQ, basketbol sahası, açık hava sineması, resepsiyonlu lobi, 7/24 kamera güvenlik (tanıtım kaynaklarında belirtilmiş, yerinde teyit önerilir).",
+      "source_url": "https://www.bayut.com/buildings/binghatti-tulip-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Bölge sakin, yeşil ve olanaklı",
+      "body": "JVC sakinleri parklar, yürünebilirlik, Circle Mall, bol restoran ve market seçeneğini övüyor; aile dostu ve kedi/köpek dostu bir mahalle olarak tarif ediliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-tulip.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

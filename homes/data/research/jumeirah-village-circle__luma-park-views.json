@@ -1,0 +1,162 @@
+{
+  "building_name": "Luma Park Views",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:44:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html",
+    "websearch_queries": [
+      "\"Luma Park Views\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Luma Park Views\" reddit dubai apartment review",
+      "\"Luma Park Views\" dubai expat forum review",
+      "\"Luma Park Views\" \"site:youtube.com\" tour review",
+      "\"Luma Park Views\" Jumeirah Village Circle maintenance management complaint",
+      "\"Luma Park Views\" dubai living tenant review pros cons",
+      "\"Luma Park Views\" Jumeirah Village Circle parking elevator noise",
+      "\"Luma Park Views\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Çok yeni bir bina — TownX firması Ekim 2025'te bitirdi, dairelerin sakinlere teslimi Temmuz 2026'da başlıyor. Yani şu an içinde yaşayan neredeyse yok; koku, böcek, asansör, otopark gibi konularda HİÇBİR gerçek sakin yorumu bulunamadı. PropertyFinder yorum sayfasındaki 6 yorum binaya değil, JVC bölgesinin geneline ait. Bu yüzden binanın kendisi hakkında verilen puanlar düşük güvenilirlikte (sadece tanıtım/teknik özelliklere dayanıyor).\n\nBölge (JVC) hakkında sakinler genelde olumlu: yeşil, yürünebilir, her kilometrede bir park, çok sayıda kedi/köpek izinli alan, içeride Circle Mall ve Nesto market, bol kafe-restoran. Olumsuz tarafı: giriş-çıkış noktalarında yoğun saatte ağır trafik ve dar çıkış, ayrıca son yıllarda artan inşaat ve yükselen kiralar. Bir sakin 'evler ödenen kiraya göre fazla küçük' diyerek taşınmayı planladığını yazmış.\n\nBina özellikleri kağıt üstünde güçlü: 25 katlı, 600 daire, kapalı otopark (plaka tanıma sistemli), 7/24 resepsiyon, iki havuz, iki spor salonu, 32.000 ft² iç bahçe, kapalı devre kamera, akıllı ev sistemi, elektrikli araç şarjı. Ancak yeni bina olduğu için ilk yıl 'çocukluk hastalıkları' (su kaçağı, asansör ayarı, yönetim oturana kadar aksaklık) riski var. Gezide yeni teslim dairelerin durumunu, yönetimin oturup oturmadığını ve gerçek otopark/kurye akışını yerinde görmek şart.",
+  "overall_assessment": "Luma Park Views, TownX'in JVC'de Ekim 2025'te tamamlayıp Temmuz 2026'da teslime başladığı yepyeni bir 600 daireli kule. Bina-özel sakin geri bildirimi henüz oluşmadığı için koku/böcek, otopark, asansör gibi kritik kalemler kanıtlanamıyor; mevcut olumlu sinyaller yalnızca tanıtım/teknik özelliklerden ve JVC bölgesinin genel sakin yorumlarından geliyor. Bölge yeşil, yürünebilir ve kedi/köpek dostu ama giriş-çıkış trafiği ve süregelen inşaat şikayet konusu. Karar için gezi şart.",
+  "developer": "TownX Development",
+  "year_completed": 2025,
+  "developer_year": "TownX Development (inşaat Temmuz 2023'te başladı, Ekim 2025'te tamamlandı, sakinlere teslim Temmuz 2026)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residents get covered parking in Luma Park Views. The building also features number plate recognition parking",
+          "source": "https://www.bayut.com/buildings/luma-park-views/"
+        },
+        {
+          "quote": "Amenities include ... e-scooter parking, electric vehicle charging stations ... number plate recognition parking",
+          "source": "https://buydubaioffplan.com/project/luma-park-views/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots ... it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 concierge services with a waiting area and desk service staff",
+          "source": "https://www.bayut.com/buildings/luma-park-views/"
+        },
+        {
+          "quote": "Amenities include a 24-hour concierge service ... retail outlets ... security and CCTV surveillance",
+          "source": "https://buydubaioffplan.com/project/luma-park-views/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        },
+        {
+          "quote": "shops, cafés, and recreational facilities, all within the neighborhood, so there's rarely a need to go elsewhere",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (2025 bitti)",
+      "body": "TownX Development inşaatı Temmuz 2023'te başlatıp Ekim 2025'te bitirdi; daire teslimi Temmuz 2026'da. Yıpranma yok, modern altyapı (akıllı ev, EV şarj, plaka tanımalı otopark).",
+      "source_url": "https://executive-bulletin.com/real-estate-2/luma-park-views-hits-95-completion-600-apartments-nearing-handover-in-jvc-dubai"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü olanaklar",
+      "body": "İki havuz, iki spor salonu, 32.000 ft² iç bahçe, 7/24 resepsiyon, kapalı devre kamera, kapalı otopark, çocuk oyun alanı, sauna, jakuzi.",
+      "source_url": "https://www.bayut.com/buildings/luma-park-views/"
+    },
+    {
+      "kind": "red",
+      "title": "Gerçek sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için içeride yaşayan sakinlerden koku/böcek/otopark/asansör hakkında doğrulanmış yorum bulunamadı. Bina-özel puanlar düşük güvenilirlikte — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birden çok sakin, JVC'nin giriş-çıkış noktalarında yoğun saatte ağır trafik ve dar çıkış olduğunu, süregelen inşaatın durumu kötüleştirdiğini söylüyor. Bir sakin bu nedenle taşınmayı planladığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma-park-views.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.054914474487305,
+    "lng": 55.20571517944336
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.20 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

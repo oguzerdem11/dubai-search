@@ -1,0 +1,195 @@
+{
+  "building_name": "High Floor | Duplex | Cluster X | Vacant & Ready",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T19:39:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-high-floor-duplex-cluster-x-vacant-ready.html",
+    "websearch_queries": [
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" reddit dubai apartment review",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" dubai expat forum review",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" \"site:youtube.com\" tour review",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" Jumeirah Lake Towers maintenance management complaint",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" dubai living tenant review pros cons",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" Jumeirah Lake Towers parking elevator noise",
+      "\"High Floor | Duplex | Cluster X | Vacant & Ready\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 4.6,
+    "gym_pool": 3.9,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.9,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.9
+  },
+  "recommendation": "Bu ilan gerçek bir bina adı değil — emlak sitesindeki ilan başlığı (Cluster X'te yüksek katlı, iki katlı/dubleks, boş ve hazır daire). Cluster X, JLT bölgesinde Jumeirah Bay adıyla bilinen 3 kuleden (X1, X2, X3) oluşan bir grup. Bu yüzden değerlendirme bina grubunun genel sakin yorumlarına dayanıyor; gezide hangi kuleye baktığınızı netleştirmek şart.\n\nSakinler daireleri 'JLT'nin diğer kulelerine göre geniş' bularak beğeniyor, göl manzarası ve sakinliği övüyor; güvenlik ve yönetim genelde olumlu (yorum sitesinde 4.2/5). Ancak ciddi bir uyarı var: birden fazla sakin 'tuvaletten kötü koku', 'koku ve böcek sorunu' ve 'alt katlarda böcek, küf ve soğutma sorunu' yazmış. 3 kediniz olduğu için bu en kritik konu — bu daire bu haliyle riskli görünüyor.\n\nOtopark da zayıf nokta: 'otopark berbat', 'hafta içi park imkânsız' ve misafir otoparkı yalnızca 3 saat sınırlı yorumları var. Bölge çok canlı ve hareketli (göl çevresi yürüyüş yolu, restoranlar, metro), kozmopolit bir kiracı profili var (Lübnan, Türkiye, Almanya, Mısır vb.). Köpek/kedi yürüyüşüne uygun göl çevresi olması artı.",
+  "overall_assessment": "JLT Cluster X (Jumeirah Bay X1/X2/X3, geliştirici Mismak Properties, 2009 tamamlanma) geniş daireleri ve canlı göl çevresi konumuyla öne çıkıyor; yorum puanı iyi (4.2/5). Ancak tekrar eden koku ve böcek/küf şikâyetleri ile zayıf otopark, 3 kedili bir hane için risk oluşturuyor. Gezide koku ve böcek kontrolü ile hangi kuleye/kata bakıldığı mutlaka netleştirilmeli.",
+  "developer": "Mismak Properties",
+  "year_completed": 2009,
+  "developer_year": "Mismak Properties (2009) — master geliştirici DMCC; Cluster X üç kuleden oluşur: Jumeirah Bay X1, X2, X3.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the parking is terrible ... parking is impossible during weekdays",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "guest parking, as it is only allowed for 3 hours",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "Guest Parking rated 3.9/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "I enjoy walking my maltese puppy in the pedestrian walk around the man made lake",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "JLT lakeside promenade is popular for dog walks",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        },
+        {
+          "quote": "playgrounds and lakeside walks scattered across JLT",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "there is a very bad smell coming from the toilet",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "there's a smell and bug problem",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "There is a lot of insects, problem with mold and chiller (lower floors)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "friendly security",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "security guys being helpful; Staff/Security 4.6/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        },
+        {
+          "quote": "residents suffering for nearly a year because of the closure of the gym and the lobby",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amazing views over Sheikh Zayed Road and Marina skyscrapers; lakeside walk",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "location near office towers helps with guest parking in the evening and weekend",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        },
+        {
+          "quote": "JLT lakeside community with restaurants, cafes and metro access",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "residents from Lebanon, Turkey, Palestine, Germany, Egypt, Finland, UK, Brazil, Bulgaria, Ireland",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "recommending it for families searching in JLT; Child Friendly 4.4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        },
+        {
+          "quote": "large apartments compared to other JLT towers, good for families",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tekrarlayan koku ve böcek/küf şikâyeti",
+      "body": "Birden fazla sakin tuvaletten kötü koku, böcek sorunu ve özellikle alt katlarda böcek + küf + soğutma sorunu bildirmiş. 3 kedili hane için yüksek risk — gezide drenajı koklayın, daireyi böcek açısından kontrol ettirin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark zayıf, misafir park 3 saat sınırlı",
+      "body": "Sakinler hafta içi park yerinin imkânsız olduğunu, misafir otoparkının yalnızca 3 saat izin verdiğini yazmış. Otopark kokusu/böcek riskine de dikkat.",
+      "source_url": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör ve lobi sorun geçmişi",
+      "body": "Yüksek katlarda (20-41) yalnızca 2 asansör, biri sık sık arızalı; bir dönem lobi ve spor salonu yaklaşık bir yıl kapalı kalmış. Yüksek katlı dubleks için asansör bekleme süresini sorun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + canlı göl çevresi",
+      "body": "Sakinler daireleri JLT'nin diğer kulelerine göre daha geniş buluyor; göl çevresi yürüyüş yolu kedi/köpek için uygun, kozmopolit ve aile dostu profil (yorum puanı 4.2/5).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080172629912,
+    "lng": 55.152325604903
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.663,
+    "scores_mean": 3.333,
+    "pf_mean": 4.157,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 12,
+    "pf_review_count": 10,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

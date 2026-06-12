@@ -1,0 +1,184 @@
+{
+  "building_name": "Al Amir Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:25:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-amir-residence.html",
+    "websearch_queries": [
+      "\"Al Amir Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Al Amir Residence\" reddit dubai apartment review",
+      "\"Al Amir Residence\" dubai expat forum review",
+      "\"Al Amir Residence\" \"site:youtube.com\" tour review",
+      "\"Al Amir Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Al Amir Residence\" dubai living tenant review pros cons",
+      "\"Al Amir Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Al Amir Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.7,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 3.0,
+    "staff_security": 3.0,
+    "gym_pool": 3.0,
+    "child_friendly": 2.0,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 2.0,
+    "guest_parking": 2.0
+  },
+  "recommendation": "Bina, 2015'te tamamlanmış 5 katlı küçük bir yapı (geliştirici: Hassan Al Amir Real Estate). PropertyFinder yorum sitesinde puanı düşük: 7 değerlendirmede ortalama 2,7/5. En zayıf puanlar misafir otoparkı (2/5), trafik/ulaşım (2/5) ve çocuğa uygunluk (2/5); en güçlü yanı huzur/sessizlik (4/5). Sakinler bölgeyi (Jumeirah Village Circle) genel olarak sakin, yeşil ve yürünebilir buluyor; park, market, kafe çok. En sık şikayet ise sabah/akşam yoğun saatlerde mahalle çıkışındaki trafik ve dar çıkış yolu.\n\nDİKKAT: Bu binanın kendisine özel koku, böcek (hamamböceği) veya küf şikayeti DOĞRULANAMADI — PF bina sayfasında bu konuda yorum yok. Genel JVC bölgesi için bazı sitelerde 'koridorda hamamböceği, kirli asansör, ince duvar/gürültü' şikayetleri geçiyor ama bunlar bölge geneli, bu binaya ait değil. Bu nedenle koku/böcek ve evcil hayvan politikası gezide yerinde teyit edilmeli.\n\nİYİ YANLAR: Bölge kedi/köpek dostu (çok sayıda park, köpek gezdirme alanı), Circle Mall ve marketler yakın, yaşam canlı. Binada havuz, spor salonu, kapalı otopark ve lobi mevcut. İşe (Mazaya BB1, JLT) JVC genel olarak uzak değil ama bu bina için gerçek yol mesafesi koordinat olmadan hesaplanamadı.",
+  "overall_assessment": "Al Amir Residence, JVC District 11'de 2015 yapımı 5 katlı orta-ölçekli bir bina. PropertyFinder'da 2,7/5 (7 yorum) ile zayıf bir puana sahip; en büyük sorunlar misafir otoparkı, mahalle trafiği ve çocuğa uygunluk. Bölge genel olarak sakin, yeşil ve evcil hayvan dostu olarak övülüyor ancak binaya özel bakım/koku/böcek verisi yetersiz. Düşük genel puan ve binaya özel doğrulanamayan temizlik bilgisi nedeniyle gezide koku, böcek, asansör ve otopark mutlaka yerinde kontrol edilmeli.",
+  "developer": "Hassan Al Amir Real Estate",
+  "year_completed": 2015,
+  "developer_year": "Hassan Al Amir Real Estate (2015) — 5 katlı bina, JVC District 11. Kaynak: Bayut buildings + Propsearch.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking: 2.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        },
+        {
+          "quote": "Residents can find spacious parking in Al Amir Residence.",
+          "source": "https://www.bayut.com/buildings/al-amir-residence/"
+        },
+        {
+          "quote": "Parking: 'spacious parking' available for residents",
+          "source": "https://propsearch.ae/dubai/alamir-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Can see a lot of pets. ... Lots of parks, supermarkets, restaurant options.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-amir-residence.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There's a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        },
+        {
+          "quote": "JVC ... dog-friendly spots; residents enjoy how green and walkable it is",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The page does not contain specific resident comments regarding smell, pests, elevators, or cleanliness.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        },
+        {
+          "quote": "The webpage contains no resident reviews regarding smell, pests, maintenance, parking, elevators, or noise.",
+          "source": "https://propsearch.ae/dubai/alamir-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Concierge: Lobby with guest services available",
+          "source": "https://www.bayut.com/buildings/al-amir-residence/"
+        },
+        {
+          "quote": "Staff/Security: 3.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on ... so many food options ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-amir-residence.html"
+        },
+        {
+          "quote": "Peace and quiet: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        },
+        {
+          "quote": "self-contained ... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-amir-residence.html"
+        },
+        {
+          "quote": "Child friendly: 2.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+        },
+        {
+          "quote": "JVC is one of the family-friendly communities in Dubai",
+          "source": "https://www.bayut.com/buildings/al-amir-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Düşük genel puan (2,7/5)",
+      "body": "PropertyFinder yorum sitesinde 7 değerlendirmede ortalama 2,7/5. En zayıf alanlar misafir otoparkı (2/5), trafik/ulaşım (2/5) ve çocuğa uygunluk (2/5).",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Mahalle çıkışında yoğun trafik",
+      "body": "Birden çok sakin sabah/akşam yoğun saatlerde mahalle çıkışındaki trafiği ve dar çıkış yolunu şikayet ediyor: 'the traffic has gotten extremely bad and the exit is too narrow'.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-amir-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Sakin, yeşil ve evcil hayvan dostu bölge",
+      "body": "Sakinler JVC'yi sakin, güvenli, yürünebilir buluyor; her kilometrede park, köpek gezdirme alanları, Circle Mall ve bol market/kafe mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-al-amir-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Havuz, spor salonu ve kapalı otopark mevcut",
+      "body": "Binada yüzme havuzu, modern ekipmanlı spor salonu, sakinler için geniş otopark ve lobi bulunuyor (Bayut bina rehberi).",
+      "source_url": "https://www.bayut.com/buildings/al-amir-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.126,
+    "scores_mean": 3.4,
+    "pf_mean": 2.714,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 7,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.13 → ORTA | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

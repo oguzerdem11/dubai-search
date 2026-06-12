@@ -1,0 +1,182 @@
+{
+  "building_name": "Marina Diamond 5",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T03:56:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html",
+    "websearch_queries": [
+      "\"Marina Diamond 5\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Diamond 5\" reddit dubai apartment review",
+      "\"Marina Diamond 5\" dubai expat forum review",
+      "\"Marina Diamond 5\" \"site:youtube.com\" tour review",
+      "\"Marina Diamond 5\" Dubai Marina maintenance management complaint",
+      "\"Marina Diamond 5\" dubai living tenant review pros cons",
+      "\"Marina Diamond 5\" Dubai Marina parking elevator noise",
+      "\"Marina Diamond 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.4,
+    "staff_security": 4.5,
+    "gym_pool": 4.2,
+    "child_friendly": 4.6,
+    "peace_and_quiet": 3.9,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Bina genel olarak iyi puan alıyor (PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4,2/5). En çok övülen yanları: manzara, metro ve tramvaya yürüme mesafesi, Sheikh Zayed Yolu'na kolay çıkış ve yardımsever resepsiyon/güvenlik ekibi. Birkaç sakin 3-6 yıldır oturduğunu ve memnun olduğunu yazmış; bakım ekibinin hızlı yanıt verdiği söyleniyor.\n\nAncak dikkat edilmesi gereken ciddi uyarılar var. Bazı sakinler nem sorununun büyük olduğunu ve yatak odası gömme dolaplarında küf oluştuğunu bildirmiş — 3 kedili bir hane için bu önemli bir risk. Ayrıca 'bina eskiden Marina'nın iyilerindendi ama son birkaç yılda bakım zayıfladığı için kötüye gidiyor' yorumu var. Gece ve hafta sonları gürültü şikayeti, dairelerde ses yalıtımının zayıf olduğu ve otoparkın yarı boş olmasına rağmen daire başına yalnızca bir park yeri verildiği de belirtilmiş.\n\nTripAdvisor forumunda ise 'Marina Diamond binaları Marina'daki diğer binalara göre yapı kalitesi açısından pek iyi değil' yorumu mevcut. Özetle konum ve manzara çok güçlü, ama küf/nem ve düşen bakım kalitesi gezide mutlaka yerinde kontrol edilmeli.",
+  "overall_assessment": "Konum ve manzara açısından Marina'nın güçlü binalarından biri; metro/tramvay yakınlığı ve resepsiyon ekibi olumlu. Buna karşılık yatak odası dolaplarında küf/nem, son yıllarda zayıflayan bakım, gece gürültüsü ve daire başına tek otopark gibi somut şikayetler var. 3 kedili hane için küf riski nedeniyle gezide nem ve dolap içleri mutlaka koklanıp kontrol edilmeli.",
+  "developer": "Diamond Investments LLC",
+  "year_completed": 2007,
+  "developer_year": "Diamond Investments LLC (2007). Bayut bina rehberine göre 20 katlı; Marina Diamonds kompleksi toplam 1.300 daire içeriyor.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The parking lot is half empty yet they only give one parking space, and noise insulation within the flat is not the greatest.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+        },
+        {
+          "quote": "Guest parking puanı 4.0/5; otopark sakinlere ayrılmış (resident parking).",
+          "source": "https://www.bayut.com/buildings/marina-diamond-5/"
+        },
+        {
+          "quote": "Parking, swimming pools, gym, steam room and kid's play area; round-the-clock security.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-5"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Some tenants reported that humidity is a big problem in the building, with mould appearing in bedroom wardrobes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-5.html"
+        },
+        {
+          "quote": "Marina Diamond 5 was once one of the better buildings in the area, but has been deteriorating mainly due to poor maintenance over the past few years.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-5.html"
+        },
+        {
+          "quote": "The Marina Diamond's aren't great compared to other buildings in the Marina, although some are better than others.",
+          "source": "https://www.tripadvisor.com/ShowTopic-g295424-i872-k4904500-Marina_Diamond_5-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building staff is extremely helpful and friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+        },
+        {
+          "quote": "Staff/Security puanı 4.5/5; round-the-clock security, on-site maintenance, ground floor pharmacy and restaurant.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-5/"
+        },
+        {
+          "quote": "The building is well-maintained, it's closer to metro and tram. The maintained team is responsive.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-5"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-5"
+        },
+        {
+          "quote": "Close to metro & tram, easy exit to SZR, close to amazing restaurants on marina walk.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-5/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-5"
+        },
+        {
+          "quote": "Child Friendly puanı 4.6/5; ayrı yetişkin ve çocuk havuzu, çocuk oyun alanı.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-5/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yatak odası dolaplarında küf/nem",
+      "body": "Sakinler nemin büyük sorun olduğunu ve yatak odası gömme dolaplarında küf çıktığını bildirmiş. 3 kedili hane için sağlık riski — gezide dolap içleri koklanıp kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım kalitesi son yıllarda düşüyor",
+      "body": "Bir sakin binanın eskiden Marina'nın iyilerinden olduğunu ama son birkaç yılda zayıf bakım nedeniyle kötüye gittiğini yazmış. Genel puan hâlâ 4,2 olsa da bu eğilim takip edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü + tek otopark",
+      "body": "Gece ve hafta sonları gürültü şikayeti, dairelerde ses yalıtımının zayıf olduğu ve otopark yarı boş olmasına rağmen daire başına yalnızca bir park yeri verildiği belirtilmiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-5.html"
+    },
+    {
+      "kind": "green",
+      "title": "Konum, manzara ve resepsiyon ekibi güçlü",
+      "body": "Metro ve tramvaya yürüme mesafesi, Sheikh Zayed Yolu'na kolay çıkış, Marina manzarası ve yardımsever/hızlı yanıt veren bina ekibi sürekli övülüyor. 7/24 güvenlik, havuz, spor salonu, buhar odası ve çocuk oyun alanı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-diamond-5/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.081192016601562,
+    "lng": 55.14643478393555
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.966,
+    "scores_mean": 3.8,
+    "pf_mean": 4.214,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

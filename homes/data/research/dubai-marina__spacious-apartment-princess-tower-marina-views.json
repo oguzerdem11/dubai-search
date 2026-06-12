@@ -1,0 +1,170 @@
+{
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:41:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-spacious-apartment-princess-tower-marina-views.html",
+    "websearch_queries": [
+      "\"Spacious Apartment | Princess Tower | Marina Views\" Dubai Marina review smell pest cockroach mold",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" reddit dubai apartment review",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" dubai expat forum review",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" \"site:youtube.com\" tour review",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" Dubai Marina maintenance management complaint",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" dubai living tenant review pros cons",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" Dubai Marina parking elevator noise",
+      "\"Spacious Apartment | Princess Tower | Marina Views\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 27
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.6,
+    "gym_pool": 4.4,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 3.3,
+    "guest_parking": 2.6
+  },
+  "recommendation": "Princess Tower, Dubai Marina'nın en tanınmış kulelerinden — 2012'de tamamlandığında dünyanın en yüksek konut binasıydı (101 kat, 763 daire). Konum harika: Marina yürüyüş yolu ve restoranlar 2 dakika yürüme mesafesinde, bölge çok canlı. Sakinler manzarayı ve olanakları (2 spor salonu, kapalı/açık havuz, çocuk havuzu, jakuzi, sauna, gözlem terası) övüyor; resepsiyon ve güvenlik güler yüzlü ve yardımsever (site puanı personel/güvenlik 4.6/5).\n\nAncak bu bina sizin için ciddi sorunlu. En büyük problem KOKU: alt katlarda (yaklaşık 14. kata kadar) garaj/çöp kokusu klima sisteminden tüm dairelere yayılıyor; bir sakin 12. katta 'koku dayanılmaz' diyor. Bir başka yorum 'bina çok eski ve kirli, o kadar çok küf var ki kıyafetlerim çabucak kirlendi' diyor. Otopark da kötü: geçişler dar, mobilya indirmek/bindirmek için yer yok, garaj 6. bodrum katında ve çıkmak 6 dakika sürüyor, misafir otoparkı YOK (site puanı 2.6/5).\n\nEn kritik nokta: bina KEDİ/KÖPEK İZNİ VERMİYOR (no pets policy). 3 kediniz olduğu için bu tek başına eleyici. Koku/küf sorunu + evcil hayvan yasağı birleşince bu bina aday olmaktan çıkıyor. Yüksek katlarda (20+) koku sorunu azalsa da evcil hayvan yasağı değişmiyor.",
+  "overall_assessment": "Prestijli ve canlı konumlu, olanakları zengin bir kule olmasına rağmen Princess Tower üç kedili bir hane için uygun değil: kesin evcil hayvan yasağı (eleyici) ve alt katlarda kalıcı çöp/küf kokusu sorunu var. Otopark dar ve misafir yeri yok. Personel/güvenlik ve manzara iyi puanlı ama temel eleyiciler nedeniyle eleniyor.",
+  "developer": "Tameer Holdings",
+  "year_completed": 2012,
+  "developer_year": "Tameer Holdings (2012) — tamamlandığında dünyanın en yüksek konut binası, 101 kat, 763 daire, 957 otopark yeri.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Guest parking puanı 2.6/5 — en düşük kategori.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Parking is terrible. The garage is hard to navigate. It's a very cramped up space; parking located in the 6th basement level, need at least 6 mins to go out; no guest parking.",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "The building has no guest parking, mentioned as a significant issue; parking is a bit narrow.",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Building has a no pets policy.",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "The building has a no pets allowed policy.",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "This building is very old and dirty! SO much mold, my clothes got dirty very quickly - Sofia",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Garbage smell spewing through the A/C from the garage to all lower floors; on the 12th floor the stench was unbearable, affecting floors up to ~14th.",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "Residents report garbage smell at the parking back entrance and lower floors; beware the lower ones.",
+          "source": "https://www.bayut.com/buildings/princess-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff/Security puanı 4.6/5.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        },
+        {
+          "quote": "Very friendly and helpful staff; good security; cafe at the bottom where your morning cup is made and delivered.",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community - Hamzah K.",
+          "source": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+        },
+        {
+          "quote": "Location is good; Marina Walk and Barasti just a 2-minute walk away.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (eleyici)",
+      "body": "Bina kesin 'no pets' politikası uyguluyor — kedi/köpek alınmıyor. 3 kediniz için bu tek başına eleyici.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlarda çöp/küf kokusu",
+      "body": "Garaj/çöp kokusu klima sisteminden ~14. kata kadar tüm dairelere yayılıyor; 12. katta 'dayanılmaz' deniyor. Ayrıca küf şikayeti var: 'çok eski ve kirli, o kadar çok küf var ki'.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-princess-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark dar, misafir otoparkı yok",
+      "body": "Garaj 6. bodrumda, geçişler dar, çıkış 6 dk, mobilya indirme yeri yok, misafir otoparkı yok (site puanı 2.6/5).",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı konum + zengin olanaklar",
+      "body": "Marina yürüyüş yolu 2 dk; 2 spor salonu, kapalı/açık havuz, çocuk havuzu, jakuzi, sauna, gözlem terası. Personel/güvenlik 4.6/5.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3486/princess-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0884,
+    "lng": 55.147004
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.234,
+    "scores_mean": 2.8,
+    "pf_mean": 3.886,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 35,
+    "pf_review_count": 27,
+    "high_conf_count": 4,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "building_name": "Murjan Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:36:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html",
+    "websearch_queries": [
+      "\"Murjan Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Murjan Tower\" reddit dubai apartment review",
+      "\"Murjan Tower\" dubai expat forum review",
+      "\"Murjan Tower\" \"site:youtube.com\" tour review",
+      "\"Murjan Tower\" Dubai Marina maintenance management complaint",
+      "\"Murjan Tower\" dubai living tenant review pros cons",
+      "\"Murjan Tower\" Dubai Marina parking elevator noise",
+      "\"Murjan Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": 4.7,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 4.7,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Murjan Tower, Emaar'ın Marina'daki ilk yapılarından (Emaar 6 Towers grubu, 40 katlı, 296 daire). Sakinler binayı genel olarak çok beğeniyor: PropertyFinder yorum sitesinde 9 değerlendirmede ortalama 4,6/5, bakım puanı 4,7, personel/güvenlik ve havuz/spor salonu 5/5. Bir sakin 'Emaar 6 topluluğunu seviyorum, çocuk ve kedi/köpek dostu, Murjan Tower yaşanacak harika bir yer, kesinlikle tavsiye ederim' diyor. Bir başka sakin 'Personel güler yüzlü, tesisler kabul edilebilir' demiş; eski bir sakin de 'Bina iyi bakımlı, personel güler yüzlü' yorumunu yapmış.\n\nDikkat edilecek tek somut nokta otopark ve trafik: bir sakin açıkça 'trafik ve otopark bir endişe kaynağı' demiş. Bina her daireye bir otopark yeri veriyor ama misafir otoparkı kısıtlı (PF puanı 4/5) ve Marina'nın genel trafiği yoğun. Koku, böcek, küf veya hamamböceği konusunda binaya özel HİÇBİR şikayet bulunamadı — sadece tüm Marina için geçerli olan kanal nemine bağlı genel hamamböceği riski var (bölgesel uyarı, binaya özel değil).\n",
+  "overall_assessment": "Murjan Tower, Emaar'ın köklü ve iyi bakımlı Marina kulelerinden biri; PropertyFinder'da 4,6/5 ortalama ve 4,7 bakım puanıyla yüksek memnuniyet gösteriyor.  Kedi/köpek dostu topluluk, 24 saat resepsiyon ve güvenlik artı; bina başına bir otopark yeri var ama misafir otoparkı ve genel Marina trafiği zayıf yön.  Binaya özel koku/böcek şikayeti bulunmadı, sadece Marina geneli nem kaynaklı genel risk mevcut.",
+  "developer": "Emaar Properties",
+  "year_completed": 2005,
+  "developer_year": "Emaar Properties (2005)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Staff & Facilities: Staff are friendly and facilities are acceptable, traffic and parking are a concern though",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "There is sufficient parking in Murjan Tower providing one parking space to each apartment, whereas the townhouses get more than one parking space.",
+          "source": "https://www.bayut.com/buildings/al-murjan-tower-dubai-marina/"
+        },
+        {
+          "quote": "Guest Parking score: 4.0/5; Traffic Accessibility: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-murjan-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Excellent Community and Excellent Tower: I love Emaar 6 community. It's kid and pet-friendly. Murjan Tower is an amazing place to live in. I highly recommend it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "The Emaar 6 community (which includes Murjan Tower) is described as pet-friendly. Pets must comply with community rules and Dubai Municipality guidelines; all cats and dogs must be microchipped and vaccinated annually.",
+          "source": "https://www.ecm.ae/en/communities/emaar-south/lifestyle/faqs/pets-emaar-south/"
+        },
+        {
+          "quote": "Emaar 6 Towers - pet-friendly community building details",
+          "source": "https://propsearch.ae/dubai/al-murjan-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance score: 4.7/5 — no building-specific complaints about smell, mold or pests in resident reviews",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-murjan-tower"
+        },
+        {
+          "quote": "The area is well maintained and staff are friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "Cockroaches are the most frequent complaint from Marina residents... humidity around the marina canal supports cockroach and ant activity — general area-wide risk, not building-specific.",
+          "source": "https://dubaiclean.com/pest-control-services-dubai-marina-your-complete-guide-to-pest-free-living/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services; 24-hour security services, as well as CCTV cameras",
+          "source": "https://www.bayut.com/buildings/al-murjan-tower-dubai-marina/"
+        },
+        {
+          "quote": "The building features 24/6 concierge and security services.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-murjan-tower"
+        },
+        {
+          "quote": "Staff & Facilities: Staff are friendly and facilities are acceptable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "Marina Walk is less than 3 minutes away by foot; vibrant lifestyle with supermarkets and pharmacies nearby",
+          "source": "https://www.bayut.com/buildings/al-murjan-tower-dubai-marina/"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities, known for its stunning skyline and lively atmosphere",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-murjan-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe which adds to unique touch.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+        },
+        {
+          "quote": "Murjan Tower is one of the Emaar 6 Towers, a well-established residential cluster popular with families and professionals.",
+          "source": "https://propsearch.ae/dubai/al-murjan-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli Emaar topluluğu",
+      "body": "Sakin yorumu: 'Emaar 6 topluluğunu seviyorum, çocuk ve kedi/köpek dostu.' 3 kedili hane için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bakım ve personel puanı",
+      "body": "PropertyFinder yorum sitesinde bakım 4,7/5, personel/güvenlik 5/5. Sakinler binayı iyi bakımlı ve personeli güler yüzlü buluyor. 24 saat resepsiyon + kapalı devre kamera.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-murjan-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark ve trafik endişesi",
+      "body": "Bir sakin açıkça 'trafik ve otopark bir endişe kaynağı' demiş. Her daireye 1 otopark yeri var ama misafir otoparkı kısıtlı (PF 4/5) ve Marina geneli trafik yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-murjan-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.085304260253906,
+    "lng": 55.149288177490234
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.551,
+    "scores_mean": 4.5,
+    "pf_mean": 4.629,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 19,
+    "pf_review_count": 9,
+    "high_conf_count": 5,
+    "reason": "aggregate=4.55 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

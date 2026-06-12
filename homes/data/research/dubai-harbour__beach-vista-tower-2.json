@@ -1,0 +1,198 @@
+{
+  "building_name": "Beach Vista Tower 2",
+  "community": "Dubai Harbour",
+  "fetched_at": "2026-06-12T11:54:17Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-harbour-beach-vista-tower-2.html",
+    "websearch_queries": [
+      "\"Beach Vista Tower 2\" Dubai Harbour review smell pest cockroach mold",
+      "\"Beach Vista Tower 2\" reddit dubai apartment review",
+      "\"Beach Vista Tower 2\" dubai expat forum review",
+      "\"Beach Vista Tower 2\" \"site:youtube.com\" tour review",
+      "\"Beach Vista Tower 2\" Dubai Harbour maintenance management complaint",
+      "\"Beach Vista Tower 2\" dubai living tenant review pros cons",
+      "\"Beach Vista Tower 2\" Dubai Harbour parking elevator noise",
+      "\"Beach Vista Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Beach Vista, Emaar Beachfront'ta deniz kenarında, Emaar Properties yapımı yeni bir kompleks (2 kuleli, 2020 civarı teslim). 2. Kule'nin PropertyFinder yorum sayfasında henüz sakin yorumu yok; bina yeni ve yüksek segment olduğu için hamamböceği, küf veya drenaj kokusu gibi şikayetlere rastlanmadı. Bu olumlu bir işaret ama 'kanıtlanmış temizlik' değil, sadece 'şikayet yok' demek — gezide drenajı ve havalandırmayı bizzat koklamak şart.",
+  "overall_assessment": "Bina Emaar'ın özel plajlı, lüks Dubai Harbour bölgesinde; 7/24 güvenlik, kapalı devre kamera, resepsiyon, havuz, spor salonu, merkezi soğutma ve kapalı otopark gibi olanaklar mevcut. Emaar Beachfront kuralları kedi ve köpeğe açık (3 kedi için uygun). En büyük gerçek riskler: (1) bölge yoğun turist/kısa dönem kiralık (Airbnb) trafiği yaşıyor, kalıcı sakin ortamı seyrek olabilir; (2) Emaar bakım ekipleri, özellikle yaz aylarında klima konusunda düşük puan alıyor; (3) 1-2 yatak odalı dairelere genelde tek otopark veriliyor, iki arabalı çiftler için sıkıntı. Ücretler yüksek. Sayısal eleyicileri (deniz kenarı, otopark, pet izinli) geçen güçlü bir aday ama JLT'deki iş yerine mesafe ölçülmeli.",
+  "developer": "Emaar Properties",
+  "year_completed": 2020,
+  "developer_year": "Emaar Properties (2020 civarı teslim; 2018'de lansman, ~2020-2022 teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking podium level; private parking spaces; dedicated parking slots within apartment buildings for residents.",
+          "source": "https://www.bayut.com/buildings/beach-vista-tower-2/"
+        },
+        {
+          "quote": "EMAAR Beachfront community provides dedicated parking slots within apartment buildings for residents... parking constraints affect certain buildings, one space for one and two-bedroom units creates real friction for couples with two vehicles.",
+          "source": "https://www.bayut.com/area-guides/emaar-beachfront/"
+        },
+        {
+          "quote": "Beach Vista is a twin tower development connected through a podium deck with world-class sports facilities and private parking spaces.",
+          "source": "https://metropolitan.realestate/emaar-beachfront/beach-vista/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Yes, cats and dogs are permitted. Residents are allowed to keep pets in your unit as long as they follow community guidelines.",
+          "source": "https://www.ecm.ae/en/communities/emaar-beachfront/lifestyle/faqs/pets-emaar-beachfront/"
+        },
+        {
+          "quote": "For residents living in the community, residents are allowed to keep pets in their unit but must comply with the Community Rules in addition to Dubai Municipality regulations.",
+          "source": "https://www.bayut.com/buildings/beach-vista-tower-2/"
+        },
+        {
+          "quote": "For one listing, pets are allowed with no extra charges.",
+          "source": "https://metropolitan.realestate/emaar-beachfront/beach-vista/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Yeni (2020) Emaar binası; PF/Bayut/aramada hamamböceği, küf veya drenaj kokusu şikayetine rastlanmadı.",
+          "source": "https://www.bayut.com/buildings/beach-vista-tower-2/"
+        },
+        {
+          "quote": "Beachfront homes here continuously struggle with humidity and erosion that can impact the interior & exterior of these homes.",
+          "source": "https://www.dubaihousing-ae.com/post/pros-cons-of-living-in-emaar-beachfront-community"
+        },
+        {
+          "quote": "PropertyFinder yorum sayfası boş — sakin koku/böcek şikayeti yok (kanıt yokluğu, temizlik kanıtı değil).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-harbour-beach-vista-tower-2.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services; 24-hour security with CCTV; retail outlets on podium level.",
+          "source": "https://www.bayut.com/buildings/beach-vista-tower-2/"
+        },
+        {
+          "quote": "Travelers frequently conveying appreciation for the exceptionally capable staff and highest marks for cleanliness.",
+          "source": "https://en.planetofhotels.com/united-arab-emirates/dubai/emaar-beachfront-beach-vista-tower-dubai-marina"
+        },
+        {
+          "quote": "Gated community with separate residents' entrance and 24/7 security manning access points.",
+          "source": "https://properties.emaar.com/en/our-communities/emaar-beachfront/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "1.5 km long beachfront only for residents, retail mall (13,000 sqm), cafes, restaurants and entertainment zones; just outside the gate many popular spots attract a large number of tourists and visitors.",
+          "source": "https://www.servicedapartments.ae/emaar-beachfront-ghost-town-or-paradise/"
+        },
+        {
+          "quote": "Several sports and recreational facilities, shopping centers, cafes, restaurants, entertainment facilities for children and adults nearby; Dubai Marina close by.",
+          "source": "https://metropolitan.realestate/emaar-beachfront/beach-vista/"
+        },
+        {
+          "quote": "Sometimes numerous tourists can disturb the relaxing atmosphere; the area is entering a saturated Airbnb short-term rental market.",
+          "source": "https://www.bayut.com/area-guides/emaar-beachfront/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Excellent for families with 24/7 security and a pedestrian-friendly environment; luxury beachfront residences.",
+          "source": "https://properties.emaar.com/en/our-communities/emaar-beachfront/"
+        },
+        {
+          "quote": "The area is entering a saturated and fairly unregulated market on the Airbnb front; short-term lets and tourist traffic are common.",
+          "source": "https://www.bayut.com/area-guides/emaar-beachfront/"
+        },
+        {
+          "quote": "Just outside the community gate there are many popular spots, restaurants and entertainment zones which attract a large number of tourists and visitors.",
+          "source": "https://www.servicedapartments.ae/emaar-beachfront-ghost-town-or-paradise/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Emaar Beachfront bina yönetimi kuralları kedi ve köpek beslemeye açık (Dubai Belediyesi kurallarına uymak şartıyla). 3 kedi için uygun.",
+      "source_url": "https://www.ecm.ae/en/communities/emaar-beachfront/lifestyle/faqs/pets-emaar-beachfront/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks bina + tam olanak",
+      "body": "2020 civarı teslim Emaar yapımı; 7/24 güvenlik, kapalı devre kamera, resepsiyon, havuz, spor salonu, merkezi soğutma, kapalı otopark. Koku/böcek şikayeti bulunmadı.",
+      "source_url": "https://www.bayut.com/buildings/beach-vista-tower-2/"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım/klima zayıf + yüksek aidat",
+      "body": "Sakinler Emaar bakım ekiplerinin özellikle yazın klima konusunda zayıf olduğunu söylüyor; bina ve topluluk aidatları yüksek. Gezide klima ve bakım yanıt süresi sorulmalı.",
+      "source_url": "https://www.bayut.com/area-guides/emaar-beachfront/"
+    },
+    {
+      "kind": "red",
+      "title": "Turist/Airbnb yoğunluğu",
+      "body": "Bölge kısa dönem kiralık (Airbnb) ve turist trafiği açısından doygun; kalıcı sakin ortamı değişken olabilir, gürültü riski var.",
+      "source_url": "https://www.servicedapartments.ae/emaar-beachfront-ghost-town-or-paradise/"
+    },
+    {
+      "kind": "red",
+      "title": "1-2 yatak odalıya tek otopark",
+      "body": "1 ve 2 yatak odalı dairelere genelde tek otopark veriliyor; iki arabalı çiftler için sorun olabilir. İlanda otopark sayısı teyit edilmeli.",
+      "source_url": "https://www.bayut.com/area-guides/emaar-beachfront/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

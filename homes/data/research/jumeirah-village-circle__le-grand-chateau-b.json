@@ -1,0 +1,159 @@
+{
+  "building_name": "Le Grand Chateau B",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:59:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau-b.html",
+    "websearch_queries": [
+      "\"Le Grand Chateau B\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Le Grand Chateau B\" reddit dubai apartment review",
+      "\"Le Grand Chateau B\" dubai expat forum review",
+      "\"Le Grand Chateau B\" \"site:youtube.com\" tour review",
+      "\"Le Grand Chateau B\" Jumeirah Village Circle maintenance management complaint",
+      "\"Le Grand Chateau B\" dubai living tenant review pros cons",
+      "\"Le Grand Chateau B\" Jumeirah Village Circle parking elevator noise",
+      "\"Le Grand Chateau B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Le Grand Chateau, Al Fara'a Properties tarafından 2014'te tamamlanmış, 5 katlı alçak bir konut sitesi. Dört bloktan oluşuyor (185 daire + 15 adet 4 odalı bahçe evi), Fransız şato mimarisi temalı. Site içinde kapalı otopark, sıcaklık kontrollü yüzme havuzu (yetişkin + çocuk ayrı), spor salonu, buhar banyosu/jakuzi, spa, tenis/squash kortu, koşu parkuru ve çocuk oyun alanı var. Giriş kapılarında kapalı devre kamera ve vardiyalı güvenlik bulunuyor, 7/24 resepsiyon ve bakım hizmeti mevcut.\n\nSakin yorumu çok az: bağımsız bir yorum sitesinde (flatreviews) sadece 2 değerlendirme var, ortalama 3/5. İkisi de eski tarihli (2015 ve 2016). Bir sakin (Finlandiyalı, 2016) daireleri 'geniş' diye övmüş ama komşulardan rahatsız olmuş; diğeri (Ürdünlü aile, 2015) bakım, güvenlik, otopark, havuz ve kedi/köpek izni dahil her şeye tam puan vermiş. PropertyFinder'da bu binaya ait yorum bulunamadı. Koku, böcek, hamamböceği, küf veya drenaj şikayetine hiçbir kaynakta rastlanmadı — ama yorum sayısı çok az olduğu için bu 'temiz' demek değil, 'veri yetersiz' demek.\n\nJVC bölgesi Dubai'nin en kedi/köpek dostu bölgelerinden sayılıyor (köpek parkı, yürüyüş yolları, veteriner). Ortalama yıllık kira ~76 bin AED civarı. Risk: yorum verisi çok zayıf, gezide yerinde teyit şart. İş yeri (JLT/Mazaya BB1) açısından JVC daha içeride kalıyor, mesafe ayrıca hesaplanmalı.",
+  "overall_assessment": "Le Grand Chateau B, JVC'de 2014 yapımı 5 katlı, olanakları zengin (havuz, spor salonu, spa, tenis, güvenlik, kapalı otopark) bir site bloğu. Mevcut sakin yorumları çok az (2 yorum, 3/5 ortalama) ve eski; ikisi de bakım/güvenliğe yüksek puan vermiş, biri komşu rahatsızlığından bahsetmiş. Hiçbir kaynakta koku/böcek/küf şikayeti yok ama veri zayıflığı nedeniyle kesin yargı için yetersiz. JVC genel olarak kedi/köpek dostu ve çok kültürlü aile/profesyonel karışımı bir bölge. Karar için gezide yerinde drenaj/böcek/bakım kontrolü ve gerçek BB1 mesafesi hesabı gerekli.",
+  "developer": "Al Fara'a Properties",
+  "year_completed": 2014,
+  "developer_year": "Al Fara'a Properties (2014)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking in Le Grand Chateau Dubai is reserved for residents. Visitors can use street parking.",
+          "source": "https://www.bayut.com/buildings/le-grand-chateau/"
+        },
+        {
+          "quote": "Sakin değerlendirmesinde otopark kategorisine 5/5 verilmiş (Nashat, 2015; Marleena, 2016).",
+          "source": "https://flatreviews.com/dubai/reviews/2028/le-grand-chateau-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Sakin yorumunda kedi/köpek dostluğu (pet-friendliness) kategorisine tam puan verilmiş.",
+          "source": "https://flatreviews.com/dubai/reviews/2028/le-grand-chateau-resident-reviews"
+        },
+        {
+          "quote": "JVC is widely regarded as one of Dubai's most pet-friendly communities... cats, dogs allowed; JVC Dog Park; small- to medium-sized dogs and cats preferred in multi-residential buildings.",
+          "source": "https://www.azcorealestate.ae/pet-friendly-communities-dubai-areas-live-with-pets/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "İncelenen kaynaklarda (flatreviews 2 yorum, Bayut bina rehberi) koku, böcek, hamamböceği veya küf şikayeti bulunmadı; ancak yorum sayısı çok az.",
+          "source": "https://flatreviews.com/dubai/reviews/2028/le-grand-chateau-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour maintenance and concierge services available; gated community with shift-based security guards and CCTV at entrance gates.",
+          "source": "https://www.bayut.com/buildings/le-grand-chateau/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has shopping centers, schools, clinics, parks; matured significantly since 2020 — supermarkets, nurseries, gyms, cafes well-established.",
+          "source": "https://dandbdubai.com/dubai-communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "Site içi olanaklar zengin (havuz, spor salonu, tenis/squash, koşu parkuru) ama JVC sahil/Marina canlılığından uzak, içeride bir bölge.",
+          "source": "https://www.bayut.com/buildings/le-grand-chateau/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is a melting pot of families, couples, and singles... attracted young professionals, small families, and investors; home to over 100,000 people, multicultural vibe.",
+          "source": "https://www.realkeyper.com/blogs/jvc-jumeirah-village-circle-guide"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi bakım ve güvenlik puanı",
+      "body": "İki bağımsız sakin yorumu da bakım, güvenlik ve otoparka 5/5 vermiş; site kapalı devre kamera ve vardiyalı güvenlikle çevrili, 7/24 resepsiyon/bakım var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2028/le-grand-chateau-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin site olanakları",
+      "body": "Sıcaklık kontrollü havuz, spor salonu, spa/jakuzi/buhar banyosu, tenis ve squash kortu, koşu parkuru ve çocuk oyun alanı sunuluyor.",
+      "source_url": "https://www.bayut.com/buildings/le-grand-chateau/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC Dubai'nin en kedi/köpek dostu bölgelerinden; köpek parkı, yürüyüş yolları ve veterinerler var. Bina sakini yorumu da kedi/köpek iznine tam puan vermiş.",
+      "source_url": "https://www.azcorealestate.ae/pet-friendly-communities-dubai-areas-live-with-pets/"
+    },
+    {
+      "kind": "red",
+      "title": "Yorum verisi çok zayıf",
+      "body": "PropertyFinder'da bu binaya ait yorum yok; bağımsız sitede yalnızca 2 eski yorum (2015-2016) var, ortalama 3/5. Karar güveni düşük — gezide yerinde teyit şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2028/le-grand-chateau-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064075469970703,
+    "lng": 55.20701599121094
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

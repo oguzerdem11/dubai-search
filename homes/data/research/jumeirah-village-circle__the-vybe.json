@@ -1,0 +1,177 @@
+{
+  "building_name": "The Vybe",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:28:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html",
+    "websearch_queries": [
+      "\"The Vybe\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Vybe\" reddit dubai apartment review",
+      "\"The Vybe\" dubai expat forum review",
+      "\"The Vybe\" \"site:youtube.com\" tour review",
+      "\"The Vybe\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Vybe\" dubai living tenant review pros cons",
+      "\"The Vybe\" Jumeirah Village Circle parking elevator noise",
+      "\"The Vybe\" dubai marina jbr review long term"
+    ],
+    "pf_new_project": "https://www.propertyfinder.ae/en/new-projects/metrical-real-estate-development/the-vybe",
+    "dxboffplan": "https://dxboffplan.com/properties/the-vybe-jvc-dubai/",
+    "1newhomes": "https://1newhomes.ae/the-vybe-dubai",
+    "emirates_estate": "https://emirates.estate/property/the-vybe-309530/",
+    "jvc_pet_rules": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — Eylül 2025'te tamamlandı, yani teslim alınalı yaklaşık 9 ay olmuş. Bu yüzden binanın kendisi hakkında gerçek sakin yorumu, bakım geçmişi veya koku/böcek şikayeti HENÜZ yok. PropertyFinder'da görünen 6 yorumun hepsi bina değil, JVC bölgesi geneli hakkında. Geliştiricisi Metrical Real Estate Developments; 19 katlı, 272 daireli (stüdyo + 1 ve 2 yatak odası), zemin katında dükkânlar olan bir kule.\n\nBölge (JVC) hakkında sakinler genelde olumlu: yeşil, yürünebilir, parklar her kilometrede, köpek gezdirmeye uygun alanlar, Circle Mall ve bol kafe/market var. Çoğu kişi 'sakin ve huzurlu' diyor. Tek tekrar eden şikâyet: giriş-çıkışta sıkışan TRAFİK (özellikle sabah/akşam) ve son yıllarda yoğunlaşan inşaat. Bir sakin 'çıkış çok dar, trafik berbat, kiralar daireler için fazla yüksek, taşınmayı planlıyorum' demiş.\n\nİyi yanı: yepyeni yapı olduğu için eski binalardaki drenaj/küf/hamamböceği riski düşüktür (ama bu KANIT değil, sadece yeni-yapı beklentisi — gezide bizzat kontrol şart). Olanaklar pazarlama sayfalarında geçiyor: sonsuzluk havuzu, spor salonu, çocuk oyun alanı, BBQ, 7/24 güvenlik, resepsiyon ve daire başına 1 kapalı otopark yeri. Bunların hiçbiri bağımsız sakin tarafından teyit edilmedi — geziye gidince yerinde gör.",
+  "overall_assessment": "The Vybe, JVC'de Metrical geliştiricisinin 2025'te tamamladığı yepyeni bir kule. Bina-seviyesinde bağımsız sakin yorumu, bakım veya temizlik kanıtı henüz mevcut değil; bu yüzden koku/böcek, kurye-resepsiyon ve demografi gibi başlıklar büyük ölçüde teyitsiz. Eldeki tüm olumlu/olumsuz sinyaller (yeşil-yürünebilir-canlı ama trafik sıkışık) JVC bölge geneline ait. Yeni yapı olması temizlik açısından olumlu beklenti yaratır ama bunu yerinde görmeden puanlamak doğru olmaz. Otopark, havuz, spor salonu, resepsiyon ve 7/24 güvenlik geliştirici sayfalarında belirtiliyor; gezi sırasında bunlar ve daire içi durum bizzat doğrulanmalı.",
+  "developer": "Metrical Real Estate Developments",
+  "year_completed": 2025,
+  "developer_year": "Metrical Real Estate Developments (2025) — 19 katlı, 272 daire (stüdyo + 1-2 yatak odası), zemin katta dükkânlar.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "every apartment includes one parking space in the parking garage, included in the purchase price",
+          "source": "https://1newhomes.ae/the-vybe-dubai"
+        },
+        {
+          "quote": "Designated parking spaces are provided for residents within the building",
+          "source": "https://dxboffplan.com/properties/the-vybe-jvc-dubai/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        },
+        {
+          "quote": "small- to medium-sized dogs, cats, birds, and other small caged animals are preferred in multi-residential buildings",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The concierge and luxurious pools, including one for children, will assist boost your lifestyle.",
+          "source": "https://1newhomes.ae/the-vybe-dubai"
+        },
+        {
+          "quote": "24/7 security and surveillance",
+          "source": "https://dxboffplan.com/properties/the-vybe-jvc-dubai/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        },
+        {
+          "quote": "how green and walkable it is. There's a park almost every kilometre... The parks have also been upgraded recently, with more sports facilities like basketball courts, padel, cricket nets",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        },
+        {
+          "quote": "the heavy exit traffic during peak hours are things to keep in mind. Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (2025)",
+      "body": "Eylül 2025'te tamamlandı; eski binalardaki yıpranma, drenaj ve böcek riski yeni yapıda daha düşük olur. Yine de gezide bizzat kontrol edilmeli — bu bir beklenti, kanıt değil.",
+      "source_url": "https://dxboffplan.com/properties/the-vybe-jvc-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar (geliştirici teyitli)",
+      "body": "Sonsuzluk havuzu, spor salonu, çocuk oyun alanı, BBQ, resepsiyon, 7/24 güvenlik ve daire başına 1 kapalı otopark yeri. Pazarlama sayfalarında geçiyor, sakin tarafından henüz teyit edilmedi.",
+      "source_url": "https://1newhomes.ae/the-vybe-dubai"
+    },
+    {
+      "kind": "red",
+      "title": "Bina hakkında sakin yorumu YOK",
+      "body": "Bina çok yeni olduğu için bağımsız kiracı yorumu, bakım/yönetim geçmişi veya temizlik kanıtı henüz oluşmadı. PropertyFinder'daki 6 yorum bina değil, JVC bölgesi geneli hakkında. Bakım kalitesi kanıtlanmadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birçok sakin JVC'nin dar çıkışları ve yoğun saatlerdeki trafiğinden şikâyetçi. Bir sakin 'çıkış çok dar, trafik berbat... taşınmayı planlıyorum' demiş. Toplu taşıma da sınırlı, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-vybe.html"
+    },
+    {
+      "kind": "green",
+      "title": "Köpek/kedi izinli bölge",
+      "body": "JVC kedi/köpek dostu bir bölge; köpek gezdirme alanları ve parklar bol. JVC kurallarına göre küçük-orta boy kedi/köpek çok-konutlu binalarda kabul ediliyor. Binanın kendi kuralı ayrıca yönetime teyit ettirilmeli.",
+      "source_url": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06899642944336,
+    "lng": 55.21486282348633
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

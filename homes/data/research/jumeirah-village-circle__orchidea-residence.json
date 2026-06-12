@@ -1,0 +1,173 @@
+{
+  "building_name": "Orchidea Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:10:58Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-orchidea-residence.html",
+    "websearch_queries": [
+      "\"Orchidea Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Orchidea Residence\" reddit dubai apartment review",
+      "\"Orchidea Residence\" dubai expat forum review",
+      "\"Orchidea Residence\" \"site:youtube.com\" tour review",
+      "\"Orchidea Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Orchidea Residence\" dubai living tenant review pros cons",
+      "\"Orchidea Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Orchidea Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina PropertyFinder yorum sitesinde hiç değerlendirme almamış (0 yorum), yani sakinlerin bina özelinde yazdığı yorum yok. Bölge (Jumeirah Village Circle) genelinde sakinler memnun: 'Sakin ve huzurlu ortam', 'parklar ve yeşil alanlar bol', 'sıcak, güvenli ve dostça bir mahalle' diyorlar. Bina küçük ve yeni sayılır (2018, sadece 5 katlı, 84 daire); 2018 yapımı olması bakım ve böcek riski açısından olumlu sinyal ama bunu doğrulayan bir sakin yorumu bulunamadı.\n\nOlumlu yanlar: bina kedi/köpek izinli olarak tanımlanıyor ve çevrede köpek gezdirme alanları, parklar var — 3 kedili bir hane için uygun görünüyor. Bodrum otoparkı her daireye bir yer veriyor, misafir otoparkı da mevcut. 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera var, bu da kargo/kurye teslimi için iyi.\n\nDikkat edilmesi gerekenler: Bölge yorumlarında 'yoğun saatlerde trafik' ve 'çevrede inşaat faaliyeti' şikâyetleri var. Ayrıca bu bina Dubai Marina/JBR gibi canlı bir bölgede değil — JVC daha sakin, aileye uygun, daha az hareketli bir yer. Bina özelinde hiç sakin yorumu olmadığı için koku/böcek/bakım kalitesi gezi sırasında yerinde mutlaka kontrol edilmeli: drenajı kokla, ortak alanların temizliğini gör, daireyi kaçıncı katta olduğunu ve gerçek otopark yerini sor.",
+  "overall_assessment": "Jumeirah Village Circle'da 2018'de Green Oasis General Contracting tarafından tamamlanmış küçük (5 kat, 84 daire) bir bina. Kedi/köpek izinli, bodrum otoparkı, 7/24 resepsiyon ve güvenlik, havuz, spor salonu, sauna gibi olanaklara sahip. Bina özelinde doğrulanmış sakin yorumu yok (PF'de 0 yorum), bölge geneli olumlu (4.8/5). Koku/böcek/bakım dair olumsuz kanıt bulunamadı ama olumlu teyit de yok; karar için yerinde gezi şart.",
+  "developer": "Green Oasis General Contracting Co. LLC",
+  "year_completed": 2018,
+  "developer_year": "Green Oasis General Contracting Co. LLC (2018)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "basement parking in Orchidea Residence. Most apartments are allocated one parking spot",
+          "source": "https://www.bayut.com/buildings/orchidea-residence/"
+        },
+        {
+          "quote": "Ample parking facilities are available for residents and their guests.",
+          "source": "https://www.propertystellar.com/buildings/dubai/orchidea-residence-jvc"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Orchidea Residence is a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/orchidea-residence/"
+        },
+        {
+          "quote": "Dog-friendly areas noted in community reviews",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No resident reviews, ratings, or specific mentions of pest control or cleanliness standards are included in this guide.",
+          "source": "https://www.bayut.com/buildings/orchidea-residence/"
+        },
+        {
+          "quote": "0 Reviews listed for the building itself",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security and CCTV camera ... 24-hour concierge services are offered",
+          "source": "https://www.bayut.com/buildings/orchidea-residence/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Calm and peaceful atmosphere with plenty of parks and green spaces",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+        },
+        {
+          "quote": "Everything needed is nearby with many food options, cuisines, salons, shops, and Circle Mall conveniently located.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-13/orchidea-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Suitable for families, young couples, international residents",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina kedi/köpek izinli olarak tanımlanıyor; çevrede köpek gezdirme alanları ve parklar var. 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/orchidea-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve küçük bina (2018, 5 kat)",
+      "body": "Green Oasis tarafından 2018'de tamamlanmış, sadece 84 daireli küçük bir bina. Yeni yapı bakım/böcek riskini düşürebilir.",
+      "source_url": "https://www.bayut.com/buildings/orchidea-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik",
+      "body": "7/24 resepsiyon hizmeti, 7/24 güvenlik ve kapalı devre kamera mevcut — kargo teslimi ve güvenlik için olumlu.",
+      "source_url": "https://www.bayut.com/buildings/orchidea-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde hiç sakin yorumu yok",
+      "body": "PropertyFinder yorum sitesinde 0 değerlendirme var. Koku/böcek/bakım kalitesi doğrulanamıyor; gezi sırasında yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgede trafik ve inşaat",
+      "body": "JVC bölge yorumlarında yoğun saatlerde giriş/çıkışta trafik ve çevrede sürmekte olan inşaat faaliyeti şikâyetleri var.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-orchidea-residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.04777717590332,
+    "lng": 55.20817947387695
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

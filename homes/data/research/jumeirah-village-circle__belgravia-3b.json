@@ -1,0 +1,181 @@
+{
+  "building_name": "Belgravia 3B",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:55:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-3b.html",
+    "websearch_queries": [
+      "\"Belgravia 3B\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Belgravia 3B\" reddit dubai apartment review",
+      "\"Belgravia 3B\" dubai expat forum review",
+      "\"Belgravia 3B\" \"site:youtube.com\" tour review",
+      "\"Belgravia 3B\" Jumeirah Village Circle maintenance management complaint",
+      "\"Belgravia 3B\" dubai living tenant review pros cons",
+      "\"Belgravia 3B\" Jumeirah Village Circle parking elevator noise",
+      "\"Belgravia 3B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Belgravia 3, Ellington Properties firmasının Jumeirah Village Circle'da yaptığı 6 katlı, 260 daireli, Aralık 2021'de tamamlanmış nispeten yeni bir bina. İçinde havuz, spor salonu, çocuk oyun alanı, yoga alanı, bahçe ve oyun/TV odası var; 24 saat kameralı güvenlik mevcut. Yapı yeni ve geliştirici kalitesiyle tanınan bir firma olduğu için bakım açısından risk düşük görünüyor.\n\nPropertyFinder yorum sayfasında bu bina için henüz yapılandırılmış yorum/puan bulunamadı, dolayısıyla doğrudan sakin geri bildirimi sınırlı. Tek somut olumsuz sinyal: bir sakin, Ellington'ın binanın 4. yılında otopark ücretini önceden haber vermeden %100'den fazla artırmasından şikayetçi olmuş; spor salonu veya havuz ücretlerinin de artabileceğinden endişeli. Koku, böcek, hamamböceği, küf veya drenaj ile ilgili hiçbir şikayete rastlanmadı — bu olumlu bir işaret ama kanıtlanmış temizlik övgüsü de yok, sadece şikayet yokluğu.\n\nJVC bölgesi genel olarak kedi/köpek dostu, parkları olan, sakin ve uygun fiyatlı aile bölgesi olarak biliniyor; ancak yürünebilir bir bölge değil ve az çıkış noktası nedeniyle yoğun saatlerde trafik sıkışıklığı şikayeti var. Gezi sırasında otopark ücretini ve gelecekteki artış politikasını, ayrıca resepsiyon/kurye teslim düzenini bina yönetimine net sordurmak gerekir.",
+  "overall_assessment": "Ellington imzalı, 2021 tamamlanmış, olanakları zengin (havuz, spor salonu, çocuk oyun, yoga, bahçe) ve bakım riski düşük yeni bir bina; koku/böcek şikayeti yok. Ana zayıf nokta otopark ücretinde habersiz büyük artış şikayeti ve JVC'nin genel trafik/yürünemezlik sorunu. Doğrudan sakin yorumu az olduğundan değerlendirme ikincil emlak kaynaklarına dayanıyor; gezide bakım, otopark politikası ve kurye düzeni yerinde teyit edilmeli.",
+  "developer": "Ellington Properties",
+  "year_completed": 2021,
+  "developer_year": "Ellington Properties (2021)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents have access to on-site parking, and street parking is available for guests.",
+          "source": "https://www.tanamiproperties.com/Projects/Ellington-Belgravia-3"
+        },
+        {
+          "quote": "Disappointed by Ellington's sudden 100%+ increase in parking fees in the building's 4th year. After years of stable rates, such a sharp rise without notice is concerning.",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        },
+        {
+          "quote": "Parking: Yes (indicated in transaction records)",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The community has been praised for pet-friendly perks and parks.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-11-belgravia.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Construction began in June 2017 and was completed in December 2021.",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        },
+        {
+          "quote": "I did not find specific reviews or maintenance information about the Belgravia 3 building itself (no smell/pest/cockroach/mold complaints surfaced).",
+          "source": "https://www.bayut.com/buildings/belgravia-3b/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The residential building provides 24-hour security with video surveillance installed throughout the complex.",
+          "source": "https://www.tanamiproperties.com/Projects/Ellington-Belgravia-3"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The development includes a pool area, children's play area, fitness centre, games and TV room, changing rooms, yoga retreat and garden.",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        },
+        {
+          "quote": "Other residents have shared positive feedback about the neighborhood being warm, safe, and friendly with good shopping and dining options nearby.",
+          "source": "https://www.tanamiproperties.com/Projects/Ellington-Belgravia-3"
+        },
+        {
+          "quote": "JVC has been described as a really great place... it just feels easy to live here.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-11-belgravia.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A great place to live if you are looking for apartments with good value for money.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-11-belgravia.html"
+        },
+        {
+          "quote": "Lifestyle Category: Affordable; Starting Price: AED 1.2M.",
+          "source": "https://famproperties.com/jumeirah-village-circle-dubai/belgravia"
+        },
+        {
+          "quote": "The neighborhood being warm, safe, and friendly.",
+          "source": "https://www.tanamiproperties.com/Projects/Ellington-Belgravia-3"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + güvenilir geliştirici",
+      "body": "Ellington Properties tarafından yapılmış, Aralık 2021'de tamamlanmış 6 katlı 260 daireli bina. Yeni yapı ve kaliteli geliştirici bakım riskini düşürüyor.",
+      "source_url": "https://propsearch.ae/dubai/belgravia-3"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin olanaklar",
+      "body": "Havuz, spor salonu, çocuk oyun alanı, yoga alanı, bahçe, oyun/TV odası ve 24 saat kameralı güvenlik mevcut.",
+      "source_url": "https://www.tanamiproperties.com/Projects/Ellington-Belgravia-3"
+    },
+    {
+      "kind": "green",
+      "title": "Koku/böcek şikayeti bulunamadı",
+      "body": "Aramalarda binaya özel hamamböceği, küf, drenaj veya koku şikayetine rastlanmadı. Yine de gezide drenaj ve mutfak/banyo giderleri yerinde koklanmalı.",
+      "source_url": "https://www.bayut.com/buildings/belgravia-3b/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark ücretinde habersiz büyük artış",
+      "body": "Bir sakin, Ellington'ın binanın 4. yılında otopark ücretini önceden haber vermeden %100'den fazla artırdığını ve havuz/spor salonu ücretlerinin de artabileceğinden endişeli olduğunu belirtmiş.",
+      "source_url": "https://propsearch.ae/dubai/belgravia-3"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve yürünemezlik sorunu",
+      "body": "JVC yürünebilir bir bölge değil; az çıkış noktası nedeniyle yoğun saatlerde çıkışlarda ciddi trafik sıkışıklığı yaşanıyor, toplu taşıma sınırlı.",
+      "source_url": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-district-11-belgravia.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060205459594727,
+    "lng": 55.19957733154297
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

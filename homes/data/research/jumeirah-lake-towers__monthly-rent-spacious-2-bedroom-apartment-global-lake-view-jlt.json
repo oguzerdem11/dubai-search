@@ -1,0 +1,178 @@
+{
+  "building_name": "Global Lake View",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T14:14:18Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-monthly-rent-spacious-2-bedroom-apartment-global-lake-view-jlt.html",
+    "websearch_queries": [
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" reddit dubai apartment review",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" dubai expat forum review",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" \"site:youtube.com\" tour review",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" dubai living tenant review pros cons",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" Jumeirah Lake Towers parking elevator noise",
+      "\"Monthly Rent | Spacious 2 Bedroom Apartment | Global Lake View | JLT\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": 3.7,
+    "staff_security": 4.0,
+    "gym_pool": 3.9,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.5
+  },
+  "recommendation": "Global Lake View, JLT'de göl kenarında, metro istasyonuna iki dakika yürüme mesafesinde bir kule. Konumu en güçlü yanı: metro kapının önünde, çevrede market ve restoranlar var, bölge canlı. PropertyFinder yorum sitesinde 11 değerlendirmeden 3.8/5 ortalama almış — orta seviye.\n\nEn ciddi uyarı koku ve böcek tarafında. Bir sakin (2014) taşındıktan sonra ilk hafta içinde hamamböceği gördüğünü yazmış. Ayrıca birden fazla yorumda 'klima menfezlerinden lağım kokusu geldiği' ve su sızıntıları olduğu belirtilmiş. 3 kediniz olduğu için bu nokta sizin açınızdan kritik — gezi sırasında daireyi ve menfezleri mutlaka koklayın, banyo/mutfak drenajını test edin.\n\nDiğer şikayetler: bina yönetiminin zayıf olduğu, ortak olanakların ne zaman açık olduğunun belli olmadığı ve iletişimin kötü olduğu söylenmiş. Olumlu tarafta, sakinler binanın yakın zamanda yeni bir yönetim firmasıyla büyük bir bakım iyileştirmesinden geçtiğini, ortamın aile dostu ve komşuların yardımsever olduğunu belirtmiş. Daire kalitesi sahibine göre değişiyor, bazı daireler eski kalmış.",
+  "overall_assessment": "Konum olarak çok güçlü (metro kapıda, JLT canlı bir bölge) ama koku-böcek geçmişi (hamamböceği + klimadan gelen lağım kokusu + su sızıntısı) ve zayıf yönetim şikayetleri nedeniyle 3 kedili bir hane için riskli. Yakın zamanda yapılan bakım iyileştirmesi olumlu bir sinyal; karar öncesi daireyi yerinde koklamak ve drenaj/menfez kontrolü şart.",
+  "developer": "Nakheel Properties",
+  "year_completed": 2010,
+  "developer_year": "Nakheel Properties (2009-2010 arası tamamlandı; 34-35 katlı, 331 daireli kule)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Underground covered parking",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Global-Lake-View-219.html"
+        },
+        {
+          "quote": "Guest Parking: 3.5/5; parking arrangement noted as 'not everyone's cup of tea'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Building offers covered parking",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "found some cockroaches within the first week",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        },
+        {
+          "quote": "poor management, leakages and sewer smell coming from AC vents",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Some towers are 'quite old' with variable apartment quality depending on owner maintenance",
+          "source": "https://www.lived.ae/property/global-lake-view"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "State-of-the-art security system; 24-hour security",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Global-Lake-View-219.html"
+        },
+        {
+          "quote": "Staff/Security: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Great service and amenities in and around the tower",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "What really stands out is the location, as the metro is at your doorstep",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        },
+        {
+          "quote": "Fantastic location. Great service and amenities in and around the tower; 2 mins walking from metro station",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Restaurant, coffee shop, supermarket, feature island with lake access",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Global-Lake-View-219.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "It is very nice building to stay. Society is friendly and co operative",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Very nice building for families with best location and amenities",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti",
+      "body": "Bir sakin taşındıktan sonra ilk hafta içinde dairede hamamböceği gördüğünü yazmış. 3 kedili hane için risk — gezide böcek izi kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klimadan lağım kokusu ve su sızıntısı",
+      "body": "Birden fazla yorumda klima menfezlerinden lağım kokusu geldiği ve su sızıntıları olduğu belirtilmiş; yönetim zayıf olarak nitelendirilmiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yakın zamanda bakım iyileştirmesi",
+      "body": "Sakinler binanın yeni bir yönetim firmasıyla büyük bir bakım iyileştirmesinden geçtiğini ve durumun çok iyileştiğini belirtmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Metro kapının önünde",
+      "body": "Metro istasyonuna iki dakika yürüme mesafesinde; çevrede market, restoran ve göl kenarı olanakları var, bölge canlı ve aile dostu.",
+      "source_url": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Global-Lake-View-219.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071397,
+    "lng": 55.14085
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.423,
+    "scores_mean": 3.2,
+    "pf_mean": 3.757,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 11,
+    "pf_review_count": 11,
+    "high_conf_count": 0,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

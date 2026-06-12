@@ -1,0 +1,155 @@
+{
+  "building_name": "Roxana Residence B",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:42:06Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-roxana-residence-b.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-12-roxana-residences-roxana-residence-b",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews",
+    "websearch_queries": [
+      "\"Roxana Residence B\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Roxana Residence B\" reddit dubai apartment review",
+      "\"Roxana Residence B\" dubai expat forum review",
+      "\"Roxana Residence B\" \"site:youtube.com\" tour review",
+      "\"Roxana Residence B\" Jumeirah Village Circle maintenance management complaint",
+      "\"Roxana Residence B\" dubai living tenant review pros cons",
+      "\"Roxana Residence B\" Jumeirah Village Circle parking elevator noise",
+      "\"Roxana Residence B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "PropertyFinder'da Roxana Residence B binasının kendi yorum sayfası boş — bu blok için doğrudan sakin puanı yok. Ancak aynı projeye (Roxana Residences, 4 blok) ait FlatReviews.com sitesinde 2022 tarihli ayrıntılı ve ÇOK olumsuz bir kiracı yorumu var (1/5 puan): tavanlar her yağmurda akıyor, asma tavanda nem yüzünden küf oluşuyor ve 'çok kötü kokular' yayıyor, balkon su giderleri çalışmıyor (müteahhit boruların içine beton dökmüş), sabahları lavabo suyu kimyasal kokuyor. Yorumcu yönetimi 'sorunları örtbas eden, gerçekten tamir etmek yerine üzerini boyayan bir dolandırıcılık' olarak tanımlıyor ve sorunların özellikle tüm 4 bloğun en üst katında yaşandığını söylüyor.\n\nBuna karşılık emlak sitelerinde proje genel olarak olanak açısından iyi gösteriliyor: kapalı/vale otopark, havuz, spor salonu, sauna, 7/24 güvenlik ve kedi/köpek izinli olarak tanımlanıyor. JVC bölgesi genel olarak sakin, yeşil, parkları ve köpek parkı olan bir aile bölgesi (bölge puanı 4.8/5).\n\n3 kedili bir hane için en kritik risk KÜF + KOKU + DRENAJ sorunları. Tek yorum olsa da çok somut ve teknik (beton dolu giderler, akan tavan) olduğu için ciddiye alınmalı. Gezide mutlaka üst kat olup olmadığı sorulmalı, banyo/balkon giderleri ve asma tavan koklanmalı.",
+  "overall_assessment": "Roxana Residence B, JVC'nin sakin ve yeşil bir bölümünde, olanakları iyi (havuz, spor salonu, kapalı otopark, pet izinli) görünen orta yükseklikte bir bina; ancak aynı projeye ait tek ayrıntılı kiracı yorumu yapı kalitesi, su sızıntısı, küf ve koku açısından ağır uyarılar içeriyor. Bina-özel yeterli kanıt olmadığından temkinli yaklaşılmalı; özellikle koku/küf riski 3 kedili hane için elemeye yakın.",
+  "developer": "Al Mada Marble",
+  "year_completed": 2019,
+  "developer_year": "Al Mada Marble (2019, Temmuz)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residents enjoy ample parking spaces... both public parking and covered parking, and valet parking is available.",
+          "source": "https://www.bayut.com/buildings/roxana-residences/"
+        },
+        {
+          "quote": "Parking received a 1-star rating in the detailed resident review.",
+          "source": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Roxana Residences welcomes pets and provides pet-friendly facilities, including parks and walking areas.",
+          "source": "https://www.propertystellar.com/buildings/dubai/roxana-residences-jvc"
+        },
+        {
+          "quote": "JVC residents appreciate the green spaces, multiple parks (including Dog Parks).",
+          "source": "https://www.bayut.com/buildings/roxana-residences/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Humidity causes mold development in false ceiling, resulting in 'really bad smells'. Sink water has chemical smell in mornings. Balcony drainage does not work because the contractor managed to pour cement into the pipes.",
+          "source": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews"
+        },
+        {
+          "quote": "The ceiling leaks every time it rains... mold develops in the false ceiling.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-12-roxana-residences-roxana-residence-b"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents praise the area as 'calm and peaceful' with 'plenty of parks and green spaces'... self-contained with accessible shops, cafes, and recreational facilities.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-12-roxana-residences-roxana-residence-b"
+        },
+        {
+          "quote": "JVC is a non-pedestrian area making it difficult to walk, and there's a lot of traffic at the exits.",
+          "source": "https://www.bayut.com/buildings/roxana-residences/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf ve kötü koku şikayeti",
+      "body": "Aynı projeye ait kiracı yorumunda asma tavanda nem yüzünden küf oluştuğu ve 'çok kötü kokular' yayıldığı, sabahları lavabo suyunun kimyasal koktuğu belirtiliyor. 3 kedili hane için yüksek risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Su sızıntısı ve drenaj arızası",
+      "body": "Tavanlar her yağmurda akıyor (duman dedektörleri su hasarından çalışmıyor), balkon su giderleri müteahhitin boruya beton dökmesi yüzünden tıkalı. Özellikle 4 bloğun en üst katlarında.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim sorunları örtbas ediyor iddiası",
+      "body": "Kiracı, bina sahibi/yönetiminin yapı kalitesi sorunlarını bilerek inkar ettiğini, gerçek tamir yerine üzerini boyadığını 'dolandırıcılık' olarak tanımlıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3592/roxana-residences-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar ve pet izni",
+      "body": "Emlak sitelerinde havuz, spor salonu, sauna, kapalı/vale otopark, 7/24 güvenlik ve kedi/köpek izinli olarak tanımlanıyor.",
+      "source_url": "https://www.propertystellar.com/buildings/dubai/roxana-residences-jvc"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.057741165161133,
+    "lng": 55.217037200927734
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

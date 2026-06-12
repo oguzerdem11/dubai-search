@@ -1,0 +1,213 @@
+{
+  "building_name": "Gardenia 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:22:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-gardenia-1.html",
+    "websearch_queries": [
+      "\"Gardenia 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Gardenia 1\" reddit dubai apartment review",
+      "\"Gardenia 1\" dubai expat forum review",
+      "\"Gardenia 1\" \"site:youtube.com\" tour review",
+      "\"Gardenia 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Gardenia 1\" dubai living tenant review pros cons",
+      "\"Gardenia 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Gardenia 1\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1",
+    "bayut_buildings": "https://www.bayut.com/buildings/gardenia-1/"
+  },
+  "pf_overall_rating": {
+    "score": 3.1,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 3.5,
+    "staff_security": 4.5,
+    "gym_pool": 3.5,
+    "child_friendly": 3.5,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 2.5,
+    "guest_parking": 1.0
+  },
+  "recommendation": "Gardenia 1, JVC bölgesindeki Emirates Garden 1 kompleksinin (DAMAC, 2010) parçası, 5 katlı düşük yükseklikte bir bina. PropertyFinder yorum sitesinde ortalama 3,1/5 (8 değerlendirme). Sakinler binanın yönetimi ve güvenliğini genellikle olumlu buluyor ('iyi yönetim, güvenlik, iyi bakım, temiz olanaklar'), daireler ferah olarak tanımlanıyor.\n\nEn ciddi sorun böcek ve koku: bağımsız yorum sitesinde sakinler 'çok fazla hamamböceği' ve koridorlarda 'yemek kokuları' bildirmiş. 3 kediniz için bu kritik bir uyarı — binanın koku/böcek durumu kabul edilemez seviyede. Ayrıca misafir otoparkı puanı 1,0/5 (bina sakinleri için ayrılmış otopark var ama misafir yeri yok), giriş-çıkış trafiği yoğun ve çevrede sürekli inşaat var. Bina dışı duvar kalitesi ve merdiven aydınlatması hakkında da şikayetler mevcut.\n\nİyi yanlar: JVC canlı ve yürünebilir bir bölge (Circle Mall, parklar, kedi/köpek dostu alanlar), 7/24 resepsiyon, havuz, spor salonu, sauna mevcut. Ancak hamamböceği şikayeti sebebiyle 3 kedili hane için riskli; gezide drenaj ve mutfak köşelerini mutlaka kokla ve böcek izi kontrol et.",
+  "overall_assessment": "Gardenia 1 (DAMAC Emirates Garden 1, 2010) güvenlik ve temel bakım açısından orta-iyi, JVC'nin canlı ve yürünebilir bölge avantajından faydalanan 5 katlı bir bina; fakat bağımsız sakin yorumlarında belirgin hamamböceği ve koridor koku şikayetleri, düşük misafir otoparkı (1,0/5), yoğun giriş-çıkış trafiği ve süregelen inşaat gürültüsü öne çıkıyor — bu da koku/böcek hassasiyeti yüksek 3 kedili hane için onu riskli kılıyor.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010 — inşaat Şubat 2008'de başladı, Ocak 2010'da tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reserved parking spaces for residents, with visitor parking available on nearby streets",
+          "source": "https://www.bayut.com/buildings/gardenia-1/"
+        },
+        {
+          "quote": "Guest parking: 1.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+        },
+        {
+          "quote": "handle of the door in the parking was left on the floor for 3 weeks",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots... a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1.html"
+        },
+        {
+          "quote": "Can see a lot of pets",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+        },
+        {
+          "quote": "Generally welcomed in area; one resident requested dedicated off-leash dog parks",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Too many cockroaches and some cockroaches lying around every now and then",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        },
+        {
+          "quote": "usual authentic food smells in the corridors",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        },
+        {
+          "quote": "The quality of the bldg is very poor. The outdoor wall just next to my entrance door is almost falling",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service",
+          "source": "https://www.bayut.com/buildings/gardenia-1/"
+        },
+        {
+          "quote": "CCTV security cameras... high-speed elevators",
+          "source": "https://www.bayut.com/buildings/gardenia-1/"
+        },
+        {
+          "quote": "Staff / Security: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options... Big Nakheel mall is additionally coming. Metro station (Gold line) is coming up by 2029",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1.html"
+        },
+        {
+          "quote": "There's always something going on, but it never feels too busy... Circle Mall is super convenient too",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+        },
+        {
+          "quote": "self-contained... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1.html"
+        },
+        {
+          "quote": "calm and peaceful atmosphere, making it a great place to live... ideal for families",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+        },
+        {
+          "quote": "We've been living in JVC for about 6 years now... easy, comfortable vibe",
+          "source": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti",
+      "body": "Bağımsız yorum sitesinde sakinler 'çok fazla hamamböceği' ve ara sıra ortalıkta dolaşan böcekler bildirmiş. 3 kedili hane için kritik uyarı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koridorda yemek kokusu",
+      "body": "Sakinler koridorlarda sürekli yemek kokusu olduğunu belirtmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1380/emirates-gardens-1-gardenia-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı çok zayıf",
+      "body": "Misafir otoparkı puanı 1,0/5. Sakinlere ayrılmış otopark var ama misafirler için sokakta yer aramak gerekiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+    },
+    {
+      "kind": "red",
+      "title": "Bina kalitesi ve aydınlatma",
+      "body": "Giriş yanındaki dış duvarın döküldüğü ve merdivende 2 hafta ışık olmadığı bildirilmiş; yönetim şikayetlere yavaş cevap veriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik ve sürekli inşaat",
+      "body": "JVC giriş-çıkış trafiği yoğun, çıkış dar; çevrede aralıksız inşaat ve gürültü var.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenlik ve bakım olumlu",
+      "body": "Personel/güvenlik 4,5/5; sakinler 'iyi yönetim, güvenlik, iyi bakım, temiz olanaklar' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-emirates-gardens-1-gardenia-1"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı, kedi/köpek dostu bölge",
+      "body": "JVC parklar, Circle Mall, kafeler ve köpek dostu alanlarla yürünebilir ve canlı; havuz, spor salonu, sauna mevcut.",
+      "source_url": "https://www.bayut.com/buildings/gardenia-1/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.329,
+    "scores_mean": 3.5,
+    "pf_mean": 3.071,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

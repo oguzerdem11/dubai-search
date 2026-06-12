@@ -1,0 +1,187 @@
+{
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:45:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html",
+    "websearch_queries": [
+      "\"Escan Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Escan Tower\" reddit dubai apartment review",
+      "\"Escan Tower\" dubai expat forum review",
+      "\"Escan Tower\" \"site:youtube.com\" tour review",
+      "\"Escan Tower\" Dubai Marina maintenance management complaint",
+      "\"Escan Tower\" dubai living tenant review pros cons",
+      "\"Escan Tower\" Dubai Marina parking elevator noise",
+      "\"Escan Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.2,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Escan Tower, Dubai Marina'nın ana yolundan (Sheikh Zayed Yolu) hemen sapan konumda; bu sayede sakinler 'Marina trafiğine takılmıyorsunuz, büyük artı' diyor. Bina girişinde 24 saat açık market var, Marina yürüyüş yoluna 100 metreden yakın, metro/tramvay 5-10 dakika yürüme. Konum ve fiyat/performans en güçlü yanı: 'diğer kulelere göre çok iyi fiyat', 'temiz ve sakin, çoğunlukla Avrupalılar, asansörler kalabalık değil' yorumları var.\n\nEn kritik konu yönetim değişikliği. Yeni yönetim (Saga Management) gelmeden önceki yorumlar kötü: 'bina eski ve bakımsız, lobilerde ve dairelerde her yerde küf', '4 asansörden 2'si çalışmıyor, yönetim 2 hafta ilgilenmedi'. Saga geldikten sonra ciddi düzeltme yapılmış: yeni soğutma sistemi, yeni havuz (cankurtaranlı), yeni güvenlik, kapalı devre kamera ve kartlı giriş, günlük temizlik, yeni lobi, yeni bakım ekibi ve '90 aile kalacak şekilde bekarların çıkarılması'. Bir sakin (2024): '6 ayda tek hamamböceği görmedim, bina çok temiz, 3 kez ilaçlama yaptılar.'\n\nKüf/böcek geçmişi nedeniyle dikkatli olunmalı: eski yorumlarda küf ve eski bakım sorunu net görünüyor, yeni yönetim düzeltmiş görünse de gezide bizzat teyit gerekiyor. Evcil hayvan politikası için net kanıt yok — bina yönetimine kedi izni mutlaka sorulmalı (3 kedi için kritik). Otopark kapalı ama bir kaynak 'otopark yerleri çok küçük' diyor.",
+  "overall_assessment": "Escan Tower, yeni yönetim (Saga Management) altında ciddi şekilde toparlanmış, konumu ve fiyatı çok iyi bir Marina binası. Eski dönemde küf ve bakımsızlık şikayetleri vardı; yeni yönetim soğutma, havuz, güvenlik, lobi ve günlük temizliği yenilemiş, 2024 yorumunda hiç hamamböceği görülmediği belirtiliyor. PF puanı 3.2/5 (12 yorum) — ortalama; eski/yeni yorumların karışımı bu puanı aşağı çekiyor. Konum (SZR'ye direkt çıkış, Marina yürüyüşüne 100m, zemin katta 24 saat market) ve fiyat/performans en güçlü yanları. Küf geçmişi ve evcil hayvan politikası gezide bizzat teyit edilmeli.",
+  "developer": "Escan Investments",
+  "year_completed": 2016,
+  "developer_year": "Escan Investments (2016) — 32 katlı, ~397 daire. 2005'te duyuruldu, 2009 krizinde durdu, 2012'de yeniden başlandı, Ağustos 2016'da tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "dedicated covered parking",
+          "source": "https://www.bayut.com/buildings/escan-marina-tower/"
+        },
+        {
+          "quote": "Parking spaces are reported to be too small",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-escan-tower"
+        },
+        {
+          "quote": "Great and easy access from Sheik Sayed Road, better than average Marina area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet politikası için çelişkili/kesin olmayan bilgi — bina yönetimine teyit gerekli.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-escan-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "In 6 months I haven't found one cockroaches, the building is very clean they already did 3 pest controls.",
+          "source": "https://famproperties.com/reviews/escan-tower"
+        },
+        {
+          "quote": "The building is pretty old and not well maintained, with mold everywhere in the lobbies and in the apartments",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-escan-tower"
+        },
+        {
+          "quote": "Daily cleaning ... New maintenance staff (SAGA Management took over)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services are available for residents and visitors",
+          "source": "https://www.bayut.com/buildings/escan-marina-tower/"
+        },
+        {
+          "quote": "New security, CCTV and access ... New lobby",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        },
+        {
+          "quote": "Security are also very friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's a 24 hours supermarket right below the building, beach, marina, mall, and metro are within 5-10 minutes walk.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        },
+        {
+          "quote": "Less than 100m access to a Marina walk to enjoy Marina and its views/vibes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very clean and good calm, people, mostly europeans also not crowded elevators :)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        },
+        {
+          "quote": "All Batchelor thrown out with 90 families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+        },
+        {
+          "quote": "New access cards have limited access to illegal tenants",
+          "source": "https://famproperties.com/reviews/escan-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni yönetim binayı yeniledi",
+      "body": "Saga Management binayı devraldıktan sonra yeni soğutma sistemi, yeni havuz (cankurtaranlı), yeni güvenlik, kapalı devre kamera + kartlı giriş, günlük temizlik, yeni lobi ve yeni bakım ekibi getirildi. Bekar kiracılar çıkarılıp 90 aile yerleştirildi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve trafik avantajı",
+      "body": "Bina Sheikh Zayed Yolu'na direkt çıkışta; sakinler Marina trafiğine takılmadıklarını söylüyor. Zemin katta 24 saat market, Marina yürüyüş yoluna 100m'den yakın, metro/tramvay 5-10 dk yürüme.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-escan-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Geçmiş küf sorunu",
+      "body": "Eski yönetim döneminde lobilerde ve dairelerde 'her yerde küf' şikayeti vardı, bina bakımsız tanımlanmıştı. Yeni yönetim düzeltmiş görünse de gezide küf/rutubet bizzat kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-escan-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Geçmiş asansör arızaları",
+      "body": "Eski yorumlarda '4 asansörden 2'si çalışmıyor, yönetim 2 hafta ilgilenmedi' deniyor. Yeni yorumlar asansörlerin çalıştığını söylüyor ama gezide teyit gerekli.",
+      "source_url": "https://famproperties.com/reviews/escan-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

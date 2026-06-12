@@ -1,0 +1,151 @@
+{
+  "building_name": "Chaimaa Avenue 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T11:05:53Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-chaimaa-avenue-2.html",
+    "websearch_queries": [
+      "\"Chaimaa Avenue 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Chaimaa Avenue 2\" reddit dubai apartment review",
+      "\"Chaimaa Avenue 2\" dubai expat forum review",
+      "\"Chaimaa Avenue 2\" \"site:youtube.com\" tour review",
+      "\"Chaimaa Avenue 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Chaimaa Avenue 2\" dubai living tenant review pros cons",
+      "\"Chaimaa Avenue 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Chaimaa Avenue 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Chaimaa Avenue 2, Jumeirah Village Circle (JVC) bölgesinde 2022 yılında bitmiş, 6 katlı küçük ve yeni bir bina. Geliştiricisi Chaimaa Holding (Deval Real Estate). Binanın kendisine ait sakin yorumu PropertyFinder'da neredeyse hiç yok; sitedeki 4.6/5 puan aslında bina değil bölge (JVC) için verilmiş genel yorumlardan geliyor — yani bu puanı 'bu binada oturanların görüşü' diye okumamak lazım. Sakinler bölgeyi 'sakin, huzurlu, parklar ve marketler bol, güvenli ve sıcak bir mahalle' diye övüyor; tek tekrar eden şikayet yoğun saatlerdeki trafik ve binadan az giriş-çıkış noktası.\n\nBina yeni olduğu için koku/böcek/küf konusunda olumsuz bir kayıt bulunamadı, ama bunu 'temiz' diye kesin söyleyemeyiz — sadece şikayet yok, doğrulanmış olumlu da yok. Bodrumda otopark var ve dairelere otopark dahil; havuz, spor salonu, hamam, sinema, çocuk oyun alanı gibi olanaklar tanıtımda geçiyor.\n\nEn kritik eksik: kedi/köpek izni netleşmedi. Bir tatil kiralama ilanı 'evcil hayvan yasak' yazmış ama bu o ilana özel olabilir; bölge genel olarak evcil hayvan dostu görünse de 3 kedi için bina yönetiminden YAZILI teyit almadan karar verilmemeli. Ayrıca bu bina iş yerine (Mazaya BB1, JLT) Marina'dan daha uzakta — JVC iç bölge, mesafe ölçülmeli.",
+  "overall_assessment": "Yeni (2022), küçük ve sessiz bir JVC binası; bölge yaşam kalitesi yüksek görünüyor ancak binaya özel sakin yorumu pratikte yok, dolayısıyla bakım/koku/güvenlik gibi kritik başlıklarda elimizde doğrulanmış kanıt zayıf. Otopark olumlu, evcil hayvan politikası belirsiz ve iş yerine mesafe Marina'ya göre dezavantajlı — gezide bina yönetiminden pet izni ve bakım durumu mutlaka teyit edilmeli.",
+  "developer": "Chaimaa Holding Ltd (Deval Real Estate Development)",
+  "year_completed": 2022,
+  "developer_year": "Chaimaa Holding Ltd / Deval Real Estate Development (2022). Müteahhit: Highstar Contracting, mimar: Datum Engineering Consultants.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The basement level is designated for parking. Individual units include parking spaces.",
+          "source": "https://propsearch.ae/dubai/chaimaa-avenue-2"
+        },
+        {
+          "quote": "Residents use basement parking in Chaimaa Avenue Residences. Guests and visitors can park their vehicles outside the building.",
+          "source": "https://www.bayut.com/buildings/chaimaa-avenue/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Lots of pets (community note in JVC area reviews).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-chaimaa-avenue-residences-chaimaa-avenue-2"
+        },
+        {
+          "quote": "one vacation rental listing for a 2-bedroom apartment in Chaimaa Avenue 2 notes 'Pets are not allowed,' but this may be specific to that particular listing rather than the entire building.",
+          "source": "https://www.booking.com/hotel/ae/luxurious-2-bedrooms-w-city-view.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina 2022'de tamamlanmış; koku, böcek, hamamböceği veya küf ile ilgili herhangi bir sakin şikayeti web aramalarında bulunamadı (şikayet yok, ama doğrulanmış olumlu da yok).",
+          "source": "https://propsearch.ae/dubai/chaimaa-avenue-2"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Nice, peaceful and calm location. Lots of parks, supermarkets, restaurant options.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-chaimaa-avenue-residences-chaimaa-avenue-2"
+        },
+        {
+          "quote": "You'll find a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-chaimaa-avenue-residences-chaimaa-avenue-2"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-chaimaa-avenue-residences-chaimaa-avenue-2"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022)",
+      "body": "Chaimaa Holding / Deval tarafından 2022'de tamamlanmış 6 katlı küçük bina; havuz, spor salonu, hamam, sinema, çocuk oyun alanı gibi olanaklar mevcut.",
+      "source_url": "https://propsearch.ae/dubai/chaimaa-avenue-2"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark dairelere dahil",
+      "body": "Bodrum otoparkı var ve bireysel daireler otopark yeri içeriyor.",
+      "source_url": "https://propsearch.ae/dubai/chaimaa-avenue-2"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan izni belirsiz — teyit şart",
+      "body": "Binaya özel kedi/köpek politikası doğrulanamadı. Bir kiralama ilanı 'evcil hayvan yasak' yazmış. 3 kedi için bina yönetiminden YAZILI teyit alınmadan ilerlenmemeli.",
+      "source_url": "https://www.booking.com/hotel/ae/luxurious-2-bedrooms-w-city-view.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder'daki 4.6/5 puan bina değil JVC bölgesi için verilmiş genel yorumlardan geliyor; bakım/koku/güvenlik gibi başlıklarda binaya özel doğrulanmış kanıt zayıf.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-chaimaa-avenue-residences-chaimaa-avenue-2"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "building_name": "Rimal 3",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T14:01:06Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-best-price-in-town-spacious-and-modern-interiors-rimal-3.html",
+    "websearch_queries": [
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" reddit dubai apartment review",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" dubai expat forum review",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" \"site:youtube.com\" tour review",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" dubai living tenant review pros cons",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" Jumeirah Beach Residence parking elevator noise",
+      "\"Best Price in Town | Spacious and Modern Interiors | Rimal 3\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Rimal 3, JBR'nin (deniz kenarı, plaj ve 'The Walk' yürüyüş caddesi) içindeki Rimal kümesinin 6 kulesinden biri. Dubai Properties ve TECOM Group tarafından yapılmış, 2007'de tamamlanmış 40 katlı bir kule. Konum olarak çok canlı: plaja yürüme mesafesi, hemen yanında Carrefour, onlarca restoran ve tramvay/metro bağlantısı var. Her daireye ait ücretsiz kapalı (yer altı) otopark, havuz, spor salonu, çocuk oyun alanı, 7/24 kapalı devre kameralı güvenlik ve 7/24 resepsiyon mevcut. Kedi/köpek izinli (bina yönetimine teyit ettirin).\n\nEn büyük dikkat noktası: Bu kulede çok sayıda günlük/tatil kiralık daire var (Vacation Bay, Happy Season gibi şirketler işletiyor). Bu yüzden komşuların bir kısmı sürekli değişen turistler olabilir — uzun süre oturacak bir aile için bu, sessizlik ve mahremiyet açısından dezavantaj. Tatil kiralığı kalan bir misafirin TripAdvisor yorumu da yönetim/servis tarafının zayıf olabileceğine işaret ediyor: '3 günlük konaklamamız boyunca konuşabileceğimiz hiçbir görevli yoktu', bozuk kapı kolu, bazı yatak odalarında soğutmayan klima gibi şikayetler var. Ancak bu bir tatil kiralığı deneyimi; uzun dönem kiracı yönetimi farklı olabilir.\n",
+  "overall_assessment": "Rimal 3, deniz kenarı konumu, zengin olanakları (havuz, spor salonu, ücretsiz yer altı otoparkı, 7/24 resepsiyon ve güvenlik), kedi/köpek izni ve canlı çevresiyle konum açısından güçlü bir JBR kulesi. Başlıca zayıflık, kulede yoğun tatil/günlük kiralık daire bulunması nedeniyle geçici komşu profili ve bir tatil misafirinin bildirdiği zayıf servis/küçük bakım kusurları. Koku/böcek dair şikayet bulunamadı, yine de yerinde teyit şart.",
+  "developer": "Dubai Properties (TECOM Group ile)",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties ve TECOM Group (2007). Rimal kümesi 2004'te başlatılıp 2007'de tamamlandı; Rimal 3 için bazı kaynaklar 2006 da diyor. 40 katlı, 133 m.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Every apartment in Rimal 3 comes with free parking space (underground facilities)",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "Rimal - JBR offers a huge parking area where all the apartments have specific parking spaces; penthouse owners get 2 spaces",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "parking is the biggest challenge in JBR, as it's almost always paid and tickets are expensive (misafir/ziyaretçi otoparkı için geçerli)",
+          "source": "https://www.bayut.com/mybayut/rent-apartments-jbr/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "Pets are allowed in Rimal JBR",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "JBR is known for being pet-friendly, but always confirm with the building management before renting",
+          "source": "https://www.bayut.com/mybayut/rent-apartments-jbr/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pest/smell complaints mentioned in the building guide",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "No resident complaints about pests, odors, or maintenance issues mentioned",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Tatil kiralığı yorumunda koku/böcek şikayeti YOK (sadece servis ve klima şikayeti)",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "On-site: 24-hour concierge",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "24-hour security with CCTV surveillance",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining, JBR Beach and Bluewaters, ideal for evening walks along the waterfront",
+          "source": "https://www.bayut.com/mybayut/rent-apartments-jbr/"
+        },
+        {
+          "quote": "Nearby: Restaurants (Pier 7, The Talk, Cheesecake Factory), Carrefour 1 minute away, JBR Beach 7-minute walk; The Walk shopping street with numerous restaurants",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Rimal 3 is one of the prime locations in JBR with the beach, The Walk and numerous entertainment and dining outlets within a stone's throw",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Diverse unit sizes and waterfront luxury positioning suggest appeal to families, professionals and affluent individuals",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Many apartments in JBR come fully furnished, ideal for expats and short-term residents; close to Marina and Palm enhances appeal for tourists",
+          "source": "https://www.bayut.com/mybayut/rent-apartments-jbr/"
+        },
+        {
+          "quote": "Vacation Bay / 'JBR apartments by Happy Season' gibi günlük kiralık işletmeleri Rimal 3'te aktif — geçici/turist komşu profili",
+          "source": "https://www.agoda.com/vacation-bay-jumeirah-beach-residence-rimal-3/hotel/dubai-ae.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Ücretsiz yer altı otoparkı",
+      "body": "Her daireye ait ücretsiz kapalı otopark var (JBR'de ziyaretçi otoparkı ücretli ve zor olsa da sakin otoparkı dahil).",
+      "source_url": "https://www.bayut.com/buildings/rimal-3/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + 7/24 resepsiyon ve kameralı güvenlik",
+      "body": "Bina kedi/köpek izinli; havuz, spor salonu, çocuk oyun alanı, 7/24 resepsiyon ve kapalı devre kameralı güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/rimal/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, plaja yürüme mesafesi konum",
+      "body": "JBR'nin 'The Walk' caddesi, plaj (7 dk yürüme), Carrefour (1 dk), onlarca restoran ve tramvay/metro yakın.",
+      "source_url": "https://www.bayut.com/mybayut/rent-apartments-jbr/"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun tatil/günlük kiralık — geçici komşu profili",
+      "body": "Kulede Vacation Bay, Happy Season gibi günlük kiralık işletmeleri aktif. Uzun dönem oturacak aile için sürekli değişen turist komşular sessizlik/mahremiyet açısından dezavantaj olabilir.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Servis/bakım şikayeti (tatil misafiri)",
+      "body": "Bir tatil kiralığı misafiri: '3 günlük konaklama boyunca konuşabileceğimiz görevli yoktu', bozuk kapı kolu, bazı yatak odalarında soğutmayan klima. Tatil kiralığı deneyimi olsa da yönetim/servis tarafına dikkat.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076868,
+    "lng": 55.134292
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

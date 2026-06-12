@@ -1,0 +1,174 @@
+{
+  "building_name": "Soho Palm Jumeirah",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:52:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html",
+    "websearch_queries": [
+      "\"Soho Palm Jumeirah\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Soho Palm Jumeirah\" reddit dubai apartment review",
+      "\"Soho Palm Jumeirah\" dubai expat forum review",
+      "\"Soho Palm Jumeirah\" \"site:youtube.com\" tour review",
+      "\"Soho Palm Jumeirah\" Palm Jumeirah maintenance management complaint",
+      "\"Soho Palm Jumeirah\" dubai living tenant review pros cons",
+      "\"Soho Palm Jumeirah\" Palm Jumeirah parking elevator noise",
+      "\"Soho Palm Jumeirah\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Soho Palm Jumeirah, Palm Jumeirah'ın gövde (trunk) kısmında, Palm West Beach kıyısında 2019 sonunda tamamlanmış 10 katlı, sadece ~58 daireli küçük ve lüks bir bina. NYC Holdings Limited tarafından yapıldı. Düşük daire sayısı ve premium konumu sayesinde kalabalık kulelere göre çok daha sakin ve özel bir yaşam sunuyor; deniz, plaj kulüpleri, sahil yürüyüş yolu ve şık kafe-restoranlar yürüme mesafesinde.\n\nÖnemli uyarı: PropertyFinder'da bu binaya ait yorum yok — bulunan 5 yorumun tamamı genel Palm Jumeirah bölgesi hakkında, bina özelinde değil. Yani bakım, böcek/koku, asansör gibi bina-içi konularda sakin geri bildirimi DOĞRULANAMADI. Sahil reklam metinlerine göre kapalı (yer altı) otopark her daireye en az bir yer, 7/24 kamera+güvenlik, resepsiyon/ön büro, havuz ve spor salonu mevcut ve bina kedi/köpek izinli olarak tanıtılıyor; ancak bunlar pazarlama kaynaklı, bağımsız sakin teyidi yok.\n",
+  "overall_assessment": "Soho Palm Jumeirah, 2019'da NYC Holdings tarafından tamamlanmış, yer altı otoparkı, havuz, spor salonu, 7/24 güvenlik ve resepsiyonu bulunan, kedi/köpek izinli küçük (58 daireli) premium bir bina. Olanaklar ve konum güçlü; ana zayıflık binaya özel sakin yorumunun bulunmaması (tüm PF yorumları bölge geneli) ve Palm Jumeirah'ın bilinen ulaşım/trafik kısıtı ile yüksek yaşam maliyeti. Böcek/koku gibi kritik konular kanıtla doğrulanamadığından gezide yerinde kontrol şart.",
+  "developer": "NYC Holdings Limited",
+  "year_completed": 2019,
+  "developer_year": "NYC Holdings Limited (2019, Q4)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Soho Palm Jumeirah offers underground parking, maintenance, and security; at least one parking space per apartment unit.",
+          "source": "https://www.bayut.com/buildings/soho-palm/"
+        },
+        {
+          "quote": "Underground parking; all units are offered with parking spaces.",
+          "source": "https://propsearch.ae/dubai/soho-palm-jumeirah"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Soho Palm Dubai is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/soho-palm/"
+        },
+        {
+          "quote": "Pet-friendly building.",
+          "source": "https://famproperties.com/reviews/soho-apartments"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel sakin yorumu bulunamadı; koku/böcek/küf şikayetine dair kanıt yok (yeni, 2019, düşük yoğunluklu bina).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+        },
+        {
+          "quote": "The search results provided building information but did not include specific resident reviews about pest control issues.",
+          "source": "https://www.bayut.com/buildings/soho-palm/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Front desk services available; 24-hour CCTV surveillance and security guards.",
+          "source": "https://www.bayut.com/buildings/soho-palm/"
+        },
+        {
+          "quote": "24-hour security and concierge services.",
+          "source": "https://propsearch.ae/dubai/soho-palm-jumeirah"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Location on Palm West Beach with many boardwalk cafes and restaurants right on the beach.",
+          "source": "https://www.bayut.com/buildings/soho-palm/"
+        },
+        {
+          "quote": "The lifestyle here is very polished, with some of the most posh restaurants, beach clubs, gyms and cafés within the Palm's reach... but it can feel a bit isolated compared to the more lively areas of the city.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Palm Jumeirah is a place you live if you only prefer premium living, the one percent... perfect for luxury, views and that iconic waterfront lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+        },
+        {
+          "quote": "The area is well maintained, secure, and perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina birden çok emlak kaynağında kedi/köpek izinli (pet-friendly) olarak tanıtılıyor — 3 kedili hane için olumlu sinyal, ancak bina yönetiminden yazılı teyit alınmalı.",
+      "source_url": "https://www.bayut.com/buildings/soho-palm/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve düşük yoğunluklu bina",
+      "body": "2019 sonunda tamamlanmış, sadece ~58 daireli 10 katlı küçük bina. Düşük yoğunluk + yenilik genelde daha az bakım/böcek sorunu demek.",
+      "source_url": "https://propsearch.ae/dubai/soho-palm-jumeirah"
+    },
+    {
+      "kind": "green",
+      "title": "Yer altı otopark + 7/24 güvenlik + resepsiyon",
+      "body": "Her daireye en az bir kapalı otopark yeri, 7/24 kamera ve güvenlik, ön büro/resepsiyon ve havuz+spor salonu mevcut (kaynak: pazarlama sayfaları, sakin teyidi yok).",
+      "source_url": "https://www.bayut.com/buildings/soho-palm/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder'daki 5 yorumun tamamı Palm Jumeirah bölgesi geneli — bina özelinde bakım, koku, asansör veya yönetim hakkında bağımsız sakin geri bildirimi bulunamadı. Gezide bunlar yerinde kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+    },
+    {
+      "kind": "red",
+      "title": "Ulaşım zayıf + yüksek maliyet",
+      "body": "Palm Jumeirah'da metro yok, sakinler araba/taksiye bağımlı, giriş-çıkış noktalarında trafik sıkışıyor; kira ve günlük masraflar premium seviyede.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-soho-palm-jumeirah.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 5,
+    "pf_review_count": 5,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=5 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

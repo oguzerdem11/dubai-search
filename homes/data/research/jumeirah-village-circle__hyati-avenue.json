@@ -1,0 +1,166 @@
+{
+  "building_name": "Hyati Avenue",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:30:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-avenue.html",
+    "websearch_queries": [
+      "\"Hyati Avenue\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hyati Avenue\" reddit dubai apartment review",
+      "\"Hyati Avenue\" dubai expat forum review",
+      "\"Hyati Avenue\" \"site:youtube.com\" tour review",
+      "\"Hyati Avenue\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hyati Avenue\" dubai living tenant review pros cons",
+      "\"Hyati Avenue\" Jumeirah Village Circle parking elevator noise",
+      "\"Hyati Avenue\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": 3.1,
+    "staff_security": 4.0,
+    "gym_pool": 3.0,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 2.0,
+    "traffic_accessibility": 2.0,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Hyati Avenue, JVC District 14'te bulunan 6 katlı, görece yeni (2020) bir bina. Aurora Real Estate Development yaptı; 103 daire ve 19 müstakil ev (townhouse) içeriyor. Mimari kaliteli, ferah planlı, balkonlu daireler olarak öne çıkıyor. Kedi/köpek izinli, bodrum otoparkı, açık havuz, spor salonu, çocuk oyun alanı, resepsiyonlu lobi ve 7/24 kapalı devre kamera var. 3 kedi için pet politikası uygun görünüyor.\n\nDikkat edilmesi gereken nokta: bina özelinde sakin yorumu neredeyse YOK (PropertyFinder'da 0 yorum, sadece bölge kategori puanları mevcut). Bu yüzden koku/böcek/küf gibi kritik konularda KANIT TOPLANAMADI — gezide bizzat kontrol şart. JVC bölgesi genelinde sakinler en çok trafiği (çıkış darlığı, yoğun saat sıkışması) ve metro olmamasını şikayet ediyor; PropertyFinder bölge puanlarında huzur/sessizlik 2.0 ve trafik erişimi 2.0 düşük çıkıyor. Bina bakım puanı 3.1 ile orta.\n\nİyi yanı: güvenlik/personel 4.0, aile dostu 4.0, yeni bina olması ve makul kira (stüdyo ~45 bin, 1+1 ~65 bin AED). Bölge aileler için sakin ve güvenli kabul ediliyor. Ancak iş yeri Mazaya BB1 (JLT) JVC'ye Marina'dan daha uzak — mesafe ayrıca hesaplanmalı. Bina özelinde böcek/koku verisi olmadığı için gezide drenajı koklamak, asansör sayısını ve otopark havalandırmasını görmek gerekiyor.",
+  "overall_assessment": "Hyati Avenue 2020 yapımı, Aurora geliştirmesi, kaliteli finisajlı, kedi/köpek izinli, otopark-havuz-spor salonu-resepsiyonlu bir JVC binası. Bina özelinde sakin yorumu olmadığından koku/böcek riski doğrulanamadı; bölge geneli trafik ve metro eksikliğinden şikayetçi, bakım orta (3.1), güvenlik ve aile dostluğu iyi (4.0). Lively bölge tercihi açısından JVC, Marina/JBR kadar canlı değil; aile-odaklı ve daha sakin bir bölge.",
+  "developer": "Aurora Real Estate Development",
+  "year_completed": 2020,
+  "developer_year": "Aurora Real Estate Development (Al Rimal Development ortaklığıyla), 2020 yılında tamamlandı. Mimari tasarım LACASA Architects & Engineering. İnşaat Kasım 2017'de başladı, Mart 2020'de teslim edildi.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find basement parking in Hyati Avenue, JVC Dubai. The substructure contains two basement levels which are used for parking.",
+          "source": "https://www.bayut.com/buildings/hyati-avenue/"
+        },
+        {
+          "quote": "Guest Parking: 3.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-avenue.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are welcome in Hyati Avenue",
+          "source": "https://www.bayut.com/buildings/hyati-avenue/"
+        },
+        {
+          "quote": "Pets are welcome in Hyati Avenue.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/aurora-real-estate-development/hyati-avenue"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "spacious lobby with concierge services",
+          "source": "https://www.bayut.com/buildings/hyati-avenue/"
+        },
+        {
+          "quote": "24-hour CCTV video surveillance for security purposes with regular maintenance services",
+          "source": "https://www.bayut.com/buildings/hyati-avenue/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Peace and Quiet: 2.0/5; Traffic Accessibility: 2.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-avenue.html"
+        },
+        {
+          "quote": "The Jumeirah Village Circle area is ideal for families since it is secure, tranquil, and dynamic.",
+          "source": "https://harperwellington.com/communities/hyati-avenue-jumeirah-village-circle-(jvc)"
+        },
+        {
+          "quote": "there is no metro station near the building. Residents may need to use taxis or rideshares",
+          "source": "https://dubaimls.ae/blog/hyati-avenue-jumeirah-village-circle-dubai/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Child Friendly: 4.0/5; Staff/Security: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-avenue.html"
+        },
+        {
+          "quote": "appeals to families, young professionals, and investors because it is more affordable than central areas in Dubai",
+          "source": "https://harperwellington.com/communities/hyati-avenue-jumeirah-village-circle-(jvc)"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina resmi olarak evcil hayvan kabul ediyor — 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/hyati-avenue/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2020) + resepsiyonlu lobi",
+      "body": "Aurora yapımı, 2020 teslim, kaliteli finisaj, resepsiyon hizmeti, 7/24 kapalı devre kamera, bodrum otoparkı.",
+      "source_url": "https://www.bayut.com/buildings/hyati-avenue/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde sakin yorumu yok — koku/böcek doğrulanamadı",
+      "body": "PropertyFinder'da 0 bina yorumu var. Koku/böcek/küf riski hakkında kanıt toplanamadı; gezide drenaj, otopark havalandırması ve asansör mutlaka kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-avenue.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği ve metro yok",
+      "body": "JVC sakinleri yoğun saat trafiği ve dar çıkıştan şikayetçi; yakında metro yok. PF bölge puanı: huzur 2.0, trafik erişimi 2.0.",
+      "source_url": "https://dubaimls.ae/blog/hyati-avenue-jumeirah-village-circle-dubai/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.046403884887695,
+    "lng": 55.201812744140625
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.606,
+    "scores_mean": 4.0,
+    "pf_mean": 3.014,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.61 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

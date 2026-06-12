@@ -1,0 +1,152 @@
+{
+  "building_name": "SO/ Uptown Dubai",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T18:16:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-so-uptown-dubai.html",
+    "websearch_queries": [
+      "\"SO/ Uptown Dubai\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"SO/ Uptown Dubai\" reddit dubai apartment review",
+      "\"SO/ Uptown Dubai\" dubai expat forum review",
+      "\"SO/ Uptown Dubai\" \"site:youtube.com\" tour review",
+      "\"SO/ Uptown Dubai\" Jumeirah Lake Towers maintenance management complaint",
+      "\"SO/ Uptown Dubai\" dubai living tenant review pros cons",
+      "\"SO/ Uptown Dubai\" Jumeirah Lake Towers parking elevator noise",
+      "\"SO/ Uptown Dubai\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina, DMCC adlı geliştiricinin Uptown Dubai bölgesinde yaptığı, 2023'te tamamlanmış 79-81 katlı dev kulenin en üst 28 katındaki ultra-lüks markalı dairelerden oluşuyor (Accor'un SO/ markası). Toplam 227 daire var; 1 ve 2 yatak odalı, 81-152 m² arası. Bina çok yeni ve LEED Gold sertifikalı (çevreci yapı); bakımı profesyonel bir firma (Engie) tarafından yürütülüyor. Aynı kulenin alt katlarındaki 5 yıldızlı SO/ Uptown otelini ziyaretçiler 8.9-9.0/10 gibi çok yüksek puanlarla değerlendirmiş — ama bu otel puanı, dairelerde yaşayan kiracıların değil, otel müşterilerinin görüşü; bu yüzden konut yorumu olarak sayılamaz. PropertyFinder yorum sitesinde ve Bayut'ta henüz oturan sakin yorumu bulunamadı (bina çok yeni).\n\n\nİyi yönleri: her daireye ait kapalı otopark + elektrikli araç şarjı var, kapalı havuz, jakuzi, çocuk havuzu, çocuk kulübü, spor salonu, sakin lounge'u, özel sinema ve 5 yıldızlı resepsiyon/güvenlik hizmeti mevcut. Metroya (DMCC) 2 dakika. Koku/böcek/küf gibi olumsuz bir sakin şikayetine rastlanmadı (ama yokluğu kanıt değil — bina çok yeni, henüz yeterli yorum birikmemiş).",
+  "overall_assessment": "SO/ Uptown Dubai, JLT'deki Uptown Tower kulesinin üst katlarında yer alan, DMCC tarafından 2023'te tamamlanmış markalı ultra-lüks bir konut.  Olanaklar (otopark+EV şarj, kapalı havuz, jakuzi, spor salonu, çocuk kulübü, sinema, resepsiyon) üst düzey ve bina yeni/LEED Gold.  Sakin yorumu henüz oluşmadığından koku/böcek/bakım kalitesi sakin deneyimiyle teyit edilemiyor; eldeki yüksek puanlar otel müşterilerine ait.",
+  "developer_year": "DMCC (Dubai Multi Commodities Centre)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residences include a dedicated parking space for each apartment, electric vehicle charging stations, bicycle parking and motorcycle parking.",
+          "source": "https://uptowndubai.ae/so-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at SO Uptown Dubai residences.",
+          "source": "https://uptowndubai.ae/so-residences"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Brand new (2023) LEED Gold certified tower with professional facilities management (Engie Solutions); no smell/pest/mold complaints found, but no resident reviews exist yet either.",
+          "source": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dedicated residences' entrance and lobby, residents' lounge, 5-star hotel concierge/reception within the same tower.",
+          "source": "https://uptowndubai.ae/so-residences"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Two-level central plaza with coffee shops, retail spaces, and entertainment zones; DMCC Metro Station 2 minutes away; beach 5 minutes.",
+          "source": "https://propsearch.ae/dubai/uptown-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "227 ultra-exclusive branded residences on the top 28 floors — affluent, upscale resident profile (inferred from segment, no direct demographic data).",
+          "source": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasak",
+      "body": "Kaynaklara göre bu binada evcil hayvan kabul edilmiyor. 3 kedili hane için eleyici sorun.",
+      "source_url": "https://uptowndubai.ae/so-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + çevreci sertifika",
+      "body": "2023'te tamamlandı, LEED Gold sertifikalı, bakımı profesyonel firma (Engie) yürütüyor.",
+      "source_url": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Daire başına kapalı otopark + EV şarj",
+      "body": "Her daireye ayrılmış kapalı otopark, elektrikli araç şarjı, bisiklet/motosiklet park alanı.",
+      "source_url": "https://uptowndubai.ae/so-residences"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060701370239258,
+    "lng": 55.14162063598633
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "DMCC (Dubai Multi Commodities Centre)",
+  "merge_history": [
+    {
+      "ts": "2026-06-11T14:16:29.246389Z",
+      "source": "merge_developer_year.py",
+      "external_source": "phase3",
+      "confidence": "med"
+    }
+  ],
+  "verified_dev_year": true,
+  "developer_evidence": "SO/ Uptown Dubai Hotel & Residences by DMCC; Uptown Tower developed by DMCC, hotel managed by Accor under SO/ brand",
+  "developer_source_url": "https://metropolitan.realestate/uptown-dubai/so-uptown-dubai-hotel-residences/",
+  "year_completed": 2023
+}

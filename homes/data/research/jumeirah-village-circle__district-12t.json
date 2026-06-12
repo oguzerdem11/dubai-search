@@ -1,0 +1,123 @@
+{
+  "building_name": "District 12T",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T12:09:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html",
+    "websearch_queries": [
+      "\"District 12T\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"District 12T\" reddit dubai apartment review",
+      "\"District 12T\" dubai expat forum review",
+      "\"District 12T\" \"site:youtube.com\" tour review",
+      "\"District 12T\" Jumeirah Village Circle maintenance management complaint",
+      "\"District 12T\" dubai living tenant review pros cons",
+      "\"District 12T\" Jumeirah Village Circle parking elevator noise",
+      "\"District 12T\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "ÖNEMLİ UYARI: 'District 12T' tek bir bina (kule) DEĞİL — Jumeirah Village Circle içinde bir alt-bölge (district). Yapılan araştırmada (propsearch.ae teyitli) bu bölgede 112 farklı bina/proje olduğu, farklı geliştiriciler (Imtiaz, Pantheon, Ellington vb.) tarafından yapıldığı görüldü. Yani buraya tek bir 'bina değerlendirmesi' vermek mümkün değil — hangi binadaki daire olduğu netleşmeden otopark, koku/böcek, asansör, resepsiyon gibi binaya özel hiçbir kritere güvenilir puan verilemez. Bayut'ta 'district-12t' diye bir bina sayfası yok (404 döndü), PropertyFinder bina sayfasında da binaya özel hiç yorum yok (0 yorum).\n\nEldeki tek gerçek veri JVC bölgesinin GENEL sakin yorumları: bölge sakin, yeşil ve yürünebilir; her kilometrede bir park var; kedi/köpek izinli alanlar bol ('lots of pets', 'dog-friendly spots'); Circle Mall, marketler ve restoranlar bölge içinde — günlük ihtiyaç için dışarı çıkmaya gerek yok. Olumsuz tarafı: giriş/çıkış noktaları dar olduğu için yoğun saatlerde trafik ağır, ve sürekli inşaat var (bazı alt-bölgeler tozlu/gürültülü). Bir sakin 'evler ödenen kiraya göre fazla küçük, bölge çok pahalılaştı, taşınmayı düşünüyorum' demiş.\n\nKARAR: Bu kayıt binaya özel araştırma için YETERSİZ. Gezi/karar öncesi ilanın HANGİ binada olduğu netleştirilmeli, sonra o spesifik bina (ör. Belgravia Heights, Binghatti, Pantheon Elysee vb.) ayrıca araştırılmalı.",
+  "overall_assessment": "District 12T, JVC'nin bir alt-bölgesidir, tek bina değildir; içinde onlarca farklı geliştiricinin binası vardır. Binaya özel hiçbir doğrulanmış yorum/puan bulunamadı (PF 0 bina yorumu, Bayut bina sayfası 404). Sadece JVC topluluk yorumları mevcut: sakin, yeşil, kedi/köpek dostu, bölge-içi market/restoran/Circle Mall avantajlı; ancak yoğun saat trafiği ve sürekli inşaat dezavantaj. Bina-seviyesi karar için ilanın spesifik binası belirlenip ayrıca araştırılmalıdır.",
+  "developer": "Nakheel (JVC ana/master geliştirici); District 12T içindeki binalar çeşitli alt-geliştiriciler (Imtiaz, Pantheon, Ellington vb.) tarafından yapılmış — tek geliştirici yok",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Nakheel JVC master plan geliştiricisi; District 12T tek bina olmadığı için tek bir tamamlanma yılı yok (bölgedeki binalar 2021 sonrası tamamlanıyor)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... So many food options... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... calm and peaceful atmosphere, making it a great place to live... family-friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tek bina değil — alt-bölge",
+      "body": "'District 12T' JVC içinde 112 binalı bir alt-bölge. Bayut bina sayfası 404, PF'de binaya özel 0 yorum. Binaya özel hiçbir kritere güvenilir puan verilemez; ilanın spesifik binası belirlenmeli.",
+      "source_url": "https://propsearch.ae/dubai/jvc-district-12"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun saat trafiği + sürekli inşaat",
+      "body": "Sakinler JVC giriş/çıkış noktalarının dar olması nedeniyle sabah/akşam ağır trafik ve bölgede durmayan inşaat (toz/gürültü) şikayeti yapıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu, yeşil ve yürünebilir",
+      "body": "Her kilometrede park, köpek-dostu alanlar, bol evcil hayvan; Circle Mall ve bölge-içi market/restoranlar günlük ihtiyacı karşılıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-12t.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

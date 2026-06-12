@@ -1,0 +1,174 @@
+{
+  "building_name": "Sandhurst House",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:55:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html",
+    "websearch_queries": [
+      "\"Sandhurst House\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Sandhurst House\" reddit dubai apartment review",
+      "\"Sandhurst House\" dubai expat forum review",
+      "\"Sandhurst House\" \"site:youtube.com\" tour review",
+      "\"Sandhurst House\" Jumeirah Village Circle maintenance management complaint",
+      "\"Sandhurst House\" dubai living tenant review pros cons",
+      "\"Sandhurst House\" Jumeirah Village Circle parking elevator noise",
+      "\"Sandhurst House\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sandhurst House, Jumeirah Village Circle (JVC) bölgesinde 2016'da tamamlanmış 5 katlı, 70 daireli küçük bir bina. PropertyFinder yorum sitesinde bina hakkında HENÜZ TEK BİR sakin yorumu yok (0 değerlendirme) — yani koku, böcek, bakım gibi konularda gerçek sakin deneyimi bulunamadı. Bu, kanıt eksikliği demek; mutlaka gezide yerinde kontrol gerekir.\n\nBölge (JVC) genelinde sakinler olumlu konuşuyor: sakin, yeşil, yürünebilir, kedi/köpekle dolaşmaya uygun, içinde her şey var (Circle Mall, marketler, kafeler). En sık şikayet giriş-çıkıştaki yoğun trafik ve süregelen inşaat. Toplu taşıma zayıf, araba şart.\n\nBina spec'i kağıt üstünde iyi görünüyor: iki bodrum kat otopark (daire başı 1 yer), zemin katta spor salonu + sauna, çatıda havuz, kapalı devre kamera + 7/24 güvenlik, resepsiyon ve kedi/köpek izinli olarak ilan ediliyor. Ancak bunlar geliştirici/bina tanıtım bilgisi — sakin teyidi değil. Riskli nokta: bina özel yorum hiç olmadığı için bakım kalitesi ve böcek/koku durumu BİLİNMİYOR.",
+  "overall_assessment": "JVC'de 2016 yapımı küçük (5 kat, 70 daire) bir bina; bölge yaşanabilir ve kedi/köpek dostu, olanaklar (otopark, havuz, spor salonu, güvenlik, resepsiyon) tanıtıma göre tam, fakat PropertyFinder'da binaya dair tek bir sakin yorumu olmadığından koku/böcek/bakım kalitesi doğrulanamadı; karar gezide yerinde kontrole bağlı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Two levels of basement serve as parking with one slot per apartment",
+          "source": "https://www.bayut.com/buildings/sandhurst-house/"
+        },
+        {
+          "quote": "Five-storey residential building in JVC District 10 with basement parking",
+          "source": "https://propsearch.ae/dubai/sandhurst-house"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/sandhurst-house/"
+        },
+        {
+          "quote": "loads of dog-friendly spots... a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services at lobby reception",
+          "source": "https://www.bayut.com/buildings/sandhurst-house/"
+        },
+        {
+          "quote": "CCTV cameras and security staff ensure round-the-clock security",
+          "source": "https://www.bayut.com/buildings/sandhurst-house/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+        },
+        {
+          "quote": "self-contained... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+        },
+        {
+          "quote": "there are retail units on the ground floor",
+          "source": "https://www.bayut.com/buildings/sandhurst-house/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... family-friendly atmosphere",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi/köpek izinli olarak ilan ediliyor; bölge (JVC) köpek gezdirmeye uygun, her kilometrede bir park var.",
+      "source_url": "https://www.bayut.com/buildings/sandhurst-house/"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark daire başı 1 yer",
+      "body": "İki bodrum kat otopark, her daireye 1 park yeri.",
+      "source_url": "https://www.bayut.com/buildings/sandhurst-house/"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon + 7/24 güvenlik",
+      "body": "Lobide resepsiyon/konsiyerj hizmeti, kapalı devre kamera ve 24 saat güvenlik personeli.",
+      "source_url": "https://www.bayut.com/buildings/sandhurst-house/"
+    },
+    {
+      "kind": "red",
+      "title": "Sakin yorumu YOK — kanıt eksik",
+      "body": "PropertyFinder'da bina için 0 değerlendirme. Koku, böcek, küf ve bakım kalitesi doğrulanamadı; gezide drenaj kokusu, böcek izi ve daire içi nem mutlaka kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği + inşaat",
+      "body": "Bölge genel şikayeti: tepe saatlerde dar çıkışta yoğun trafik ve süregelen inşaat gürültüsü/tozu. Toplu taşıma zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandhurst-house.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06880760192871,
+    "lng": 55.20634460449219
+  },
+  "year_completed": 2016,
+  "year_evidence": "nts with numerous facilities. Completed in 2016, Sandhurst House is located i",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.944636Z",
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

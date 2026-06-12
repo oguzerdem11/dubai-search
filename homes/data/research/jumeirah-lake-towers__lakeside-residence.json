@@ -1,0 +1,187 @@
+{
+  "building_name": "Lakeside Residence",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html",
+    "websearch_queries": [
+      "\"Lakeside Residence\" \"Jumeirah Lake Towers\" review tenant developer year",
+      "\"Lakeside Residence\" JLT Dubai reddit apartment review maintenance pest cockroach",
+      "\"Lakeside Residence\" JLT Cluster A parking security elevator concierge pets policy"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.5,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nBinaya özel yorumlar KARIŞIK. Olumlu tarafta: bir sakin 4.5/5 verip 'JLT'nin en iyi binalarından, bakım iyi, personel ve komşular dost canlısı' demiş. Olumsuz tarafta ise ciddi şikayetler var: bir kiracı 1/5 verip 'yaşadığım en kötü daire' demiş ve 'bina bakım hizmeti vermiyor, dışarıdan pahalı üçüncü taraf bulmak zorundasın' diye eklemiş. Bina yönetimi (Lakeside Facility) için 'paradan başka bir şey umursamıyor, öneri ve sorularını tamamen görmezden geliyor' yorumu var. Güvenlik bazı sakinlerce 'JLT'nin en kötülerinden', bazılarınca 'yardımsever ve güler yüzlü' olarak anılmış — tutarsız.\n\nKoku/böcek açısından hamamböceği veya küf raporu görmedik, ANCAK 'komşuların sigara dumanı bir şekilde daireme sızıyor' şikayeti var ve bu koku sorunu sayılır. Misafir otoparkı ciddi sorun: 'neredeyse hiç yok', 'büyük problem' deniyor (her daireye 1 ayrılmış kapalı yer olsa da). Gezi sırasında bina yönetiminin ne kadar ilgilendiğini, sigara kokusu sızıntısını ve havalandırmayı mutlaka kontrol et.",
+  "overall_assessment": "JLT Cluster A'da 2012 yapımı, Al Manal Development imzalı 358 daireli orta-segment bir kule. Bölge çok canlı, kedi/köpek izinli ve pratik; ancak binaya özel yorumlar bakım ve yönetim konusunda kutuplaşmış (1/5 ile 4.5/5 arası). Misafir otoparkı yetersiz ve komşu sigara kokusu sızıntısı şikayeti var; hamamböceği/küf raporu yok. Gezide yönetim ilgisi ve koku sızıntısı net teyit edilmeli.",
+  "developer": "Al Manal Development",
+  "year_completed": 2012,
+  "developer_year": "Al Manal Development (2012) — 358 daireli kule, mimari Khatib & Alami",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are four levels of basement parking in Lakeside Residence, with each flat getting a dedicated spot. However, guest parking spaces might not be available on weekends.",
+          "source": "https://www.bayut.com/buildings/lakeside-residence/"
+        },
+        {
+          "quote": "Guest parking is pretty much non existent; parking is a huge issue.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        },
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea (JLT genel).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lakeside Residence provides pet-friendly options and nearby parks for pets; pets are allowed on request, and charges may apply.",
+          "source": "https://www.bayut.com/buildings/lakeside-residence/"
+        },
+        {
+          "quote": "Pet friendly neighborhood; dog-friendly community with access to many green areas.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        },
+        {
+          "quote": "This is the best dog-friendly community in Dubai. It has not just one but TWO dog parks (Cluster H ve Cluster V).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The smell of neighbors smoking somehow makes its way into my apartment.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        },
+        {
+          "quote": "One resident reported unsupervised dogs in hallways used as bathrooms.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        },
+        {
+          "quote": "JLT geneli temiz ve iyi bakımlı park; bina yorumlarında hamamböceği/küf raporu yok.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock front-desk help at the reception, plus concierge, laundry, cleaning and waste disposal service.",
+          "source": "https://www.bayut.com/buildings/lakeside-residence/"
+        },
+        {
+          "quote": "24-hour security is provided by an electronic monitoring system and licensed security guards.",
+          "source": "https://www.propertystellar.com/buildings/dubai/lakeside-residence-jlt"
+        },
+        {
+          "quote": "Friendly security and reception staff (olumlu yorum).",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks, and kids playing around the parks; lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points; very walkable; easy metro/tram access.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        },
+        {
+          "quote": "Good location close to metro, restaurants and bars.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A mix of people living here — young professionals, couples, and families — gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        },
+        {
+          "quote": "Community vibe with a mix of nationalities; family friendly and vibrant area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeside-residence.html"
+        },
+        {
+          "quote": "The area is safe and very convenient; central park for kids and families.",
+          "source": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina yönetimi/bakım şikayeti",
+      "body": "Bir kiracı 1/5 verip 'bina bakım hizmeti vermiyor, dışarıdan pahalı üçüncü taraf bulmak zorundasın' demiş; yönetim için 'paradan başka şey umursamıyor, sorularını görmezden geliyor' yorumu var. Yorumlar 1/5 ile 4.5/5 arası kutuplaşmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yetersiz",
+      "body": "Her daireye kapalı 1 yer ayrılsa da misafir otoparkı 'neredeyse hiç yok' ve hafta sonu dolu; sakinler 'büyük problem' diyor.",
+      "source_url": "https://www.bayut.com/buildings/lakeside-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Komşu sigara kokusu sızıntısı",
+      "body": "Bir sakin 'komşuların sigara dumanı bir şekilde daireme sızıyor' demiş. Hamamböceği/küf raporu yok ama koku sorunu mevcut.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4208/lake-side-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli, çok canlı JLT bölgesi",
+      "body": "Talep üzerine evcil hayvan izni var; JLT göl çevresi yürüyüş yolu, iki köpek parkı, metro/tramvay, restoranlar ve güvenli aile ortamı sakinlerce övülüyor.",
+      "source_url": "https://www.bayut.com/buildings/lakeside-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

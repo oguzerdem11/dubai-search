@@ -1,0 +1,189 @@
+{
+  "building_name": "Rimal 6",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:44:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html",
+    "websearch_queries": [
+      "\"Rimal 6\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Rimal 6\" reddit dubai apartment review",
+      "\"Rimal 6\" dubai expat forum review",
+      "\"Rimal 6\" \"site:youtube.com\" tour review",
+      "\"Rimal 6\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Rimal 6\" dubai living tenant review pros cons",
+      "\"Rimal 6\" Jumeirah Beach Residence parking elevator noise",
+      "\"Rimal 6\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.9,
+    "staff_security": 4.9,
+    "gym_pool": 4.9,
+    "child_friendly": 4.9,
+    "peace_and_quiet": 4.4,
+    "traffic_accessibility": 3.7,
+    "guest_parking": 3.6
+  },
+  "recommendation": "Rimal 6, JBR'ın (deniz kenarı, plaj ve restoranlar bölgesi) en beğenilen tek binalarından biri. PropertyFinder yorum sitesinde 12 değerlendirmeyle 4.5/5 puan almış; sakinler özellikle 'temiz ve çok iyi bakımlı', 'personel güler yüzlü', 'havuz ve spor salonu güzel' ve 'deniz/Marina manzarası muhteşem' diyor. Bakım puanı (4.9) ve güvenlik puanı (4.9) çok yüksek; tek binadan oluşması yönetim kalitesini artırıyor. Koku, böcek, küf veya hamamböceği şikayeti hiçbir kaynakta GEÇMİYOR — bu üç kedi için olumlu bir sinyal.\n\nİki ciddi dikkat noktası var. Birincisi otopark: bölgenin geneli gibi misafir otoparkı puanı düşük (3.6), sakinler 'park etmek en büyük sorun, neredeyse her yer ücretli ve biletler pahalı' diyor. Daireye göre ayrılmış kapalı otopark var (1-2 yatak odası için 1 araç hakkı) ama misafir ve fazladan araç için zor. İkincisi ve daha kritik olanı: bir emlak rehberi kaynağı Rimal 6'da 'evcil hayvana izin verilmediğini' belirtiyor (komşu Rimal 1 ise kedi/köpek izinli). Bu tek kaynaklı bilgi ama üç kedi için doğrulanması ZORUNLU.\n\nJBR çok canlı, turistik ve kalabalık bir bölge — sakin değil, enerjik bir yaşam isteyenler için ideal. Tramvay ve metroya yürüme mesafesi, plaja sıfır. Aileler ve bekarlar karışık bir kitle.",
+  "overall_assessment": "Rimal 6, Dubai Properties tarafından 2007'de tamamlanmış, 36 katlı, tek binadan oluşan ve JBR'ın en iyi konumlu/bakımlı kulelerinden biri olarak gösterilen bir yapı. Bakım, güvenlik ve olanaklar çok güçlü; koku/böcek sorunu kaydı yok. Ana riskler otoparkın pahalı/zor olması ve evcil hayvan izninin tek kaynakta 'yok' görünmesi — üç kedili hane için pet politikası bina yönetimine MUTLAKA teyit ettirilmeli.",
+  "developer": "Dubai Properties",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties (TECOM Group ortak) — 2004'te lansman, 2007'de tamamlandı. Rimal 1-6 kümesinin bir parçası, 36 kat.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        },
+        {
+          "quote": "Misafir otoparkı puanı 3.6/5; trafik/erişim 3.7/5 — bölge yoğun.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-rimal-6.html"
+        },
+        {
+          "quote": "1-2 yatak odası daireler 1 araç, 3-4 yatak odası 2 araç park edebiliyor; kapalı otopark mevcut.",
+          "source": "https://www.bayut.com/buildings/rimal-6/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed on the Rimal 6 JBR property. However, Rimal 1 is a pet-friendly building, so policies may differ between the towers.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "JBR genelinde bazı binalar pet-friendly, bazıları değil — bina bazında değişiyor.",
+          "source": "https://www.timeoutdubai.com/moving-to-dubai/428570-pet-friendly-places-in-dubai"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Friendly staff, clean and well maintained. ... The building is well maintained and the staff are friendly too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        },
+        {
+          "quote": "Bakım puanı 4.9/5; koku, böcek, küf veya hamamböceği şikayeti hiçbir yorumda geçmiyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-rimal-6.html"
+        },
+        {
+          "quote": "Single building ensures highest standards of maintenance and upkeep.",
+          "source": "https://www.bayut.com/buildings/rimal-6/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest service facility; 24-hour protection including security guards and CCTV cameras.",
+          "source": "https://www.bayut.com/buildings/rimal-6/"
+        },
+        {
+          "quote": "Good management and security; friendly staff.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai ... cafés, restaurants, ice cream spots and casual hangouts. Everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        },
+        {
+          "quote": "Rimal 6 is right opposite the most touristy, best restaurants, cinema etc in JBR.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        },
+        {
+          "quote": "Walkable to tram, metro, the beach and the Marina; vibrant lifestyle community.",
+          "source": "https://www.bayut.com/buildings/rimal-6/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds ... ideal for expats and tourists.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok iyi bakım ve yönetim",
+      "body": "Tek binadan oluşması sayesinde yüksek bakım standardı; PropertyFinder yorum sitesinde bakım 4.9/5, güvenlik 4.9/5. Sakinler 'temiz, iyi bakımlı, güler yüzlü personel' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik",
+      "body": "24 saat resepsiyon/misafir hizmeti, güvenlik görevlisi ve kapalı devre kamera mevcut — kurye/paket teslimi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/rimal-6/"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve canlılık",
+      "body": "JBR plajına sıfır, Marina'ya yakın, tramvay/metro yürüme mesafesinde. Restoran, sinema ve sahil yürüyüşü hemen karşıda.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan izni şüpheli — TEYİT ŞART",
+      "body": "Bir emlak rehberi kaynağı Rimal 6'da evcil hayvana izin verilmediğini belirtiyor (komşu Rimal 1 izinli). Tek kaynaklı bilgi, ama 3 kedi için bina yönetimine mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/rimal/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark pahalı ve zor",
+      "body": "Misafir otoparkı puanı düşük (3.6/5). Sakinler 'park etmek en büyük sorun, neredeyse her yer ücretli ve biletler pahalı' diyor. Daireye 1 araç hakkı veriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-6.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.075624465942383,
+    "lng": 55.132511138916016
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.089,
+    "scores_mean": 3.833,
+    "pf_mean": 4.471,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.09 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

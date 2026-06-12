@@ -1,0 +1,195 @@
+{
+  "building_name": "Masaar Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:02:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html",
+    "websearch_queries": [
+      "\"Masaar Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Masaar Residence\" reddit dubai apartment review",
+      "\"Masaar Residence\" dubai expat forum review",
+      "\"Masaar Residence\" \"site:youtube.com\" tour review",
+      "\"Masaar Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Masaar Residence\" dubai living tenant review pros cons",
+      "\"Masaar Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Masaar Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 3.5,
+    "staff_security": 5.0,
+    "gym_pool": 3.5,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 3.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "Bu bina sakinleri genel olarak memnun: yorum sitesinde 5 üzerinden 4 puan almış (sadece 2 değerlendirme, yani örnek az). 5 yıldır oturan bir mülk sahibi 'Harika topluluk, 7/24 destek, mükemmel güvenlik' diyor; başka bir sakin 'çocuklar için çok uygun, huzurlu, şehir dışı havası' demiş ama 'bakım tarafında iyileştirme gerekebilir' diye eklemiş.\n\nKedi/köpek izinli bir bina (birçok kaynak teyit ediyor) ve bu üç kediniz için önemli bir artı. Bodrum katında kapalı otopark, 7/24 güvenlik, kapalı devre kamera, resepsiyon/danışma hizmeti, havuz, spor salonu, sauna ve çocuk oyun alanı var. Koku, böcek, hamamböceği veya küf ile ilgili HİÇBİR şikayete rastlanmadı — ama hiç şikayet bulunmaması 'temiz' garantisi değil, yorum sayısı düşük; gezide drenaj/çöp kokusunu bizzat kontrol edin.\n\nDikkat edilmesi gereken yer: bakım puanı orta seviyede (5 üzerinden 3.5) ve bir sakin bakımdan şikayetçi. Ayrıca bölge (Jumeirah Village Circle) yoğun saatlerde giriş-çıkış trafiği ve sürekli inşaat şikayeti alıyor. Bina İŞ YERİNİZE (JLT) Dubai Marina'dan daha uzak bir konumda — mesafeyi mutlaka hesaplatın.",
+  "overall_assessment": "Masaar Residence, Jumeirah Village Circle'da Khamas Group tarafından yapılmış (yaklaşık 2014) orta yükseklikte, kedi/köpek izinli, aile dostu bir bina. Güvenlik ve çocuk dostu olma yönüyle tam puan alıyor, otopark ve resepsiyon hizmeti güçlü; ancak bakım puanı orta ve bölgenin trafiği bir dezavantaj. Koku/böcek konusunda kanıtlanmış bir sorun yok ama yorum sayısı az olduğu için gezide bizzat doğrulama şart.",
+  "developer": "Khamas Group of Investments",
+  "year_completed": 2014,
+  "developer_year": "Khamas Group of Investments (yaklaşık 2014; bazı kaynaklar 2013 diyor)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-masaar-residence"
+        },
+        {
+          "quote": "A basement level is dedicated to parking in Masaar Residence Jumeirah Village Circle",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        },
+        {
+          "quote": "covered parking with hundreds of spaces",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-masaar-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pet owners",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        },
+        {
+          "quote": "It is a pet-friendly building",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-masaar-residence"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... it just makes day-to-day life nicer (JVC)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No resident reviews, complaints, or feedback regarding pest issues, odors, maintenance concerns are documented",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        },
+        {
+          "quote": "No mentions found of pests, odors, elevator issues in provided reviews; Maintenance 3.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-masaar-residence"
+        },
+        {
+          "quote": "Very child friendly environment, peaceful ... Although there is room for improvement for the maintenance aspect",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV system; Concierge and guest services",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-masaar-residence"
+        },
+        {
+          "quote": "Amazing Community, support 24/7 with outstanding security",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+        },
+        {
+          "quote": "Expat families are particularly fond of living here thanks to its abundance of schools, parks and fitness centers",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        },
+        {
+          "quote": "well-served by local supermarkets and the new mall",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-masaar-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Child Friendly: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-masaar-residence"
+        },
+        {
+          "quote": "Very child friendly environment, peaceful, perfect for out-of-the-city experience",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... family-friendly atmosphere",
+          "source": "https://www.bayut.com/buildings/masaar/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Birden fazla emlak kaynağı binanın kedi/köpek izinli olduğunu teyit ediyor; üç kedi için uygun. Bölge de köpek gezdirme alanları ile bilinir.",
+      "source_url": "https://www.bayut.com/buildings/masaar/"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik ve resepsiyon",
+      "body": "7/24 güvenlik, kapalı devre kamera ve resepsiyon/danışma hizmeti var; sakin 'mükemmel güvenlik, 7/24 destek' diyor. Yorum sitesinde güvenlik 5/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım orta seviye",
+      "body": "Yorum sitesinde bakım puanı 5 üzerinden 3.5; bir sakin 'bakım tarafında iyileştirme gerek' diye belirtmiş. Gezide ortak alanların ve dairenin bakım durumunu kontrol edin.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-masaar-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği ve inşaat",
+      "body": "Jumeirah Village Circle yoğun saatlerde giriş-çıkış trafiği ve sürekli inşaat şikayeti alıyor; bir sakin 'çıkış çok dar, ayrılmayı planlıyorum' demiş. Ayrıca iş yerinize (JLT) Marina'dan daha uzak.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-masaar-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0553035736084,
+    "lng": 55.19846725463867
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": 4.0,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 2,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

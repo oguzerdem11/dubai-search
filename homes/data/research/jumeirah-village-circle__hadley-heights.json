@@ -1,0 +1,170 @@
+{
+  "building_name": "Hadley Heights",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:45:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html",
+    "websearch_queries": [
+      "\"Hadley Heights\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hadley Heights\" reddit dubai apartment review",
+      "\"Hadley Heights\" dubai expat forum review",
+      "\"Hadley Heights\" \"site:youtube.com\" tour review",
+      "\"Hadley Heights\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hadley Heights\" dubai living tenant review pros cons",
+      "\"Hadley Heights\" Jumeirah Village Circle parking elevator noise",
+      "\"Hadley Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Hadley Heights, LEOS Developments tarafından yapılan ve 2025 sonunda tamamlanan çok yeni bir kule (27 katlı, 216 daire). Bina bu kadar yeni olduğu için PropertyFinder'da binaya özel puanı yok; oradaki 6 yorum aslında bina değil Jumeirah Village Circle mahallesi hakkında. Yani bina içi bakım, koku, böcek, asansör, otopark kalitesi gibi konularda gerçek sakin deneyimi henüz oluşmadı — bunları doğrulayabileceğimiz hiçbir bağımsız kaynak bulunamadı.\n\nMahalle hakkında sakinler genel olarak olumlu: 'sakin ve huzurlu', her kilometrede bir park, kedi/köpek yürüyüşüne uygun yeşil alanlar, Circle Mall ve bol kafe-market. Tek tekrarlanan şikayet trafik — JVC'nin giriş-çıkışı dar ve sabah-akşam yoğun saatlerde sıkışıyor; bir sakin 'kira çok pahalılaştı, evler kiraya göre çok küçük, taşınmayı düşünüyorum' demiş. Toplu taşıma da zayıf, araba şart.\n\nBina yeni olduğu için kağıt üzerinde olanaklar güçlü (havuz, çocuk havuzu, spor salonu, kapalı + vale otopark, 7/24 güvenlik, uygulama üzerinden resepsiyon hizmeti, evcil hayvan bakım/oyun alanı). Ancak bunların gerçekte nasıl işlediği test edilmedi. Karar vermeden önce mutlaka yerinde gezilmeli: kaçıncı kat sorulmalı, otopark havalandırması koklanmalı, gerçek kira teklifi ve soğutma (chiller) ücreti netleştirilmeli.",
+  "overall_assessment": "Hadley Heights, JVC'de LEOS Developments'ın 2025 sonu tamamladığı yeni bir kule olduğu için bina-seviyesinde gerçek sakin verisi (koku, böcek, bakım, otopark kalitesi) henüz mevcut değil; eldeki tüm yorumlar JVC mahallesi geneline ait. Mahalle olumlu (yeşil, yürünebilir, evcil hayvan dostu, Circle Mall yakın) ama trafik ve zayıf toplu taşıma ortak şikayet. Olanaklar kağıt üzerinde güçlü ancak doğrulanmadı — karar için yerinde gezi şart.",
+  "developer": "LEOS Developments (LEOS International)",
+  "year_completed": 2025,
+  "developer_year": "LEOS Developments (2025). 27 katlı, 216 daireli kule; ana yüklenici Transemirates. Tamamlanma: 2025 Q4.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "amenities include landscaped gardens, kids' play area, covered parking, and 24-hour security",
+          "source": "https://www.binayah.com/dubai-projects/hadley-heights-jvc/"
+        },
+        {
+          "quote": "features private parking, besides the guest valet parking",
+          "source": "https://leosdevelopments.com/property-for-sale-in-dubai/jvc/hadley-heights/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Hadley Heights has a pet daycare and play area for pets",
+          "source": "https://leosdevelopments.com/property-for-sale-in-dubai/jvc/hadley-heights/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        },
+        {
+          "quote": "from the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The LEOS App provides concierge service to residents",
+          "source": "https://leosdevelopments.com/property-for-sale-in-dubai/jvc/hadley-heights/"
+        },
+        {
+          "quote": "covered parking, and 24-hour security",
+          "source": "https://www.binayah.com/dubai-projects/hadley-heights-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        },
+        {
+          "quote": "JVC is a treasure trove of amenities, from schools and medical facilities to restaurants and bars, with The Circle Mall further enhancing the community's charm",
+          "source": "https://www.propertyfinder.ae/en/new-projects/leos-international/hadley-heights"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery, creating a pleasant environment for residents",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        },
+        {
+          "quote": "We've been living in JVC for about 6 years now... it just has this easy, comfortable vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025) — modern olanaklar",
+      "body": "LEOS Developments'ın 2025 sonu tamamladığı 27 katlı, 216 daireli yeni kule. Havuz, çocuk havuzu, spor salonu, kapalı + vale otopark, 7/24 güvenlik, evcil hayvan bakım/oyun alanı, uygulama üzerinden resepsiyon hizmeti reklamlanıyor (yerinde doğrulanmalı).",
+      "source_url": "https://leosdevelopments.com/property-for-sale-in-dubai/jvc/hadley-heights/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu mahalle",
+      "body": "JVC'de her kilometrede park, köpek yürüyüş alanları var; sakinler 'pet-friendly perks' diyor. Bina içinde evcil hayvan bakım/oyun alanı bulunuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Sakin: 'trafik aşırı kötüleşti, çıkış çok dar ve trafiği daha da artırıyor... taşınmayı planlıyorum.' Toplu taşıma zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin verisi YOK",
+      "body": "Bina çok yeni olduğu için PropertyFinder'da binaya özel puan yok (6 yorum mahalle geneli). Koku/böcek/bakım/asansör/otopark kalitesi hakkında bağımsız kanıt bulunamadı — yerinde gezi şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hadley-heights.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.058263778686523,
+    "lng": 55.211055755615234
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "building_name": "Alpha Green Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:14:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html",
+    "websearch_queries": [
+      "\"Alpha Green Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Alpha Green Tower\" reddit dubai apartment review",
+      "\"Alpha Green Tower\" dubai expat forum review",
+      "\"Alpha Green Tower\" \"site:youtube.com\" tour review",
+      "\"Alpha Green Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Alpha Green Tower\" dubai living tenant review pros cons",
+      "\"Alpha Green Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Alpha Green Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina 2022'de tamamlanmış yeni bir kule (35 kat) ve emlak sitelerinde binaya özel sakin yorumu BULUNAMADI — PropertyFinder yorum sitesindeki 6 yorumun hepsi binanın değil, Jumeirah Village Circle (JVC) mahallesinin geneli hakkında. Yani binanın asansör, bakım, koku/böcek durumu hakkında kanıtlı bilgi yok; bu büyük bir belirsizlik. Önemli not: bu bina sizin hedef bölgeniz (Dubai Marina/JBR) DEĞİL, şehrin iç kısmındaki JVC mahallesinde — denize ve canlı sahil hayatına uzak.\n\nMahalle hakkında sakinler genel olarak olumlu: yeşil, yürünebilir, parklar ve mahalle içinde Circle Mall + market/kafe var, kedi/köpekle yürüyüş için uygun alanlar mevcut. En büyük şikayet trafik — giriş/çıkış noktaları dar ve sabah-akşam yoğun. Bir sakin 'fiyatlar çok yükseldi, evler kira için fazla küçük, taşınmayı düşünüyorum' demiş. Toplu taşıma zayıf, araba şart.\n\nEmlak sitesinde teyitli olanaklar: kapalı otopark, kapalı devre kamera, merkezi soğutma, çocuk oyun alanı, lobi ve güvenlik. Havuz, spor salonu ve spa olduğu da belirtiliyor. Bina yeni olduğu için fiziksel durumu muhtemelen iyi ama gerçek sakin geri bildirimi olmadan kesin bir şey söylenemez — gezide bizzat görmek şart.",
+  "overall_assessment": "Alpha Green Tower, JVC District 12'de 2022'de tamamlanmış 35 katlı yeni bir konut kulesi; kapalı otopark, havuz, spor salonu, güvenlik ve merkezi soğutma sunuyor. Binaya özel sakin yorumu hiçbir kaynakta bulunamadı, bu yüzden bakım/koku/böcek skorları düşük güvenle verildi. Mahalle (JVC) sakin, yeşil ve kedi/köpek dostu ama trafik sorunlu ve toplu taşıma zayıf; ayrıca kullanıcının hedef bölgesi olan Dubai Marina/JBR'nin dışında kalıyor.",
+  "developer": "Alpha Data",
+  "year_completed": 2022,
+  "developer_year": "Kaynaklar çelişiyor: propsearch.ae ve The City Registry geliştiriciyi 'Alpha Data' olarak listeliyor, FAM Properties ise 'özel sahip (Private Owner)' diyor — kesin değil. Tamamlanma tarihi net: 31 Ekim 2022 (FAM Properties teyit, propsearch ve City Registry de 2022 diyor). Ana geliştirici (arazi) Nakheel (JVC master plan).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities: CCTV Cameras, Central A/C, Children Play Area, Covered Parking, Lobby in Building, Security",
+          "source": "https://famproperties.com/faqs/alpha-green-tower"
+        },
+        {
+          "quote": "Bina olanakları arasında Pool, Gym, Spa, Business Center listeleniyor (otopark binaya entegre kapalı tip).",
+          "source": "https://thecityregistry.com/terminal/prop-buildings/alpha-green-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        },
+        {
+          "quote": "The community was good... with the walk-friendly capabilities, the parks to the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel hiçbir koku/böcek/küf şikayeti bulunamadı; bina 2022'de tamamlanmış yeni bir yapı. (Olumsuz kanıt yok ama olumlu teyit de yok.)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        },
+        {
+          "quote": "Completion date October 31, 2022 — bina yeni.",
+          "source": "https://famproperties.com/faqs/alpha-green-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amenities: ... Lobby in Building, Security (resepsiyon/concierge açıkça belirtilmemiş, ama lobi+güvenlik var).",
+          "source": "https://famproperties.com/faqs/alpha-green-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        },
+        {
+          "quote": "It's a quiet, convenient, and well-equipped place with a high quality of life... plenty of parks and green spaces.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok",
+      "body": "Hiçbir emlak/yorum sitesinde Alpha Green Tower'a özel sakin geri bildirimi bulunamadı — tüm yorumlar JVC mahalle geneli hakkında. Bakım, asansör ve koku/böcek durumu doğrulanamadı, gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hedef bölge dışında",
+      "body": "Bina Jumeirah Village Circle'da — kullanıcının hedefi Dubai Marina/JBR. Denize ve canlı sahil hayatına uzak, toplu taşıma zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Mahalle trafiği yoğun",
+      "body": "Sakinler JVC giriş/çıkış noktalarının dar olduğunu ve sabah-akşam ciddi trafik oluştuğunu söylüyor. Bir sakin fiyatların çok yükseldiğini ve taşınmayı düşündüğünü belirtmiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + kapalı otopark",
+      "body": "2022'de tamamlanmış (yeni yapı). Kapalı otopark, merkezi soğutma, kamera, güvenlik, havuz, spor salonu ve spa mevcut.",
+      "source_url": "https://famproperties.com/faqs/alpha-green-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu mahalle",
+      "body": "JVC parkları ve yürüyüş alanları kedi/köpek için uygun; sakinler 'dog-friendly spots' ve 'pet-friendly perks' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-alpha-green-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05756378173828,
+    "lng": 55.21330261230469
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/alpha-data\">Alpha Data</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/alpha-green-tower",
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

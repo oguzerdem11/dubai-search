@@ -1,0 +1,174 @@
+{
+  "building_name": "Tamani Marina Hotel and Hotel Apartment",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T11:02:31Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-tamani-marina-hotel-and-hotel-apartment.html",
+    "websearch_queries": [
+      "\"Tamani Marina Hotel and Hotel Apartment\" Dubai Marina review smell pest cockroach mold",
+      "\"Tamani Marina Hotel and Hotel Apartment\" reddit dubai apartment review",
+      "\"Tamani Marina Hotel and Hotel Apartment\" dubai expat forum review",
+      "\"Tamani Marina Hotel and Hotel Apartment\" \"site:youtube.com\" tour review",
+      "\"Tamani Marina Hotel and Hotel Apartment\" Dubai Marina maintenance management complaint",
+      "\"Tamani Marina Hotel and Hotel Apartment\" dubai living tenant review pros cons",
+      "\"Tamani Marina Hotel and Hotel Apartment\" Dubai Marina parking elevator noise",
+      "\"Tamani Marina Hotel and Hotel Apartment\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 3.0,
+    "gym_pool": 4.0,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "Tamani Marina aslında bir otel + otel-apart binası (54 katlı, 5 yıldızlı). Yani burada normal kira sözleşmesiyle değil, otel-apart usulüyle (haftada iki kez temizlik, mobilyalı, DEWA ve soğutma dahil) kalınıyor. Konum Dubai Marina'nın canlı kıyı şeridinde; yürüyüş yolu, restoranlar, metro/tramvay yakın. Otel hizmetleri ve resepsiyon/güvenlik genel olarak 'çok verimli' diye övülüyor.\n\nEN ÖNEMLİ SORUN: Bina 'evcil hayvan YASAK ve alkol yasak' politikası uyguluyor (İtalya'dan bir sakin, 2014'te ailesiyle taşınmış, bunu açıkça yazmış). Üç kediniz için bu bina baştan uygun değil. Ayrıca otel-apart olduğu için kapı komşunuz sürekli değişen turistler olabiliyor; aynı sakin tatil dönemlerinde sabah 3'e kadar gürültü yapan, hatta polis çağrılan misafirlerden şikayet etmiş. Temizlik 'yüzeysel', dış cam silme yılda sadece iki kez yapılıyormuş.\n\nİyi yanları: otopark her zaman boş yer bulunabiliyor (numarasız, istediğin yere park), havuz manzaralı ve 23:00'a kadar açık, resepsiyon gürültü şikayetlerine hızlı yanıt veriyor. Ama evcil hayvan yasağı tek başına eleyici.",
+  "overall_assessment": "Tamani Marina, Dubai Marina'da 54 katlı bir otel/otel-apart binası (Al Rostamani, Ekim 2012). PropertyFinder genel puanı 4.3/5 ama bina-spesifik yorum sayısı çok az; puanlar daha çok Marina bölgesini yansıtıyor. Konum ve otel hizmetleri güçlü, otopark ve resepsiyon iyi. Ancak bina evcil hayvan yasağı uyguluyor (3 kedi için kesin sorun) ve otel misafirlerinden kaynaklı gürültü ile yüzeysel temizlik şikayetleri var. Üç kedili bir hane için uygun değil.",
+  "developer": "Al Rostamani",
+  "year_completed": 2012,
+  "developer_year": "Al Rostamani (2012, 54 katlı otel/otel-apart)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking 5.0/5 kategori puanı",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-tamani-marina-hotel-and-hotel-apartment.html"
+        },
+        {
+          "quote": "Three parkings (no numbers, you park where you can, but you will always find a spot)",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        },
+        {
+          "quote": "free private parking",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d674662-Reviews-Tamani_Marina_Hotel_Hotel_Apartment-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building maintains a 'no-alcohol and no-pets' policy",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Maintenance 4.0/5; bina-spesifik koku/böcek/küf şikayeti bulunamadı",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-tamani-marina-hotel-and-hotel-apartment.html"
+        },
+        {
+          "quote": "Housekeeping quality criticized as superficial; external window cleaning only twice yearly",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Security and concierge staff described as 'very efficient' and responsive to noise complaints",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        },
+        {
+          "quote": "Staff are known for being friendly and kind",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d674662-Reviews-Tamani_Marina_Hotel_Hotel_Apartment-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-tamani-marina-hotel-and-hotel-apartment.html"
+        },
+        {
+          "quote": "located in Dubai near Marina Towers Station, only a 10-minute walk away",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d674662-Reviews-Tamani_Marina_Hotel_Hotel_Apartment-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "sometimes you will have to deal with very noisy neighbours; guests partying loudly until 3am, requiring police intervention",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        },
+        {
+          "quote": "hotel apartment services for medium/long term stays — otel misafirleri ve sakinler karışık",
+          "source": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan YASAK",
+      "body": "Bina 'evcil hayvan yasak ve alkol yasak' politikası uyguluyor. 3 kedili hane için kesin eleyici.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otel misafirlerinden gürültü",
+      "body": "Otel-apart olduğu için tatil dönemlerinde sabah 3'e kadar parti yapan, polis çağrılan gürültülü misafirler olabiliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yüzeysel temizlik",
+      "body": "Kat hizmetleri yüzeysel; dış cam silme Dubai'nin tozlu havasına rağmen yılda sadece iki kez yapılıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Verimli resepsiyon/güvenlik",
+      "body": "Güvenlik ve resepsiyon personeli 'çok verimli', gürültü şikayetlerine hızlı yanıt veriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark her zaman boş",
+      "body": "Üç katlı otopark, numarasız ama her zaman yer bulunuyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4630/tamani-marina-hotel-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.814,
+    "scores_mean": 3.5,
+    "pf_mean": 4.286,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.81 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

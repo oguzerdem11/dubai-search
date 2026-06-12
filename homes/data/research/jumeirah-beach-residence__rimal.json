@@ -1,0 +1,204 @@
+{
+  "building_name": "Rimal",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:17:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html",
+    "websearch_queries": [
+      "\"Rimal\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Rimal\" reddit dubai apartment review",
+      "\"Rimal\" dubai expat forum review",
+      "\"Rimal\" \"site:youtube.com\" tour review",
+      "\"Rimal\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Rimal\" dubai living tenant review pros cons",
+      "\"Rimal\" Jumeirah Beach Residence parking elevator noise",
+      "\"Rimal\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Rimal, JBR yürüyüş yolunun (The Walk) tam ortasında, plaja sıfır konumda bir bina. Sakinler konumu çok sevmiş: plaj, restoranlar, sinema, tramvay/metro ve etkinlik alanları yürüme mesafesinde. Bir sakin 'JBR'nin en iyi binası' demiş. Ancak binanın kendisi 2007 yapımı ve yaşını gösteriyor.\n\nEn önemli uyarı bakım/yönetim tarafında. Bir uzun süreli kiracı binayı 'ihmal edilmiş' diye tanımlamış: sürekli çatlaklar, su sızıntısı, bozuk asansörler ve su baskınları olduğunu, servis ücretini düzenli ödemesine rağmen paranın nereye gittiğini anlamadığını yazmış. Başka bir kiracı asansör ve katların kirli olduğunu, ortak alanlarda atık biriktiğini, resepsiyon/güvenlik telefonunun 4 ay boyunca tamir edilmediğini söylemiş. 2014 tarihli eski bir yorumda 'kötü kokular' ve kanalizasyon (drenaj) sorunundan bahsedilmiş.\n\nKısaca: konum mükemmel ve canlı, kedi/köpek izinli, otopark mevcut; ama yapı kalitesi ve yönetim zayıf, drenaj/koku geçmişi var. Gezi sırasında bina koridorlarında ve daire içinde koku/nem kontrolü ve asansör durumu mutlaka test edilmeli.",
+  "overall_assessment": "Rimal, JBR'nin merkezinde plaja sıfır, son derece canlı ve ulaşımı kolay bir konumda; bu yönüyle yaşam kalitesi yüksek bir bölge. Buna karşılık bina 2007 yapımı ve birden çok sakin bakım/yönetim zayıflığından (çatlak, sızıntı, bozuk asansör, su baskını, kirli ortak alan) ve geçmişte koku/kanalizasyon sorunundan şikayet ediyor. Konum güçlü, bina bakımı ise riskli — yerinde gezi ile koku, nem ve asansör durumu doğrulanmadan karar verilmemeli.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Rimal – JBR has a huge parking area for residents.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Busy area and getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "Hashim gave parking the lowest rating (1 star for both own and guest parking).",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The complex is pet-friendly, allowing residents to spend time with pets outside the building.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "JBR is ideal for evening walks along the waterfront, suited to both singles and families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Henning reported 'bad smells plaguing my building' with sewerage problems cited as a negative.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "Constant cracks, leakage, broken elevators, floods.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "Dirty elevators and floors with waste stored in common areas.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services, multiple elevators, CCTV security cameras.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "A non-functioning security/reception phone that hadn't been fixed for 4 months despite multiple complaints.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "No staff member was available for us to talk to during our ENTIRE stay.",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you literally walk out of your building and you're on a wide sandy beach with all kinds of activity around you.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "I love the fact that it is located in the centre of JBR Walk. Its very close to where all the events at JBR take place.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents from Libya, UK, Canada, South Africa, Argentina, Europe, and Asia. Mix of single occupants, families with children, and multi-person households.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bakım ihmali — çatlak, sızıntı, su baskını",
+      "body": "Uzun süreli bir kiracı binayı 'ihmal edilmiş' diye tanımladı: sürekli çatlaklar, su sızıntısı, bozuk asansörler ve su baskınları. Servis ücreti ödemesine rağmen iyileştirme görmediğini belirtti.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+    },
+    {
+      "kind": "red",
+      "title": "Koku / drenaj (kanalizasyon) geçmişi",
+      "body": "2014 tarihli bir sakin yorumunda binada 'kötü kokular' ve kanalizasyon (drenaj) sorunu bildirildi, yönetimle inişli çıkışlı bir mücadele yaşandığı söylendi.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Resepsiyon/güvenlik yanıt vermiyor",
+      "body": "Bir sakin resepsiyon/güvenlik telefonunun 4 ay boyunca tamir edilmediğini, ortak alanların kirli olduğunu ve atık biriktiğini bildirdi. TripAdvisor'da bir misafir tüm konaklama boyunca hiç görevliye ulaşamadığını yazdı.",
+      "source_url": "https://www.bayut.com/buildings/rimal/"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — JBR Walk merkezi, plaja sıfır",
+      "body": "Bina JBR yürüyüş yolunun merkezinde, plaja sıfır; restoran, sinema, tramvay ve metro yürüme mesafesinde. Bir sakin 'JBR'nin en iyi binası' dedi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + olanaklar",
+      "body": "Bayut'a göre kompleks kedi/köpek izinli; havuz, spor salonu, kapalı devre kamera, 7/24 resepsiyon ve merkezi soğutma mevcut. Geniş otopark alanı var.",
+      "source_url": "https://www.bayut.com/buildings/rimal/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076017379760742,
+    "lng": 55.133365631103516
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Dubai Properties",
+  "developer_evidence": "waterfront complex that is developed by Dubai Properties and TECOM Group. Rimal JBR was launched",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/rimal/",
+  "year_completed": 2004,
+  "year_evidence": "nd TECOM Group. Rimal JBR was launched in 2004 and completed in 2007. The co",
+  "developer_year": "Dubai Properties (2004)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.864820Z"
+}

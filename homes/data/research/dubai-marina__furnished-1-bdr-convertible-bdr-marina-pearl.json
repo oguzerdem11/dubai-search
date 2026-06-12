@@ -1,0 +1,153 @@
+{
+  "building_name": "Marina Pearl",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:30:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-furnished-1-bdr-convertible-bdr-marina-pearl.html",
+    "websearch_queries": [
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" Dubai Marina review smell pest cockroach mold",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" reddit dubai apartment review",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" dubai expat forum review",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" \"site:youtube.com\" tour review",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" Dubai Marina maintenance management complaint",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" dubai living tenant review pros cons",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" Dubai Marina parking elevator noise",
+      "\"Furnished 1 BDR Convertible BDR,Marina Pearl!\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews",
+    "propsearch": "https://propsearch.ae/dubai/marina-pearl"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Pearl, Dubai Marina'nın küçük ve eski binalarından biri: sadece 6 katlı, 70 daireli, 2007'de tamamlanmış (geliştirici Naresco Group). Daireler Marina ortalamasına göre geniş ve özellikle 1 yatak odalılar fiyat/m² olarak iyi değer veriyor. Konum çok canlı — zemin katta eczane, restoranlar ve kuaför var, DMCC metro durağı yürüme mesafesinde. Her daireye bodrumda otopark yeri ayrılmış, 24 saat resepsiyon, güvenlik görevlisi ve kapalı devre kamera mevcut.\n\nAncak iki ciddi uyarı var. Birincisi KOKU sorunu: bir sakin, alt katlardaki personel konaklaması yüzünden klima kanalından gelen kızarmış yemek kokusundan şikayet etmiş ve 'bazen yapacak bir şey yok, kokuyla yaşamak zorunda kalıyorsun' demiş. 3 kediniz ve koku hassasiyetiniz düşünülünce bu doğrudan eleyici bir risk. İkincisi soğutma ücretsiz değil (chiller yok) — elektrik faturası kışın ~600 AED, yazın 1000-1400 AED'ye çıkıyor, her daire kendi tüketimini ödüyor.\n\nDışı ve içi pek gösterişli değil ama dairelerin kendisi iyi durumda. Koku riski teyit edilmeden taşınma önerilmez; gezi sırasında özellikle klima üflemesini ve koridorları koklamak, kaçıncı kattaki dairenin personel katına yakın olduğunu sormak şart.",
+  "overall_assessment": "Marina Pearl, geniş daireleri, her daireye otopark, 24 saat resepsiyon ve canlı zemin kat olanaklarıyla cazip görünse de; bir sakinin teyit ettiği klima kanalından gelen yemek kokusu (alt kattaki personel konaklaması kaynaklı) ve soğutmanın ücretsiz olmaması (yazın 1000-1400 AED elektrik) nedeniyle dikkatle ve yerinde teyitle değerlendirilmesi gereken eski (2007) bir bina. Koku şikayeti 3 kedili haneniz için eleyici risk taşıyor.",
+  "developer": "Naresco Group",
+  "year_completed": 2007,
+  "developer_year": "Naresco Group (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each apartment gets a slot for parking in Marina Pearl basement.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        },
+        {
+          "quote": "Parking (confirmed in transaction records); two basement levels.",
+          "source": "https://propsearch.ae/dubai/marina-pearl"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly neighborhood; residents can keep pets.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "fried food smell in one of the Air conditions due to staff accommodation on the lower levels ... sometimes there is nothing you can do and just have to live with the smell.",
+          "source": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services available; dedicated security staff with CCTV surveillance system.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Ground floor retail outlets including pharmacy, restaurants, and salon ... DMCC Metro Station 7-minute walk.",
+          "source": "https://propsearch.ae/dubai/marina-pearl"
+        },
+        {
+          "quote": "restaurants on the ground floor including Hot & Chill, Chin Chin, Sandwichty; DMCC Metro Station 7-minute walk.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Klima kanalından yemek kokusu",
+      "body": "Bir sakin, alt katlardaki personel konaklaması yüzünden klimadan kızarmış yemek kokusu geldiğini, çözmeye çalıştığını ama 'kokuyla yaşamak zorunda kaldığını' yazmış. Koku hassasiyeti olan haneler için risk — gezide klima üflemesini koklayın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Soğutma ücretsiz değil (chiller yok) — yüksek elektrik",
+      "body": "Soğutma ayrı faturalanıyor; elektrik faturası kışın ~600 AED, yazın 1000-1400 AED'ye çıkıyor. Her daire kendi tüketimini öder. Yıllık kira dışında ek maliyet.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark",
+      "body": "Bodrum katta her daireye bir otopark yeri tahsis edilmiş (2 bodrum katı).",
+      "source_url": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan izinli + 24 saat resepsiyon",
+      "body": "Bina evcil hayvan kabul eden bölgede; sakinler evcil hayvan besleyebiliyor. Ayrıca 24 saat resepsiyon, güvenlik görevlisi ve kapalı devre kamera mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069799423218,
+    "lng": 55.134300231934
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

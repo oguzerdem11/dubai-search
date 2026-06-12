@@ -1,0 +1,171 @@
+{
+  "building_name": "Aayah Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:49:18Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-aayah-residences.html",
+    "websearch_queries": [
+      "\"Aayah Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Aayah Residences\" reddit dubai apartment review",
+      "\"Aayah Residences\" dubai expat forum review",
+      "\"Aayah Residences\" \"site:youtube.com\" tour review",
+      "\"Aayah Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Aayah Residences\" dubai living tenant review pros cons",
+      "\"Aayah Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Aayah Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Aayah Residences, Jumeirah Village Circle bölgesinde 2021'de tamamlanmış nispeten yeni bir 25 katlı bina. PropertyFinder yorum sayfasında binaya özel sakin yorumu YOK — oradaki 6 değerlendirme aslında genel JVC mahallesi hakkında. Bu yüzden binanın kendisi için kanıt sınırlı, bilgi eksik.\n\nGoogle haritalar yorumlarında sakinler binanın bitiş işçiliğini, temizliğini, manzarayı, havuz ve spor salonunu beğeniyor. Ancak iki tekrar eden şikâyet var: yakınlardaki inşaat sesi rahatsız edici olabiliyor ve pencere/kapı yalıtımı zayıf olduğu için içeri toz/kum girebiliyor. Bina yeni olduğu için belirgin bir koku/böcek şikâyeti kaydına rastlanmadı, ama bunu sağlam bir veriyle teyit edemiyoruz.\n\nJVC genel olarak sakin, yeşil ve yürünebilir; Circle Mall, marketler ve kafeler bina çevresinde. Binanın altında bir market (Zaytun Sahara) ve kafe var. Olumsuz taraf: JVC giriş/çıkışlarında zirve saatlerde trafik ve toplu taşıma eksikliği — araba kullanmak şart. Pet (kedi/köpek) izinli bir bölge ve bina pet dostu olarak listeleniyor. Önemli not: bu bina iş yerine (JLT) yakın hedef bölgeler olan Marina/JBR/Bluewaters DIŞINDA, JVC'de.",
+  "overall_assessment": "2021 yapımı yeni bir JVC binası; olanaklar (kapalı otopark, havuz, spor salonu, resepsiyon, 7/24 güvenlik, kapalı devre kamera, merkezi soğutma) tam ve pet izinli. Google yorumları temizlik ve bitiş kalitesini överken pencere yalıtımı (toz/kum) ve yakın inşaat gürültüsüne dikkat çekiyor. Binaya özel PropertyFinder yorumu bulunmadığından koku/böcek ve bakım hakkında derin kanıt yok; bölge konumu da iş yerinin uzağında (JVC), bu yüzden temkinli yaklaşmak gerek.",
+  "developer": "Suliman Essop Dockrat",
+  "year_completed": 2021,
+  "developer_year": "Suliman Essop Dockrat (2021) — müteahhit Al Zamalek General Contracting, tasarım Mimar Emirates Engineering Consultants, JVC ana geliştirici Nakheel",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Apartments are allocated with underground parking facilities; covered parking available for residents.",
+          "source": "https://propsearch.ae/dubai/aayah-residence"
+        },
+        {
+          "quote": "Amenities include service elevators, security staff, CCTV and covered parking.",
+          "source": "https://www.bayut.com/to-rent/property/dubai/jumeirah-village-circle-jvc/jvc-district-12/aayah-residences/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residences are pet-friendly; pets are allowed.",
+          "source": "https://dxbpages.com/index.php/property/aayah-residences-jvc-district-12-jumeirah-village-circle-jvc-dubai-4/"
+        },
+        {
+          "quote": "JVC is a pet-friendly community with dog-friendly spots and parks; pet ownership permitted in apartments.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residents praise the finishing, cleanliness, views, pool and gym; building completed in 2021 (relatively new).",
+          "source": "https://localguidesworld.com/places/224340/aayah-residences/reviews"
+        },
+        {
+          "quote": "No building-specific pest or smell complaints found on the PropertyFinder reviews page (only general JVC community comments).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-aayah-residences.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities include reception/waiting room, 24-hour concierge and security staff.",
+          "source": "https://propsearch.ae/dubai/aayah-residence"
+        },
+        {
+          "quote": "Building offers reception, 24-hour security and concierge service.",
+          "source": "https://www.bayut.com/to-rent/property/dubai/jumeirah-village-circle-jvc/jvc-district-12/aayah-residences/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Ground-floor outlets: Zaytun Sahara Minimart and Choice Cafe & Restaurant within the building.",
+          "source": "https://propsearch.ae/dubai/aayah-residence"
+        },
+        {
+          "quote": "Everything you need is around you — food options, salons, shops, Circle Mall and Nesto groceries; green and walkable.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-aayah-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has calm, family-friendly districts but is a budget/mid-range area; some districts busy with construction.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-aayah-residences.html"
+        },
+        {
+          "quote": "Studio to 1-bedroom units, 357-694 sqft, average rent ~AED 71,013/yr — mixed singles and small households.",
+          "source": "https://www.bayut.com/to-rent/property/dubai/jumeirah-village-circle-jvc/jvc-district-12/aayah-residences/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2021) ve tam olanaklar",
+      "body": "2021 tamamlanma; kapalı otopark, havuz, spor salonu, resepsiyon, 7/24 güvenlik, kapalı devre kamera, merkezi soğutma. Pet (kedi/köpek) izinli bölge.",
+      "source_url": "https://propsearch.ae/dubai/aayah-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Temizlik ve bitiş kalitesi övülüyor",
+      "body": "Google yorumlarında sakinler bitiş işçiliği, temizlik, manzara, havuz ve spor salonunu beğeniyor.",
+      "source_url": "https://localguidesworld.com/places/224340/aayah-residences/reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Pencere/kapı yalıtımı zayıf — toz/kum girişi",
+      "body": "Birden fazla Google yorumu pencere ve kapıların iyi sızdırmaz olmadığını, içeri toz/kum girdiğini ve yakındaki inşaat sesinin rahatsız edebileceğini söylüyor.",
+      "source_url": "https://localguidesworld.com/places/224340/aayah-residences/reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Konum iş yerinin uzağında (JVC)",
+      "body": "Bu bina hedef bölgeler Marina/JBR/Bluewaters dışında, JVC'de. JVC giriş/çıkışlarında zirve saat trafiği ve toplu taşıma eksikliği var; araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-aayah-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.055309295654297,
+    "lng": 55.22073745727539
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

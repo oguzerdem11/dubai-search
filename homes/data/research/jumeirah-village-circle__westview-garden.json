@@ -1,0 +1,146 @@
+{
+  "building_name": "Westview Garden",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:59:04Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html",
+    "websearch_queries": [
+      "\"Westview Garden\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Westview Garden\" reddit dubai apartment review",
+      "\"Westview Garden\" dubai expat forum review",
+      "\"Westview Garden\" \"site:youtube.com\" tour review",
+      "\"Westview Garden\" Jumeirah Village Circle maintenance management complaint",
+      "\"Westview Garden\" dubai living tenant review pros cons",
+      "\"Westview Garden\" Jumeirah Village Circle parking elevator noise",
+      "\"Westview Garden\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Westview Garden, Jumeirah Village Circle bölgesinde (District 15) Ekim 2025'te tamamlanmış, sadece 6 katlı yeni ve küçük bir bina. Zemin katında Ubazar marketi ve Alhalba kasabı var; hemen yanında Samer Parkı (100 metre) bulunuyor. Yeni olduğu için PropertyFinder yorum sitesinde binaya özel HİÇBİR sakin yorumu yok — yani bina yönetiminin kalitesi, koku/böcek durumu, otopark ve resepsiyon hakkında doğrulanmış bilgi elimizde YOK. Bu bir risk: gerçek hayattaki bakım ve yönetim performansı henüz test edilmemiş.\n\nBölge (JVC) genel olarak sakinler tarafından beğeniliyor: çok sayıda park, yeşil alan, market, kafe ve Circle Mall yürüme mesafesinde; kedi/köpek dostu ve yürünebilir bir mahalle olarak biliniyor. Ana şikayet trafik: JVC'ye giriş-çıkışlarda, özellikle sabah ve akşam yoğun saatlerde ciddi trafik sıkışması ve dar çıkışlar var. Ayrıca bölgede süregelen inşaat yoğunluğu ve son yıllarda artan kiralar sakinlerce eleştiriliyor.\n\nBina yeni olduğu için aşınma az olabilir (artı), ama kanıtlanmış bir sicili olmaması nedeniyle gezi sırasında çok dikkatli kontrol gerekir. Geliştirici/yönetim: Hills Heights Property Management. İş yerine (Mazaya BB1, JLT) mesafe bu kayıtta hesaplanamadı çünkü koordinat bilgisi yok.",
+  "overall_assessment": "Westview Garden, JVC District 15'te Ekim 2025'te biten 6 katlı küçük bir bina; bölge canlı ve kedi/köpek dostu olsa da binaya özel hiç sakin yorumu olmadığından yönetim, koku-böcek ve otopark gibi kritik konular doğrulanamıyor. Bölgenin bilinen tek büyük sorunu giriş-çıkış trafiği. Bina yeni olduğu için aşınma riski düşük ama sicili olmadığından gezide yerinde kontrol şart.",
+  "developer": "Hills Heights Property Management",
+  "year_completed": 2025,
+  "developer_year": "Hills Heights Property Management (2025) — JVC District 15, 6 katlı; mimar Ridge Engineering Consultants, ana yüklenici Turan Building Contracting. Kaynak: propsearch.ae/dubai/westview-garden",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+        },
+        {
+          "quote": "the community was good ... the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Ekim 2025'te tamamlanmış yeni bina; binaya özel koku/böcek/küf şikayeti bulunamadı (PF'de 0 bina yorumu).",
+          "source": "https://propsearch.ae/dubai/westview-garden"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+        },
+        {
+          "quote": "Zemin katta Ubazar marketi ve Alhalba kasabı; Samer Parkı 0.1 km, gym/eczane/restoranlar yürüme mesafesinde.",
+          "source": "https://propsearch.ae/dubai/westview-garden"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+        },
+        {
+          "quote": "Jumeirah Village Circle receives an overall rating of 2.9 based on 25 reviews ... complaints include maintenance issues.",
+          "source": "https://propsearch.ae/dubai/jumeirah-village-circle"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (Ekim 2025)",
+      "body": "Bina Ekim 2025'te tamamlandı, 6 katlı. Yeni olduğu için yapısal aşınma ve eskimeye bağlı bakım sorunları düşük olabilir.",
+      "source_url": "https://propsearch.ae/dubai/westview-garden"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu mahalle",
+      "body": "JVC sakinleri bölgeyi köpek dostu ve yürünebilir olarak tarif ediyor; her kilometrede park var. 3 kedi için bölge uygun görünüyor (ama BİNA yönetiminin evcil hayvan kuralını gezide teyit ettirin).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birden çok sakin, sabah ve akşam yoğun saatlerinde JVC giriş-çıkışlarında ciddi trafik ve dar çıkış sorununu vurguluyor. İş yerine günlük gidiş-dönüşte zaman kaybettirebilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok — sicil belirsiz",
+      "body": "Bina çok yeni olduğu için PropertyFinder yorum sitesinde binaya özel hiç değerlendirme yok. Yönetim kalitesi, koku/böcek, otopark ve resepsiyon kanıtlanamadı. Gezide yerinde mutlaka kontrol edin (drenaj kokusu, otopark, evcil hayvan kuralı).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-westview-garden.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.75,
+    "scores_mean": 3.75,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

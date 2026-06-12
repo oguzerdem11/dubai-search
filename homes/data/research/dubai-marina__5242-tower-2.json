@@ -1,0 +1,177 @@
+{
+  "building_name": "5242 Tower 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:16:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-5242-tower-2.html",
+    "websearch_queries": [
+      "\"5242 Tower 2\" Dubai Marina review smell pest cockroach mold",
+      "\"5242 Tower 2\" reddit dubai apartment review",
+      "\"5242 Tower 2\" dubai expat forum review",
+      "\"5242 Tower 2\" \"site:youtube.com\" tour review",
+      "\"5242 Tower 2\" Dubai Marina maintenance management complaint",
+      "\"5242 Tower 2\" dubai living tenant review pros cons",
+      "\"5242 Tower 2\" Dubai Marina parking elevator noise",
+      "\"5242 Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Emaar'ın 2021'de tamamladığı yeni ve lüks bir kule (52|42 ikiz kule projesinin 42 katlı bölümü, yaklaşık 162-170 daire). PropertyFinder yorum sitesinde binaya özel değerlendirme henüz yok, bu yüzden sakin görüşleri sınırlı; ama tatil kiralama (booking/TripAdvisor) ve emlak sitelerindeki kısa sakin notları daireler için 'çok sessiz, aydınlık, konforlu' diyor ve deniz/Marina manzarası, plaja ve yürüyüş yoluna doğrudan erişim övülüyor.\n\nKötü bir sinyal bulunmadı: koku, böcek, küf veya bakım şikayetine dair hiçbir kanıta rastlanmadı (yeni bina avantajı). Olanaklar güçlü — ücretsiz kapalı otopark, iki yüzme havuzu (sonsuzluk havuzu dahil), donanımlı spor salonu, 24 saat resepsiyon ve kapalı devre kamera güvenliği, çocuk oyun alanı; zemin katta eczane, market ve yoga stüdyosu var. Bayut emlak sitesi binada kedi/köpeğe izin verildiğini belirtiyor.\n\nTek tekrarlanan şikayet bina değil bölge geneli: Marina'ya giriş-çıkışta, özellikle yoğun saatlerde ve Kasım-Şubat sezonunda trafik sıkışıklığı. Bina Bluewaters köprü yolu tarafından giriliyor, bu da trafikte zaman kaybettirebilir. Yeni bina olduğu için sakin yorumu az; gezide bizzat teyit önemli.",
+  "overall_assessment": "5242 Tower 2, Emaar imzalı 2021 yapımı lüks bir Marina kulesi; olanakları (ücretsiz otopark, çift havuz, spor salonu, 24 saat resepsiyon, kamera güvenliği) ve konumu (plaj/yürüyüş yolu erişimi, market+eczane zemin katta) güçlü, kedi/köpeğe izinli. Koku/böcek/bakım şikayeti bulunamadı ve yeni bina olması lehine. Ana zayıflık bölge geneli trafik sıkışıklığı ve binaya özel sakin yorumunun azlığı — bu yüzden çoğu puan orta güvenle verildi.",
+  "developer": "Emaar Properties",
+  "year_completed": 2021,
+  "developer_year": "Emaar Properties (2021)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Basement parking available; free parking is available for residents.",
+          "source": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+        },
+        {
+          "quote": "Residents have access to ... free parking, kids area.",
+          "source": "https://properties.emaar.com/en/properties/52-42/"
+        },
+        {
+          "quote": "Yes (indicated in transaction records showing units with parking)",
+          "source": "https://propsearch.ae/dubai/fifty-two-forty-two"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are permitted in the complex.",
+          "source": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+        },
+        {
+          "quote": "Emaar Community Management residential community page (52|42) — Emaar's standard communities allow pets.",
+          "source": "https://www.ecm.ae/en/communities/dubai-marina/residences/52-42/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No mentions of pests, mold, smell ... well-maintained common areas ensure a safe and comfortable living environment.",
+          "source": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+        },
+        {
+          "quote": "The apartment is very quiet and bright ... very comfortable.",
+          "source": "https://www.tripadvisor.com/VacationRentalReview-g295424-d24171606-Breeze_Breathing_One_Bedroom_Apartment_at_5242_EMAAR_Tower_One_Dubai_Marina-Dubai_Emi.html"
+        },
+        {
+          "quote": "No mentions of pests, mold, smell, parking specifics in building reviews.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-5242-5242-tower-2"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge: 24-hour front-desk guest services; 24-hour security with CCTV.",
+          "source": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+        },
+        {
+          "quote": "provides security, concierge services, and the ultimate in club facilities.",
+          "source": "https://www.propertystellar.com/buildings/dubai/5242-towers-dubai-marina"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "very lively and vibrant with excellent walkability and Marina Walk promenade; variety of restaurants, cafés and shops on your doorstep.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-5242-5242-tower-2"
+        },
+        {
+          "quote": "easy access to the promenade and beach; Dubai Marina Mall, JBR, the Metro, and Dubai Tram nearby.",
+          "source": "https://properties.emaar.com/en/properties/52-42/"
+        },
+        {
+          "quote": "Five ground-floor retail outlets including pharmacy, supermarket, and yoga studio.",
+          "source": "https://propsearch.ae/dubai/fifty-two-forty-two"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "ultra-luxury 1-3 bedroom apartments, most with marina and sea views — Emaar premium development.",
+          "source": "https://propsearch.ae/dubai/fifty-two-forty-two"
+        },
+        {
+          "quote": "Rental prices range from AED 80,000 to AED 180,000 annually — upper-segment professional/family tenant base.",
+          "source": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks bina (Emaar, 2021)",
+      "body": "Emaar Properties tarafından 2021'de tamamlandı. Yeni yapı olması nedeniyle koku, böcek veya küf şikayetine rastlanmadı; ortak alanlar bakımlı olarak tanımlanıyor.",
+      "source_url": "https://www.bayut.com/buildings/5242-towers-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + güçlü olanaklar",
+      "body": "Bayut emlak sitesi binada evcil hayvana izin verildiğini belirtiyor. Ücretsiz kapalı otopark, iki havuz (sonsuzluk havuzu dahil), spor salonu, 24 saat resepsiyon, kapalı devre kamera, çocuk oyun alanı ve zemin katta eczane+market mevcut.",
+      "source_url": "https://propsearch.ae/dubai/fifty-two-forty-two"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği (giriş-çıkış sıkışıklığı)",
+      "body": "Sakinler Marina'ya giriş-çıkışın özellikle yoğun saatlerde ve Kasım-Şubat sezonunda zor olduğunu söylüyor. Bina girişi Bluewaters köprü yolu tarafından; çıkışta trafik yaşanabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-5242-5242-tower-2"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080541610717773,
+    "lng": 55.140342712402344
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

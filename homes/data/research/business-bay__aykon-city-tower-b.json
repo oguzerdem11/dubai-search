@@ -1,0 +1,157 @@
+{
+  "building_name": "Aykon City Tower B",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:54:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-aykon-city-tower-b.html",
+    "websearch_queries": [
+      "\"Aykon City Tower B\" Business Bay review smell pest cockroach mold",
+      "\"Aykon City Tower B\" reddit dubai apartment review",
+      "\"Aykon City Tower B\" dubai expat forum review",
+      "\"Aykon City Tower B\" \"site:youtube.com\" tour review",
+      "\"Aykon City Tower B\" Business Bay maintenance management complaint",
+      "\"Aykon City Tower B\" dubai living tenant review pros cons",
+      "\"Aykon City Tower B\" Business Bay parking elevator noise",
+      "\"Aykon City Tower B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina kiracılar için henüz puanlanmamış (PropertyFinder ve diğer yorum sitelerinde binaya özel sakin değerlendirmesi YOK — bina 2021-2023 arası teslim edilmiş, oldukça yeni). Geliştirici DAMAC Properties, Business Bay'de su kanalı kıyısında, 80 katlı bir kule. Konum çok canlı: Downtown, Burj Khalifa, kafeler ve restoranlar yürüme mesafesinde, metro/otobüs erişimi iyi.\n\nEN BÜYÜK SORUN — kedi/köpek: Aykon City'nin genel kuralı 'evcil hayvan YASAK; sadece bina yönetiminin (juristic office) özel izniyle istisna yapılır.' Bu, 3 kedisi olan bir hane için ciddi risk. Standart kiralık dairelerde kedi izni garanti DEĞİL; yalnızca uzun süreli (6 ay+) bazı DAMAC Maison otel-daire sözleşmelerinde istisna olabiliyor. Taşınmadan önce bina yönetimine 3 kedi için yazılı izin teyit ettirilmeden bu bina düşünülmemeli.\n\nDiğer notlar: Otopark var ama yoğun saatlerde 'sıkışık' olduğu söyleniyor. Resepsiyon (concierge), 7/24 güvenlik ve kapalı devre kamera mevcut. Koku/böcek/küf konusunda hiçbir kanıt YOK — bina yeni, ama sakin yorumu da olmadığı için temizlik kalitesi doğrulanamıyor. Ayrıca bina hedef bölge (Dubai Marina/JBR/Bluewaters) DIŞINDA, Business Bay'de.",
+  "overall_assessment": "Aykon City Tower B, DAMAC'ın Business Bay'deki yeni (2021-2023) su kanalı manzaralı 80 katlı kulesi. Konum ve olanaklar (havuz, gym, resepsiyon, 7/24 güvenlik, kapalı otopark) güçlü; canlılık yüksek. Ancak binaya özel sakin yorumu hiç yok, dolayısıyla koku/böcek/bakım kalitesi doğrulanamıyor. Kritik eleyici: evcil hayvan genel olarak yasak, sadece bina yönetimi özel izni ile mümkün — 3 kedili hane için yüksek risk. Hedef bölge dışı (Business Bay).",
+  "developer": "DAMAC Properties",
+  "year_completed": 2023,
+  "developer_year": "DAMAC Properties (yaklaşık 2021-2023; kaynaklar arasında teslim tarihi değişiyor — inşaat 2016 Q2'de başladı, en detaylı kaynak Eylül 2023 teslim diyor)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Most flats come with ... covered parking",
+          "source": "https://www.bayut.com/to-rent/2-bedroom-apartments/dubai/business-bay/aykon-city/"
+        },
+        {
+          "quote": "Parking described as 'bit intense' during peak hours",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-aykon-city-aykon-city-tower-b"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "No pets are allowed at Aykon City unless specifically permitted by the juristic office. Exceptions can be made for service or guide dogs for persons with disabilities.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/business-bay/aykon-city"
+        },
+        {
+          "quote": "For short-term stays or standard apartments: the building's general policy is that pets are not permitted unless you obtain specific approval from the juristic office.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/business-bay/aykon-city"
+        },
+        {
+          "quote": "Pet Policy | DAMAC Maison Aykon City — pets welcome only for extended stays of six months or longer, subject to conditions",
+          "source": "https://www.damachotelsandresorts.com/aykoncity/pet-policy"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Facilities include ... hotel services ... and 24-hour security & video surveillance",
+          "source": "https://www.bayut.com/to-rent/2-bedroom-apartments/dubai/business-bay/aykon-city/"
+        },
+        {
+          "quote": "amenities such as central A/C, gym, community center, concierge service, CCTV cameras, covered parking",
+          "source": "https://famproperties.com/reviews/aykon-city"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are loads of cafés, gyms, and restaurants, and the canal side is genuinely a highlight, especially in the cooler months when it's great for a walk or even cycling.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-aykon-city-aykon-city-tower-b"
+        },
+        {
+          "quote": "Central location with proximity to Downtown, DIFC, and Sheikh Zayed Road",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/business-bay/aykon-city"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It can feel transactional, as a lot of people are there for work, so it doesn't always have a strong 'community' vibe.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-aykon-city-aykon-city-tower-b"
+        },
+        {
+          "quote": "even though the place is located in the center of commercial district, it is still maintaining the privacy for residents",
+          "source": "https://www.propertyfinder.ae/en/new-projects/damac-properties/aykon-city"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan genel olarak yasak",
+      "body": "Aykon City'nin genel kuralı evcil hayvan yasağı; sadece bina yönetiminin (juristic office) özel izniyle istisna. 3 kedili hane için yüksek risk — taşınmadan önce yazılı izin teyidi şart.",
+      "source_url": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/business-bay/aykon-city"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder, Bayut ve diğer sitelerde Tower B'ye özel sakin değerlendirmesi bulunamadı (bina yeni, 2021-2023). Bakım, temizlik, koku/böcek kalitesi bağımsız kaynakla doğrulanamıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-aykon-city-aykon-city-tower-b"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + güçlü olanaklar",
+      "body": "DAMAC yapımı, 2021-2023 teslim. Havuz, gym, spa, resepsiyon, 7/24 güvenlik + kapalı devre kamera, kapalı otopark, su kanalı manzarası. Konum çok canlı.",
+      "source_url": "https://www.bayut.com/to-rent/2-bedroom-apartments/dubai/business-bay/aykon-city/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.60 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

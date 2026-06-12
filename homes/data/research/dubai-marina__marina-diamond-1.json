@@ -1,0 +1,209 @@
+{
+  "building_name": "Marina Diamond 1",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:49:31Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html",
+    "websearch_queries": [
+      "\"Marina Diamond 1\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Diamond 1\" reddit dubai apartment review",
+      "\"Marina Diamond 1\" dubai expat forum review",
+      "\"Marina Diamond 1\" \"site:youtube.com\" tour review",
+      "\"Marina Diamond 1\" Dubai Marina maintenance management complaint",
+      "\"Marina Diamond 1\" dubai living tenant review pros cons",
+      "\"Marina Diamond 1\" Dubai Marina parking elevator noise",
+      "\"Marina Diamond 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Konum harika ama bina içi nem ve böcek sorunu ciddi. Marina Diamond 1, metroya, Marina Mall'a ve JBR'ye yürüme mesafesinde — bu yönüyle sakinler bayılıyor. Soğutma (chiller) aidata dahil olduğu için ekstra klima elektrik faturası ödenmiyor, bu kiracı için artı. Ancak yapı eski (2006 tamamlanmış) ve kalitesi 'orta' olarak tanımlanıyor.\n\nEn büyük uyarı: birden fazla bağımsız sitede sakinler hamamböceği ve küf şikayeti yazmış. Bir kiracı yatak odası dolaplarında küf, bir başkası duvarda '3 cm tüylü küf tabakası', bir diğeri çamaşır makinesinden hamamböceği çıktığını anlatıyor. Nem binanın kronik sorunu. 3 kediniz için bu koku/böcek riski en kritik eleyici — gezmeden, daireyi (özellikle dolap içi ve banyo drenajını) bizzat koklamadan karar vermeyin.\n\nDiğer notlar: Sheikh Zayed Yolu'na bakan daireler 7/24 gürültülü; marina manzaralı taraf daha sessiz ve fiyat/performansı iyi. Otopark her daireye en az 1 yer veriyor ama 'park yarı boşken sadece 1 yer veriyorlar' şikayeti var. Güvenlik personeli güler yüzlü ve ilgili diye övülmüş. Evcil hayvana izinli (tasmalı, ortak alanda kurallı).",
+  "overall_assessment": "Marina Diamond 1, konumu (metro + Marina Mall + JBR yürüme mesafesi) ve aidata dahil soğutma sayesinde fiyat/performansı iyi, canlı bir bina; ancak 2006 yapımı, orta kaliteli ve en önemlisi kronik nem + küf + hamamböceği şikayetleri var. PropertyFinder'da 4.2/5 (12 yorum) görünse de bağımsız FlatReviews sitesinde 3.2/5 (20 yorum) — daha gerçekçi tablo bu. 3 kedili hane için koku/böcek riski yüksek olduğundan dikkatli olunmalı; daire bizzat gezilip dolap/banyo drenajı koklanmadan tercih edilmemeli.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Two floors are allotted for parking with at least one space per unit, secure underground parking.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-1/"
+        },
+        {
+          "quote": "the parking lot is half empty yet they only give one parking space",
+          "source": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+        },
+        {
+          "quote": "Two floors are allotted for parking in Marina Diamond 1 building, each residential unit gets at least one parking space.",
+          "source": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pets; residents are permitted to keep animals on the premises.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-1/"
+        },
+        {
+          "quote": "Marina Diamond 1 allows pets in flats, with guidelines: pets must be kept on a leash in common areas, owners must clean up after them.",
+          "source": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+        },
+        {
+          "quote": "Pets must not disturb other residents or cause damage to the building or property.",
+          "source": "https://propsearch.ae/dubai/marina-diamond-1"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Both us and other people in this building had mould in the bedroom wardrobes; a layer of 3cm hairy mould on our side of the wall.",
+          "source": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+        },
+        {
+          "quote": "There was some cockroach problem that got exterminated for now after pest control; humidity is a big problem in the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+        },
+        {
+          "quote": "One resident who lived there 3 years reported maintenance not good with persistent smells and many cockroaches; a cockroach came out of the washing machine with mold present.",
+          "source": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security service with CCTV cameras and 24-hour concierge services.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-1/"
+        },
+        {
+          "quote": "Security guards are extremely nice and friendly; the security is always attentive.",
+          "source": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+        },
+        {
+          "quote": "The tower features 24-hour security services.",
+          "source": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very convenient, close to Metro, shops, Marina Mall, JBR and to all services.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+        },
+        {
+          "quote": "Dubai Marina is very lively and vibrant; the Marina Walk/Promenade is the highlight with great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+        },
+        {
+          "quote": "Marina Diamond 1 is in a prime location, perfect for those who prioritize location and a lively community atmosphere.",
+          "source": "https://www.bayut.com/buildings/marina-diamond-1/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents and tourists from all over the globe; highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities known for luxury towers and lively atmosphere.",
+          "source": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kronik küf ve nem",
+      "body": "Birden fazla sakin yatak odası dolaplarında küf, hatta duvarda '3 cm tüylü küf tabakası' bildirdi. Nem binanın kronik sorunu — kıyafetler ve eşya küflenebilir.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti",
+      "body": "Birden fazla kaynakta hamamböceği şikayeti var; bir sakin çamaşır makinesinden böcek çıktığını, 3 yıl kalan biri 'sürekli koku ve çok sayıda hamamböceği' yazdı. 3 kedili hane için ciddi risk.",
+      "source_url": "https://arabmls.org/marina-diamond-1-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Sheikh Zayed Yolu gürültüsü",
+      "body": "Yola bakan daireler 7/24 gürültülü, balkon kapıları iyi kapanmıyor, daire içi ses yalıtımı zayıf. Marina manzaralı taraf daha sessiz.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Soğutma ücretsiz (aidata dahil)",
+      "body": "Aidat klima/soğutma ücretini içeriyor — kiracı ekstra elektrik faturası ödemiyor, bu bir avantaj.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum",
+      "body": "Metro, Marina Mall, Marina Walk ve JBR yürüme mesafesinde; canlı ve her şeye yakın.",
+      "source_url": "https://www.bayut.com/buildings/marina-diamond-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan izinli",
+      "body": "Bina evcil hayvana izinli (ortak alanda tasmalı, kurallı). Kediler için uygun.",
+      "source_url": "https://www.bayut.com/buildings/marina-diamond-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07967185974121,
+    "lng": 55.1447639465332
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2004,
+  "year_evidence": "t of the same complex. It was launched in 2004 and completed in 2006. Develo",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.808499Z"
+}

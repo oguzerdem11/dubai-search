@@ -1,0 +1,195 @@
+{
+  "building_name": "Murjan JBR - Cozy 2BR near Dubai Marina",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T14:04:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-jbr-cozy-2br-near-dubai-marina.html",
+    "websearch_queries": [
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" reddit dubai apartment review",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" dubai expat forum review",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" dubai living tenant review pros cons",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" Jumeirah Beach Residence parking elevator noise",
+      "\"Murjan JBR - Cozy 2BR near Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Murjan, JBR'in altı kümeden biri (2004-2007 arası Dubai Properties Group yapımı, yedi binalı dev bir kompleks). Yorum sitelerinde 11 değerlendirme üzerinden 3.9/5 ortalama alıyor — orta-iyi seviye. Sakinler en çok konumu seviyor: plaj kenarı, deniz/marina manzarası, restoranların dizildiği JBR yürüyüş yolu ve aileler için canlı bir ortam. Bir sakin 'Dubai'de gördüğüm en iyi güvenlik ve komşular' diyor, bir başkası 'çocuklu aileler için harika bir topluluk' diyor.\n\nAncak ciddi dikkat noktaları var. Bina 2007 yapımı ve 'eskimiş, 2005'ten beri yenilenmemiş, içler çok demode' yorumları geliyor. Bakım tarafında tekrarlayan şikayetler: 'Bakım berbat, asansörler hep kirli', tavandan su sızıntısı, klimadan kötü kokular ve klima sistemi arızaları. JBR kümeleri için 'hamamböceği, karınca ve örümcek çok yaygın' uyarısı da var — sizin 3 kediniz için bu en hassas konu.\n\nEn büyük günlük sorun trafik ve gürültü: 'Trafik devasa bir problem ve yıllar içinde kötüleşti', gece geç saatlere kadar korna ve motosiklet sesleri, çevredeki sürekli inşaat tozu ve gürültüsü. Pet (kedi/köpek) izinli bir kompleks ve kapalı otoparkı var; bunlar artı. Gezi sırasında özellikle kokuyu (klima ve drenaj) ve böcek izlerini yakından kontrol ettirin.",
+  "overall_assessment": "Murjan, JBR plaj hattında konumu ve canlı çevresiyle güçlü, fakat 2007 yapımı yaşlı bir kompleks olması nedeniyle bakım, asansör temizliği, klima kokusu, su sızıntısı ve böcek (hamamböceği/karınca) konularında riskli. Pet izinli ve kapalı otoparklı olması artı; trafik ve gürültü ile yaşlı yapı en zayıf yanları. Konum ve canlılık arayan için cazip, ama temizlik/böcek hassasiyeti olan bir hane (3 kedi) için yerinde dikkatli denetim şart.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group / TECOM Group (2004 başlangıç, 2007 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking for residents; open spaces available for visitors",
+          "source": "https://www.bayut.com/buildings/murjan/"
+        },
+        {
+          "quote": "Free guest parking available; own parking mentioned positively",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Multiple transaction records indicate 'Yes' for parking availability across units",
+          "source": "https://propsearch.ae/dubai/murjan"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly complex.",
+          "source": "https://www.bayut.com/buildings/murjan/"
+        },
+        {
+          "quote": "Pet-friendly amenities referenced but no detailed feedback",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "cleanliness needs improvement, with cockroaches, ants, and spiders being too common",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "water leaks from ceiling, bad odors from air conditioning",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Maintenance is awful. The elevators always seem dirty - Bree",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services; Building lobby; CCTV security system",
+          "source": "https://www.bayut.com/buildings/murjan/"
+        },
+        {
+          "quote": "Greatest neighbors and best security I have seen in Dubai - Alex",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The location overlooks the sea at the JBR beach... amazing restaurants along the walk with diverse variety",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "The plaza level is amazing for kids. I love the sense of community - Bree",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Retail areas (nursery, pharmacy, coffee shops, supermarkets, restaurants, salons)",
+          "source": "https://www.bayut.com/buildings/murjan/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Families with children, single residents, international expat community",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "It is a lovely community.. especially if you have kids - SHILPA",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Böcek (hamamböceği/karınca/örümcek)",
+      "body": "JBR kümeleri için 'hamamböceği, karınca ve örümcek çok yaygın, temizlik iyileştirilmeli' yorumu var. 3 kedi için gezide böcek izi denetimi şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima kokusu ve su sızıntısı",
+      "body": "Sakinler klimadan kötü kokular, tavandan su sızıntısı ve klima arızaları bildiriyor. Drenaj/koku gezide koklanmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör temizliği ve bakım",
+      "body": "'Bakım berbat, asansörler hep kirli' yorumu. Bina 2007 yapımı, içler demode olarak tanımlanıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik ve gürültü",
+      "body": "Trafik yıllar içinde kötüleşmiş; gece geç saatlere kadar korna/motosiklet sesi ve çevre inşaat tozu/gürültüsü.",
+      "source_url": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Pet-friendly kompleks olarak tanımlanıyor; 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/murjan/"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve canlılık",
+      "body": "JBR plaj yürüyüş yolu, restoranlar, deniz/marina manzarası; aileler için canlı topluluk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.081251738357,
+    "lng": 55.139627407038
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 13,
+    "pf_review_count": 11,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

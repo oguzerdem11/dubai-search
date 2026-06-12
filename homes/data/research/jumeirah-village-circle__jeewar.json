@@ -1,0 +1,174 @@
+{
+  "building_name": "Jeewar",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:46:16Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html",
+    "websearch_queries": [
+      "\"Jeewar\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Jeewar\" reddit dubai apartment review",
+      "\"Jeewar\" dubai expat forum review",
+      "\"Jeewar\" \"site:youtube.com\" tour review",
+      "\"Jeewar\" Jumeirah Village Circle maintenance management complaint",
+      "\"Jeewar\" dubai living tenant review pros cons",
+      "\"Jeewar\" Jumeirah Village Circle parking elevator noise",
+      "\"Jeewar\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Jeewar binası hakkında sakinlerden gelen DOĞRUDAN yorum bulunamadı. PropertyFinder yorum sayfasında bina için hiç değerlendirme yazılmamış (0 yorum), Bayut ve diğer sitelerde de bina özelinde kiracı şikayeti veya övgüsü yok. Yani koku, böcek, asansör gibi konularda binaya özel kanıt yok — bu binaya özel risk göremedik ama güvence de veremedik. Gezi sırasında yerinde teyit şart.\n\nBina bilgileri net: Badr Development firması yapmış, 2019'da tamamlanmış, 25 katlı, 150 daireli. Kapalı otopark, yüzme havuzu, spor salonu, 7/24 kapalı devre kamera güvenliği ve resepsiyon var. Bina yönetimi (Integrated Facilities Services) düzenli ilaçlama (böcek kontrolü) hizmeti veriyor — bu olumlu bir işaret ama sakin teyidi yok.\n\nBulunduğu bölge Jumeirah Village Circle, sakinlerin sevdiği bir mahalle: yeşil alanlar, parklar, Circle Mall, çok sayıda kafe ve market var, kedi/köpek dostu olarak biliniyor. En büyük şikayet giriş-çıkışlardaki yoğun trafik ve süren inşaatların gürültü/toz yapması. İş yerine (Mazaya BB1, JLT) makul yakınlıkta. Bina özelinde veri olmadığı için gezide drenajı koklamak, kaçıncı kat olduğunu sormak, otoparkı görmek ve yönetimden kedi izni yazılı teyidi almak kritik.",
+  "overall_assessment": "Jeewar, JVC'de 2019'da Badr Development tarafından tamamlanmış 25 katlı, 150 daireli orta segment bir bina. Kapalı otopark, havuz, spor salonu, resepsiyon ve 7/24 kamera güvenliği gibi temel olanaklara sahip ve profesyonel bir firma tarafından (düzenli ilaçlama dahil) yönetiliyor. Ancak binaya özel hiçbir sakin yorumu (PF'de 0 değerlendirme) bulunamadığı için koku/böcek, bakım ve asansör konularında güvenilir kanıt yok; tüm değerlendirme bölge geneli (JVC) sinyallerine dayanıyor. JVC pet dostu, yeşil ve canlı bir mahalle olsa da trafik ve süren inşaat başlıca şikayetler. Karar için yerinde gezi ve yönetimden yazılı kedi izni teyidi şart.",
+  "developer": "Badr Development Company Limited",
+  "year_completed": 2019,
+  "developer_year": "Badr Development Company Limited (2019). 25 katlı, 150 daireli.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get covered parking in the Jeewar Tower. Additionally, visitor parking is available in designated areas around the tower.",
+          "source": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+        },
+        {
+          "quote": "Amenities: Covered parking",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-jeewar"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC is one of the most pet-friendly areas in Dubai, with many villas and apartments allowing pets and parks and green spaces that make for fantastic dog-walking spots.",
+          "source": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+        },
+        {
+          "quote": "loads of dog-friendly spots, and it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+        },
+        {
+          "quote": "Many flats in JVC are pet-friendly. However, you should always confirm building policies before signing a lease.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Managed by Integrated Facilities Services, it offers ... pest control, potable water tank cleaning, and security.",
+          "source": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+        },
+        {
+          "quote": "The guide contains no tenant reviews or complaints about pests, odors, mold, maintenance issues, or elevator problems.",
+          "source": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+        },
+        {
+          "quote": "No information provided regarding pests, smell, mold, elevator performance, or maintenance issues.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-jeewar"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services desk ... Ground-level grocery store",
+          "source": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+        },
+        {
+          "quote": "Jeewar Tower has a 24/7 CCTV video monitoring system and trained security staff.",
+          "source": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options, all kinds of cuisines, plus salons, small shops... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+        },
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+        },
+        {
+          "quote": "The community is well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Profesyonel bina yönetimi + düzenli ilaçlama",
+      "body": "Bina, Integrated Facilities Services firması tarafından yönetiliyor; günlük bakım, böcek ilaçlaması, su deposu temizliği ve 7/24 güvenlik hizmetleri veriliyor.",
+      "source_url": "https://www.bayut.com/buildings/jeewar-tower-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + havuz + spor salonu + resepsiyon",
+      "body": "2019 yapımı 25 katlı binada kapalı otopark, yüzme havuzu, spor salonu, resepsiyon ve kapalı devre kamera güvenliği mevcut. Geliştirici: Badr Development.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-jeewar"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK — kanıt eksikliği",
+      "body": "PropertyFinder yorum sayfasında Jeewar için hiç değerlendirme yazılmamış (0 yorum). Bayut ve diğer sitelerde de bina özelinde kiracı yorumu bulunamadı. Koku/böcek, asansör, bakım konularında binaya özel güvenilir kanıt yok — gezide yerinde teyit şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC bölge geneli: trafik ve süren inşaat",
+      "body": "Mahalle sakinleri giriş-çıkışlardaki yoğun trafikten ve sürekli devam eden inşaatın gürültü/toz yapmasından şikayet ediyor. Bir sakin 'trafik çok kötüleşti, çıkış çok dar' diyerek taşınmayı planladığını yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-jeewar.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059804916381836,
+    "lng": 55.209110260009766
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

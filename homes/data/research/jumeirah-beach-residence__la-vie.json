@@ -1,0 +1,149 @@
+{
+  "building_name": "La Vie",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T03:55:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-la-vie.html",
+    "websearch_queries": [
+      "\"La Vie\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"La Vie\" reddit dubai apartment review",
+      "\"La Vie\" dubai expat forum review",
+      "\"La Vie\" \"site:youtube.com\" tour review",
+      "\"La Vie\" Jumeirah Beach Residence maintenance management complaint",
+      "\"La Vie\" dubai living tenant review pros cons",
+      "\"La Vie\" Jumeirah Beach Residence parking elevator noise",
+      "\"La Vie\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/la-vie",
+    "booking_reviews": "https://www.booking.com/reviews/ae/hotel/la-vie-jbr-dubai.en-gb.html"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinlerin doğrudan bina yorumu çok az — PropertyFinder yorum sayfasında La Vie için tek bir değerlendirme bile yok, sadece genel JBR bölgesi yorumları var. Bu yüzden bina hakkında 'gerçek sakin deneyimi' verisi zayıf; karar verirken gezide kendi gözlemini önemse.\n\nBina yeni ve kaliteli: Dubai Properties tarafından yapılmış, 2023'te teslim edilmiş 37 katlı bir kule, 269 daire. Özel plaja çıkışı, sonsuzluk havuzu, çocuk havuzu, spor salonu, sauna, çocuk oyun alanı ve resepsiyon var. Otopark bodrumda ve daireler kendi park yerleriyle geliyor — bu, JBR'de çoğu binanın derdi olan otopark sıkıntısını sizin için çözüyor (bölgedeki ziyaretçi otoparkı yine de pahalı ve dolu). Konum çok canlı: deniz kenarı, restoranlar, tramvay ve metro yürüme mesafesinde. Ailelere ve hareketli yaşam isteyenlere uygun, sessizlik arayana değil.\n\nTek dikkat noktası: bir tatil kiralaması (günlük kiralanan daire) yorumunda dairede çok sayıda hamamböceği bulunduğu ve yönetimin geç/ilgisiz kaldığı yazılmış. Bu tek bir günlük-kiralık daireye ait, bina geneline ait kanıt değil — ama yeni bir binada bile böcek riski olabileceğini gösteriyor. Gezide mutfak dolapları, lavabo altı ve drenaj giderlerini kokla ve böcek izi ara. Ayrıca 3 kediniz için bina yönetimine evcil hayvan iznini mutlaka yazılı sor — güvenilir bir evcil hayvan kuralı verisi bulamadım.",
+  "overall_assessment": "La Vie, JBR'nin deniz kenarındaki yeni ve lüks kulelerinden biri (Dubai Properties, 2023, 37 kat, 269 daire). Olanaklar güçlü, dairelerin kendi otoparkı var ve konum son derece canlı. Ancak bina-özel sakin yorumu neredeyse yok; eldeki tek olumsuz sinyal bir günlük-kiralık dairedeki hamamböceği şikayeti. Veri zayıf olduğu için karar gezideki gözleme ve yönetimden alınacak yazılı evcil hayvan teyidine bağlı.",
+  "developer": "Dubai Properties",
+  "year_completed": 2023,
+  "developer_year": "Dubai Properties (2023) — Central Dubai Projects iştiraki, Nisan 2023 teslim, 37 kat, 269 daire",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One basement level dedicated to parking; individual units include parking spaces",
+          "source": "https://propsearch.ae/dubai/la-vie"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive (JBR bölgesi geneli)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-la-vie.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "One tenant found a large number of cockroaches throughout the apartment, in the kitchen, on furniture; manager's response delayed (günlük-kiralık daire yorumu)",
+          "source": "https://www.booking.com/reviews/ae/hotel/la-vie-jbr-dubai.en-gb.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge, security, and reception services are standard; 24-hour front desk",
+          "source": "https://propsearch.ae/dubai/la-vie"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... right on the water, lively and social, energetic and fun, not quiet",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-la-vie.html"
+        },
+        {
+          "quote": "Direct beachfront access, The Walk at JBR a 3-minute walk, tram and metro nearby",
+          "source": "https://propsearch.ae/dubai/la-vie"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mixed crowds; ideal for both expats and tourists",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-la-vie.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks bina (2023)",
+      "body": "Dubai Properties yapımı, 2023 teslim 37 katlı kule; özel plaj, sonsuzluk havuzu, spor salonu, resepsiyon. Dairelerin kendi bodrum otoparkı var — JBR'nin otopark derdini sizin için çözüyor.",
+      "source_url": "https://propsearch.ae/dubai/la-vie"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti (tek günlük-kiralık daire)",
+      "body": "Bir günlük-kiralık daire yorumunda mutfakta ve mobilyalarda çok sayıda hamamböceği bulunduğu, yönetimin geç ve ilgisiz kaldığı yazılmış. Bina geneline ait kanıt değil ama gezide böcek/koku kontrolü şart.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/la-vie-jbr-dubai.en-gb.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel sakin yorumu yok",
+      "body": "PropertyFinder'da La Vie için tek bir bina yorumu bile yok (0 değerlendirme). Karar büyük ölçüde gezide kendi gözlemine ve yönetimden alınacak yazılı bilgiye dayanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-la-vie.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07990074157715,
+    "lng": 55.13193130493164
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "La Vie is a residential tower developed by Dubai Properties (Dubai Properties Group through subsidiary Central Dubai Projects).",
+  "developer_source_url": "https://www.propertyfinder.ae/en/new-projects/dubai-properties/la-vie"
+}

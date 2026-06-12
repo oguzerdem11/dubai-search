@@ -1,0 +1,169 @@
+{
+  "building_name": "The Atlantic Tower 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:48:11Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic-tower-2.html",
+    "websearch_queries": [
+      "\"The Atlantic Tower 2\" Dubai Marina review smell pest cockroach mold",
+      "\"The Atlantic Tower 2\" reddit dubai apartment review",
+      "\"The Atlantic Tower 2\" dubai expat forum review",
+      "\"The Atlantic Tower 2\" \"site:youtube.com\" tour review",
+      "\"The Atlantic Tower 2\" Dubai Marina maintenance management complaint",
+      "\"The Atlantic Tower 2\" dubai living tenant review pros cons",
+      "\"The Atlantic Tower 2\" Dubai Marina parking elevator noise",
+      "\"The Atlantic Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": 4.7,
+    "staff_security": 5.0,
+    "gym_pool": 4.2,
+    "child_friendly": 4.3,
+    "peace_and_quiet": 4.2,
+    "traffic_accessibility": 4.7,
+    "guest_parking": 4.2
+  },
+  "recommendation": "Önemli not: Bu ilan 'The Atlantic Tower 2' adıyla geçiyor ama bütün kaynaklar (emlak siteleri ve yorum siteleri) Dubai Marina'da tek bir 'The Atlantic' binası gösteriyor — 18-19 katlı, 2014'te tamamlanmış, 82-83 daireli, her katta sadece 4 daire olan küçük ve sakin bir bina. 'Tower 2' büyük ihtimalle ilan sitesindeki bir isimlendirme hatası; gerçekte ayrı bir 2. kule bulamadım. O yüzden aşağıdaki değerlendirme 'The Atlantic' binası içindir.\n\nSakinler binayı genel olarak çok beğeniyor (PropertyFinder yorum sitesinde 6 değerlendirme, ortalama 4.5/5). En çok övülen şeyler: konum (Marina yürüyüş yoluna, Marina Mall'a ve JBR plajına yürüme mesafesi), geniş daireler, deniz/marina manzarası ve özellikle güvenlik personeli (güler yüzlü, güvenilir — yorum sitesinde 5/5). Bakım puanı da yüksek (4.7/5), resepsiyon 7/24 hizmet veriyor.\n\nDikkat edilmesi gerekenler: spor salonu ve çatıdaki havuz küçük; yoğun sezonda (Kasım-Şubat) bölgede trafik ve kalabalık artıyor. Hamamböceği, küf, koku ya da drenaj gibi spesifik bir şikayete hiçbir kaynakta rastlamadım — ama yokluğu kanıtlanmış da değil, gezi sırasında mutfak ve banyo drenajını koklayarak kontrol etmek gerekir. Kedi/köpek izni konusunda hiçbir kaynak net bilgi vermiyor; bina yönetimine (Highrise Owners Association) doğrudan teyit ettirilmeli.",
+  "overall_assessment": "The Atlantic, Dubai Marina'nın merkezinde 2014 yapımı, küçük ölçekli (kat başına 4 daire) ve sakin bir bina. Yorum sitesinde 4.5/5 ile bölgenin iyi binalarından; bakım ve güvenlik güçlü, konum mükemmel. Negatif tarafı küçük havuz/spor salonu ve sezonsal trafik. Koku/böcek konusunda olumsuz kayıt yok ama doğrulanmış temizlik garantisi de yok; kedi politikası kaynaklarda boş — ikisi de gezide/yönetimden teyit edilmeli.",
+  "developer": "Al Braik Investments LLC",
+  "year_completed": 2014,
+  "developer_year": "Al Braik Investments LLC (2014) — inşaat Kasım 2007'de başladı, Şubat 2014'te bitti. Bazı kaynaklar ana yükleniciyi 'Gulf Shores' olarak gösteriyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking 4.2/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+        },
+        {
+          "quote": "Basement parking with allocation based on unit size (1-2 bed units get one spot; 3-bed units get two spots)",
+          "source": "https://www.bayut.com/buildings/the-atlantic/"
+        },
+        {
+          "quote": "Basement parking (allocated), included with units",
+          "source": "https://propsearch.ae/dubai/the-atlantic"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance 4.7/5; maintenance kept super well",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+        },
+        {
+          "quote": "No resident complaints about maintenance, pests, odors, cleanliness documented",
+          "source": "https://www.bayut.com/buildings/the-atlantic/"
+        },
+        {
+          "quote": "No mentions of pests or odors in resident reviews",
+          "source": "https://propsearch.ae/dubai/the-atlantic"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Staff/Security 5.0/5; security always smiling and chatty, trustworthy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+        },
+        {
+          "quote": "Round-the-clock concierge and guest services; 24-hour security guards, gated building, CCTV",
+          "source": "https://www.bayut.com/buildings/the-atlantic/"
+        },
+        {
+          "quote": "24-hour security, gated building",
+          "source": "https://propsearch.ae/dubai/the-atlantic"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Amazing location, five minutes from Marina Mall shopping and Pier 7 restaurants, walkable to Marina Walk and JBR beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+        },
+        {
+          "quote": "Central to the Marina & JBR with easy access, 0.3 km to Reel Cinemas Dubai Marina Mall",
+          "source": "https://propsearch.ae/dubai/the-atlantic"
+        },
+        {
+          "quote": "Two commercial outlets on ground floor (gifts shop and cafe)",
+          "source": "https://www.bayut.com/buildings/the-atlantic/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik ve bakım",
+      "body": "Yorum sitesinde güvenlik 5/5, bakım 4.7/5. Sakinler güvenlik personelini güler yüzlü ve güvenilir buluyor; bina iyi tutuluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum + 7/24 resepsiyon",
+      "body": "Marina yürüyüş yolu, Marina Mall (0.3 km) ve JBR plajına yürüme mesafesi. 7/24 resepsiyon ve misafir hizmeti, kapalı devre kamera, kapalı otopark.",
+      "source_url": "https://www.bayut.com/buildings/the-atlantic/"
+    },
+    {
+      "kind": "red",
+      "title": "Küçük havuz ve spor salonu + sezonsal trafik",
+      "body": "Çatı havuzu ve spor salonu küçük. Kasım-Şubat yoğun sezonunda bölgede trafik ve kalabalık artıyor, yol çalışmaları ek sıkışıklık yaratıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-atlantic.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni belirsiz",
+      "body": "Hiçbir kaynakta net kedi/köpek politikası yok. 3 kedi için bina yönetimine (Highrise Owners Association) mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/the-atlantic/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078807830810547,
+    "lng": 55.14081573486328
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.489,
+    "scores_mean": 4.5,
+    "pf_mean": 4.471,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.49 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

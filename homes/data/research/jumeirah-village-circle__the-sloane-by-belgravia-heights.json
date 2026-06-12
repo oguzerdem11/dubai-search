@@ -1,0 +1,179 @@
+{
+  "building_name": "The Sloane by Belgravia Heights",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:58:48Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-sloane-by-belgravia-heights.html",
+    "websearch_queries": [
+      "\"The Sloane by Belgravia Heights\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Sloane by Belgravia Heights\" reddit dubai apartment review",
+      "\"The Sloane by Belgravia Heights\" dubai expat forum review",
+      "\"The Sloane by Belgravia Heights\" \"site:youtube.com\" tour review",
+      "\"The Sloane by Belgravia Heights\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Sloane by Belgravia Heights\" dubai living tenant review pros cons",
+      "\"The Sloane by Belgravia Heights\" Jumeirah Village Circle parking elevator noise",
+      "\"The Sloane by Belgravia Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — Eylül 2024'te tamamlanmış, Ellington adlı geliştirici yaptı. Ellington, Dubai'de yapı kalitesi ve bakımıyla tanınan üst segment bir firma. Bina o kadar yeni ki PropertyFinder yorum sitesinde henüz hiç sakin değerlendirmesi yok; bağımsız kiracı yorumu (Reddit, forum) da bulunamadı. Yani aşağıdaki puanlar binanın özelliklerine ve geliştiricinin geçmişine dayanıyor, gerçek sakin deneyimine değil — bunu gezi sırasında bizzat teyit etmek şart.\n\nKedi/köpek açısından iyi haber: binada özel bir evcil hayvan oyun alanı ve yıkama bölümü var. Bu, kedilere açık olduğuna dair güçlü bir işaret (3 kediniz için olumlu). Ayrıca planlı otopark, bisiklet otoparkı, resepsiyon, 7/24 güvenlik, havuz, spor salonu, sauna ve çocuk havuzu gibi olanaklar reklamlarda belirtiliyor.\n\nDikkat edilecek nokta: Jumeirah Village Circle, Dubai Marina'ya göre daha sakin, aile ağırlıklı ve hâlâ gelişen bir bölge — Marina/JBR gibi 'canlı' deniz kenarı atmosferi beklemeyin. Yeni bina olduğu için koku/böcek şikâyeti çıkmamış olması olumlu ama henüz birkaç yıl yaşanmadığı için kanıt zayıf. Gezide drenajı koklayın, evcil hayvan alanının gerçekten çalışır durumda olup olmadığını ve kedi izninin yazılı olduğunu bina yönetimine teyit ettirin.",
+  "overall_assessment": "Ellington tarafından yapılmış, Eylül 2024'te tamamlanan yeni bir JVC binası; 141-143 daire, stüdyo/1-2 yatak odası. Geliştirici kalite itibarı, evcil hayvan oyun+yıkama alanı, planlı otopark, resepsiyon ve 7/24 güvenlik olumlu işaretler. Ancak bina çok yeni olduğundan bağımsız sakin yorumu yok; tüm değerlendirme pazarlama/geliştirici kaynaklarına dayanıyor ve gezide bizzat doğrulanması gerekiyor. JVC, Marina'ya göre daha sakin ve gelişmekte olan aile bölgesi.",
+  "developer": "Ellington Properties",
+  "year_completed": 2024,
+  "developer_year": "Ellington Properties (2024 — Eylül 2024'te tamamlandı, inşaat Kasım 2017'de başladı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Sloane has 24/7 security, concierge services, and well-planned parking",
+          "source": "https://www.binayah.com/dubai-projects/the-sloane-by-belgravia-heights/"
+        },
+        {
+          "quote": "amenities such as Lobby, Clubhouse, Fitness Centre, Bike Parking, Retail",
+          "source": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+        },
+        {
+          "quote": "The building comprises 13 residential floors, 3 podium levels, a ground floor and a rooftop",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/the-sloane-by-belgravia-heights-jumeirah-village-circle"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "amenities, such as ... Swimming Pool, Pet Playground and Washing Area, Outdoor BBQ",
+          "source": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+        },
+        {
+          "quote": "The development features a Pet Playground and Washing Area",
+          "source": "https://www.binayah.com/dubai-projects/the-sloane-by-belgravia-heights/"
+        },
+        {
+          "quote": "Pet Playground and Washing Area",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/the-sloane-by-belgravia-heights-jumeirah-village-circle"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "construction was completed in September 2024",
+          "source": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+        },
+        {
+          "quote": "The Sloane by Belgravia Heights is developed by Ellington Properties ... designed with meticulous attention to detail",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/the-sloane-by-belgravia-heights-jumeirah-village-circle"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Sloane has 24/7 security, concierge services",
+          "source": "https://www.binayah.com/dubai-projects/the-sloane-by-belgravia-heights/"
+        },
+        {
+          "quote": "amenities include Lobby, Clubhouse, Fitness Centre",
+          "source": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "in the heart of Jumeirah Village Circle (JVC) ... amenities such as ... Retail, F & B",
+          "source": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+        },
+        {
+          "quote": "The Sloane by Belgravia Heights is a 19-storey residential building in JVC District 12",
+          "source": "https://www.binayah.com/dubai-projects/the-sloane-by-belgravia-heights/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The Sloane features 141 spacious units, from studios to 2-bedroom apartments ... nestled in the thriving community of Jumeirah Village Circle",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/the-sloane-by-belgravia-heights-jumeirah-village-circle"
+        },
+        {
+          "quote": "Apartments ... listed for rent between AED 55,000 and AED 174,999 per year, with the average rental value being AED 103,878 per annum",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/the-sloane-by-belgravia-heights/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu — evcil hayvan oyun ve yıkama alanı",
+      "body": "Binada özel evcil hayvan oyun alanı ve yıkama bölümü var; 3 kedi için olumlu. Yine de kedi iznini bina yönetimine yazılı teyit ettirin.",
+      "source_url": "https://drehomes.com/property/the-sloane-belgravia-heights-jvc"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + güçlü geliştirici (Ellington, 2024)",
+      "body": "Eylül 2024'te tamamlandı, Ellington yapı kalitesiyle tanınır. Yeni olması koku/böcek riskini azaltır ama henüz uzun süre yaşanmadığı için kesin değil.",
+      "source_url": "https://ellingtonproperties.ae/en/property-for-sale/the-sloane-by-belgravia-heights-jumeirah-village-circle"
+    },
+    {
+      "kind": "red",
+      "title": "Bağımsız sakin yorumu YOK — gezide teyit şart",
+      "body": "Bina çok yeni olduğundan PropertyFinder'da hiç değerlendirme yok, forum/Reddit yorumu bulunamadı. Tüm bilgi geliştirici/pazarlama kaynaklı; koku, drenaj, asansör ve gürültüyü gezide bizzat kontrol edin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-sloane-by-belgravia-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC sakin/gelişen bölge — Marina canlılığı yok",
+      "body": "Jumeirah Village Circle aile ağırlıklı, daha sakin ve hâlâ gelişen bir bölge. Marina/JBR deniz kenarı canlılığı beklemeyin.",
+      "source_url": "https://www.binayah.com/dubai-projects/the-sloane-by-belgravia-heights/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05536460876465,
+    "lng": 55.21433639526367
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

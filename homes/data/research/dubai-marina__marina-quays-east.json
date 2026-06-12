@@ -1,0 +1,201 @@
+{
+  "building_name": "Marina Quays East",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:39:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays-east.html",
+    "websearch_queries": [
+      "\"Marina Quays East\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Quays East\" reddit dubai apartment review",
+      "\"Marina Quays East\" dubai expat forum review",
+      "\"Marina Quays East\" \"site:youtube.com\" tour review",
+      "\"Marina Quays East\" Dubai Marina maintenance management complaint",
+      "\"Marina Quays East\" dubai living tenant review pros cons",
+      "\"Marina Quays East\" Dubai Marina parking elevator noise",
+      "\"Marina Quays East\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 4.5,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 4.5,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "Marina Quays East, Emaar'ın Dubai Marina'daki Marina Quays üçlü kompleksinin (Doğu/Batı/Kuzey) en çok övülen kulesi. PropertyFinder sitesinde 4.6/5 (2 değerlendirme), sakinler özellikle tam marina manzarası, bahçe, ağaçlarla çevrili havuz ve iyi bakımı öne çıkarıyor. Bir sakin: 'Marina Quays Doğu Kulesi, Dubai Marina'nın en iyi kulesi — trafik gürültüsünden uzak, en iyi tam marina manzarası, harika bakım, güzel bahçe ve havuz.' Kedi/köpek izinli olması (3. katta bahçe — bir sakin 'evcil hayvanınız varsa mükemmel' demiş) 3 kediniz için artı.\n\nDikkat edilecek nokta gürültü: Yola bakan daireler gürültülü olabiliyor. Komşu Marina Quays binaları için flatreviews sitesindeki eski değerlendirmelerde (2014-2017, 3.6/5) yangın alarmının sık çalması, gece korna sesleri ve eski klima/intercom sorunları ciddi şikayet konusu olmuş — ancak bunlar genel Marina Quays geneline ait, Doğu kulesi marina tarafında daha sessiz tarif ediliyor. Bina 8 katlı (West kulesi 41 katlı), 2010 civarı tamamlandı, yani yaşlanmış; bazı dairelerin banyoları eski.\n\nKoku, küf veya hamamböceği şikayeti HİÇBİR kaynakta geçmedi — bu 3 kediniz açısından olumlu sinyal, ama az sayıda yorum olduğu için gezide drenajı ve çöp odasını bizzat kontrol edin. Marina tarafı (su manzaralı) daire seçilirse gürültü riski de büyük ölçüde ortadan kalkıyor.",
+  "overall_assessment": "Emaar yapımı, ~2010 tamamlanmış 8 katlı bir bina. PropertyFinder'da yüksek puanlı (4.6/5) ama az yorumlu. Güçlü yanları: tam marina manzarası, iyi bakım (Emaar bakım ekibi övülüyor), kedi/köpek izinli, 3. kat bahçesi, havuz, çocuk dostu, misafir otoparkı bol. Zayıf yanları: yola bakan daireler gürültülü, bina yaşlanmış (eski banyolar), komşu Marina Quays binalarında eskiden yangın alarmı ve gece korna gürültüsü şikayetleri var. Koku/böcek/küf şikayeti hiçbir kaynakta görülmedi. Marina (su) tarafı daire seçilirse güçlü bir aday.",
+  "developer": "Emaar Properties",
+  "year_completed": 2010,
+  "developer_year": "Emaar Properties (2010 civarı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 5.0/5 (resident category score)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Underground (3 floors for 1-bedrooms); guest parking often full",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Basement 3 parking adds minutes to your ETA",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet Policy: Pets friendly",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Garden on 3rd floor perfect specially if you have a pet",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Pets friendly, safe space for kids, squash court, nice gym, very nice BBQ community area",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pests/Smell/Mold: Not mentioned in any reviews",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Great maintenance, nice garden and beautiful pool surrounded by trees and palms",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Maintenance category score 4.5/5 — no pest/smell complaints in resident reviews",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays-marina-quays-east.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff/Security: 4.5/5; small market in the same building, reception present",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Security and concierge helpful, pool/gym acceptable",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Lacks proper doorman service; very hands-off policy (one critical resident)",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Close to JBR beach, beautiful promenade, small market in building, Marina Mall opposite, 500 meters to Metro and Tram station",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Best full marina view, away from traffic noise, melting pot of culture",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Location is great; promenade access; multi-functional rooms, yoga room, kids play area",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A melting pot of culture, mostly from West Countries",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Long-term rentals dominate at 95.58%; short-term at 4.42%",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+        },
+        {
+          "quote": "Reviewers from Spain, Belgium, Italy, Sweden, Turkey, US, India — international long-term residents",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + 3. kat bahçe",
+      "body": "Bina kedi/köpek izinli; 3. katta bir sakinin 'evcil hayvanınız varsa mükemmel' dediği bahçe var. 3 kediniz için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar bakımı övülüyor",
+      "body": "Sakin: 'Sızıntı sorunum oldu ama Emaar bakım ekibi anında yardım etti.' Bakım puanı 4.5/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+    },
+    {
+      "kind": "green",
+      "title": "Tam marina manzarası + konum",
+      "body": "Su tarafı daireler tam marina manzaralı; metro/tram 500 m, JBR plajı ve Marina Mall yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays-marina-quays-east"
+    },
+    {
+      "kind": "red",
+      "title": "Yola bakan dairelerde gürültü",
+      "body": "Yola bakan daireler gürültülü olabiliyor. Komşu Marina Quays binalarında eski yorumlarda (2014-2017) gece korna sesleri ve sık yangın alarmı şikayeti var. Marina (su) tarafı daire tercih edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yaşlanmış",
+      "body": "2010 civarı tamamlandı; bazı dairelerin banyoları eski, eski klima parçaları bulunamayabiliyor (komşu binalarda bildirilen sorun).",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076576232910156,
+    "lng": 55.1368408203125
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.657,
+    "scores_mean": 4.667,
+    "pf_mean": 4.643,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 2,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.66 → EN-GUCLU | 2 non-smell red flag → tier ↓ | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "building_name": "MILANO by Giovanni Botique Suites",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:11:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html",
+    "websearch_queries": [
+      "\"MILANO by Giovanni Botique Suites\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"MILANO by Giovanni Botique Suites\" reddit dubai apartment review",
+      "\"MILANO by Giovanni Botique Suites\" dubai expat forum review",
+      "\"MILANO by Giovanni Botique Suites\" \"site:youtube.com\" tour review",
+      "\"MILANO by Giovanni Botique Suites\" Jumeirah Village Circle maintenance management complaint",
+      "\"MILANO by Giovanni Botique Suites\" dubai living tenant review pros cons",
+      "\"MILANO by Giovanni Botique Suites\" Jumeirah Village Circle parking elevator noise",
+      "\"MILANO by Giovanni Botique Suites\" dubai marina jbr review long term"
+    ],
+    "tripadvisor": "https://www.tripadvisor.com/Hotel_Review-g295424-d21373392-Reviews-Milano_By_Giovanni_Boutique_Suites-Dubai_Emirate_of_Dubai.html",
+    "propsearch": "https://propsearch.ae/dubai/milano-by-giovanni-boutique-suites",
+    "bayut_buildings": "https://www.bayut.com/buildings/milano-by-giovanni-botique-suites/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında eşyalı bir otel-daire (serviced apartment) projesi — İtalyan tasarımlı, 19 katlı, 124 daireli. Hem uzun dönem kiralık hem günlük/otel olarak kullanılıyor. Bu yüzden bina-içi yorumların çoğu kalıcı kiracıdan değil, otelde kalan misafirden geliyor; kalıcı oturum için doğrudan sakin geri bildirimi çok az.\n\nPropertyFinder'da bina için ayrı bir puan oluşmamış (6 yorum var ama hepsi genel olarak JVC bölgesini anlatıyor, binayı değil). Bölge yorumları olumlu: sakin, yeşil, yürünebilir, kedi/köpek dostu parklar var, Circle Mall ve marketler yakın. Tek sık tekrarlanan şikayet, giriş-çıkıştaki yoğun saat trafiği ve süren inşaatlar. TripAdvisor'da bina 5 üzerinden 1.5 puanla görünüyor ama bu sadece 2 yorum ve biri rezervasyon iptaliyle ilgili (otel işletmesi sorunu, binanın fiziki durumu değil).\n\nÖzetle: koku/böcek/küf gibi somut bir olumsuz kanıt bulunamadı, ama binayı uzun süre kalan kiracı gözüyle anlatan güvenilir yorum da yok. Karar vermeden önce yerinde görmek ve yönetime kalıcı kiracı kurallarını (kedi izni, otopark tahsisi, kargo/resepsiyon) sormak şart.",
+  "overall_assessment": "MILANO by Giovanni, JVC District 17'de Arthur & Hardman'ın 2019'da tamamladığı 19 katlı, 124 daireli eşyalı otel-daire binası; 24 saat resepsiyon, kapalı otopark, havuz, spor salonu, sauna gibi olanaklara sahip. Bölge (JVC) sakin, aileye uygun ve kedi/köpek dostu; ancak bina-spesifik kalıcı kiracı yorumu neredeyse yok, bu yüzden güven seviyesi düşük ve yerinde inceleme gerekiyor.",
+  "developer": "Arthur & Hardman Real Estate Development",
+  "year_completed": 2019,
+  "developer_year": "Arthur & Hardman Real Estate Development (2019 — hedef 2018'di, teslim 2019'a sarktı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amenities include ... car parking",
+          "source": "https://propsearch.ae/dubai/milano-by-giovanni-boutique-suites"
+        },
+        {
+          "quote": "Bina spesifikasyonunda kapalı otopark olanağı listeleniyor",
+          "source": "https://www.bayut.com/buildings/milano-by-giovanni-botique-suites/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's ... loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        },
+        {
+          "quote": "the community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina yorumlarında koku, küf, böcek veya hamamböceği şikayeti bulunamadı (kanıt yokluğu, temizlik garantisi değil)",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21373392-Reviews-Milano_By_Giovanni_Boutique_Suites-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "PropertyFinder bina yorumlarında pest/koku ile ilgili negatif ifade yok",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service",
+          "source": "https://propsearch.ae/dubai/milano-by-giovanni-boutique-suites"
+        },
+        {
+          "quote": "Amenities include a 24-hour concierge service",
+          "source": "https://www.bayut.com/buildings/milano-by-giovanni-botique-suites/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        },
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC bölge yorumları köpek dostu parklar ve 'pet-friendly' olanaklardan bahsediyor; binada kalıcı kira için kedi izni yönetime ayrıca teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+    },
+    {
+      "kind": "green",
+      "title": "24 saat resepsiyon + eşyalı daire",
+      "body": "Bina 24 saat resepsiyon, kapalı otopark, havuz, spor salonu ve sauna olanaklarına sahip eşyalı otel-daire; kargo teslimi için resepsiyon avantaj.",
+      "source_url": "https://propsearch.ae/dubai/milano-by-giovanni-boutique-suites"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-spesifik kalıcı kiracı yorumu yok",
+      "body": "Otel-daire olduğu için yorumlar günlük misafirden; uzun dönem oturum için bakım/temizlik kalitesi belirsiz. TripAdvisor'da 1.5/5 görünüyor ama sadece 2 yorum ve biri rezervasyon iptaliyle ilgili. Yerinde inceleme şart.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21373392-Reviews-Milano_By_Giovanni_Boutique_Suites-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği",
+      "body": "JVC'nin tekrarlanan şikayeti: yoğun saatlerde dar çıkışlarda trafik ve süren inşaatlar.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-milano-by-giovanni-botique-suites.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060720443725586,
+    "lng": 55.21732711791992
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

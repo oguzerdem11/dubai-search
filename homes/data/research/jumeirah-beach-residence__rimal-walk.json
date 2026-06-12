@@ -1,0 +1,196 @@
+{
+  "building_name": "Rimal Walk",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T03:59:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-walk.html",
+    "websearch_queries": [
+      "\"Rimal Walk\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Rimal Walk\" reddit dubai apartment review",
+      "\"Rimal Walk\" dubai expat forum review",
+      "\"Rimal Walk\" \"site:youtube.com\" tour review",
+      "\"Rimal Walk\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Rimal Walk\" dubai living tenant review pros cons",
+      "\"Rimal Walk\" Jumeirah Beach Residence parking elevator noise",
+      "\"Rimal Walk\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina (Rimal kümesi, JBR sahil şeridi) sizin için en kritik noktada elenir: JBR'nin TAMAMI evcil hayvan yasağı olan bir bölge. Resmi habere göre 'JBR evcil hayvansız bir topluluktur, köpek ve diğer hayvanlar dairelerde ve ortak alanlarda tutulamaz.' İhlalde önce yazılı uyarı (hayvanı çıkarmak için süre), sonra güvenlik ekibi ve Dubai Belediyesi'ne bildirim yapılıyor; belediye dairelere ziyaret bile yapmış. 3 kediniz olduğu için bu bölge baştan uygun değil.\n\nİkinci ciddi sorun koku: Bir sakin 'binamı saran kanalizasyon sorunları ve kötü kokular' yazmış, yönetimle sürekli mücadele ettiğini söylemiş. Başka bir sakin de taşınmadan önce koku konusunda güvence istediğini belirtmiş. JBR'nin yüksek nem yapısı küf ve hamamböceği için bilinen bir risk. 3 kedili bir ev için koku/böcek toleransınız sıfır olduğundan bu da eleyici.\n\nİyi yanları gerçek ama yetmiyor: konum birinci sınıf (sahile 300 m, The Walk yürüme mesafesi, restoranlar/marketler ayağınızın altında), 7/24 resepsiyon, kapalı devre kamera ve sakinler için geniş otopark var. Ancak bina 2007 yapımı, yaklaşık 19 yaşında; sakinler 'binaların ve dairelerin işçiliği berbat' ve 'çoğu daire yenileme istiyor' diyor. Sonuç: konumu güzel ama hem hayvan yasağı hem koku sorunu sizin için kapatıcı.",
+  "overall_assessment": "Rimal, JBR sahilinde Dubai Properties + TECOM yapımı 6 kuleli (2007) bir kümedir; konumu mükemmel ama sizin haneniz için iki eleyici sorun taşır: JBR genelinde evcil hayvan yasağı (3 kedi imkansız) ve sakinlerin bildirdiği kanalizasyon kaynaklı kötü koku. Bina yaşlı ve işçiliği zayıf bulunuyor. Canlılık ve olanaklar güçlü olsa da kedi sahipleri için uygun değildir.",
+  "developer": "Dubai Properties",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties + TECOM Group (2004-2007, tamamlanma 2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Rimal – JBR has a huge parking area for residents.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Parking: Yes, available in units",
+          "source": "https://propsearch.ae/dubai/rimal"
+        },
+        {
+          "quote": "Own parking generally rated positively; guest parking noted as a concern by one resident.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a pet free community. Kindly note that dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "JBR is a pet free community, and dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Residents can spend quality time with furry friends OUTSIDE the complex (pets not kept inside).",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One resident reported 'Some sewerage problems' and 'bad smells plaguing my building' with ongoing management struggles. Another mentioned odor issues requiring assurance before moving in.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "Common pest problems in Jumeirah Beach Residence include bed bugs, cockroaches, mosquitoes and rodents; high humidity can lead to mold/fungus infestation.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "The building is now 15+ years old and has seen better days; most apartments need a refresh.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-rimal-rimal-1"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge & Security available 24/7. Features include CCTV cameras throughout, firefighting systems, and staff assistance at the front desk for guest services.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        },
+        {
+          "quote": "Ground-floor and podium-level facilities include supermarkets, pharmacies and a manned front desk.",
+          "source": "https://propsearch.ae/dubai/rimal"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The area is described as energetic and fun rather than quiet, with music, people walking by, deliveries, and beach activity almost every day.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-rimal-rimal-1"
+        },
+        {
+          "quote": "Marina Beach is 0.3 km away; The Walk JBR is 0.4 km away; restaurants Nando's, Five Guys, Wagamama and supermarkets on site.",
+          "source": "https://propsearch.ae/dubai/rimal"
+        },
+        {
+          "quote": "JBR has everything you need, proximity to the public beach, lots of restaurants, famous attractions nearby; self sufficient community by the beach.",
+          "source": "https://www.bayut.com/buildings/rimal/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents from Libya, UK, Canada, South Africa, Argentina and Europe; mix of singles and families with children.",
+          "source": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+        },
+        {
+          "quote": "The community is safe and clean, but slightly over developed, causing traffic congestion at rush hour and weekends.",
+          "source": "https://propsearch.ae/dubai/rimal"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "JBR'de evcil hayvan YASAĞI",
+      "body": "JBR'nin tamamı evcil hayvansız bir bölge — köpek ve kedi dairelerde tutulamaz. İhlalde yazılı uyarı, sonra güvenlik ve Dubai Belediyesi bildirimi yapılıyor. 3 kedili haneniz için kesin eleyici.",
+      "source_url": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+    },
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu şikayeti",
+      "body": "Bir sakin 'binamı saran kanalizasyon sorunları ve kötü kokular' yazmış; başka biri taşınmadan önce koku güvencesi istemiş. JBR'nin yüksek nemi küf/hamamböceği için de riskli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1441/rimal-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yaşlı bina, zayıf işçilik",
+      "body": "2007 yapımı (~19 yaş). Sakinler 'işçilik berbat' ve 'çoğu daire yenileme istiyor' diyor. Genel puan PF/FlatReviews'da 3.8/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-beach-residence-rimal-rimal-1"
+    },
+    {
+      "kind": "green",
+      "title": "Birinci sınıf canlı konum",
+      "body": "Sahile 300 m, The Walk'a 400 m; restoranlar, marketler, eczane ve kreş bina içinde. Çok canlı, yürünebilir.",
+      "source_url": "https://propsearch.ae/dubai/rimal"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon + geniş otopark",
+      "body": "7/24 resepsiyon, kapalı devre kamera, yangın sistemi ve sakinler için geniş otopark mevcut.",
+      "source_url": "https://www.bayut.com/buildings/rimal/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.075714111328125,
+    "lng": 55.132938385009766
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 8,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "Rimal cluster (Rimal 1-6) along The Walk JBR developed by Dubai Properties; The Walk also Dubai Properties development.",
+  "developer_source_url": "https://en.wikipedia.org/wiki/The_Walk,_Dubai"
+}

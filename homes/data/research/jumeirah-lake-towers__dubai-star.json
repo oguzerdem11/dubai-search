@@ -1,0 +1,152 @@
+{
+  "building_name": "Dubai Star",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:47:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html",
+    "websearch_queries": [
+      "\"Dubai Star\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Dubai Star\" reddit dubai apartment review",
+      "\"Dubai Star\" dubai expat forum review",
+      "\"Dubai Star\" \"site:youtube.com\" tour review",
+      "\"Dubai Star\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Dubai Star\" dubai living tenant review pros cons",
+      "\"Dubai Star\" Jumeirah Lake Towers parking elevator noise",
+      "\"Dubai Star\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu binanın asıl adı değişti: 'Dubai Star' olarak başlayan proje, inşaatı 10 yıl yarım kaldıktan sonra 2014'te Preatoni firması tarafından devralındı ve 2018'de 'Preatoni Tower' adıyla tamamlandı. Yani aynı binanın iki ismi var; ilan sitelerinde her iki isimle de karşınıza çıkabilir. Bina nispeten yeni (2018), 45-46 katlı, içinde kapalı otopark, yüzme havuzu, donanımlı spor salonu, jakuzi, buhar odası, çocuk oyun alanı ve resepsiyonlu lobi var. Kapalı devre kamera ile 7/24 güvenlik mevcut.\n\nBu binaya özel sakin yorumu çok az; bulabildiğimiz tek detaylı yorum (Şubat 2021, Rus bir kiracı) çok olumsuz: binanın TÜM soğutma sistemi (A/C) Ekim ayında kapatılmış, daireler 28-30 dereceye çıkmış, gece terden uyuyamamışlar. Kiracı yönetime, bina yönetimine, RERA'ya kadar şikayet etmiş ama sorun kış boyu çözülmemiş. Bu ciddi bir bina yönetimi/bakım sinyali — gezi sırasında soğutmanın kesintisiz olup olmadığı mutlaka sorulmalı.\n\nKoku, böcek veya hamamböceği ile ilgili somut bir şikayet bulunamadı; bu konuda elimizde kanıt yok (sorun yok diye kesinlik veremeyiz, veri eksik). Bölge (JLT) ise çok canlı ve yürünebilir: göl çevresi koşu parkuru, iki köpek parkı, çok sayıda restoran, market ve metro/tram yakınlığı sakinler tarafından övülüyor. JLT genel olarak kedi/köpek izinli bir topluluk olarak biliniyor.",
+  "overall_assessment": "Dubai Star (yeni adıyla Preatoni Tower), 2018'de tamamlanmış 45-46 katlı bir bina; kapalı otopark, havuz, spor salonu, resepsiyon ve 7/24 kameralı güvenlik gibi olanakları var ve canlı JLT bölgesinde, metroya yakın konumda. En büyük risk, 2021'de bir sakinin bildirdiği 'tüm binanın soğutması kapatıldı' tarzı bir bina yönetimi/bakım zafiyeti; bu Dubai sıcağında ciddi bir konfor sorunudur ve gezi öncesi netleştirilmeli. Koku/böcek konusunda kanıtlı bilgi yok.",
+  "developer": "Preatoni Properties",
+  "year_completed": 2018,
+  "developer_year": "Preatoni Properties (2018) — orijinal geliştirici Alternative Capital Invest idi, inşaat 2006/2007'de başladı, mali kriz sonrası yarım kaldı, 2014'te Preatoni devraldı ve 2018'de tamamladı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking spaces with a furnished gymnasium, a large swimming pool and 24-hour video security system",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        },
+        {
+          "quote": "Parking: Yes",
+          "source": "https://propsearch.ae/dubai/preatoni-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It’s very walkable and pet-friendly, so you always get your steps in.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "lobby with concierge services",
+          "source": "https://www.bayut.com/buildings/preatoni-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        },
+        {
+          "quote": "loads of tiny but incredible neighbourhood restaurants... easy access to the metro, Marina and Sheikh Zayed Road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tüm binanın soğutması kapatıldı şikayeti (2021)",
+      "body": "Bir kiracı, Ekim ayında binanın komple A/C (soğutma) sisteminin kapatıldığını, dairelerin 28-30 dereceye çıktığını ve geceleri terden uyuyamadıklarını yazmış; sorun yönetime ve RERA'ya şikayete rağmen kış boyu çözülmemiş. Gezi öncesi soğutmanın kesintisiz olduğu teyit edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3177/preatoni-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2018) + tam olanak paketi",
+      "body": "Kapalı otopark, büyük yüzme havuzu, donanımlı spor salonu, jakuzi, buhar odası, çocuk oyun alanı, resepsiyonlu lobi ve kapalı devre kamera ile 7/24 güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/preatoni-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "JLT bölgesi kedi/köpek izinli ve çok canlı",
+      "body": "Göl çevresi koşu parkuru, iki köpek parkı, çok sayıda restoran ve market, metro/tram yakınlığı; sakinler bölgeyi güvenli, yürünebilir ve canlı olarak tarif ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-star.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06511116027832,
+    "lng": 55.137657165527344
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

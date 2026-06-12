@@ -1,0 +1,201 @@
+{
+  "building_name": "Dubai Arch",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:41:23Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-arch.html",
+    "websearch_queries": [
+      "\"Dubai Arch\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Dubai Arch\" reddit dubai apartment review",
+      "\"Dubai Arch\" dubai expat forum review",
+      "\"Dubai Arch\" \"site:youtube.com\" tour review",
+      "\"Dubai Arch\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Dubai Arch\" dubai living tenant review pros cons",
+      "\"Dubai Arch\" Jumeirah Lake Towers parking elevator noise",
+      "\"Dubai Arch\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 16
+  },
+  "pf_breakdown": {
+    "maintenance": 3.8,
+    "staff_security": 4.2,
+    "gym_pool": 3.8,
+    "child_friendly": 3.8,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.4
+  },
+  "recommendation": "Dubai Arch, Jumeirah Lake Towers'ın Cluster G bölümünde 41 katlı, 2009 yapımı eski sayılabilecek bir kule. PropertyFinder yorum sitesinde 16 değerlendirmeyle ortalama 3.8/5 puan almış — yani orta seviye. Sakinlerin en çok övdüğü yan konum ve güvenlik: göl kenarı yürüyüş yolu, metro/tramvay yakınlığı, bol restoran ve marketle JLT bölgesi çok canlı ve yürünebilir. Güvenlik ve resepsiyon personeli (4.2/5) genelde takdir ediliyor.\n\nAncak binanın yaşı belli oluyor. Sakinler tekrar tekrar şikayet ediyor: 'Bina yaşına göre olması gereken durumda değil.' Su tesisatı yılda 3-4 kez bakım için kesiliyor, sızıntı ve kanalizasyon sorunları yaşanmış, yaz nemiyle pencere yalıtımı zayıf olduğundan zeminler ıslanabiliyor. Göl manzarası güzel ama 'bazen kötü kokuyor' diyenler var. Duvarlar ince, komşu ve sokak gürültüsü ciddi bir dert (huzur puanı 3.6/5 ile en düşük).\n\nOtopark JLT'nin tipik 'ortak kullanım' düzeninde — bazı sakinler 5/5 verirken, izinsiz araç ve yer bulma sıkıntısından şikayet edenler de var (misafir otoparkı 3.4/5). Bir sakin güvenliğin kuryeyi/teslimatı engellediğinden yakınmış. JLT topluluğu çok kedi/köpek dostu (iki köpek parkı var) ama mobilyalı bir kiralık ilanda 'evcil hayvan yasak' notu görüldü — bina yönetimine kedi politikasını mutlaka teyit ettirin.",
+  "overall_assessment": "Dubai Arch, canlı ve ulaşımı kolay JLT konumuyla cazip ama 2009 yapımı bir bina olarak yaşına bağlı bakım sorunları (sızıntı, kanalizasyon, yaz nemiyle ıslanan zeminler, su kesintileri) ve zayıf ses yalıtımı taşıyor; göl ara sıra koku yapıyor. Topluluk genelde evcil hayvan dostu olsa da bina/ilan bazında 'evcil yasak' sinyali çıktığından kedi politikası teyide muhtaç.",
+  "developer": "Aaber Facilities Management",
+  "year_completed": 2009,
+  "developer_year": "Aaber Facilities Management (2009)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Misafir otoparkı 3.4/5 — sakinler izinsiz araç ve atanan yeri bulma sorunları bildiriyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+        },
+        {
+          "quote": "Parking is available but operates on a shared common arrangement.",
+          "source": "https://propsearch.ae/dubai/dubai-arch-tower"
+        },
+        {
+          "quote": "Multiple residents rated parking 5/5, with no complaints; free private parking.",
+          "source": "https://flatreviews.com/dubai/reviews/2633/dubai-arch-tower-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "This is the best dog-friendly communities in Dubai. The walking path around the lake is pedestrian and dog friendly. It has not just one but TWO dog parks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-arch.html"
+        },
+        {
+          "quote": "The community is pet-friendly with dog parks nearby in other clusters.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+        },
+        {
+          "quote": "Pets are not allowed (furnished listing).",
+          "source": "https://www.rentbyowner.com/property/dubai-arch-tower-spacious-jlt/HA-10477758"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Leakage and sewerage are another pain of the building. Summer time floor were always wet from humidity due to poor windows isolation.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+        },
+        {
+          "quote": "Nice view at the lake (which sometimes stinks).",
+          "source": "https://flatreviews.com/dubai/reviews/2633/dubai-arch-tower-resident-reviews"
+        },
+        {
+          "quote": "Water supply gets disconnected from the whole building 3 to 4 times a year for maintenance.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Overly strict security protocols blocking delivery access (rated 1/5 by resident, 2022).",
+          "source": "https://flatreviews.com/dubai/reviews/2633/dubai-arch-tower-resident-reviews"
+        },
+        {
+          "quote": "Staff/Security 4.2/5 — güvenlik ve personel genelde takdir ediliyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+        },
+        {
+          "quote": "Strong security and staff performance.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks, and kids playing. Plenty of cafés, restaurants and grocery stores in every cluster, easy access to Dubai Metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-arch.html"
+        },
+        {
+          "quote": "Traffic Accessibility 4.2/5 — metro ve Sheikh Zayed Road'a kolay erişim.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons; very walkable and pet-friendly.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-arch.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities, it's also pet friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-dubai-arch.html"
+        },
+        {
+          "quote": "JLT is a great family friendly and vibrant area; the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Sızıntı ve kanalizasyon sorunları",
+      "body": "Sakinler binada su sızıntısı ve kanalizasyon (lağım) sorunları bildiriyor; yaz neminde pencere yalıtımı zayıf olduğu için zeminler ıslanıyor. Göl de bazen kötü kokuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yaşına göre yıpranmış + sık su kesintisi",
+      "body": "'Bina yaşına göre olması gereken durumda değil.' Su tesisatı yılda 3-4 kez bakım için kesiliyor. Yeni yönetim şirketi düzeltmeye çalışıyor ama zorlanıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf ses yalıtımı — gürültü",
+      "body": "Duvar ve pencere ses yalıtımı kötü; komşu, koridor ve sokak gürültüsü sürekli. Huzur puanı 3.6/5 ile en düşük kategori.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-g-dubai-arch.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — teyit gerek",
+      "body": "JLT topluluğu çok kedi/köpek dostu (iki köpek parkı), ama bir mobilyalı kiralık ilanda 'evcil hayvan yasak' notu var. 3 kedi için bina yönetimine kedi izni mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.rentbyowner.com/property/dubai-arch-tower-spacious-jlt/HA-10477758"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı, ulaşımı kolay, güvenli konum",
+      "body": "Göl kenarı yürüyüş yolu, metro/tramvay, bol restoran ve market; güvenlik personeli takdir ediliyor (4.2/5). Geniş ferah daireler.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-g-dubai-arch"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07161521911621,
+    "lng": 55.14372634887695
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.631,
+    "scores_mean": 3.5,
+    "pf_mean": 3.829,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 20,
+    "pf_review_count": 16,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

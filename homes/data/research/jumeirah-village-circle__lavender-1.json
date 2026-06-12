@@ -1,0 +1,182 @@
+{
+  "building_name": "Lavender 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:32:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html",
+    "websearch_queries": [
+      "\"Lavender 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Lavender 1\" reddit dubai apartment review",
+      "\"Lavender 1\" dubai expat forum review",
+      "\"Lavender 1\" \"site:youtube.com\" tour review",
+      "\"Lavender 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Lavender 1\" dubai living tenant review pros cons",
+      "\"Lavender 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Lavender 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Lavender 1, JVC bölgesinde Emirates Gardens 1 sitesinde yer alan, DAMAC firmasının 2010'da bitirdiği 5 katlı küçük bir bina (yaklaşık 40 daire). Daireler geniş — bir sakin '1 yatak odalı dairem Dubai'de gördüğüm en büyüklerden biri' diyor. Bina kedi/köpek izinli, kapalı otopark (daire başına bir yer), havuz, spor salonu, sauna, buhar odası ve resepsiyon/danışma masası var. Mahallenin kendisi sakin, yeşil, yürüyüş ve evcil hayvan dostu; içinde Circle Mall, marketler ve restoranlar mevcut.\n\nAncak binayla ilgili ciddi uyarılar var. 2014 tarihli bir sakin yorumu binanın yapı kalitesini 'çok kötü' olarak tanımlıyor: 'Giriş kapımın hemen yanındaki dış duvar neredeyse düşmek üzere' ve bu sorunun 2 yıldır sürdüğünü, mutfak bölgesinde boru sorunu olabileceğinden şüphelendiğini söylüyor. Aynı sakin güvenliğin zayıf olduğunu (görevliler telefonla oynuyor), merdivende 2 hafta ışık olmadığını anlatıyor. Başka bir geri bildirimde yönetimin çok yavaş olduğu — otoparkta yere düşen bir kapı kolunun 3 hafta öyle kaldığı — belirtiliyor.\n\nMutfaktaki boru şüphesi + kötü yapı kalitesi koku/sızıntı/böcek açısından risk işaretidir, ancak hamamböceği/küf/koku ile ilgili doğrudan kanıtlanmış bir yorum bulunamadı. 3 kedili hane için gezi sırasında mutlaka su tesisatı, lavabo altı drenaj kokusu ve nem kontrolü yapılmalı.",
+  "overall_assessment": "Lavender 1, sakin ve evcil hayvan dostu bir mahallede geniş daireler ve tam olanak seti (havuz, spor salonu, sauna, kapalı otopark, resepsiyon) sunan eski ama ufak bir bina. En büyük endişe yapı/bakım kalitesi: dökülen dış duvar, mutfakta boru sorunu şüphesi, zayıf güvenlik ve yavaş yönetim — hepsi gerçek sakin yorumlarına dayanıyor. Koku/böcek doğrudan teyit edilmedi ama tesisat sorunları nedeniyle gezi öncesi temkinli olunmalı.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking facility for residents with one slot per apartment",
+          "source": "https://www.bayut.com/buildings/lavender-1/"
+        },
+        {
+          "quote": "a handle of the door in the parking was left on the floor for 3 weeks",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building welcomes pets; it is described as pet-friendly",
+          "source": "https://www.bayut.com/buildings/lavender-1/"
+        },
+        {
+          "quote": "She also values the pet-friendly environment and good neighbors in the area",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+        },
+        {
+          "quote": "loads of dog-friendly spots... Can see a lot of pets",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "She reports the wall issue has persisted for 2 years and suspects pipe problems in the kitchen area.",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+        },
+        {
+          "quote": "The quality of the bldg is very poor. The outdoor wall just next to my entrance door is almost falling.",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Desk staff offers guest and concierge service for visitors",
+          "source": "https://www.bayut.com/buildings/lavender-1/"
+        },
+        {
+          "quote": "24-hour security; ground-floor shops and restaurants",
+          "source": "https://propsearch.ae/dubai/emirates-gardens-1-lavender"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html"
+        },
+        {
+          "quote": "Ground-floor shops and restaurants; barbecue area; children's play area",
+          "source": "https://propsearch.ae/dubai/emirates-gardens-1-lavender"
+        },
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options. Overall good.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... calm and peaceful atmosphere, making it a great place to live",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html"
+        },
+        {
+          "quote": "ideal for families. The community has plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lavender-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yapı kalitesi zayıf — dökülen dış duvar",
+      "body": "2014 tarihli sakin yorumu: 'Binanın kalitesi çok kötü. Giriş kapımın hemen yanındaki dış duvar neredeyse düşmek üzere.' Sorun 2 yıldır sürüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+    },
+    {
+      "kind": "red",
+      "title": "Mutfakta boru sorunu şüphesi (sızıntı/koku riski)",
+      "body": "Aynı sakin mutfak bölgesinde boru sorunu olabileceğinden şüpheleniyor. 3 kedili hane için sızıntı/koku/böcek açısından gezi sırasında mutlaka kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf güvenlik ve yavaş yönetim",
+      "body": "'Güvenlik işini iyi yapmıyor... çoğunlukla telefonla oynuyorlar', 'merdivende 2 hafta ışık yoktu'; otoparkta düşen kapı kolu 3 hafta öyle kaldı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle?page=2"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + tam olanak",
+      "body": "Bina açıkça kedi/köpek izinli. Havuz, spor salonu, sauna, buhar odası, kapalı otopark (daire başına bir yer), resepsiyon/danışma masası, 7/24 kamera ve güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/lavender-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler, canlı ve yeşil mahalle",
+      "body": "Sakin: '1 yatak odalı dairem Dubai'de gördüğüm en büyüklerden biri.' JVC sakin, yürünebilir, parklı; Circle Mall, market ve restoranlar yakın.",
+      "source_url": "https://propsearch.ae/dubai/emirates-gardens-1-lavender"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

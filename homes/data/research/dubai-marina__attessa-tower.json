@@ -1,0 +1,179 @@
+{
+  "building_name": "Attessa Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:48:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-attessa-tower.html",
+    "websearch_queries": [
+      "\"Attessa Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Attessa Tower\" reddit dubai apartment review",
+      "\"Attessa Tower\" dubai expat forum review",
+      "\"Attessa Tower\" \"site:youtube.com\" tour review",
+      "\"Attessa Tower\" Dubai Marina maintenance management complaint",
+      "\"Attessa Tower\" dubai living tenant review pros cons",
+      "\"Attessa Tower\" Dubai Marina parking elevator noise",
+      "\"Attessa Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": 4.7,
+    "staff_security": 4.7,
+    "gym_pool": 5.0,
+    "child_friendly": 4.7,
+    "peace_and_quiet": 4.7,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler bu binayı çok seviyor. PropertyFinder yorum sitesinde 10 değerlendirmenin ortalaması 4.6/5 ve birden fazla uzun süreli kiracı 'Marina'nın en iyi kulesi' diyor. 10 yıldır bölgede yaşayan biri 'yeni binalar yapılmasına rağmen Attessa hâlâ Marina Promenade'in açık ara en iyi kulesi' demiş. Emaar yapımı olması (Dubai'nin en köklü ve güvenilir geliştiricisi), bakım puanının 5 üzerinden 4.7 olması ve binanın yaşına göre çok iyi korunmuş olması güçlü artılar. Sahil ve Marina yürüyüş yoluna birkaç dakika, Marina Mall'a kısa tekne mesafesi.\n\nOlanaklar zengin: tam donanımlı spor salonu, iki yetişkin + iki çocuk havuzu, squash kortları, badminton, bilardo, kütüphane, çocuk oyun alanı ve elektrikli barbekü alanı. Resepsiyon (lobi görevlisi), 7/24 güvenlik ve bina içi posta/kurye teslim servisi mevcut — kuryeler için sorun çıkmaz.\n\nDikkat edilmesi gereken noktalar: Marina genelinde yoğun trafik ve tramvay kavşaklarında bekleme, özellikle Kasım-Şubat turist sezonunda kalabalık. Bazı dairelerin kısa dönem (Airbnb) kiralık olması ve haftalık yangın alarmı denemeleri bazı kiracıları rahatsız etmiş. Kedi/köpek izni konusunda kaynaklar çelişiyor (Bayut 'izinli' diyor, başka bir kaynak 'izin yok') — 3 kedi için bina yönetimine bizzat teyit ettirilmeli.",
+  "overall_assessment": "Attessa Tower, Emaar'ın Marina Promenade kompleksinde 2008'de tamamladığı, sakinlerin çok memnun olduğu (PF 4.6/5) köklü ve iyi yönetilen bir kule. Bakım, güvenlik ve olanaklar üst düzey; sahile ve Marina yürüyüş yoluna yakınlık büyük artı. Ana riskler Marina'nın genel trafiği, turist sezonu kalabalığı ve Airbnb dairelerinin yarattığı dolaşım. Kedi/köpek izni kaynaklar arasında çelişkili olduğundan gezide bina yönetimine mutlaka sorulmalı.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Basement parking in Attessa, Marina Promenade and residents are allotted free parking spaces with their apartments depending on how big their unit is",
+          "source": "https://www.bayut.com/buildings/attessa/"
+        },
+        {
+          "quote": "Very well managed community and amenities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Attessa Tower",
+          "source": "https://www.bayut.com/buildings/attessa/"
+        },
+        {
+          "quote": "Most units come with pet-friendly policies, making it suitable for pet owners.",
+          "source": "https://famproperties.com/dubai-marina/attessa-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Quiet, high quality, very close to the beach and Marina ... Very well managed community and amenities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        },
+        {
+          "quote": "no bad issues at all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        },
+        {
+          "quote": "Maintenance is rated 4.7 out of 5 by residents; full-time maintenance staff is available day and night.",
+          "source": "https://www.bayut.com/buildings/attessa/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A welcome lobby in the tower offers concierge services to everyone.",
+          "source": "https://www.bayut.com/buildings/attessa/"
+        },
+        {
+          "quote": "Each tower has a distinguished lobby, locker storage area, concierge facility, centralized household waste removal, on-site mail service and round-the-clock maintenance and security service.",
+          "source": "https://famproperties.com/dubai-marina/attessa-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        },
+        {
+          "quote": "Very close to the beach and Marina, Marina Mall is a short boat ride.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-promenade-attessa-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Marina'nın en iyi kulelerinden",
+      "body": "10+ yıldır bölgede yaşayan kiracı 'yeni binalara rağmen Attessa hâlâ Marina Promenade'in açık ara en iyi kulesi' diyor. Emaar yapımı, bakım 4.7/5, sakin memnuniyeti yüksek (PF 4.6/5).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-attessa-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin olanaklar + resepsiyon + posta servisi",
+      "body": "Spor salonu, 2 yetişkin + 2 çocuk havuzu, squash/badminton kortları, lobi resepsiyonu, 7/24 güvenlik ve bina içi posta/kurye teslim servisi.",
+      "source_url": "https://www.bayut.com/buildings/attessa/"
+    },
+    {
+      "kind": "red",
+      "title": "Airbnb daireleri + haftalık yangın alarmı denemesi",
+      "body": "Bazı kiracılar binadaki çok sayıda kısa dönem (Airbnb) daireden ve haftalık yangın alarmı denemelerinden rahatsız olduğunu belirtmiş.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-promenade-attessa-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni çelişkili — teyit şart",
+      "body": "Bayut 'pets allowed' derken başka bir kaynak 'pets not allowed' diyor. 3 kedi için bina yönetimine bizzat yazılı teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/attessa/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.075454711914062,
+    "lng": 55.1337890625
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.504,
+    "scores_mean": 4.333,
+    "pf_mean": 4.76,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 12,
+    "pf_review_count": 10,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "building_name": "Sandoval Gardens 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:49:56Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandoval-gardens-2.html",
+    "websearch_queries": [
+      "\"Sandoval Gardens 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Sandoval Gardens 2\" reddit dubai apartment review",
+      "\"Sandoval Gardens 2\" dubai expat forum review",
+      "\"Sandoval Gardens 2\" \"site:youtube.com\" tour review",
+      "\"Sandoval Gardens 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Sandoval Gardens 2\" dubai living tenant review pros cons",
+      "\"Sandoval Gardens 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Sandoval Gardens 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.5,
+    "count": 4
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler genel olarak bina kalitesini övüyor (flatreviews'de 4 değerlendirme, ortalama 3,5/5). Bir sakin 'Alman kalitesinde işçilik, bakım ve düzen göze çarpıyor' diyor; 4 yıl yaşayan bir kiracı çatı havuzunu, ortak alanları ve yapı kalitesini örnek gösteriyor. Bölge genç profesyoneller ve aileler için sakin, gelişen bir mahalle (Jumeirah Village Circle); Marina/JBR gibi canlı değil ama huzurlu.\n\nEn önemli uyarı koku tarafında: 2014 tarihli olumsuz bir yorumda 'çöp bacası kapakları kapanmıyor, koridorlarda kötü koku yapıyor' ve 'komşu yemek pişirince dairenize sinen koku' şikayeti var. Aynı yorumcu o dönem süren inşaat gürültüsünden ve gece köpek havlamasından da yakınmış. Bu şikayetler bina çevresindeki inşaat döneminden (2014) kalma olabilir, güncel durumu gezide teyit etmek şart.\n\nOlumlu yanlar: her daireye en az bir kapalı otopark + misafir için bol park yeri, kapalı devre kamera ve 7/24 güvenlik, resepsiyon/lobi, çatı havuzu ve donanımlı spor salonu. Kedi/köpek izinli bir topluluk ama ev sahibine danışmak gerekiyor — kira sözleşmesinde kedi iznini yazılı teyit ettir.",
+  "overall_assessment": "Sandoval Gardens 2, JVC District 14'te 5 katlı, Bavaria Gulf Real Estate yapımı (yaklaşık 2011-2012 tamamlanma), genel olarak iyi inşa kalitesi ve bakımıyla övülen bir kompleks. Otopark, güvenlik, resepsiyon, çatı havuzu ve spor salonu olanakları teyitli; topluluk kedi/köpek izinli. Tek ciddi sinyal eski (2014) bir yorumdaki çöp bacası kokusu ve yemek kokusu şikayeti — koku konusunda 3 kedili hane için gezi sırasında koridor ve çöp alanı kokusunu bizzat koklayarak kontrol etmek gerekir.",
+  "developer": "Bavaria Gulf Real Estate",
+  "year_completed": 2011,
+  "developer_year": "Bavaria Gulf Real Estate (yaklaşık 2011-2012). İnşaat Şubat 2009'da başlamış, Aralık 2011/2012'de tamamlanmış.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "at least one covered car parking space per residential unit",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        },
+        {
+          "quote": "plenty of parking for friends and guests",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "Sandoval Gardens offers covered parking per unit with ample guest parking",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/sandoval-gardens/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "located in a pet-friendly community, however, residents should consult their landlord before keeping a furry friend",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        },
+        {
+          "quote": "gorgeous compound filled with young professionals... Many had dogs and cats which gave it a real community feel",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "Being a Pet Friendly Building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-sandoval-gardens.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Garbage Chute Doors can't close... causing odours in the hall ways",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "when a neighbour decides to cook... expect your apartment to stink up too",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "on-site maintenance and CCTV (no cockroach or mold complaints found in building guide)",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "front desk staff and luxurious marble lobby",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        },
+        {
+          "quote": "uninterrupted security, CCTV cameras and on-site maintenance",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        },
+        {
+          "quote": "excellent amenities and communal areas",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is evolving, and it's expected to be one of the finest living spaces in a couple of years",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "JVC District 14, situated a 5-minute drive from Al Khail Road, residential complex with townhouse clusters",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        },
+        {
+          "quote": "Sandoval Gardens by Bavaria Gulf in Jumeirah Village Circle, a quiet residential community",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/sandoval-gardens/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "gorgeous compound filled with young professionals... some with kids",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "a real community feel",
+          "source": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+        },
+        {
+          "quote": "pet-friendly community popular with families",
+          "source": "https://www.bayut.com/buildings/sandoval-garden/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi yapı kalitesi ve bakım",
+      "body": "Sakinler binayı 'Alman kalitesinde işçilik' olarak tanımlıyor, bakım ve düzen övülüyor. 4 yıl yaşayan kiracı yapı kalitesini örnek gösteriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli topluluk",
+      "body": "Pet-friendly bir topluluk; köpek ve kedi sahibi sakinler yaygın. Yine de ev sahibine danışıp kira sözleşmesinde yazılı teyit alınmalı.",
+      "source_url": "https://www.bayut.com/buildings/sandoval-garden/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar: çatı havuzu, spor salonu, kapalı otopark, resepsiyon",
+      "body": "Daire başına kapalı otopark + misafir parkı, çatı havuzu, donanımlı spor salonu, 7/24 güvenlik + kapalı devre kamera, marble lobi ve resepsiyon.",
+      "source_url": "https://www.bayut.com/buildings/sandoval-garden/"
+    },
+    {
+      "kind": "red",
+      "title": "Çöp bacası kokusu şikayeti (2014)",
+      "body": "2014 tarihli bir yorumda çöp bacası kapaklarının kapanmadığı ve koridorlarda kötü koku yaptığı, ayrıca komşu yemek kokusunun daireye sindiği belirtiliyor. Eski şikayet — gezide koridoru ve çöp alanını koklayarak güncel durumu teyit et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Gece köpek havlaması + (2014) inşaat gürültüsü",
+      "body": "Aynı olumsuz yorum gece boyu köpek havlamasından ve o dönem süren çevre inşaatı gürültüsünden şikayetçi. İnşaat muhtemelen tamamlandı ama pet-friendly binada gürültü hassasiyeti için gezide gözlem yap.",
+      "source_url": "https://flatreviews.com/dubai/reviews/940/sandoval-gardens-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.04986572265625,
+    "lng": 55.199317932128906
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 4,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "building_name": "Binghatti Venus",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:28:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html",
+    "websearch_queries": [
+      "\"Binghatti Venus\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Venus\" reddit dubai apartment review",
+      "\"Binghatti Venus\" dubai expat forum review",
+      "\"Binghatti Venus\" \"site:youtube.com\" tour review",
+      "\"Binghatti Venus\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Venus\" dubai living tenant review pros cons",
+      "\"Binghatti Venus\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Venus\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Venus, Ağustos 2024'te tamamlanmış çok yeni bir bina (Binghatti Developers). Bu yüzden gerçek sakin yorumu neredeyse hiç yok — PropertyFinder'daki 6 yorumun tamamı binayla ilgili değil, genel Jumeirah Village Circle bölgesiyle ilgili. Bölge için söylenenler genelde olumlu: sakin, yeşil, yürünebilir, kedi/köpek gezdirmeye uygun parklar, içinde Circle Mall ve bol kafe/market var. En sık şikayet trafik — giriş/çıkış noktaları dar ve sabah/akşam yoğun saatlerde tıkanıyor; ayrıca bölgede sürekli inşaat var.\n\nBinanın kendisi için bulunan birkaç sinyal: daireler küçük (1+1'ler yaklaşık 53 m² civarı) ama işçilik/kalite yeni ve iyi. Bir kaynak binanın dış cephe aydınlatmasının çok parlak olduğunu ve çevre binalara ışık kirliliği yaptığını belirtmiş. Ayrıca resepsiyon görevlisinin tavrı ve temizlik personeline davranışı hakkında olumsuz bir geri bildirim var.\n\nKoku, böcek, küf, asansör veya otopark sorunuyla ilgili HİÇBİR şikayete rastlanmadı — ama bu binanın temiz olduğunun kanıtı değil, sadece henüz yeni olduğu ve yeterli yorum birikmediği için. Otopark (kapalı, sakine özel) ve havuz/spor salonu olduğu çoklu ilan kaynaklarında geçiyor ancak bunlar pazarlama içerikli. Evcil hayvan politikası çelişkili: JVC genel olarak evcil dostu ama bir kaynak bu binada izin verilmediğini yazmış — gezi sırasında bina yönetimine MUTLAKA teyit ettirilmeli (3 kedi için kritik). Yeni bina avantajı var ama veri azlığı nedeniyle gezide bizzat görmeden net karar verilemez.",
+  "overall_assessment": "Binghatti Venus, Binghatti Developers tarafından yapılıp Ağustos/Eylül 2024'te teslim edilen, 28 katlı yeni bir JVC binası. Bina-spesifik sakin yorumu yok denecek kadar az; eldeki yorumlar bölge geneli. Bölge avantajları (yeşil, yürünebilir, mall/market yakın) güçlü, en büyük dezavantaj trafik. Bina için küçük daireler, parlak dış aydınlatma ve resepsiyon personeli tavrına dair tekil olumsuz notlar var; koku/böcek/asansör şikayeti bulunamadı (yeni bina, veri az). Otopark ve havuz mevcut görünüyor; evcil hayvan politikası belirsiz ve yerinde teyit gerektiriyor.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2024,
+  "developer_year": "Binghatti Developers (2024 — inşaat Haziran 2023'te başladı, Ağustos 2024'te tamamlandı, Eylül 2024 teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Ample Parking and Covered Parking are available, along with dedicated parking for residents.",
+          "source": "https://dxboffplan.com/properties/binghatti-venus-jvc-dubai/"
+        },
+        {
+          "quote": "Units include parking spaces.",
+          "source": "https://propsearch.ae/dubai/binghatti-venus"
+        },
+        {
+          "quote": "Covered Parking / dedicated parking for residents (project amenities).",
+          "source": "https://www.tanamiproperties.com/Projects/Binghatti-Venus-Amenities"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Regarding pets, pets are not allowed according to the property rules found in the search results.",
+          "source": "https://www.thedubailands.com/binghatti-venus-jvc"
+        },
+        {
+          "quote": "There’s ... loads of dog-friendly spots (JVC bölge geneli — bina politikası farklı olabilir).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No reviews addressed pest/cockroach/mold issues (bina 2024 yeni, yorum yok).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+        },
+        {
+          "quote": "No mentions of pests, smells ... in the available reviews.",
+          "source": "https://www.lived.ae/property/binghatti-corner"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "round-the-clock security ... multi-purpose lounge (lobi/resepsiyon mevcut).",
+          "source": "https://dxboffplan.com/properties/binghatti-venus-jvc-dubai/"
+        },
+        {
+          "quote": "Negative feedback has been given about the receptionist's attitude and treatment of cleaners (resepsiyon var).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html"
+        },
+        {
+          "quote": "The community is well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok yeni bina (2024)",
+      "body": "Binghatti Developers tarafından Ağustos 2024'te tamamlandı. Yeni yapı, modern işçilik; eski binalardaki yıpranma/altyapı sorunları henüz yok.",
+      "source_url": "https://propsearch.ae/dubai/binghatti-venus"
+    },
+    {
+      "kind": "red",
+      "title": "Parlak dış cephe aydınlatması (ışık kirliliği)",
+      "body": "Bir kaynak binanın dış aydınlatmasının çok parlak olduğunu ve çevre binalara ışık kirliliği yaptığını belirtmiş. Gece uyku için pencere/perde durumunu gezide kontrol edin.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+    },
+    {
+      "kind": "red",
+      "title": "Resepsiyon personeli tavrı",
+      "body": "Resepsiyon görevlisinin tavrı ve temizlik personeline davranışı hakkında olumsuz geri bildirim var.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+    },
+    {
+      "kind": "red",
+      "title": "Küçük daireler",
+      "body": "1+1 daireler yaklaşık 53 m² civarı; kalite iyi ama metrekare küçük. ≥70 m² hedefi için daire seçiminde dikkat.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-13-binghatti-venus"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş/çıkış trafiği",
+      "body": "Bölge geneli en sık şikayet: giriş/çıkış noktaları dar, sabah/akşam yoğun saatlerde tıkanıyor. Sürekli inşaat da var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-venus.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası belirsiz/çelişkili",
+      "body": "Bir kaynak bu binada evcil hayvana izin verilmediğini yazıyor; JVC bölgesi ise genelde evcil dostu. 3 kedi için bina yönetimine gezide MUTLAKA teyit ettirin.",
+      "source_url": "https://www.thedubailands.com/binghatti-venus-jvc"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.047626495361328,
+    "lng": 55.210594177246094
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-venus",
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 5,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 5 non-smell red flag → tier ↓ | evidence=6 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

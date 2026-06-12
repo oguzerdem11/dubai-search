@@ -1,0 +1,201 @@
+{
+  "building_name": "Dream Tower 1",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:51:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html",
+    "websearch_queries": [
+      "\"Dream Tower 1\" Dubai Marina review smell pest cockroach mold",
+      "\"Dream Tower 1\" reddit dubai apartment review",
+      "\"Dream Tower 1\" dubai expat forum review",
+      "\"Dream Tower 1\" \"site:youtube.com\" tour review",
+      "\"Dream Tower 1\" Dubai Marina maintenance management complaint",
+      "\"Dream Tower 1\" dubai living tenant review pros cons",
+      "\"Dream Tower 1\" Dubai Marina parking elevator noise",
+      "\"Dream Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina ikiye bölünmüş bir tablo çiziyor: konum harika ama bakım ve koku tarafında ciddi şikayetler var. Sakinler binanın metroya, iki süpermarkete (biri 24 saat açık), Marina yürüyüş yoluna ve plaja çok yakın olmasını çok seviyor; resepsiyon/lobi var, güvenlik ekibi tecrübeli ve kapalı devre kamerayla bina izleniyor. Birkaç sakin son dönemde yönetimin değiştiğini ve binanın 'çok daha iyi durumda' olduğunu söylüyor.\n\nAncak tekrar eden ciddi şikayetler var. Bir sakin 'Odada sürekli garip bir koku oluyor, ya klima menfezinden ya da tuvalet giderinden geliyor; pencereleri açmama rağmen rahatsız edici güçlü koku gitmiyor' diyor. Başka bir sakin yazın binanın koktuğunu belirtmiş. Bakım tarafında 'koridorlar sürekli su sızdırıyor, tavandaki alçı sızıntıdan kararmış', havuz aylarca çalışmamış, jimnastik salonunda yürüyüş bandı yok ve aletlerin yarısı kırık/kapalı şikayetleri var. Klimaların yazın damlattığı ve dairenin nemli hissettirdiği de söyleniyor.\n\nGürültü de büyük bir sorun: Sheikh Zayed Yolu gürültüsü kapalı balkon kapısından bile duyuluyor, bazı sakinler gece gürültüsünün 'korkunç' olduğunu yazmış. Koku + drenaj + nem şikayetleri 3 kedili bir hane için risklidir; gezilmeden, özellikle daire içi koku ve gider kontrol edilmeden tercih edilmemeli.",
+  "overall_assessment": "Dream Tower 1, Dubai Marina'nın en uygun fiyatlı ve en merkezi binalarından biri (metro yanı, iki market, restoranlar), ama tuvalet gideri/klima kaynaklı tekrarlayan koku, sızıntı/nem ve Sheikh Zayed Yolu gürültüsü şikayetleri binayı riskli kılıyor. Yönetim son dönemde iyileşmiş görünse de koku ve drenaj sorunları geçmişte sabit; 3 kedili hane için gezide daire içi koku ve gider mutlaka kontrol edilmeli.",
+  "developer": "Desert Dream Investments & Development",
+  "year_completed": 2007,
+  "developer_year": "Desert Dream Investments & Development (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find spacious parking in Dream Tower 1. Guests can park their vehicles on the street outside the building.",
+          "source": "https://www.bayut.com/buildings/dream-tower-1/"
+        },
+        {
+          "quote": "spacious parking space ... guest parking is there",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "Underground parking cards replacements not available for months",
+          "source": "https://flatreviews.com/dubai/reviews/1885/dreams-towers-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dream Tower 1 is a pet-friendly residence.",
+          "source": "https://www.bayut.com/buildings/dream-tower-1/"
+        },
+        {
+          "quote": "Pet friendly rated 5/5 stars (Kingerly, Dec 2020)",
+          "source": "https://flatreviews.com/dubai/reviews/1885/dreams-towers-resident-reviews"
+        },
+        {
+          "quote": "Pampered Pets (pet grooming) nearby (Ziad, Jan 2015)",
+          "source": "https://flatreviews.com/dubai/reviews/1885/dreams-towers-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is often a strange odor in the room, either coming from the air conditioning vent or emanating from the toilet drain ... there is still a strong, unpleasant smell that is discomforting.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "DAVE (Dec 2014): Negatives include 'smelly in the summer'",
+          "source": "https://flatreviews.com/dubai/reviews/1885/dreams-towers-resident-reviews"
+        },
+        {
+          "quote": "The corridors are always leaking and ceiling gypsum has become black from leakage.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A lobby in Dream Tower 1 allows guests to wait for their host.",
+          "source": "https://www.bayut.com/buildings/dream-tower-1/"
+        },
+        {
+          "quote": "The security staff uses CCTV cameras to monitor the building.",
+          "source": "https://www.bayut.com/buildings/dream-tower-1/"
+        },
+        {
+          "quote": "Very secure building with experience security team.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Located next to metro and the area around is spectacular. Almaya supermarket and MMI is located on the ground floor of the building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "Very close to the metro station easily reach jumeirah beach by walk and very close to marina mall & marina walk",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle ... the sheer variety of restaurants, cafés and shops on your doorstep is hard to beat.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        },
+        {
+          "quote": "I recommend it to people who like to live in dubai marina and looking for affordable leasing price.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tuvalet gideri / klima koku sorunu",
+      "body": "Sakin: klima menfezi veya tuvalet giderinden gelen güçlü, rahatsız edici koku; havalandırmaya rağmen geçmiyor. Bir başka sakin yazın binanın koktuğunu söylüyor. 3 kedili hane için risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Sızıntı ve nem (bakım zayıf)",
+      "body": "Koridorlar sürekli su sızdırıyor, tavan alçısı sızıntıdan kararmış; klimalar yazın damlatıp daireyi nemli hissettiriyor. Havuz aylarca çalışmamış, jimnastik aletleri kırık.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1885/dreams-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Sheikh Zayed Yolu gürültüsü",
+      "body": "Kapalı balkon kapısından bile yol gürültüsü duyuluyor; bazı sakinler gece gürültüsünü 'korkunç' olarak tarif ediyor, balkon kapılarının kalitesi düşük.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yönetim son dönemde iyileşmiş",
+      "body": "Birkaç sakin yönetimin değiştiğini, binanın artık 'çok daha iyi bakıldığını' ve dairelerinin temiz/iyi durumda olduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dream-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + merkezi konum",
+      "body": "Bina kedi/köpek izinli; metro yanı, zemin katında iki market (biri 24 saat), restoranlar ve Marina yürüyüş yoluna yürüme mesafesi.",
+      "source_url": "https://www.bayut.com/buildings/dream-tower-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.070425033569336,
+    "lng": 55.13576889038086
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

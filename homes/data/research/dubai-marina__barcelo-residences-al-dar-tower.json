@@ -1,0 +1,179 @@
+{
+  "building_name": "Barcelo Residences (Al Dar Tower)",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:34:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html",
+    "websearch_queries": [
+      "\"Barcelo Residences (Al Dar Tower)\" Dubai Marina review smell pest cockroach mold",
+      "\"Barcelo Residences (Al Dar Tower)\" reddit dubai apartment review",
+      "\"Barcelo Residences (Al Dar Tower)\" dubai expat forum review",
+      "\"Barcelo Residences (Al Dar Tower)\" \"site:youtube.com\" tour review",
+      "\"Barcelo Residences (Al Dar Tower)\" Dubai Marina maintenance management complaint",
+      "\"Barcelo Residences (Al Dar Tower)\" dubai living tenant review pros cons",
+      "\"Barcelo Residences (Al Dar Tower)\" Dubai Marina parking elevator noise",
+      "\"Barcelo Residences (Al Dar Tower)\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.9,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 3.0,
+    "gym_pool": 4.0,
+    "child_friendly": 3.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 2.0,
+    "guest_parking": 1.0
+  },
+  "recommendation": "Bu bina (eski adıyla Dream/Aldar Tower, şimdi Barceló markası altında otel-tipi işletiliyor) Dubai Marina ile JBR plajı arasında iyi konumda; sakinler her iki yönden de güzel manzara (marina ve deniz) olduğunu, binaya giriş-çıkışın kolay olduğunu söylüyor. PropertyFinder yorum sitesinde 7 değerlendirme var ve genel puan 2.9/5 — yani vasat. Bakım 4/5 ile iyi görünüyor, ama bina kalitesi 'Dubai ortalaması' diye tarif ediliyor ve bir sakin iç tasarımın bazı detaylarda eksik kaldığını (mutfak beyaz eşyaları dolaba göre fazla büyük) belirtiyor.\n\nEN ÖNEMLİ UYARI: Birden fazla kaynak bu binada evcil hayvana izin verilmediğini gösteriyor. Bina Barceló tarafından otel/günlük kiralama mantığıyla da işletildiği için kedi/köpek yasağı yüksek ihtimalle geçerli. 3 kediniz olduğu için bu tek başına eleyici bir risk — uzun dönem kira sözleşmesinde durumun farklı olup olmadığını mutlaka bina yönetimine yazılı teyit ettirin.\n\nDiğer zayıf noktalar: misafir otoparkı sakinler tarafından 1/5 ile çok kötü puanlanmış (kendi otoparkınız olsa bile misafiriniz park yeri bulamayabilir) ve Marina genelinin trafiği ağır (ulaşım puanı 2/5). Koku/böcek konusunda doğrudan şikâyet kanıtı bulunamadı, ama bu 'sorun yok' demek değil; veri sınırlı.",
+  "overall_assessment": "Konum ve manzara güçlü, bakım ortalamanın biraz üstünde; ancak genel sakin memnuniyeti vasat (2.9/5), misafir otoparkı çok kötü (1/5) ve en kritiği evcil hayvan yasağı sinyali var. 3 kedili bir hane için bu bina yüksek riskli — pet izni yazılı teyit edilmeden ilerlenmemeli.",
+  "developer": "The First Group",
+  "year_completed": 2014,
+  "developer_year": "The First Group (2014 — inşaat 2009'da başladı, Aralık 2014'te tamamlandı; 43 katlı, 126 daire). Bina Barceló Otel Grubu tarafından otel-tipi işletiliyor.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking rated 1.0/5 (lowest score among categories).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-barcelo-residences-al-dar-tower"
+        },
+        {
+          "quote": "Parking confirmed in transaction records for the building.",
+          "source": "https://propsearch.ae/dubai/barcelo-residences"
+        },
+        {
+          "quote": "Relatively easy to drive to and from the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Barceló Residences Dubai Marina.",
+          "source": "https://www.barcelo.com/en-ae/barcelo-residences-dubai-marina/"
+        },
+        {
+          "quote": "If you're looking for a pet-friendly apartment, this property would not be suitable due to the strict no-pets policy.",
+          "source": "https://www.dubai-hotels-now.com/en/property/al-dar-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Maintenance rated 4.0/5; no smell, pest, mold or cockroach complaints found in reviews.",
+          "source": "https://propsearch.ae/dubai/barcelo-residences"
+        },
+        {
+          "quote": "The quality of the building is like other Dubai buildings - fairly average.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Operated by Barceló Hotel Group with hotel front-desk / staffed reception.",
+          "source": "https://propsearch.ae/dubai/barcelo-residences"
+        },
+        {
+          "quote": "Staff/Security rated 3.0/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-barcelo-residences-al-dar-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... there's always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        },
+        {
+          "quote": "Well placed for access to the Dubai Marina and JBR.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-barcelo-residences-al-dar-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı sinyali",
+      "body": "Birden fazla kaynak binada evcil hayvana izin verilmediğini gösteriyor; bina Barceló tarafından otel-tipi de işletiliyor. 3 kedi için eleyici risk — uzun dönem kira için yönetimden yazılı teyit şart.",
+      "source_url": "https://www.dubai-hotels-now.com/en/property/al-dar-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı çok kötü (1/5)",
+      "body": "Sakinler misafir otoparkını 5 üzerinden 1 puanlamış. Kendi park yeriniz olsa bile misafirleriniz yer bulmakta zorlanabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-barcelo-residences-al-dar-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği ağır (2/5)",
+      "body": "Marina'ya giriş-çıkış zor, tramvay yüzünden çok trafik ışığı var, kış aylarında (Kasım-Şubat) turist kalabalığı yoğun. Yoğun saatlerde 15-20 dk fazladan süre hesaplayın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "İyi konum ve çift yönlü manzara",
+      "body": "Bina hem marina hem deniz manzaralı, JBR plajına ve Marina Walk'a yürüme mesafesinde. Bakım puanı 4/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-barcelo-residences-al-dar-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083576202392578,
+    "lng": 55.142215728759766
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.243,
+    "scores_mean": 3.5,
+    "pf_mean": 2.857,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.24 → ORTA | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

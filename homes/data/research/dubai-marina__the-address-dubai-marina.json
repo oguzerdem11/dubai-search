@@ -1,0 +1,181 @@
+{
+  "building_name": "The Address Dubai Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:10:36Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-address-dubai-marina.html",
+    "websearch_queries": [
+      "\"The Address Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"The Address Dubai Marina\" reddit dubai apartment review",
+      "\"The Address Dubai Marina\" dubai expat forum review",
+      "\"The Address Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"The Address Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"The Address Dubai Marina\" dubai living tenant review pros cons",
+      "\"The Address Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"The Address Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında Emaar'ın Address markalı otel-rezidans karması — yani lüks bir otelin içindeki kiralık daireler. Konum ve hizmet çok iyi ama sizin için en kritik nokta: KEDİ/KÖPEK KESİNLİKLE YASAK. Address otellerinin resmi sorularda-cevaplar sayfası ve evcil hayvan rehber siteleri 'evcil hayvan kabul edilmiyor, kediye izin yok' diyor. 3 kediniz olduğu için bu bina baştan eleniyor.\n\nİkinci ciddi sorun küf ve bakım. Bir yıl kalan bir kiracı (TripAdvisor) 'bütün eşyalarım küf doluydu' ve 'ilk 6 ay her iki haftada bir bir şey bozulduğu için bakım ekibi geldi' diyor. Aynı kiracı kapıya kadar yemek/kargo teslimatına izin verilmediğinden (teslimatçının Emirates kimliği olması şart, yoksa resepsiyondan almak zorundasın) ve karşılıksız çek için 1000 AED ceza kesildiğinden şikayet ediyor. Yönetimi 'rezidans tarafı berbat' diye 5 üzerinden 2 puanlamış.\n\nOlumlu yanı da var: başka bir uzun dönem kiracı (Almanya'dan, 1+ yıl) kapıcıların çok kibar olduğunu, dairelerin kalitesinin mükemmel olduğunu söyleyip 5/5 vermiş — ama temizlik/çamaşır gibi ek hizmetlerin 'göz yaşartacak kadar pahalı' olduğunu da eklemiş. Marina'nın kalbinde, Marina Mall'a bağlı, çok canlı bir konumda. Yine de kedi yasağı + küf geçmişi sizin durumunuzda kesin eleyici.",
+  "overall_assessment": "The Address Dubai Marina, Emaar'ın 2009'da tamamladığı 38 katlı otel-markalı rezidansı; konum ve hizmet kalitesi yüksek ama evcil hayvan (özellikle kedi) kesinlikle yasak ve geçmişte küf/sürekli bakım şikayetleri var. 3 kedili hane için pet yasağı tek başına eleyici; üstüne küf riski ve katı teslimat/ödeme kuralları ekleniyor.",
+  "developer": "Emaar Properties",
+  "year_completed": 2009,
+  "developer_year": "Emaar Properties (2009) — 38 katlı, Address Hotels & Residences markalı otel-rezidans",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It provides free WiFi in public areas and free self parking, along with concierge services and 24-hour facilities.",
+          "source": "https://www.booking.com/hotel/ae/the-address-dubai-marina-dubai2.html"
+        },
+        {
+          "quote": "Emaar tarafından yapılmış otel-markalı rezidans; kapalı otopark ve resepsiyon standart.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/dubai-marina/the-address-dubai-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Address Dubai Marina does not allow pets. More specifically, Address Dubai Marina doesn't allow cats. This is confirmed by the official Address Hotels & Resorts FAQ.",
+          "source": "https://www.addresshotels.com/en/faq/"
+        },
+        {
+          "quote": "Address Dubai Marina Pet Policy — pets not accepted.",
+          "source": "https://www.bringfido.com/lodging/113592"
+        },
+        {
+          "quote": "The Address Dubai Marina is a smoke-free aparthotel... Pets are not allowed.",
+          "source": "https://www.booking.com/hotel/ae/the-address-dubai-marina-dubai2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Once all my stuff was full of mold!! In the first 6 months the maintenance team had to visit my apartment every second week because something wasn't working.",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d23243569-r818366081-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Cockroach infestation in Dubai Marina is commonly seen in residences, in kitchens and washrooms due to warm and moist conditions.",
+          "source": "https://www.pestcontrol.ae/pest-control-dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "If the delivery guy doesn't have an Emirates ID with him, he is not allowed to deliver your food to the door — you must collect deliveries at reception.",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d23243569-r818366081-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Provides concierge services and 24-hour facilities (resepsiyon var).",
+          "source": "https://www.booking.com/hotel/ae/the-address-dubai-marina-dubai2.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight... great restaurants across all cuisines. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-address-dubai-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... the sheer variety of restaurants, cafés and shops on your doorstep is hard to beat.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-address-dubai-marina.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture... Main tech hubs are situated here.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-address-dubai-marina.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-address-dubai-marina.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasak — kediye izin yok",
+      "body": "Address Hotels resmi sorular-cevaplar sayfası ve evcil hayvan rehberleri evcil hayvan kabul edilmediğini, kediye izin verilmediğini açıkça yazıyor. 3 kedili hane için bu bina baştan eleniyor.",
+      "source_url": "https://www.addresshotels.com/en/faq/"
+    },
+    {
+      "kind": "red",
+      "title": "Küf ve sürekli bakım sorunu",
+      "body": "1 yıl kalan kiracı tüm eşyalarının küf dolduğunu, ilk 6 ay her iki haftada bir bakım ekibinin geldiğini anlatıyor. 5 üzerinden 2 puan vermiş, 'rezidans tarafı berbat' demiş.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d23243569-r818366081-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Katı teslimat ve ödeme kuralları",
+      "body": "Teslimatçının Emirates kimliği yoksa kapıya teslim yok (resepsiyondan al), karşılıksız çek için 1000 AED ceza. Otel-rezidans işletme kuralları sert.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d23243569-r818366081-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve hizmet",
+      "body": "Marina Mall'a bağlı, Marina Walk'un kalbinde, çok canlı. Başka uzun dönem kiracı kapıcıların çok kibar, daire kalitesinin mükemmel olduğunu söyleyip 5/5 vermiş.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1553922-r206443995-Address_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, otel-grade olanaklar",
+      "body": "Emaar Properties 2009'da tamamladı, 38 kat. Ücretsiz kapalı otopark, havuz, spor salonu, sauna, resepsiyon ve 7/24 hizmet mevcut.",
+      "source_url": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/dubai-marina/the-address-dubai-marina"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07719612121582,
+    "lng": 55.14107131958008
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.333,
+    "scores_mean": 3.333,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "building_name": "Paloma Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html",
+    "websearch_queries": [
+      "\"Paloma Tower\" \"Dubai Marina\" review tenant developer year",
+      "\"Paloma Tower\" Marina Promenade Emaar maintenance pest cockroach review",
+      "\"Paloma Tower\" OR \"Marina Promenade\" Dubai pets cats allowed policy reddit",
+      "\"Paloma Tower\" Marina Promenade Dubai completion handover year 2009 2010 floors"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Paloma Tower, Dubai Marina'nın en saygın projelerinden biri olan Marina Promenade'in 6 kulesinden biri. Emaar tarafından yapılmış, 2008'de tamamlanmış 39 katlı, 188 daireli bir bina. Sakinlerin yorum puanı çok yüksek (PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4.6/5). Sakinler binayı 'Marina'nın en iyi kulesi', 'konum harika, plaja yakın, Marina manzarası muhteşem', 'havuz kocaman ve kalabalık değil; spor salonu, havuz ve bakım öne çıkıyor' diye övüyor. Emaar yapım kalitesi sayesinde bina çoğu projeden daha iyi yaşlanmış ve bakımlı.\n\nEN BÜYÜK SORUN: Bu bina kedi/köpek izinli DEĞİL. Emlak sitesi (Bayut) açıkça yazıyor: 'Paloma Tower kedi/köpek izinli bir bina değildir' ve 'sakinlerin Marina Promenade'in hiçbir yerinde evcil hayvan bulundurmasına izin verilmiyor.' 3 kedi ile bu bina baştan eleniyor — kiralamadan önce bina yönetimine bizzat teyit ettirilmeli ama kayıtlı kural net bir yasak.\n\nKoku/böcek/küf şikâyeti hiçbir kaynakta görülmedi (12 PropertyFinder yorumu + Marina Promenade sakin yorumları temiz çıktı). Misafir otoparkı yok — her daireye kapalı garajda ayrılmış park yeri var ama misafirler için yer yok. Ana olumsuzluk Marina geneline ait trafik ve yoğunluk; ayrıca JBR'ye yakın olduğu için zaman zaman lüks araba gürültüsü ve yol gürültüsü bildiriliyor. Bina kalitesi mükemmel olsa da evcil hayvan yasağı bizim hane için eleyici.",
+  "overall_assessment": "Emaar yapımı, 2008 tamamlanmış, Marina Promenade'in en iyi kabul edilen kulesi. Bakım, havuz ve konum açısından Marina'nın en güçlü binalarından; sakin puanı 4.6/5. Ancak kayıtlı kuralda evcil hayvan kesin yasak (kedi/köpek izin yok, Marina Promenade genelinde de yasak) — 3 kedili hane için eleyici. Koku/böcek sorunu yok, misafir otoparkı yok.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "underground parking area, where each apartment has a reserved parking space. The larger apartments and penthouses receive two free parking spaces",
+          "source": "https://www.bayut.com/buildings/paloma-tower/"
+        },
+        {
+          "quote": "management decided to privatise any spare parking there is no guest parking",
+          "source": "https://flatreviews.com/dubai/reviews/1316/marina-promenade-resident-reviews"
+        },
+        {
+          "quote": "The transaction records indicate Yes for parking availability on units",
+          "source": "https://propsearch.ae/dubai/paloma-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Paloma Tower, Dubai Marina is not a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/paloma-tower/"
+        },
+        {
+          "quote": "residents are not allowed to have pets anywhere in Marina Promenade",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "12 PropertyFinder yorumunun hiçbirinde koku/böcek/küf şikâyeti yok; sakinler havuz, spor salonu ve bakımı övüyor",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        },
+        {
+          "quote": "Emaar build quality, so is well maintained and has aged better than many other developments",
+          "source": "https://flatreviews.com/dubai/reviews/1316/marina-promenade-resident-reviews"
+        },
+        {
+          "quote": "Marina Promenade sakin yorumlarında haşere/hamamböceği/küf bahsi geçmiyor",
+          "source": "https://www.bayut.com/buildings/paloma-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour guest and concierge services",
+          "source": "https://www.bayut.com/buildings/paloma-tower/"
+        },
+        {
+          "quote": "24-hour security detail, as well as CCTV cameras",
+          "source": "https://www.bayut.com/buildings/paloma-tower/"
+        },
+        {
+          "quote": "round-the-clock security with CCTV surveillance and key-card access control",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Paloma is the best tower among the 6 Marina Promenade towers... The location is fantastic, it's close to the beach and has fabulous views of the Marina. Great for couples and families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Best tower to live, European style community, close to beach, convenient location for those who work in Dubai or Abu dhabi",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        },
+        {
+          "quote": "Great for couples and families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (eleyici)",
+      "body": "Emlak sitesi açıkça yazıyor: Paloma Tower kedi/köpek izinli bir bina değil ve Marina Promenade'in hiçbir yerinde evcil hayvan bulundurmaya izin verilmiyor. 3 kedi için baştan eleyici — yine de kiralamadan önce bina yönetimine teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/paloma-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Her daireye kapalı garajda ayrılmış park yeri var ama yönetim boş yerleri özelleştirdiğinden misafirler için otopark kalmamış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1316/marina-promenade-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar kalitesi, çok iyi bakım",
+      "body": "Sakinler binayı 'iyi bakımlı, birçok projeden daha iyi yaşlanmış' diye anlatıyor; havuz, spor salonu ve bakım öne çıkan özellikler. PropertyFinder yorum puanı 4.6/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade-paloma-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik",
+      "body": "24 saat resepsiyon/concierge hizmeti, 7/24 güvenlik, kapalı devre kamera ve kart geçişli güvenlik sistemi mevcut — kurye/teslimat için elverişli.",
+      "source_url": "https://www.bayut.com/buildings/paloma-tower/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "39 floors above ground\n*   Developed by Emaar Properties\n*   Designed by Arif & Bintoak and Zeid",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/paloma-tower/",
+  "year_completed": 2008,
+  "year_evidence": "ich is developed by Emaar and launched in 2008. Each building consists of 1,",
+  "developer_year": "Emaar Properties (2008)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.836430Z"
+}

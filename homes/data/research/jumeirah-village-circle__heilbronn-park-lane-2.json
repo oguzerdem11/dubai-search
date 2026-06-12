@@ -1,0 +1,145 @@
+{
+  "building_name": "Heilbronn Park Lane 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T13:51:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html",
+    "websearch_queries": [
+      "\"Heilbronn Park Lane 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Heilbronn Park Lane 2\" reddit dubai apartment review",
+      "\"Heilbronn Park Lane 2\" dubai expat forum review",
+      "\"Heilbronn Park Lane 2\" \"site:youtube.com\" tour review",
+      "\"Heilbronn Park Lane 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Heilbronn Park Lane 2\" dubai living tenant review pros cons",
+      "\"Heilbronn Park Lane 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Heilbronn Park Lane 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — Heilbronn Park Lane 2, teslim tarihi 2026 başı. Bu yüzden gerçek sakinlerin bina hakkında (koku, böcek, otopark, asansör, bina yönetimi) yorumu HENÜZ YOK. PropertyFinder yorum sayfasındaki 6 yorum binaya değil, genel olarak Jumeirah Village Circle (JVC) bölgesine ait. Yani bina kalitesi hakkında kanıt sıfır; sadece bölge ve geliştirici bilgisi var.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, yeşil, yürünebilir, her kilometrede bir park var, kedi/köpek dostu alanlar çok. Circle Mall, marketler (Nesto), kafeler ve restoranlar bina yakınında — günlük ihtiyaç için başka yere çıkmaya gerek yok. EN ÖNEMLİ ŞİKAYET: giriş-çıkışlarda yoğun saat trafiği ve çıkış yollarının dar olması; ayrıca bölgede sürekli inşaat var ve kiralar son yıllarda çok yükseldi (bir sakin 'evler bu kiraya göre çok küçük' diyip taşınmayı planladığını yazmış). Toplu taşıma da zayıf, araba şart.\n\nGeliştirici Heilbronn Properties (2002'den beri Dubai'de). Bina 7 katlı, geliştirici tanıtımında havuz, çocuk havuzu, jakuzi, sauna-buhar odası, gym, padel kortu, çatı bahçesi ve 'bol otopark' belirtilmiş — ama bunların hepsi geliştiricinin kendi reklamı, bağımsız teyit yok. Yeni bina avantajı: koku/böcek/eskime riski düşük başlar. Dezavantaj: yönetim kalitesi, asansör, gerçek otopark durumu sahada görülmeden bilinemez.",
+  "overall_assessment": "Heilbronn Park Lane 2, JVC'de 2026 başında teslim edilen yeni bir 7 katlı bina; bu nedenle binaya özel gerçek sakin yorumu, koku/böcek/otopark/yönetim verisi bulunamadı (PF'deki 6 yorum bölge geneliyle ilgili). JVC bölgesi genelde sakin, yeşil ve kedi/köpek dostu; ancak yoğun saat trafiği, dar çıkışlar, sürekli inşaat ve yükselen kiralar başlıca şikayetler. Geliştirici Heilbronn Properties olup havuz/gym/padel/otopark gibi olanaklar tanıtımda var ama bağımsız teyit edilmedi. Karar için gezi sırasında yerinde inceleme şart.",
+  "developer": "Heilbronn Properties",
+  "year_completed": 2026,
+  "developer_year": "Heilbronn Properties (2026 — teslim Q1 2026)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residents can enjoy ... ample parking space",
+          "source": "https://theuaelands.com/off-plan/park-lane"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is popular among pet owners who value a community that balances urban amenities with tranquil, dog-friendly surroundings ... landlord approval is necessary",
+          "source": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html"
+        },
+        {
+          "quote": "It's fairly easy to reach areas like the Marina or Downtown from here when there isn't traffic. The community is well-served by local supermarkets and the new mall",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni teslim bina (2026)",
+      "body": "Heilbronn Park Lane 2, geliştirici Heilbronn Properties tarafından 2026 başında teslim edildi. Yeni bina olduğu için koku, böcek ve eskime riski düşük başlar — ancak yönetim ve asansör kalitesi henüz sahada test edilmedi.",
+      "source_url": "https://www.propertyfinder.ae/en/new-projects/heilbronn-properties-development/park-lane-2"
+    },
+    {
+      "kind": "green",
+      "title": "JVC kedi/köpek izinli bölge",
+      "body": "Jumeirah Village Circle genelde evcil hayvan dostu; bölgede köpek gezdirme alanları ve parklar bol. Yine de kesin izin ev sahibine ve bina yönetimine bağlı — gezide teyit ettir.",
+      "source_url": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun saat trafiği ve dar çıkışlar",
+      "body": "JVC sakinleri en çok giriş-çıkış noktalarındaki trafikten ve dar çıkış yollarından şikayet ediyor. Bir sakin 'çıkış çok dar, trafiği artırıyor, sürekli inşaat var, taşınmayı planlıyorum' demiş. Toplu taşıma zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-heilbronn-park-lane-2.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için koku/böcek, otopark, bina yönetimi ve asansör hakkında gerçek sakin yorumu bulunamadı. Geliştirici tanıtımındaki olanaklar (havuz, gym, padel, bol otopark) bağımsız teyit edilmedi. Karar öncesi yerinde gezi zorunlu.",
+      "source_url": "https://www.bayut.com/buildings/heilbronn-park-lane-2/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06280517578125,
+    "lng": 55.215885162353516
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

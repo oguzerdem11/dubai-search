@@ -1,0 +1,175 @@
+{
+  "building_name": "La Residenza",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:36:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html",
+    "websearch_queries": [
+      "\"La Residenza\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"La Residenza\" reddit dubai apartment review",
+      "\"La Residenza\" dubai expat forum review",
+      "\"La Residenza\" \"site:youtube.com\" tour review",
+      "\"La Residenza\" Jumeirah Village Circle maintenance management complaint",
+      "\"La Residenza\" dubai living tenant review pros cons",
+      "\"La Residenza\" Jumeirah Village Circle parking elevator noise",
+      "\"La Residenza\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "La Residenza, JVC District 10'da Dalands firmasının yaptığı YENİ bir bina (Mart 2024 teslim, 6 katlı). Bina çok yeni olduğu için henüz gerçek sakin yorumu YOK — PropertyFinder yorum sayfasındaki 6 değerlendirmenin hepsi bina hakkında değil, Jumeirah Village Circle bölgesi geneli hakkında. Yani bu binanın koku, böcek, asansör, bakım gibi günlük yaşam kalitesi hakkında kanıtlı bilgi bulunamadı.\n\nBölge geneli (JVC) sakinlerden olumlu: sakin, yeşil, yürünebilir, çok sayıda park ve kedi/köpekle yürüyüş alanı, Circle Mall ve marketler içeride, kafe/restoran bol. Olumsuz: giriş-çıkışta yoğun trafik (sabah-akşam), sürekli inşaat ve kiralar son yıllarda pahalılaştı; bir sakin 'evler kiraya göre çok küçük, taşınmayı düşünüyorum' demiş. Toplu taşıma zayıf, araba şart.\n\nBina spesifik teyitli olanaklar (emlak sitelerinden): kapalı tahsisli otopark, yüzme havuzu, spor salonu, çocuk oyun alanı, 7/24 kapalı devre kamera + güvenlik, zemin katta resepsiyon/bakım personeli ve dükkanlar. Pet (kedi/köpek) politikası bina düzeyinde teyit edilemedi — gezide bina yönetimine MUTLAKA sorulmalı. Yeni bina avantajı: eski JVC binalarındaki drenaj/böcek sorunları henüz raporlanmamış, ama bu 'sorun yok' garantisi değil, sadece 'veri yok' demek.",
+  "overall_assessment": "Dalands tarafından Mart 2024'te teslim edilen yeni bir JVC binası. Yeni olması nedeniyle bina-seviyesinde sakin geri bildirimi bulunmuyor; değerlendirme bölge geneli yorumlar ve emlak sitelerinin teyit ettiği olanaklarla sınırlı. JVC bölgesi yaşam kalitesi yüksek (yeşil, yürünebilir, market/mall içeride) ama trafik ve toplu taşıma eksikliği zayıf yönler. Bina için pet politikası ve günlük bakım kalitesi gezide doğrulanmalı.",
+  "developer": "Dalands",
+  "year_completed": 2024,
+  "developer_year": "Dalands (2024)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is dedicated covered parking in La Residenza JVC, Dubai, and multiple high-speed elevators allow seamless access to all floors.",
+          "source": "https://www.bayut.com/buildings/la-residenza/"
+        },
+        {
+          "quote": "La Residenza has dedicated covered parking; multiple high-speed elevators allow seamless access to all floors.",
+          "source": "https://dxboffplan.com/properties/la-residenza-jvc-dubai/"
+        },
+        {
+          "quote": "Dedicated covered parking referenced in developer listing.",
+          "source": "https://www.thedubailands.com/la-residenza-jvc"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC community is dog/cat friendly ('loads of dog-friendly spots'), but building-specific pet policy for La Residenza could not be confirmed.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina Mart 2024 teslim, yeni; PropertyFinder ve Bayut'ta koku/böcek/küf şikayeti raporlanmamış ancak bina-seviyesi sakin yorumu da yok (kanıt yetersiz).",
+          "source": "https://www.bayut.com/buildings/la-residenza/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The building has 24/7 CCTV camera surveillance and an on-ground maintenance staff; retail center on the ground floor.",
+          "source": "https://www.bayut.com/buildings/la-residenza/"
+        },
+        {
+          "quote": "Lounge areas with 24-hour security; on-ground maintenance staff present.",
+          "source": "https://dxboffplan.com/properties/la-residenza-jvc-dubai/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        },
+        {
+          "quote": "Renting in JVC tenant reviews — self-contained community with shops, cafes, mall.",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        },
+        {
+          "quote": "JVC has multiple districts... calm and peaceful, making them ideal for families. Plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        },
+        {
+          "quote": "A reasonable place to live with a good central location... Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024 teslim)",
+      "body": "Dalands firmasının Mart 2024'te teslim ettiği yeni proje; 6 katlı. Eski binalardaki aşınma/drenaj sorunları henüz raporlanmamış.",
+      "source_url": "https://www.bayut.com/buildings/la-residenza/"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + havuz + spor salonu + güvenlik",
+      "body": "Tahsisli kapalı otopark, yüzme havuzu, spor salonu, çocuk oyun alanı, 7/24 kapalı devre kamera ve güvenlik, zemin katta dükkanlar teyitli.",
+      "source_url": "https://dxboffplan.com/properties/la-residenza-jvc-dubai/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-seviyesi sakin yorumu YOK",
+      "body": "Bina çok yeni olduğu için gerçek sakin geri bildirimi bulunamadı; koku/böcek/bakım kalitesi gezide bizzat kontrol edilmeli. Pet politikası bina yönetimine sorulmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik + toplu taşıma zayıf",
+      "body": "Bölge sakinleri sabah-akşam giriş-çıkış trafiğinden ve toplu taşıma eksikliğinden şikayetçi; araba şart. Sürekli inşaat devam ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-residenza.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067411422729492,
+    "lng": 55.20909118652344
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.75,
+    "scores_mean": 3.75,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

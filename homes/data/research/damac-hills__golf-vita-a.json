@@ -1,0 +1,163 @@
+{
+  "building_name": "Golf Vita A",
+  "community": "Damac Hills",
+  "fetched_at": "2026-06-12T11:58:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-vita-a.html",
+    "websearch_queries": [
+      "\"Golf Vita A\" Damac Hills review smell pest cockroach mold",
+      "\"Golf Vita A\" reddit dubai apartment review",
+      "\"Golf Vita A\" dubai expat forum review",
+      "\"Golf Vita A\" \"site:youtube.com\" tour review",
+      "\"Golf Vita A\" Damac Hills maintenance management complaint",
+      "\"Golf Vita A\" dubai living tenant review pros cons",
+      "\"Golf Vita A\" Damac Hills parking elevator noise",
+      "\"Golf Vita A\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Golf Vita A, Damac Hills içinde Trump golf sahasına bakan iki kuleden biri. PropertyFinder yorum sitesinde bu binaya ait HİÇ değerlendirme yok (sayfa boş/404) — yani sakinlerin doğrudan bina yorumu elimizde yok. Bu yüzden koku/böcek, bakım ve resepsiyon gibi konularda binaya özel kanıt bulunamadı; bu konular gezide yerinde kontrol edilmeli.\n\nGeliştirici Damac Properties (alt firma Damac Crescent Properties), bina Mart 2021'de tamamlanmış — yani görece yeni. Olanaklar net: spor salonu, sıcaklığı ayarlı yüzme havuzu, sauna, buhar odası ve çocuk havuzu. Daireler 1 ve 2 yatak odalı, otopark dahil. Damac Hills geneli kapalı/güvenlikli (7/24) bir golf topluluğu; içinde Carrefour, Spinneys, klinik, kafe, okul (Jebel Ali School) var. Köpek parkı ve evcil hayvan yürüyüş yolları olduğu için topluluk genel olarak kedi/köpek dostu, ancak Golf Vita'nın kısa dönem kiralık birimlerinde evcil hayvan yasak deniyor — uzun dönem kira için bina yönetimine evcil hayvan iznini MUTLAKA teyit ettir.\n\nDikkat edilmesi gereken iki nokta: (1) Damac Hills topluluk yorumlarında bakım/onarım gecikmeleri konusunda KARIŞIK geri bildirim var, ayrıca devam eden inşaat nedeniyle geçici gürültü/toz olabiliyor. (2) Konum, kullanıcının iş yerine (JLT) ve canlı Marina/JBR bölgesine göre uzak ve sakin bir banliyö — şehir hareketliliği/gece hayatı arayan biri için sessiz kalır.",
+  "overall_assessment": "Golf Vita A, Damac Properties'in 2021'de tamamladığı, golf sahasına bakan görece yeni bir bina; olanakları (havuz, spor salonu, sauna, çocuk havuzu) ve kapalı/güvenlikli aile dostu topluluğu güçlü yanı. Ancak binaya özel sakin yorumu hiç bulunamadığından koku/böcek, bakım kalitesi ve resepsiyon hizmeti doğrulanamadı; topluluk genelinde bakım gecikmeleri ve inşaat gürültüsü şikayetleri var. Marina/JBR'ye göre sakin ve iş yerine uzak bir banliyö konumu, canlı bölge tercihiyle çelişiyor.",
+  "developer": "Damac Properties",
+  "year_completed": 2021,
+  "developer_year": "Damac Properties (Damac Crescent Properties alt firması) — Mart 2021'de tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Units include parking",
+          "source": "https://propsearch.ae/dubai/golf-vita"
+        },
+        {
+          "quote": "1 & 2 bedroom apartments ... with parking and resort-style amenities in a gated community",
+          "source": "https://www.damacproperties.com/en/blog/golf-vita-damac-hills-2378/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not permitted in short-term rental units at Golf Vita.",
+          "source": "https://emirates.estate/faq/pet-friendly-community-where-to-live-with-animals-in-dubai/"
+        },
+        {
+          "quote": "Damac Hills has parkland, running tracks, pet-friendly pathways ... the Damac Hills dog park has two areas, one for small dogs and one for medium to large dogs.",
+          "source": "https://www.thepetsclub.ae/blogs/dog/10-of-the-best-pet-friendly-parks-in-dubai"
+        },
+        {
+          "quote": "Families, pets, and kids thrive here",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-damac-hills/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "safe, gated community with 24/7 security",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-damac-hills-community-guide"
+        },
+        {
+          "quote": "gated community with 24/7 security",
+          "source": "https://www.propertyfinder.ae/blog/living-damac-hills/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "You'll find everything inside the gates: Carrefour, Spinneys, beauty salons, daycare centres, clinics, cafes, and gyms, plus a skate park, football fields, lakes",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-damac-hills/"
+        },
+        {
+          "quote": "calm atmosphere ... better appeal to those who enjoy sports, wellness, or nature over malls and nightlife",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-damac-hills-community-guide"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Many expats live here, especially families on a budget. With a large expat community ... tenant demand is high.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-damac-hills/"
+        },
+        {
+          "quote": "family-oriented with reputable schools like Jebel Ali School within the community ... safe, gated community",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-damac-hills-community-guide"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Görece yeni bina (2021)",
+      "body": "Damac Properties tarafından Mart 2021'de tamamlandı; havuz (sıcaklığı ayarlı), spor salonu, sauna, buhar odası ve çocuk havuzu mevcut.",
+      "source_url": "https://propsearch.ae/dubai/golf-vita"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu topluluk",
+      "body": "Damac Hills'te köpek parkı ve evcil hayvan yürüyüş yolları var; topluluk genel olarak kedi/köpek dostu. Ancak bina/uzun dönem kira için izin yönetime teyit ettirilmeli (kısa dönem kiralıkta yasak deniyor).",
+      "source_url": "https://www.thepetsclub.ae/blogs/dog/10-of-the-best-pet-friendly-parks-in-dubai"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder yorum sayfasında bu binaya ait değerlendirme bulunamadı. Koku/böcek, bakım ve resepsiyon konularında binaya özel kanıt yok — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-vita-a.html"
+    },
+    {
+      "kind": "red",
+      "title": "Topluluk genelinde bakım gecikmeleri + inşaat gürültüsü",
+      "body": "Damac Hills topluluk yorumlarında onarım/bakım gecikmeleri ve devam eden inşaattan kaynaklı geçici gürültü/toz şikayetleri var.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-damac-hills-community-guide"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.4,
+    "scores_mean": 3.4,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.40 → ORTA | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

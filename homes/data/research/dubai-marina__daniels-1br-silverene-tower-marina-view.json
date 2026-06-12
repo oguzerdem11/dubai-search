@@ -1,0 +1,205 @@
+{
+  "building_name": "Silverene Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:30:54Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-daniels-1br-silverene-tower-marina-view.html",
+    "websearch_queries": [
+      "\"Daniels 1BR | Silverene Tower | Marina View\" Dubai Marina review smell pest cockroach mold",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" reddit dubai apartment review",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" dubai expat forum review",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" \"site:youtube.com\" tour review",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" Dubai Marina maintenance management complaint",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" dubai living tenant review pros cons",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" Dubai Marina parking elevator noise",
+      "\"Daniels 1BR | Silverene Tower | Marina View\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews",
+    "bayut_buildings": "https://www.bayut.com/buildings/silverene-tower/",
+    "famproperties": "https://famproperties.com/reviews/silverene-tower",
+    "metropolitan": "https://metropolitan.realestate/dubai-marina/silverene-towers/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Silverene, Dubai Marina'da Palma Holding'in 2011'de tamamladığı, iki kuleli (37 ve 27 kat) büyük bir kompleks. Zemin katında Carrefour marketi ve Tribe Fit spor salonu var; Marina Mall yürüme mesafesinde — günlük ihtiyaçlar için arabaya binmeden her yere ulaşılabilen, çok canlı bir konum. Bağımsız yorum sitesi flatreviews'te ortalama 4,2/5 (11 değerlendirme) almış, daire içleri ve marina manzarası çok beğeniliyor.\n\nEn büyük uyarı koku ve nem: Birden fazla sakin klima ünitelerinin sık sık küflendiğinden ve düzenli temizlenmesi gerektiğinden şikayetçi. Bir sakin yatak odası klimasının çalışmadığını ve duş giderinden kötü koku geldiğini yazmış; teslim aşamasında drenaj, yükselen borular, sızıntı sorunları bildirilmiş ve bir kısmı tam çözülmemiş. 3 kedili bir hane için bu drenaj/koku geçmişi ciddi bir risk; gezide mutlaka kontrol edilmeli.\n\nİkinci sorun otopark ve güvenlik: Sakinlere 3 katlı bodrum otoparkı var ama misafir otoparkı yok — ziyaretçiler saati 20 AED vale kullanmak zorunda. Güvenliğin gevşek olduğu, güvenlik kapılarının sık bozulduğu da belirtiliyor. Kedi/köpek izinli olması ve canlı konumu artı; ama küf/drenaj geçmişi nedeniyle temkinli yaklaşılmalı.",
+  "overall_assessment": "Silverene Tower konum ve daire kalitesi açısından güçlü (Carrefour + spor salonu binada, marina manzarası, pet-friendly), ancak tekrar eden klima küfü ve duş gideri/drenaj kokusu şikayetleri 3 kedili hane için belirgin bir risk oluşturuyor; misafir otoparkı yokluğu ve gevşek güvenlik ikincil eksiler. Genel puanı orta seviyede.",
+  "developer": "Palma Holding",
+  "year_completed": 2011,
+  "developer_year": "Palma Holding (2011) — bazı kaynaklarda yatırımcı/yüklenici olarak Cayan Investment & Development geçiyor, ama resmi proje sitesi ve çoğu kaynak geliştiriciyi Palma Holding olarak veriyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are three basement levels dedicated to parking in Silverene Tower Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        },
+        {
+          "quote": "No parking for guests only valet at 20AED per hour. Limited parking at street level so people have to valet which is not ideal for friends coming to visit.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "Silverene Towers by Palma Holding — three-level podium connecting the two towers (parking podium).",
+          "source": "https://metropolitan.realestate/dubai-marina/silverene-towers/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly project.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        },
+        {
+          "quote": "Silverene is described as the perfect community for someone who likes to reach shops and restaurants without taking the car (residential, pet-friendly complex).",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "For pet owners in Dubai Marina, treatments used should be pet-safe (Marina buildings generally allow pets).",
+          "source": "https://dubaiclean.com/pest-control-services-dubai-marina-your-complete-guide-to-pest-free-living/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "internal air conditioning which can smell often mouldy if not cleaned often.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "major issue with the air conditioning in my bedroom. It doesn't work and there is a bad smell that comes from the shower drain.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "During the handover phase many problems with the building were raised but never corrected properly, with issues including problems with drainage, risers, A.C, leaks.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The concierge staff on duty welcomes guests and visitors.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        },
+        {
+          "quote": "security is very lax and security doors often broken; security should know the tenants better.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "Staff maintains the property with a CCTV system and provides security services.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building has a Carrefour on the ground floor and is convenient with Tribe Fit Gym attached to the Tower.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "The complex features a gymnasium, swimming pool, children's play area, supermarket, pharmacy, women's salon, and multiple restaurants.",
+          "source": "https://www.bayut.com/buildings/silverene-tower/"
+        },
+        {
+          "quote": "It's walking distance from Marina Mall; perfect community to reach shops and restaurants without taking the car.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The population is mostly European expats and people can be a bit snooty at times.",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        },
+        {
+          "quote": "Silverene Towers by Palma Holding — upscale residential complex in Dubai Marina with studios to penthouses.",
+          "source": "https://metropolitan.realestate/dubai-marina/silverene-towers/"
+        },
+        {
+          "quote": "Overall rating 4.2 based on 11 reviews (residential, owner-occupier and long-term tenant mix).",
+          "source": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Klima küfü ve duş gideri kokusu",
+      "body": "Birden fazla sakin klima ünitelerinin sık küflendiğini, bir sakin de yatak odası klimasının çalışmadığını ve duş giderinden kötü koku geldiğini bildirmiş. 3 kedili hane için risk — gezide drenajı ve klimayı kokla.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Teslimde çözülmemiş drenaj/sızıntı sorunları",
+      "body": "Teslim aşamasında drenaj, yükselen borular, klima, sızıntı, elektrik ve güvenlik sistemi sorunları bildirilmiş, bir kısmı tam giderilmemiş.",
+      "source_url": "https://www.bayut.com/buildings/silverene-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok + gevşek güvenlik",
+      "body": "Misafirler için otopark yok, sadece saati 20 AED vale var. Güvenliğin gevşek olduğu, güvenlik kapılarının sık bozulduğu belirtiliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Binada Carrefour + spor salonu, çok canlı konum",
+      "body": "Zemin katta Carrefour marketi ve Tribe Fit spor salonu, Marina Mall yürüme mesafesinde. Arabaya binmeden günlük ihtiyaçlara ulaşım.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1017/silverene-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli, 3 katlı bodrum otoparkı",
+      "body": "Pet-friendly proje; sakinler için üç bodrum katı otopark. Daire içleri ve marina manzarası yüksek beğeni alıyor (flatreviews 4,2/5).",
+      "source_url": "https://www.bayut.com/buildings/silverene-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07508,
+    "lng": 55.137889
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 0,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

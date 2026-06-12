@@ -1,0 +1,59 @@
+{
+  "building_name": "Trident Bayside",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html",
+    "websearch_queries": [
+      "\"Trident Bayside\" Dubai Marina review tenant maintenance",
+      "\"Trident Bayside\" Dubai developer year built completion tower",
+      "\"Trident Bayside\" Dubai Marina pest cockroach mold pets parking elevator"
+    ]
+  },
+  "pf_overall_rating": {"score": 4.5, "count": 12},
+  "pf_breakdown": {"maintenance": null, "staff_security": null, "gym_pool": null, "child_friendly": null, "peace_and_quiet": null, "traffic_accessibility": null, "guest_parking": null},
+  "recommendation": "Sakinler Trident Bayside'ı genelde Marina'nın en iyi binalarından biri olarak anıyor — PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4,5/5. Metroya 3 dakika yürüme, doğrudan Marina yürüyüş yoluna çıkış, geniş ve temiz daireler, manzaralı havuz öne çıkan artılar. Bir sakin 'Marina'nın en iyi binalarından, çoğu daire ev sahibi tarafından oturuluyor' diyor; bir aile 'altı aydır buradayız, çok mutluyuz, bakım personeli çok yardımcı, bina çok iyi bakımlı' diyor. Otopark bol (3 bodrum kat, bazı dairelerde 2 araçlık yer).\n\nDikkat edilmesi gerekenler var. 2024 tarihli bir sakin yorumu (Caya, Kolombiya) bakımı 'berbat' olarak niteliyor, 'binanın yıprandığını ve haşere (böcek) kontrolünde sorunlar olduğunu' söylüyor; soğutma ücreti dahil değil ve pahalı diyor. Yine de bu olumsuz görüş azınlıkta — yorumların büyük çoğunluğu çok olumlu. Bir başka sakin alt katlarda gece boyunca köprüdeki araç sesinin duyulduğunu, Marina cephesindeki dairelerde caminin hafif uykulu olanları rahatsız edebileceğini belirtiyor.\n\nBina kedi/köpek izinli (emlak sitesi Bayut teyitli). Aile ve uzun dönem oturanlar için uygun, canlı ve merkezi bir konum. Gezi sırasında haşere/böcek konusunu yönetime sormak ve alt kat gürültüsünü yerinde dinlemek önemli.",
+  "overall_assessment": "Trident Bayside, Dubai Marina'nın doğu ucunda, Marina yürüyüş yoluna doğrudan çıkışı olan, metroya çok yakın, ev sahiplerinin yoğun oturduğu prestijli bir bina. Genel sakin memnuniyeti yüksek (4,5/5), bakım ve güvenlik personeli övülüyor, otopark bol ve daireler geniş. Tek belirgin gölge, 2024'te bir sakinin haşere kontrolü ve bakımda gerileme şikayeti — bu nedenle gezide böcek/haşere durumu yerinde sorgulanmalı. Soğutma ücreti dahil değil ve yaşam maliyeti yüksek. Kedi/köpek izinli olması üç kedili hane için olumlu.",
+  "developer": "Trident International Holdings",
+  "year_completed": 2008,
+  "developer_year": "Trident International Holdings (2005 lansman, Aralık 2008 tamamlanma)",
+  "scores": {
+    "parking": {"val": 5, "conf": "high", "evidence": [
+      {"quote": "Fantastic building, superbly maintained lots of parking ... 3 bedroom plus Nanny room, two parking spaces, storage room in underground parking.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "Three basement levels are dedicated to parking in Trident Bayside Marina. Parking slots for visitors are also provided.", "source": "https://www.bayut.com/buildings/trident-bayside/"},
+      {"quote": "secure underground parking and parking space for visitors", "source": "https://propsearch.ae/dubai/trident-bayside"}
+    ]},
+    "pets": {"val": 4, "conf": "med", "evidence": [
+      {"quote": "Trident Bayside is a pet-friendly residence.", "source": "https://www.bayut.com/buildings/trident-bayside/"},
+      {"quote": "A great place to live and raise a family.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"}
+    ]},
+    "smell_pest": {"val": 3, "conf": "med", "evidence": [
+      {"quote": "issues with Pest control ... building has deteriorated ... maintenance is terrible", "source": "https://flatreviews.com/dubai/reviews/4124/trident-bayside-resident-reviews"},
+      {"quote": "Apartments are spacious and clean, most of the occupants - owners.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "the building is very well maintained ... maintenance staff are super helpful", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"}
+    ]},
+    "courier": {"val": 4, "conf": "med", "evidence": [
+      {"quote": "ground floor with an entry lobby ... friendly and helpful security & maintenance people", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "The maintenance staff are super helpful and the building is very well maintained.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "ground floor with an entry lobby, plus 29 floors", "source": "https://www.bayut.com/buildings/trident-bayside/"}
+    ]},
+    "liveliness": {"val": 5, "conf": "high", "evidence": [
+      {"quote": "The building has amazing restaurants right below it and apartments have beautiful views of Marina. The infinity pool ...", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "Direct access to the Marina for morning jogs or evening walks amazing views of the whole Marina.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "one retail floor with 6 outlets right on the Marina Walk", "source": "https://www.bayut.com/buildings/trident-bayside/"}
+    ]},
+    "demographics": {"val": 4, "conf": "med", "evidence": [
+      {"quote": "Apartments are spacious and clean, most of the occupants - owners.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "Overall great place to live for families in the Marina.", "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+      {"quote": "Family with children; we have a lot of visitors year round", "source": "https://flatreviews.com/dubai/reviews/4124/trident-bayside-resident-reviews"}
+    ]}
+  },
+  "flags": [
+    {"kind": "green", "title": "Kedi/köpek izinli", "body": "Bina resmi olarak evcil hayvan dostu — emlak sitesi Bayut teyitli. Üç kedili hane için olumlu.", "source_url": "https://www.bayut.com/buildings/trident-bayside/"},
+    {"kind": "green", "title": "Bol otopark + metroya 3 dk", "body": "Üç bodrum kat otopark, bazı dairelerde 2 araçlık yer ve depo. Metro/tram'a 3 dakika yürüme, Marina yürüyüş yoluna doğrudan çıkış.", "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+    {"kind": "green", "title": "Yüksek genel memnuniyet (4,5/5)", "body": "PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4,5/5. Sakinler 'Marina'nın en iyi binası', 'çok iyi bakımlı', 'personel çok yardımcı' diyor.", "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"},
+    {"kind": "red", "title": "2024 haşere/böcek + bakım şikayeti", "body": "Bir sakin (Caya, 2024) bakımın 'berbat' olduğunu, binanın yıprandığını ve haşere (böcek) kontrolünde sorun olduğunu söylüyor. Azınlık görüş ama gezide yönetime sorulmalı.", "source_url": "https://flatreviews.com/dubai/reviews/4124/trident-bayside-resident-reviews"},
+    {"kind": "red", "title": "Alt kat gürültüsü + soğutma ücreti dahil değil", "body": "Alt katlarda gece köprüdeki araç sesi duyuluyor; Marina cephesinde cami sesi hafif uykulu olanları rahatsız edebilir. Soğutma (chiller) ücreti dahil değil ve pahalı.", "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-bayside.html"}
+  ],
+  "coordinates": {"lat": 25.08124351501465, "lng": 55.145118713378906}
+}

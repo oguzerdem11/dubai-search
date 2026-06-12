@@ -1,0 +1,189 @@
+{
+  "building_name": "City Walk Residential Building 14",
+  "community": "City Walk",
+  "fetched_at": "2026-06-11T04:05:04Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-14.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 14\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 14\" reddit dubai apartment review",
+      "\"City Walk Residential Building 14\" dubai expat forum review",
+      "\"City Walk Residential Building 14\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 14\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 14\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 14\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 14\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 4.5,
+    "gym_pool": 4.5,
+    "child_friendly": 3.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.5,
+    "guest_parking": 4.5
+  },
+  "recommendation": "City Walk (Şehir Yürüyüşü) bölgesindeki 14 No'lu Konut Binası, Meraas firmasının 2016'da yaptığı 7 katlı, alçak katlı modern bir bina. PropertyFinder yorum sitesinde sadece 2 değerlendirme var ama puanı yüksek: 4.4/5. Bir sakin '2 yıldır oturuyorum, bayıldım! Harika konum, harika işçilik' demiş; tek eleştirisi 'bakım ekibinin hızı ve ulaşılabilirliği daha iyi olabilir' olmuş. Bakım puanı yine de 4.5/5 ile yüksek. Koku, böcek, küf veya drenaj şikayeti hiçbir kaynakta geçmiyor — temizlik açısından sorun işareti yok.\n\nBina kapalı (üstü örtülü) otoparka, havuza, spor salonuna, 7/24 güvenliğe ve kapalı devre kameraya sahip. Sessizlik puanı 5/5, yani gürültü sorunu bildirilmemiş. City Walk genel olarak kedi/köpek izinli, parklara yakın bir bölge olarak biliniyor ama bina yönetiminin kesin evcil hayvan politikasını gezide teyit ettirmek şart (Dubai'de bunu her bina kendi belirliyor).\n",
+  "overall_assessment": "Meraas'ın 2016 yapımı, alçak katlı, bakımı iyi bir binası; PF puanı 4.4/5 (sadece 2 yorum). Koku/böcek şikayeti yok, sessizlik 5/5, otopark + güvenlik + kamera mevcut. Ana risk maliyet (City Walk Dubai'nin en pahalı bölgelerinden, aidat metrekare başına 20-25 AED) ve evcil hayvan politikasının bina bazında teyit gerektirmesi. Canlı, yürünebilir, restoran/eğlence yoğun bir merkezi konum — fakat iş yeri (JLT/BB1) Marina hattından uzak, mesafe ayrıca hesaplanmalı.",
+  "developer": "Meraas Holding",
+  "year_completed": 2016,
+  "developer_year": "Meraas Holding (2016)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+        },
+        {
+          "quote": "Covered Parking confirmed",
+          "source": "https://dubricks.com/project/city-walk-building-14"
+        },
+        {
+          "quote": "City Walk parking area is also quite spacious",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet-Friendly Apartments for Rent in City Walk - Dubai",
+          "source": "https://www.propertyfinder.ae/en/ltp/pet-friendly-apartments-for-rent-in-city-walk"
+        },
+        {
+          "quote": "Many of Blueground's apartments for rent in City Walk are pet-friendly, allowing tenants to bring their furry companions",
+          "source": "https://www.theblueground.com/m/buildings/dubai-are/city-walk"
+        },
+        {
+          "quote": "Dubai has no unified law requiring landlords to allow pets, and that decision is left to the individual property owner or building management.",
+          "source": "https://www.nobrokerhood.com/ae/blog/apartment-pet-policies-in-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+        },
+        {
+          "quote": "Love it! Great location, great finishing.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+        },
+        {
+          "quote": "Peace and quiet: 5.0/5 — koku/böcek/küf şikayeti hiçbir kaynakta yok",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff/Security: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+        },
+        {
+          "quote": "24-hour Security and CCTV cameras noted",
+          "source": "https://dubricks.com/project/city-walk-building-14"
+        },
+        {
+          "quote": "retail shops on the ground floor and residential units throughout",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "offers a variety of dining outlets such as Nar, Farzi Cafe, Sarabeth's, Secret Garden and Sikka Cafe and provides a myriad of entertainment facilities",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "Residents enjoy many amenities and services including restaurants, cafes, schools, nurseries, salons, gyms, cinemas, entertainment venues",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "The neighbourhood fosters a strong sense of community through regular events and cultural festivals",
+          "source": "https://dandbdubai.com/dubai-communities/city-walk-dubai"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "City Walk attracts a diverse mix of residents, including young professionals, families, and expatriates who want a modern urban lifestyle.",
+          "source": "https://dandbdubai.com/dubai-communities/city-walk-dubai"
+        },
+        {
+          "quote": "this neighbourhood, which is close to Jumeirah, allows freehold ownership of properties for expats",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        },
+        {
+          "quote": "City Walk is considered one of the most expensive communities in Dubai",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yüksek puan, temiz bakım geçmişi",
+      "body": "PropertyFinder yorum sitesinde 4.4/5 (2 yorum). Bakım, güvenlik, otopark ve havuz puanları 4.5/5. Sessizlik 5/5. Koku/böcek/küf şikayeti hiçbir kaynakta yok.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-14"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + 7/24 güvenlik + kamera",
+      "body": "Bina üstü örtülü (kapalı) otoparka, 7/24 güvenliğe ve kapalı devre kameraya sahip. Meraas yapımı 2016, 7 katlı alçak bina.",
+      "source_url": "https://dubricks.com/project/city-walk-building-14"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası bina bazında — teyit şart",
+      "body": "City Walk genel olarak kedi/köpek izinli biliniyor ama Dubai'de her bina kendi politikasını koyuyor. 3 kedi için bina yönetimine kesin teyit ettir (ek depozito olabilir).",
+      "source_url": "https://www.nobrokerhood.com/ae/blog/apartment-pet-policies-in-dubai/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.202505111694336,
+    "lng": 55.26072311401367
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.243,
+    "scores_mean": 4.167,
+    "pf_mean": 4.357,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 2,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.24 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

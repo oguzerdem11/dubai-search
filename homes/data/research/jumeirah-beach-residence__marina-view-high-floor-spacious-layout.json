@@ -1,0 +1,162 @@
+{
+  "building_name": "MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T14:10:42Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-marina-view-high-floor-spacious-layout.html",
+    "websearch_queries": [
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" reddit dubai apartment review",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" dubai expat forum review",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" \"site:youtube.com\" tour review",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" Jumeirah Beach Residence maintenance management complaint",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" dubai living tenant review pros cons",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" Jumeirah Beach Residence parking elevator noise",
+      "\"MARINA VIEW || HIGH FLOOR || SPACIOUS LAYOUT\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-view-tower/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu ilan başlığı (\"Marina View || High Floor || Spacious Layout\") aslında bağımsız bir bina değil — emlak sitesinde Jumeirah Beach Residence diye etiketlenmiş olsa da gerçek bina Dubai Marina'daki Marina View Tower. New City Developers'ın 2007'de bitirdiği, A Kulesi 23 katlı, B Kulesi 11 katlı, toplam 410 daireli bir proje. Konumu çok güçlü: plaja, restoranlara, metroya ve Marina Mall'a yürüme mesafesinde.\n\nFlatReviews adlı sitede 7 değerlendirme üzerinden ortalama 3,7/5 almış. Sakinler manzarayı, konumu ve plaj erişimini övüyor. Ama bina 'eskimiş/tarihi' olarak tanımlanıyor; spor salonu kötü durumda (klima sürekli bozuk, ekipman eski). Bir kişi olumsuz olarak doğrudan 'Drenaj!' yazmış — bu, koku/gider sorunu işareti olabilir, sizin 3 kedili haneniz için gezi sırasında mutlaka koklayıp kontrol edilmeli. Personel hakkında çelişkili yorumlar var: bazıları yardımsever derken biri 'kaba, gülmüyor, yardım etmiyor' diyor.\n\nGüvenlik (kapalı devre kamera + interkom, sıkı kontrol) ve 7/24 resepsiyon olumlu yanlar. Kedi/köpek izni konusunda hiçbir kanıt bulunamadı — bina yönetimine teyit ettirilmeli. 2007 yapımı eski bir bina olması ve drenaj uyarısı yüzünden temkinli yaklaşılmalı.",
+  "overall_assessment": "Marina View Tower (Dubai Marina, 2007, New City Developers) konum açısından çok güçlü ama eskimiş bir bina. FlatReviews ortalaması 3,7/5. Manzara ve plaj erişimi öne çıkıyor; spor salonu bakımsız, bir sakin 'drenaj' sorunundan şikayet etmiş, personel hakkında çelişkili görüşler var. Pet politikası bilinmiyor, teyit gerek. Drenaj/koku riski 3 kedili hane için gezide bizzat kontrol edilmeli.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dedicated spot in the basement for residents; street parking available for guests",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Parking 5/5 (Jochen, Germany review)",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "'Drains!' listed as a negative by reviewer Catriona Flear",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge with 24-hour front desk",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything needed within walking distance: supermarkets, pharmacies, shops, restaurants, beach access, pool areas",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "Great value, close to beach and metro station",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "JBR is a 1.7 km long waterfront community with 40 towers, beach and restaurants",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reviewers from Germany, UK, Australia, Malaysia, India, Uzbekistan — mixed international expat tenant base",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenaj/gider uyarısı",
+      "body": "Bir sakin olumsuz olarak doğrudan 'Drenaj!' yazmış. Koku/gider sorunu işareti olabilir; gezide banyo ve mutfak giderleri koklanmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eskimiş bina + bakımsız spor salonu",
+      "body": "2007 yapımı, sakinler 'eskimiş bina' diyor. Spor salonu kötü: klima sürekli bozuk, ekipman eski ve sık arızalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Personel hakkında çelişkili yorumlar",
+      "body": "Bazı sakinler personeli yardımsever bulurken biri 'kaba, gülmüyor, yardım etmiyor' demiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik + 7/24 resepsiyon",
+      "body": "Kapalı devre kamera, interkom ve sıkı güvenlik. 7/24 resepsiyon (kurye/kargo için olumlu).",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum",
+      "body": "Plaja, restoranlara, Marina Mall'a ve metroya yürüme mesafesi; deniz manzarası.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.081251738357,
+    "lng": 55.139627407038
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

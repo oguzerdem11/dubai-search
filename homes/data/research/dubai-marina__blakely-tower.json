@@ -1,0 +1,204 @@
+{
+  "building_name": "Blakely Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:05:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html",
+    "websearch_queries": [
+      "\"Blakely Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Blakely Tower\" reddit dubai apartment review",
+      "\"Blakely Tower\" dubai expat forum review",
+      "\"Blakely Tower\" \"site:youtube.com\" tour review",
+      "\"Blakely Tower\" Dubai Marina maintenance management complaint",
+      "\"Blakely Tower\" dubai living tenant review pros cons",
+      "\"Blakely Tower\" Dubai Marina parking elevator noise",
+      "\"Blakely Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina'nın başında, JBR ve plaja yürüme mesafesinde, Emaar yapımı Park Island sitesinin kulelerinden biri. Site puanı PropertyFinder yorum sitesinde 12 değerlendirmeyle 4.3/5 — bu seviyedeki Marina binalarının üst sıralarında. Sakin yorumlarının tamamı olumlu: 'plaja 2 dakika yürüme', 'Marina'nın en iyi havuzlarından', 'misafir otoparkı var', '6 yıldır oturuyorum, hep güzel deneyim', 'kaliteli ve düzgün sakinler'. Hamamböceği, küf, drenaj veya koku şikayetine rastlanmadı — bu fiyat aralığı için güçlü bir sinyal.\n\nKedileriniz açısından olumlu: emlak sitesi bina için 'evcil hayvan izinli' bilgisini veriyor; yine de kira sözleşmesi öncesi bina yönetimine 3 kedi için yazılı teyit aldırın. Otopark net bir artı — hem sakinlere ayrılmış kapalı otopark hem de misafir otoparkı birden çok yorumda öne çıkıyor. Resepsiyon/güvenlik 7/24 mevcut, dolayısıyla kargo/kurye teslimi sorun olmaz.\n\nTek dikkat noktası genel Marina dezavantajları: trafik yoğunluğu ve hafta sonu turist kalabalığı sakinler tarafından sık dile getiriliyor. Bina özelinde ciddi bir kusur kanıtı yok. Gezide havuz alanını ve drenajı kokla, kaçıncı katın boşaldığını ve manzarasını sor, 3 kedi için yönetimden yazılı onay iste.",
+  "overall_assessment": "Blakely Tower, Emaar'ın 2010'da tamamladığı Park Island sitesinin (4 kule: Blakely, Bonaire, Fairfield, Sanibel) 24 katlı kulelerinden biri. 4.3/5 site puanı, tutarlı olumlu sakin yorumları, misafir otoparkı, kaliteli sakin profili ve plaja yakınlık ile Marina'nın güçlü adaylarından. Evcil hayvan izinli ve bakım/pest sorunu kanıtı yok; ana risk genel Marina trafiği.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "you have guest parking and great restaurants and hotels on walking distance",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Visitor parking, Infinity pool and large gym really adds a lot of value to this building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Dedicated car parking is available for residents, while visitors can use public parking areas",
+          "source": "https://www.bayut.com/buildings/blakely-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are permitted in the building.",
+          "source": "https://www.bayut.com/buildings/blakely-tower/"
+        },
+        {
+          "quote": "Park Island, Dubai Marina building guide (Emaar) — pet policy listed as permitted",
+          "source": "https://propsearch.ae/dubai/park-island"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Living here for over 6 years and nothing but great experiences",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Very high quality and well presented residents... Premium property and it shows",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "issue with brown liquid with a terrible smell being collected from the pool area, though noted it may have been fixed",
+          "source": "https://expatforum.com/expats/dubai-expat-forum-expats-living-dubai/300617-marina-building-reviews.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "gym facilities... and concierge services",
+          "source": "https://www.bayut.com/buildings/blakely-tower/"
+        },
+        {
+          "quote": "24-hour maintenance and security",
+          "source": "https://propsearch.ae/dubai/park-island"
+        },
+        {
+          "quote": "staff is friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "great restaurants and hotels on walking distance... 2 minutes walking to the beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very high quality and well presented residents - 2 minutes walking to the beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Premium property and it shows with the people that life here as well",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        },
+        {
+          "quote": "Blakely and Park island is different category not comparable with other marina bldgs",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Misafir otoparkı + sakinlere ayrılmış kapalı otopark",
+      "body": "Birden çok sakin yorumu hem misafir otoparkını hem sakin otoparkını binanın artısı olarak gösteriyor. Emlak sitesi de sakinlere ayrılmış kapalı otoparkı teyit ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan izinli",
+      "body": "Emlak sitesi bina için evcil hayvan izinli bilgisini veriyor. 3 kedi için kira öncesi bina yönetiminden yazılı teyit alın.",
+      "source_url": "https://www.bayut.com/buildings/blakely-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek site puanı + temizlik sinyali",
+      "body": "12 değerlendirmeyle 4.3/5. 6 yıldır oturan sakin 'hep güzel deneyim' diyor; hamamböceği/küf/drenaj şikayeti yok. Plaja 2 dakika, Marina'nın en iyi havuzlarından.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Havuz alanında geçmiş koku sinyali (site geneli)",
+      "body": "Expat forumunda bir sakin Park Island havuz alanında kötü kokulu kahverengi sıvı toplandığından bahsetmiş, ancak düzeltilmiş olabileceğini eklemiş. Bina özelinde değil site geneli; gezide havuz drenajını kontrol edin.",
+      "source_url": "https://expatforum.com/expats/dubai-expat-forum-expats-living-dubai/300617-marina-building-reviews.html"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği",
+      "body": "Sakinler Marina'ya giriş-çıkışın zor olduğunu, tramvay ışıkları ve hafta sonu turist kalabalığının trafiği artırdığını sık dile getiriyor. Bina özelinde kusur değil, bölge dezavantajı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-blakely-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.082590103149414,
+    "lng": 55.142181396484375
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "t complex in Dubai Marina. Developed by Emaar Properties, it features four towers namely, Blakel",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/blakely-tower/",
+  "year_completed": 2010,
+  "year_evidence": "lding started in 2005 and was completed in 2010. The building is designed by",
+  "developer_year": "Emaar Properties (2010)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.786405Z"
+}

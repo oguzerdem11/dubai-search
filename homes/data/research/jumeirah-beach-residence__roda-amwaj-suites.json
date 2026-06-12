@@ -1,0 +1,180 @@
+{
+  "building_name": "Roda Amwaj Suites",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:32:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-roda-amwaj-suites.html",
+    "websearch_queries": [
+      "\"Roda Amwaj Suites\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Roda Amwaj Suites\" reddit dubai apartment review",
+      "\"Roda Amwaj Suites\" dubai expat forum review",
+      "\"Roda Amwaj Suites\" \"site:youtube.com\" tour review",
+      "\"Roda Amwaj Suites\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Roda Amwaj Suites\" dubai living tenant review pros cons",
+      "\"Roda Amwaj Suites\" Jumeirah Beach Residence parking elevator noise",
+      "\"Roda Amwaj Suites\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu bina artık normal bir kiralık apartman değil — eski 'Amwaj 1' konut kulesi, Roda Hotels tarafından işletilen 'Roda Amwaj Suites' adlı günlük/aylık kiralık otel dairesine (serviced apartment) dönüştürülmüş. 23 katlı, yaklaşık 340 mobilyalı daire. Yani uzun dönem (yıllık) standart kira sözleşmesi yerine otel mantığıyla çalışıyor; bu, 3 kedili bir aile için ciddi bir kısıt olabilir çünkü oteller genelde evcil hayvan kabul etmez. Evcil hayvan iznini bina yönetimine (resepsiyona) MUTLAKA teyit ettirin.\n\nKonum JBR'nin en canlı noktası: plaja 2 dakika yürüme, restoranlar, tramvay ve metro yakın. Resepsiyon, günlük temizlik, zemin katta restoran (Kcal) gibi otel olanakları var. Ancak misafir yorumlarında tekrar eden iki ciddi uyarı var: (1) bazı odalarda HAMAMBÖCEĞİ görülmüş — bir misafir bebeğinin yatağında ve yıkanmış çamaşırının üzerinde hamamböceği bulduğunu yazmış; (2) banyo/oda kokusu şikayetleri ve aralıklı bakım sorunları (sürekli bozulan duş, yerde su birikmesi). Bir uzun süreli misafir, 7 yıl sonra ilk kez temizlik hizmetinin 'felaket' olduğunu, havuzun istenmedikçe temizlenmediğini söylemiş.\n\nArtılar: muhteşem konum, geniş daireler, donanımlı mutfak, otopark mevcut, canlı çevre. Eksiler: hamamböceği/koku şikayetleri (3 kedi için sıfır tolerans kuralına takılıyor), JBR'de park genelde ücretli ve zor, yoğun turist trafiği, daireler turistik kiralama döngüsünde olduğu için bakım dalgalı. Gezide odayı, mutfak dolaplarını ve banyo drenajını hamamböceği/koku açısından dikkatle kontrol edin ve evcil hayvan + yıllık kontrat şartlarını yazılı isteyin.",
+  "overall_assessment": "Roda Amwaj Suites, JBR'deki eski Amwaj 1 konut kulesinin Roda Hotels tarafından işletilen serviced apartment otele dönüştürülmüş hali (23 kat, ~340 daire, 2007 civarı, geliştirici Dubai Properties Group / TECOM). Konum ve olanaklar mükemmel ancak misafir yorumlarında hamamböceği ve koku şikayetleri ile dalgalı temizlik/bakım öne çıkıyor; ayrıca otel modeli yüzünden uzun dönem kira ve evcil hayvan kabulü belirsiz. 3 kedili bir hane için koku/böcek riski ve evcil hayvan belirsizliği nedeniyle riskli; ancak teyit edilirse konum açısından çok cazip.",
+  "developer": "Dubai Properties Group / TECOM Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group / TECOM Group (2007). Bina eski 'Amwaj 1' konut kulesiydi, sonradan Roda Hotels tarafından 'Roda Amwaj Suites' serviced apartment otele dönüştürüldü.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The hotel offers free parking and private parking, providing convenient options for guests with vehicles.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive ... getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-roda-amwaj-suites.html"
+        },
+        {
+          "quote": "Parking: Yes (confirmed for residential units in transaction records)",
+          "source": "https://propsearch.ae/dubai/amwaj"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed here. (Amwaj residential cluster)",
+          "source": "https://propsearch.ae/dubai/amwaj"
+        },
+        {
+          "quote": "the building has recently been converted into the Amwaj Suites Hotel managed by Roda Hotels",
+          "source": "https://propsearch.ae/dubai/roda-amwaj-suites"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One guest reported finding a cockroach on their baby's bed and on freshly washed laundry, and another review mentioned cockroaches were found in the room.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "a few guests noted occasional unpleasant smells in bathrooms or rooms.",
+          "source": "https://www.booking.com/reviews/ae/hotel/amwaj-suites-jumeirah-beach-residence.html"
+        },
+        {
+          "quote": "housekeeping service was 'so disastrous' ... the pool was never cleaned unless specifically requested and towels weren't collected or changed regularly.",
+          "source": "https://www.kayak.com/Dubai-Hotels-Roda-Amwaj-Suites-Jumeirah-Beach-Residence.2172921.ksp"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Staff provide great level of service ... Very helpful and friendly staff (hotel front desk / reception present).",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "340 fully furnished serviced apartments ... managed by Roda Hotels, with the Kcal Restaurant on the ground floor.",
+          "source": "https://propsearch.ae/dubai/roda-amwaj-suites"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai ... you literally walk out of your building and you're on a wide sandy beach ... Everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-roda-amwaj-suites.html"
+        },
+        {
+          "quote": "The best thing is location right inside JBR tourist shops, restaurants and beach ... 2 minutes walk from the JBR beach.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds ... filled with beaches and easy access to tram and metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-roda-amwaj-suites.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community suited to both singles and families ... ideal for evening walks along the waterfront.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-roda-amwaj-suites.html"
+        },
+        {
+          "quote": "one of the most luxurious residential areas of Dubai as well one of the busiest areas of Dubai.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayetleri",
+      "body": "Birden fazla misafir yorumunda odalarda hamamböceği bildirilmiş; bir misafir bebeğinin yatağında ve yıkanmış çamaşırının üzerinde hamamböceği bulduğunu yazmış. 3 kedili hane için sıfır tolerans kuralına takılır.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otele dönüştürülmüş — uzun dönem kira + evcil hayvan belirsiz",
+      "body": "Bina eski Amwaj 1 konut kulesiydi; şimdi Roda Hotels tarafından işletilen serviced apartment otel. Yıllık kira sözleşmesi ve evcil hayvan kabulü standart konut gibi olmayabilir; resepsiyona teyit ettirilmeli.",
+      "source_url": "https://propsearch.ae/dubai/roda-amwaj-suites"
+    },
+    {
+      "kind": "red",
+      "title": "Koku ve bakım dalgalı",
+      "body": "Banyo/oda kokusu şikayetleri, sürekli bozulan duş, yerde su birikmesi ve bir uzun süreli misafirin 'temizlik felaketti, havuz istenmedikçe temizlenmiyordu' yorumu.",
+      "source_url": "https://www.kayak.com/Dubai-Hotels-Roda-Amwaj-Suites-Jumeirah-Beach-Residence.2172921.ksp"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum + olanaklar",
+      "body": "JBR plajına 2 dk yürüme, restoranlar/tramvay/metro yakın, geniş mobilyalı daireler, donanımlı mutfak, resepsiyon, günlük temizlik, otopark mevcut.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d6969652-Reviews-RODA_Amwaj_Suites-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

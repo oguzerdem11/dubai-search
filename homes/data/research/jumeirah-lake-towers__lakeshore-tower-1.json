@@ -1,0 +1,206 @@
+{
+  "building_name": "Lakeshore Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:20:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html",
+    "websearch_queries": [
+      "\"Lakeshore Tower 1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Lakeshore Tower 1\" reddit dubai apartment review",
+      "\"Lakeshore Tower 1\" dubai expat forum review",
+      "\"Lakeshore Tower 1\" \"site:youtube.com\" tour review",
+      "\"Lakeshore Tower 1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Lakeshore Tower 1\" dubai living tenant review pros cons",
+      "\"Lakeshore Tower 1\" Jumeirah Lake Towers parking elevator noise",
+      "\"Lakeshore Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina için en kritik uyarı: emlak sitesi Bayut'un bina rehberinde 'Lake Shore Tower'da evcil hayvanlara izin verilmiyor' yazıyor. Sizin 3 kediniz olduğu için bu tek başına ciddi bir engel — gezi öncesi bina yönetimine (resepsiyon) MUTLAKA yazılı teyit ettirin, çünkü genel JLT bölgesi kedi/köpek izinli olsa da bu binanın kendi kuralı farklı olabilir.\n\nSakinler binayı orta seviyede buluyor (bağımsız yorum sitesinde 5 değerlendirmede 3.2/5; PropertyFinder'da 12 yorumda 3.8/5). Tekrar eden şikayetler: otopark ve asansör sorunları (bir sakin 'otoparkıma inmek için iki ayrı asansör kullanıyorum' diyor), duvar sıvasının döküldüğü kötü işçilik, ve otopark yolunda evcil hayvan kalıntısı kokusu. Bir kaynakta ana banyoda zaman zaman kanalizasyon kokusu da geçiyor. Olumlu yanlar: güzel havuz, iyi spor salonu, güler yüzlü güvenlik, göl manzarası ve canlı JLT konumu.\n\nKonum olarak JLT çok canlı ve pratik — metro, tramvay, göl çevresinde yürüyüş/koşu parkuru, çok sayıda restoran ve market var. Bina 2009 yapımı olduğu için daire kalitesi ev sahibine göre değişiyor; gezide drenajı/kokuyu kontrol edin ve dairenin bakım durumuna dikkat edin.",
+  "overall_assessment": "Lakeshore Tower 1, canlı ve pratik JLT konumunun avantajlarını taşıyan ama bina-içi sorunları olan orta seviye bir 2009 yapımı kule. En büyük risk evcil hayvan yasağı iddiası (Bayut) — 3 kedi için eleyici olabilir, teyit şart. Otopark/asansör şikayetleri, duvar işçiliği zayıflığı ve otopark yolu koku şikayetleri mevcut; havuz, spor salonu, güvenlik ve göl manzarası olumlu yönleri.",
+  "developer": "Al Bodor Real Estate Development Ltd",
+  "year_completed": 2009,
+  "developer_year": "Al Bodor Real Estate Development Ltd (2009) — inşaat Temmuz 2006'da başladı, Ağustos 2009'da tamamlandı, 46 katlı, JLT Cluster Y.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking and maintenance and elevator problems",
+          "source": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+        },
+        {
+          "quote": "take two elevators down to my allocated parking place",
+          "source": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+        },
+        {
+          "quote": "Residents are provided with dedicated covered parking spots. Smaller units have one allocated parking space whereas larger flats may have two or more.",
+          "source": "https://www.bayut.com/buildings/lake-shore-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed in Lake Shore Tower, JLT.",
+          "source": "https://www.bayut.com/buildings/lake-shore-tower/"
+        },
+        {
+          "quote": "it’s also pet friendly and loads of tiny but incredible neighbourhood restaurants",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "endure some unfriendly pet remains smells on the way",
+          "source": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+        },
+        {
+          "quote": "others mention minor issues like sewage smells sometimes in the master bathroom",
+          "source": "https://www.bayut.com/buildings/lake-shore-tower/"
+        },
+        {
+          "quote": "the plaster is literary falling off the walls in our apartment",
+          "source": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A welcoming concierge team is always available to assist residents",
+          "source": "https://www.bayut.com/buildings/lake-shore-tower/"
+        },
+        {
+          "quote": "24-hour surveillance with CCTV cameras and dedicated monitoring room",
+          "source": "https://www.bayut.com/buildings/lake-shore-tower/"
+        },
+        {
+          "quote": "Great pool and nice gym. Friendly security",
+          "source": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        },
+        {
+          "quote": "JLT has lots of perks, with easy access to the metro, Marina and Sheikh Zayed Road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        },
+        {
+          "quote": "the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı iddiası",
+      "body": "Emlak sitesi Bayut bina rehberinde 'Lake Shore Tower'da evcil hayvanlara izin verilmiyor' yazıyor. 3 kedi için eleyici olabilir — gezi öncesi bina yönetimine yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/lake-shore-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark ve asansör sorunları",
+      "body": "Sakinler otopark, bakım ve asansör sorunlarından şikayet ediyor; bir sakin otoparkına inmek için iki ayrı asansör kullandığını söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koku şikayetleri",
+      "body": "Otopark yolunda evcil hayvan kalıntısı kokusu ve ana banyoda zaman zaman kanalizasyon kokusu rapor edilmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf duvar işçiliği",
+      "body": "Bir sakin dairesinde duvar sıvasının döküldüğünü, kötü işçilik olduğunu belirtmiş (ev sahibine göre değişen daire bakımı).",
+      "source_url": "https://flatreviews.com/dubai/reviews/3242/lakeshore-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "İyi havuz, spor salonu ve güvenlik",
+      "body": "Sakinler güzel havuz, iyi spor salonu ve güler yüzlü güvenlikten memnun; 7/24 kapalı devre kamera ve resepsiyon ekibi mevcut.",
+      "source_url": "https://www.bayut.com/buildings/lake-shore-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı JLT konumu",
+      "body": "Göl çevresi yürüyüş/koşu parkuru, çok sayıda restoran, market, metro ve tramvay erişimi ile canlı ve pratik bir bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lakeshore-tower-1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078256607055664,
+    "lng": 55.15398025512695
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "Metropolitan Premium Properties lists Lake Shore Tower by Al Bodor Real Estate Development LTD; corroborated by Zeus Capital / Bayut listings",
+  "developer_source_url": "https://metropolitan.realestate/jumeirah-lake-towers/lake-shore-tower/"
+}

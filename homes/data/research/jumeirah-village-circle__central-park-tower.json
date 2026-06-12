@@ -1,0 +1,175 @@
+{
+  "building_name": "Central Park Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:55:37Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html",
+    "websearch_queries": [
+      "\"Central Park Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Central Park Tower\" reddit dubai apartment review",
+      "\"Central Park Tower\" dubai expat forum review",
+      "\"Central Park Tower\" \"site:youtube.com\" tour review",
+      "\"Central Park Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Central Park Tower\" dubai living tenant review pros cons",
+      "\"Central Park Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Central Park Tower\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/central-park-tower",
+    "bayut_rent": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/central-park-tower/",
+    "metropolitan": "https://metropolitan.realestate/jumeirah-village-circle/central-park-towers-2/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina Jumeirah Village Circle (JVC) bölgesinde, 2021 yılında tamamlanmış 25 katlı yeni bir konut binası. Binaya özel sakin yorumu HEMEN HEMEN YOK — PropertyFinder yorum sayfasında binanın kendisi için sıfır değerlendirme var, eldeki yorumlar sadece JVC mahallesinin geneli hakkında. Yani bina içindeki bakım, koku, böcek, asansör gibi konularda doğrulanmış kanıt bulunamadı; bu bir risk değil ama bir belirsizlik.\n\nMahalle tarafı genel olarak olumlu: sakinler JVC'yi sakin, yeşil, yürünebilir ve kedi/köpek dostu buluyor (her kilometrede park, köpek gezdirme alanları, Circle Mall, bol market ve kafe). En çok şikayet edilen konu giriş-çıkışlardaki trafik, özellikle sabah-akşam yoğun saatlerde; çıkışlar dar olduğu için tıkanma oluyor. Bir sakin son iki yılda kiraların çok yükseldiğini ve dairelerin fiyatına göre küçük olduğunu söyleyip taşınmayı düşündüğünü belirtmiş.\n\nİş yeriniz (Mazaya BB1, JLT) JVC'ye nispeten yakın bir konumda; ancak bu binaya koordinat verilmediği için gerçek yol mesafesi hesaplanamadı. Gezi sırasında binaya özel olarak otopark, resepsiyon/teslimat alımı, asansör sayısı ve kedi izni konularını yerinde teyit etmek gerekli — çünkü bunlar internette doğrulanamadı.",
+  "overall_assessment": "Central Park Tower JVC, 2021'de Raj Singh ve Atma Ram Rochani tarafından tamamlanmış yeni bir bina (DIFC'deki Deyaar yapımı aynı isimli kuleyle karıştırılmamalı). Mahalle olarak JVC sakin, yeşil ve kedi/köpek dostu; ana dezavantaj giriş-çıkış trafiği ve son yıllardaki kira artışı. Binaya özel doğrulanmış sakin yorumu bulunamadığı için bakım, koku-böcek ve hizmet kalitesi konularında kesin yargı verilemiyor — gezide yerinde teyit şart.",
+  "developer": "Raj Singh and Atma Ram Rochani",
+  "year_completed": 2021,
+  "developer_year": "Raj Singh & Atma Ram Rochani (özel geliştirici), 2021 (Q1) tamamlandı — 25 katlı, JVC District 17",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel otopark bilgisi internette doğrulanamadı; ilanlarda dolaylı geçiyor ama net kanıt yok.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/central-park-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lots of parks ... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots, and it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "PropertyFinder yorum sayfasında binaya özel koku/böcek/küf şikayeti yok (binanın kendisi için 0 yorum).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "Bina 2021'de tamamlanmış görece yeni bir yapı; binaya özel pest geçmişi bulunamadı.",
+          "source": "https://propsearch.ae/dubai/central-park-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binada resepsiyon/lobi ve teslimat alımı olup olmadığı doğrulanamadı.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/central-park-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Nice, peaceful and calm location. Lots of parks, supermarkets, restaurant options.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "There are so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        },
+        {
+          "quote": "It's especially nice for young couples or anyone who wants that social life without being in the middle of the chaos.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu mahalle",
+      "body": "JVC sakinleri bölgeyi kedi/köpek dostu buluyor: bol park, köpek gezdirme alanları ve 'çok sayıda evcil hayvan görülüyor' yorumları var. Binaya özel kedi izni gezide teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2021) + canlı konum",
+      "body": "2021'de tamamlanmış 25 katlı bina; Circle Mall, marketler, kafeler ve parklar yürüme mesafesinde. Günlük ihtiyaçlar mahalle içinde karşılanıyor.",
+      "source_url": "https://propsearch.ae/dubai/central-park-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği",
+      "body": "Sakinler JVC'nin en büyük sorununun sabah-akşam giriş-çıkış trafiği olduğunu, çıkışların dar olduğunu söylüyor. Bir sakin kiraların çok yükseldiğini belirtip taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok — belirsizlik",
+      "body": "PropertyFinder'da binanın kendisi için sıfır değerlendirme var. Bakım, koku, böcek, asansör, resepsiyon ve otopark konularında doğrulanmış kanıt bulunamadı; bunların gezide yerinde kontrol edilmesi gerekiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-central-park-tower.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.25,
+    "scores_mean": 4.25,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.25 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

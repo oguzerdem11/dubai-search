@@ -1,0 +1,182 @@
+{
+  "building_name": "Marina Crown",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T11:02:40Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html",
+    "websearch_queries": [
+      "\"Marina Crown\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Crown\" reddit dubai apartment review",
+      "\"Marina Crown\" dubai expat forum review",
+      "\"Marina Crown\" \"site:youtube.com\" tour review",
+      "\"Marina Crown\" Dubai Marina maintenance management complaint",
+      "\"Marina Crown\" dubai living tenant review pros cons",
+      "\"Marina Crown\" Dubai Marina parking elevator noise",
+      "\"Marina Crown\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews",
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-crown/",
+    "skyscrapercenter": "https://www.skyscrapercenter.com/dubai/marina-crown/1542"
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Crown, Dubai Marina'nın en eski binalarından (2006, Emaar yapımı). Konum mükemmel: hemen altında 24 saat açık Carrefour market, tramvay durağı bitişikte, Marina yürüyüş yolu ve JBR yakın. Resepsiyon ekibi güler yüzlü, ortak alanlar (giriş, asansörler, spor salonu) yakın zamanda yenilenmiş ve birçok sakin temizlikten memnun.\n\nAncak ciddi bir kusur var: KOKU VE BÖCEK. Sakinler tekrar tekrar 'yazın dairelere, ortak alanlara ve balkonlara pis kanalizasyon kokusu geliyor', 'klimadan gelen koku midemi bulandırıyor, bütün kıyafetlerim kokuyor' diyor. Bir sakin 'iki kez ilaçlama yaptırdım, daha çok böcekle kaldım' diyerek hamamböceği/böcek sorununun çözülmediğini anlatıyor. Küf ve tavan çürümesi de bildiriliyor; borular sık patlıyor, klimalar su sızdırıyor. Otopark da çoğu zaman su altında kalıyor ve kötü kokuyor.\n\n3 kediniz olduğu için bu bina riskli: koku ve böcek sorunu sıfır tolerans kuralınızı ihlal ediyor. Ayrıca birçok daire paylaşımlı/bekar kiracı düzeninde olduğu için aile yaşamına çok uygun bulunmuyor. Eğer yine de gezilecekse: yazın gidin, daireyi ve balkonu koklayın, otopark katına inip drenaj kokusunu kontrol edin, klimayı açtırıp koku gelip gelmediğine bakın, binadaki ilaçlama/pest control sıklığını yönetime sorun.",
+  "overall_assessment": "Marina Crown konum ve sosyal olanaklar açısından güçlü (Carrefour altında, tramvay bitişik, yenilenmiş ortak alanlar, güler yüzlü resepsiyon), ancak tekrarlayan kanıtlarla kanıtlanmış kanalizasyon kokusu, küf ve etkisiz ilaçlamaya rağmen süren böcek sorunu binayı 3 kedili hane için elemeli düzeyde riskli kılıyor. Otopark su basması ve kötü koku, sık boru patlamaları ve klima sızıntıları binanın yaşına (2006) bağlı yapısal bakım zaafına işaret ediyor.",
+  "developer": "Emaar Properties",
+  "year_completed": 2006,
+  "developer_year": "Emaar Properties (2006)",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the parking is full of water most of the time and smells bad",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        },
+        {
+          "quote": "bad smell comes in... parking areas",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "covered parking in Marina Crown Tower",
+          "source": "https://www.bayut.com/buildings/marina-crown/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "very bad sewage smell that comes in summers in the apartments, common areas and balconies",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "I got pest control done twice and I ended up with more pests; got moulding, pest control is horrible",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "The smell from the ac literally makes me gag. Sometimes I cry myself to sleep at night because all my clothes smell so bad",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The team of the reception desk is very friendly and helpful. All the common areas are clean and well maintained.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        },
+        {
+          "quote": "24-hour concierge services are provided",
+          "source": "https://www.bayut.com/buildings/marina-crown/"
+        },
+        {
+          "quote": "Good reception desk and good maintenance service",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Carrefour supermarket is just there at the corner (open 24/24-7/7), next to Dubai Tram",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        },
+        {
+          "quote": "ground-floor retail including a salon and Carrefour Market; one of the oldest buildings in Dubai Marina",
+          "source": "https://www.bayut.com/buildings/marina-crown/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's kind of a shared apartment building and not suitable for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        },
+        {
+          "quote": "Residents misuse the facility creates problems for permanent residents; bachelor tenants and short-stay residents cited as behavioral issues",
+          "source": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yazın kanalizasyon kokusu (daire + balkon)",
+      "body": "Birden fazla sakin, yaz aylarında dairelere, ortak alanlara ve balkonlara pis kanalizasyon kokusu geldiğini, klimadan gelen kokunun mide bulandırdığını bildiriyor. 3 kedili hane için sıfır tolerans kuralını ihlal eder.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Etkisiz ilaçlama / böcek sorunu",
+      "body": "Bir sakin iki kez ilaçlama yaptırmasına rağmen daha çok böcekle kaldığını, küf oluştuğunu anlatıyor. Pest control yetersiz.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2511/marina-crown-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su basması ve koku",
+      "body": "Otopark çoğu zaman su altında kalıyor ve kötü kokuyor; sık boru patlamaları asansörleri devre dışı bırakıyor, klimalar su sızdırıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+    },
+    {
+      "kind": "green",
+      "title": "Ortak alanlar yenilendi + güçlü konum",
+      "body": "Resepsiyon, giriş holü, asansörler ve spor salonu yakın zamanda yenilendi; resepsiyon ekibi güler yüzlü. Altında 24 saat Carrefour, tramvay bitişikte, Marina yürüyüş yolu ve JBR yakın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-crown.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.2,
+    "scores_mean": 3.2,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

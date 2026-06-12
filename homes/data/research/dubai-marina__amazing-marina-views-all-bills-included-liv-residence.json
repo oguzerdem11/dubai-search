@@ -1,0 +1,179 @@
+{
+  "building_name": "LIV Residence",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:48:59Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-amazing-marina-views-all-bills-included-liv-residence.html",
+    "websearch_queries": [
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" Dubai Marina review smell pest cockroach mold",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" reddit dubai apartment review",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" dubai expat forum review",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" \"site:youtube.com\" tour review",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" Dubai Marina maintenance management complaint",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" dubai living tenant review pros cons",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" Dubai Marina parking elevator noise",
+      "\"Amazing Marina Views | All Bills Included | LIV Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 4.7,
+    "staff_security": 5.0,
+    "gym_pool": 4.7,
+    "child_friendly": 4.7,
+    "peace_and_quiet": 4.7,
+    "traffic_accessibility": 4.7,
+    "guest_parking": 4.0
+  },
+  "recommendation": "LIV Residence, Dubai Marina'nın merkezinde 2020'de tamamlanmış 28 katlı, görece yeni bir kule. PropertyFinder yorum sitesinde tek değerlendirme var ama yüksek: 4.6/5 (bakım 4.7, personel/güvenlik 5.0, huzur 4.7). Bir sakin 'Hâlâ yeni bir bina, o yüzden bakımda küçük başlangıç sorunları var; ama yerleşim, yüksek tavanlar, konum, manzara ve olanaklar harika' diyor. Kısa süreli kalan misafirler dairelerin çok temiz, modern ve manzaralı olduğunu, yöneticinin WhatsApp'tan anında dönüş yaptığını yazmış.",
+  "overall_assessment": "Konum, manzara ve yeni-bina kalitesi açısından güçlü bir aday: metro, JBR plajı ve Marina Mall'a yürüme mesafesi, yanında market ve eczane var. Hamamböceği/küf/koku şikâyeti bulunamadı, bina 2020 yapımı ve temiz yorumlar alıyor — sadece banyo gideri ve yeni-bina bakım sorunları gibi küçük notlar var. EN ÖNEMLİ RİSK: kedi/köpek izni net değil. Booking üzerinden kısa kiralık işleten operatörler 'evcil hayvan kabul edilmiyor' diyor; bu kısa konaklama kuralı olabilir ama 3 kedili bir hane için MUTLAKA bina yönetimine uzun dönem kira için evcil hayvan iznini teyit ettirmek şart. Ayrıca akşamları Marina trafiği yoğun ve cadde gürültülü olabilir.",
+  "developer": "LIV Real Estate Development",
+  "year_completed": 2020,
+  "developer_year": "LIV Real Estate Development (2020) — 28 katlı, 179 daire, stüdyo/1-2-3 yatak odası + çatı dubleksleri.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered car parking with dedicated spaces per unit",
+          "source": "https://www.bayut.com/buildings/liv-residence/"
+        },
+        {
+          "quote": "Guest Parking: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at LIV Residence, Dubai Marina. This applies to all types of pets, including cats.",
+          "source": "https://www.booking.com/hotel/ae/liv-residence-dubai-marina.html"
+        },
+        {
+          "quote": "Pet policy not mentioned in building guide.",
+          "source": "https://www.bayut.com/buildings/liv-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The apartment was very clean",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25278620-Reviews-LIV_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Maintenance: 4.7/5; still a new building (2020) so some maintenance growing pains exist",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+        },
+        {
+          "quote": "Some guests reported bathroom drain issues; apartment described as very clean and well-equipped",
+          "source": "https://www.booking.com/reviews/ae/hotel/liv-residence-dubai-marina.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour help desk and concierge service; round-the-clock CCTV security",
+          "source": "https://www.bayut.com/buildings/liv-residence/"
+        },
+        {
+          "quote": "Staff / Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Walking access to metro, JBR and Marina Mall, and has a supermarket and pharmacy right next door.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25278620-Reviews-LIV_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Located in the centre of the Marina within walking distance of the shops and restaurants in The Beach at JBR.",
+          "source": "https://www.bayut.com/buildings/liv-residence/"
+        },
+        {
+          "quote": "Diverse, vibrant atmosphere with restaurants and amenities; Marina Walk promenade a community highlight",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Diverse, vibrant atmosphere with restaurants and amenities; upscale Dubai Marina location",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+        },
+        {
+          "quote": "Luxury condo/apartment project, 179 units, studios to penthouses",
+          "source": "https://metropolitan.realestate/dubai-marina/liv-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve bakımlı kule (2020)",
+      "body": "2020 yapımı 28 katlı bina; PropertyFinder'da bakım 4.7/5, personel/güvenlik 5.0/5. Sakin ve misafir yorumları temizlik ve modern yerleşimi övüyor. Hamamböceği/küf şikâyeti bulunamadı.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-liv-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Merkezî konum — her şeye yürüme mesafesi",
+      "body": "Metro, JBR plajı, Marina Mall yürüme mesafesinde; market ve eczane bina yanında. Marina'nın tam merkezinde.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25278620-Reviews-LIV_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan (kedi) izni belirsiz — TEYİT ŞART",
+      "body": "Kısa kiralık işleten operatörler Booking üzerinden 'evcil hayvan kabul edilmiyor' diyor. Bu kısa konaklama kuralı olabilir, uzun dönem kiranın kuralı net değil. 3 kedili hane için bina yönetimine uzun dönem kira evcil hayvan iznini mutlaka teyit ettir.",
+      "source_url": "https://www.booking.com/hotel/ae/liv-residence-dubai-marina.html"
+    },
+    {
+      "kind": "red",
+      "title": "Akşam Marina trafiği ve cadde gürültüsü",
+      "body": "Misafirler akşamları Marina çevresinde yoğun trafik, hareketli/gürültülü cadde ve gece araç sesleri olduğunu belirtmiş.",
+      "source_url": "https://www.booking.com/reviews/ae/hotel/liv-residence-dubai-marina.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080958,
+    "lng": 55.140594
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.257,
+    "scores_mean": 4.0,
+    "pf_mean": 4.643,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 3,
+    "pf_review_count": 1,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.26 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=3 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

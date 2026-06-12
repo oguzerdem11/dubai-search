@@ -1,0 +1,159 @@
+{
+  "building_name": "May Residence 5",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:13:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-may-residence-5.html",
+    "websearch_queries": [
+      "\"May Residence 5\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"May Residence 5\" reddit dubai apartment review",
+      "\"May Residence 5\" dubai expat forum review",
+      "\"May Residence 5\" \"site:youtube.com\" tour review",
+      "\"May Residence 5\" Jumeirah Village Circle maintenance management complaint",
+      "\"May Residence 5\" dubai living tenant review pros cons",
+      "\"May Residence 5\" Jumeirah Village Circle parking elevator noise",
+      "\"May Residence 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "May Residence 5, Jumeirah Village Circle bölgesinde (District 10) yer alan altı adet 4 katlı alçak bloktan oluşan May Residence kompleksinin parçası. Geliştirici May Real Estate Development (Landmark Holdings'in alt kuruluşu), tamamlanma 2020. Tek tek '5 numaralı blok' için site puanı veya sakin yorumu BULUNAMADI — eldeki bütün geri bildirim kompleksin tamamı ve JVC bölgesi geneli için. Bu yüzden bina-özel kanıt zayıf; gezide yerinde teyit şart.\n\nKompleks geneli için olumlu sinyaller var: sakinler 'sıcak, güvenli ve dost canlısı bir mahalle', 'sakin ve huzurlu ortam', yürünebilir sokaklar ve parklar diyor (PropertyFinder bölge sayfası). Tekrar eden tek şikayet trafik — giriş/çıkış noktalarında yoğun saatlerde sıkışma. Koku, böcek, küf veya bakım sorunu yönünde NET bir şikayete rastlanmadı, ama bu 'sorun yok' anlamına gelmez; sadece 5 numaralı blok için yeterli yorum yok demek.\n\nBina kedi/köpek izinli (birden çok kaynak teyitli), bodrum otoparkı tahsisli, havuz ve spor salonu mevcut, zemin katta market/spa/kuaför gibi dükkanlar var. Üç kediniz için JVC genel olarak evcil hayvan dostu bir bölge sayılıyor. Düşük katlı (4 kat) yapı, asansör/yoğunluk riskini azaltır. Ana eksiklik: bina-özel sakin yorumu olmadığı için koku/böcek ve bakım kalitesi yerinde gezilmeden netleşmez.",
+  "overall_assessment": "May Residence 5 hakkında blok-özel sakin yorumu ya da site puanı bulunamadı; tüm değerlendirme kompleks (May Residence) ve JVC bölgesi geneline dayanıyor. Geliştirici May Real Estate Development (Landmark Holdings), 2020 tamamlanmış, 6 blok × 4 kat, 329 daire, kedi/köpek izinli, bodrum otoparklı, havuz/gym/dükkanlı. Bölge geneli yorumları sakin ve güvenli bir mahalle tarif ediyor, tek tekrar eden şikayet trafik. Koku/böcek için negatif kanıt yok ama bina-özel veri de yok — gezide yerinde koklama/böcek kontrolü ve yönetime evcil hayvan + otopark teyidi şart.",
+  "developer": "May Real Estate Development (Landmark Holdings)",
+  "year_completed": 2020,
+  "developer_year": "May Real Estate Development — Landmark Holdings'in alt kuruluşu (2020 tamamlandı, 6 blok × 4 kat, 329 daire)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Basement parking available; allocated basement parking for residents; visitor and street parking available",
+          "source": "https://www.bayut.com/buildings/may-residence/"
+        },
+        {
+          "quote": "Basement parking with allocated spaces",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly complex",
+          "source": "https://www.bayut.com/buildings/may-residence/"
+        },
+        {
+          "quote": "Pet-friendly development with landscaped areas and parks for outdoor activities",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No specific mentions of pests, mold, smell, or maintenance issues in resident reviews",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24/7 security and maintenance; Concierge service",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Retail outlets (spa, supermarket, salon); walkability and parks",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        },
+        {
+          "quote": "calm and peaceful atmosphere with parks and green spaces",
+          "source": "https://www.bayut.com/buildings/may-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Birden fazla kaynak komplekte evcil hayvan kabul edildiğini teyit ediyor; bahçeli/parklı düzenleme var. 3 kedi için uygun, gezide yönetime yine de teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/may-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Düşük katlı + tahsisli bodrum otoparkı",
+      "body": "6 blok × 4 kat alçak yapı, bodrum katta tahsisli otopark; yoğunluk/asansör riski düşük.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-may-residence"
+    },
+    {
+      "kind": "red",
+      "title": "5 numaralı blok için bina-özel yorum YOK",
+      "body": "PropertyFinder yorum sayfası boş; tüm geri bildirim kompleks ve JVC geneline ait. Koku/böcek ve bakım kalitesi yerinde gezilmeden teyit edilemez.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-may-residence-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge geneli trafik şikayeti",
+      "body": "Sakinler giriş/çıkış noktalarında yoğun saatlerde trafiğin 'aşırı kötüleştiğini' söylüyor. İş yerine sürüş süresini yoğun saatte test edin.",
+      "source_url": "https://www.bayut.com/buildings/may-residence/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067108154296875,
+    "lng": 55.20410919189453
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

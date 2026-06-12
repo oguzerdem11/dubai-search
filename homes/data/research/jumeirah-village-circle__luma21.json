@@ -1,0 +1,163 @@
+{
+  "building_name": "Luma21",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:48:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html",
+    "websearch_queries": [
+      "\"Luma21\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Luma21\" reddit dubai apartment review",
+      "\"Luma21\" dubai expat forum review",
+      "\"Luma21\" \"site:youtube.com\" tour review",
+      "\"Luma21\" Jumeirah Village Circle maintenance management complaint",
+      "\"Luma21\" dubai living tenant review pros cons",
+      "\"Luma21\" Jumeirah Village Circle parking elevator noise",
+      "\"Luma21\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina 2023'te tamamlanmış, TownX adlı firmanın yaptığı 5 katlı küçük (butik) bir yapı — yani gökdelen değil, az daireli sakin bir bina. Yeni olması en büyük artısı: koku, küf ya da böcek şikayeti hiçbir kaynakta geçmiyor. İçinde kapalı (bodrum) otopark, çatıda yüzme havuzu ve 24 saat resepsiyon olduğu belirtiliyor.\n\nBinada oturan bir kiracının yorumu hem olumlu hem uyarıcı: 'Stüdyo geniş ve bina yepyeni' diyor ama üç eksiğe dikkat çekiyor — manzara yok, misafir otoparkı yok (sokak parkı da iyi değil) ve bölgedeki diğer seçeneklere göre kira biraz pahalı. Ayrıca otopark bariyeri arabasını okumuyormuş ve sorunu çözdürmek için bakım ekibiyle 6 ay uğraşmış. Yani bina yeni ama yönetimin bakım/arıza çözme hızı yavaş olabilir.\n\nBölge (JVC) genelinde sakinler huzurlu, yeşil ve yürünebilir olmasından memnun; parklar, köpek gezdirme alanları ve 'çok sayıda evcil hayvan görülüyor' yorumları kedi/köpek sahipleri için olumlu işaret. Tek genel şikayet, sabah-akşam giriş-çıkışta yaşanan trafik. İş yerinize (JLT) JVC'den ulaşım Marina'ya göre biraz daha içeride kalır; mesafe hesaplaması ayrıca yapılmalı.",
+  "overall_assessment": "Luma21, TownX'in 2023'te bitirdiği 5 katlı yeni bir butik bina; bodrum otoparkı, çatı havuzu ve 24 saat resepsiyon sunuyor. Yeni olması nedeniyle koku/böcek/küf sinyali yok, bu büyük artı. Buna karşılık misafir otoparkının olmaması, sokak parkının yetersizliği ve bir kiracının yaşadığı 6 aylık otopark bariyeri arızası, yönetimin bakım hızı konusunda soru işareti bırakıyor. Bölge sakin, yeşil ve evcil hayvan dostu; ana dezavantaj giriş-çıkış trafiği. Yorum sayısı az olduğu için bina özelinde kanıt sınırlı.",
+  "developer": "TownX Development",
+  "year_completed": 2023,
+  "developer_year": "TownX Development (2023)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "no guest parking (parking in the street isn't that good)... I had a frequent problem with the parking barrier where it doesn't scan my car and I had to spend more than 6 months with maintenance to get it fixed.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        },
+        {
+          "quote": "Parking: Yes (basement level dedicated to parking)",
+          "source": "https://propsearch.ae/dubai/luma-21"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "the building is brand new",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        },
+        {
+          "quote": "Construction Duration: July 2021 - April 2023",
+          "source": "https://propsearch.ae/dubai/luma-21"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "A concierge is available 24 hours a day to assist residents",
+          "source": "https://dubai-immo.com/en/properties/luma21-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        },
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (2023)",
+      "body": "TownX tarafından 2023'te tamamlanmış 5 katlı butik bina; eskime kaynaklı koku/küf/böcek şikayeti yok.",
+      "source_url": "https://propsearch.ae/dubai/luma-21"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu bölge",
+      "body": "JVC genelinde köpek gezdirme alanları, parklar ve çok sayıda evcil hayvan; kedi/köpek sahipleri için elverişli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok + bariyer arızası",
+      "body": "Kiracı misafir otoparkı olmadığını, sokak parkının kötü olduğunu ve otopark bariyeri arızasının çözülmesinin 6 ay sürdüğünü söylüyor — bakım yavaşlığı işareti.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği",
+      "body": "JVC giriş-çıkışları dar; sabah-akşam yoğun saatlerde trafik sakinlerin ortak şikayeti.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-luma21.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.050874710083008,
+    "lng": 55.20524215698242
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 7,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

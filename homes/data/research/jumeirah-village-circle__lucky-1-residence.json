@@ -1,0 +1,173 @@
+{
+  "building_name": "Lucky 1 Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:45:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html",
+    "websearch_queries": [
+      "\"Lucky 1 Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Lucky 1 Residence\" reddit dubai apartment review",
+      "\"Lucky 1 Residence\" dubai expat forum review",
+      "\"Lucky 1 Residence\" \"site:youtube.com\" tour review",
+      "\"Lucky 1 Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Lucky 1 Residence\" dubai living tenant review pros cons",
+      "\"Lucky 1 Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Lucky 1 Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Lucky 1 Residence, JVC'nin 13. bölgesinde 2022'de tamamlanmış nispeten yeni bir bina (Lucky Aeon yapımı, 14 katlı, 141 daire). Binaya özel kiracı yorumu/şikayeti henüz internette pek yok — yeni olduğu için. Bu yüzden koku/böcek gibi konularda kesin kanıt bulunamadı; ne olumlu ne olumsuz net bir sinyal var. Gezi sırasında mutlaka yerinde teyit edilmeli.\n\nOlumlu yanlar net: bina kedi/köpek izinli (emlak sitesi teyitli), kapalı devre kamera ve 7/24 güvenlik var, resepsiyon hizmeti ve süslü bir lobi mevcut. Otopark için 3 ayrı kapalı kat ayrılmış — bu iyi. Havuz, spor salonu, çocuk havuzu, çatı bahçesi, BBQ alanı gibi olanaklar tam.\n\nKonum açısından JVC sakinleri bölgeyi sakin, yeşil, yürüyüş ve evcil hayvan dostu buluyor; Circle Mall ve marketler yakın. Ana şikayet giriş-çıkıştaki yoğun saat trafiği ve toplu taşıma azlığı — araba kullananlar için sorun değil. Ancak bu bina iş yerinize (JLT) Marina/JBR'ye göre daha uzak bir bölgede; mesafe ayrıca hesaplanmalı.",
+  "overall_assessment": "Yeni (2022), bakımlı görünen, kedi/köpek izinli ve olanakları tam bir JVC binası. Resepsiyon, 7/24 kamera ve 3 katlı kapalı otopark artıları. Binaya özel olumsuz yorum bulunmadığı için koku/böcek riski belirsiz — gezide yerinde kontrol şart. Hedef bölge (Marina/JBR) dışında, JVC'de.",
+  "developer": "Lucky Aeon",
+  "year_completed": 2022,
+  "developer_year": "Lucky Aeon Real Estate Development (Ekim 2018 başladı, Mart 2022 tamamlandı). Bina sahibi: Infinite Inc. 14 katlı (10 konut, 3 otopark, 1 zemin perakende), 141 daire.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are three podium parking levels in Lucky 1 Residence JVC Dubai.",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        },
+        {
+          "quote": "14 floors (10 residential, 3 parking, 1 ground floor retail)",
+          "source": "https://propsearch.ae/dubai/lucky-1-residence"
+        },
+        {
+          "quote": "three are for parking and a ground floor for retail shops",
+          "source": "https://1newhomes.ae/lucky-1-residences-dubai"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lucky 1 Residence Jumeirah Village Circle is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        },
+        {
+          "quote": "the amenities include Pets Allowed as part of the residence's offerings",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There’s a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "the search results do not contain any specific information about pest control, cockroach infestations, or maintenance issues related to pests at Lucky 1 Residence",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        },
+        {
+          "quote": "No resident reviews, ratings, or tenant complaints regarding pest issues, mold, odors, or maintenance quality are included",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge service is also available in Lucky 1 Residence, JVC with a well-decorated lobby for guests.",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        },
+        {
+          "quote": "Round-the-clock security with CCTV cameras and onsite guard monitoring.",
+          "source": "https://www.bayut.com/buildings/lucky-1-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There’s always something going on, but it never feels too busy or overwhelming ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html"
+        },
+        {
+          "quote": "You’ll find a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Lucky 1 Residence is located at the Jumeirah Village Circle, which is one of the most family-friendly neighborhoods in this city.",
+          "source": "https://www.299.com/projects/lucky1-residence"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Emlak sitesi Bayut binayı açıkça 'pet-friendly' (kedi/köpek izinli) olarak listeliyor; JVC genelinde de bol köpek dostu park var. 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/lucky-1-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022) + resepsiyon + 3 kat kapalı otopark",
+      "body": "Lucky Aeon yapımı, Mart 2022 tamamlanmış. Resepsiyon hizmeti, 7/24 kapalı devre kamera güvenliği ve podyumda 3 ayrı otopark katı mevcut.",
+      "source_url": "https://propsearch.ae/dubai/lucky-1-residence"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği + toplu taşıma azlığı",
+      "body": "Bölge sakinleri yoğun saatlerde giriş-çıkış trafiğinden ve toplu taşıma seçeneklerinin azlığından şikayetçi. Araba kullananlar için yönetilebilir; ayrıca hedef bölge (Marina/JBR) dışında.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lucky-1-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.048095703125,
+    "lng": 55.20637130737305
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

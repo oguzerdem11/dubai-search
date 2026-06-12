@@ -1,0 +1,186 @@
+{
+  "building_name": "Regina Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:17:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html",
+    "websearch_queries": [
+      "\"Regina Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Regina Tower\" reddit dubai apartment review",
+      "\"Regina Tower\" dubai expat forum review",
+      "\"Regina Tower\" \"site:youtube.com\" tour review",
+      "\"Regina Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Regina Tower\" dubai living tenant review pros cons",
+      "\"Regina Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Regina Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.2,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 1.4,
+    "staff_security": 2.8,
+    "gym_pool": 1.9,
+    "child_friendly": 1.8,
+    "peace_and_quiet": 1.9,
+    "traffic_accessibility": 2.7,
+    "guest_parking": 2.8
+  },
+  "recommendation": "Bu bina ciddi bakım ve koku şikayetleri taşıyor — kiralamadan önce çok dikkatli olunmalı. PropertyFinder yorum sitesinde ortalama yalnızca 2,2/5 (bakım puanı 1,4/5 ile dip seviyede), ayrı bir emlak yorum sitesinde de 2,0/5. İki ayrı sakin neredeyse iki yıldır oturduklarını ve binada 'yıl boyu süren kimyasal koku' olduğunu yazmış; biri 'bina sakinlerinin neredeyse tamamı bu görüşte' diyor. Tekrar eden boya ve inşaat işleri, zaman zaman su sızıntısı ve klima/ısıtma arızaları öne çıkan şikayetler.\n\nBir başka ağır şikayet: bina yönetimi, kiracıların onayını almadan soğutma (chiller) hesabı açıyor ve depozito ile soğutma firması ödemelerinde sorun çıkarıyor. Olumlu tarafta güvenlik personeli birkaç yorumda övülmüş ve bina 2022'de tamamlanmış nispeten yeni, eşyalı bir yapı.\n\nBölge (JVC) sakinleri parkları, yürünebilirliği ve kedi/köpek dostu ortamı seviyor; Circle Mall ve bol kafe/market var. Ancak giriş-çıkışta yoğun trafik ortak şikayet. Binanın kendi sorunları (yıl boyu kimyasal koku, çözülmeyen bakım) nedeniyle 3 kedili bir hane için riskli; gezide kokuyu bizzat test etmeden karar verilmemeli.",
+  "overall_assessment": "Regina Tower, Tiger Properties tarafından 2022'de JVC District 12'de tamamlanan eşyalı, görece yeni bir kule. Yatırım/konum açısından cazip görünse de sakin geri bildirimleri olumsuz: iki ayrı yorum sitesinde ortalama 2,0–2,2/5, bakım puanı 1,4/5. En kritik mesele iki yıldır süren 'kimyasal koku' ve çözülmeyen bakım sorunları; ayrıca yönetimin kiracı onayı olmadan soğutma hesabı açması güven kırıcı. Güvenlik personeli olumlu, bölge yaşam kalitesi iyi ama bina özelinde koku ve bakım riskleri ağır basıyor.",
+  "developer": "Tiger Properties (Tiger Group)",
+  "year_completed": 2022,
+  "developer_year": "Tiger Properties / Tiger Group (2022 — inşaat Ocak 2019'da başladı, 2022'de tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest parking rated 2.8/5; traffic congestion at entry/exit points",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-regina-tower"
+        },
+        {
+          "quote": "397 araçlık kapalı otopark kapasitesi belirtiliyor (proje tanıtımı)",
+          "source": "https://www.tigergroup.ae/dubai/towers/regina-tower-jvc"
+        },
+        {
+          "quote": "Traffic is high, exit is too narrow and increases traffic (JVC genel)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots... pet-friendly perks (JVC bölge yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        },
+        {
+          "quote": "Community is noted as pet-friendly with parks almost every kilometre for dog owners",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-regina-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "year round chemical smell ... almost everyone in the building agrees with above statement",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        },
+        {
+          "quote": "non-stop painting, constructions and chemical smell after almost 2 years, water leakage time to time",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        },
+        {
+          "quote": "Poor ventilation in apartments; building characterized as 'awful'",
+          "source": "https://famproperties.com/reviews/regina-apartments"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Large lobby with white and gold decor (proje tanıtımı — resepsiyon/lobi var)",
+          "source": "https://www.tigergroup.ae/dubai/towers/regina-tower-jvc"
+        },
+        {
+          "quote": "Professional security services praised; Staff/Security 2.8/5",
+          "source": "https://famproperties.com/reviews/regina-apartments"
+        },
+        {
+          "quote": "Staff/Security score 2.8/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-regina-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... Circle Mall is super convenient, plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        },
+        {
+          "quote": "wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "calm and peaceful atmosphere, ideal for families ... high quality of life",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yıl boyu süren kimyasal koku",
+      "body": "İki ayrı sakin, yaklaşık iki yıldır binada sürekli kimyasal koku olduğunu ve sakinlerin neredeyse tamamının aynı görüşte olduğunu yazıyor. Tekrar eden boya/inşaat işleri koku kaynağı olarak gösteriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Çözülmeyen bakım sorunları",
+      "body": "Bakım puanı 1,4/5. Klima/ısıtma arızaları, su sızıntısı, kötü fayans/boya işçiliği; yönetim 'profesyonelce olmayan ve kaba' olarak tanımlanıyor. Arızalar uzun süre çözülmüyor.",
+      "source_url": "https://famproperties.com/reviews/regina-apartments"
+    },
+    {
+      "kind": "red",
+      "title": "Onaysız soğutma (chiller) hesabı",
+      "body": "Yönetim, kiracıların onayını almadan soğutma firması hesabı açıyor; depozito ve soğutma ödemelerinde sorun çıkardığı belirtiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-regina-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenlik personeli olumlu",
+      "body": "Birden fazla yorumda profesyonel güvenlik hizmeti övülüyor.",
+      "source_url": "https://famproperties.com/reviews/regina-apartments"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve eşyalı bina, kedi/köpek dostu bölge",
+      "body": "2022'de tamamlanmış eşyalı kule; JVC parkları ve yürünebilirliğiyle kedi/köpek dostu bir bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-regina-tower"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.874,
+    "scores_mean": 3.333,
+    "pf_mean": 2.186,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

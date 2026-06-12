@@ -1,0 +1,183 @@
+{
+  "building_name": "Marwa Heights",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:51:59Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html",
+    "websearch_queries": [
+      "\"Marwa Heights\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Marwa Heights\" reddit dubai apartment review",
+      "\"Marwa Heights\" dubai expat forum review",
+      "\"Marwa Heights\" \"site:youtube.com\" tour review",
+      "\"Marwa Heights\" Jumeirah Village Circle maintenance management complaint",
+      "\"Marwa Heights\" dubai living tenant review pros cons",
+      "\"Marwa Heights\" Jumeirah Village Circle parking elevator noise",
+      "\"Marwa Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marwa Heights, Jumeirah Village Circle (JVC) bölgesinde 2023'te tamamlanmış yeni bir bina (New World Developments). PropertyFinder yorum sayfasında binanın kendisine ait yıldız puanı yok; 6 yorumun hepsi binayı değil, JVC mahallesini geneliyle anlatıyor. Yani bina özelinde sakin şikayeti (koku, böcek, asansör arızası gibi) hiçbir kaynakta bulunamadı — bu hem 'temiz sicil' hem de 'yeterli veri yok' anlamına geliyor; yeni bir bina olduğu için henüz uzun vadeli yorum birikmemiş.\n\nMahalle hakkında sakinler genel olarak olumlu: sakin ve güvenli, bol park ve yeşil alan, kedi/köpek için uygun yürüyüş yolları, içinde Circle Mall ve marketler (Nesto), çok sayıda kafe ve restoran. En çok dile getirilen tek sıkıntı, sabah-akşam yoğun saatlerde JVC giriş-çıkışındaki trafik ve mahalledeki sürekli inşaat. Bir sakin 'evler ödenen kiraya göre çok küçük, bölge pahalılaştı, taşınmayı düşünüyorum' diyerek olumsuz görüş bildirmiş.\n\nBina; kapalı otopark (2 bodrum kat), geniş lobi, sonsuzluk havuzu, spor salonu, çocuk oyun alanı ve çatı terasıyla donatılmış; tanıtım sayfalarına göre resepsiyon ve 7/24 güvenlik mevcut. Üç kediniz için JVC'nin kedi/köpek dostu yapısı ve binanın evcil hayvana izin vermesi artı. Gezi sırasında bina özelinde koku/böcek geçmişi olmadığı için drenajı, çöp odasını ve bodrum otopark havalandırmasını yerinde kontrol etmek önemli.",
+  "overall_assessment": "Marwa Heights, 2023'te tamamlanmış yeni bir JVC binası; bina özelinde olumlu ya da olumsuz sakin yorumu bulunamadığından değerlendirme büyük oranda mahalle yorumlarına ve doğrulanmış bina özelliklerine dayanıyor. Otopark, evcil hayvan ve canlılık açısından makul; ana risk JVC genelindeki trafik ve devam eden inşaat. Bina özelinde uzun vadeli bakım/koku verisi olmadığı için kesin yargı yerine gezi sırasında yerinde kontrol öneriliyor.",
+  "developer": "New World Developments",
+  "year_completed": 2023,
+  "developer_year": "New World Developments (2023) — inşaat Temmuz 2017'de başladı, Temmuz 2023'te tamamlandı. JVC District 15'te 13 katlı, yaklaşık 126 daireli bina.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking available; basement levels dedicated to parking — 2 basement levels",
+          "source": "https://propsearch.ae/dubai/marwa-heights"
+        },
+        {
+          "quote": "Amenities include covered parking, an expansive lobby, an infinity pool, retail areas and a rooftop terrace",
+          "source": "https://www.binayah.com/dubai-projects/marwa-heights-jvc/"
+        },
+        {
+          "quote": "The development includes a multi-storey parking garage, car park",
+          "source": "https://jumeirah-village-circle.ae/property/marwa-heights/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed at Marwa Heights",
+          "source": "https://jumeirah-village-circle.ae/property/marwa-heights/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... park almost every kilometre (JVC resident review)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+        },
+        {
+          "quote": "many buildings in JVC are pet-friendly, and the community's parks make it one of the more accommodating areas for pet owners",
+          "source": "https://www.bhomes.com/en/area-guides/jumeirah-village-circle"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina özelinde koku/böcek/küf/drenaj şikayeti hiçbir kaynakta bulunamadı (2023 tamamlanmış yeni bina, 6 PF yorumu mahalle geneli)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+        },
+        {
+          "quote": "The provided content contains no resident reviews or reports regarding pests, smell, maintenance issues",
+          "source": "https://propsearch.ae/dubai/marwa-heights"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The property features a concierge service, and 24/7 security is available along with a community lobby",
+          "source": "https://jumeirah-village-circle.ae/property/marwa-heights/"
+        },
+        {
+          "quote": "Amenities include ... an expansive lobby",
+          "source": "https://propsearch.ae/dubai/marwa-heights"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is around you ... Circle Mall is super convenient, Nesto is great for groceries, plenty of cafes (JVC resident)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+        },
+        {
+          "quote": "self-contained district where residents can find supermarkets, restaurants, swimming pools, fitness centers and entertainment within the community",
+          "source": "https://keltandcorealty.com/pros-and-cons-of-living-in-jvc/"
+        },
+        {
+          "quote": "There are on-site retail shops and a supermarket for added convenience at Marwa Heights",
+          "source": "https://www.binayah.com/dubai-projects/marwa-heights-jvc/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... ideal for families (JVC residents)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+        },
+        {
+          "quote": "affordable property prices attract professionals; freehold community for expats and families",
+          "source": "https://keltandcorealty.com/pros-and-cons-of-living-in-jvc/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023)",
+      "body": "New World Developments tarafından 2023'te tamamlandı; eski bina kaynaklı aşınma/bakım sorunları riski düşük.",
+      "source_url": "https://propsearch.ae/dubai/marwa-heights"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + kapalı otopark",
+      "body": "Bina evcil hayvana izin veriyor, JVC kedi/köpek dostu; 2 bodrum kat kapalı otopark mevcut. Üç kedi için uygun.",
+      "source_url": "https://jumeirah-village-circle.ae/property/marwa-heights/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği + sürekli inşaat",
+      "body": "Sakinler sabah-akşam yoğun saatlerde JVC çıkışındaki dar yol ve trafikten, ayrıca mahalledeki bitmeyen inşaattan şikayetçi. Bir sakin kiraların yüksekliği nedeniyle taşınmayı düşündüğünü söyledi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde yorum yok",
+      "body": "2023'te açıldığı için binaya ait sakin yorumu/puanı henüz birikmemiş; uzun vadeli bakım ve koku/böcek sicili bilinmiyor. Gezi sırasında yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-marwa-heights.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06220245361328,
+    "lng": 55.2021484375
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

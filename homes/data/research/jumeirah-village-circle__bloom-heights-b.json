@@ -1,0 +1,167 @@
+{
+  "building_name": "Bloom Heights B",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:03:48Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bloom-heights-b.html",
+    "websearch_queries": [
+      "\"Bloom Heights B\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Bloom Heights B\" reddit dubai apartment review",
+      "\"Bloom Heights B\" dubai expat forum review",
+      "\"Bloom Heights B\" \"site:youtube.com\" tour review",
+      "\"Bloom Heights B\" Jumeirah Village Circle maintenance management complaint",
+      "\"Bloom Heights B\" dubai living tenant review pros cons",
+      "\"Bloom Heights B\" Jumeirah Village Circle parking elevator noise",
+      "\"Bloom Heights B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.8,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bloom Heights B, JVC (Jumeirah Village Circle) bölgesinde Bloom Properties tarafından yapılmış, 2021 başında teslim edilmiş yeni sayılabilecek bir bina (yaklaşık 29-30 katlı). PropertyFinder bölge değerlendirme sayfasında 4.8/5 gibi yüksek bir puan görünüyor; ancak bu yorumların çoğu binadan çok JVC mahallesi geneliyle ilgili (5 yorum). Sakinler bölgeyi 'sakin ve huzurlu', 'yeşil alanı bol', 'güvenli ve dost canlısı' olarak tarif ediyor; her kilometrede park, yürünebilir tasarım ve yakında Circle Mall ile kafeler öne çıkan artılar.\n\nDikkat edilmesi gereken noktalar: sakinler yoğun saatlerde giriş-çıkışta trafik sıkışıklığından, bazı bölgelerde süren yoğun inşaattan, daire büyüklüğüne göre yükselen kiralardan ve toplu taşımanın kısıtlı olmasından şikayetçi. Binaya özel koku, böcek veya küf şikayeti BULUNAMADI — bu kötü bir işaret değil ama doğrudan kanıt da yok, o yüzden gezide mutlaka kontrol edilmeli.\n\nBina kapalı/ücretsiz özel otopark, iki yüzme havuzu, spa salonu (gym), koşu parkuru, çocuk oyun alanı, BBQ alanı ve 7/24 güvenlik sunuyor; zemin katta süpermarket, eczane ve PET SHOP gibi dükkanlar var (kedi/köpek için olumlu sinyal). Tatil-kiralık (holiday home) ilanlarında evcil hayvan politikası farklılık gösterebiliyor, bu yüzden 3 kedi için bina yönetimine yazılı teyit aldırmak şart.",
+  "overall_assessment": "Bloom Heights B, 2021'de Bloom Properties tarafından teslim edilmiş, JVC'nin aile dostu ve sakin yapısına sahip yeni bir bina. Bölge puanı yüksek (4.8/5) ama yorumlar bina değil mahalle geneli; olanaklar güçlü (çift havuz, gym, otopark, zemin katta pet shop). Doğrudan koku/böcek şikayeti bulunamadı, ancak binaya özel sakin yorumu az olduğundan güven düşük — fiziksel gezide drenaj, böcek ve evcil hayvan politikası yerinde doğrulanmalı.",
+  "developer": "Bloom Properties",
+  "year_completed": 2021,
+  "developer_year": "Bloom Properties (2021)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Bloom Heights offers free WiFi, an elevator, and free on-site private parking.",
+          "source": "https://www.silverdoor.com/bloom-heights-jvc-dubai-64839/"
+        },
+        {
+          "quote": "Parking: Yes, parking included with units",
+          "source": "https://propsearch.ae/dubai/bloom-heights"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ground-floor retail spaces (pharmacy, supermarket, pet shop, restaurants)",
+          "source": "https://propsearch.ae/dubai/bloom-heights"
+        },
+        {
+          "quote": "Pets are welcome for a one-off fee at one location",
+          "source": "https://www.silverdoor.com/bloom-heights-jvc-dubai-64839/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No specific references to pest issues, smell, mold... in the reviews.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-bloom-heights-bloom-heights-b"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "round-the-clock security for a safe and comfortable living experience",
+          "source": "https://www.drivenproperties.com/ready-to-move-apartments-and-properties-dubai/bloom-heights"
+        },
+        {
+          "quote": "ground-floor retail spaces (pharmacy, supermarket...)",
+          "source": "https://propsearch.ae/dubai/bloom-heights"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "self-contained community with shops, cafés, and recreational facilities nearby; convenient shopping at Circle Mall",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-bloom-heights-bloom-heights-b"
+        },
+        {
+          "quote": "trendy cafes, two swimming pools, a BBQ area, and a kids' play area",
+          "source": "https://www.drivenproperties.com/ready-to-move-apartments-and-properties-dubai/bloom-heights"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Long-term rentals comprise 97.77% of occupancy; Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-bloom-heights-bloom-heights-b"
+        },
+        {
+          "quote": "a family-friendly development designed to provide a sense of community amid lush landscaping",
+          "source": "https://propsearch.ae/dubai/bloom-heights"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + güçlü olanaklar",
+      "body": "Bloom Properties yapımı, 2021 teslim. İki havuz, gym, koşu parkuru, çocuk oyun alanı, BBQ, 7/24 güvenlik ve ücretsiz özel otopark. Zemin katta süpermarket/eczane/pet shop.",
+      "source_url": "https://propsearch.ae/dubai/bloom-heights"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bölge puanı (4.8/5)",
+      "body": "PropertyFinder bölge değerlendirmesinde 4.8/5; sakinler 'sakin, huzurlu, güvenli, yeşil'. Uzun dönem kiracı oranı %97.77 — istikrarlı topluluk.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-bloom-heights-bloom-heights-b"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik + inşaat + toplu taşıma kısıtı",
+      "body": "Sakinler yoğun saatlerde giriş-çıkış trafiği, bazı bölgelerdeki süren inşaat ve kısıtlı toplu taşımadan şikayetçi. JVC Marina/JBR kadar canlı değil, daha banliyö karakterli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-15-bloom-heights-bloom-heights-b"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası ilana göre değişiyor",
+      "body": "Bazı ilanlarda 'pets welcome (tek seferlik ücret)', bazılarında 'no pets' yazıyor. 3 kedi için bina yönetiminden yazılı teyit alınmalı.",
+      "source_url": "https://www.silverdoor.com/bloom-heights-jvc-dubai-64839/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05616569519043,
+    "lng": 55.20376968383789
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 5,
+    "pf_review_count": 5,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=5 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

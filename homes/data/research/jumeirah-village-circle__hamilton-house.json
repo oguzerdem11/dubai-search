@@ -1,0 +1,191 @@
+{
+  "building_name": "Hamilton House",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:55:42Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html",
+    "websearch_queries": [
+      "\"Hamilton House\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hamilton House\" reddit dubai apartment review",
+      "\"Hamilton House\" dubai expat forum review",
+      "\"Hamilton House\" \"site:youtube.com\" tour review",
+      "\"Hamilton House\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hamilton House\" dubai living tenant review pros cons",
+      "\"Hamilton House\" Jumeirah Village Circle parking elevator noise",
+      "\"Hamilton House\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Hamilton House, Ellington Properties firmasının Şubat 2025'te tamamladığı çok yeni, alçak katlı (5-7 kat) butik bir bina. 101 daireden oluşuyor: stüdyo, 1 ve 2 yatak odalı. Bina o kadar yeni ki henüz binaya özel sakin yorumu yok — internette bulunan tüm değerlendirmeler ya geliştiricinin tanıtım metni ya da genel Jumeirah Village Circle mahallesi hakkında. Bu yüzden koku, böcek, asansör, bakım gibi gerçek yaşam deneyimi gerektiren konularda kanıtlı veri YOK; aşağıdaki puanlar geliştiricinin iyi sicili ve bina özelliklerine dayanan tahminlerdir, gerçek sakin tecrübesi değildir.\n\nMahalle (JVC) için sakinler genelde olumlu: sakin, yeşil, yürünebilir, kedi/köpek dostu parklar, Circle Mall ve bol kafe-market var. En sık şikayet sabah/akşam giriş-çıkış trafiği ve toplu taşıma azlığı — araba sahibi olanlar için sorun değil, ama işe arabayla gidiş zorunlu. Birkaç sakin son 2 yılda artan inşaat ve yükselen kiralardan şikayetçi.\n\nEllington premium/butik bir geliştirici olarak bilinir (kaliteli işçilik, iyi yönetim beklentisi yüksek). Bina yeni olduğu için böcek/küf riski düşük başlar ama bu garanti değil — gezide mutlaka teyit edilmeli. Tanıtımda 'kapalı/rezerve otopark, EV şarj, 7/24 resepsiyon, kapalı devre kamera, merkezi soğutma, kedi/köpek dostu alanlar' vaat ediliyor; bunların gerçekte nasıl işlediği ilk sakinlerle doğrulanmalı.",
+  "overall_assessment": "Hamilton House, JVC'de Ellington Properties tarafından Şubat 2025'te tamamlanmış 101 daireli, alçak katlı yeni bir bina. Binaya özel bağımsız sakin yorumu henüz yok; eldeki bilgiler geliştirici tanıtımı ve genel JVC mahalle yorumlarıyla sınırlı. Geliştiricinin iyi sicili, binanın yeniliği ve mahallenin yürünebilir/kedi-köpek dostu yapısı olumlu sinyaller; ancak gerçek bakım, koku-böcek ve yönetim performansı kanıtlanamadığı için tüm puanlar düşük-orta güvenle verilmiştir ve gezide yerinde doğrulanmalıdır.",
+  "developer": "Ellington Properties",
+  "year_completed": 2025,
+  "developer_year": "Ellington Properties (2025, Şubat'ta tamamlandı; inşaat Aralık 2022'de başladı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residents will get reserved parking for their vehicles... including places for people with disabilities and an electric vehicle charging station.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/ellington/hamilton-house"
+        },
+        {
+          "quote": "Parking: Yes, included with units. EV charging stations, bicycle storage.",
+          "source": "https://propsearch.ae/dubai/hamilton-house"
+        },
+        {
+          "quote": "covered parking available for residents, plus bicycle parking",
+          "source": "https://www.bayut.com/buildings/hamilton-house/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The project includes pet-friendly zones, catering to the diverse needs of its inhabitants.",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/hamilton-house/"
+        },
+        {
+          "quote": "There's always... loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Completion Year: 2025 (February) — brand new construction, no pest/mold complaints documented.",
+          "source": "https://propsearch.ae/dubai/hamilton-house"
+        },
+        {
+          "quote": "No resident reviews, ratings, or feedback regarding maintenance, cleanliness, pests, odors are included; project newly completed.",
+          "source": "https://www.bayut.com/buildings/hamilton-house/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Hamilton House JVC provides exclusive services such as a 24/7 concierge... a private cinema, and personalized housekeeping services.",
+          "source": "https://thecapitaldubai.com/projects/hamilton-house/"
+        },
+        {
+          "quote": "Lobby with workspace and board games; CCTV security system, maintenance staff on-site.",
+          "source": "https://propsearch.ae/dubai/hamilton-house"
+        },
+        {
+          "quote": "high-speed elevators, CCTV security system, maintenance staff on-site",
+          "source": "https://www.bayut.com/buildings/hamilton-house/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        },
+        {
+          "quote": "Whatever you need is there, shopping, cafes, and all. Warm, safe, and friendly neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        },
+        {
+          "quote": "well-served by local supermarkets and the new mall... However, the lack of public transport options and the heavy exit traffic during peak hours are things to keep in mind.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+        },
+        {
+          "quote": "amenities suitable for both expats and locals; positioned as a stylish yet affordable property offering a calm and tranquil lifestyle.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/emirates-gardens-2/hamilton-house-jvc"
+        },
+        {
+          "quote": "Ellington has delivered several addresses in JVC and the brand draws renters who care about layout and finish.",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/hamilton-house/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + premium geliştirici",
+      "body": "Şubat 2025'te tamamlandı, Ellington Properties (butik/premium geliştirici) yaptı. Yenilik sayesinde böcek/küf riski düşük başlar ve işçilik kalitesi beklentisi yüksek. Ancak gerçek yönetim performansı henüz sakinlerce test edilmedi.",
+      "source_url": "https://propsearch.ae/dubai/hamilton-house"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu + zengin olanaklar",
+      "body": "Tanıtımda kedi/köpek dostu alanlar, havuz, spa/yoga stüdyosu, çocuk havuzu, BBQ, EV şarj, kapalı otopark, kapalı devre kamera, merkezi soğutma belirtiliyor. JVC mahallesi de köpek dostu parklarıyla biliniyor.",
+      "source_url": "https://metropolitan.realestate/jumeirah-village-circle/hamilton-house/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK (çok yeni)",
+      "body": "Bina yeni olduğu için bağımsız sakin değerlendirmesi yok. Koku, böcek, asansör, bakım ve yönetim hakkında kanıtlı veri bulunamadı — puanlar tahmin, gezide yerinde doğrulanmalı.",
+      "source_url": "https://www.bayut.com/buildings/hamilton-house/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafiği ve toplu taşıma azlığı",
+      "body": "Sakinler JVC giriş-çıkış noktalarında sabah/akşam yoğun trafik ve toplu taşıma seçeneklerinin azlığından şikayetçi. İşe arabayla gidiş pratikte zorunlu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hamilton-house.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.046594619750977,
+    "lng": 55.20458984375
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

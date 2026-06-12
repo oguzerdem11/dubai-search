@@ -1,0 +1,178 @@
+{
+  "building_name": "The Point",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:47:16Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html",
+    "websearch_queries": [
+      "\"The Point\" Dubai Marina review smell pest cockroach mold",
+      "\"The Point\" reddit dubai apartment review",
+      "\"The Point\" dubai expat forum review",
+      "\"The Point\" \"site:youtube.com\" tour review",
+      "\"The Point\" Dubai Marina maintenance management complaint",
+      "\"The Point\" dubai living tenant review pros cons",
+      "\"The Point\" Dubai Marina parking elevator noise",
+      "\"The Point\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Yat Kulübü'nün hemen karşısında, JBR plajına 2-5 dakika yürüme mesafesinde, çok iyi konumlu 27 katlı bir bina. Site puanı PropertyFinder yorum sitesinde 12 değerlendirmeyle 5 üzerinden 4. Uzun süredir oturan sakinler (5-6 yıl) binayı 'çok temiz', 'sürekli yenileniyor (spor salonu, sauna, resepsiyon)', 'güvenlik ve bakım ekibi harika' diye övüyor. Asansörler hızlı, otopark rahat, havuz ve spor salonundan marina manzarası var.\n\nAncak ciddi bir uyarı var: bir sakin binada KARINCA sorunu olduğunu ve giderlerden (drenaj) sürekli kötü KOKU geldiğini söylüyor. 3 kediniz için bu eleyici bir risk — koku ve böcek konusunda sıfır tolerans kuralı geçerli. Ayrıca gece korna sesleri ve bir yorumda güvenlik personelinin kaba olduğu şikayeti var (çoğu yorum tam tersini söylese de).\n\nÖzetle konum ve genel bakım Marina standardında iyi, ama drenaj kokusu + karınca şikayeti binayı riskli kılıyor. Gezide drenaj kokusunu ve böcek izini bizzat kontrol etmeden karar verilmemeli.",
+  "overall_assessment": "The Point, Select Group'un 2009'da tamamladığı, 193 daireli, 27 katlı, konum olarak Marina'nın en iyilerinden bir bina (JBR plajına çok yakın, tram durağı önünde). Sakinlerin çoğu temizlik ve bakımdan memnun, ancak en az bir güçlü şikayet karınca ve drenaj kokusuna işaret ediyor; bu 3 kedili hane için eleyici nitelikte. Konum 5/5 ama koku/böcek riski nedeniyle dikkatli gezilmeli.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building is well maintained, easy parking.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "Residents have access to underground parking.",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Point is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the building has an issue with ants and there is constantly a bad smell from the drains",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "the tower is super clean ... always being renovated (like Gym, Sauna, Steam, Reception)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "Fantastic security and building maintenance team. Living here since 6 years; couldn't be more happy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Additional facilities include housekeeping services, an indoor games room, concierge service, and high-speed elevators.",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        },
+        {
+          "quote": "Security are nice and friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "less than 2 mins walk from JBR beach, right on marina with lots of nice restaurants and perfect for nice walks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "directly facing the Marina Walk, while is just 2 mins walk across the street towards JBR walk",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "directly overlooking the iconic Dubai Marina Yacht Club",
+          "source": "https://www.select-group.ae/developments/the-point"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenaj kokusu + karınca",
+      "body": "Bir sakin binada karınca sorunu ve giderlerden sürekli kötü koku geldiğini bildiriyor. 3 kedili hane için eleyici risk — gezide drenaj kokusu bizzat kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gece korna gürültüsü",
+      "body": "Bir yorumda gece korna seslerinin olağan olduğu ve bir güvenlik personelinin kaba olduğu şikayeti var (çoğu yorum güvenliği övse de).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+    },
+    {
+      "kind": "green",
+      "title": "Sürekli yenileniyor + temiz",
+      "body": "5-6 yıldır oturan sakinler binayı 'çok temiz', 'spor salonu/sauna/resepsiyon sürekli yenileniyor', 'bakım ekibi harika' diye övüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — JBR plajı + tram",
+      "body": "JBR plajına 2-5 dakika yürüme, tram durağı (JBR2) tam önünde, Marina Walk'a arka kapıdan direkt erişim. Marina'nın en az trafikli giriş noktası.",
+      "source_url": "https://www.select-group.ae/developments/the-point"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.073156356811523,
+    "lng": 55.13279724121094
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Select Group",
+  "developer_evidence": "a solitary 4-bed villa. The project by Select Group was completed in 2009. \n\nResidents enjo",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/the-point/",
+  "year_completed": 2009,
+  "year_evidence": "e project by Select Group was completed in 2009. \n\nResidents enjoy an impress",
+  "developer_year": "Select Group (2009)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.845314Z"
+}

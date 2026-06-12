@@ -1,0 +1,154 @@
+{
+  "building_name": "Act One",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:35:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-one.html",
+    "websearch_queries": [
+      "\"Act One\" Downtown Dubai review smell pest cockroach mold",
+      "\"Act One\" reddit dubai apartment review",
+      "\"Act One\" dubai expat forum review",
+      "\"Act One\" \"site:youtube.com\" tour review",
+      "\"Act One\" Downtown Dubai maintenance management complaint",
+      "\"Act One\" dubai living tenant review pros cons",
+      "\"Act One\" Downtown Dubai parking elevator noise",
+      "\"Act One\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/act-one-act-two/",
+    "emaar_official": "https://properties.emaar.com/en/properties/act-one-act-two/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Act One, Emaar'ın Downtown Dubai'deki Opera Bölgesi'nde yaptığı yeni (2022 sonu tamamlandı) lüks bir kule. Tek tek bina değerlendirmesi yapan sakin yorumu PropertyFinder'da yok — sayfadaki 6 yorum binayı değil, genel Downtown Dubai bölgesini anlatıyor. O yüzden koku/böcek/bakım gibi kritik konularda doğrulanmış sakin geri bildirimi bulunamadı; bina yeni ve Emaar yapımı olduğu için bu konularda büyük şikayet sinyali de yok ama bu 'kanıtlı temiz' demek değil, sadece 'veri yok' demektir.\n\nİyi yanları: resepsiyon (concierge), büyük lobi, 7/24 kapalı devre kamera güvenlik, kapalı ve vale otopark, sıcaklık kontrollü havuz ve modern spor salonu emlak siteleri ve geliştirici sayfasında teyitli. Konum son derece canlı — Burj Khalifa, Dubai Mall, Dubai Fountain yürüme mesafesinde, metro yakın. Üst gelir/uluslararası profesyonel ve aile profili.\n",
+  "overall_assessment": "Act One, Emaar'ın 2022 sonunda tamamladığı Opera Bölgesi lüks kulesi; resepsiyon, kapalı/vale otopark, havuz, spor salonu ve 7/24 kamera güvenliği teyitli, konumu çok canlı.  Binaya özel sakin yorumu (koku/böcek/bakım) bulunamadığından bu kriterlerde güven düşük.",
+  "developer": "Emaar Properties",
+  "year_completed": 2022,
+  "developer_year": "Emaar Properties (2022, Opera District — bazı kaynaklar Mart 2023 teslim diyor; Bayut Q4 2022)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents will find covered and valet parking in Act One | Act Two Downtown Dubai.",
+          "source": "https://www.offplan-dubai.com/act-1-downtown-dubai/"
+        },
+        {
+          "quote": "Parking: covered and valet parking",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet policies vary by unit and management company; some listings allow pets with prior approval and fees, others state pets not permitted.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        },
+        {
+          "quote": "Apartment pet policies in Dubai vary by building and require landlord/management approval.",
+          "source": "https://nobrokerhood.com/blog/apartment-pet-policies-in-dubai"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Yeni (2022) Emaar binası; binaya özel koku/böcek/küf şikayeti içeren doğrulanmış sakin yorumu bulunamadı (yokluk = pozitif değil, veri yok).",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Grand lobby with concierge services and guest services; 24-hour CCTV surveillance.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        },
+        {
+          "quote": "The complex features a grand lobby, concierge services, private storage areas.",
+          "source": "https://properties.emaar.com/en/properties/act-one-act-two/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart, offering an upscale, cosmopolitan lifestyle in the center of it all... Burj Khalifa, The Dubai Mall, Dubai Fountain.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-one.html"
+        },
+        {
+          "quote": "Only a short walk from major attractions such as The Dubai Mall, The Dubai Fountain and Souk Al Bahar.",
+          "source": "https://properties.emaar.com/en/properties/act-one-act-two/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "An upscale, cosmopolitan lifestyle... perfect for both families and professionals. Premium apartments with direct Burj views.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-one.html"
+        },
+        {
+          "quote": "Premium one, two and three-bedroom apartments inspired by the Dubai Fountain at the heart of the Opera District.",
+          "source": "https://www.emaar.com/en/properties/act-one-act-two"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni Emaar lüks binası (2022)",
+      "body": "Emaar Properties tarafından yapılmış, 2022 sonu tamamlanmış; resepsiyon, vale + kapalı otopark, sıcaklık kontrollü havuz, modern spor salonu ve 7/24 kapalı devre kamera güvenliği teyitli.",
+      "source_url": "https://www.bayut.com/buildings/act-one-act-two/"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası net değil",
+      "body": "Kaynaklar pet politikasının daireye ve yönetim firmasına göre değiştiğini, bazı dairelerde izin verilmediğini söylüyor. 3 kedi için bina yönetiminden yazılı teyit alınmadan ilerlenmemeli.",
+      "source_url": "https://www.bayut.com/buildings/act-one-act-two/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

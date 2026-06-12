@@ -1,0 +1,197 @@
+{
+  "building_name": "Joya Verde Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:10:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html",
+    "websearch_queries": [
+      "\"Joya Verde Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Joya Verde Residences\" reddit dubai apartment review",
+      "\"Joya Verde Residences\" dubai expat forum review",
+      "\"Joya Verde Residences\" \"site:youtube.com\" tour review",
+      "\"Joya Verde Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Joya Verde Residences\" dubai living tenant review pros cons",
+      "\"Joya Verde Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Joya Verde Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina için doğrudan sakin şikâyeti veya bina puanı bulunamadı; PropertyFinder yorum sayfasında 6 yorum var ama hepsi bina değil, JVC mahallesi geneli hakkında. Yani koku, böcek, küf gibi bir sorun KANITLANAMADI — ama 'sorun yok' diye de teyit edilemedi. Bina 2018-2019'da GreenYard Properties tarafından yapılmış (göreceli yeni, 4 katlı, 110 daire: 44 stüdyo, 54 tek odalı, 12 iki odalı).\n\nİyi yanları: bina kedi/köpek izinli, zemin ve podyum katlarında kapalı otopark var, 7/24 güvenlik ve resepsiyon hizmeti var, Dubai'nin en büyük çatı bahçelerinden biri, havuz, jakuzi ve spor salonu mevcut. JVC mahallesi sakin, yeşil ve yürünebilir; sakinler 'her kilometrede bir park, köpek dostu alanlar, Circle Mall ve bol kafe-market var' diyor. 3 kediniz için mahalle uygun görünüyor.\n\nRiskli yanları: JVC sakinleri en çok GİRİŞ-ÇIKIŞ TRAFİĞİNDEN şikâyet ediyor ('çıkış çok dar, sabah-akşam yoğun saatte sıkışıyor'), ayrıca bölgede sürekli inşaat var ve toplu taşıma zayıf — araba şart. Bir sakin 'son iki yılda trafik çok kötüleşti, evler verilen kiraya göre küçük' demiş. İş yeriniz (JLT) ile arası Marina/JLT bölgesine göre daha uzak; gezide trafik ve daire metrekaresini mutlaka kontrol edin.",
+  "overall_assessment": "Joya Verde Residences, GreenYard Properties'in 2018-2019'da tamamladığı, JVC'de 4 katlı 110 daireli, kedi/köpek izinli, otopark + 7/24 güvenlik + resepsiyon hizmetli, çatı bahçesi/havuz/spor salonu olanaklı bir bina. Bina özelinde koku/böcek/küf şikâyeti veya doğrulanmış bina puanı bulunamadı (PF'deki 6 yorum mahalle geneli). Ana çekince bina değil bölge kaynaklı: JVC'nin dar giriş-çıkışındaki trafik ve sürekli inşaat. İş yerine (JLT) mesafe Marina'ya göre dezavantajlı.",
+  "developer": "Green Yard Properties (GreenYard Properties Development LLC)",
+  "year_completed": 2018,
+  "developer_year": "Green Yard Properties (2018-2019)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking in Joya Verde Residences Dubai is available on the ground floor as well as on podium levels",
+          "source": "https://www.bayut.com/buildings/joya-verde-residences/"
+        },
+        {
+          "quote": "the development contains a total of 110 units; parking available on ground and podium levels",
+          "source": "https://famproperties.com/faqs/joya-verde-residences"
+        },
+        {
+          "quote": "Joya Verde Residences tower guide and facilities overview",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-joya-verde-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/joya-verde-residences/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        },
+        {
+          "quote": "The residences are pet-friendly, featuring designated pet areas and close proximity to parks",
+          "source": "https://www.propertystellar.com/buildings/dubai/joya-verde-residences-jvc"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No resident reviews, ratings, or complaints regarding maintenance, pests, mold, smell, or other issues are included in this content.",
+          "source": "https://www.bayut.com/buildings/joya-verde-residences/"
+        },
+        {
+          "quote": "Maintenance services are available throughout the day",
+          "source": "https://www.propsearch.ae/dubai/joya-verde-residences"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "round-the-clock concierge services",
+          "source": "https://www.bayut.com/buildings/joya-verde-residences/"
+        },
+        {
+          "quote": "Joya Verde JVC offers 24-hour security systems to guarantee the safety of residents",
+          "source": "https://www.propsearch.ae/dubai/joya-verde-residences"
+        },
+        {
+          "quote": "24-hour security and round-the-clock concierge services",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/joya-verde-residences"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        },
+        {
+          "quote": "a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        },
+        {
+          "quote": "the lack of public transport options and the heavy exit traffic during peak hours are things to keep in mind",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        },
+        {
+          "quote": "We've been living in JVC for about 6 years now... it just has this easy, comfortable vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina yönetimi evcil hayvan izinli; JVC mahallesi köpek dostu, her kilometrede park var. 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/joya-verde-residences/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 güvenlik + resepsiyon",
+      "body": "24 saat güvenlik sistemi ve gün boyu resepsiyon hizmeti — kargo/paket teslimi için elverişli.",
+      "source_url": "https://www.bayut.com/buildings/joya-verde-residences/"
+    },
+    {
+      "kind": "green",
+      "title": "Göreceli yeni bina + çatı bahçesi",
+      "body": "GreenYard Properties tarafından 2018-2019'da tamamlandı. Dubai'nin en büyük çatı bahçelerinden biri, havuz, jakuzi, spor salonu mevcut.",
+      "source_url": "https://propsearch.ae/dubai/joya-verde-residences"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Sakinler dar çıkış ve yoğun saat trafiğinden şikâyetçi; toplu taşıma zayıf, araba şart. Bir sakin 'son iki yılda trafik çok kötüleşti' demiş. İş yeri (JLT) mesafesi gezide kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel yorum yok",
+      "body": "PropertyFinder'daki 6 yorum bina değil mahalle geneli hakkında; koku/böcek/küf 'yok' diye teyit edilemedi, gezide drenaj/koku bizzat kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-joya-verde-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.065988540649414,
+    "lng": 55.21206283569336
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

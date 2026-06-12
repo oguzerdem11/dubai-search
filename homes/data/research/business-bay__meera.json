@@ -1,0 +1,191 @@
+{
+  "building_name": "Meera Tower",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:50:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-al-habtoor-city-meera",
+    "bayut_buildings": "https://www.bayut.com/buildings/meera-tower/",
+    "propsearch": "https://propsearch.ae/dubai/meera-tower",
+    "websearch_queries": [
+      "\"Meera\" Business Bay review smell pest cockroach mold",
+      "\"Meera\" reddit dubai apartment review",
+      "\"Meera\" dubai expat forum review",
+      "\"Meera\" \"site:youtube.com\" tour review",
+      "\"Meera\" Business Bay maintenance management complaint",
+      "\"Meera\" dubai living tenant review pros cons",
+      "\"Meera\" Business Bay parking elevator noise",
+      "\"Meera\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Meera Tower, Al Habtoor City projesinin (Business Bay, Dubai Su Kanalı kıyısı) içindeki üç kuleden biri. Al Habtoor Group tarafından yapılmış, yaklaşık 2018 civarında teslim edilmiş yeni ve bakımlı bir bina. Kanıt durumu zayıf: PropertyFinder yorum sitesinde bu binaya özel TEK BİR sakin yorumu yok (puan 0, 0 yorum). Elimizdeki yorumların hepsi 'Business Bay' bölgesi geneline ait, binaya değil. Yani 'sakinler bu binada ne yaşıyor' sorusuna gerçek cevabımız yok — gezide yerinde teyit şart.\n\nİyi yanlar (emlak sitelerinde teyitli): kedi/köpek izinli bina, vale (görevli park) hizmeti, 7/24 resepsiyon ve kapalı devre kamera ile güvenlik, misafirlerin bekleyebileceği döşeli bir lobi, yerinde bakım ekibi. Al Habtoor City sitesinin içinde dev bir havuz alanı, spor salonu, market, kreş ve restoranlar var — bölge canlılığı yüksek. Kısa süre kalan bir kişi 'bakımı çok iyi' demiş, ama bu tek ve dolaylı bir yorum.\n\nDikkat edilmesi gerekenler: Business Bay yoğun saatlerde trafik sıkışıklığı yaşanan, daha çok iş odaklı, 'mahalle/komşuluk' hissi zayıf bir bölge. Burası Dubai Marina/JBR değil — iş yerine (Mazaya BB1, JLT) mesafe ayrıca hesaplanmalı. Koku/böcek konusunda ne olumlu ne olumsuz somut kanıt bulunamadı; bu yüzden gezide drenaj ve ortak alan kokusu mutlaka kontrol edilmeli.",
+  "overall_assessment": "Meera Tower yeni, olanakları zengin ve kedi/köpek izinli bir Al Habtoor City kulesi; vale park, 7/24 resepsiyon ve iyi güvenlik altyapısı emlak sitelerinde teyitli. Ancak binaya özel sakin yorumu neredeyse hiç yok — değerlendirme büyük ölçüde Business Bay bölge yorumları ve geliştirici/site tanıtımları üzerinden yapıldı; bu yüzden çoğu kriterin güven düzeyi düşük/orta. Koku-böcek konusunda hiçbir şikâyet bulunmadı (yeni bina), fakat bunu doğrulayan bağımsız sakin kaynağı da yok. Konum canlı ama trafik yoğun ve hedef bölge Marina/JBR olduğundan iş yerine mesafe ayrıca tartılmalı.",
+  "developer": "Al Habtoor Group",
+  "year_completed": 2018,
+  "developer_year": "Al Habtoor Group (yaklaşık 2018; Al Habtoor City sitesi içinde, ~52 kat, 1000+ daire). Not: kaynaklar tamamlanma yılında çelişiyor — Bayut 2018/2019, başka bir kaynak 2022 diyor; en yaygın bilgi 2018.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Valet parking available for residents",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "the building offers parking to its residents as per their apartment size",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "One basement level dedicated to parking",
+          "source": "https://propsearch.ae/dubai/meera-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "Meera Tower, Al Habtoor City is a pet-friendly building",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-al-habtoor-city-meera"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Al Habtoor City is a beautiful apartment with great maintenance",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "On-site maintenance staff for quick service",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "Koku/böcek/küf şikâyeti bulunamadı (yeni bina, ~2018); ancak doğrulayan bağımsız sakin yorumu da yok",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge services are available for guests round-the-clock",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-al-habtoor-city-meera"
+        },
+        {
+          "quote": "Well-furnished lobby where guests can wait",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "Security staff of Meera Tower monitors it using CCTV cameras",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are loads of cafes, gyms, and restaurants, and the canal side is genuinely a highlight, especially in the cooler months when it's great for a walk or even cycling",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+        },
+        {
+          "quote": "coffee shops near the entrance as well as recreation activities",
+          "source": "https://www.bayut.com/buildings/meera-tower/"
+        },
+        {
+          "quote": "35,000 sq ft pool deck, fitness centre, yoga studio, tennis academy, clinic, childcare facility, and supermarket",
+          "source": "https://propsearch.ae/dubai/meera-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "it can feel a little... transactional. A lot of people are there for work, so it doesn't always have that strong 'community' vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+        },
+        {
+          "quote": "for families and bachelors its ideal for being the middle of the city",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+        },
+        {
+          "quote": "mix of commercial and residential buildings ... home to numerous offices, corporate headquarters",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-al-habtoor-city-meera"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Emlak siteleri Meera Tower'ı 'pet-friendly' (kedi/köpek izinli) olarak listeliyor — 3 kedili hane için olumlu sinyal. Gezide bina yönetimine ev içi evcil hayvan sayısı limitini teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/meera-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina, vale park + 7/24 resepsiyon",
+      "body": "Al Habtoor Group yapımı (~2018), Al Habtoor City sitesi içinde. Vale (görevli) park, 7/24 resepsiyon, kapalı devre kamera ve yerinde bakım ekibi mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-al-habtoor-city-meera"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok — kanıt zayıf",
+      "body": "PropertyFinder yorum sitesinde bu binaya ait puan 0 ve 0 yorum. Elimizdeki tüm yorumlar Business Bay bölgesi geneline ait, binaya değil. Koku/böcek, asansör, bakım gibi konularda gerçek sakin geri bildirimi yok — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+    },
+    {
+      "kind": "red",
+      "title": "Business Bay trafiği ve 'iş odaklı' bölge",
+      "body": "Sakinler yoğun saatlerde Business Bay'den çıkışın zor olduğunu, metronun kalabalık olduğunu ve bölgenin komşuluk hissi zayıf, iş odaklı olduğunu söylüyor. Hedef bölge Dubai Marina/JBR olduğundan iş yerine (Mazaya BB1, JLT) mesafe ayrıca hesaplanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-meera.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "building_name": "RMT Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T12:09:55Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rmt-residence.html",
+    "websearch_queries": [
+      "\"RMT Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"RMT Residence\" reddit dubai apartment review",
+      "\"RMT Residence\" dubai expat forum review",
+      "\"RMT Residence\" \"site:youtube.com\" tour review",
+      "\"RMT Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"RMT Residence\" dubai living tenant review pros cons",
+      "\"RMT Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"RMT Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "RMT Residence, JVC bölgesinin 11. kısmında 2022'de tamamlanmış yeni bir bina. PropertyFinder yorum sayfasında binaya özel TEK BİR değerlendirme yok (sadece JVC bölgesi hakkında genel yorumlar var), bu yüzden site puanı bulunamadı. Bina hakkındaki bilgiler büyük ölçüde emlak siteleri ve Google'daki dağınık sakin geri bildirimlerinden derlendi — bu yüzden güven seviyesi orta.\n\nÖne çıkan iyi yanlar: Bina kedi/köpek izinli görünüyor — hatta zemin katında bir evcil hayvan bakım dükkanı (Tiny Paws) var, bu da kedi sahipleri için somut bir artı. Sakinler bina yöneticisi 'Marvin'i ve güvenlik görevlisi 'Mohammad'ı yardımsever ve hızlı diye övüyor. 23 metrelik ısıtmalı/serinletilmiş havuz, geniş spor salonu ve barbekü alanı mevcut; kapalı otopark var. Konum JVC'nin canlı kısmında: Circle Mall, parklar, marketler ve restoranlar yürüme mesafesinde.\n\nDikkat edilmesi gerekenler: Bazı sakinler bina yönetiminin 'sorun çıkınca çözen ama önceden önlem almayan' tarzda olduğunu söylüyor. Daha önemlisi, birkaç yorumda inşaat kalitesinin düşük olduğu, özellikle banyolarda ucuz malzeme kullanıldığı belirtiliyor — bu, gezide banyo/drenaj kalitesini ve su kaçağı riskini bizzat kontrol etmeyi gerektirir. Koku veya böcek (hamamböceği/karınca) ile ilgili açık bir şikayet bulunamadı; yeni bina olması lehine, ama kanıt yokluğu kesin temizlik garantisi değil — gezide mutfak/banyo giderlerini koklayın.",
+  "overall_assessment": "RMT Residence, 2022'de tamamlanmış, kedi/köpek izinli, yeni ve canlı konumlu bir JVC binası; havuz, spor salonu, kapalı otopark ve resepsiyon/güvenlik gibi olanaklara sahip ve bina yönetimi (Marvin) sakinlerce olumlu anılıyor. Buna karşılık binaya özel doğrulanmış yorum çok az; en belirgin uyarı ise düşük inşaat kalitesi (özellikle banyolar/ucuz malzeme) — bu yüzden 3 kedili bir hane için drenaj, su kaçağı ve banyo kalitesinin gezide bizzat denetlenmesi şart. Koku/böcek konusunda olumsuz kanıt yok ama kesin pozitif kanıt da yok.",
+  "developer": "Dubai Walls Constructions (ana müteahhit; resmi geliştirici firma kaydı net değil)",
+  "year_completed": 2022,
+  "developer_year": "İnşaat 2018'de başladı, Eylül 2022'de tamamlandı (Propsearch). Ana müteahhit Dubai Walls Constructions, temel işi Geo Foundation Group, mimari danışman POE Engineering Consultants. OCCRP belgesine göre arsa ödemeleri Nakheel'e yapılmış, yatırımcı Abdukadyr ailesi bağlantılı; ancak net 'geliştirici firma' adı doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities include covered parking / dedicated parking spaces.",
+          "source": "https://propsearch.ae/dubai/rmt-residence"
+        },
+        {
+          "quote": "Features include dedicated parking spaces, temperature-controlled swimming pool and fully equipped gymnasium.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rmt-residence.html"
+        },
+        {
+          "quote": "Amenities include a swimming pool, gym/fitness centre, covered parking, and internet.",
+          "source": "https://dubricks.com/project/rmt-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Ground floor contains a pet shop, Tiny Paws (Shop No. 02).",
+          "source": "https://propsearch.ae/dubai/rmt-residence"
+        },
+        {
+          "quote": "Tiny Paws - RMT Residence, Shop No. 02 - Dubai (evcil hayvan bakım/dükkanı bina içinde).",
+          "source": "https://www.fresha.com/a/tiny-paws-dubai-rmt-residence-shop-no-02-yjgx5gsj"
+        },
+        {
+          "quote": "RMT Residence is pet-friendly; the building supports the pet community with a pet daycare (Tiny Paws) on premises.",
+          "source": "https://dubricks.com/project/rmt-residence"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Some residents noted poor quality of building construction decisions, especially for bathrooms, and cheap materials.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+        },
+        {
+          "quote": "Binaya özel hiçbir koku/böcek/hamamböceği şikayeti bulunamadı; 2022 yapımı yeni bina.",
+          "source": "https://propsearch.ae/dubai/rmt-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Security personnel, especially Mohammad, are very polite and ready to help.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+        },
+        {
+          "quote": "Building manager Marvin and lobby/security staff are helpful and fast responding; well-maintained lobby.",
+          "source": "https://dubricks.com/project/rmt-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JVC is kind of ideal for families, you got the Circle Mall for any groceries, sports, dining.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rmt-residence.html"
+        },
+        {
+          "quote": "There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+        },
+        {
+          "quote": "Building located adjacent to 4 parks; near restaurants, gyms, pharmacies and retail shops within walking distance.",
+          "source": "https://propsearch.ae/dubai/rmt-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is a calm and peaceful, family-friendly community with plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood... whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rmt-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + bina içi evcil hayvan dükkanı",
+      "body": "Bina kedi/köpek izinli; zemin katta Tiny Paws adlı evcil hayvan bakım/dükkanı var. 3 kedili hane için somut artı.",
+      "source_url": "https://www.fresha.com/a/tiny-paws-dubai-rmt-residence-shop-no-02-yjgx5gsj"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022) + iyi yönetim geri bildirimi",
+      "body": "2022'de tamamlandı. Sakinler bina yöneticisi Marvin ve güvenlik Mohammad'ı yardımsever ve hızlı yanıt veren diye övüyor. 23 m havuz, geniş spor salonu, barbekü alanı, kapalı otopark mevcut.",
+      "source_url": "https://dubricks.com/project/rmt-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Düşük inşaat kalitesi — özellikle banyolar",
+      "body": "Birkaç yorumda inşaat kararlarının ve malzemelerin ucuz olduğu, özellikle banyolarda kalite düşüklüğü belirtildi. Gezide banyo/drenaj kalitesini ve su kaçağı riskini bizzat kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim 'önleyici değil tepkisel'",
+      "body": "Bazı sakinler yönetimi 'sorun çıkınca çözen ama önceden önlem almayan' diye tanımladı. Bina yeni olduğu için tolere edilebilir ama bakım sürekliliği takip edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-11-rmt-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel doğrulanmış yorum yok",
+      "body": "PropertyFinder'da RMT Residence için binaya özel hiç değerlendirme yok (sadece JVC bölgesi yorumları var). Site puanı hesaplanamadı; tüm puanlar dağınık kaynak ve emlak sitesi bilgisine dayanıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rmt-residence.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

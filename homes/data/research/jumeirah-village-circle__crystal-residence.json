@@ -1,0 +1,177 @@
+{
+  "building_name": "Crystal Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:09:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html",
+    "websearch_queries": [
+      "\"Crystal Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Crystal Residence\" reddit dubai apartment review",
+      "\"Crystal Residence\" dubai expat forum review",
+      "\"Crystal Residence\" \"site:youtube.com\" tour review",
+      "\"Crystal Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Crystal Residence\" dubai living tenant review pros cons",
+      "\"Crystal Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Crystal Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.9,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Crystal Residence, Jumeirah Village Circle bölgesinde 2018'de tamamlanmış 5 katlı, alçak bir bina (Myra adlı geliştirici yaptı, 225 daire). PropertyFinder yorum sitesinde 4,9/5 puanı var ama bu 7 yorumun neredeyse tamamı binanın kendisi için değil, JVC mahallesi geneli için yazılmış — yani binaya özel güvenilir sakin geri bildirimi çok az. Tek bina yorumu olumlu: 'JVC'nin en iyi konumlarından biri, Circle Mall'a (alışveriş merkezi) yolun karşısına geçince ulaşıyorsun, tüm çıkışlara ve bahçeye yakın.'\n\nBölge sakinleri JVC'yi sakin, yeşil, yürünebilir, kedi/köpekle yaşamaya uygun ve günlük ihtiyaçların (market, kafe, Circle Mall) hepsinin yakında olduğu bir yer olarak övüyor. En büyük şikayet sabah-akşam giriş-çıkışlardaki trafik ve süren inşaatlar. Bina; kapalı yer altı otoparkı, havuz, spor salonu, resepsiyon, 7/24 güvenlik ve kapalı devre kamera, merkezi soğutma (Empower) gibi olanaklara sahip (emlak sitelerinde teyitli).\n\nDİKKAT: Bir arama sonucunda su sızıntısı ve haşere şikayetleri çıktı ama bunlar 'bina 14 yaşında' diyordu; Crystal Residence ise yeni (2018), bu yüzden o yorumların başka bir binaya ait olduğu ve bu binayı YANSITMADIĞI değerlendirildi — kullanılmadı. Binaya özel koku/böcek ve otopark kalitesine dair doğrulanmış sakin yorumu bulunamadı; gezide bunlar yerinde kontrol edilmeli.",
+  "overall_assessment": "Yeni sayılabilecek (2018), olanakları tam, iyi konumlu bir JVC binası; bölge olarak canlı, aileye uygun ve evcil hayvan dostu. Ancak binaya özel doğrulanmış sakin yorumu çok sınırlı — PF puanı bölge geneli yorumlardan geliyor. Koku/böcek, otopark ve bakım kalitesi yerinde teyit edilmeli; ham veride bu binaya özel olumsuz somut kanıt bulunamadı.",
+  "developer": "Myra Real Estate Developments",
+  "year_completed": 2018,
+  "developer_year": "Myra Real Estate Developments (2018)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Secure underground parking with high-speed elevators",
+          "source": "https://www.bayut.com/buildings/crystal-residence-jvc/"
+        },
+        {
+          "quote": "There is secure underground parking in Crystal Residence Dubai.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "Covered Parking listed among building amenities",
+          "source": "https://famproperties.com/reviews/crystal-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots ... pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "JVC embraces a pet-friendly outlook; cats and small/medium dogs preferred in multi-residential buildings (landlord approval required, max 1-2 pets per unit)",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock concierge service ... 24-hour security with CCTV surveillance",
+          "source": "https://www.bayut.com/buildings/crystal-residence-jvc/"
+        },
+        {
+          "quote": "The building has on-site maintenance, 24-hour security as well as CCTV surveillance.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the prime location in jvc, just cross a road to reach everything in circle mall, close to all exits and garden",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "Everything you need is pretty much around you. So many food options, salons, small shops ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "Circle Mall is just a 3 to 5-minute walk from Crystal Residence.",
+          "source": "https://keltandcorealty.com/property/crystal-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+        },
+        {
+          "quote": "top educational institutions such as JSS International School nearby",
+          "source": "https://www.bayut.com/buildings/crystal-residence-jvc/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + tam olanak",
+      "body": "2018 yapımı, kapalı yer altı otoparkı, havuz, spor salonu, resepsiyon, 7/24 güvenlik, kapalı devre kamera ve merkezi soğutma (Empower) emlak sitelerinde teyitli.",
+      "source_url": "https://www.bayut.com/buildings/crystal-residence-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı konum",
+      "body": "Circle Mall'a yürüme mesafesi (3-5 dk), market/kafe/dükkanlar yakın; JVC yeşil ve yürünebilir, kedi/köpek dostu bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgede yoğun trafik ve inşaat",
+      "body": "Sakinler JVC giriş-çıkışlarında sabah-akşam ağır trafik ve süregelen inşaatlardan şikayetçi; çıkışlar dar.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-crystal-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel doğrulanmış yorum az",
+      "body": "PF puanı (4,9) çoğunlukla bölge geneli yorumlardan; koku/böcek ve otopark kalitesine dair binaya özel doğrulanmış sakin geri bildirimi bulunamadı — gezide yerinde kontrol şart.",
+      "source_url": "https://famproperties.com/reviews/crystal-residences"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06647491455078,
+    "lng": 55.214534759521484
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/myra-real-estate-developments\">Myra Real Estate Developments</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/crystal-residence",
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

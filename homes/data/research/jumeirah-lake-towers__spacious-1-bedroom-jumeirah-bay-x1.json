@@ -1,0 +1,176 @@
+{
+  "building_name": "Jumeirah Bay X1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T19:25:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-spacious-1-bedroom-jumeirah-bay-x1.html",
+    "websearch_queries": [
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" reddit dubai apartment review",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" dubai expat forum review",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" \"site:youtube.com\" tour review",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" dubai living tenant review pros cons",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" Jumeirah Lake Towers parking elevator noise",
+      "\"Spacious 1 Bedroom | Jumeirah Bay X1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 4.6,
+    "gym_pool": 3.9,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.9,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.9
+  },
+  "recommendation": "Bu bina iş yerinize (Mazaya BB1, JLT) çok yakın — aynı bölgede, yürüme mesafesinde. Yorum sitesinde puanı yüksek görünüyor (10 değerlendirme, 5 üzerinden 4.2) ve sakinler dairelerin JLT'deki diğer binalara göre büyük olmasını çok övüyor: 'JLT'nin gerçekten iyi binalarından biri, daire boyutlarına bayıldım.' Güvenlik ve resepsiyon personeli ('Dubai'deki en iyi personel') tutarlı şekilde olumlu anılıyor. Bina kedi/köpek izinli; JLT'nin kendisi göl çevresi yürüyüş yolları ve köpek parkıyla evcil hayvan dostu bir bölge.\n\nAncak ciddi bir uyarı var: koku ve böcek şikayetleri birden fazla yıl boyunca tekrar etmiş. Bir sakin 'koku ve böcek sorunu var' demiş (2015), başka biri 'tuvaletten çok kötü koku geliyor' (2024) diye yazmış, yorum sitesi de 'alt katlarda çok fazla böcek, küf ve soğutma sorunu var, dikkat edin' uyarısı koymuş. Su tesisatı sızıntıları (banyo/mutfak boruları taşındığı günden beri sızıyor) ve drenaj kokusu raporları bina için en büyük risk.\n\nİkinci sorun otopark: 'otopark berbat', 'hafta içi otopark imkansız' ve misafir otoparkı sadece 3 saatle sınırlı diye şikayetler var. Ayrıca 20-41. katlar için sadece 2 asansör atanmış ve biri sık sık bozuk; spor salonu ve lobi yaklaşık bir yıl kapalı kalmış. Daireler genelde 'fiyatına göre pahalı' bulunuyor. Gezi sırasında alt kat yerine üst katları tercih edin ve mutlaka tuvalet/mutfak drenajını koklayın.",
+  "overall_assessment": "Jumeirah Bay X1, iş yerinize aynı bölgede olması, geniş daireleri ve güçlü güvenlik/resepsiyon hizmetiyle cazip; yorum puanı da yüksek (4.2/5). Fakat koku-böcek-küf şikayetleri 2014'ten 2024'e kadar tekrar etmiş, su tesisatı sızıntıları ve alt katlarda böcek/küf raporları var; ayrıca otopark sıkışık ve yüksek katlarda asansör darboğazı yaşanıyor. Evcil hayvan izinli olması artı, ama koku/böcek riski bina için temel eleyici nokta — gezi öncesi mutlaka yerinde drenaj ve kat seviyesi kontrolü gerekir.",
+  "developer": "Mismak Properties",
+  "year_completed": 2009,
+  "developer_year": "Mismak Properties (2009). 41 katlı, 376 daireli, 164 m yüksekliğinde residential kule; JLT Cluster X.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "parking is terrible (Lyra, Jan 2024); parking is impossible during weekdays (Ane, Sept 2014); guest parking only allowed for 3 hours",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "Guest Parking: 3.9/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        },
+        {
+          "quote": "Dedicated basement spaces for residents; guest parking available",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Most units in Jumeirah Bay X1 include pet-friendly policies",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-lake-towers-jlt/jumeirah-bay-x1/"
+        },
+        {
+          "quote": "JLT is one of the most popular pet-friendly places in Dubai, with wide pathways around the lake to walk your pets and a JLT Dog Park",
+          "source": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "there's a smell and bug problem (Penny, Feb 2015); very bad smell coming from the toilet (Lyra, Jan 2024)",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        },
+        {
+          "quote": "Pay attention on low room floor. There is a lot of insects, problem with mold and chiller.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        },
+        {
+          "quote": "bathroom and kitchen pipes were leaking from day 1...one year later they are still leaking",
+          "source": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service for residents and visitors; 24-hour gated security",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        },
+        {
+          "quote": "Staff/Security: 4.6/5; staff is the best among all of dubai",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JLT is one of the fastest growing business and residential communities in Dubai consisting of many man-made lakes as well as shopping malls, schools, restaurants and entertainment hubs",
+          "source": "https://www.bayut.com/buildings/jumeirah-bay-x-1/"
+        },
+        {
+          "quote": "Peace and Quiet: 3.9/5; Traffic Accessibility: 3.9/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tekrarlayan koku ve böcek şikayetleri (2015-2024)",
+      "body": "Birden fazla sakin yıllar boyunca koku ve böcek sorunu bildirmiş: 'koku ve böcek sorunu var' (2015), 'tuvaletten çok kötü koku geliyor' (2024). Yorum sitesi alt katlarda böcek, küf ve soğutma sorunu uyarısı koymuş. 3 kedili hane için kritik risk — gezi öncesi yerinde koklama şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Su tesisatı sızıntısı / drenaj sorunu",
+      "body": "Banyo ve mutfak borularının taşındığı ilk günden itibaren sızdığı, bir yıl sonra hala sızdığı raporlanmış. Drenaj kaynaklı koku riski.",
+      "source_url": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sıkışık + üst katlarda asansör darboğazı",
+      "body": "'Otopark berbat', 'hafta içi imkansız', misafir otoparkı 3 saatle sınırlı. 20-41. katlar için sadece 2 asansör var ve biri sık sık bozuk; spor salonu ve lobi yaklaşık bir yıl kapalı kalmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/8344/jlt-cluster-x-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + güçlü güvenlik/resepsiyon",
+      "body": "Sakinler dairelerin JLT'deki diğer binalara göre büyük olmasını çok övüyor; güvenlik ve resepsiyon personeli tutarlı şekilde olumlu anılıyor (5 üzerinden 4.6). 24 saat resepsiyon ve güvenlik mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-x-jumeirah-bay-x1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + iş yerine çok yakın",
+      "body": "Bina çoğu dairesinde evcil hayvan izinli; JLT göl çevresi yürüyüş yolları ve köpek parkıyla evcil hayvan dostu. Ayrıca iş yeriniz (Mazaya BB1) aynı JLT bölgesinde — yürüme mesafesinde.",
+      "source_url": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080172629912,
+    "lng": 55.152325604903
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.583,
+    "scores_mean": 3.2,
+    "pf_mean": 4.157,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 10,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

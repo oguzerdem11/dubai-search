@@ -1,0 +1,191 @@
+{
+  "building_name": "Iris Blue",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:50:09Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html",
+    "websearch_queries": [
+      "\"Iris Blue\" Dubai Marina review smell pest cockroach mold",
+      "\"Iris Blue\" reddit dubai apartment review",
+      "\"Iris Blue\" dubai expat forum review",
+      "\"Iris Blue\" \"site:youtube.com\" tour review",
+      "\"Iris Blue\" Dubai Marina maintenance management complaint",
+      "\"Iris Blue\" dubai living tenant review pros cons",
+      "\"Iris Blue\" Dubai Marina parking elevator noise",
+      "\"Iris Blue\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.9,
+    "gym_pool": 4.0,
+    "child_friendly": 4.5,
+    "peace_and_quiet": 4.1,
+    "traffic_accessibility": 4.7,
+    "guest_parking": 3.6
+  },
+  "recommendation": "Marina'nın trafiksiz, kolay giriş-çıkışlı bir köşesinde, Grosvenor House Oteli'nin yanında, su manzaralı 33 katlı eski bir kule. Sakinler konumu ve manzarayı çok övüyor; güvenlik ve resepsiyon personeli puanı çok yüksek (5 üzerinden 4.9). Bir sakin 'Marina'nın en iyi kulelerinden, otopark hep var, misafir otoparkı çok kolay, manzara kapanmıyor, güvenlik çok yardımcı, daireler bakımlı' diyor. Otopark yer altında değil — bir sakin bunu artı sayıyor çünkü 'lastik kokusu olmuyor'. Her daireye 2 otopark yeri veriliyor.\n\nAma dikkat edilmesi gereken ciddi noktalar var. Bina eski (2008) ve bir sakin açıkça 'su sızıntısı ve dolayısıyla küf düzenli bir sorun' diyor — bu üç kediniz ve sağlık açısından gezide mutlaka koklanması/kontrol edilmesi gereken bir uyarı. Ayrıca gürültü şikayetleri tekrarlıyor: Grosvenor House otelinin servis alanındaki klima sistemi, tekne partileri ve yakındaki inşaat tozu/gürültüsü. Ses yalıtımı zayıf olarak tarif edilmiş. Spor salonu küçük ve eski (paslı aletler, ikisi çalışıyor), asansör kapıları çok hızlı kapanıyor ve sensör sorunu var.\n\nÖzetle: konum, manzara ve güvenlik güçlü; ama küf/su sızıntısı ve gürültü gezide bizzat doğrulanmadan karar verilmemeli. Daire seçimi (otele bakmayan cephe) büyük fark yaratır.",
+  "overall_assessment": "Iris Blue, Dubai Marina'nın trafiksiz bölümünde, su manzaralı, güvenlik ve konum açısından güçlü ama yaşı (2008) nedeniyle bakım sorunları olan bir kule. PF puanı 4.3/5 (12 yorum) ve personel/güvenlik 4.9 ile çok iyi; ancak su sızıntısı + küf 'düzenli sorun' olarak, otel klima ve tekne partisi gürültüsü ve küçük/paslı spor salonu sıkça şikayet ediliyor. Kedi sahibi bir hane için küf ve gürültü gezide bizzat kontrol edilmeli.",
+  "developer": "Sheth Estate International",
+  "year_completed": 2008,
+  "developer_year": "Sheth Estate International (2008, teslim ~2010)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "they always have parking and guest parking is very easy ... no obstruction",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+        },
+        {
+          "quote": "Each apartment gets two parking spaces; Car park is not underground, will not be poisoned with rubber smell.",
+          "source": "https://flatreviews.com/dubai/reviews/3133/iris-blue-resident-reviews"
+        },
+        {
+          "quote": "Covered parking available, reserved parking spots depending on apartment type; 4 floors of car parking.",
+          "source": "https://www.bayut.com/buildings/iris-blue/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The tower is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/iris-blue/"
+        },
+        {
+          "quote": "Iris Blue is a pet-friendly tower.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is rather old; Water dripping and hence mold is a regular thing.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+        },
+        {
+          "quote": "equipment above the ceiling needing constant repairs, with water dripping and mold being a regular issue",
+          "source": "https://www.bayut.com/buildings/iris-blue/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Security staff are very helpful and super nice",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+        },
+        {
+          "quote": "24-hour security; staff/security score 4.9/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+        },
+        {
+          "quote": "Best part of Marina without traffic and quickly connected to main points of interest.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+        },
+        {
+          "quote": "Desirable waterfront location next to Grosvenor House Hotel, ground floor cafes and restaurants.",
+          "source": "https://www.bayut.com/buildings/iris-blue/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents from all over the globe; recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+        },
+        {
+          "quote": "Child friendly score 4.5/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Hem emlak sitesi hem PF Iris Blue'yu kedi/köpek izinli olarak teyit ediyor. 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/iris-blue/"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark bol ve yer altında değil",
+      "body": "Her daireye 2 otopark yeri, misafir otoparkı kolay. Otopark yer altında olmadığı için sakinler 'lastik/garaj kokusu yok' diyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3133/iris-blue-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenlik ve personel çok güçlü",
+      "body": "PF personel/güvenlik puanı 4.9/5. Sakinler güvenliği 'çok yardımcı ve çok nazik' diye övüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+    },
+    {
+      "kind": "red",
+      "title": "Su sızıntısı ve küf 'düzenli sorun'",
+      "body": "Bir sakin binanın eski olduğunu ve 'su sızıntısı dolayısıyla küfün düzenli bir sorun' olduğunu söylüyor. Gezide tavanları/duvarları kontrol edin, daireyi koklayın.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü: otel kliması + tekne partileri + zayıf ses yalıtımı",
+      "body": "Grosvenor House otelinin servis alanı klima sistemi, tekne partileri ve yakındaki inşaat gürültü yaratıyor. Ses yalıtımı zayıf tarif edilmiş; otele bakan cephe balkonu kullanılamıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-iris-blue"
+    },
+    {
+      "kind": "red",
+      "title": "Küçük/eski spor salonu + asansör sensör sorunu",
+      "body": "Spor salonu küçük, aletler paslı (6 kardiyo aletinden ikisi çalışıyor). Asansör kapıları çok hızlı kapanıyor, sensör ayarı sorunlu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-iris-blue.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0853214263916,
+    "lng": 55.144805908203125
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.22,
+    "scores_mean": 4.167,
+    "pf_mean": 4.3,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

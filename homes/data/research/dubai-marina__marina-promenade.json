@@ -1,0 +1,157 @@
+{
+  "building_name": "Marina Promenade",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T10:22:53Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade.html",
+    "websearch_queries": [
+      "\"Marina Promenade\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Promenade\" reddit dubai apartment review",
+      "\"Marina Promenade\" dubai expat forum review",
+      "\"Marina Promenade\" \"site:youtube.com\" tour review",
+      "\"Marina Promenade\" Dubai Marina maintenance management complaint",
+      "\"Marina Promenade\" dubai living tenant review pros cons",
+      "\"Marina Promenade\" Dubai Marina parking elevator noise",
+      "\"Marina Promenade\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Promenade, Emaar'ın 2008'de tamamladığı, Marina yürüyüş yolunun (Marina Walk) tam üzerinde konumlanan altı kuleli bir kompleks (Attessa, Aurora, Beauport, Delphine, Paloma, Shemara — toplam yaklaşık 846 daire). Kuleler 23 ile 39 kat arasında değişiyor. Konum olarak Marina'nın en canlı ve en çok talep gören noktalarından biri; restoranlar, kafeler, tramvay durağı (JBR 2) ve sahil hemen ayağınızın altında. Emaar yapımı olması ve bölge yönetiminin Emaar Community Management tarafından yürütülmesi, bakım açısından genelde güven veren bir işaret.\n\nEN ÖNEMLİ UYARI: Emlak sitesi Bayut'un bina rehberi açıkça 'Marina Promenade evcil hayvana izin vermiyor' diyor. 3 kediniz olduğu için bu bina sizin açınızdan ciddi risk taşıyor — taşınmadan önce bina yönetimine (Emaar Community Management) yazılı olarak teyit ettirmeden ilerlemeyin.\n\nİyi yanları: kapalı/tahsisli kapalı otopark, 7/24 resepsiyon + güvenlik + kapalı devre kamera, dört havuz, spor salonu, sauna, squash/badminton kortları, kütüphane ve merkezi soğutma (district cooling) sistemi var. Olumsuz yan: bina özelinde sakin yorumu çok az — PropertyFinder'da binaya özel detaylı yorum yok, çoğu yorum genel Dubai Marina hakkında. Bu yüzden koku/böcek gibi konularda binaya özel güçlü bir kanıt bulunamadı; gezide bizzat kontrol şart.",
+  "overall_assessment": "Emaar'ın 2008'de teslim ettiği, Marina yürüyüş yolu üzerindeki prestijli altı kuleli kompleks. Konum ve olanaklar çok güçlü, bakım Emaar standardında; ancak Bayut'a göre evcil hayvana izin verilmiyor — 3 kedili hane için eleyici nitelikte bir risk. Bina özelinde sakin yorumu az olduğundan koku/böcek konusunda kesin yargı için saha kontrolü gerekiyor.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dedicated covered parking for residents. Visitors must use nearby paid-parking lots, with Green Parking – Bahar Car Park being the closest option (7-minute walk away).",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "All listed property transactions include 'Yes' for parking availability.",
+          "source": "https://propsearch.ae/dubai/marina-promenade"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Promenade does not allow pets.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "Dubai Marina does not have many parks for pets... not all residential towers are pet-friendly. You should check with your landlord regarding pet policies.",
+          "source": "https://www.propertyfinder.ae/blog/pros-cons-living-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and security with CCTV; High-speed elevators; Lobby connected by landscaped podium.",
+          "source": "https://www.bayut.com/buildings/marina-promenade/"
+        },
+        {
+          "quote": "Connected by landscaped podium leading to Marina walkway; business lounges; day care centre.",
+          "source": "https://propsearch.ae/dubai/marina-promenade"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour. This community has great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade.html"
+        },
+        {
+          "quote": "Connected by landscaped podium leading to Marina walkway; adjacent to JBR Station 2 of the Dubai Tram system.",
+          "source": "https://propsearch.ae/dubai/marina-promenade"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... Marina Walk is a genuine highlight.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-promenade.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-promenade"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı",
+      "body": "Emlak sitesi Bayut'a göre Marina Promenade evcil hayvana izin vermiyor. 3 kedili hane için eleyici risk — bina yönetimine yazılı teyit ettirilmeden ilerlenmemeli.",
+      "source_url": "https://www.bayut.com/buildings/marina-promenade/"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı + güçlü olanaklar",
+      "body": "Emaar Properties tarafından 2008'de tamamlandı; 4 havuz, spor salonu, sauna, squash/badminton, kütüphane, 7/24 resepsiyon + güvenlik + kapalı devre kamera ve merkezi soğutma (district cooling) sistemi mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-promenade/"
+    },
+    {
+      "kind": "green",
+      "title": "Birinci sınıf konum",
+      "body": "Marina yürüyüş yolunun (Marina Walk) tam üzerinde, JBR tramvay durağına bitişik; restoran, kafe ve sahil ayak mesafesinde — bölgenin en canlı noktalarından.",
+      "source_url": "https://propsearch.ae/dubai/marina-promenade"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.80 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

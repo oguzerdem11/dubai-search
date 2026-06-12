@@ -1,0 +1,187 @@
+{
+  "building_name": "Summer 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:46:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-summer-1.html",
+    "websearch_queries": [
+      "\"Summer 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Summer 1\" reddit dubai apartment review",
+      "\"Summer 1\" dubai expat forum review",
+      "\"Summer 1\" \"site:youtube.com\" tour review",
+      "\"Summer 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Summer 1\" dubai living tenant review pros cons",
+      "\"Summer 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Summer 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Summer 1, Jumeirah Village Circle bölgesindeki Seasons Community Summer kümesinde, 2013-2014'te Ishraqah firması tarafından yapılmış 5 katlı alçak bir bina. Toplam 300 daire ve 7 dükkanlık bir küme; kapalı otopark (daire başına en az 1 yer), havuz, sauna, buhar odası, spor salonu, çocuk oyun alanı, kapalı devre kamera ve merkezi soğutma var. Resmi olarak kedi/köpek izinli bir topluluk olarak geçiyor.",
+  "overall_assessment": "PropertyFinder yorum sayfasında bu binaya ait yorum bulunamadı; FlatReviews'te Seasons Community Summer için tek bir değerlendirme var ve o da 1/5 ile çok olumsuz: balkon giderlerinin sürekli tıkanması ve yağmurda su basması, bina yönetiminin acil durumlarda yardımcı olmaması şikayet edilmiş. JVC genelinde ise yeşil, yürünebilir ve aile/çiftler için uygun bir bölge olarak öne çıkıyor; ancak otopark yetersizliği ve trafik sık tekrarlanan şikayetler. Drenaj/su basması sinyali nedeniyle koku-böcek riski temkinli puanlandı. Bina hakkında doğrudan kanıt zayıf olduğundan gezide yerinde teyit kritik.",
+  "developer": "Ishraqah (Seasons Development Ltd)",
+  "year_completed": 2013,
+  "developer_year": "Ishraqah / Seasons Development Ltd (2013-2014 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered spaces provided (minimum one per unit)",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "there are not enough parking spaces, so people park all over the place, which makes the place look messy and crowded",
+          "source": "https://www.bayut.com/area-guides/seasons-community/"
+        },
+        {
+          "quote": "Parking rated 1 star by resident",
+          "source": "https://flatreviews.com/dubai/reviews/1406/seasons-community-summer-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet Policy: Pet-friendly community",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "townhouses feature a personal garden, making them ideal for households with kids or pets; pets are allowed at this property",
+          "source": "https://www.bayut.com/area-guides/seasons-community/"
+        },
+        {
+          "quote": "JVC praised as green, walkable, dog-friendly with parks almost every kilometre",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "recurring balcony drain clogs that caused water flooding during rain, despite multiple complaints with no action taken",
+          "source": "https://flatreviews.com/dubai/reviews/1406/seasons-community-summer-resident-reviews"
+        },
+        {
+          "quote": "cockroach populations that built up in UAE drainage infrastructure during summer begin dispersing back into living areas through floor drains",
+          "source": "https://saniservice.com/blog/seasonal-pest-patterns-in-the/"
+        },
+        {
+          "quote": "Some residents report leaking ceilings on upper floors, poorly sealed windows leading to humidity buildup",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Concierge: Guest relaxation areas in building lobbies; CCTV security; maintenance staff",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "Building Services: Two elevators per building; CCTV security",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "easy, comfortable vibe with something always going on but never feeling too busy; green and walkable with parks almost every kilometre",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-1"
+        },
+        {
+          "quote": "300 apartments and 7 retail outlets in the cluster",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "If you are single, or a couple without children, then JVC Seasons Community is a great place to be. It is good value for money and the apartments are decent sized with balconies.",
+          "source": "https://www.bayut.com/area-guides/seasons-community/"
+        },
+        {
+          "quote": "ideal for households with kids or pets",
+          "source": "https://www.bayut.com/area-guides/seasons-community/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenaj/su basması şikayeti",
+      "body": "FlatReviews'teki tek değerlendirme (1/5, Ocak 2023): balkon giderleri sürekli tıkanıyor, yağmurda su basıyor; bina yönetimi acil durumlarda yardımcı olmuyor. Drenaj sorunu koku/böcek riskini artırır.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1406/seasons-community-summer-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark yetersizliği",
+      "body": "Topluluk genelinde otopark sayısının yetersiz olduğu, sakinlerin her yere park ettiği şikayet ediliyor.",
+      "source_url": "https://www.bayut.com/area-guides/seasons-community/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Seasons Community Summer resmi olarak kedi/köpek izinli bir topluluk; kümede yeşil alan ve çocuk oyun alanı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/summer-cluster/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar geniş",
+      "body": "Havuz, sauna, buhar odası, spor salonu, kapalı otopark, merkezi soğutma, kapalı devre kamera; düşük katlı (5 kat) sakin küme.",
+      "source_url": "https://www.bayut.com/buildings/summer-cluster/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059648513793945,
+    "lng": 55.20188903808594
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

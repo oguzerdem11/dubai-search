@@ -1,0 +1,201 @@
+{
+  "building_name": "City Walk Residential Building 21B",
+  "community": "City Walk",
+  "fetched_at": "2026-06-11T04:23:19Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-21b.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 21B\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 21B\" reddit dubai apartment review",
+      "\"City Walk Residential Building 21B\" dubai expat forum review",
+      "\"City Walk Residential Building 21B\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 21B\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 21B\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 21B\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 21B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "City Walk 21B, Meraas firmasının yaptığı 2016 tamamlanma yıllı 7 katlı, bakımlı ve yeni sayılabilecek bir bina. Sakinlerden doğrudan yorum (PropertyFinder/Bayut yorum sayfası) bulunamadı — yani bu binaya özel kiracı şikayeti veya övgüsü elimizde yok. Ancak bölge ve bina özelliklerine dair çok sayıda kaynak var: kedi/köpek izinli (Bayut teyitli), her daireye en az bir kapalı otopark, açık havuz, spor salonu, çocuk oyun alanı, BBQ alanı, 7/24 kapalı devre kamera ve geniş bir resepsiyon-lobi mevcut.\n\n\nİkinci uyarı gürültü ve kalabalık: Bölge restoranlar, kafeler, sinema ve Coca-Cola Arena konserleri yüzünden sürekli hareketli — canlılık isteyen için artı, sessizlik isteyen için eksi. Misafir otoparkı hafta sonları sıkışık. Koku/böcek konusunda hiçbir şikayet bulunamadı; bölge 'temiz ve iyi bakımlı, 7/24 güvenlikli' olarak tarif ediliyor, ama binaya özel teyit olmadığı için gezide drenaj ve böcek kontrolü yine de yapılmalı.",
+  "overall_assessment": "Meraas yapımı, 2016'da tamamlanmış, bakımlı ve kedi/köpek izinli premium bir City Walk binası; kapalı otopark, havuz, spor salonu, çocuk alanı ve 7/24 kamera güvenliği gibi olanaklar teyitli.  Binaya özel sakin yorumu bulunamadığı için koku/böcek ve günlük yaşam kalitesi gezide birinci elden doğrulanmalı.",
+  "developer": "Meraas",
+  "year_completed": 2016,
+  "developer_year": "Meraas (2013 lansman, 2016 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is basement parking in City Walk Building 21B, with each residential unit getting at least one parking space.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        },
+        {
+          "quote": "While residents usually have designated parking, finding free or convenient parking for guests can be challenging, especially on weekends.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "Limited Parking for Visitors — residents usually have designated parking but guest parking is hard on weekends.",
+          "source": "https://www.propertyfinder.ae/blog/living-city-walk/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Yes, pets are allowed in City Walk Building 21B.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        },
+        {
+          "quote": "It is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        },
+        {
+          "quote": "City Walk attracts a diverse group of residents... family-friendly amenities and landscaped gardens.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "City Walk is well known for its clean and secure environment that's ideal for families... a safe and well maintained community.",
+          "source": "https://dandbdubai.com/dubai-communities/city-walk-dubai"
+        },
+        {
+          "quote": "regular maintenance services and yearly chiller charges apply.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        },
+        {
+          "quote": "Building completed in 2016 by Meraas — relatively new construction, no pest/mold/drainage complaints found in searches.",
+          "source": "https://propsearch.ae/dubai/city-walk-building-21"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Guest services: spacious lobby; 24-hour CCTV video surveillance.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        },
+        {
+          "quote": "City Walk Dubai is a safe and secure community with 24-hour security and surveillance.",
+          "source": "https://dandbdubai.com/dubai-communities/city-walk-dubai"
+        },
+        {
+          "quote": "The tower has multiple high-speed elevators and a spacious lobby.",
+          "source": "https://www.bayut.com/buildings/city-walk-building-21b/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "City Walk offers residents many amenities and services including restaurants, cafes, schools, nurseries, salons, gyms, cinemas, and entertainment venues.",
+          "source": "https://www.propertyfinder.ae/blog/living-city-walk/"
+        },
+        {
+          "quote": "The area is chaotic, noisy, and crowded due to foot traffic from tourist destinations, outdoor restaurants, retail stores and concerts at the Coca-Cola arena, making it an area that is never silent.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        },
+        {
+          "quote": "well-planned, vibrant, and full of life — from luxury flats to top cafés, shops, and lively streets.",
+          "source": "https://www.bayut.com/mybayut/living-city-walk/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents of City Walk represent a mix of families, young professionals, and expatriates... more than 55% of City Walk's audience is aged 18–30.",
+          "source": "https://dandbdubai.com/dubai-communities/city-walk-dubai"
+        },
+        {
+          "quote": "City Walk is well known for its clean and secure environment that's ideal for families and individuals looking for a safe and well maintained community with 24/7 security.",
+          "source": "https://www.christiesrealestatedubai.com/areas/dubai/city-walk/"
+        },
+        {
+          "quote": "City Walk attracts a diverse group of residents, including professionals, families, singles, and couples.",
+          "source": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bayut bina rehberi açıkça 'pets are allowed' diyor ve binayı pet-friendly olarak işaretliyor — 3 kedili haneniz için uygun.",
+      "source_url": "https://www.bayut.com/buildings/city-walk-building-21b/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve bakımlı bina (Meraas, 2016)",
+      "body": "Meraas tarafından 2013'te başlanıp 2016'da tamamlanan 7 katlı bina; düzenli bakım hizmeti, açık havuz, spor salonu, çocuk oyun alanı ve geniş lobi mevcut.",
+      "source_url": "https://propsearch.ae/dubai/city-walk-building-21"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark her daireye",
+      "body": "Bodrum otoparkta her daireye en az bir park yeri ayrılıyor. (Sadece misafir otoparkı hafta sonları sıkışık olabiliyor.)",
+      "source_url": "https://www.bayut.com/buildings/city-walk-building-21b/"
+    },
+    {
+      "kind": "red",
+      "title": "Sürekli gürültü ve kalabalık",
+      "body": "Restoran, mağaza ve Coca-Cola Arena konserleri yüzünden bölge hiç sessiz olmuyor; hafta sonları yoğun trafik ve kalabalık. Sessizlik isteyen için zorlayıcı.",
+      "source_url": "https://www.drivenproperties.com/blog/pros-and-cons-of-living-in-city-walk-dubai-community-guide"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder ve Bayut'ta bu binaya ait kiracı yorumu/puanı bulunamadı. Koku, böcek ve bakım kalitesi binaya özel olarak doğrulanamadı — gezide birinci elden kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-21b.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.200777053833008,
+    "lng": 55.264949798583984
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

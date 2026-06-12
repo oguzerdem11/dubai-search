@@ -1,0 +1,207 @@
+{
+  "building_name": "Lake Terrace",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:50:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-terrace.html",
+    "websearch_queries": [
+      "\"Lake Terrace\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Lake Terrace\" reddit dubai apartment review",
+      "\"Lake Terrace\" dubai expat forum review",
+      "\"Lake Terrace\" \"site:youtube.com\" tour review",
+      "\"Lake Terrace\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Lake Terrace\" dubai living tenant review pros cons",
+      "\"Lake Terrace\" Jumeirah Lake Towers parking elevator noise",
+      "\"Lake Terrace\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 4.4,
+    "gym_pool": 4.1,
+    "child_friendly": 3.9,
+    "peace_and_quiet": 4.1,
+    "traffic_accessibility": 4.1,
+    "guest_parking": 2.9
+  },
+  "recommendation": "Lake Terrace, JLT Cluster D'de göl manzaralı 40 katlı bir kule (DAMAC, 2008). Konum çok güçlü: JLT metrosu binanın hemen önünde, göl çevresinde yürüyüş parkuru, restoranlar, marketler ve kedi/köpek izinli bir mahalle ortamı var. Yorum sitelerinde genel puan iyi (3.9/5, 8 değerlendirme); havuz, spor salonu ve güvenlik personeli övülüyor.\n\nAncak bizim için kritik olan koku ve böcek tarafında ciddi şikayetler var. 7 yıldır oturan bir sakin 'sürekli su sızıntısı ve böcekler', 'yazın nem %85'in çok üstüne çıkıyor ve duvarlarda küf oluşuyor' diyor; başka bir yorumda 'lağım kokusu var' geçiyor. Duvarların ince olduğu ve bina yönetiminin (LOAMS) şikayetleri takip etmediği de söyleniyor. 3 kedili bir hane için küf + böcek + lağım kokusu kombinasyonu yüksek risk.\n\nİkinci sorun otopark: misafir otoparkı puanı düşük (2.9/5). Sakinler 'daire başına tek otopark hakkı veriliyor, ziyaretçi için yer yok' ve 'otopark sorunlarını düzeltmeliler' diyor. Konum ve olanaklar cazip olsa da, koku/böcek/küf şikayetleri nedeniyle gezide bunları yerinde mutlaka kontrol etmek şart.",
+  "overall_assessment": "Lake Terrace, mükemmel konum (metro önde, göl manzarası, canlı JLT mahallesi) ve iyi olanaklarla (havuz, spor salonu, sauna, güvenlik) öne çıkan ama bina kalitesinde zayıf kalan bir kule. En büyük zafiyet koku/böcek tarafında: yüksek nem kaynaklı küf, su sızıntısı, böcek ve lağım kokusu şikayetleri var; bu da 3 kedili hane için eleyici risk oluşturuyor. Otoparkta da daire başına tek yer ve misafir otoparkı yokluğu sorun. Konumu seven biri için cazip görünse de, gezide nem/küf/koku ve otopark hakkı net teyit edilmeden ilerlenmemeli.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2008,
+  "developer_year": "DAMAC Properties (2008) — 40 katlı, 544 daire, JLT Cluster D, Almas East gölü manzaralı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Misafir otoparkı puanı 2.9/5 (en düşük kategori).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        },
+        {
+          "quote": "had to pay for parking access and no parking for visitors / The only problem is the parking space, the building gives you only one access",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        },
+        {
+          "quote": "They should fix the parking issues.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/lake-terrace/"
+        },
+        {
+          "quote": "it's also pet friendly ... This is the best dog-friendly communities in Dubai (JLT geneli, iki köpek parkı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-terrace.html"
+        },
+        {
+          "quote": "Reviewers highlighted community vibe, pet-friendliness, dining options as strengths.",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Constant water leaks, and bugs ... humidity issues way above 85 percent most of the summer causing mold to grow on walls.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        },
+        {
+          "quote": "there is sewage smell ... There is in general a sewage problem and smell in most Dubai buildings.",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        },
+        {
+          "quote": "bad construction and cheap materials causing humidity issues way above 85 percent ... causing mold to grow on walls.",
+          "source": "https://www.bayut.com/buildings/lake-terrace/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services, security services, lobby mevcut.",
+          "source": "https://www.bayut.com/buildings/lake-terrace/"
+        },
+        {
+          "quote": "Staff/Security puanı 4.4/5 (en yüksek kategori).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        },
+        {
+          "quote": "The management staff are very polite.",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks ... lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-terrace.html"
+        },
+        {
+          "quote": "metro station directly in front; lake area has many places to eat and good shops.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        },
+        {
+          "quote": "Proximity to metro, supermarket, parks and restaurants within walking distance.",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-terrace.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+        },
+        {
+          "quote": "Community vibe, pet-friendliness ve dining options sakinlerce övülüyor.",
+          "source": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf, nem ve böcek şikayeti",
+      "body": "7 yıldır oturan bir sakin yazın nemin %85'in üstüne çıktığını ve duvarlarda küf oluştuğunu, sürekli su sızıntısı ve böcek olduğunu yazıyor. 3 kedili hane için yüksek risk — gezide duvar diplerini ve banyo/mutfak köşelerini küf açısından kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+    },
+    {
+      "kind": "red",
+      "title": "Lağım kokusu şikayeti",
+      "body": "Bir sakin binada lağım kokusu olduğunu belirtiyor. Drenaj/sifon kokusunu gezi sırasında banyo ve mutfakta koklayarak teyit et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark kısıtlı, misafir yeri yok",
+      "body": "Misafir otoparkı puanı düşük (2.9/5). Daire başına yalnızca bir otopark hakkı veriliyor, ziyaretçi için yer yok. Otopark hakkını kira sözleşmesinde net teyit ettir.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yönetimi (LOAMS) yavaş",
+      "body": "Sakinler bina yönetiminin şikayetleri takip etmediğinden ve duvarların ince olduğundan yakınıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-lake-terrace.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina kedi/köpek izinli; JLT geneli iki köpek parkı ve göl çevresi yürüyüş parkuruyla evcil hayvan dostu bir mahalle.",
+      "source_url": "https://www.bayut.com/buildings/lake-terrace/"
+    },
+    {
+      "kind": "green",
+      "title": "Metro önde, canlı konum, iyi olanaklar",
+      "body": "JLT metrosu binanın hemen önünde; göl manzarası, havuz, spor salonu, sauna ve güvenlik personeli sakinlerce övülüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2641/lake-terrace-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069929122924805,
+    "lng": 55.14102554321289
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.771,
+    "scores_mean": 3.667,
+    "pf_mean": 3.929,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 8,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

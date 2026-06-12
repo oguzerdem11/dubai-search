@@ -1,0 +1,189 @@
+{
+  "building_name": "Reef Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:36Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-reef-residence.html",
+    "websearch_queries": [
+      "\"Reef Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Reef Residence\" reddit dubai apartment review",
+      "\"Reef Residence\" dubai expat forum review",
+      "\"Reef Residence\" \"site:youtube.com\" tour review",
+      "\"Reef Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Reef Residence\" dubai living tenant review pros cons",
+      "\"Reef Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Reef Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 14
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": 3.4,
+    "gym_pool": 4.0,
+    "child_friendly": 4.4,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": 4.3
+  },
+  "recommendation": "Reef Residence, JVC'nin (Jumeirah Village Circle) en beğenilen kulelerinden biri olarak öne çıkıyor; PropertyFinder yorum sitesinde 3.9/5 puan (14 değerlendirme). Sakinlerin çoğu daireleri 'çok ferah' buluyor: 2 yatak odalı dairelerde 4 banyo, hizmetli odası, her odada 2 gömme dolap ve golf/şehir manzarası öven yorumlar var. Bina içinde 7/24 market, kadın kuaförü, erkek berberi ve veteriner kliniği bulunması günlük hayatı kolaylaştırıyor diye övülüyor. Spor salonu modern ve temiz, havuz ve 4. katta çocuk oyun + mangal alanı aileler tarafından seviliyor.\n\nAncak ciddi bir uyarı var: bir sakin yönetimi 'berbat, profesyonellikten uzak ve tamamen dağınık' diye tanımlamış; sözleşmede olmayan soğutma (chiller) ücretlerinin sonradan tahsil edilmeye çalışıldığı şikayetleri var. Daha da önemlisi, çöp bacasına yakın dairelerde çöp kokusu sorunu ve dört asansörden bir-ikisinin sürekli bozuk olduğu bildiriliyor. Bina yanındaki inşaat zaman zaman gürültüye yol açıyor (geçici).\n",
+  "overall_assessment": "Reef Residence, 2017'de tamamlanmış 38 katlı, 378 daireli bir kule. Ferah daireler, bina içi olanaklar (7/24 market, kuaför, veteriner, spor salonu, 2 havuz) ve aile dostu yapısıyla JVC'de iyi bir üne sahip (PF 3.9/5). Zayıf noktaları bina yönetiminin dağınıklığı, sözleşme dışı soğutma ücreti şikayetleri, çöp bacası yakını dairelerdeki koku ve arızalı asansörler. Otopark her daireye en az bir yer veriyor, misafir otoparkı puanı yüksek (4.3/5). 3 kedili hane için JVC'nin kedi/köpek izinli yapısı ve bina içi veteriner kliniği olumlu sinyal, ancak yazılı pet politikası teyit edilmeli.",
+  "developer": "Sama Alkhaleej Real Estate Development Company (sahibi: Reef Real Estate)",
+  "year_completed": 2017,
+  "developer_year": "Sama Alkhaleej Real Estate Development Company (sahibi Reef Real Estate), Kasım 2017'de tamamlandı. 38 kat, 378 daire.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are two basement levels for parking in Reef Residence, JVC. There is one parking spot for each apartment but a few residences such as two-bedroom apartments come with two parking spaces.",
+          "source": "https://www.bayut.com/buildings/reef-residence-jvc/"
+        },
+        {
+          "quote": "the building offers secure covered parking",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "Guest parking score 4.3/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-reef-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Six commercial outlets including a café, salon, butcher, veterinary clinic, dental clinic — a veterinary clinic (Territory Pet Clinic) operates in the building",
+          "source": "https://propsearch.ae/dubai/reef-residence"
+        },
+        {
+          "quote": "There's always something going on... loads of dog-friendly spots... to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "apartments near the trash shoot have garbage odor issues",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "The clean gym is complete, with sparkling clean showers and lockers in the changing rooms",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lobby is upscale with modern furniture and access to hypermarket",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "24-hour surveillance and maintenance services",
+          "source": "https://www.bayut.com/buildings/reef-residence-jvc/"
+        },
+        {
+          "quote": "Staff/Security score 3.4/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-reef-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24 hrs Super market, salon, pharmacy everything in vicinity wat else you need",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "self-contained: shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://propsearch.ae/dubai/reef-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the facilities are family friendly and bachelor lifestyle alike .. with many friends and families chilling by the pool",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        },
+        {
+          "quote": "Lovely place for families with one of a kind panoramic view! Child-friendly score 4.4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Çöp bacası kokusu",
+      "body": "Çöp bacasına yakın dairelerde çöp kokusu şikayeti var. Gezide çöp bacasından uzak bir daire/kat seçilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Arızalı asansörler",
+      "body": "Dört asansörden bir-ikisinin sürekli çalışmadığı bildiriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Dağınık yönetim + sözleşme dışı soğutma ücreti",
+      "body": "Bina yönetimi 'berbat, profesyonellikten uzak, dağınık' diye tanımlanmış; sözleşmede olmayan soğutma (chiller) ücretlerinin sonradan istendiği şikayetleri var. Kira sözleşmesinde soğutma ücreti durumu yazılı teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Ferah daireler + bina içi olanaklar",
+      "body": "2 yatak odalı dairelerde 4 banyo, hizmetli odası, bol dolap; bina içinde 7/24 market, kuaför, berber, veteriner kliniği, modern spor salonu, 2 havuz ve 4. katta çocuk oyun + mangal alanı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-13-reef-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Bina içi veteriner kliniği",
+      "body": "Zemin katta veteriner kliniği (Territory Pet Clinic) var; JVC genel olarak kedi/köpek izinli ve yürüyüş dostu bölge.",
+      "source_url": "https://propsearch.ae/dubai/reef-residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.047618865966797,
+    "lng": 55.21099853515625
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.91,
+    "scores_mean": 3.833,
+    "pf_mean": 4.025,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 18,
+    "pf_review_count": 14,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

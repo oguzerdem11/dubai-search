@@ -1,0 +1,198 @@
+{
+  "building_name": "The Lofts East",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:49:04Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html",
+    "websearch_queries": [
+      "\"The Lofts East\" Downtown Dubai review smell pest cockroach mold",
+      "\"The Lofts East\" reddit dubai apartment review",
+      "\"The Lofts East\" dubai expat forum review",
+      "\"The Lofts East\" \"site:youtube.com\" tour review",
+      "\"The Lofts East\" Downtown Dubai maintenance management complaint",
+      "\"The Lofts East\" dubai living tenant review pros cons",
+      "\"The Lofts East\" Downtown Dubai parking elevator noise",
+      "\"The Lofts East\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "The Lofts East, Emaar'ın 2009'da bitirdiği 36 katlı bir kule; Downtown Dubai'nin tam göbeğinde, Dubai Mall ve metroya yürüme mesafesinde. PropertyFinder yorum sitesinde 4.7/5 (12 değerlendirme) ile yüksek puanlı. Sakinler binayı 'temiz, güvenli, iyi işçilikli' ve 'kedi/köpek izinli' olarak övüyor; bir sakin 'mükemmel konum, güvenli bina, bol olanak, kedi/köpek izinli' demiş. Resepsiyon 7/24 açık, kapalı otopark, iki büyük açık havuz, spor salonu ve squash kortu mevcut.\n\nDikkat edilmesi gerekenler: Bölge çok canlı ama bir o kadar da kalabalık ve pahalı. Sakinler trafiği büyük şikayet olarak gösteriyor — Sheikh Zayed Yolu'na çıkmak için yoğun saatte 20 dakika beklenebiliyor, alttaki restoranların ziyaretçileri bina içine ve çevresine kaçak park edebiliyor, misafir otoparkı kısıtlı. Ayrıca yakındaki Opera inşaat alanından gece gürültü gelebildiği belirtilmiş. Daireler küçük olduğu için bir sakin 'bekar için harika, aile için zor' demiş.\n",
+  "overall_assessment": "Emaar'ın güçlü konumlu, iyi yönetilen Downtown kulesi; kedi/köpek izinli, 7/24 resepsiyonlu, temiz ve yüksek PF puanlı (4.7/5). Koku/böcek/küf şikayeti kanıtı yok. Başlıca dezavantajlar trafik/otopark sıkışıklığı, daire küçüklüğü ve Downtown'un yüksek yaşam maliyeti.",
+  "developer": "Emaar Properties",
+  "year_completed": 2009,
+  "developer_year": "Emaar Properties (2009) — 36 katlı, The Lofts (East/West/Central) üçlü kulesinin parçası.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking in The Lofts East for residents. Guest parking is limited",
+          "source": "https://www.bayut.com/buildings/the-lofts-east/"
+        },
+        {
+          "quote": "illegally parking inside and outside the building (by restaurant visitors); need at least 20 minutes to wait at the traffic lights",
+          "source": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+        },
+        {
+          "quote": "Downtown is good for easy access to different roads ... traffic during peak hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Excellent, safe building and a lot of amenities. Pet friendly building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "since we also own a dog it is a great neighborhood to live in",
+          "source": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+        },
+        {
+          "quote": "The Lofts is a pet-friendly complex; Downtown Dubai is one of the most pet-friendly places in Dubai (Burj Park, dog-friendly cafes)",
+          "source": "https://www.propertyfinder.ae/en/explore-dubai/pet-friendly/pet-friendly"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "so convenient, central, clean and well finished",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "Great management for maintaining the building neat and comfortable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "No mentions of odors, pest issues, cockroaches or mold in building guide",
+          "source": "https://www.bayut.com/buildings/the-lofts-east/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour front desk help, concierge and maintenance services are provided",
+          "source": "https://www.bayut.com/buildings/the-lofts-east/"
+        },
+        {
+          "quote": "very professional staff; Security is very good",
+          "source": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+        },
+        {
+          "quote": "Great management for maintaining the building neat and comfortable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "walk through the neighbouring tower indoors to the Metro and Dubai Mall ... two supermarkets a stone throw away",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart ... Burj Khalifa, The Dubai Mall, Dubai Fountain",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "vibrant heart of the city ... high end restaurants and recreational activities",
+          "source": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "upscale, cosmopolitan lifestyle ... ideal for those who value luxury and city-center living",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        },
+        {
+          "quote": "Good for a bachelor, horrible for a family; space too small for couples",
+          "source": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+        },
+        {
+          "quote": "heavy tourist footfall ... busy with tourists especially during weekends",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Hem PropertyFinder sakin yorumu ('Pet friendly building') hem flatreviews'da köpek sahibi bir sakin binayı/mahalleyi övüyor. Üç kedili hane için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-the-lofts-east.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon + güçlü güvenlik",
+      "body": "24 saat ön büro, resepsiyon ve bakım hizmeti; sakinler güvenliği 'çok iyi' buluyor. Kargo/kurye teslimi için resepsiyon mevcut.",
+      "source_url": "https://www.bayut.com/buildings/the-lofts-east/"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, merkezi konum",
+      "body": "Emaar Properties (2009), 36 kat. Dubai Mall ve metroya kapalı/klimalı geçişle yürüme mesafesi, iki süpermarket bitişikte.",
+      "source_url": "https://propsearch.ae/dubai/the-lofts"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik ve otopark sıkışıklığı",
+      "body": "Sakinler yoğun saatte Sheikh Zayed Yolu'na çıkmanın ~20 dk sürdüğünü, restoran ziyaretçilerinin kaçak park ettiğini, misafir otoparkının kısıtlı olduğunu söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Küçük daireler + gece inşaat gürültüsü",
+      "body": "Daireler bir çift için küçük bulunmuş ('bekar için harika, aile için zor'). Yakındaki Opera inşaat alanından gece gürültü bildirilmiş. ≥70 m² şartı için daire metrekaresi gezide netleştirilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/896/the-lofts-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "building_name": "JLT Cluster R",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T04:08:04Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html",
+    "websearch_queries": [
+      "\"JLT Cluster R\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"JLT Cluster R\" reddit dubai apartment review",
+      "\"JLT Cluster R\" dubai expat forum review",
+      "\"JLT Cluster R\" \"site:youtube.com\" tour review",
+      "\"JLT Cluster R\" Jumeirah Lake Towers maintenance management complaint",
+      "\"JLT Cluster R\" dubai living tenant review pros cons",
+      "\"JLT Cluster R\" Jumeirah Lake Towers parking elevator noise",
+      "\"JLT Cluster R\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "JLT Cluster R, iki konut kulesinden oluşuyor: MAG 214 (2007) ve Al Waleed Paradise (2008). İkisi de Dubai standardına göre eski sayılır ve bakım kalitesi büyük ölçüde dairenin sahibine bağlı — bir kullanıcı 'iki haftada bir kendim küçük tamiratlar yapıyorum, binada daire içi acil arızalar için özel bir ekip yok' diyor. JLT bölgesinin kendisi çok canlı: göl kenarında yürüyüş/koşu parkuru, bol restoran, market, metro ve tramvay var; bölge kedi/köpek dostu (iki ayrı köpek parkı). Sakinler 'karışık milletlerden, genç profesyoneller ve ailelerin olduğu, güvenli ve yaşanabilir bir topluluk' diye övüyor.\n\nDikkat edilmesi gereken noktalar var. Otopark JLT'nin genel sorunu: ortak otopark düzeni herkesi memnun etmiyor, 2 yatak odalı daireye bile çoğu zaman tek park yeri veriliyor, bazı ev sahipleri otopark hakkını ayrı satmış. Koku/böcek tarafında uyarı sinyalleri var — MAG 214 için 'binada çok sayıda böcek/güve' yorumu, Al Waleed Paradise için 'binanın neredeyse tamamına yayılan yemek kokusu ve düzgün çalışmayan klima sistemi' şikayeti mevcut. 3 kediniz için bu koku/böcek sinyalleri yerinde mutlaka kontrol edilmeli.\n\nGezide: dairenin kaçıncı katta olduğunu ve otopark hakkının kiraya dahil olup olmadığını net sorun (ev sahibi satmış olabilir), koridorda ve daire içinde koku alıp almadığınızı kontrol edin, klima/havalandırmayı çalıştırıp koku gelip gelmediğine bakın, asansör hızını deneyin (MAG 214 için 'asansörler çok yavaş' şikayeti var).",
+  "overall_assessment": "JLT Cluster R, çok canlı ve kedi/köpek dostu bir bölgede yer alan, ancak Dubai ölçeğinde eski sayılan iki kuleden (MAG 214 ve Al Waleed Paradise) oluşuyor; bakım kalitesi daireye göre değişken, otopark sıkıntılı ve hem böcek hem yemek kokusu yönünde yerinde teyit gerektiren uyarı sinyalleri bulunuyor.",
+  "developer": "MAG Property Development (MAG 214) / Al Waleed Real Estate (Al Waleed Paradise)",
+  "year_completed": "2007 (MAG 214) / 2008 (Al Waleed Paradise)",
+  "developer_year": "Cluster R iki konut kulesinden oluşur: MAG 214 — MAG Property Development, 2007 (38 kat); Al Waleed Paradise — Al Waleed Real Estate, 2008 (33 kat).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea as well.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "Though I am renting a 2 Bedrooms apartment, I got only one parking space. / Many landlords have sold their car park, and its not included in the lease.",
+          "source": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+        },
+        {
+          "quote": "only one parking provided for 3 bedrooms apartment and free spaces for other cars are limited",
+          "source": "https://flatreviews.com/dubai/reviews/3784/al-waleed-paradise-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly, so you always get your steps in.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "Too many dogs (resident lists dogs as common in the building — pet ownership clearly allowed).",
+          "source": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a lot of bugs/moths etc in the building",
+          "source": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+        },
+        {
+          "quote": "Almost all of the building full of 'cooking' smell and the AC system was not functioning well",
+          "source": "https://flatreviews.com/dubai/reviews/3784/al-waleed-paradise-resident-reviews"
+        },
+        {
+          "quote": "JLT faces unique pest challenges due to its artificial lakes; regular inspections for cockroaches, bed bugs and rodents are recommended.",
+          "source": "https://eradicators.ae/pest-control-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "concierge service, 24-hour security, high-speed elevators, and central air conditioning",
+          "source": "https://dubricks.com/project/mag-214"
+        },
+        {
+          "quote": "Security are really friendly and helpful, so are the building staff generally.",
+          "source": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+        },
+        {
+          "quote": "Generally rated 5/5 for security/concierge by most residents (lobby/reception present).",
+          "source": "https://flatreviews.com/dubai/reviews/3784/al-waleed-paradise-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks... really lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... easy access to the metro, Marina and Sheikh Zayed Road.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "JLT is a vibrant mixed-use development... a cluster of high-rise towers surrounding man-made lakes.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Lake_Towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities... the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        },
+        {
+          "quote": "great family friendly and vibrant area... best of both worlds, quiet family friendly plus vibrant residential",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok güçlü kedi/köpek dostu bölge",
+      "body": "JLT, Dubai'nin en köpek dostu topluluklarından; göl çevresinde yürüyüş parkuru ve iki ayrı köpek parkı var. 3 kedi için olanak açısından uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı, güvenli, ulaşımı kolay topluluk",
+      "body": "Metro + tramvay, bol restoran/market, göl kenarı koşu parkuru. Genç profesyonel ve aile karışımı, güvenli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-r.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sıkıntısı",
+      "body": "Ortak otopark düzeni sorunlu; 2 yatak odalı daireye genelde tek park yeri, bazı ev sahipleri otopark hakkını ayrı satmış. Kiraya dahil mi mutlaka sorun.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Böcek ve koku sinyalleri",
+      "body": "MAG 214 için 'binada çok böcek/güve', Al Waleed Paradise için 'binaya yayılan yemek kokusu + bozuk klima' şikayetleri. 3 kedi için yerinde koku/böcek kontrolü şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3784/al-waleed-paradise-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eski binalar, değişken bakım + yavaş asansör",
+      "body": "İki kule de eski (2007-2008); daire içi acil arızalar için özel bakım ekibi yok, kalite ev sahibine bağlı. MAG 214 için 'asansörler çok yavaş' yorumu.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3796/mag-214-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077505111694336,
+    "lng": 55.147178649902344
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 6,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

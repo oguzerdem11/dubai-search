@@ -1,0 +1,198 @@
+{
+  "building_name": "Attareen Residences",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:46:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-attareen-residences.html",
+    "websearch_queries": [
+      "\"Attareen Residences\" Downtown Dubai review smell pest cockroach mold",
+      "\"Attareen Residences\" reddit dubai apartment review",
+      "\"Attareen Residences\" dubai expat forum review",
+      "\"Attareen Residences\" \"site:youtube.com\" tour review",
+      "\"Attareen Residences\" Downtown Dubai maintenance management complaint",
+      "\"Attareen Residences\" dubai living tenant review pros cons",
+      "\"Attareen Residences\" Downtown Dubai parking elevator noise",
+      "\"Attareen Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Attareen Residences, Dubai'nin tam merkezindeki Old Town adasında, Burj Khalifa ve Dubai Mall'ın hemen yanında yer alan 7 katlı, 88 daireli alçak bir Emaar binası (2007). Yüksek kuleler yerine sakin, köy hissi veren bir ada içinde; sakinler bölgeyi 'çok sessiz ve güvenli' diye tarif ediyor. İki havuz, spor salonu, 7/24 resepsiyon ve 7/24 güvenlik ekibi var; bodrumda 500 araçlık otopark bulunuyor ve her daireye en az bir park yeri düşüyor. Emaar topluluğu olduğu için kedi/köpek izinli (mikroçip + aşı şartıyla) — ancak binaya özel kedi kuralını mutlaka bina yönetimine teyit ettirin.\n\nPropertyFinder yorum sitesinde bu binaya ait HİÇ değerlendirme yok (0 yorum), bu yüzden gerçek sakin geri bildirimi sınırlı; aşağıdaki puanlar büyük ölçüde emlak sitelerinin bina tanıtımları ve bölge yorumlarına dayanıyor, doğrudan kiracı şikayeti/övgüsü değil. Hiçbir kaynakta koku, böcek, hamamböceği veya küf şikayeti bulunamadı — bu olumlu bir işaret ama kanıt 'şikayet yokluğu' düzeyinde, kesin değil. Gezide drenajı koklamayı ve bina yönetimine bakım sıklığını sormayı ihmal etmeyin.\n",
+  "overall_assessment": "Attareen, Emaar'ın bakımlı, alçak ve sessiz Old Town adası binalarından biri; otopark bol, resepsiyon ve güvenlik 7/24, pet-friendly topluluk ve hiçbir koku/böcek şikayeti yok.",
+  "developer": "Emaar Properties",
+  "year_completed": 2007,
+  "developer_year": "Emaar Properties (2007) — 2006'da lansman, Şubat 2007'de teslim. 7 kat, 88 daire, alçak Old Town adası binası.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are 500 parking bays in the basement. Residents get at least one parking space.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "500 parking bays in the basement, residents get at least one parking space, and some owners/tenants also get additional spaces depending on their apartment facilities.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/old-town/the-old-town-island/attareen-residences"
+        },
+        {
+          "quote": "Emaar Attareen Residences with basement parking for residents at The Old Town Island.",
+          "source": "https://metropolitan.realestate/downtown-dubai/attareen-residences/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "You may keep pets in your unit but you must comply with the community rules, in addition to Dubai Municipality guidelines. ... cats are allowed as household pets.",
+          "source": "https://www.ecm.ae/wp-content/uploads/2023/07/Pet-Guidelines-Reminder.pdf"
+        },
+        {
+          "quote": "The community is pet-friendly, with numerous parks and open spaces where pets can play, and local businesses cater to pet owners.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "Pet-Friendly Communities in Dubai (Old Town / Downtown listed among Emaar pet-friendly communities).",
+          "source": "https://www.propertyfinder.ae/en/explore-dubai/pet-friendly/pet-friendly"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The building features a waste disposal system and central air-conditioning with maintenance services.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "Both Al Tajer and Attareen are very quiet and secure, with everything already in place.",
+          "source": "https://www.exclusive-links.com/buy-property-in-uae/uae-area-guides/old-town/attareen-residences/"
+        },
+        {
+          "quote": "Hiçbir aramada (Bayut, PropertyFinder yorum sayfası, expat forum aramaları) koku/böcek/hamamböceği/küf şikayeti bulunamadı — şikayet yokluğu, kanıtlı temizlik değil.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-attareen-residences.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services in the building.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "security team serving the building round-the-clock.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "the building includes concierge services to assist residents with various requests, and guest services enhance the living experience.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/old-town/the-old-town-island/attareen-residences"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Souk Al Bahar is the nearest Shopping Mall ... 0.3 km away. The grand shopping destination, Dubai Mall is a 7-minute drive away.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        },
+        {
+          "quote": "Downtown Dubai is the vibrant heart of the city, offering a dynamic, urban lifestyle at the center of it all ... iconic landmarks such as the Burj Khalifa and The Dubai Mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-attareen-residences.html"
+        },
+        {
+          "quote": "The Old Town Island offers waterside living with a low rise feel and more intimate development atmosphere ... Attareen has nicer views of the Khalifa.",
+          "source": "https://providentestate.com/area-guides/old-town-island/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The area is vibrant and perfect for both families and professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-attareen-residences.html"
+        },
+        {
+          "quote": "premium apartments with spectacular Burj Khalifa views ... ideal for those who value luxury and city-center living.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-attareen-residences.html"
+        },
+        {
+          "quote": "luxurious residential building in the heart of Old Town Dubai ... upscale, cosmopolitan lifestyle.",
+          "source": "https://www.bayut.com/buildings/attareen/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Bol otopark — 500 araçlık bodrum",
+      "body": "Bodrumda 500 araçlık otopark, her daireye en az bir yer; bazı dairelere ek yer veriliyor.",
+      "source_url": "https://www.bayut.com/buildings/attareen/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon + güvenlik, iki havuz, spor salonu",
+      "body": "Bina 7/24 resepsiyon ve sürekli güvenlik ekibine sahip; iki havuz ve spor salonu var. Kurye/paket alımı için resepsiyon uygun.",
+      "source_url": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/old-town/the-old-town-island/attareen-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli Emaar topluluğu",
+      "body": "Emaar bina yönetimi kuralları kedileri ev hayvanı olarak izinli sayıyor (mikroçip + yıllık aşı şartıyla). Old Town pet-friendly bölge. Binaya özel kuralı yönetime teyit ettirin.",
+      "source_url": "https://www.ecm.ae/wp-content/uploads/2023/07/Pet-Guidelines-Reminder.pdf"
+    },
+    {
+      "kind": "green",
+      "title": "Sessiz, güvenli alçak ada",
+      "body": "Sakinler Attareen'i 'çok sessiz ve güvenli' diye tarif ediyor; yüksek kule yerine köy hissi veren alçak bir ada.",
+      "source_url": "https://www.exclusive-links.com/buy-property-in-uae/uae-area-guides/old-town/attareen-residences/"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlarda trafik gürültüsü",
+      "body": "Downtown trafiği yoğun saatlerde alt kat dairelerde gürültü kirliliği yaratıyor; yüksek kat tercih edin.",
+      "source_url": "https://providentestate.com/area-guides/old-town-island/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

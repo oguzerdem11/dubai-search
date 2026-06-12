@@ -1,0 +1,159 @@
+{
+  "building_name": "Sulafa Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T14:06:32Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-breeze-hamptons-2br-sulafa-tower-bills-included.html",
+    "websearch_queries": [
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" Dubai Marina review smell pest cockroach mold",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" reddit dubai apartment review",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" dubai expat forum review",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" \"site:youtube.com\" tour review",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" Dubai Marina maintenance management complaint",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" dubai living tenant review pros cons",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" Dubai Marina parking elevator noise",
+      "\"Ocean Breeze Hamptons | 2BR Sulafa Tower | Bills Included\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 35
+  },
+  "pf_breakdown": {
+    "maintenance": 3.9,
+    "staff_security": 3.9,
+    "gym_pool": 3.8,
+    "child_friendly": 3.9,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 3.5,
+    "guest_parking": 2.4
+  },
+  "recommendation": "Bu ilan aslında bağımsız bir bina değil — 'Ocean Breeze Hamptons' bir emlak ofisinin adı; daire Sulafa Tower içinde. Sulafa, Sheikh Zayed Yolu kenarında 2010'da tamamlanmış 76 katlı eski bir kule. Sizin için en önemli iki konu (kediler + temizlik) burada riskli.\n\nSakinler ne diyor: PropertyFinder yorum sitesinde 35 değerlendirme var, ortalama 3.6/5 — orta. Ama bağımsız bir yorum sitesi olan FlatReviews'te 19 yorumda ortalama 2.8/5 ile çok daha kötü. Orada bina 'haşere sarayı' diye anılmış ve spor salonunda hamamböceği görüldüğü yazılmış. 3 kediniz olduğu için bu ciddi bir uyarı: koku/böcek konusunda bina temiz değil. Ayrıca 'bekar ağırlıklı', gece 11-06 arası matkap/parti gürültüsünden 'sürekli uykusuzluk' şikayeti var. Misafir otoparkı çok zayıf (puan 2.4/5), 'otopark kabusu' deniyor.\n\nİyi tarafı: binanın geçmişte yangın yaşadığı ama sonrasında yenilendiği, spor salonunun Marina'nın iyilerinden olduğu, 7/24 yüz tanımalı kamera güvenliği bulunduğu söyleniyor. Yine de haşere + gürültü + otopark üçlüsü, kedili bir çift için bu binayı zorlu kılıyor. Gezide drenajı ve mutfak dolabı arkasını mutlaka koklayıp böcek izi arayın, kaçıncı katta olduğunuzu ve gürültü durumunu sorun.",
+  "overall_assessment": "Sulafa Tower, Dubai Marina'da SZR kenarında 2010 yapımı 76 katlı bir kule. PropertyFinder'da 3.6/5 (35 yorum) ile orta görünse de bağımsız FlatReviews'te 2.8/5 (19 yorum) ile zayıf; 'haşere sarayı' ve spor salonunda hamamböceği, bekar ağırlıklı nüfus, gece gürültüsü ve berbat misafir otoparkı (2.4/5) öne çıkan şikayetler. Yangın geçmişi sonrası yenileme ve iyi spor salonu/güvenlik artıları var ama 3 kedili bir hane için koku-böcek riski belirleyici.",
+  "developer": "National Bonds / National Properties (ayrıca Al Sayyah & Son Investment)",
+  "year_completed": 2010,
+  "developer_year": "National Bonds (National Properties iştiraki, ayrıca Al Sayyah & Son Investment) — 2010'da tamamlandı, 76 kat, ~702 daire (Kaynak: Wikipedia, propsearch.ae).",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 2.4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "The only hassle in here is the service road access and limited spaces for outside parking in this area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "No guest parking anywhere for your guests; parking is a nightmare.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "it's a pest palace. Bachelors aplenty make this building full of pests; residents reported cockroaches in gym facilities.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        },
+        {
+          "quote": "Maintenance: 3.9/5 — well maintained after the fire issues that they had.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "good location near SZR and tram",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Bachelors aplenty make this building full of pests.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        },
+        {
+          "quote": "Noisy party neighbours; permanent insomnia from drilling between 11pm-6am.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Haşere şikayeti",
+      "body": "Bağımsız yorum sitesi FlatReviews'te bina 'haşere sarayı' diye anılmış ve spor salonunda hamamböceği görüldüğü yazılmış. 3 kedili hane için ciddi risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Gece gürültüsü",
+      "body": "Sakinler 'parti yapan komşular' ve gece 11-06 arası matkap sesinden 'sürekli uykusuzluk' şikayeti yazmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı çok zayıf",
+      "body": "PropertyFinder misafir otoparkı puanı 2.4/5; sakinler 'otopark kabusu' ve 'misafir için hiç yer yok' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yangın geçmişi",
+      "body": "Binanın geçmişte yangın yaşadığı yorumlarda geçiyor; sonrasında yenilendiği belirtiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yenilenmiş spor salonu + güvenlik",
+      "body": "Yangın sonrası bina yenilenmiş; spor salonu Marina'nın iyilerinden, 7/24 yüz tanımalı kamera güvenliği var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.089437,
+    "lng": 55.149102
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.929,
+    "scores_mean": 2.5,
+    "pf_mean": 3.571,
+    "smell": 2,
+    "smell_red": false,
+    "non_smell_red_count": 4,
+    "evidence": 37,
+    "pf_review_count": 35,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

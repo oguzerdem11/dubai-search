@@ -1,0 +1,207 @@
+{
+  "building_name": "Madina Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:56:37Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html",
+    "websearch_queries": [
+      "\"Madina Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Madina Tower\" reddit dubai apartment review",
+      "\"Madina Tower\" dubai expat forum review",
+      "\"Madina Tower\" \"site:youtube.com\" tour review",
+      "\"Madina Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Madina Tower\" dubai living tenant review pros cons",
+      "\"Madina Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Madina Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Madina Tower geniş ve ferah dairesiyle, üst kattaki manzaralı spor salonu ve sonsuzluk havuzuyla JLT'nin gözde binalarından sayılıyor. Konum çok canlı: Carrefour bir dakika yürüme mesafesinde, metro ve tramvay yakın, göl çevresinde yürüyüş/koşu parkuru ve onlarca restoran var. Sakinler bölgeyi güvenli, kedi/köpek dostu ve aileye uygun buluyor.\n\nAncak binanın ciddi bakım ve hijyen sorunları var. Bir sakin (Anne, 2015) 'hamamböceği ve karınca istilası' ile dairelerin 'rutubetli' olduğunu, bozuk klimalardan kaynaklanan nemin böcek sorununa yol açtığını yazmış. Başka bir sakin (Khaled, 2016) tavandan ve duvarlardan su sızıntısı, eski borular ve karınca sorunundan; bir başkası (Jo, 2014) rüzgârlı günlerde binaya sinen tuvalet kokusundan şikâyet etmiş. Bakım ekibi 'işe yaramaz, çağırınca 3 hafta gelmiyor' diye eleştiriliyor.\n\nDuvarlar çok ince — komşu sesleri net duyuluyor. Otopark düzeninde de sorun var: sakinler tahsisli yerlerin başkaları tarafından işgal edildiğini, güvenliğin yalnızca araçlara not bıraktığını ama engel olmadığını söylüyor. Üç kediyle taşınacak bir hane için hamamböceği/karınca istilası ve rutubet kaydı kırmızı bayrak; gezide drenajı koklamak ve dairenin nem durumunu kontrol etmek şart.",
+  "overall_assessment": "Madina Tower, ferah daireleri, güçlü olanakları (üst kat spor salonu, sonsuzluk havuzu, sauna/spa, 24 saat resepsiyon ve kamera güvenliği) ve son derece canlı JLT konumuyla cazip görünse de, sakin yorumları tekrar eden ciddi bakım sorunlarına işaret ediyor: hamamböceği/karınca istilası, rutubet/küf, tavan-duvar su sızıntısı, eski borular ve rüzgârlı günlerde tuvalet kokusu. İnce duvarlar nedeniyle ses yalıtımı zayıf, otopark işgali güvenlik tarafından engellenmiyor. Bölge çok yaşanılır ve kedi/köpek dostu olsa da, koku/böcek kaydı üç kedili bir hane için kabul edilemez seviyede.",
+  "developer": "Reef Real Estate Investment Company",
+  "year_completed": 2008,
+  "developer_year": "Reef Real Estate Investment Company (2008). 34 katlı, ~208 daire, JLT Cluster O.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dedicated parking slots are taken by others, security doesn't care despite multiple complaints; they only put a notice on the cars",
+          "source": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+        },
+        {
+          "quote": "Spread across three basement levels, parking in Madina Tower is available for 400 vehicles. Visitor parking available in courtyard at paid rates.",
+          "source": "https://www.bayut.com/buildings/madina-tower/"
+        },
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Madina Tower is located in a pet-friendly community.",
+          "source": "https://www.bayut.com/buildings/madina-tower/"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly, so you always get your steps in.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "massive infestation of cockroaches and ants ... dampness and leaking AC units has caused (pest problems) ... apartments all suffer from damp",
+          "source": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+        },
+        {
+          "quote": "lots of water leakage from the roof and the walls ... I had some ants issue in my apartment",
+          "source": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+        },
+        {
+          "quote": "old pipes ... toilet smell that sometimes crept through the building on windy days",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services",
+          "source": "https://www.bayut.com/buildings/madina-tower/"
+        },
+        {
+          "quote": "24-hour security in the form of well-monitored CCTV cameras and on-ground security staff",
+          "source": "https://www.bayut.com/buildings/madina-tower/"
+        },
+        {
+          "quote": "the security and maintenance staff are brilliant and very helpful",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-elucio-madina-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks ... plenty of cafés, restaurants, and small grocery stores in every cluster",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points ... easy access to the metro, Marina and Sheikh Zayed Road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        },
+        {
+          "quote": "There's a Carrefour and other supermarkets within a 1-minute walk, plus lots of nice restaurants and cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-elucio-madina-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities ... the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+        },
+        {
+          "quote": "neighbours are respectful and friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-elucio-madina-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve karınca istilası + rutubet",
+      "body": "Bir sakin (Anne, 2015) dairelerde 'hamamböceği ve karınca istilası' ile yaygın rutubet olduğunu, bozuk klima ve sızıntının nemden kaynaklı böcek sorununa yol açtığını yazmış. Üç kedili hane için ciddi risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Su sızıntısı ve eski borular",
+      "body": "Tavandan ve duvarlardan sürekli su sızıntısı, eski borular ve rüzgârlı günlerde binaya sinen tuvalet kokusu birden çok sakin tarafından şikâyet edilmiş. Bakım ekibi 'çağırınca 3 hafta gelmiyor' diye eleştiriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "İnce duvarlar — ses yalıtımı zayıf",
+      "body": "Sakinler duvarların çok ince olduğunu, komşu seslerinin net duyulduğunu belirtiyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark işgali engellenmiyor",
+      "body": "Tahsisli otopark yerleri başkalarınca işgal ediliyor, güvenlik yalnızca araçlara not bırakıyor, fiilen engel olmuyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2837/madina-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + güçlü olanaklar",
+      "body": "Üst katta yüksek tavanlı camlarla çevrili spor salonu, sonsuzluk havuzu, jakuzi, sauna/buhar/spa, 24 saat resepsiyon ve kamera güvenliği. Daireler Marina'ya göre çok daha ferah.",
+      "source_url": "https://www.bayut.com/buildings/madina-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu, çok canlı konum",
+      "body": "JLT iki köpek parkı, göl çevresi yürüyüş parkuru, 1 dk yürüme mesafesinde Carrefour, metro/tramvay ve onlarca restoranla son derece yaşanılır.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-madina-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.074520111083984,
+    "lng": 55.14382553100586
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 12,
+    "pf_review_count": 6,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

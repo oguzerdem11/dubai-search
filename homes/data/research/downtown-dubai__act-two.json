@@ -1,0 +1,164 @@
+{
+  "building_name": "Act Two",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:36:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html",
+    "websearch_queries": [
+      "\"Act Two\" Downtown Dubai review smell pest cockroach mold",
+      "\"Act Two\" reddit dubai apartment review",
+      "\"Act Two\" dubai expat forum review",
+      "\"Act Two\" \"site:youtube.com\" tour review",
+      "\"Act Two\" Downtown Dubai maintenance management complaint",
+      "\"Act Two\" dubai living tenant review pros cons",
+      "\"Act Two\" Downtown Dubai parking elevator noise",
+      "\"Act Two\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Act Two, Emaar'ın Downtown Dubai'deki Opera Mahallesi'nde 2022'de tamamladığı yeni ikiz kuleden biri (52 katlı). Burj Khalifa ve Dubai Çeşmesi manzaralı, lüks segment bir bina. Bina özelinde HENÜZ tek bir sakin yorumu bile yok (PropertyFinder'da '0 yorum', 'ilk yorumu sen yaz' uyarısı çıkıyor) — dolayısıyla koku, böcek, asansör, gürültü gibi konularda gerçek sakin geri bildirimi YOK. Değerlendirme bina yaşına (yeni), geliştirici kalitesine (Emaar) ve bölge yorumlarına dayanıyor; bina-içi deneyim doğrulanamadı.\n\nİyi yanlar: Emaar yapımı yeni bina, kapalı + vale otopark, resepsiyon (concierge), 7/24 güvenlik + kapalı devre kamera, büyük lobi, ısı kontrollü havuz/jakuzi, modern spor salonu. Bölge (Downtown) son derece canlı, metro + Dubai Mall yürüme mesafesinde, ulaşım kolay.\n",
+  "overall_assessment": "Act Two, Emaar'ın 2022'de teslim ettiği yeni, lüks bir Downtown kulesi; olanakları (kapalı/vale otopark, resepsiyon, 7/24 güvenlik+kamera, havuz, spor salonu, lobi) güçlü ve bölge çok canlı. Ancak bina özelinde hiç sakin yorumu bulunmadığından koku/böcek, bakım ve gürültü gibi kritik konular doğrulanamadı; ayrıca pahalı bölge olması ve belirsiz kedi/köpek politikası nedeniyle gezide fiyat ve evcil hayvan iznini yazılı teyit etmek şart.",
+  "developer": "Emaar Properties",
+  "year_completed": 2022,
+  "developer_year": "Emaar Properties (2022, Q4)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Residents will find covered and valet parking in Act One | Act Two Downtown Dubai.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        },
+        {
+          "quote": "amenities include ... a covered parking lot",
+          "source": "https://properties.emaar.com/en/properties/act-one-act-two/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Some apartments in Act One Act Two Tower are pet-friendly ... pets are permitted only in specific units with prior approval and breed and size restrictions may vary.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "2022'de tamamlanmış yeni bina; PropertyFinder, Bayut ve aramalarda koku/böcek/küf şikayeti bulunamadı (bina özel yorum yok).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+        },
+        {
+          "quote": "no specific complaints about pest control, odors, mold, or maintenance problems are documented.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The amenities ... include concierge service ... a lobby in each building.",
+          "source": "https://properties.emaar.com/en/properties/act-one-act-two/"
+        },
+        {
+          "quote": "grand lobby, concierge services ... 24/7 concierge service.",
+          "source": "https://www.bayut.com/buildings/act-one-act-two/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart, offering an upscale, cosmopolitan lifestyle in the center of it all ... vibrant social scene.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+        },
+        {
+          "quote": "easy access to metro and mall ... Metro and bus facility is easy to most of the places. Has high end restaurants and recreational activities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "if premium living is what you're into, Downtown Dubai absolutely delivers ... it's more about the experience and the lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+        },
+        {
+          "quote": "The area is vibrant and perfect for both families and professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni Emaar binası (2022)",
+      "body": "Emaar Properties tarafından 2022 Q4'te tamamlanan yeni ikiz kule. Kapalı+vale otopark, resepsiyon, 7/24 güvenlik+kamera, ısı kontrollü havuz, modern spor salonu, büyük lobi.",
+      "source_url": "https://www.bayut.com/buildings/act-one-act-two/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, merkezi konum",
+      "body": "Downtown Dubai Opera Mahallesi; Dubai Mall, Burj Khalifa, metro yürüme mesafesinde. Bölge sakinleri canlı ve cazip buluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde hiç sakin yorumu yok",
+      "body": "PropertyFinder'da bina için '0 yorum' çıkıyor ('ilk yorumu sen yaz'). Koku/böcek, bakım, gürültü, asansör gibi konular gerçek sakin geri bildirimiyle DOĞRULANAMADI. Gezide bizzat kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-act-two.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası belirsiz",
+      "body": "Sadece belirli dairelerde, ön onayla, ırk/boy kısıtlamasıyla izin veriliyor olabilir. 3 kedi için bina yönetimine yazılı teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/act-one-act-two/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 0,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

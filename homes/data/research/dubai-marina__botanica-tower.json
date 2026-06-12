@@ -1,0 +1,194 @@
+{
+  "building_name": "Botanica Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:37:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html",
+    "websearch_queries": [
+      "\"Botanica Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Botanica Tower\" reddit dubai apartment review",
+      "\"Botanica Tower\" dubai expat forum review",
+      "\"Botanica Tower\" \"site:youtube.com\" tour review",
+      "\"Botanica Tower\" Dubai Marina maintenance management complaint",
+      "\"Botanica Tower\" dubai living tenant review pros cons",
+      "\"Botanica Tower\" Dubai Marina parking elevator noise",
+      "\"Botanica Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Botanica Tower, Dubai Marina'nın deniz kenarındaki sakin ucunda, JBR sahil yürüyüşüne ve plaja yürüme mesafesinde, iyi konumlu bir bina. Select Group firmasının 2011'de bitirdiği 41 katlı, yaklaşık 371 daireli bir kule. PropertyFinder yorum sitesinde 4.2/5 puanla (12 değerlendirme) Marina ortalamasının üzerinde duruyor. Sakinlerin çoğu girişin, havuzun ve spor salonunun temiz, bakımlı ve 'temiz kokulu' olduğunu söylüyor; havuz yakın zamanda yenilenmiş ve deniz manzaralı. Güvenlik ve resepsiyon hizmeti 7/24, personel 'her yerde, yardıma hazır' olarak övülüyor.\n\nOlumsuz tarafta birkaç sakin bina içi bakımın 'pek iyi olmadığını', bazı görevlilerin kaba olabildiğini ve dairede bir arıza olursa yönetimin sizi dışarıdan firmaya yönlendirdiğini söylüyor. Otopark her daireye ayrılmış olsa da 'çok dar' diye şikayet ediliyor. Ayrıca binanın hemen yanındaki Dubai Harbour inşaatı nedeniyle alt katlarda gürültü ve hafta sonu yoğunluğu olabiliyor; Marina geneli gibi trafik yoğun.\n\nKoku, küf, hamamböceği veya drenaj ile ilgili HİÇBİR şikayete rastlanmadı — aksine birden fazla yorum ortak alanların temiz ve hoş kokulu olduğunu vurguluyor; bu, Marina için olumlu bir işaret. Kediler için bina pet izinli görünüyor. Genel olarak orta-iyi bir aday: konum ve temizlik güçlü, ama bina içi bakım servisi ve dar otopark gezide kontrol edilmeli.",
+  "overall_assessment": "Select Group'un 2011 yılında tamamladığı 41 katlı, ~371 daireli bir kule. PropertyFinder'da 4.2/5 (12 yorum) ile Marina ortalamasının üzerinde. Konum (plaj + JBR + Marina yürüyüşüne yakın), temizlik, kokusuz ortak alanlar, yenilenmiş deniz manzaralı havuz ve 7/24 güvenlik/resepsiyon güçlü yönleri. Zayıf yönleri: bina içi bakım servisinin yetersizliği, bazı kaba görevliler, dar otopark ve komşu Dubai Harbour inşaatından kaynaklı gürültü. Koku/böcek/küf şikayeti yok; pet izinli. Orta-iyi aday.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Every apartment has an own parking slot",
+          "source": "https://flatreviews.com/dubai/reviews/4518/botanica-resident-reviews"
+        },
+        {
+          "quote": "parking is very narrow",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "Covered parking available for residents with dedicated spaces",
+          "source": "https://www.bayut.com/buildings/botanica-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Botanica Tower",
+          "source": "https://www.bayut.com/buildings/botanica-tower/"
+        },
+        {
+          "quote": "Pets are allowed in Botanica Tower",
+          "source": "https://famproperties.com/faqs/botanica-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Gli ambienti comuni sono puliti e in tutto lo stabile si puo sentire profumo di pulito (Ortak alanlar temiz ve tum binada temiz kokusu alinabiliyor)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "Very clean and cozy inside and green garden just make it feel more homie",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "No reviews mentioned pest, mold or smell issues",
+          "source": "https://flatreviews.com/dubai/reviews/4518/botanica-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "security is really good. There is staff everywhere around the building at all times to help",
+          "source": "https://flatreviews.com/dubai/reviews/4518/botanica-resident-reviews"
+        },
+        {
+          "quote": "CCTV surveillance and security guards provide round-the-clock security plus 24-hour concierge guest service",
+          "source": "https://www.bayut.com/buildings/botanica-tower/"
+        },
+        {
+          "quote": "Well managed and maintained building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a 2 passi dalla spiaggia, dalla passeggiata sulla marina, e dalla passeggiata al Jbr (plaja, marina ve JBR yuruyusune 2 adim)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "you can easily walk to Marina, JBR, or Media City with the beach and countless restaurants a short walk away",
+          "source": "https://www.mintaga.com/places/botanica-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        },
+        {
+          "quote": "Il palazzo e ben frequentato / ottimamente frequentato (Bina iyi sakin profiline sahip)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Temiz ve kokusuz ortak alanlar",
+      "body": "Birden fazla sakin girisin, havuzun ve spor salonunun temiz ve 'temiz kokulu' oldugunu belirtiyor. Marina genelindeki koku/bocek sorunlarina dair Botanica icin sikayet bulunamadi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yenilenmis deniz manzarali havuz + 7/24 resepsiyon/guvenlik",
+      "body": "Havuz yakin zamanda yenilenmis ve deniz manzarali. Kapali devre kamera ve guvenlik gorevlileri 7/24, resepsiyon hizmeti mevcut.",
+      "source_url": "https://www.bayut.com/buildings/botanica-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina ici bakim servisi zayif + bazi kaba gorevliler",
+      "body": "Sakinler 'bakim pek iyi degil, bazi gorevliler kaba olabiliyor' diyor; dairede ariza olursa yonetim disaridan firmaya yonlendiriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-botanica-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Dar otopark + komsu Dubai Harbour insaat gurultusu",
+      "body": "Otopark her daireye ayri olsa da 'cok dar' diye sikayet ediliyor. Alt katlarda hafta sonu ve yanindaki Dubai Harbour insaatindan kaynakli gurultu var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4518/botanica-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.085046768188477,
+    "lng": 55.14241409301758
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Select Group",
+  "developer_evidence": "igh-rise mixed-use project developed by Select Group was launched in 2004 and completed in 2",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/botanica-tower/",
+  "year_completed": 2004,
+  "year_evidence": "developed by Select Group was launched in 2004 and completed in 2011. It has",
+  "developer_year": "Select Group (2004)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.787747Z"
+}

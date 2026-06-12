@@ -1,0 +1,201 @@
+{
+  "building_name": "Lake View Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T19:30:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-view-high-floor-maid-room.html",
+    "websearch_queries": [
+      "\"Lake View | High Floor | Maid Room\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Lake View | High Floor | Maid Room\" reddit dubai apartment review",
+      "\"Lake View | High Floor | Maid Room\" dubai expat forum review",
+      "\"Lake View | High Floor | Maid Room\" \"site:youtube.com\" tour review",
+      "\"Lake View | High Floor | Maid Room\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Lake View | High Floor | Maid Room\" dubai living tenant review pros cons",
+      "\"Lake View | High Floor | Maid Room\" Jumeirah Lake Towers parking elevator noise",
+      "\"Lake View | High Floor | Maid Room\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 25
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 4.7,
+    "gym_pool": 4.4,
+    "child_friendly": 4.2,
+    "peace_and_quiet": 3.4,
+    "traffic_accessibility": 4.1,
+    "guest_parking": 3.2
+  },
+  "recommendation": "Lake View Tower, JLT'nin Cluster B bölgesinde, Almas West gölüne bakan 40 katlı bir kule. DAMAC yapmış, 2009'da tamamlanmış. PropertyFinder yorum sitesinde 25 değerlendirme var, ortalama 4/5 — yani çoğunluk memnun. Sakinlerin çoğu konumu (gölün en iyi tarafı, metroya 6 dakika yürüme, Carrefour 2 dakika), büyük havuzu ve BBQ alanını övüyor. Bir sakin 3 yıl kiracı kaldıktan sonra daire satın almış. Personel/güvenlik puanı çok yüksek (4.7).\n\nAncak ciddi bir uyarı var: birden fazla yorumda bina için 'eski ve kirli', 'sürekli kötü kokuyor', 'çok fazla böcek var', 'bulanık paslı su' şikayetleri geçiyor. Bir kiracı koşullar kötü olduğu için kira bitmeden bir ay erken çıkmış. Üç kediniz olduğu için koku ve böcek konusu sizin için kritik — bu şikayetler tek başına bu binayı riskli yapıyor. Asansörlerin sürekli kalabalık olduğu da söyleniyor (4 asansör, 496 daire).\n\nMisafir otoparkı puanı düşük (3.2) ve bazı dairelerin kira fiyatına otopark dahil değil — ilanı kontrol ederken otopark yerinin dahil olup olmadığını mutlaka sorun. Bina kedi/köpek izinli, bu artı. Gezi sırasında: koridorları ve asansör boşluğunu koklayın, dairenin musluk/duş suyunu açıp renk ve koku kontrolü yapın, mutfak/banyo köşelerinde böcek izi arayın, otopark yerinin kiraya dahil olup olmadığını yazılı teyit edin.",
+  "overall_assessment": "DAMAC'ın 2009 yapımı 40 katlı Lake View Tower (JLT Cluster B), konum ve olanaklar açısından güçlü (göl manzarası, metroya yakın, havuz, spa, kedi/köpek izinli, 7/24 resepsiyon ve yüksek güvenlik puanı), genel puan 4/5. Ama eskiyen bina; tekrarlayan koku, böcek ve su kalitesi şikayetleri 3 kedili bir hane için ciddi risk oluşturuyor ve bir kiracının erken taşınmasına yol açmış. Otopark her dairede dahil değil. Koku/böcek hassasiyeti nedeniyle yerinde detaylı kontrol şart.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2009,
+  "developer_year": "DAMAC Properties (2009)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Three levels of underground parking; however some apartments do not include a parking spot in their rental offer. RTA short-term system for visitors.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        },
+        {
+          "quote": "Guest Parking kategori puanı 3.2/5 (düşük).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        },
+        {
+          "quote": "loads of free parking unlike in other clusters",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lake View Tower, JLT is a pet-friendly building.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        },
+        {
+          "quote": "Pet-friendly policy.",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        },
+        {
+          "quote": "Pet-friendly with excellent neighborhood restaurants (JLT, best dog-friendly community with two dog parks).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "old and dirty houses, poor maintenance, the building always smelly and dirty, lots of bugs; one resident left a year/month early due to poor conditions.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        },
+        {
+          "quote": "murky rusty shower water, old and dirty conditions, building smells.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        },
+        {
+          "quote": "Building is aging but offers larger apartments than newer buildings.",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Round-the-clock concierge services; fully furnished lobby and reception area; 24-hour security with CCTV.",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        },
+        {
+          "quote": "Staff/Security kategori puanı 4.7/5; friendly staff.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        },
+        {
+          "quote": "Security and reception/concierge present at building entrance.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "DMCC Metro Station 6-minute walk; lakeside walkways with lively evening atmosphere; restaurants, gyms, salons at various price points.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        },
+        {
+          "quote": "Easy access to key lifestyle amenities; Carrefour and Almas tower 2 min walk away.",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        },
+        {
+          "quote": "Well-connected to Sheikh Zayed Road and metro with shopping marts and diverse restaurants; central park and running track.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Community vibe and diverse nationalities; young professionals and families; family-friendly and vibrant.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+        },
+        {
+          "quote": "Excellent for children with multiple playgrounds, skate park, basketball courts, football fields.",
+          "source": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+        },
+        {
+          "quote": "Family-oriented JLT cluster with central park.",
+          "source": "https://www.propertydigger.com/building/lake-view-tower-541/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Koku ve böcek şikayetleri",
+      "body": "Birden fazla yorumda bina 'sürekli kötü kokuyor', 'çok böcek var', 'eski ve kirli' olarak tarif edilmiş; bir kiracı koşullar nedeniyle kira bitmeden erken çıkmış. 3 kedili hane için ciddi risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bulanık paslı su",
+      "body": "Sakin yorumlarında duş/musluk suyunun bulanık ve paslı aktığı belirtilmiş. Gezide su açıp kontrol edilmeli.",
+      "source_url": "https://www.propertydigger.com/building/lake-view-tower-541/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark her dairede dahil değil",
+      "body": "3 kat yeraltı otoparkı var ama bazı dairelerin kirasına otopark yeri dahil değil; misafir otoparkı puanı düşük (3.2/5).",
+      "source_url": "https://www.propertydigger.com/building/lake-view-tower-541/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina resmi olarak kedi/köpek izinli; JLT bölgesi Dubai'nin en evcil hayvan dostu bölgelerinden.",
+      "source_url": "https://www.bayut.com/buildings/lake-view-tower-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek güvenlik/personel puanı ve konum",
+      "body": "Personel/güvenlik 4.7/5; 7/24 resepsiyon, kapalı devre kamera; metroya 6 dk yürüme, göl manzarası, havuz + BBQ + spa.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-b-lake-view-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064754,
+    "lng": 55.138866
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.9,
+    "scores_mean": 3.833,
+    "pf_mean": 4.0,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 31,
+    "pf_review_count": 25,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

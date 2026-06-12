@@ -1,0 +1,159 @@
+{
+  "building_name": "Magnolia 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:52:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html",
+    "websearch_queries": [
+      "\"Magnolia 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Magnolia 1\" reddit dubai apartment review",
+      "\"Magnolia 1\" dubai expat forum review",
+      "\"Magnolia 1\" \"site:youtube.com\" tour review",
+      "\"Magnolia 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Magnolia 1\" dubai living tenant review pros cons",
+      "\"Magnolia 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Magnolia 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Magnolia 1, Jumeirah Village Circle (JVC) bölgesinde DAMAC firmasının 2010'da bitirdiği alçak (4-5 katlı) bir bina. Emirates Gardens 2 adlı altı binalık kümenin parçası. PropertyFinder yorum sitesinde bu binaya özel HİÇ yorum yok (genel puan girilmemiş, sadece JVC mahalle yorumları var), bu yüzden değerlendirme büyük ölçüde emlak sitesi (Bayut) ve bina rehberlerinin teyit ettiği özelliklere dayanıyor.\n\nBina kedi/köpek izinli (pet-friendly) olarak teyitli ve her daireye en az bir kapalı otopark yeri düşüyor — 3 kedili haneniz için bu iki nokta olumlu. Sıcaklığı ayarlı havuz, donanımlı spor salonu, çocuk oyun alanı ve 7/24 kapalı devre kamera (CCTV) güvenlik mevcut. JVC mahallesi sakinleri bölgeyi sakin, yeşil, yürünebilir ve kedi/köpek dostu buluyor; Circle Mall, marketler ve kafeler yürüme mesafesinde. Tek tekrar eden mahalle şikayeti giriş/çıkışlardaki yoğun saat trafiği.\n\nDİKKAT: Bağımsız bir kaynak, binanın ortak alanlarında yılın yaklaşık 6 ayı görülen su sızıntıları ve bunun porselen zemin karolarında leke bıraktığını belirtiyor — bu, bakım kalitesi açısından gezide mutlaka kontrol edilmesi gereken bir uyarı. Bina özelinde hamamböceği/küf/koku şikayeti bulamadım, ama su sızıntısı uzun vadede küf riski taşır.",
+  "overall_assessment": "Magnolia 1, JVC'de DAMAC yapımı (2010), kedi/köpek izinli, kapalı otoparklı, havuz+spor salonlu alçak bir aile binası; mahalle sakin ve yürünebilir, ancak bu binaya özel yorum çok az ve ortak alanlarda mevsimsel su sızıntısı uyarısı var.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find ample parking in Emirates Garden 2 with at least one parking space being dedicated to each unit.",
+          "source": "https://www.bayut.com/buildings/magnolia-1/"
+        },
+        {
+          "quote": "Most prominent facilities include covered parking, kid's play area, temperature-controlled swimming pool and a fully equipped gym.",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Magnolia 1, JVC is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/magnolia-1/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Other reviews highlighted significant construction and maintenance issues, including water leaks in the building common areas that occur for 6 months of the year and can stain porcelain floor tiles.",
+          "source": "https://www.bayut.com/buildings/magnolia-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html"
+        },
+        {
+          "quote": "The community is well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html"
+        },
+        {
+          "quote": "Some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-magnolia-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Emlak sitesi (Bayut) binayı açıkça 'pet-friendly' (kedi/köpek izinli) olarak listeliyor; JVC mahallesi de köpek dostu parklarıyla biliniyor. 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/magnolia-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark",
+      "body": "Emirates Gardens 2 kümesinde her daireye en az bir kapalı otopark yeri tahsis ediliyor.",
+      "source_url": "https://www.bayut.com/buildings/magnolia-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Ortak alanda mevsimsel su sızıntısı",
+      "body": "Bir kaynak, binanın ortak alanlarında yılın ~6 ayı su sızıntısı olduğunu ve bunun porselen zemin karolarında leke bıraktığını belirtiyor. Uzun vadede küf riski taşır — gezide ortak alan tavanlarını ve zeminini kontrol edin.",
+      "source_url": "https://www.bayut.com/buildings/magnolia-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.048694610595703,
+    "lng": 55.20529556274414
+  },
+  "developer": "DAMAC Properties",
+  "developer_evidence": "1 and 2, Mulberry 1 and 2. Developed by DAMAC Properties, construction of the building started i",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/magnolia-1/",
+  "year_completed": 2010,
+  "year_evidence": "lding started in 2007 and was completed in 2010. The residential building has",
+  "developer_year": "DAMAC Properties (2010)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.928745Z",
+  "auto_segment": {
+    "segment": "YENI-BINA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 ama premium+verified dev → YENİ BİNA segmenti",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

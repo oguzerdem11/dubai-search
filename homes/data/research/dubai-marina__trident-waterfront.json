@@ -1,0 +1,179 @@
+{
+  "building_name": "Trident Waterfront",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T21:01:39Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html",
+    "websearch_queries": [
+      "\"Trident Waterfront\" Dubai Marina review smell pest cockroach mold",
+      "\"Trident Waterfront\" reddit dubai apartment review",
+      "\"Trident Waterfront\" dubai expat forum review",
+      "\"Trident Waterfront\" \"site:youtube.com\" tour review",
+      "\"Trident Waterfront\" Dubai Marina maintenance management complaint",
+      "\"Trident Waterfront\" dubai living tenant review pros cons",
+      "\"Trident Waterfront\" Dubai Marina parking elevator noise",
+      "\"Trident Waterfront\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 5.0,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler binadan çok memnun: PropertyFinder yorum sitesinde 5/5 puan var ve binada oturmuş bir sakin 'Trident binaları kaliteli işçilik ve üst seviye malzemeleriyle bilinir, bu da istisna değil' diyor. Bina staff'ı güler yüzlü, bakım ve yönetim iyi durumda. Binada sadece 71-72 daire olduğu için spor salonu, squash kortu, sauna, havuz, hamam ve jakuzi gibi olanaklar neredeyse hep boş — kalabalık olmadan rahatça kullanılıyor. Çoğu daireden marina manzarası var.\n\nKonum güçlü: Sheikh Zayed Yolu çıkışının hemen yanında olduğu için marina içi trafiğe takılmadan giriş-çıkış kolay. Çevrede bol restoran ve dükkan, çocuklu aileler için Willow anaokulu 7 dakika yürüme mesafesinde. Bina kedi/köpek izinli (emlak sitelerinde 'pet friendly' olarak teyitli) — 3 kediniz için uygun.\n",
+  "overall_assessment": "Trident Waterfront, Dubai Marina'nın kaliteli ve iyi yönetilen küçük bir kulesi (71-72 daire, ~2011, Trident International Holdings).  Pet-friendly, kapalı otopark, 24-saat resepsiyon ve kapalı devre kamera güvenliği var; düşük daire sayısı sayesinde olanaklar rahat kullanılıyor.  Koku/böcek dair olumsuz kayıt yok, sakin memnuniyeti yüksek.",
+  "developer": "Trident International Holdings",
+  "year_completed": 2011,
+  "developer_year": "Trident International Holdings (yaklaşık 2011 — PropertyFinder bina yaşını 15 yıl gösteriyor, geliştiricinin Dubai Marina'daki ilk projesi)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking with at least one vehicle parking spot per unit",
+          "source": "https://www.bayut.com/buildings/trident-waterfront/"
+        },
+        {
+          "quote": "It is perfectly located next to the SZR exit, so traffic is never an issue.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "pet-friendly building",
+          "source": "https://www.bayut.com/buildings/trident-waterfront/"
+        },
+        {
+          "quote": "The Trident Waterfront Tower is a pet-friendly building, confirmed by property listings that highlight 'Pet Friendly' as an amenity.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-dubai-marina-trident-waterfront.html"
+        },
+        {
+          "quote": "Trident Waterfront attracts a diverse mix of residents including young professionals, families, retirees, and expatriates.",
+          "source": "https://areaexplorers.com/articles/trident-waterfront-luxury-living-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building staff is friendly and it is well maintained and managed.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+        },
+        {
+          "quote": "24-hour maintenance services; facilities practically always empty due to only 71-72 units.",
+          "source": "https://www.bayut.com/buildings/trident-waterfront/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "large lobby with a 24-hour front desk and waiting area for guests",
+          "source": "https://www.bayut.com/buildings/trident-waterfront/"
+        },
+        {
+          "quote": "24-hour CCTV security system with 24-hour maintenance services",
+          "source": "https://www.bayut.com/buildings/trident-waterfront/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+        },
+        {
+          "quote": "Plenty of restaurants, shops around. Willow nursery is 7 mins walk for people with kids.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-waterfront"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+        },
+        {
+          "quote": "Trident Waterfront attracts a diverse mix of residents including young professionals, families, retirees, and expatriates.",
+          "source": "https://areaexplorers.com/articles/trident-waterfront-luxury-living-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina emlak sitelerinde 'pet friendly' olarak teyitli — 3 kediniz için uygun.",
+      "source_url": "https://www.bayut.com/buildings/trident-waterfront/"
+    },
+    {
+      "kind": "green",
+      "title": "Düşük yoğunluk, iyi bakım",
+      "body": "Sadece 71-72 daire; spor salonu, squash, sauna, havuz, hamam, jakuzi neredeyse hep boş. Sakin: 'iyi bakımlı ve iyi yönetiliyor.'",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+    },
+    {
+      "kind": "green",
+      "title": "24-saat resepsiyon + kamera güvenlik",
+      "body": "Geniş lobi, 24-saat ön masa ve misafir bekleme alanı; kapalı devre kamera ve 24-saat bakım. Kargo teslimi sorunsuz.",
+      "source_url": "https://www.bayut.com/buildings/trident-waterfront/"
+    },
+    {
+      "kind": "green",
+      "title": "Sheikh Zayed Yolu çıkışına bitişik",
+      "body": "Marina içi trafiğe takılmadan giriş-çıkış kolay; iş yerine ulaşım avantajlı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-waterfront.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067590713500977,
+    "lng": 55.13155746459961
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 13,
+    "pf_review_count": 7,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

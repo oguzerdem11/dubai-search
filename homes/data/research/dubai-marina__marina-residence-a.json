@@ -1,0 +1,177 @@
+{
+  "building_name": "Marina Residence A",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:20:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html",
+    "websearch_queries": [
+      "\"Marina Residence A\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Residence A\" reddit dubai apartment review",
+      "\"Marina Residence A\" dubai expat forum review",
+      "\"Marina Residence A\" \"site:youtube.com\" tour review",
+      "\"Marina Residence A\" Dubai Marina maintenance management complaint",
+      "\"Marina Residence A\" dubai living tenant review pros cons",
+      "\"Marina Residence A\" Dubai Marina parking elevator noise",
+      "\"Marina Residence A\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Residence A, Dubai Marina'da Sharaf Group tarafından 2006'da yapılmış, ikiz kuleli ve sadece 17 katlı (çoğu Marina kulesine göre alçak) bir bina. Sakinler binayı sıcak ve samimi buluyor: PropertyFinder yorum sitesinde 8 değerlendirme ve 4.4/5 ortalama var. Bir sakin 'Taşındığım ilk dakikadan itibaren kendimi evimde hissettim. Bina çok iyi bakımlı, güvenlik görevlileri her zaman yardımcı ve son derece kibar. Olanaklar harika: barbekü alanı, 2 yüzme havuzu ve düzgün bir spor salonu var. Komşular ilk gün merhaba demeye geldi, asansörde herkes selamlaşıyor' diyor. Başka bir sakin 'Çok yüksek olmaması topluluk hissini koruyor, konum harika, metroya ve Sheikh Zayed Yolu'na kolay erişim' diyor.\n\nOlumlu yanları: kedi/köpek izinli (emlak siteleri teyitli), 3 katlı kapalı bodrum otoparkı, resepsiyon hizmeti, kapalı devre kamera + güvenlik, çocuk oyun alanı. DMCC metro istasyonuna ve Marina Yürüyüş Yolu'na çok yakın. Bina alçak olduğu için kalabalık ve asansör yoğunluğu, devasa kulelere göre daha az.\n\nRiskli yanları: Bina-özel koku/böcek şikayeti yorumlarda görülmedi, ancak Dubai Marina genelinde paylaşımlı drenaj hatlarından kaynaklı böcek/koku baskısı bilinen bir sorun — bu binada da gezi sırasında banyo/mutfak drenajını koklayarak kontrol etmek şart. Ayrıca Marina geneli misafir otoparkı ve trafik sıkışıklığı zorlu; daire başına genelde 1 otopark hakkı veriliyor.",
+  "overall_assessment": "Marina Residence A, Marina'nın alçak ve samimi topluluk hissi veren nadir binalarından; PropertyFinder'da 4.4/5 ile olumlu, bina-özel yorumlarda bakım ve güvenlik övülüyor, koku/böcek şikayeti yok. Sharaf Group yapımı (2006), kedi/köpek izinli, kapalı bodrum otoparkı ve resepsiyonu mevcut. Net bir bina-özel olumsuzluk bulunmadı; tek dikkat noktası Marina geneline özgü drenaj kaynaklı koku/böcek riski ve misafir otoparkı darlığı, bunlar gezide doğrulanmalı.",
+  "developer": "Sharaf Group",
+  "year_completed": 2006,
+  "developer_year": "Sharaf Group (2006) — ikiz kule, 17 kat, 3 katlı bodrum otoparkı",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Three-levels of the basement provides residential parking",
+          "source": "https://www.bayut.com/buildings/marina-residence-a/"
+        },
+        {
+          "quote": "Marina Residence features a three-storey underground parking facility, providing residents with secure and convenient parking",
+          "source": "https://metropolitan.realestate/dubai-marina/marina-residence/"
+        },
+        {
+          "quote": "Heavy traffic and limited parking during rush hours are common here (Dubai Marina geneli)",
+          "source": "https://www.bayut.com/buildings/marina-residence-a/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/marina-residence-a/"
+        },
+        {
+          "quote": "The complex includes permission to keep pets, which indicates that pets, including cats, are allowed",
+          "source": "https://metropolitan.realestate/dubai-marina/marina-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The building is well maintained, the security staff are always happy to help (bina-özel, koku/böcek şikayeti yok)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        },
+        {
+          "quote": "Cockroaches are the most frequent complaint heard from Marina residents... re-enter from shared drainage stacks (Marina geneli, bina-özel değil)",
+          "source": "https://flatreviews.com/dubai/reviews/30/dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "guest and concierge services for residents and visitors",
+          "source": "https://www.bayut.com/buildings/marina-residence-a/"
+        },
+        {
+          "quote": "The complex includes a concierge service",
+          "source": "https://metropolitan.realestate/dubai-marina/marina-residence/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... there's always energy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        },
+        {
+          "quote": "The apartment block is also right next to the metro station with shops close by, the Marina and the beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        },
+        {
+          "quote": "Highly recommended for young professionals and new families... community is very diverse with residents from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        },
+        {
+          "quote": "we also have a Facebook group to organise socialising events... everyone says hi in the lift",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi bakımlı + samimi topluluk",
+      "body": "Bina-özel PropertyFinder yorumları çok olumlu (4.4/5, 8 değerlendirme): 'Bina çok iyi bakımlı, güvenlik son derece kibar, 2 havuz + barbekü + düzgün spor salonu. Komşular taşındığımız ilk gün merhaba dedi.' Alçak (17 kat) yapı, devasa kulelere göre topluluk hissini koruyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-a.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + resepsiyon + kapalı otopark",
+      "body": "Emlak sitelerinde teyitli: pet-friendly bina, 3 katlı bodrum otoparkı, resepsiyon hizmeti, kapalı devre kamera ve güvenlik görevlisi, çocuk oyun alanı. DMCC metrosuna yürüme mesafesi.",
+      "source_url": "https://www.bayut.com/buildings/marina-residence-a/"
+    },
+    {
+      "kind": "red",
+      "title": "Marina geneli koku/böcek riski — gezide kokla",
+      "body": "Bu binaya özel şikayet bulunmadı, ANCAK Dubai Marina genelinde paylaşımlı drenaj hatlarından kaynaklı hamamböceği ve koku sorunu yaygın. Gezi sırasında banyo ve mutfak drenajını koklayarak, çöp odası kokusunu kontrol ederek doğrula.",
+      "source_url": "https://flatreviews.com/dubai/reviews/30/dubai-marina"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072311401367188,
+    "lng": 55.13774490356445
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "building_name": "7 Park Central",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:23:12Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html",
+    "websearch_queries": [
+      "\"7 Park Central\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"7 Park Central\" reddit dubai apartment review",
+      "\"7 Park Central\" dubai expat forum review",
+      "\"7 Park Central\" \"site:youtube.com\" tour review",
+      "\"7 Park Central\" Jumeirah Village Circle maintenance management complaint",
+      "\"7 Park Central\" dubai living tenant review pros cons",
+      "\"7 Park Central\" Jumeirah Village Circle parking elevator noise",
+      "\"7 Park Central\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — Haziran 2024'te tamamlandı (Meteora Developers). Bu yüzden PropertyFinder'da binaya özel sakin yorumu YOK; sitedeki 6 yorum sadece Jumeirah Village Circle bölgesi hakkında, bina hakkında değil. Yani bina kalitesi (bakım, koku, böcek, asansör) konusunda kanıtlı bilgi henüz oluşmamış. Gezide bunları yerinde kontrol etmek şart.\n\nBölge (JVC) hakkında sakinler genel olarak olumlu: sakin, yeşil, çok sayıda park, yürüyüş için ideal, kedi/köpek dostu ('a lot of pets', 'loads of dog-friendly spots'), Circle Mall ve marketler yürüme mesafesinde. Tek tekrar eden şikayet trafik — JVC'ye giriş/çıkış noktaları dar ve sabah/akşam saatlerinde yoğun; ayrıca bölgede sürekli inşaat var. Bir sakin 'evler kira için fazla küçük, taşınmayı planlıyorum' demiş.\n\nBina özellikleri (geliştirici ve emlak siteleri teyitli): havuz (çocuk+yetişkin), spor salonu, çocuk oyun alanı, açık hava sineması, peyzajlı bahçe, 7/24 resepsiyon ve vale hizmeti, kapalı otopark. SADECE 1 yatak odalı daireler var (118 daire, 19-21 kat), 772-942 sqft (~72-87 m²). Kullanıcının 2 banyo şartı açısından dikkat: 1+1 dairelerin çoğu tek banyoludur, ilan ilan teyit gerekir.",
+  "overall_assessment": "7 Park Central, Meteora Developers'ın JVC District 17'de Haziran 2024'te tamamladığı yeni, sadece 1 yatak odalı (118 daire, 19-21 kat) bir bina. Modern bitişler, havuz, spor salonu, çocuk oyun alanı ve 7/24 resepsiyon/vale ile donatılmış. Bina çok yeni olduğu için binaya özel sakin yorumu yok; mevcut yorumlar JVC bölgesini anlatıyor — sakin, yeşil, kedi/köpek dostu ve kendi kendine yeten bir bölge, ama giriş/çıkış trafiği ve sürekli inşaat ana şikayet. Bina kalitesi (koku, böcek, bakım) kanıtsız; gezide yerinde doğrulanmalı.",
+  "developer": "Meteora Developers",
+  "year_completed": 2024,
+  "developer_year": "Meteora Developers (2024 — Haziran 2024 teslim, JVC District 17, 118 daire, 19-21 kat)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: Yes, included with units; 24-hour valet and concierge service",
+          "source": "https://propsearch.ae/dubai/7-park-central"
+        },
+        {
+          "quote": "The building offers 24-hour valet and concierge services",
+          "source": "https://www.meteoradevelopers.com/property/7-park-central/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Can see a lot of pets ... loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour valet and concierge service",
+          "source": "https://www.meteoradevelopers.com/property/7-park-central/"
+        },
+        {
+          "quote": "the development features 24-hour valet and concierge service",
+          "source": "https://propsearch.ae/dubai/7-park-central"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options ... Circle Mall is super convenient too",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        },
+        {
+          "quote": "self-contained ... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        },
+        {
+          "quote": "calm and peaceful atmosphere, making it a great place to live",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024 teslim)",
+      "body": "Meteora Developers tarafından Haziran 2024'te tamamlandı — eski binalardaki yıpranma/bakım sorunları henüz yok. Havuz, spor salonu, 7/24 resepsiyon ve vale ile donatılmış.",
+      "source_url": "https://propsearch.ae/dubai/7-park-central"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC sakinleri çok sayıda evcil hayvan, köpek gezdirme alanı ve park olduğunu söylüyor. Bölge yürünebilir ve yeşil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş/çıkış trafiği + sürekli inşaat",
+      "body": "Birden çok sakin, JVC'nin dar giriş/çıkış noktaları nedeniyle yoğun saat trafiğinden ve bölgedeki durmayan inşaattan şikayetçi. Bir sakin 'evler kira için fazla küçük, taşınmayı planlıyorum' demiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-7-park-central.html"
+    },
+    {
+      "kind": "red",
+      "title": "Sadece 1 yatak odalı — 2 banyo şüpheli",
+      "body": "Bina yalnızca 1 yatak odalı daireler içeriyor (772-942 sqft / ~72-87 m²). Kullanıcının 2 banyo şartı açısından her ilan ayrı teyit edilmeli; 1+1 dairelerin çoğu tek banyolu olabilir.",
+      "source_url": "https://www.bayut.com/for-sale/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-17/7-park-central/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

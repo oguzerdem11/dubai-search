@@ -1,0 +1,214 @@
+{
+  "building_name": "Marina Quays West",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:10:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays-west.html",
+    "websearch_queries": [
+      "\"Marina Quays West\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Quays West\" reddit dubai apartment review",
+      "\"Marina Quays West\" dubai expat forum review",
+      "\"Marina Quays West\" \"site:youtube.com\" tour review",
+      "\"Marina Quays West\" Dubai Marina maintenance management complaint",
+      "\"Marina Quays West\" dubai living tenant review pros cons",
+      "\"Marina Quays West\" Dubai Marina parking elevator noise",
+      "\"Marina Quays West\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 18
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.4,
+    "gym_pool": 4.8,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.5,
+    "traffic_accessibility": 3.3,
+    "guest_parking": 3.6
+  },
+  "recommendation": "Marina Quays West, Emaar'ın 2010'da tamamladığı, Marina yürüyüş yolunun (promenade) tam üstünde duran köklü bir bina. Sakinler bakımı (4.3/5) ve resepsiyon/güvenliği (4.4/5) çok beğeniyor; havuz ve spor salonu puanı 4.8/5 ile Marina'nın en yükseklerinden. Bir sakin 'Emaar yönetimi birinci sınıf — güvenli, temiz, iyi bakımlı' diyor. JBR plajına 5 dakika yürüme ve Marina Mall'a yakınlık büyük artı. Yorumlarda hamamböceği, küf veya drenaj kokusu şikayeti çıkmadı; bu açıdan temiz görünüyor.\n\nEn büyük sorun GÜRÜLTÜ. Bina Marina'nın en yoğun caddelerinden birinin üstünde ve sakinler 'pencerelerde sıfır ses yalıtımı, her şeyi duyuyorsun — sürekli korna ve hızlı araç sesi' diye yakınıyor (huzur puanı sadece 3.5/5). Hafta sonu gecelerinde saatlerce korna sesi gelebiliyormuş. Ayrıca bir sakin 'yangın alarmı haftada birkaç kez, gece gündüz çalıyor' demiş — sahte alarm/tahliye sorunu var. Klima arızaları ve 'eski parçalar artık bulunamıyor' şikayeti de geçiyor.\n\nOtopark orta: misafir otoparkı çoğu zaman dolu (3.6/5) ve şanssızsan bodrum 3'e (3 kat aşağı) düşebiliyorsun. Trafik erişimi zayıf (3.3/5) — tramvay ışıkları ve JBR trafiği Marina'ya giriş çıkışı zorlaştırıyor. Kedi/köpek için: Marina Quays genel olarak kedi/köpek izinli bir topluluk sayılıyor ama DOĞU kulesinde (East Tower) izin YOK; Batı kulesi için mutlaka ev sahibine/bina yönetimine teyit ettirilmeli.",
+  "overall_assessment": "Emaar kalitesi, üst düzey olanaklar ve harika konumla güçlü temelleri olan ama caddeye bakan cephesinde ciddi gürültü ve tekrarlayan sahte yangın alarmı sorunu yaşayan bir bina. Temizlik/böcek açısından sorun raporlanmamış olması 3 kedili hane için olumlu; ancak kedi/köpek iznini Batı kulesi için ev sahibine kesin teyit ettirmek ve daire seçerken caddeye değil Marina'ya bakan/üst kat birim tercih etmek şart.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Misafir otoparkı 3.6/5 — çoğu zaman dolu",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Şanssızsan bodrum 3'te otopark alırsın, dakikalar ekler; misafir otoparkı çoğunlukla dolu",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Marina Quays West bina rehberi — kapalı otopark mevcut",
+          "source": "https://www.bayut.com/buildings/marina-quays-west/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Marina Quays kedi/köpek izinli topluluk içinde; yine de ev sahibine pet politikasını sorun",
+          "source": "https://www.bayut.com/buildings/marina-quays/"
+        },
+        {
+          "quote": "Marina Quays Doğu Kulesi'nde (East Tower) kedi/köpek izni YOK",
+          "source": "https://www.bayut.com/buildings/marina-quays-east-tower/"
+        },
+        {
+          "quote": "Bazı listelemeler pet izinli derken bazıları izin vermiyor — bina ve yönetime göre değişir, mutlaka teyit",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-marina-quays"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Mevcut yorumlarda hamamböceği, böcek veya küf hiç geçmiyor",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Emaar yönetimi altında birinci sınıf bakım — güvenli, temiz, iyi bakımlı",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Bakım puanı 4.3/5; Marina Quays West genel olarak iyi bakımlı bina olarak listeleniyor",
+          "source": "https://www.bayut.com/buildings/marina-quays-west/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "7/24 resepsiyon (concierge) ve güvenlik mevcut",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Resepsiyon alanı, personel ve olanaklar üst düzey; ancak interkom resepsiyona bağlanmıyor şikayeti var",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "Personel/güvenlik puanı 4.4/5",
+          "source": "https://www.bayut.com/buildings/marina-quays-west/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR plajına 5 dakika yürüme, Marina Mall'a yakın, Marina yürüyüş yolunun üstünde",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Kasım-Şubat arası aşırı yoğun, turistik bir noktaya dönüşüyor",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Marina manzarası, The Walk ve JBR'a mükemmel konum",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Çocuk dostu puanı 4.4/5 — aile ve uluslararası kiracı karışımı",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Toplulukتان çok turistik nokta hissi veriyor — uluslararası, hareketli profil",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+        },
+        {
+          "quote": "Marina Quays West çoğunlukla expat/uluslararası kiracı binası olarak listeleniyor",
+          "source": "https://www.bayut.com/buildings/marina-quays-west/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Ciddi gürültü — sıfır ses yalıtımı",
+      "body": "Bina Marina'nın en yoğun caddelerinden birinin üstünde. Sakinler 'pencerelerde sıfır ses yalıtımı, her şeyi duyuyorsun — sürekli korna ve hızlı araç sesi' diyor. Hafta sonu geceleri saatlerce korna. Huzur puanı sadece 3.5/5. Caddeye bakan/alt kat dairelerden kaçın.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+    },
+    {
+      "kind": "red",
+      "title": "Sahte yangın alarmı",
+      "body": "Bir sakin yangın alarmının haftada birkaç kez, gece gündüz çaldığını ve sahte tahliyeler yaşandığını bildirdi. 2015'ten beri süren bir sorun olarak anılıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima arızaları",
+      "body": "Bazı sakinler klima sorunları yaşıyor; 'eskiden kullanılan yedek parçalar artık bulunamıyor' deniyor. İnterkom da tek yönlü çalışıyor şikayeti var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik erişimi zayıf",
+      "body": "Tramvay ışıkları ve JBR trafiği Marina'ya giriş çıkışı çok zorlaştırıyor (3.3/5). Yoğun sezonda bölge turist kalabalığıyla doluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yönetimi + üst düzey olanaklar",
+      "body": "Birinci sınıf bakım (4.3/5), güvenlik (4.4/5), havuz/spor salonu (4.8/5). 2 squash kortu, sonsuzluk havuzu, spor salonu, BBQ, sauna, sinema, iş merkezi. Sakinler 'güvenli, temiz, iyi bakımlı' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-quays-marina-quays-west"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum",
+      "body": "Marina yürüyüş yolunun tam üstünde, JBR plajına 5 dk yürüme, Marina Mall'a yakın. Su/Marina manzarası.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076187133789062,
+    "lng": 55.136592864990234
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.917,
+    "scores_mean": 3.833,
+    "pf_mean": 4.043,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 4,
+    "evidence": 20,
+    "pf_review_count": 18,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.92 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 4 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar",
+  "developer_evidence": "s views of the waterfront. Developed by Emaar, Marina Quays West Tower is designed by",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/marina-quays-west/",
+  "year_completed": 2010,
+  "year_evidence": "tion begun in 2004 and it was completed in 2010. The project is developed by",
+  "developer_year": "Emaar (2010)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.820712Z"
+}

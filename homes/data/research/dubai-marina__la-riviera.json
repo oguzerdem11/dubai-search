@@ -1,0 +1,201 @@
+{
+  "building_name": "La Riviera",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:32:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html",
+    "websearch_queries": [
+      "\"La Riviera\" Dubai Marina review smell pest cockroach mold",
+      "\"La Riviera\" reddit dubai apartment review",
+      "\"La Riviera\" dubai expat forum review",
+      "\"La Riviera\" \"site:youtube.com\" tour review",
+      "\"La Riviera\" Dubai Marina maintenance management complaint",
+      "\"La Riviera\" dubai living tenant review pros cons",
+      "\"La Riviera\" Dubai Marina parking elevator noise",
+      "\"La Riviera\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Dubai Marina'nın orta-üst seviye, iyi yönetilen binalarından. PropertyFinder yorum sitesinde 12 değerlendirme var, ortalama 4/5. Sakinlerin büyük çoğunluğu binayı 'çok iyi yönetilen', 'resepsiyon ve güvenlik personeli yardımcı' diye övüyor. Çatıdaki sonsuzluk havuzu, spor salonu ve jakuzi Marina'nın en iyilerinden gösteriliyor. Konum çok güçlü: JLT metrosu, tramvay, Marina Mall, Waitrose ve Carrefour yürüme mesafesinde.\n\nDikkat edilecek noktalar var. Bir sakin 'Asansörler tamir edilene kadar bir süre arızalı kalabiliyor' demiş. Misafir otoparkı sonradan ücretli ve sınırlı hale gelmiş, ziyaretçiler için zorlayıcı olabilir. Bir kısa yorum da 'Yeterince iyi değil, çok şeyin düzeltilmesi lazım' demiş ama ayrıntı vermemiş. Genel Marina trafiği (özellikle sabah ve akşam çıkışları) tüm bölge için ortak şikayet.\n\nKoku, böcek veya küf ile ilgili HİÇBİR şikayet bulunamadı; bina ortak alanlarda düzenli ilaçlama yapıyor. Bina genel olarak kedi/köpek izinli olarak tanımlanıyor ancak bazı tek tek daire ilanlarında 'evcil hayvan yasak' yazıyor — bu yüzden kiralayacağın spesifik daire için bina yönetimine ve ev sahibine ayrıca teyit ettirmek şart.",
+  "overall_assessment": "La Riviera (Riviera Group, 2005), 37 katlı 182 daireli, iyi bakımlı ve iyi yönetilen bir Marina binası. Güçlü yanları: merkezi konum (JLT metro/tramvay yürüme mesafesi), kaliteli ortak olanaklar (çatı havuzu, spor salonu, jakuzi, skuaş kortu), yardımcı resepsiyon ekibi ve 40 ft tavanlı geniş lobi. Zayıf yanları: ara sıra asansör arızası ve ücretli/sınırlı misafir otoparkı. Koku/böcek şikayeti yok, evcil hayvan genelde izinli ama daire bazında değişebiliyor. 3 kedili hane için makul bir aday, ancak evcil hayvan iznini spesifik daire için yazılı teyit etmek gerekiyor.",
+  "developer": "Riviera Group",
+  "year_completed": 2005,
+  "developer_year": "Riviera Group (2005) — 37 katlı, 182 konut + 3 ticari ünite, 3 bodrum otopark katı",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Three basement levels available for parking; own and guest parking rated 5/5 by a resident.",
+          "source": "https://www.bayut.com/buildings/la-riviera-tower-dubai-marina/"
+        },
+        {
+          "quote": "Recent paid and limited parking makes it challenging for visitors.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        },
+        {
+          "quote": "Walking distance to metro, tram, marina mall, yacht club.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "La Riviera Tower is described as a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/la-riviera-tower-dubai-marina/"
+        },
+        {
+          "quote": "Pets policy rated 5/5 by resident; building welcomes pets.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        },
+        {
+          "quote": "Building is pet-friendly, but some individual unit listings state pets are not allowed — varies by unit.",
+          "source": "https://rivieragroup.com/project/la-riviera-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reviews do not address any smell/odor, pest or mold problems.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        },
+        {
+          "quote": "One of the best and well maintained buildings in dubai marina.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "Routine pest and rodent control treatments are carried out in the building's common areas as a preventive measure.",
+          "source": "https://www.my-community.com/community/larivieratower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The management is amazing and reception staff is also very helpful.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "24 hour concierge service; expansive lobby with a 40 ft high ceiling.",
+          "source": "https://www.bayut.com/buildings/la-riviera-tower-dubai-marina/"
+        },
+        {
+          "quote": "The concierge and security staff are so friendly and helpful; security are efficient & friendly.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle; always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "Best located in Marina; walking distance to metro, tram, marina mall, yacht club.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents from all over the globe; highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+        },
+        {
+          "quote": "Whether you're seeking a permanent residence or a holiday stay, it offers an unparalleled living experience.",
+          "source": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi yönetilen bina + yardımcı resepsiyon",
+      "body": "Birden çok sakin binayı 'çok iyi yönetilen' ve resepsiyon/güvenlik personelini 'yardımcı ve güler yüzlü' diye övüyor. 40 ft tavanlı geniş lobi var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+    },
+    {
+      "kind": "green",
+      "title": "Çatı havuzu, spor salonu ve jakuzi Marina'nın en iyilerinden",
+      "body": "Sakin yorumu: 'Çatıdaki sonsuzluk havuzu, spor salonu ve jakuzi Dubai'nin en iyilerinden, Marina manzaralı.' Ayrıca skuaş kortu, buhar odası, sauna var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-riviera.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina genel olarak evcil hayvan izinli tanımlanıyor. Ancak bazı tek tek daire ilanlarında 'yasak' yazıyor — spesifik daireyi teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/la-riviera-tower-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör arızası riski",
+      "body": "Bir sakin: 'Asansörler tamir edilene kadar bir süre servis dışı kalabiliyor.' 37 katlı binada bu ciddi gecikme yaratabilir — gezide asansör sayısını ve durumunu sor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı ücretli ve sınırlı",
+      "body": "Sakin: 'Yeni ücretli ve sınırlı otopark ziyaretçiler için zorlayıcı.' Kendi aracın için 3 bodrum kat var ama misafir gelirse otopark sorun olabilir.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4297/la-riviera-tower-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.073184967041016,
+    "lng": 55.13832473754883
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

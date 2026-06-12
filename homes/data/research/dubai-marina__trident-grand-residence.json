@@ -1,0 +1,189 @@
+{
+  "building_name": "Trident Grand Residence",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:36:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html",
+    "websearch_queries": [
+      "\"Trident Grand Residence\" Dubai Marina review smell pest cockroach mold",
+      "\"Trident Grand Residence\" reddit dubai apartment review",
+      "\"Trident Grand Residence\" dubai expat forum review",
+      "\"Trident Grand Residence\" \"site:youtube.com\" tour review",
+      "\"Trident Grand Residence\" Dubai Marina maintenance management complaint",
+      "\"Trident Grand Residence\" dubai living tenant review pros cons",
+      "\"Trident Grand Residence\" Dubai Marina parking elevator noise",
+      "\"Trident Grand Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler binanın konumuna bayılıyor: denize, JBR plajına, Marina Mall'a ve yürüyüş yoluna 5 dakika; trafiğe takılmadan her yere ulaşılıyor. Bina içinde market (siparişle daire teslimat), spor salonu, havuz, tenis kortu, masa tenisi ve kuaför var. Bir sakin '1 yatak odası fiyatına 2 yatak odası alıyorsun' diyerek dairelerin ferahlığını övüyor. Resepsiyon 7/24 çalışıyor, kapalı otopark sakinlere ayrı yer veriyor.\n\nAncak ciddi bakım ve hijyen şikayetleri var. Sakinler binayı 'eski' buluyor: su/klima boruları ve yalıtım dökülüyor, yazın klima borularından su sızıyor ('tüm kiracılarda aynı sorun, ucuz yalıtım'). Tavandan su sızması ve küf bildirilmiş. Daha eski bir yorumda binada hamamböcekleri, kötü drenajdan sürekli su basan balkon ve 'sürekli servis isteyen, sızdıran ve kötü kokan klima' anlatılıyor. Klima açıkken komşunun ne pişirdiğinin kokusu daireye geliyor. Ses yalıtımı zayıf — 36. katta bile çevre otellerin müziği ve soğutma (chiller) gürültüsü duyuluyor; üstüne hemen yan parselde yeni inşaat başlamış, sabah 7'den sonra uyumak zorlaşmış.\n\nKısaca: konum ve olanaklar mükemmel ama koku/böcek/sızıntı/gürültü riski yüksek ve birden fazla bağımsız kaynak bunu teyit ediyor. Gezide klima, drenaj ve böcek kontrolü şart.",
+  "overall_assessment": "Trident International Holdings tarafından 2010'da tamamlanmış, 45 katlı 212 daireli lüks bir Marina kulesi. Konum (denize/plaja/AVM'ye 5 dk), olanaklar (havuz, spor salonu, tenis, bina içi market, 7/24 resepsiyon) ve pet-friendly olması güçlü yönleri. Buna karşılık birden fazla kaynak (PropertyFinder + FlatReviews) eski boru/yalıtım, klima sızıntısı, küf, hamamböceği ve gürültü sorunlarını teyit ediyor. Koku/böcek riski yüksek olduğu için 3 kedili hane için risklidir.",
+  "developer": "Trident International Holdings",
+  "year_completed": 2010,
+  "developer_year": "Trident International Holdings (2010)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get a dedicated spot in basement parking in Trident Grand Residence",
+          "source": "https://www.bayut.com/buildings/trident-grand-residence/"
+        },
+        {
+          "quote": "guest parking became nonexistent and people would leave their cars double-parked",
+          "source": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Trident Grand Residence is a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/trident-grand-residence/"
+        },
+        {
+          "quote": "building is also very dog-friendly",
+          "source": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "cockroaches running all over the building",
+          "source": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+        },
+        {
+          "quote": "very poor AC that needs constant servicing or it leaks and smells bad; balcony constantly flooding from bad drainage",
+          "source": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+        },
+        {
+          "quote": "Pipes and insulation falls apart. Sealing in the summer times. You can easily smell what your neighbour cooks when AC on.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        },
+        {
+          "quote": "AC pipes were constantly leaking. All tenants had the same issue, it's the cheap insulation",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are present",
+          "source": "https://www.bayut.com/buildings/trident-grand-residence/"
+        },
+        {
+          "quote": "There is supermarket in the building - you just ring them and they deliver to you everything you need!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything is 5 min walk: marina mall, beach, cafes & restaurants!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        },
+        {
+          "quote": "Few minutes walk to the sea, The Beach JBR (area with restaurants & cafes), marina mall, promenade along the Marina",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve koku şikayeti",
+      "body": "Sakin yorumunda binada hamamböcekleri ve sürekli servis isteyip kötü kokan, sızdıran klima bildirilmiş. 3 kedili hane için ciddi risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima sızıntısı, küf ve eski borular",
+      "body": "Birden fazla kiracı yazın klima borularının sızdığını, ucuz yalıtım, tavan sızıntısı ve küf olduğunu, klima açıkken komşu yemek kokusunun geldiğini söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü — müzik, soğutma ve yeni inşaat",
+      "body": "36. katta bile çevre otel müziği ve soğutma (chiller) gürültüsü duyuluyor; yan parselde yeni inşaat başlamış, sabah 7'den sonra uyumak zorlaşmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-grand-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı ve drenaj",
+      "body": "Misafir otoparkı yok denecek kadar az, çift park sorunu; kötü drenajdan balkon su basıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4496/trident-grand-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve olanaklar",
+      "body": "Denize/plaja/AVM'ye 5 dakika yürüme; havuz, spor salonu, tenis kortu, bina içi market (teslimatlı), 7/24 resepsiyon, pet-friendly.",
+      "source_url": "https://www.bayut.com/buildings/trident-grand-residence/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083120346069336,
+    "lng": 55.14106369018555
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

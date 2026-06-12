@@ -1,0 +1,195 @@
+{
+  "building_name": "Al Anbar Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:40:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-anbar-tower.html",
+    "websearch_queries": [
+      "\"Al Anbar Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Anbar Tower\" reddit dubai apartment review",
+      "\"Al Anbar Tower\" dubai expat forum review",
+      "\"Al Anbar Tower\" \"site:youtube.com\" tour review",
+      "\"Al Anbar Tower\" Dubai Marina maintenance management complaint",
+      "\"Al Anbar Tower\" dubai living tenant review pros cons",
+      "\"Al Anbar Tower\" Dubai Marina parking elevator noise",
+      "\"Al Anbar Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.8,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.5,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Al Anbar Tower, Dubai Marina'nın girişindeki Emaar 6 Towers (Dubai Marina Towers) kümesinin 6 binasından biri. Emaar Properties tarafından 2004'te yapılmış, 19 katlı. Sakinler binayı çok beğeniyor: PropertyFinder yorum sitesinde 8 değerlendirmenin ortalaması 4.8/5 ve bakım, güvenlik, havuz/spor salonu, çocuk dostu olma ve sessizlik kategorilerinin hepsi 5/5. Bir sakin 'Görkemli lobi, 6 binanın en önde konumlananı, harika marina manzarası — nedense Emaar 6 içinde en çok talep gören bina' diyor. Bir diğeri 'Manzaralar muhteşem, çalışanlar ve komşular çok kibar' demiş.\n\nKoku, böcek, hamamböceği, küf veya drenaj ile ilgili HİÇBİR şikayet bulunamadı — bakım puanının 5/5 olması ve Emaar'ın profesyonel bina yönetimi (Emaar Community Management) bu açıdan olumlu sinyal. Bina yönetimi resepsiyon (7/24) ve kapalı otopark içeriyor; kargo/teslimat tarafı görkemli lobi + resepsiyon ile güçlü görünüyor.\n\nDikkat edilecek nokta bina değil bölge: Dubai Marina genelinde trafik yoğun, özellikle tramvay ışıkları ve kasım-şubat turist sezonunda. Marina'ya giriş-çıkış zaman alabilir. Kedi/köpek izni binaya özel olarak doğrulanamadı — Emaar Community Management'tan teyit ettirilmeli. 3 kediniz için gezi öncesi pet politikasını yazılı sorun.",
+  "overall_assessment": "Emaar yapımı (2004), 19 katlı, Dubai Marina Towers kümesinin en talep gören binası olarak gösteriliyor. PropertyFinder'da 4.8/5 (8 yorum) ile yüksek puanlı; bakım/güvenlik/sessizlik 5/5. Koku/böcek/küf şikayeti hiçbir kaynakta yok, bakım çok iyi. Kapalı otopark ve 7/24 resepsiyon mevcut. Tek belirsizlik: binaya özel kedi/köpek izni doğrulanamadı, yönetimden teyit gerek. Bölgesel trafik dezavantajı dışında güçlü bir aday.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking (multiple slots for larger units)",
+          "source": "https://www.bayut.com/buildings/al-anbar-tower/"
+        },
+        {
+          "quote": "Guest Parking: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+        },
+        {
+          "quote": "Guest parking at 4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+        },
+        {
+          "quote": "The document contains no resident reviews, complaints about maintenance, pests, odors, mold, parking issues, or elevator problems.",
+          "source": "https://www.bayut.com/buildings/al-anbar-tower/"
+        },
+        {
+          "quote": "Maintenance (5/5) ... residents score Al Anbar Tower highly across categories",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and security services",
+          "source": "https://www.bayut.com/buildings/al-anbar-tower/"
+        },
+        {
+          "quote": "Grand lobby, most front positioned building of the 6",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities, known for its stunning skyline, luxury towers, and lively atmosphere",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        },
+        {
+          "quote": "Friendly staffs and neighbors are very well mannerd",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok yüksek sakin memnuniyeti",
+      "body": "PropertyFinder yorum sitesinde 8 değerlendirme ortalaması 4.8/5; bakım, güvenlik, havuz/spor salonu, sessizlik kategorileri 5/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı + profesyonel yönetim",
+      "body": "Emaar Properties (2004) tarafından yapıldı, Emaar Community Management tarafından yönetiliyor. Bakım puanı 5/5, koku/böcek/küf şikayeti yok.",
+      "source_url": "https://www.bayut.com/buildings/al-anbar-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Görkemli lobi + 7/24 resepsiyon",
+      "body": "Sakin yorumu: '6 binanın en önde konumlananı, görkemli lobi, harika marina manzarası'. 7/24 resepsiyon ve güvenlik mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-emaar-6-towers-al-anbar-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği yoğun",
+      "body": "Sakinler Dubai Marina'ya giriş-çıkışın zor olduğunu, tramvay ışıkları ve kasım-şubat turist sezonunda trafiğin arttığını söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers-al-anbar-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni doğrulanamadı",
+      "body": "Binaya özel pet politikası hiçbir kaynakta teyit edilemedi. 3 kedi için Emaar Community Management'tan yazılı teyit alınmalı.",
+      "source_url": "https://www.ecm.ae/en/communities/dubai-marina/residences/dubai-marina-towers/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08414649963379,
+    "lng": 55.148555755615234
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.554,
+    "scores_mean": 4.4,
+    "pf_mean": 4.786,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.55 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "and 5-bedroom penthouses. Developed by Emaar Properties, the high-rise was completed in 2004. T",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/al-anbar-tower/",
+  "year_completed": 2004,
+  "year_evidence": "Properties, the high-rise was completed in 2004. The tower offers furnished u",
+  "developer_year": "Emaar Properties (2004)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.776543Z"
+}

@@ -1,0 +1,150 @@
+{
+  "building_name": "Jumeirah Living Marina Gate",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T18:01:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jumeirah-living-marina-gate.html",
+    "websearch_queries": [
+      "\"Jumeirah Living Marina Gate\" Dubai Marina review smell pest cockroach mold",
+      "\"Jumeirah Living Marina Gate\" reddit dubai apartment review",
+      "\"Jumeirah Living Marina Gate\" dubai expat forum review",
+      "\"Jumeirah Living Marina Gate\" \"site:youtube.com\" tour review",
+      "\"Jumeirah Living Marina Gate\" Dubai Marina maintenance management complaint",
+      "\"Jumeirah Living Marina Gate\" dubai living tenant review pros cons",
+      "\"Jumeirah Living Marina Gate\" Dubai Marina parking elevator noise",
+      "\"Jumeirah Living Marina Gate\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina Marina'nın en üst segment, markalı (Jumeirah otel grubu işletmeli) konutlarından biri — Select Group'un 2020'de tamamladığı, 57 katlı, 508 daireli kule. Resepsiyon 24 saat çalışıyor, vale park, kapalı otopark, dev spor salonu, sonsuzluk havuzu ve çocuk havuzu var. Otel standardında temizlik ve bakım yapılıyor; ziyaretçi/sakin yorumlarında 'her yer tertemiz ve bakımlı' deniyor. Kedi ve köpek izinli (yaklaşık 150 AED'lik bir kayıt ücretiyle).\n\nDikkat edilecek tek belirgin nokta GÜRÜLTÜ: hem civardaki inşaat sesinden ('sabah 6.50'de başlıyor, ses inanılmazdı') hem de Marina'nın canlı yapısından (gece yarısına kadar spor arabaların sesi, kapı çarpma şikayetleri) şikayet eden var. Koku/böcek konusunda ciddi bir şikayet bulunamadı; sadece bir misafir bir banyoda başlangıçta 'hafif bir koku' olduğunu yazmış — kalıcı bir sorun değil.\n\nKonum çok canlı: Marina yürüyüş yoluna doğrudan çıkış, metro ve tramvay yürüme mesafesinde, market/eczane/restoran hemen yanında. İş yerine (JLT) yakın. Genel olarak temiz, bakımlı ve hizmeti güçlü bir bina; ana risk yüksek kira seviyesi ve çevre gürültüsü.",
+  "overall_assessment": "Jumeirah Living Marina Gate, Select Group'un Jumeirah ile birlikte işlettiği 2020 yapımı 57 katlı markalı konut kulesi. Otel standardında temizlik, 24 saat resepsiyon, vale ve kapalı otopark, dev spor salonu ve havuzlarla üst segment bir yaşam sunuyor. Kedi/köpek izinli. En belirgin zayıf nokta çevredeki inşaat ve Marina canlılığından kaynaklanan gürültü; koku/böcek konusunda kayda değer şikayet yok. Konum, ulaşım ve hizmet açısından güçlü, ancak yüksek kira ve gürültü göz önünde tutulmalı.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Covered parking with valet services available for residents.",
+          "source": "https://www.bayut.com/buildings/jumeirah-living-marina-gate/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The property is pet-friendly, and for AED 150 cats and dogs are welcome.",
+          "source": "https://www.select-group.ae/developments/jumeirah-living-marina-gate"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everywhere was spotlessly clean and well maintained.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21191933-Reviews-Jumeirah_Living_Marina_Gate-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "One guest reported a 'slight off smell' in one bathroom initially.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21191933-Reviews-Jumeirah_Living_Marina_Gate-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are offered ... concierge, lobby, maid service.",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Direct access to Marina Walk ... close to the metro (trains and tram) with plenty of grocery stores, pharmacies, restaurants within steps.",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "High-end living environment popular with families, expats, and professionals; branded Jumeirah-managed residence.",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi ve köpeklere açık; yaklaşık 150 AED'lik bir kayıt ücretiyle evcil hayvan kabul ediliyor.",
+      "source_url": "https://www.select-group.ae/developments/jumeirah-living-marina-gate"
+    },
+    {
+      "kind": "green",
+      "title": "Otel standardında temizlik ve hizmet",
+      "body": "Jumeirah grubu işletiyor; sakin/ziyaretçi yorumlarında 'her yer tertemiz ve bakımlı', '7/24 resepsiyon', 'personel profesyonel' deniyor.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21191933-Reviews-Jumeirah_Living_Marina_Gate-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü (inşaat + Marina trafiği)",
+      "body": "Karşıdaki inşaat sahasından sabah erken başlayan ses ve geceleri spor arabası/kapı çarpma şikayetleri var. 'Ses inanılmazdı, sabah 6.50'de başladı.'",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21191933-Reviews-Jumeirah_Living_Marina_Gate-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.087146759033203,
+    "lng": 55.14668273925781
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.667,
+    "scores_mean": 4.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 0,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.67 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Select Group",
+  "developer_evidence": "Location: Dubai Marina\n*   Developer: Select Group\n*   Date of completion: 2020\n*   Number",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/jumeirah-living-marina-gate/",
+  "developer_year": "Select Group",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.801577Z"
+}

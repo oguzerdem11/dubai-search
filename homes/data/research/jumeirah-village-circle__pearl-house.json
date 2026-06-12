@@ -1,0 +1,150 @@
+{
+  "building_name": "Pearl House",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:46:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html",
+    "websearch_queries": [
+      "\"Pearl House\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Pearl House\" reddit dubai apartment review",
+      "\"Pearl House\" dubai expat forum review",
+      "\"Pearl House\" \"site:youtube.com\" tour review",
+      "\"Pearl House\" Jumeirah Village Circle maintenance management complaint",
+      "\"Pearl House\" dubai living tenant review pros cons",
+      "\"Pearl House\" Jumeirah Village Circle parking elevator noise",
+      "\"Pearl House\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Pearl House çok yeni bir bina: Imtiaz Developments tarafından yapıldı ve Temmuz 2025'te (planlanandan 4 ay erken) sakinlere teslim edildi. Yani şu an yaklaşık 1 yaşında. Bu yüzden henüz bina hakkında gerçek sakin yorumu, koku/böcek şikâyeti ya da bakım geçmişi YOK — değerlendirilmesi gereken en önemli nokta bu. Yorum sayfasındaki 6 yorumun hepsi binanın kendisi değil, genel JVC bölgesi hakkında.\n\nBölge olarak JVC sakinleri 'sakin, güvenli, yeşil ve yürünebilir' diyor; içinde Circle Mall, marketler, kafeler var, çoğu ihtiyaç mahalle içinde karşılanıyor ve köpek gezdirmeye uygun parklar çok. Olumsuz taraf: giriş-çıkışta sabah-akşam yoğun trafik ve süren inşaatlar; bir sakin 'kiralar daireye göre çok pahalı, evler küçük' diyerek taşınmayı düşündüğünü yazmış.\n\nBina yeni olduğu için olanaklar modern: çatı havuzu, tam donanımlı spor salonu, kapalı otopark (1+1 dairelerde ayrılmış VIP otopark), elektrikli araç şarjı, çocuk oyun alanı ve kulüp odası geliştirici sayfasında teyitli. Ama bina sadece stüdyo ve 1+1 dairelerden oluşuyor — 70 m² ve 2 banyo şartını çoğu daire karşılamayabilir, gezide daire büyüklüğünü mutlaka sorun. Kedi/köpek izni binaya özel olarak doğrulanamadı; yönetime sorulmalı.",
+  "overall_assessment": "Pearl House, JVC District 13'te Imtiaz Developments'ın Temmuz 2025'te erken teslim ettiği 16 katlı, 190 daireli yeni bir bina. Yeni olması artı (modern olanaklar: çatı havuzu, spor salonu, ayrılmış otopark, EV şarjı) ama eksi (gerçek sakin/bakım/böcek geçmişi yok, riskler henüz görünmüyor). JVC genel olarak sakin, yeşil, yürünebilir ve köpek dostu bir bölge; ana sıkıntı giriş-çıkış trafiği. Sadece stüdyo + 1+1 olduğu için 70 m²/2 banyo şartı çoğu dairede sağlanmayabilir.",
+  "developer": "Imtiaz Developments",
+  "year_completed": 2025,
+  "developer_year": "Imtiaz Developments (2025, Temmuz — planlanandan 4 ay erken teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reserved VIP parking; parking included with units",
+          "source": "https://imtiaz.ae/property/pearl-house-by-imtiaz"
+        },
+        {
+          "quote": "Parking (included with units)",
+          "source": "https://propsearch.ae/dubai/pearl-house"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There’s a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina Temmuz 2025'te teslim edildi; herhangi bir koku/böcek/küf şikâyeti bulunamadı (yeni bina, sınırlı veri)",
+          "source": "https://propsearch.ae/dubai/pearl-house"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+        },
+        {
+          "quote": "self-contained... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood; some districts calm and peaceful, ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025), modern olanaklar",
+      "body": "Imtiaz Developments Temmuz 2025'te planlanandan 4 ay erken teslim etti. Çatı havuzu, tam donanımlı spor salonu, ayrılmış kapalı otopark, elektrikli araç şarjı, çocuk oyun alanı ve kulüp odası geliştirici sayfasında teyitli.",
+      "source_url": "https://imtiaz.ae/property/pearl-house-by-imtiaz"
+    },
+    {
+      "kind": "green",
+      "title": "JVC köpek dostu ve yürünebilir",
+      "body": "Sakinler her kilometrede park, köpek gezdirme alanları ve yeşil yürüyüş yolları olduğunu söylüyor. Circle Mall, marketler, kafeler mahalle içinde.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gerçek bina geçmişi yok (çok yeni)",
+      "body": "Bina ~1 yaşında olduğu için sakin yorumu, bakım, koku/böcek geçmişi henüz oluşmadı. Riskler henüz görünmüyor — gezide daire büyüklüğü, kedi/köpek izni ve yönetim kalitesi bizzat sorulmalı.",
+      "source_url": "https://propsearch.ae/dubai/pearl-house"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birden çok sakin sabah-akşam yoğun trafik, dar çıkış ve süren inşaatlardan şikâyetçi. Bir sakin kiraları daire boyutuna göre pahalı bulup taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pearl-house.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.053808212280273,
+    "lng": 55.210750579833984
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.80 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

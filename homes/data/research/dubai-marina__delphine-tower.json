@@ -1,0 +1,202 @@
+{
+  "building_name": "Delphine Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:36:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html",
+    "websearch_queries": [
+      "\"Delphine Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Delphine Tower\" reddit dubai apartment review",
+      "\"Delphine Tower\" dubai expat forum review",
+      "\"Delphine Tower\" \"site:youtube.com\" tour review",
+      "\"Delphine Tower\" Dubai Marina maintenance management complaint",
+      "\"Delphine Tower\" dubai living tenant review pros cons",
+      "\"Delphine Tower\" Dubai Marina parking elevator noise",
+      "\"Delphine Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler bu binayı Marina'nın en iyilerinden biri olarak anlatıyor. PropertyFinder yorum sitesinde 12 değerlendirmenin ortalaması 4,7/5 ve yorumlar son derece olumlu: 3 yıldır oturan bir sakin 'her katta sadece 4 daire, toplam 21 kat, kalabalık değil; havuz harika, ortak alanların temizliği kusursuz; personel çok güler yüzlü, bakım her zaman bir telefon uzağında' diyor. Başka bir sakin 'Marina'nın en sakin tarafı, Marina'ya cephe' derken, 6 aydır oturan bir kişi 'bina sessiz ve iyi bakımlı, sokak biraz gürültülü olsa da pencereyi kapatınca yalıtım iyi' diye yazmış. Emaar markası, güçlü güvenlik ve olanaklarla 'Marina'nın en iyi kulelerinden' olarak özetleniyor.\n\nKoku, böcek, küf ya da drenaj sorununa dair hiçbir şikayet bulunamadı; tam tersine temizlik ve bakım sürekli övülüyor. 3 kediniz açısından kritik nokta şu: Emaar'ın Marina Promenade yürüyüş yolunda hijyen gerekçesiyle uyguladığı yasak köpekleri ilgilendiriyor (açık alanda gezdirme yasağı). Daire içinde ev kedisi beslemek bölgede yaygın ve bina için engel görünmüyor — yine de imza öncesi bina yönetimine kedi için yazılı teyit aldırın.\n\nDikkat edilecek tek pratik konu otopark ve trafik: her daireye 1 (bazılarına 2) kapalı otopark veriliyor ama misafir otoparkı ücretli, bedava ziyaretçi otoparkı yok. Ayrıca JBR'ye geçmek isteyenler yüzünden bina çevresinde zaman zaman trafik oluşuyor; bu Marina'nın geneli için de geçerli bir durum.",
+  "overall_assessment": "Delphine Tower, Emaar tarafından 2008'de Marina Promenade kompleksinin parçası olarak tamamlanmış, 4,7/5 puanlı (12 yorum) güçlü bir bina. Kat başına 4 daire ile düşük yoğunluk, kusursuz temizlik, güler yüzlü personel ve hızlı bakım sakinlerce defalarca vurgulanıyor; koku/böcek/küf şikayeti yok. 24 saat resepsiyon, lobi, kapalı devre kamera ve güvenlik mevcut. Kediler için içeride besleme bölgede yaygın olduğundan uygun görünüyor (Promenade köpek yasağı kedileri kapsamaz ama yine de yönetime teyit ettirin). Tek olumsuzluklar: misafir otoparkı ücretli/bedavası yok ve Marina geneli trafik.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is a paid guest parking & some traffic near the property from people trying to go to JBR",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "There is parking in Delphine Tower for residents. Some units have two parking spaces reserved whereas some have a single space.",
+          "source": "https://www.bayut.com/buildings/delphine-tower/"
+        },
+        {
+          "quote": "No free visitors parking, only paying",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Indoor pets such as hamsters or fish, even house cats, are common in the community rather than large pets such as dogs that require to be walked.",
+          "source": "https://www.bayut.com/buildings/delphine-tower/"
+        },
+        {
+          "quote": "Residents are not allowed to have pets anywhere in Marina Promenade; Emaar imposed the ban for hygienic reasons (promenade walkway).",
+          "source": "https://www.constructionweekonline.com/business/article-29158-dubai-marina-promenade-pet-ban-to-remain"
+        },
+        {
+          "quote": "Emaar banning pets on Dubai Marina promenade",
+          "source": "https://www.thenationalnews.com/uae/dog-owners-furious-at-emaar-for-banning-pets-on-dubai-marina-promenade-1.283994/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "cleanliness on all common areas is perfect",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "the building is quiet good and well maintained ... clean all the time",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "excellent maintenance, security & facilities",
+          "source": "https://www.bayut.com/buildings/delphine-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Delphine Tower has a lobby in the building where guests can wait and a 24-hour concierge service.",
+          "source": "https://www.bayut.com/buildings/delphine-tower/"
+        },
+        {
+          "quote": "Staff are super friendly & maintenance is always just a call away",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "Delphine Tower has CCTV cameras installed and security staff present on site.",
+          "source": "https://www.bayut.com/buildings/delphine-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "right near the Marina ... pool is amazing",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        },
+        {
+          "quote": "Good for family. A highly upgraded place",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Düşük yoğunluk + kusursuz temizlik",
+      "body": "Kat başına yalnızca 4 daire; sakinler ortak alan temizliğinin kusursuz, bakımın hızlı ve personelin güler yüzlü olduğunu söylüyor. 3 yıllık sakin 'burada sonsuza dek yaşardım' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, güçlü güvenlik",
+      "body": "Emaar Properties (2008). 24 saat resepsiyon, lobi, kapalı devre kamera ve sahada güvenlik personeli mevcut. 'Marina'nın en iyi kulelerinden' olarak anılıyor.",
+      "source_url": "https://www.bayut.com/buildings/delphine-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı ücretli",
+      "body": "Sakinlere 1-2 kapalı otopark veriliyor ama ziyaretçiler için bedava otopark yok, sadece ücretli. JBR'ye geçen araçlar yüzünden bina çevresinde trafik olabiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-delphine-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Promenade'de açık alan köpek yasağı (kedi içeride serbest)",
+      "body": "Emaar, Marina Promenade yürüyüş yolunda hijyen gerekçesiyle evcil hayvan yasağı uyguluyor (köpek gezdirme). Daire içinde ev kedisi beslemek bölgede yaygın; yine de imza öncesi bina yönetimine 3 kedi için yazılı teyit aldırın.",
+      "source_url": "https://www.constructionweekonline.com/business/article-29158-dubai-marina-promenade-pet-ban-to-remain"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07377815246582,
+    "lng": 55.13288879394531
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.50 → EN-GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "ina Promenade. The complex was built by Emaar properties and was completed in 2008. Delphine Tow",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/delphine-tower/",
+  "year_completed": 2008,
+  "year_evidence": "t by Emaar properties and was completed in 2008. Delphine Tower is a luxury f",
+  "developer_year": "Emaar Properties (2008)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.793064Z"
+}

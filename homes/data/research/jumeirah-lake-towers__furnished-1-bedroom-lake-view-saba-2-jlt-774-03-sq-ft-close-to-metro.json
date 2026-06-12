@@ -1,0 +1,198 @@
+{
+  "building_name": "Saba Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T14:04:06Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-furnished-1-bedroom-lake-view-saba-2-jlt-774-03-sq-ft-close-to-metro.html",
+    "websearch_queries": [
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" reddit dubai apartment review",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" dubai expat forum review",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" \"site:youtube.com\" tour review",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" dubai living tenant review pros cons",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" Jumeirah Lake Towers parking elevator noise",
+      "\"Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro\" dubai marina jbr review long term"
+    ],
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews",
+    "bayut_buildings": "https://www.bayut.com/buildings/saba-tower-2/",
+    "expatforum": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Saba Tower 2, JLT'nin Q kümesinde 2007 yapımı, 37 katlı tamamen konut binası — kümede ofis yok, bu yüzden ortam sakin ve düzenli. Yorum sitesi FlatReviews'te 10 değerlendirmeden 5 üzerinden 4 puan almış; güvenlik (sürekli 5/5, 'güvenlik görevlileri çok yardımsever ve dostça'), gürültüsüzlük ('gürültü neredeyse sıfır, gece parti yapsan kimse duymaz') ve genel bakım çoğunlukla övülüyor. Bitiş kalitesi JLT ve Marina'daki çoğu binadan iyi sayılıyor; ağır kapılar, gerçek duvarlar, bol depolama alanı var.\n\nAncak böcek/koku tarafında dikkat çeken şikayetler var: Mayıs 2025 tarihli bir yorum 'küf, hamamböceği ve su hasarı' bildiriyor, Eylül 2016 yorumunda da 'dairede sızıntı ve rutubet' geçiyor. Bu iki şikayet 9 yıl arayla olsa da drenaj/nem konusunun tekrar edebildiğini gösteriyor — 3 kedi için gezi sırasında mutlaka kontrol edilmeli.\n\nOtopark güçlü: sakinlere ayrılmış (rezerve) park yeri + misafir parkı çoğunlukla müsait. Resepsiyon (7/24) ve lobi var, bu da kargo/teslimat için olumlu; fakat bir sakin 'binaya eşya sokmak için güvenlik izni gerekiyor, işlem 24 saat sürebiliyor' demiş — büyük teslimatlarda gecikme olabilir. Kedi/köpek izinli ama tür/boyut kısıtı olabilir; JLT genel olarak köpek dostu, göl çevresinde iki köpek parkı var.",
+  "overall_assessment": "Saba Tower 2 sağlam yapı kalitesi, güçlü güvenlik, sessizlik ve tamamen konut karakteriyle JLT'nin iyi binalarından biri; otopark ve olanaklar (havuz, spor salonu, sauna, resepsiyon) tam. Tek ciddi çekince tekrar eden küf/hamamböceği/sızıntı şikayetleri — bu yüzden koku-böcek puanı düşük tutuldu ve gezide drenaj/nem kontrolü şart.",
+  "developer": "Saba Group",
+  "year_completed": 2007,
+  "developer_year": "Saba Group (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "reserved parking in Saba Tower 2",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "in this cluster there is no office building so the environment is fully residential and guest parking spaces are mostly available",
+          "source": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+        },
+        {
+          "quote": "guest parking is easily available for 3 hours for visitors (Dec 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Saba Tower 2 allows pets, but there are some restrictions on types and sizes of pets",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "Multiple reviews rated pet-friendliness 5 stars",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "The walking path around the lake is pedestrian and dog friendly... it has not just one but TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-saba-tower-2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "May 2025: Mold, roaches, water damage",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "September 2016: seepage and dampness in the apartment",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "If they maintained the building with more diligence, it could be great (May 2025)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services and a lobby",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "24-hour security and key card security access",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "Saba Property Management requires security permits to bring items into the building, with processing times of 24 hours",
+          "source": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks, and kids playing",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-saba-tower-2.html"
+        },
+        {
+          "quote": "The area is well connected to both Sheikh Zayed Road as well as metro, alongwith a lot of shopping marts",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-saba-tower-2.html"
+        },
+        {
+          "quote": "JLT balances city convenience with a true residential feel, making it practical and enjoyable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-q-saba-tower-2.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "in this cluster there is no office building so the environment is fully residential",
+          "source": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+        },
+        {
+          "quote": "noise levels are nonexistent... You can party all night and no one hears or complains",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "Saba Towers are fully residential with no office buildings in the cluster",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf, hamamböceği ve su hasarı şikayeti (Mayıs 2025)",
+      "body": "Yakın tarihli bir sakin yorumu dairede küf, hamamböceği ve su hasarı bildirdi; Eylül 2016'da da sızıntı/rutubet şikayeti vardı. 3 kedi için gezide drenaj ve nem mutlaka kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eşya sokmak için 24 saatlik güvenlik izni",
+      "body": "Bina yönetimi (Saba Property Management) binaya eşya/teslimat sokmak için güvenlik izni istiyor ve işlem 24 saat sürebiliyor. Büyük teslimatlarda gecikme yaratabilir.",
+      "source_url": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+    },
+    {
+      "kind": "green",
+      "title": "Tamamen konut kümesi + güçlü güvenlik ve sessizlik",
+      "body": "Q kümesinde ofis binası yok, ortam tamamen konut. Güvenlik sürekli 5/5 ('görevliler dostça'), gürültü neredeyse sıfır. Misafir parkı çoğunlukla müsait, sakinlere rezerve park var.",
+      "source_url": "https://www.bayut.com/buildings/saba-tower-2/"
+    },
+    {
+      "kind": "green",
+      "title": "İyi yapı kalitesi ve tam olanaklar",
+      "body": "2007 Saba Group yapımı 37 katlı kule; ağır kapılar, gerçek duvarlar, bol depolama. Çatıda havuz, spor salonu (sauna+buhar+jakuzi), 7/24 resepsiyon ve lobi. Bitiş kalitesi çoğu JLT/Marina binasından iyi.",
+      "source_url": "https://www.bayut.com/buildings/saba-tower-2/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.076601,
+    "lng": 55.14552
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "building_name": "Serenia Residences West",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:59:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html",
+    "websearch_queries": [
+      "\"Serenia Residences West\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Serenia Residences West\" reddit dubai apartment review",
+      "\"Serenia Residences West\" dubai expat forum review",
+      "\"Serenia Residences West\" \"site:youtube.com\" tour review",
+      "\"Serenia Residences West\" Palm Jumeirah maintenance management complaint",
+      "\"Serenia Residences West\" dubai living tenant review pros cons",
+      "\"Serenia Residences West\" Palm Jumeirah parking elevator noise",
+      "\"Serenia Residences West\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/serenia-residences-the-palm/",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/palm-jumeirah-serenia-residences-the-palm-serenia-residences-west",
+    "propsearch": "https://propsearch.ae/dubai/serenia-residences",
+    "arabianbusiness": "https://www.arabianbusiness.com/real-estate/palma-completes-1-82bn-serenia-living-project-on-dubais-palm-jumeirah"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Serenia Residences West, Palm Jumeirah'ın denize sıfır lüks konut kompleksinin batı kanadı. 2018'de Palma Holding tarafından bitirilmiş; 10 katlı, 3 binalı, toplam 250 daireli, az katlı ve gösterişli bir proje. Bu binaya özel sakin yorumu HENÜZ YOK (PropertyFinder yorum sayfasında 0 değerlendirme). Elimizdeki yorumlar Palm Jumeirah bölgesinin geneline ait: deniz manzarası eşsiz, bölge çok bakımlı, güvenli ve sakin; ama her şey çok pahalı ve şehrin canlı bölgelerine göre biraz izole/sessiz kalıyor. Bir sakin 'burada yaşamak ayrıcalıklı ve premium hissettiriyor ama hareket, kalabalık ve uygun fiyat arayan için değil' diyor.\n\nİyi yanlar net: 400 araçlık geniş otopark + vale park, 24 saat resepsiyon ve güvenlik, kapalı devre kamera, lüks lobi, ev temizliği hizmeti, sonsuzluk havuzu/yüzme havuzu/çocuk havuzu/spor salonu gibi olanaklar. Kurye ve teslimat açısından resepsiyon güçlü.\n",
+  "overall_assessment": "Kedi sahipleri için kritik risk: pet politikasının yazılı teyidi şart.",
+  "developer": "Palma Holding (Palma Homes Real Estate Development; mevcut sahip Banian)",
+  "year_completed": 2018,
+  "developer_year": "Palma Holding / Palma Homes Real Estate Development (2018 — inşaat Nisan 2015'te başladı, Ocak 2018'de tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Serenia Residences features parking space for 400 cars, which means residents can acquire more than one parking space; the complex offers valet parking.",
+          "source": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+        },
+        {
+          "quote": "Parking: Yes (included with units).",
+          "source": "https://propsearch.ae/dubai/serenia-residences"
+        },
+        {
+          "quote": "a large parking lot for 400 vehicles",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/palm-jumeirah-serenia-residences-the-palm-serenia-residences-west"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet Policy: Not pet-friendly",
+          "source": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+        },
+        {
+          "quote": "Conflicting sources: one source states Serenia Residences is not a pet-friendly complex, while another mentions the community allows pets with designated areas.",
+          "source": "https://propsearch.ae/dubai/serenia-residences"
+        },
+        {
+          "quote": "Palm Jumeirah is generally a pet-friendly community with outdoor parklands",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/palm-jumeirah-serenia-residences-the-palm-serenia-residences-west"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No specific reviews or complaints regarding maintenance issues, pest (cockroaches) or mold were found for Serenia Residences.",
+          "source": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+        },
+        {
+          "quote": "The area is well maintained, secure, and perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour security, an access control system, barbecue facilities, and concierge services; apartments feature hotel-like services including housekeeping, laundry and 24/7 concierge service.",
+          "source": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+        },
+        {
+          "quote": "24-hour security, access control system, and concierge services; high-end lobby.",
+          "source": "https://propsearch.ae/dubai/serenia-residences"
+        },
+        {
+          "quote": "24-hour monitoring with CCTV cameras, gated entrance, high-end lobby, and high-profile housekeeping services.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/palm-jumeirah-serenia-residences-the-palm-serenia-residences-west"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's perfect for luxury, views and that iconic waterfront lifestyle, but it's not for hustle, buzz or affordability.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+        },
+        {
+          "quote": "While it's scenic and calm, it can feel a bit isolated compared to the more lively areas of the city.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+        },
+        {
+          "quote": "The lifestyle here is very polished, with some of the most posh restaurants, beach clubs, gyms and cafés within the Palm's reach.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/palm-jumeirah-serenia-residences-the-palm-serenia-residences-west"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Palm Jumeirah is a place you live if you only prefer premium living, the one percent.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+        },
+        {
+          "quote": "The area is well maintained, secure, and perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+        },
+        {
+          "quote": "Beachfront luxury complex; ultra-premium segment.",
+          "source": "https://propsearch.ae/dubai/serenia-residences"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Geniş otopark + vale park",
+      "body": "400 araçlık otopark, sakinler birden fazla park yeri alabiliyor; ayrıca vale park hizmeti var.",
+      "source_url": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+    },
+    {
+      "kind": "green",
+      "title": "24 saat resepsiyon ve güvenlik",
+      "body": "24 saat güvenlik, kapalı devre kamera, geçiş kontrolü, lüks lobi, ev temizliği ve resepsiyon hizmeti. Kurye/teslimat güçlü.",
+      "source_url": "https://propsearch.ae/dubai/serenia-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Bakımlı, yeni lüks bina (2018)",
+      "body": "Palma Holding yapımı, 2018'de tamamlanmış denize sıfır lüks kompleks. Bina özelinde koku/böcek/küf şikayeti bulunamadı.",
+      "source_url": "https://www.arabianbusiness.com/real-estate/palma-completes-1-82bn-serenia-living-project-on-dubais-palm-jumeirah"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni çelişkili — TEYİT ŞART",
+      "body": "Bayut bu binayı 'kedi/köpek izinli değil' olarak listeliyor; başka kaynaklar Palm bölgesinin hayvan dostu olduğunu söylüyor. 3 kedi için bina yönetimine yazılı teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/serenia-residences-the-palm/"
+    },
+    {
+      "kind": "red",
+      "title": "İzole / sessiz konum, toplu taşıma zayıf",
+      "body": "Metro yok, Monoray ve özel araca bağımlı; giriş noktalarında trafik birikiyor. Canlı/hareketli bir ortam arayan için uygun değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-serenia-residences-west.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 6,
+    "pf_review_count": 0,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

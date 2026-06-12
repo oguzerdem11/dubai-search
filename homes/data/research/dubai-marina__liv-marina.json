@@ -1,0 +1,170 @@
+{
+  "building_name": "LIV Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:16:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html",
+    "websearch_queries": [
+      "\"LIV Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"LIV Marina\" reddit dubai apartment review",
+      "\"LIV Marina\" dubai expat forum review",
+      "\"LIV Marina\" \"site:youtube.com\" tour review",
+      "\"LIV Marina\" Dubai Marina maintenance management complaint",
+      "\"LIV Marina\" dubai living tenant review pros cons",
+      "\"LIV Marina\" Dubai Marina parking elevator noise",
+      "\"LIV Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "LIV Marina, LIV Developers tarafından yapılmış ve 2025 ortasında teslim edilmiş YENİ bir kule (44-45 kat). Yeni olduğu için hiçbir yorum sitesinde (PropertyFinder, Bayut, Dubizzle, Reddit) henüz sakin yorumu YOK — PropertyFinder'da '0 yorum' görünüyor. Bu yüzden koku/böcek, bakım kalitesi, kedi/köpek politikası gibi yaşanmışlığa dayalı konularda kanıtlı bilgi bulunamadı; bu bilinmezlik en büyük riski oluşturuyor.\n\nİyi tarafı: bina çok yeni olduğundan eskime/böcek/küf sorunlarının henüz oluşmamış olması beklenir ve olanaklar üst seviye. Emlak sitelerinde teyitli olanaklar: kapalı/güvenli otopark, sonsuzluk havuzu, donanımlı spor salonu, sauna ve buhar odası, çift kat yükseklikte mermer lobi, 7/24 resepsiyon ve güvenlik, kapalı devre kamera sistemi, oyun odası, çocuk oyun alanı, BBQ alanı, yoga stüdyosu. Konum olarak Dubai Marina'nın canlı, yürünebilir Marina Walk hattında.\n\nDikkat: Kedi/köpek politikası hiçbir kaynakta teyit edilemedi — 3 kedi için bu MUTLAKA bina yönetimine sorulmalı. Ayrıca yeni binalarda çevredeki devam eden inşaat gürültüsü bir sakin tarafından dile getirilmiş; yol tarafındaki dairelerde gürültü olabilir, marina cephesi köşe daireler tercih edilmeli.",
+  "overall_assessment": "LIV Marina, 2025'te teslim edilmiş yeni bir lüks kule olduğundan olanakları (otopark, havuz, spor salonu, 7/24 resepsiyon ve güvenlik) güçlü ve eskime kaynaklı koku/böcek riski düşük; ancak hiçbir platformda sakin yorumu bulunmadığından bakım kalitesi ve kedi/köpek politikası kanıtlanamadı. Gezi öncesi pet politikası ve gürültü mutlaka yerinde teyit edilmeli.",
+  "developer": "LIV Developers",
+  "year_completed": 2025,
+  "developer_year": "LIV Developers (2025)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking",
+          "source": "https://www.bayut.com/buildings/liv-marina/"
+        },
+        {
+          "quote": "Convenient covered parking ensures your vehicles stay protected in any weather.",
+          "source": "https://www.binayah.com/dubai-projects/liv-marina/"
+        },
+        {
+          "quote": "secure parking, and 24-hour security",
+          "source": "https://www.range.ae/projects/liv-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "1 year old (bina 2025'te teslim edildi — eskime/böcek/küf için zaman geçmedi, ancak doğrudan sakin teyidi yok)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        },
+        {
+          "quote": "LIV Marina is scheduled for completion in June 2025.",
+          "source": "https://www.binayah.com/dubai-projects/liv-marina/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "desk service staff available 24/7",
+          "source": "https://www.bayut.com/buildings/liv-marina/"
+        },
+        {
+          "quote": "The marble lined reception with 24/7 security, concierge and guest services is situated in the grand double height lobby.",
+          "source": "https://www.binayah.com/dubai-projects/liv-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        },
+        {
+          "quote": "Marina Walk has plenty of places to eat, drink, and spend time with friends.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025 teslim)",
+      "body": "LIV Developers tarafından 2025 ortasında teslim edilen yeni kule; eskime kaynaklı koku/böcek/küf riski düşük, olanaklar üst seviye (havuz, spor salonu, sauna, 7/24 resepsiyon).",
+      "source_url": "https://www.binayah.com/dubai-projects/liv-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon, güvenlik ve kapalı otopark",
+      "body": "Çift kat yükseklikte mermer lobi, 7/24 resepsiyon ve güvenlik, kapalı devre kamera sistemi, kapalı/güvenli otopark teyitli.",
+      "source_url": "https://www.bayut.com/buildings/liv-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Hiç sakin yorumu yok — bakım/pet politikası kanıtlanamadı",
+      "body": "PropertyFinder'da 0 yorum; Bayut, Dubizzle, Reddit'te de sakin geri bildirimi yok. Bakım kalitesi ve kedi/köpek politikası bilinmiyor — gezide yönetime mutlaka sorulmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-liv-marina.html"
+    },
+    {
+      "kind": "red",
+      "title": "Çevre inşaat gürültüsü riski",
+      "body": "Bir sakin Dubai Marina'da süregelen inşaat gürültüsünden bahsetti; yol tarafındaki daireler gürültülü olabilir, marina cephesi köşe daireler tercih edilmeli.",
+      "source_url": "https://propsearch.ae/dubai/liv-marina-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.084880828857422,
+    "lng": 55.14437484741211
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.4,
+    "scores_mean": 4.4,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.40 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

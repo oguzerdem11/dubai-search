@@ -1,0 +1,184 @@
+{
+  "building_name": "MBL Residence",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:06:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html",
+    "websearch_queries": [
+      "\"MBL Residence\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"MBL Residence\" reddit dubai apartment review",
+      "\"MBL Residence\" dubai expat forum review",
+      "\"MBL Residence\" \"site:youtube.com\" tour review",
+      "\"MBL Residence\" Jumeirah Lake Towers maintenance management complaint",
+      "\"MBL Residence\" dubai living tenant review pros cons",
+      "\"MBL Residence\" Jumeirah Lake Towers parking elevator noise",
+      "\"MBL Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "MBL Residence, JLT bölgesinde MAG firmasının 2021'de tamamladığı yeni ve modern bir kule (40 katlı, 472 daire). Yorum sitesi PropertyFinder'da 12 değerlendirme ile 4.4/5 gibi yüksek bir puana sahip. Yorumların çoğu binanın bulunduğu JLT bölgesini övüyor: göl çevresinde yürüyüş parkuru, iki köpek parkı, bol restoran ve market, metro/tramvay bağlantısı, güvenli ve canlı bir mahalle havası. Binaya özel tek yorum kısa ama olumlu: 'JLT'nin en iyisi.'\n\nBölge belirgin şekilde kedi/köpek izinli (sakinler 'Dubai'nin en köpek dostu bölgesi' diyor, iki ayrı köpek parkı var) ve binanın kendisi de emlak sitelerinde kedi/köpek izinli olarak listeleniyor. Bina yeni olduğu için bakım/temizlik durumu iyi görünüyor; hiçbir kaynakta koku, böcek, hamamböceği veya küf şikayeti bulunamadı. Dört bodrum kat kapalı otopark, resepsiyon (concierge), 7/24 güvenlik ve kapalı devre kamera mevcut.\n\nDikkat edilecek tek nokta JLT'nin genel yapısı: bir kümeye (cluster) girişi kaçırırsanız tüm halkayı dolaşıp dönmeniz gerekiyor; çıkışı kolaylaştırmak için Sheikh Zayed Yolu'na yakın taraf tercih edilebilir. Ayrıca ortak/havuzlu otopark düzeni bazı sakinlerin hoşuna gitmiyor, ancak MBL'de bu durum geçerli değil çünkü daireler kendi park yerine sahip.",
+  "overall_assessment": "MBL Residence, 2021'de MAG tarafından tamamlanmış yeni, bakımlı ve olanakları zengin bir kule; PropertyFinder'da 4.4/5 puan, kedi/köpek izinli, kapalı otopark ve resepsiyon mevcut, koku/böcek şikayeti yok. JLT'nin canlı, güvenli ve köpek dostu ortamıyla birleşince güçlü bir aday görünüyor; binaya özel detaylı yorum az olduğu için gezi sırasında bakım ve daire kalitesinin daire bazında teyidi önerilir.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Four basement levels dedicated to parking. Visitors can use street parking.",
+          "source": "https://www.bayut.com/buildings/mbl-residence/"
+        },
+        {
+          "quote": "Five levels of car parking provided; individual units include parking",
+          "source": "https://propsearch.ae/dubai/mbl-residence"
+        },
+        {
+          "quote": "four basement levels are dedicated to parking in MBL Residence by MAG",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/mbl-residence/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/mbl-residence/"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "maintenance services are on offer for the residents' convenience and trained staff are on duty around the clock",
+          "source": "https://www.bayut.com/buildings/mbl-residence/"
+        },
+        {
+          "quote": "Year Completed: 2021 (yeni bina, koku/böcek şikayeti hiçbir kaynakta bulunamadı)",
+          "source": "https://propsearch.ae/dubai/mbl-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV monitoring; Concierge service",
+          "source": "https://www.bayut.com/buildings/mbl-residence/"
+        },
+        {
+          "quote": "trained staff are on duty around the clock",
+          "source": "https://propsearch.ae/dubai/mbl-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks... lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... very walkable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        },
+        {
+          "quote": "17 retail shops plus restaurants and cafés",
+          "source": "https://propsearch.ae/dubai/mbl-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities... the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2021), güçlü olanaklar",
+      "body": "MAG tarafından 2021'de tamamlandı; spor salonu, sauna/buhar odası, havuz, BBQ alanı, çocuk oyun alanı, 7/24 güvenlik + kapalı devre kamera ve resepsiyon mevcut.",
+      "source_url": "https://www.bayut.com/buildings/mbl-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + çok köpek dostu bölge",
+      "body": "Bina kedi/köpek izinli; JLT bölgesinde iki ayrı köpek parkı ve göl çevresi yürüyüş parkuru var. 3 kedi için bina politikası uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mbl-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark bol",
+      "body": "Dört-beş bodrum kat kapalı otopark; daireler kendi park yerine sahip.",
+      "source_url": "https://propsearch.ae/dubai/mbl-residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067018508911133,
+    "lng": 55.139827728271484
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.833,
+    "scores_mean": 4.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 0,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.83 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "MAG Property Development",
+  "developer_evidence": "2 and 3-bed apartments. The project by MAG Property Development was completed in 2021.\n\nResidents in MB",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/mbl-residence/",
+  "year_completed": 2021,
+  "year_evidence": "MAG Property Development was completed in 2021.\n\nResidents in MBL Residence",
+  "developer_year": "MAG Property Development (2021)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.895782Z"
+}

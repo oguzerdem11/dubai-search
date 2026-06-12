@@ -1,0 +1,174 @@
+{
+  "building_name": "Maple 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:38:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html",
+    "websearch_queries": [
+      "\"Maple 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Maple 1\" reddit dubai apartment review",
+      "\"Maple 1\" dubai expat forum review",
+      "\"Maple 1\" \"site:youtube.com\" tour review",
+      "\"Maple 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Maple 1\" dubai living tenant review pros cons",
+      "\"Maple 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Maple 1\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/maple-1-jvc/",
+    "propsearch": "https://propsearch.ae/dubai/emirates-gardens-2-maple",
+    "flatreviews_jvc": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Maple 1, JVC'nin Emirates Gardens 2 sitesinde DAMAC tarafından yapılmış (2010 tamamlanma) 5 katlı alçak bir bina. Aynı sitede Maple 2, Mulberry 1-2 ve Magnolia 1-2 var. Stüdyo, 1 ve 2 yatak odalı daireler mevcut. Olanaklar makul: tam donanımlı spor salonu, büyük yüzme havuzu, çatıda çocuk oyun alanı, mangal alanı, sauna ve buhar odası, kapalı devre kamera ve karşılama lobisi. Bayut'a göre bina kedi/köpek izinli ve her daireye en az bir kapalı otopark yeri düşüyor.\n\nÖnemli uyarı: PropertyFinder'da bu bina için 6 yorum görünse de yorumların hepsi JVC bölgesi geneli hakkında — binanın kendisine ait sakin yorumu, bakım/koku/böcek şikayeti hiçbir kaynakta (Bayut, Propsearch, Mintaga, Reddit) bulunamadı. Yani bina kötü demek için kanıt yok ama iyi demek için de bina-spesifik sakin geri bildirimi yok; bilgi yetersiz.\n\nJVC geneli için sakinler 'sakin, güvenli, yürünebilir, parklar ve köpek dostu alanlar bol, Circle Mall ve marketler yakın' diyor; başlıca şikayet ise giriş-çıkışta yoğun saat trafiği ve süregelen inşaat. FlatReviews'te bazı JVC binaları için 'tavanlardan su sızıntısı ve kötü inşaat kalitesi' uyarısı geçiyor — bu Maple 1'e özel değil ama gezide drenaj/sızıntı izi mutlaka kontrol edilmeli. Toplu taşıma zayıf, araba şart.",
+  "overall_assessment": "Maple 1, DAMAC yapımı 2010 tamamlanmış 5 katlı bir JVC binası; havuz, spor salonu, kapalı otopark, kedi/köpek izni ve karşılama lobisi gibi temel olanakları kanıtlı şekilde sağlıyor. Ancak bina-seviyesinde gerçek sakin yorumu, koku/böcek/bakım verisi hiçbir kaynakta yok; mevcut yorumlar yalnızca JVC bölge geneli (sakin, yeşil, yürünebilir ama trafik ve inşaat sorunlu). Karar için yeterli bina-spesifik kanıt yok — gezide bakım ve sızıntı izlerinin yerinde kontrolü şart.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010, lansman 2007), Emirates Gardens 2 sitesi",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Maple 1, JVC. Each unit gets at least one vehicle parking space.",
+          "source": "https://www.bayut.com/buildings/maple-1-jvc/"
+        },
+        {
+          "quote": "Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maple 1 is pet friendly.",
+          "source": "https://www.bayut.com/buildings/maple-1-jvc/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina-spesifik koku/böcek/küf şikayeti hiçbir kaynakta bulunamadı (Bayut, Propsearch, Mintaga, Reddit).",
+          "source": "https://www.bayut.com/buildings/maple-1-jvc/"
+        },
+        {
+          "quote": "JVC geneli uyarı: For 6 months of the year the ceilings leak water ... stain porcelain floor tiles (Maple'a özel DEĞİL).",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The warm, welcoming lobby in Maple 1 JVC would impress guests and visitors.",
+          "source": "https://www.bayut.com/buildings/maple-1-jvc/"
+        },
+        {
+          "quote": "24-hour CCTV security and regular maintenance services.",
+          "source": "https://www.bayut.com/buildings/maple-1-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Circle Mall is super convenient too ... so many food options, all kinds of cuisines, plus salons, small shops.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        },
+        {
+          "quote": "self-contained ... shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        },
+        {
+          "quote": "calm and peaceful ... ideal for families ... plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + kapalı otopark",
+      "body": "Bayut'a göre bina kedi/köpek izinli ve her daireye en az bir kapalı otopark yeri var. 3 kedili hane için uygun sinyal.",
+      "source_url": "https://www.bayut.com/buildings/maple-1-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Havuz, spor salonu, sauna, çocuk oyun alanı",
+      "body": "Tam donanımlı spor salonu, büyük yüzme havuzu, çatıda çocuk oyun alanı, mangal alanı, sauna ve buhar odası mevcut.",
+      "source_url": "https://www.bayut.com/buildings/maple-1-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-spesifik sakin yorumu YOK",
+      "body": "PF'deki 6 yorum yalnızca JVC bölge geneli; Maple 1 binasının kendisine ait sakin değerlendirmesi, bakım/koku verisi hiçbir kaynakta bulunamadı. Bilgi yetersiz.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-maple-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC geneli: trafik + inşaat + sızıntı uyarısı",
+      "body": "Sakinler giriş-çıkış saat trafiği ve süregelen inşaattan şikayetçi. FlatReviews'te bazı JVC binalarında tavandan su sızıntısı/kötü inşaat kalitesi bildirilmiş — Maple 1'e özel değil ama gezide sızıntı izi kontrol edilmeli. Toplu taşıma zayıf, araba şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.047470092773438,
+    "lng": 55.20494842529297
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

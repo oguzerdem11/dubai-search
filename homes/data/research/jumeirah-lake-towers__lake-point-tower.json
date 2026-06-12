@@ -1,0 +1,209 @@
+{
+  "building_name": "Lake Point Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:10:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-point-tower.html",
+    "websearch_queries": [
+      "\"Lake Point Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Lake Point Tower\" reddit dubai apartment review",
+      "\"Lake Point Tower\" dubai expat forum review",
+      "\"Lake Point Tower\" \"site:youtube.com\" tour review",
+      "\"Lake Point Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Lake Point Tower\" dubai living tenant review pros cons",
+      "\"Lake Point Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Lake Point Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina hakkında dikkatli olmak gerekiyor. JLT bölgesinin kendisi çok beğeniliyor (göl kenarı yürüyüş yolu, restoranlar, metro, kedi/köpek dostu) ama Lake Point Tower'ın kendi puanı düşük: bağımsız bir yorum sitesinde 8 değerlendirmede 5 üzerinden 3,1. En sık şikayet asansörler — 'Asansör sorunları sık ve bazen çok sinir bozucu', 'çok yavaş, 4 asansörden sadece 1-2 tanesi çalışıyordu' diyenler var. Ayrıca 'koridorların tavanında su sızıntısı' ve duman sensörünün küçük bir dumanda bile çalıp tüm asansörleri kilitlediği belirtilmiş.\n\nİyi yanı: otopark sorunu yok — JLT'nin çoğu binasının aksine 3 katlı bodrum otoparkı ve her daireye ayrılmış park yeri var. Bina kedi/köpek izinli, resepsiyon ve güvenlik mevcut. Daire içi ferahlık ve göl manzarası övülüyor. Ancak yönetim zayıf bulunuyor ('çok kötü yönetim, oda sürekli sigara dumanı, gürültü'), havuz ve spor salonu küçük, ve geçmişte daire paylaşımı yüzünden aşırı kalabalıklık sorunu yaşanmış (bir denetimle paylaşımcılar çıkarılmış).\n\nKısaca: konum harika ama binanın işletmesi ve asansör/su sızıntısı sorunları riskli. Gezmeden ve sorunları yerinde görmeden karar verilmemeli.",
+  "overall_assessment": "Lake Point Tower, Gulf General Investment Company (GGICO) tarafından 2008'de tamamlanmış 45 katlı, 414 daireli bir kule. JLT bölgesi yaşam kalitesi açısından çok iyi (canlı, kedi/köpek dostu, metro yakını), ancak bina özelinde puan düşük (3,1/5). Asansör arızaları, koridor tavanında su sızıntısı, sık çalan yangın alarmı ve zayıf yönetim öne çıkan sorunlar. Otopark bol ve daireye ayrılmış, resepsiyon/güvenlik mevcut, daireler ferah ve göl manzaralı. Konum avantajı güçlü ama bina işletmesi sorunlu — yerinde inceleme şart.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Parking is not an issue unlike most JLT towers",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "three levels of basement parking in Lake Point Tower, and each apartment has allocated car parking",
+          "source": "https://www.propertydigger.com/building/lake-point-tower-206/"
+        },
+        {
+          "quote": "Parking ✓ amenity listelenmiş",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-Friendly ✓ (bina olanakları)",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly... This is the best dog-friendly communities in Dubai... TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "JLT is among the pet-friendly communities in Dubai, though you should check with agents and landlords before moving in with pets",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jlt/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "water leakages in the roof of the corridors",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "my room is always full of smoking, noise are all day night",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        },
+        {
+          "quote": "cockroaches never go away no matter what you do (komşu JLT binası Lake City Tower; genel bölge sinyali)",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d7372667-r663405112-Jumeirah_Lake_Towers-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and Guest Services ✓; Security Services ✓; Lobby ✓",
+          "source": "https://www.bayut.com/buildings/lake-point-tower/"
+        },
+        {
+          "quote": "three high-speed elevators... a service elevator also installed (kurye/teslimat için servis asansörü mevcut)",
+          "source": "https://www.propertydigger.com/building/lake-point-tower-206/"
+        },
+        {
+          "quote": "The incessant alarm... locks all lifts (asansör kilitlenince teslimat aksayabilir — risk notu)",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing... lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "loads of tiny but incredible neighbourhood restaurants... free outdoor movie nights, fun runs",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "Jumeirah Lakes Towers has really good public transport, with both the metro and tram",
+          "source": "https://www.bayut.com/area-guides/jumeirah-lake-towers/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a mix of people living here — young professionals, couples, and families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-lake-almas-west-lake-point-tower.html"
+        },
+        {
+          "quote": "perception of being overcrowded due to sharing of apartments, but there was a crackdown that required sharing guests to vacate",
+          "source": "https://propsearch.ae/dubai/lake-point-tower"
+        },
+        {
+          "quote": "Very bad management, my room is always full of smoking, noise are all day night",
+          "source": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Asansör sorunları sık",
+      "body": "Birden fazla sakin asansörlerin sık bozulduğunu, yavaş olduğunu ve '4 asansörden sadece 1-2 tanesi çalışıyordu' dediğini belirtmiş. 45 katlı bir bina için ciddi günlük sorun.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koridor tavanında su sızıntısı",
+      "body": "Sakinler 'koridorların tavanında su sızıntısı' bildirmiş. Nem/küf riski yaratır — gezide tavanları ve koridor köşelerini kontrol et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Sık çalan yangın alarmı asansörleri kilitliyor",
+      "body": "Küçük bir dumanda bile çalan alarm tüm asansörleri kilitliyor; haftalık bir rahatsızlık olarak belirtilmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4409/lake-point-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf yönetim ve geçmiş kalabalıklık",
+      "body": "'Çok kötü yönetim' yorumları var; geçmişte daire paylaşımı yüzünden aşırı kalabalıklık yaşanmış, bir denetimle çözülmeye çalışılmış.",
+      "source_url": "https://propsearch.ae/dubai/lake-point-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Bol ve ayrılmış otopark",
+      "body": "JLT'nin çoğu binasının aksine 3 katlı bodrum otoparkı ve her daireye ayrılmış park yeri mevcut.",
+      "source_url": "https://www.propertydigger.com/building/lake-point-tower-206/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli, göl kenarı yaşam",
+      "body": "Bina kedi/köpek izinli; JLT göl çevresi yürüyüş yolu ve iki köpek parkıyla Dubai'nin en evcil hayvan dostu bölgelerinden biri.",
+      "source_url": "https://www.bayut.com/buildings/lake-point-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06330108642578,
+    "lng": 55.13772964477539
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2008,
+  "year_evidence": "metres tall. The project was completed in 2008 and has 414 residential units",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.892163Z"
+}

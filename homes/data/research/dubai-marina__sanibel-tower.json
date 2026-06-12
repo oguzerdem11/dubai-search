@@ -1,0 +1,167 @@
+{
+  "building_name": "Sanibel Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:10:14Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html",
+    "websearch_queries": [
+      "\"Sanibel Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Sanibel Tower\" reddit dubai apartment review",
+      "\"Sanibel Tower\" dubai expat forum review",
+      "\"Sanibel Tower\" \"site:youtube.com\" tour review",
+      "\"Sanibel Tower\" Dubai Marina maintenance management complaint",
+      "\"Sanibel Tower\" dubai living tenant review pros cons",
+      "\"Sanibel Tower\" Dubai Marina parking elevator noise",
+      "\"Sanibel Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.8,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sanibel Tower, Emaar'ın 2010'da bitirdiği Park Island kompleksinin dört binasından biri (24 katlı). Emlak yorum sitesinde 4.8/5 ile çok yüksek bir puanı var. Sakinler binayı 'Marina'nın en iyilerinden biri' diye tarif ediyor: bol ışıklı daireler, bakımlı ortak alanlar ve Marina'nın girişinde — sahile ve JBR'a yakın olduğu için yoğun trafikten kaçınan bir konum. Resepsiyon, 7/24 güvenlik, sıcaklığı ayarlı havuz, spor salonu, sauna ve squash kortu gibi geniş olanaklar mevcut.\n\nEN ÖNEMLİ UYARI: Emlak sitesi Bayut, Park Island Sanibel Tower'da EVCİL HAYVANA İZİN VERİLMEDİĞİNİ açıkça yazıyor. Sizin 3 kediniz olduğu için bu bilgi binayı doğrudan eleyici hale getirir. Bu kuralı binaya taşınmadan önce bina yönetimine MUTLAKA teyit ettirin — bazı binalarda kural kağıt üstünde olsa da pratikte esneyebiliyor, ama bunu yazılı garanti olmadan riske atmayın.\n\nKoku/böcek konusunda Sanibel'e özel hiçbir şikayet bulunamadı ve yüksek puan iyi bakımı destekliyor; yine de gezide drenaj kokusu ve çöp odası kokusunu kontrol edin. Tek gerçek dezavantaj Marina'nın genel trafiği ve yoğun sezonda (Kasım-Şubat) turist kalabalığı.",
+  "overall_assessment": "Sanibel Tower, Emaar yapımı, yüksek puanlı (4.8/5), konum ve olanak açısından Marina'nın güçlü binalarından biri; ancak Bayut'a göre evcil hayvana izin verilmemesi, 3 kedili hane için bu binayı ciddi risk altına sokuyor — yazılı teyit alınmadan ilerlenmemeli.",
+  "developer": "Emaar Properties",
+  "year_completed": 2010,
+  "developer_year": "Emaar Properties (2010) — Park Island kompleksinin (Bonaire, Fairfield, Sanibel, Blakely) parçası, 24 katlı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Sanibel Tower Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/sanibel-tower/"
+        },
+        {
+          "quote": "Transaction records indicate units include parking.",
+          "source": "https://propsearch.ae/dubai/sanibel-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not permitted in Park Island Sanibel Tower.",
+          "source": "https://www.bayut.com/buildings/sanibel-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The webpage contains no documented resident complaints regarding pests, mold, odors, or maintenance issues.",
+          "source": "https://www.bayut.com/buildings/sanibel-tower/"
+        },
+        {
+          "quote": "Genel puan: 4.8 / 5 (10 yorum); 'great common areas and very well located'.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and security, CCTV surveillance.",
+          "source": "https://www.bayut.com/buildings/sanibel-tower/"
+        },
+        {
+          "quote": "excellent service, resort facilities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "emaar direct access promenade, near beach metro and tram. Hundreds of restaurants, cafes, hotels and bars",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (kedi için kritik)",
+      "body": "Emlak sitesi Bayut, Park Island Sanibel Tower'da evcil hayvana izin verilmediğini yazıyor. 3 kediniz için doğrudan eleyici — bina yönetimine yazılı teyit ettirmeden ilerlemeyin.",
+      "source_url": "https://www.bayut.com/buildings/sanibel-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, yüksek puan",
+      "body": "Emaar Properties (2010) yapımı, emlak yorum sitesinde 4.8/5. Sakinler 'Marina'nın en iyi binalarından' diyor: bakımlı ortak alanlar, geniş ışıklı daireler.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanak + 7/24 resepsiyon/güvenlik",
+      "body": "Resepsiyon, 7/24 güvenlik, kapalı devre kamera, sıcaklığı ayarlı havuz, spor salonu, sauna, squash kortu, kapalı otopark.",
+      "source_url": "https://www.bayut.com/buildings/sanibel-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Konum avantajı — Marina girişi, sahile yakın",
+      "body": "Marina'nın girişinde; sahil, JBR, metro ve tramvaya yakın, yoğun iç trafikten kaçınan konum.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sanibel-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.081634521484375,
+    "lng": 55.14126205444336
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 12,
+    "pf_review_count": 10,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

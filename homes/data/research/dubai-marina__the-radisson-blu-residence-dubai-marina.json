@@ -1,0 +1,188 @@
+{
+  "building_name": "The Radisson Blu Residence Dubai Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T12:12:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-radisson-blu-residence-dubai-marina.html",
+    "websearch_queries": [
+      "\"The Radisson Blu Residence Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"The Radisson Blu Residence Dubai Marina\" reddit dubai apartment review",
+      "\"The Radisson Blu Residence Dubai Marina\" dubai expat forum review",
+      "\"The Radisson Blu Residence Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"The Radisson Blu Residence Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"The Radisson Blu Residence Dubai Marina\" dubai living tenant review pros cons",
+      "\"The Radisson Blu Residence Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"The Radisson Blu Residence Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında bir otel/işletmeli daire (serviced apartment) — Radisson Blu işletiyor, içinde resepsiyon, restoran (Zaroob), kuaför, spor salonu ve havuz var. Konum mükemmel: Dubai Marina'nın kalbinde, yürüyüş yolu ve Marina Mall'a 5 dakika. Misafirler konumu ve resepsiyon hizmetini çok övüyor.\n\nFAKAT iki ciddi sorun var. Birincisi ve en önemlisi: KEDİ/KÖPEK KESİNLİKLE YASAK. Birden fazla kaynak (bringfido pet-policy, Bayut bina rehberi) 'Pets are not allowed' diyor. 3 kediniz olduğu için bu bina sizin için tek başına eleyici. İkincisi, bina 2008-2010 arası tamamlanmış ve eskimiş; gezginler 'mould on shower tiles' (duş fayanslarında küf), 'smelly corridors' (kokan koridorlar), 'dirty bathrooms', 'old furniture' ve yenileme gerektiren eski banyolar bildiriyor. Alt katlar otoyol gürültüsünden şikayetçi.\n\nÖzet: Konum birinci sınıf, hizmet iyi ama kedi yasağı + küf/koku şikayetleri bu binayı uzun dönem kira + 3 kedi senaryonuz için uygunsuz kılıyor.",
+  "overall_assessment": "Radisson Blu işletmesindeki 22 katlı işletmeli daire binası; Dubai Marina'nın merkezinde mükemmel konumda, resepsiyon-restoran-havuz-spor salonu gibi olanaklarla dolu. Ancak evcil hayvan (kedi/köpek) kesinlikle yasak ve bina eskimiş — küf, kokan koridor ve eski banyo şikayetleri var. 3 kedi sahibi bir aile için pet yasağı tek başına eleyicidir.",
+  "developer": "DenedimAmaYok",
+  "year_completed": 2010,
+  "developer_year": "Geliştirici firma teyit edilemedi (DenedimAmaYok). Bina 2006'da inşaata başlanıp ~2008-2010 arasında tamamlandı (propsearch.ae: 'completed by April 2010'; Bayut: 2008), orijinal adı 'Al Rashdan Tower'; mimari danışman KEO International Consultants. 22 katlı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Indoor and outdoor spaces available; capacity for up to 150 vehicles.",
+          "source": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+        },
+        {
+          "quote": "Radisson Blu Residence, Dubai Marina provides free parking for guests... on-site parking is available, located 30 meters from the entrance.",
+          "source": "https://www.expedia.com/Dubai-Hotels-Radisson-Blu-Residence.h2102708.Hotel-Information"
+        },
+        {
+          "quote": "Parking pictures and reviews listing for the property.",
+          "source": "https://www.tripadvisor.com/Hotel_Feature-g295424-d1109941-zft12116-The_Radisson_Blu_Residence_Dubai_Marina.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at The Radisson Blu Residence Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+        },
+        {
+          "quote": "Radisson Blu Residence, Dubai Marina Pet Policy (pet-friendly lodging listing — pets not permitted).",
+          "source": "https://www.bringfido.com/lodging/427"
+        },
+        {
+          "quote": "Pets are not allowed.",
+          "source": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-marina"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Mold on shower tiles. Shower seal coming off... old furniture, dirty bathrooms, moulds, smelly corridors have been mentioned in some reviews.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1109941-Reviews-The_Radisson_Blu_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "The hotel seems old and not modern as the room and bathroom needs renovating; rooms appear dated and tired looking.",
+          "source": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-marina/reviews"
+        },
+        {
+          "quote": "Mixed reviews regarding maintenance and upkeep; inconsistent maintenance standards.",
+          "source": "https://www.expedia.com/Dubai-Hotels-Radisson-Blu-Residence.h2102708.Hotel-Information"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front desk; high-speed elevators; dry-cleaning and housekeeping services.",
+          "source": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+        },
+        {
+          "quote": "Service at the reception was exceptional... reception staff present.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1109941-Reviews-The_Radisson_Blu_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "24-hour front desk listed among hotel services.",
+          "source": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-marina"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-radisson-blu-residence-dubai-marina.html"
+        },
+        {
+          "quote": "The location was good, 5 min walking to Dubai Marina Mall.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1109941-Reviews-The_Radisson_Blu_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities, known for its lively atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-radisson-blu-residence-dubai-marina.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture... known for being a tourist community, it gets extremely busy during winter months.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-radisson-blu-residence-dubai-marina.html"
+        },
+        {
+          "quote": "Serviced/hotel apartments operated by Radisson Blu — transient, tourist-heavy guest mix rather than long-term residents.",
+          "source": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek KESİNLİKLE yasak",
+      "body": "Birden fazla kaynak 'Pets are not allowed' diyor. İşletmeli otel-daire olduğu için pet kabul edilmiyor. 3 kediniz için bu bina tek başına eleyici.",
+      "source_url": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Küf ve kokan koridor şikayetleri",
+      "body": "Misafirler duş fayanslarında küf (mould on shower tiles), kokan koridorlar (smelly corridors), kirli banyolar ve yenileme gereken eski daireler bildiriyor. Bina 2008-2010 yapımı, eskimiş.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1109941-Reviews-The_Radisson_Blu_Residence_Dubai_Marina-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Alt kat otoyol gürültüsü",
+      "body": "Alt kat daireler otoyol nedeniyle çok gürültülü (Lower floor rooms are too noisy because of highway).",
+      "source_url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-marina/reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum + resepsiyon hizmeti",
+      "body": "Marina Walk ve Marina Mall'a 5 dk yürüme; resepsiyon hizmeti, restoran, havuz, spor salonu, 150 araç kapasiteli otopark. Konum ve hizmet çok övülüyor.",
+      "source_url": "https://www.bayut.com/buildings/radission-blu-residence-dubai-marina/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

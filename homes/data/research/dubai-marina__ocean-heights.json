@@ -1,0 +1,207 @@
+{
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:37:46Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html",
+    "websearch_queries": [
+      "\"Ocean Heights\" Dubai Marina review smell pest cockroach mold",
+      "\"Ocean Heights\" reddit dubai apartment review",
+      "\"Ocean Heights\" dubai expat forum review",
+      "\"Ocean Heights\" \"site:youtube.com\" tour review",
+      "\"Ocean Heights\" Dubai Marina maintenance management complaint",
+      "\"Ocean Heights\" dubai living tenant review pros cons",
+      "\"Ocean Heights\" Dubai Marina parking elevator noise",
+      "\"Ocean Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Ocean Heights, Dubai Marina'nın simgesel kıvrımlı kulelerinden biri (DAMAC, 2010, 83 kat). Konum sakinlerin en çok övdüğü yön: binanın altında tramvay durağı, Carrefour süpermarket, kuaför ve restoranlar var; Sheikh Zayed Yolu'na (şehrin ana karayolu) tek trafik ışığıyla çıkılıyor, yani Marina'da yaşayıp trafiğe takılmıyorsunuz. Spor salonu, ısıtmalı havuz, jakuzi, BBQ alanı ve çocuk oyun alanı çoğu sakin tarafından beğeniliyor. Soğutma (klima) ücreti bina aidatına dahil — yani kiracıya ayrıca klima faturası gelmiyor, bu önemli bir avantaj. PropertyFinder yorum sitesinde 12 değerlendirmede ortalama 4/5, ancak FlatReviews sitesinde 11 değerlendirmede 3.3/5 — yani karışık bir tablo.\n\nEn kritik sorun sizin haneniz (3 kedi) için: bina ARTIK KEDİ/KÖPEK İZİNLİ DEĞİL. Bayut ve birden fazla kaynak 'evcil hayvan yasak' diyor; bir sakin (2017) 'bina artık pet-friendly değil, evcil hayvan sahipleri tek asansör kullanmaya zorlanıyor' diye yazmış. Eski bir yorumda 'dog friendly' geçse de güncel durum yasak yönünde. Bu tek başına sizin için eleyici.\n\nİkinci sorun yönetim: 'En kötü hizmet, kiracıya iğrenç tavır' ve '2017-2019 arası yaşadım, yönetim kiracıyı umursamıyor, ortak alanlar temizlenmiyor, eski bina olduğu için borulardan su sızıntısı oluyor' gibi sert şikâyetler var. Misafir otoparkı yok — bekleyen bir araba için yer bile bulunmuyor, hatta 2 odalı dairelere bile tek otopark veriliyor. Olumlu yorumlar da var ('iyi yönetilen bina, asansörler genelde boş, yönetim ara sıra gelip bozuk şeyleri tamir ediyor') ama evcil hayvan yasağı sizin durumunuzu kapatıyor.",
+  "overall_assessment": "Ocean Heights konum ve olanaklar açısından güçlü (tramvay+Carrefour bina altında, ücretsiz soğutma, iyi spor salonu/havuz), fakat 3 kedili haneniz için bina evcil hayvan yasağı nedeniyle elenir. Ek olarak misafir otoparkı yokluğu, eski binadan kaynaklı boru su sızıntıları ve sert yönetim şikâyetleri risk oluşturuyor. Komşu mutfak kokusunun hissedildiğine dair yorum var ama hamamböceği/küf gibi ciddi haşere kaydı yok.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010) — 83 katlı, ~519+ daireli süper-uzun kule, Aedas'tan Andrew Bromberg tasarımı, Aralık 2009'da topping-out, Ekim 2010'da tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the only negative is the lack of guest parking, there is not even any space for a car if you're waiting for someone to come down",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "No guest parking and even the 2 bedrooms only have one parking bay",
+          "source": "https://flatreviews.com/dubai/reviews/4495/ocean-heights-resident-reviews"
+        },
+        {
+          "quote": "Each unit includes reserved parking spaces; however, there is no covered parking facility for visitors.",
+          "source": "https://www.bayut.com/buildings/ocean-heights/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Building is no longer pet-friendly...forced to use only 1 elevator",
+          "source": "https://flatreviews.com/dubai/reviews/4495/ocean-heights-resident-reviews"
+        },
+        {
+          "quote": "No, Pets are not allowed in Ocean Heights, Dubai Marina.",
+          "source": "https://www.bayut.com/buildings/ocean-heights/"
+        },
+        {
+          "quote": "Pets are not allowed in Ocean Heights, Dubai Marina. This applies to both cats and dogs.",
+          "source": "https://www.bayut.com/buildings/ocean-heights/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "sometimes there is water leakage from the pipes but you never know when it will happen (old building)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "I can smell what my neighbors are cooking",
+          "source": "https://flatreviews.com/dubai/reviews/4495/ocean-heights-resident-reviews"
+        },
+        {
+          "quote": "The cleaners never come to clean the common areas, sometimes there is water leakage from the pipes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service",
+          "source": "https://www.bayut.com/buildings/ocean-heights/"
+        },
+        {
+          "quote": "Under the building you have the Tram, Carrefour (Supermarket), Barber shops, Salons, Restaurants and more.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "very helpful security",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It has amazing connectivity. Under the building you have the Tram, Carrefour (Supermarket), Barber shops, Salons, Restaurants",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "you live on the Marina, but you don't have to deal with traffic, just one traffic light and I'm on the SZR",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        },
+        {
+          "quote": "Good for families, dog friendly, nice well equipped gym, building well maintained, staff friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı",
+      "body": "Bina artık kedi/köpek izinli değil; Bayut ve birden fazla kaynak 'evcil hayvan yasak' diyor, bir sakin evcil hayvan sahiplerinin tek asansöre mahkûm edildiğini yazmış. 3 kedili hane için eleyici.",
+      "source_url": "https://www.bayut.com/buildings/ocean-heights/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Misafir otoparkı bulunmuyor, hatta bekleyen bir araç için yer bile yok; 2 odalı dairelere bile tek otopark veriliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4495/ocean-heights-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eski bina boru su sızıntısı + zayıf temizlik",
+      "body": "Sakin yorumu: ortak alanlar temizlenmiyor, borulardan ne zaman geleceği belli olmayan su sızıntısı oluyor (eski bina).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Sert/ilgisiz yönetim şikâyetleri",
+      "body": "'En kötü hizmet, kiracıya iğrenç tavır' ve 'yönetim kiracıyı umursamıyor' gibi yorumlar var; FlatReviews'da yönetim bürokratik ve esneksiz olarak tanımlanıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4495/ocean-heights-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Ücretsiz soğutma (klima aidata dahil)",
+      "body": "Klima/soğutma bedeli bina aidatına dahil — kiracıya ayrı klima faturası çıkmıyor, sakinler bunu önemli avantaj olarak belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum + bina altında tramvay/Carrefour",
+      "body": "Binanın altında tramvay durağı, Carrefour ve dükkânlar var; SZR'ye tek ışıkla çıkılıyor. İyi donanımlı spor salonu, ısıtmalı havuz, jakuzi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-ocean-heights.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.333,
+    "scores_mean": 3.333,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": false,
+    "non_smell_red_count": 4,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

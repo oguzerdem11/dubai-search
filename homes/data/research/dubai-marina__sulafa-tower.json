@@ -1,0 +1,193 @@
+{
+  "building_name": "Sulafa Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:06:39Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html",
+    "websearch_queries": [
+      "\"Sulafa Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Sulafa Tower\" reddit dubai apartment review",
+      "\"Sulafa Tower\" dubai expat forum review",
+      "\"Sulafa Tower\" \"site:youtube.com\" tour review",
+      "\"Sulafa Tower\" Dubai Marina maintenance management complaint",
+      "\"Sulafa Tower\" dubai living tenant review pros cons",
+      "\"Sulafa Tower\" Dubai Marina parking elevator noise",
+      "\"Sulafa Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 3.9,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sulafa Tower, Dubai Marina'nın en uzun konut binalarından biri (75 kat, 285 metre, 2010'da tamamlandı). İki ayrı yorum sitesi çelişiyor: PropertyFinder'da puan 3.6/5 (12 değerlendirme) ve sakinler 'ortak alanlar düzgün bakımlı, güvenlik 10/10', '2 yıldır oturuyorum, en uygun fiyatlı' diyor. Ama FlatReviews sitesinde puan 2.8/5 (19 değerlendirme) ve çok daha sert: bir sakin binayı 'böcek sarayı' diye tanımlamış, 'spor salonundaki su makinesini kullanınca hamamböcekleri çıkıyor' demiş. Bu hamamböceği şikayeti ciddi bir kırmızı bayrak — 3 kediniz için en kritik kriter olan koku/böcek tarafını riske atıyor.\n\nBina 20 Temmuz 2016'da büyük bir yangın geçirdi (61. kattan atılan sigara, 30+ kata yayıldı). Sonrasında yenileme yapıldı; PF'de bir sakin 'yangından sonra bina iyi bakımlı, yenilenen spor salonu Marina'nın en iyilerinden, giriş için yüz tanıma kameraları kuruldu' diyor. Bina yönetimi (Owners Association) değişti, kiralama bekarlar ve aileler için sıkılaştırıldı; bu sayede kalabalık azaldı ve otopark daha rahatladı.\n\nOlumlu yanlar: konum mükemmel (plaja 100 metre, tram/metro yakın), her daireye 1 otopark, kedi/köpek izinli, havuz-sauna-jakuzi-spor salonu, 7/24 güvenlik ve kapalı devre kamera, resepsiyon. Riskli yanlar: misafir otoparkı çok kısıtlı (60+ katlı binalar için az sayıda yer), eski yorumlarda hamamböceği ve sızıntı şikayetleri, geçmiş yangın. Gezi sırasında mutlaka dairenin içinde ve ortak alanlarda böcek izi arayın, spor salonu ve çöp odalarını koklayın, bina yönetimine yangından sonra hangi güvenlik yenilemelerinin yapıldığını sorun.",
+  "overall_assessment": "Sulafa Tower konum ve fiyat açısından cazip, yenilenmiş olanaklara ve kedi/köpek iznine sahip ama iki büyük gölge taşıyor: 2016 yangın geçmişi ve bağımsız bir yorum sitesinde geçen ciddi hamamböceği şikayetleri. Yönetim değişikliği ve yenileme sonrası bazı sakinler memnun, ancak böcek riski 3 kedili bir hane için yerinde teyit edilmeden kabul edilemez.",
+  "developer": "National Bonds (subsidiary National Properties)",
+  "year_completed": 2010,
+  "developer_year": "National Bonds / National Properties (2010). Bina TAV İnşaat tarafından 2006'da başlanıp 2010'da, yaklaşık 136 milyon USD maliyetle tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "After the change of Owners Association... there has been a lesser crowd in the building and more spaces for the parking. The only hassle... is limited spaces for outside parking in this area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "Guest parking is a mission impossible... Each apartment has only one parking, there is no guest parking.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        },
+        {
+          "quote": "Parking spans four levels accommodating 718 vehicles.",
+          "source": "https://www.bayut.com/buildings/sulafa-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in the building.",
+          "source": "https://www.bayut.com/buildings/sulafa-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "'pest palace' with 'cockroaches... everywhere'. Try using the water machine in the gym and cockroaches crawl out. Disgusting trash rooms where people don't use the chute.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        },
+        {
+          "quote": "Common areas are being maintained properly... Living here for 2 years now. (yangın sonrası bina iyi bakımlı, yenilenen spor salonu en iyilerinden)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "A fire erupted in the tower on 20 July 2016... extended to more than 30 floors.",
+          "source": "https://en.wikipedia.org/wiki/Sulafa_Tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintained lobby with concierge services... 24-hour security team and CCTV monitoring.",
+          "source": "https://www.bayut.com/buildings/sulafa-tower/"
+        },
+        {
+          "quote": "The reception is quieter now than a few years back.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "One resident was refused lobby access without documentation; 'aggressive security'.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "Close to Marina Walk, where residents can relax, take a walk, or enjoy the waterfront atmosphere. Near the Dubai Tram station.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "You are in five minutes walking on the beach, the promenade, tram or even metro is not far away.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "After... strict implementation of residential leasing to bachelors and families, there has been a lesser crowd in the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        },
+        {
+          "quote": "Not recommended for families (multiple reviews); 'Great for bachelors or newlyweds'; many bachelor residents.",
+          "source": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+        },
+        {
+          "quote": "Tenant retention rate above 95%... a long-term home for professionals and families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti (böcek sarayı)",
+      "body": "Bağımsız yorum sitesi FlatReviews'da bir sakin binayı 'böcek sarayı' diye tanımlamış ve 'spor salonundaki su makinesini kullanınca hamamböcekleri çıkıyor' demiş. Çöp odalarının pis olduğu da belirtilmiş. 3 kedili hane için koku/böcek en kritik kriter — gezide yerinde teyit şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "2016 büyük yangın geçmişi",
+      "body": "20 Temmuz 2016'da binada büyük yangın çıktı; 61. kattan atılan bir sigara 30'dan fazla kata yayıldı, söndürmek yaklaşık 3 saat sürdü. Sonrasında dış kaplama/güvenlik yenilemesi yapıldığı belirtiliyor; yangın güvenliği yenilemelerini yönetime teyit ettirin.",
+      "source_url": "https://en.wikipedia.org/wiki/Sulafa_Tower"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı çok kısıtlı",
+      "body": "Her daireye 1 otopark var ama misafir otoparkı son derece az ('mission impossible'). Çevredeki dış otopark da sınırlı. Yönetim değişikliği sonrası durum biraz rahatlamış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3704/sulafa-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Yenilenmiş olanaklar + yüz tanıma güvenlik",
+      "body": "Yangın sonrası yenilenen spor salonu 'Marina'nın en iyilerinden' diye övülüyor; havuz, sauna, jakuzi, 7/24 güvenlik ve kapalı devre kamera var. Girişte yüz tanıma kameraları kuruldu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sulafa-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + plaja 100 metre",
+      "body": "Emlak sitesi Bayut binanın evcil hayvan izinli olduğunu belirtiyor. Plaj yaklaşık 100 metre, Marina Walk, tram ve metro yürüme mesafesinde. En uygun fiyatlı Marina kulelerinden biri.",
+      "source_url": "https://www.bayut.com/buildings/sulafa-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.089462280273438,
+    "lng": 55.148929595947266
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.66,
+    "scores_mean": 3.5,
+    "pf_mean": 3.9,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

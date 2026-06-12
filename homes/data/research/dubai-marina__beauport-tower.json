@@ -1,0 +1,173 @@
+{
+  "building_name": "Beauport Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:34:18Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html",
+    "websearch_queries": [
+      "\"Beauport Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Beauport Tower\" reddit dubai apartment review",
+      "\"Beauport Tower\" dubai expat forum review",
+      "\"Beauport Tower\" \"site:youtube.com\" tour review",
+      "\"Beauport Tower\" Dubai Marina maintenance management complaint",
+      "\"Beauport Tower\" dubai living tenant review pros cons",
+      "\"Beauport Tower\" Dubai Marina parking elevator noise",
+      "\"Beauport Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Beauport Tower, Marina Promenade kompleksinin altı kulesinden biri — Emaar yapımı, 24 katlı, doğrudan Marina yürüyüş yolunun (Marina Walk) kenarında. Kompleks olarak Marina'nın üst segment binalarından sayılıyor: yüzme havuzu, spor salonu, iki squash kortu, koşu yolu, 7/24 güvenlik ve resepsiyon (front desk) var. Konuk değerlendirmelerinde temizlik, manzara (hem Marina hem deniz), geniş daireler ve lobiden havuza kadar kalite olumlu anılıyor.\n\nBina-özelinde olumsuz bir kayıt (koku, hamamböceği, küf, asansör arızası) hiçbir kaynakta bulunamadı — ancak bu 'sorun yok' anlamına gelmez, sadece kanıtlanmış şikayet yok demek; gezide drenaj ve ortak alan kokusu bizzat kontrol edilmeli. PropertyFinder yorum sayfasındaki 6 değerlendirmenin tamamı binaya değil genel Dubai Marina bölgesine ait; binaya özel puanlı sakin yorumu yok.\n\nEn büyük dezavantaj bölgesel: Marina'ya giriş-çıkış trafiği, tramvay ışıkları ve özellikle Kasım-Şubat turist sezonunda kalabalık. Otopark her daireye en az bir yer veriyor (bodrum kat), kedi/köpek izinli olarak tanımlanıyor. İş yerine (Mazaya BB1, JLT) yakınlık açısından konum avantajlı. Genel olarak güçlü bir aday görünüyor, ama puanlı sakin yorumu eksikliği nedeniyle gezi öncesi temkinli yaklaşılmalı.",
+  "overall_assessment": "Emaar yapımı, 2008'de tamamlanmış 24 katlı Marina Promenade kulesi; havuz, spor salonu, squash kortu, 7/24 güvenlik, resepsiyon ve daire başına en az bir bodrum otopark yeri ile donanımlı, kedi/köpek izinli bir bina. Binaya özel olumsuz kayıt bulunamadı ama puanlı sakin yorumu da yok; mevcut yorumlar bölge geneline ait (canlı ortam artı, trafik eksi). Sağlam aday, ancak gezide ortak alan kokusu ve bina yönetimi kalitesi yerinde teyit edilmeli.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008) — Marina Promenade kompleksinin parçası, 24 katlı; inşaat 2005-2008.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Spaces for parking in Beauport Tower Marina Promenade are available in the basement level. Each accommodation is provided with at least one parking slot.",
+          "source": "https://www.bayut.com/buildings/beauport-tower/"
+        },
+        {
+          "quote": "Properties listed include parking. One transaction notes 'Parking: Yes' for a studio unit.",
+          "source": "https://propsearch.ae/dubai/beauport-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pets, as it is described as 'pet-friendly'",
+          "source": "https://www.bayut.com/buildings/beauport-tower/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Maintenance services include waste disposal, cleaning and repair services — no specific complaints about cleanliness or pest control found.",
+          "source": "https://www.bayut.com/buildings/beauport-tower/"
+        },
+        {
+          "quote": "Guests highlight cleanliness, the quality of the residence from the lobby to pool, and that the unit and balcony were very clean.",
+          "source": "https://www.booking.com/hotel/ae/dubai-marina-jbr-emaar-beauport-tower-residence.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front desk services",
+          "source": "https://www.bayut.com/buildings/beauport-tower/"
+        },
+        {
+          "quote": "24-hour advanced security system that is monitored by a skilled team of security guards",
+          "source": "https://www.bayut.com/buildings/beauport-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The Marina Walk is a genuine highlight, and the sheer variety of restaurants, cafés and shops on your doorstep is hard to beat.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina 'pet-friendly' olarak tanımlanıyor — 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/beauport-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Daire başına otopark + resepsiyon",
+      "body": "Her daireye en az bir bodrum otopark yeri, 7/24 güvenlik ve 24 saat resepsiyon (front desk) mevcut.",
+      "source_url": "https://www.bayut.com/buildings/beauport-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar kalitesi, Marina Walk kenarı",
+      "body": "Emaar yapımı Marina Promenade kompleksi; havuz, spor salonu, iki squash kortu, koşu yolu. Marina yürüyüş yoluna sıfır konum.",
+      "source_url": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/dubai-marina/marina-promenade/beauport-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgesel trafik ve kalabalık",
+      "body": "Marina'ya giriş-çıkış trafiği, tramvay ışıkları ve Kasım-Şubat turist sezonunda yoğun kalabalık sakinlerce şikayet ediliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel puanlı yorum yok",
+      "body": "PropertyFinder'daki 6 yorumun tamamı bölge geneline ait; Beauport Tower'a özel sakin puanı/şikayeti bulunamadı. Gezide ortak alan kokusu ve yönetim kalitesi yerinde teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-beauport-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.074792861938477,
+    "lng": 55.13376235961914
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "building_name": "29 Burj Boulevard Tower 1",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:47:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html",
+    "websearch_queries": [
+      "\"29 Burj Boulevard Tower 1\" Downtown Dubai review smell pest cockroach mold",
+      "\"29 Burj Boulevard Tower 1\" reddit dubai apartment review",
+      "\"29 Burj Boulevard Tower 1\" dubai expat forum review",
+      "\"29 Burj Boulevard Tower 1\" \"site:youtube.com\" tour review",
+      "\"29 Burj Boulevard Tower 1\" Downtown Dubai maintenance management complaint",
+      "\"29 Burj Boulevard Tower 1\" dubai living tenant review pros cons",
+      "\"29 Burj Boulevard Tower 1\" Downtown Dubai parking elevator noise",
+      "\"29 Burj Boulevard Tower 1\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/",
+    "emaar_community": "https://www.ecm.ae/en/communities/downtown-dubai/residences/29-boulevard/",
+    "zeus_capital": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/downtown-dubai/29-burj-boulevard/29-burj-boulevard-tower-1"
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina Burj Khalifa'nın hemen yanında, Dubai Mall'a yürüme mesafesinde, Emaar tarafından 2013'te yapılmış lüks bir kule (45 katlı, 642 daire). PropertyFinder yorum sitesinde 12 değerlendirme ile 5 üzerinden 4 puan almış. Sakinler binayı 'çok temiz', 'çok bakımlı', 'personel ve güvenlik profesyonel' ve 'yaşamak için güzel, her şey yakın' diye anlatıyor. Hamamböceği, koku, küf, drenaj ya da bakım sorununa dair hiçbir şikayet bulamadım — bu Marina'daki birçok eski kuleye göre belirgin bir artı.\n\nİki net uyarı var: Birincisi, bir sakin 'misafirler için otopark zor' diyor (sakinlerin kendi kapalı otoparkı var ama gelen misafire yer bulmak güç). İkincisi, burası Dubai'nin en pahalı bölgesi — sadece kira değil, market alışverişi bile belirgin biçimde daha pahalı. Bölge ayrıca turist yoğun ve hafta sonları/yoğun saatlerde trafik sıkışık. Sessiz ve geniş bir yaşam isteyen için ideal değil; merkezi konum, manzara ve canlılık isteyen için birebir.\n",
+  "overall_assessment": "Emaar yapımı, 2013 tamamlanmış, Burj Khalifa bitişiğinde premium bir kule; sakinler temizlik, bakım ve güvenlikten memnun, koku/böcek şikayeti yok, kedi/köpek izinli ve olanaklar tam.  Ana zayıf noktalar misafir otoparkının zorluğu ve bölgenin yüksek maliyeti/turist-trafik yoğunluğu.",
+  "developer": "Emaar Properties",
+  "year_completed": 2013,
+  "developer_year": "Emaar Properties (2013) — Frank Williams & Partners mimarisi, 45 katlı, 642 daire",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is very well maintained but parking for guests who drive is difficult",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "Covered parking for residents with open spaces available for visitors",
+          "source": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+        },
+        {
+          "quote": "Basement car parking is available at the development",
+          "source": "https://www.ecm.ae/en/communities/downtown-dubai/residences/29-boulevard/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Clean building and surrounding area",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "The building is very well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "No resident reviews regarding smell, pest control, cockroaches, mold or cleanliness problems were found in this building guide.",
+          "source": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Concierge service is provided; Security and maintenance personnel ensure safety and convenience",
+          "source": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+        },
+        {
+          "quote": "double-storey reception, fashioned after the classic New York-based high-rises",
+          "source": "https://www.ecm.ae/en/communities/downtown-dubai/residences/29-boulevard/"
+        },
+        {
+          "quote": "Very good location, professional staffs and security.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "near to dubai mall ... good building and nice community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart ... iconic landmarks such as the Burj Khalifa, The Dubai Mall, and the Dubai Fountain",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "well-connected by metro and major roads, ensuring easy access across the city",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "premium urban lifestyle ... perfect for both families and professionals",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        },
+        {
+          "quote": "upscale, cosmopolitan lifestyle in the center of it all",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Emlak sitesi (Bayut) binanın açıkça 'pet-friendly' (kedi/köpek izinli) olduğunu belirtiyor — 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "Temiz ve bakımlı",
+      "body": "Sakinler binayı 'çok temiz' ve 'çok bakımlı' diye anlatıyor; koku, böcek, küf ya da drenaj şikayeti hiçbir kaynakta bulunamadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanaklar + resepsiyon",
+      "body": "Çift katlı resepsiyon, 7/24 güvenlik, concierge (resepsiyon hizmeti), havuz, çocuk havuzu, tam donanımlı spor salonu, buhar odası, BBQ ve oyun odası mevcut.",
+      "source_url": "https://www.bayut.com/buildings/29-boulevard-1-downtown-dubai/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zor",
+      "body": "Bir sakin arabayla gelen misafirler için otopark bulmanın zor olduğunu söylüyor (sakinlerin kendi kapalı otoparkı var).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-29-burj-boulevard-tower-1.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

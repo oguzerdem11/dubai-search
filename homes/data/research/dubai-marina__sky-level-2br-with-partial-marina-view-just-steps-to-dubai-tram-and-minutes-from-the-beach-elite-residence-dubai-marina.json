@@ -1,0 +1,188 @@
+{
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T00:51:59Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sky-level-2br-with-partial-marina-view-just-steps-to-dubai-tram-and-minutes-from-the-beach-elite-residence-dubai-marina.html",
+    "websearch_queries": [
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" reddit dubai apartment review",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" dubai expat forum review",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" dubai living tenant review pros cons",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"Sky-Level 2BR with Partial Marina View, Just Steps to Dubai Tram and Minutes from the Beach, Elite Residence, Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 27
+  },
+  "pf_breakdown": {
+    "maintenance": 4.4,
+    "staff_security": 4.5,
+    "gym_pool": 4.5,
+    "child_friendly": 4.3,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 2.7
+  },
+  "recommendation": "Bu ilan aslında Dubai Marina'daki Elite Residence kulesinde — ilan başlığı yanlış kaydedilmiş. Elite Residence, Marina'nın en beğenilen binalarından biri: PropertyFinder yorum sitesinde 27 değerlendirmede ortalama 4.0/5, bakım 4.4 ve güvenlik 4.5 gibi yüksek puanlarla Marina'nın üst sınıfında. Sakinler binayı 'temiz, çok iyi bakımlı, Marina'nın en iyi kulelerinden' diye tanımlıyor; spor salonu ve havuzları özellikle övülüyor (4.5/5). 5 yıldır Marina'da yaşayan bir sakin 'Elite en iyi binalardan biri' diyor.\n\nEn büyük eksik misafir otoparkı: 'Ziyaretçi otoparkı yok denecek kadar az' (puan 2.7/5), misafirinizin park etmesi neredeyse imkânsız — ama daire sahibi/kiracı için tahsisli kapalı otopark mevcut. Soğutma (chiller) ücretli ve bazı sakinler 'gölge tarafta klima hiç çalıştırmasak da chiller ödedik' diye yakınıyor. Kedi/köpek izinli, ancak yönetim hayvan yürütürken yavaş servis asansörünü zorunlu tutuyor — kuralcı ama hayvan yasağı yok (3 kediniz için uygun).\n\nKoku/böcek tarafında bina geneli temiz: 'Temizlik kusursuz korunuyor', sakinler kendi dairelerinde hamamböceği görmediklerini söylüyor; yalnızca paylaşımlı (birden çok kişiye kiralanan) dairelerde koku/böcek şikâyeti var — bu daire tipini seçmeyin. Resepsiyon 7/24 açık ve çok yardımsever ('anahtarı unuttum, hazırdılar'). Risk olarak yüksek katlarda rüzgârda yapısal titreşim/uğultu sesi ve alttaki Barasti barından gelen gece gürültüsü bildirilmiş — daire seçiminde kat ve cephe önemli.",
+  "overall_assessment": "Elite Residence (Tameer Holding, 2012; 91 katlı, ~700 daire) Dubai Marina'nın en güçlü adaylarından. Yüksek bakım/güvenlik puanları, 7/24 resepsiyon, güçlü olanaklar ve canlı konum (The Walk, plaj, tram, SZR erişimi) artıları; misafir otoparkı yokluğu, ücretli chiller, kuralcı yönetim ve rüzgârda titreşim/Barasti gürültüsü ise dikkat edilecek noktalar. Kedi/köpek izinli ve genel temizlik iyi olduğundan 3 kedili hane için uygun — yalnızca paylaşımlı kiralanan daireler kaçınılması gereken tek nokta.",
+  "developer": "Tameer Holding",
+  "year_completed": 2012,
+  "developer_year": "Tameer Holding (2012) — 91 katlı, ~700 daire; tamamlandığında Dubai'nin en yüksek 4. gökdeleni.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 2.7/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "zero guest parking and there is no flexibility / You can never have guests over because there is no way they can park",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "Parking for visitors is non-existent but I guess that's the standard set in most buildings",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-elite-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Petty rules such as using a slow service elevator when walking your pet is mandatory",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "pets cat dog allowance — building permits pets with service-elevator rule (no pet ban reported)",
+          "source": "https://www.bayut.com/buildings/elite-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Cleanliness is perfectly maintained",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "Maintenance: 4.4/5; building is clean, well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Residents report occasional smells but have never seen cockroaches in their apartments; only shared apartments reported bad smells, cockroaches and cooking smells",
+          "source": "https://www.mintaga.com/places/elite-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Concierge is onsite 24/7 - forgot keys once and they were there ready",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "Staff/Security: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "Building management team are really excellent - very helpful and courteous",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "right next to Le Reve, on the walk, opposite the beach, opposite the tram line, and provides great access onto SZR",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        },
+        {
+          "quote": "loud music and noise coming out of Barasti / The traffic because this is the hottest area",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "Love the gym and the swimming pools and the proximity to everything!",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-elite-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "quality of people in the building is generally higher than others",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "The community is ethnically diverse",
+          "source": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+        },
+        {
+          "quote": "good crowd; one of the best buildings to live in Dubai Marina",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Marina'nın en bakımlı binalarından",
+      "body": "27 yorumda 4.0/5; bakım 4.4, güvenlik 4.5, spor salonu/havuz 4.5. Sakinler 'temiz, çok iyi bakımlı, en iyi kulelerden' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-elite-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve kedi/köpek izinli",
+      "body": "Resepsiyon 7/24 açık ve yardımsever. Hayvan yasağı yok; sadece yürütürken servis asansörü zorunlu.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok + ücretli soğutma",
+      "body": "Ziyaretçi otoparkı puanı 2.7/5, misafir park edemiyor. Chiller (soğutma) ücretli; gölge cephede bile fatura geliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yüksek katta rüzgâr titreşimi + gece gürültüsü",
+      "body": "Yüksek rüzgârda yapısal titreşim/uğultu sesi ve alttaki Barasti barından gelen gece müziği bildirilmiş — kat ve cephe seçimi kritik.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3955/elite-residence-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.117,
+    "scores_mean": 4.167,
+    "pf_mean": 4.043,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 35,
+    "pf_review_count": 27,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.12 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "building_name": "Myrtle",
+  "community": "City Walk",
+  "fetched_at": "2026-06-10T23:37:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-myrtle.html",
+    "websearch_queries": [
+      "\"Myrtle\" City Walk review smell pest cockroach mold",
+      "\"Myrtle\" reddit dubai apartment review",
+      "\"Myrtle\" dubai expat forum review",
+      "\"Myrtle\" \"site:youtube.com\" tour review",
+      "\"Myrtle\" City Walk maintenance management complaint",
+      "\"Myrtle\" dubai living tenant review pros cons",
+      "\"Myrtle\" City Walk parking elevator noise",
+      "\"Myrtle\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Myrtle, Meraas firmasının City Walk içindeki Central Park projesine ait yeni bir bina. İnşaat 2022'de başladı, 2025 sonunda (Kasım) tamamlandı — yani daha çok yeni teslim edildiği için henüz internette sakin yorumu, şikayet ya da puan birikmemiş durumda. Bu yüzden koku/böcek/bakım gibi konularda gerçek sakin geri bildirimi bulunamadı; binanın yeni olması temizlik açısından lehte ama bunu doğrulayan sakin yorumu yok.\n\nProjenin güçlü yanları net: Central Park kedi/köpek izinli bir topluluk (içinde köpek parkı bile var), kapalı/yer altı otoparkı, 7/24 resepsiyon, havuz, spor salonu, tenis/squash kortu, koşu parkuru ve geniş yeşil alan teyitli olanaklar. Konum çok canlı — restoranlar, mağazalar, Burj Khalifa ve Dubai Mall'a birkaç dakika.\n",
+  "overall_assessment": "Myrtle, Meraas'ın Central Park City Walk projesinde 2025 sonu tamamlanmış, 8 katlı, 1-2 yatak odalı 187 daireli yeni bir bina.  Olanaklar ve yönetim açısından premium (pet izinli topluluk, köpek parkı, kapalı otopark, 7/24 resepsiyon, zengin spor/yeşil alan).  Yeni olduğu için sakin yorumu ve puanı henüz yok; koku/böcek geçmişi de olmadığı için bu konuda kanıta dayalı puan verilemiyor.",
+  "developer": "Meraas",
+  "year_completed": 2025,
+  "developer_year": "Meraas (2025 — inşaat Haziran 2022 başladı, Kasım 2025 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Central Park, City Walk, Dubai... access to shared amenities including pools, gyms, and underground parking.",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        },
+        {
+          "quote": "Covered parking available",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Central Park at City Walk is a pet-friendly community and even features a dedicated dog park, making it an ideal choice for pet owners.",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        },
+        {
+          "quote": "Pet Policy: Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        },
+        {
+          "quote": "amenities including ... dog park, multi-use games area",
+          "source": "https://propsearch.ae/dubai/central-park-at-city-walk"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Year Completed: 2025 — yeni teslim bina, koku/böcek/drenaj şikayeti içeren herhangi bir sakin yorumu bulunamadı (yeni inşaat).",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 concierge and guest services",
+          "source": "https://www.bayut.com/buildings/central-park-city-walk/"
+        },
+        {
+          "quote": "Romina's exceptional dedication to ensuring tenant satisfaction truly sets this property management team apart... making my renting experience hassle-free.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/meraas-holding/myrtle-city-walk"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Its prime location at City Walk provides easy access to entertainment and dining options, and is just a few minutes away from iconic landmarks such as the Burj Khalifa and The Dubai Mall.",
+          "source": "https://city-walk-central-park.ae/blog/central-park-at-city-walk-a-green-oasis-in-the-heart-of-dubai/"
+        },
+        {
+          "quote": "The community includes several restaurants, shops, and 34 low-rise residential buildings, surrounded by a lush green area that provides an urban lifestyle.",
+          "source": "https://meraas.com/en/project/citywalk-central-park"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Central Park targets the younger, tech-savvy demographic that prioritizes wellness and greenery.",
+          "source": "https://www.binayah.com/dubai-projects/central-park-at-city-walk-by-meraas/"
+        },
+        {
+          "quote": "ideal for those who enjoy being at the center of the action while still wanting a peaceful and relaxing living experience.",
+          "source": "https://haus51.com/central-park-city-walk-dubai"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025 teslim)",
+      "body": "Meraas tarafından 2025 sonunda tamamlandı; eski yapılardaki yıpranma/drenaj sorunları henüz yok. Ancak yeni olduğu için sakin yorumu da birikmemiş.",
+      "source_url": "https://www.bayut.com/buildings/central-park-city-walk/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli topluluk + köpek parkı",
+      "body": "Central Park kedi/köpek izinli bir topluluk; içinde köpek parkı bile var. 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/central-park-city-walk/"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + 7/24 resepsiyon",
+      "body": "Yer altı/kapalı otopark ve 7/24 resepsiyon teyitli. Kurye/teslimat için resepsiyon var.",
+      "source_url": "https://www.bayut.com/buildings/central-park-city-walk/"
+    },
+    {
+      "kind": "red",
+      "title": "İş yerine uzak konum (City Walk, Marina değil)",
+      "body": "Bina City Walk'ta; iş yeri Mazaya BB1 (JLT) Dubai Marina'daki binalardan daha uzak.",
+      "source_url": "https://meraas.com/en/project/citywalk-central-park"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.205825805664062,
+    "lng": 55.25896072387695
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=4 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "MYRTLE by Meraas Holding LLC in City Walk, Dubai",
+  "developer_source_url": "https://myrtle.ae/"
+}

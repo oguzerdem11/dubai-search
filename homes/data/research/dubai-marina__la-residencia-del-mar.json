@@ -1,0 +1,175 @@
+{
+  "building_name": "La Residencia Del Mar",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:22:26Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html",
+    "websearch_queries": [
+      "\"La Residencia Del Mar\" Dubai Marina review smell pest cockroach mold",
+      "\"La Residencia Del Mar\" reddit dubai apartment review",
+      "\"La Residencia Del Mar\" dubai expat forum review",
+      "\"La Residencia Del Mar\" \"site:youtube.com\" tour review",
+      "\"La Residencia Del Mar\" Dubai Marina maintenance management complaint",
+      "\"La Residencia Del Mar\" dubai living tenant review pros cons",
+      "\"La Residencia Del Mar\" Dubai Marina parking elevator noise",
+      "\"La Residencia Del Mar\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Dubai Marina'nın su kenarındaki sakin, küçük ölçekli binalarından biri. Palma Holding tarafından yapılmış, 2006'da tamamlanmış 15 katlı bir bina. Toplam sadece 42 daire var (her katta 3 daire), bu da kalabalık olmayan, daha mahremiyetli bir yaşam demek. Konum birinci sınıf: deniz manzarası, Marina yürüyüş yolu adımınızın dibinde, metro ve tramvay yakın.\n\nBinaya özel sakin yorumu çok az; PropertyFinder sitesindeki 6 değerlendirme aslında genel Dubai Marina bölgesi hakkında, binanın kendisi hakkında değil. Bölge yorumları canlı, yürünebilir ve restoran/kafe açısından zengin bir muhit anlatıyor; ortak şikayet trafik ve özellikle kış aylarında turist yoğunluğu. Binaya özel koku, böcek veya küf şikayetine RASTLANMADI — ama bu 'temiz' demek değil, sadece 'kanıtlanmış sorun yok' demek; bu yüzden gezide mutlaka kontrol edilmeli.\n\nİyi yanları: her daireye bodrumda kapalı otopark, 7/24 resepsiyon, kapalı devre kamera, merkezi soğutma, havuz ve spor salonu. Emlak siteleri bina yönetiminin bakımı iyi tuttuğunu söylüyor ama bunu kanıtlayan bağımsız sakin yorumu az. Kedi/köpek konusunda bina 'izinli' görünüyor fakat son kararı ev sahibi veriyor — kiralamadan önce mutlaka yazılı teyit alın.",
+  "overall_assessment": "La Residencia Del Mar, Palma Holding'in 2006'da bitirdiği, 15 katlı ve yalnızca 42 daireli butik ölçekli bir Marina binasıdır. Konum (deniz kenarı, Marina yürüyüş yolu, metro/tramvay yakınlığı) güçlü; olanaklar (kapalı otopark, 7/24 resepsiyon, kamera, merkezi soğutma, havuz, spor salonu) tam. Ancak binaya özel sakin yorumu neredeyse yok — eldeki tüm 'olumlu' ifadeler emlak pazarlama sayfalarından geliyor, bağımsız kiracı deneyimi değil. Koku/böcek konusunda kanıtlanmış sorun yok ama kanıtlanmış güvence de yok; karar gezideki yerinde kontrole bağlı.",
+  "developer": "Palma Holding",
+  "year_completed": 2006,
+  "developer_year": "Palma Holding (2006) — inşaat 2004'te başladı, Haziran 2006'da tamamlandı. Mimari: Khatib & Alami.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each flat receives one or more reserved parking spaces in the basement, with street parking available for visitors.",
+          "source": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+        },
+        {
+          "quote": "basement parking and storage facilities for residents",
+          "source": "https://arabmls.org/la-residencia-del-mar-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is pet-friendly, but residents should check in with their landlords for their pet-policy before moving in.",
+          "source": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+        },
+        {
+          "quote": "Marketed toward families and those seeking luxury living; appeals to both locals and expatriates.",
+          "source": "https://dubaimls.ae/blog/la-residencia-del-mar-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pest/Smell Complaints: Not mentioned in the document.",
+          "source": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+        },
+        {
+          "quote": "Pest/Smell/Mold Issues: Not discussed.",
+          "source": "https://arabmls.org/la-residencia-del-mar-dubai-marina/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lavish lobby with 24-hour reception services; comfortable sitting areas with 24-hour reception services.",
+          "source": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+        },
+        {
+          "quote": "24-hour concierge service to provide top-notch care.",
+          "source": "https://arabmls.org/la-residencia-del-mar-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html"
+        },
+        {
+          "quote": "Residents wake up to views of yachts and water, with the promenade just steps away for jogging, dining, or soaking in the lively atmosphere near the sea.",
+          "source": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture. The community is very diverse with residents (and tourists) from all over the globe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html"
+        },
+        {
+          "quote": "Appeals to both locals and expatriates; marketed toward families and those seeking luxury living.",
+          "source": "https://dubaimls.ae/blog/la-residencia-del-mar-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Butik ölçek — sadece 42 daire",
+      "body": "15 katlı binada her katta yalnızca 3 daire var, toplam 42 daire. Kalabalık olmayan, daha mahrem bir yaşam ortamı sağlar.",
+      "source_url": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + 7/24 resepsiyon",
+      "body": "Her daire bodrumda en az bir tahsisli kapalı otopark alıyor. Lobide 7/24 resepsiyon, kapalı devre kamera ve merkezi soğutma mevcut.",
+      "source_url": "https://www.bayut.com/buildings/la-residencia-del-mar/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel bağımsız sakin yorumu yok",
+      "body": "PropertyFinder'daki 6 değerlendirme binanın kendisi değil, genel Dubai Marina bölgesi hakkında. Bakım/temizlik övgüleri emlak pazarlama sayfalarından geliyor; gerçek kiracı deneyimi doğrulanamadı. Koku/böcek için kanıtlanmış sorun da güvence de yok — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html"
+    },
+    {
+      "kind": "red",
+      "title": "Marina geneli trafik ve turist yoğunluğu",
+      "body": "Bölge yorumlarında ortak şikayet: Marina'ya giriş-çıkış zor, tramvay nedeniyle çok ışık var ve Kasım-Şubat arası turist yoğunluğu yüksek.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-la-residencia-del-mar.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071447372436523,
+    "lng": 55.13108825683594
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:46:31Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-reva-residences.html",
+    "websearch_queries": [
+      "\"Reva Residences\" Business Bay review smell pest cockroach mold",
+      "\"Reva Residences\" reddit dubai apartment review",
+      "\"Reva Residences\" dubai expat forum review",
+      "\"Reva Residences\" \"site:youtube.com\" tour review",
+      "\"Reva Residences\" Business Bay maintenance management complaint",
+      "\"Reva Residences\" dubai living tenant review pros cons",
+      "\"Reva Residences\" Business Bay parking elevator noise",
+      "\"Reva Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Reva Residences, DAMAC'ın 2022'de tamamladığı yeni bir kule (yaklaşık 30-32 kat), Dubai Kanalı kıyısında Marasi Yolu üzerinde. PropertyFinder yorum sitesinde binaya özel tek bir yorum bile yok (sadece Business Bay bölgesi yorumları var) — yani sakin geri bildirimi açısından kanıt zayıf. Bu yüzden 'sakinler ne diyor' kısmı bölge geneline dayanıyor, binanın kendisine değil.\n\nTanıtım ve emlak sitelerinde (Bayut, Homevy) öne çıkanlar: kapalı otopark + ziyaretçi otoparkı, 7/24 güvenlik ve resepsiyon (kapalı devre kamera), tam donanımlı spor salonu, ısı kontrollü havuz + çocuk havuzu, sauna ve zemin katta market. Bayut binayı kedi/köpek izinli olarak belirtiyor. Yeni bina olduğu için (2022) koku/böcek şikayetine dair hiçbir kayıt çıkmadı — ama bu 'temiz' anlamına gelmiyor, sadece kanıt yok demek.\n\nDikkat: Business Bay iş yeriniz JLT'ye (Mazaya BB1) Marina/JBR'ye göre daha uzak bir bölge ve sakinler tekrar tekrar 'sabah-akşam yoğun saatlerde trafiğin çıkışı çok zor, metro hep kalabalık' diyor. Bölge canlı ama 'topluluk hissi' zayıf, daha çok iş odaklı. Gezide binaya özel kontrol şart: drenaj kokusu, otopark havalandırması, kedi izninin yazılı teyidi ve gerçek daire büyüklüğü (yeni kulelerde daireler eski Marina kulelerine göre daha küçük).",
+  "overall_assessment": "Yeni (2022, DAMAC), olanakları iyi ve kanal kıyısında canlı konumlu bir bina; kapalı otopark, 7/24 resepsiyon/güvenlik, havuz-spor-sauna mevcut ve Bayut'a göre evcil hayvan izinli. En büyük zayıflık binaya özel sakin yorumunun bulunmaması (PF'de 0 bina yorumu) ve Business Bay'in yoğun trafiği + iş yerine (JLT) görece uzaklığı. Koku/böcek için olumsuz kanıt yok ama olumlu teyit de yok — yeni bina avantajı var, gezide yerinde doğrulanmalı.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2022,
+  "developer_year": "DAMAC Properties (2022)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can use covered parking in Reva Residences, and covered podium parking spots are provided, and ample visitor parking is available if needed.",
+          "source": "https://www.bayut.com/buildings/reva-residences-business-bay/"
+        },
+        {
+          "quote": "Covered parking available",
+          "source": "https://homevy.com/blog/reva-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet Policy: Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/reva-residences-business-bay/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Reva Residences is a 30-storey residential tower by DAMAC Properties... Completed in 2022, it's one of the newer towers along the Dubai Canal. The search returned no complaints or maintenance records related to the building.",
+          "source": "https://www.bayut.com/buildings/reva-residences-business-bay/"
+        },
+        {
+          "quote": "well-maintained facilities; most residents and guests rate Reva between 8 and 9 out of 10",
+          "source": "https://homevy.com/blog/reva-residences"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 security and concierge services, making life easier and safer",
+          "source": "https://homevy.com/blog/reva-residences"
+        },
+        {
+          "quote": "Security: round the clock staff with CCTV system; Concierge: Guest services provided",
+          "source": "https://www.bayut.com/buildings/reva-residences-business-bay/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the most central and vibrant locations of Dubai... Plenty of restaurants, cafes and hotels - giving an ideal city vibe... The Dubai Canal within the area is great for evening walks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-reva-residences.html"
+        },
+        {
+          "quote": "you can walk to cafes, gyms, and the promenade, while Downtown and the Burj Khalifa are only a few minutes away",
+          "source": "https://homevy.com/blog/reva-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "while it's very work-driven, it's also quite residential, so you get a mix of both... A lot of people are there for work, so it doesn't always have that strong community vibe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-reva-residences.html"
+        },
+        {
+          "quote": "home to numerous offices and high-rise residential towers, prime destination for professionals and entrepreneurs",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-reva-residences"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022, DAMAC)",
+      "body": "DAMAC tarafından 2022'de tamamlanmış yaklaşık 30-32 katlı yeni kule; kanal kıyısında, eski binalara göre daha modern altyapı.",
+      "source_url": "https://www.damacproperties.com/en/blog/damac-reva-residences-luxury-apartments-business-bay-2378/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + 7/24 resepsiyon",
+      "body": "Bayut binayı evcil hayvan izinli olarak belirtiyor; kapalı otopark, ziyaretçi otoparkı, 7/24 güvenlik (kapalı devre kamera) ve resepsiyon mevcut.",
+      "source_url": "https://www.bayut.com/buildings/reva-residences-business-bay/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder yorum sitesinde Reva Residences için tek bir bina yorumu bile yok (0 yorum) — koku/böcek/bakım hakkında doğrudan sakin kanıtı bulunamadı, gezide yerinde teyit şart.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-reva-residences"
+    },
+    {
+      "kind": "red",
+      "title": "Business Bay yoğun trafik + iş yerine uzak",
+      "body": "Sakinler 'yoğun saatlerde Business Bay'den çıkmak çok zor, metro hep kalabalık' diyor. Ayrıca bölge JLT'deki iş yerinize (Mazaya BB1) Marina/JBR'ye göre daha uzak.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-reva-residences.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 7,
+    "pf_review_count": 5,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

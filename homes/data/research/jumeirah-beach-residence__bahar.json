@@ -1,0 +1,214 @@
+{
+  "building_name": "Bahar",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:19:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html",
+    "websearch_queries": [
+      "\"Bahar\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Bahar\" reddit dubai apartment review",
+      "\"Bahar\" dubai expat forum review",
+      "\"Bahar\" \"site:youtube.com\" tour review",
+      "\"Bahar\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Bahar\" dubai living tenant review pros cons",
+      "\"Bahar\" Jumeirah Beach Residence parking elevator noise",
+      "\"Bahar\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "JBR'nin (Jumeirah Beach Residence) konumu Dubai'nin en canlı, en hareketli sahil bölgesidir; binadan çıkınca direkt geniş kumlu plaja, yürüyüş yolundaki kafe-restoranlara, tramvay ve metroya ulaşıyorsunuz. Ama Bahar binasının KENDİSİ özelinde sakinlerin yorumları oldukça karışık ve birçok ciddi şikayet var. Bağımsız yorum sitesi flatreviews'te Bahar 14 değerlendirmeyle sadece 3/5 puan almış.\n\nEn önemli sorunlar: bakım çok yavaş (talebe cevap 2 haftaya çıkıyor), bodrum otoparkı sakinlerce 'en kirli, en dağınık' olarak tanımlanıyor, yer yer su basıyor ve klima suyu arabaların üstüne damlıyor. Restoranlardan ve tıkanan çöp bacasından gelen KOKU şikayetleri var — bir yorumda çöp bacası arızasının koridorlarda aylarca koku yaptığı yazılmış. Ayrıca çevredeki inşaatların 24 saat izinli olması ve gece geç saatlere kadar süren korna sesi gürültü problemi yaratıyor.\n\nSizin için en kritik nokta: PET (kedi) politikası ÇELİŞKİLİ. Emlak rehberi Bayut 'Bahar'ın konut kuleleri kedi/köpek izinlidir' diyor; ancak JBR'nin genel bina yönetimi kuralı ve sakin yorumları 'pet yasak' diyor. 3 kediniz olduğu için bu çelişki taşınmadan önce mutlaka bina yönetimine yazılı teyit ettirilmeli — aksi halde ciddi risk.",
+  "overall_assessment": "Bahar, JBR'nin eşsiz konumu ve canlı sahil yaşamı sunan ama bina bakımı, temizlik, koku ve gürültü açısından sorunlu bir kuledir; en kritik engel kedi sahibi haneniz için pet politikasındaki çelişkidir (Bayut izinli derken JBR genel kuralı yasak diyor), bunun yanında restoran ve çöp bacası kaynaklı koku raporları binayı eleme riskine sokar.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking, high-speed elevators... building lobby — her daireye en az bir kapalı otopark yeri var.",
+          "source": "https://www.bayut.com/buildings/bahar/"
+        },
+        {
+          "quote": "basement parking described as 'one of the dirtiest and messiest'; AC water drips on cars; water leaks at entrances; Hilton dumps furniture in basement, cluttering resident parking; no guest parking.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive... getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residential towers in Bahar and Delta by Marriot are pet-friendly.",
+          "source": "https://www.bayut.com/buildings/bahar/"
+        },
+        {
+          "quote": "Very bad maintenance, no guest parking, no pets allowed — Pets: Not permitted in building.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "No-pet policy to stay at Dubai's JBR — JBR Co-Owners Association: an owner or resident shall not allow pets of any kind in his unit.",
+          "source": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "smell, probably coming from the restaurants; blocked garbage shoots for weeks before they do anything.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Garbage chute malfunction caused months of stench in corridors; neighbors throwing construction materials down chute; trash all over the floor from restaurant staff breaks.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Humidity and salt exposure near the beach can result in increased maintenance requirements.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services with staff available; building lobby; CCTV system; trained security personnel.",
+          "source": "https://www.bayut.com/buildings/bahar/"
+        },
+        {
+          "quote": "benefits in terms of security and accessibility, being near everything... walking distance from the Beach.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "The location is awesome — JBR security and concierge services referenced across towers.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... right on the water, you walk out of your building and you're on a wide sandy beach with all kinds of activity around you. The Boardwalk with cafés, restaurants, ice cream spots and casual hangouts.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        },
+        {
+          "quote": "The Walk is a bustling 1.7 km promenade packed with restaurants, cafes, retail stores and seasonal events; street markets, live music and family-friendly festivals.",
+          "source": "https://www.bayut.com/mybayut/pros-cons-living-jbr/"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds... filled with beaches and easy access to tram and metro.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families... one of the most luxurious residential areas of Dubai.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+        },
+        {
+          "quote": "JBR offers a lively atmosphere... appeal for both expats and tourists; close proximity to Dubai Marina and Palm Jumeirah.",
+          "source": "https://www.bayut.com/buildings/bahar/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Pet politikası çelişkili — kediler için kritik risk",
+      "body": "Emlak sitesi Bayut 'Bahar konut kuleleri kedi/köpek izinli' diyor, ancak JBR genel bina yönetimi kuralı ve sakin yorumları 'pet yasak' diyor. 3 kedi için taşınmadan önce bina yönetimine yazılı teyit şart.",
+      "source_url": "https://www.bayut.com/buildings/bahar/"
+    },
+    {
+      "kind": "red",
+      "title": "Restoran ve çöp bacası kokusu",
+      "body": "Sakinler restoranlardan gelen koku ve tıkanan çöp bacası nedeniyle koridorlarda aylarca süren koku şikayeti yazmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Kirli bodrum otopark + su basması",
+      "body": "Bodrum otoparkı 'en kirli, en dağınık' olarak tanımlanmış; klima suyu arabalara damlıyor, girişlerde su sızıntısı var, Hilton mobilya atıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yavaş bakım + gece gürültüsü",
+      "body": "Bakım taleplerine cevap 2 haftaya çıkıyor; çevredeki inşaatlar 24 saat izinli, gece geç saatlere kadar korna sesi.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel canlı sahil konumu",
+      "body": "Plaj, The Walk yürüyüş yolu, kafe-restoranlar, tramvay ve metro yürüme mesafesinde. Dubai'nin en hareketli bölgelerinden.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar.html"
+    },
+    {
+      "kind": "green",
+      "title": "Tam donanımlı olanaklar",
+      "body": "Kapalı otopark, yüksek hızlı asansör, kapalı devre kamera, lobi, spor salonu, havuz, çocuk oyun alanı, resepsiyon/misafir hizmetleri.",
+      "source_url": "https://www.bayut.com/buildings/bahar/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077699661254883,
+    "lng": 55.13549041748047
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.333,
+    "scores_mean": 3.333,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 9,
+    "pf_review_count": 7,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Dubai Properties",
+  "developer_evidence": "artments and penthouses. The project by Dubai Properties Group and TECOM Group was completed in",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/bahar/",
+  "year_completed": 2007,
+  "year_evidence": "ies Group and TECOM Group was completed in 2007. [Jumeirah Beach Residence (J",
+  "developer_year": "Dubai Properties (2007)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.856237Z"
+}

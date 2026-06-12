@@ -1,0 +1,189 @@
+{
+  "building_name": "Dorra Bay",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:50:40Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html",
+    "websearch_queries": [
+      "\"Dorra Bay\" Dubai Marina review smell pest cockroach mold",
+      "\"Dorra Bay\" reddit dubai apartment review",
+      "\"Dorra Bay\" dubai expat forum review",
+      "\"Dorra Bay\" \"site:youtube.com\" tour review",
+      "\"Dorra Bay\" Dubai Marina maintenance management complaint",
+      "\"Dorra Bay\" dubai living tenant review pros cons",
+      "\"Dorra Bay\" Dubai Marina parking elevator noise",
+      "\"Dorra Bay\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Dorra Bay, Dubai Marina'nın sakin ve suya en yakın ucunda konumlanmış, JBR ve Bluewaters Adası'na yürüme mesafesinde 22 katlı bir bina. Sakinler konumu çok övüyor: bir kiracı '1,5 yıldır burada yaşıyorum, Marina'da gördüğüm en iyi bina, neredeyse suyla çevrili, camiye/tramvaya yakın olmadığı için sessiz' diyor. Bina görevlileri ve resepsiyon ekibi yardımsever olarak anılıyor, manzara (kanal cephesi) sakinlerce eşsiz bulunuyor.\n\nAncak ciddi bir yapısal sorun var: Ocak 2022'de bodrum otoparkın tavanı/zemini çöktü, bina tahliye edildi ve sakinler 5-10 gün otellere yerleştirildi. PF yorumlarına göre bu sorun bir yıldan fazla sonra bile tam çözülmemiş — bir sakin 'bodrum otopark çöktü, kimse sorumluluk almıyor, ciddi park sorunu var' diyor. Ayrıca klima yalıtımı kötü; bir sakin 'yazın sıcaklığı 30 derecenin altına indirmek zor, soğutma ücretsiz değil' diyor.\n\nKonum ve olanaklar (havuz, spor salonu, resepsiyon, kedi/köpek izinli) çok güçlü ama otopark çökmesi ve bakım ihmali ağır risk. Gezide otoparkın güncel durumunu mutlaka yerinde kontrol ettir.",
+  "overall_assessment": "Dubai Marina'nın en iyi konumlarından birinde, suya yakın ve sessiz uçta yer alan, olanakları (havuz, spor salonu, 24 saat resepsiyon, kedi/köpek izinli) güçlü bir bina; ancak 2022'deki bodrum otopark çökmesi ve süregelen bakım/yapı sorunları ile klimanın yetersiz soğutması ciddi olumsuzluklar oluşturuyor.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the basement slab is collapsed and until now not yet ready have a big problem of parking in the basement",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        },
+        {
+          "quote": "The parking garage collapsed 1+ year ago and no one is taking responsibility for fixing it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        },
+        {
+          "quote": "the parking lot is still closed and residents have been requested to park their cars in nearby paid slots",
+          "source": "https://www.khaleejtimes.com/uae/uae-dubai-marina-tower-tenants-back-home-after-parking-lot-floor-collapsed-10-days-ago"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Dorra Bay is a pet-friendly residential building.",
+          "source": "https://www.bayut.com/buildings/dorra-bay/"
+        },
+        {
+          "quote": "Dorra Bay is listed as pet-friendly.",
+          "source": "https://www.cayan.net/projects/dorrabay/"
+        },
+        {
+          "quote": "Dorra Bay is listed as pet-friendly.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/dubai-marina/dorra-bay"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "building's all good and well cared for, location's best in Marina",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        },
+        {
+          "quote": "24-hour CCTV security system and regular maintenance services",
+          "source": "https://www.bayut.com/buildings/dorra-bay/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services and a lobby in addition to a guest waiting area",
+          "source": "https://www.bayut.com/buildings/dorra-bay/"
+        },
+        {
+          "quote": "round-the-clock support from a dedicated concierge and security team",
+          "source": "https://grandreverealty.com/projects/dorra-bay-by-the-cayan-group/"
+        },
+        {
+          "quote": "it's totally possible doing from distance with help from Security reception for check in and check out",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        },
+        {
+          "quote": "Situated under 5 minutes from JBR, and with Bluewaters now open you really can't beat the location",
+          "source": "https://flatreviews.com/dubai/reviews/3670/dorra-bay-resident-reviews"
+        },
+        {
+          "quote": "got walk distance to JBR and Bluewaters",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bodrum otopark çökmesi (Ocak 2022)",
+      "body": "Ocak 2022'de bodrum otoparkın zemini çöktü, 21 katlı bina sabah 1'de tahliye edildi, sakinler 5-10 gün otellere yerleştirildi. Birkaç araç hasar gördü. PF yorumlarına göre bir yıldan fazla sonra bile tam onarılmadı ve park sorunu sürüyor.",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-dubai-marina-tower-evacuated-after-parking-lot-floor-collapses"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım ihmali ve yapısal sorunlar",
+      "body": "Bir sakin: 'Bu binanın bakımla ilgili ciddi sorunları var. Otopark garajı çöktü ve kimse sorumluluk almıyor. Genel bakım kötü.' Klima yalıtımı da yetersiz; yazın sıcaklık 30 derecenin altına zor iniyor, soğutma ücretsiz değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina resmi olarak evcil hayvan dostu (kedi/köpek izinli) olarak listeleniyor — geliştirici Cayan Group sayfası ve emlak siteleri teyit ediyor.",
+      "source_url": "https://www.bayut.com/buildings/dorra-bay/"
+    },
+    {
+      "kind": "green",
+      "title": "Marina'nın en iyi konumu + iyi görevliler",
+      "body": "Bir sakin: '1,5 yıldır burada yaşıyorum, Marina'da gördüğüm en iyi bina. Sakin ve güzel uçta, neredeyse suyla çevrili, JBR ve Bluewaters'a yürüme mesafesinde. Görevliler her konuda yardımsever.' Kanal manzarası eşsiz bulunuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dorra-bay.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071504592895508,
+    "lng": 55.128578186035156
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2006,
+  "year_evidence": "veloped by Palma Holding. Its construction started in 2006 and was completed in 2008. Of",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.793857Z"
+}

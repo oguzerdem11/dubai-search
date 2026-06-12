@@ -1,0 +1,193 @@
+{
+  "building_name": "Orra Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:31:06Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html",
+    "websearch_queries": [
+      "\"Orra Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"Orra Marina\" reddit dubai apartment review",
+      "\"Orra Marina\" dubai expat forum review",
+      "\"Orra Marina\" \"site:youtube.com\" tour review",
+      "\"Orra Marina\" Dubai Marina maintenance management complaint",
+      "\"Orra Marina\" dubai living tenant review pros cons",
+      "\"Orra Marina\" Dubai Marina parking elevator noise",
+      "\"Orra Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 3.9,
+    "staff_security": 4.3,
+    "gym_pool": 4.0,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 3.3,
+    "guest_parking": 3.2
+  },
+  "recommendation": "Binanın PropertyFinder yorum sitesindeki puanı 3.7/5 (12 değerlendirme). Sakinlerin en çok övdüğü konu manzara: özellikle köşe dairelerden tüm marinayı gören geniş balkonlu, ferah ve modern tasarımlı daireler. Yeni bina yöneticisinin ilgili olduğu, güvenlik ve resepsiyon ekibinin yardımcı olduğu söyleniyor. Bina kedi/köpek izinli ve geçmiş bir sakine göre yönetim köpek gezdirme/hayvan bakımı hizmeti bile sunmuş.\n\nAncak iki ciddi uyarı var. Birincisi otoparkta bir 'bulut mutfak' (sadece paket servise yemek üreten işletme) çalışıyor; sakinler 'bütün gün yemek kokuyor' ve 'gece gündüz kurye trafiği var' diye şikayet ediyor. Bu koku/kurye yoğunluğu kalıcı bir sorun. İkincisi otopark yerleri çok dar — bodrumda birçok yerin bir tarafında duvar var, küçük araçtan büyüğünü park edip kapıyı açmak zor. Misafir otoparkı da kısıtlı ve yönetim bu konuda katı.\n\nEk olarak dairelerin sürme camlarının iyi yalıtılmadığı, dışarıdan ses ve kum sızdığı, duvarların ince olduğu belirtiliyor. Yönetim şeffaflığı da tartışmalı: dairelerin çoğu hâlâ geliştiricinin elinde olduğundan masraf kalemleri ve yönetim kararları net paylaşılmıyor. Sessizlik isteyen biri için marina genel olarak hafta sonları gürültülü.",
+  "overall_assessment": "Orra Marina, marina manzarası ve modern daire tasarımıyla öne çıkan, 2012 yapımı 30 katlı bir bina. Resepsiyon/güvenlik ve yeni yönetim olumlu; kedi/köpek izinli olması artı. Ancak otoparktaki bulut mutfağın yaydığı yemek kokusu ve sürekli kurye trafiği, dar otopark yerleri, ses/kum sızdıran camlar ve yönetim şeffaflığı sorunları ciddi dezavantajlar. Koku kaynağının kalıcı (otoparkta işletme) olması, 3 kedili ve koku/temizliğe hassas bir hane için risk oluşturuyor.",
+  "developer": "Orra International",
+  "year_completed": 2012,
+  "developer_year": "Orra International (2012). 30 katlı kule; geliştirici Orra International (Wikipedia ve Bayut teyitli).",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking spaces are tiny, especially in the basement where a lot of spaces have a solid wall on one side meaning it's impossible to park and open both doors of anything larger than a Yaris.",
+          "source": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+        },
+        {
+          "quote": "Management is very strict on guests parking and there aren't any nearby parkings close to the building.",
+          "source": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+        },
+        {
+          "quote": "Unfortunately there is a cloud kitchen operating in the parking area and it smells food all day. Also too much traffic and delivery guys around the clock.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The full building is pet friendly and Orra supplies dog walking and animal sitting whilst you are away.",
+          "source": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Unfortunately there is a cloud kitchen operating in the parking area and it smells food all day.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        },
+        {
+          "quote": "Cloud kitchen operating in the parking area... it smells food all day. Also too much traffic and delivery guys around the clock.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-orra-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service in a 3,000 sq. ft. high entrance lobby; round the clock security monitoring using CCTV cameras and on-site security staff.",
+          "source": "https://www.bayut.com/buildings/orra-marina/"
+        },
+        {
+          "quote": "Concierge staff praised, Leah especially was helpful.",
+          "source": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+        },
+        {
+          "quote": "Staff/Security category rating: 4.3/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-orra-marina"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour. This community has great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great - there's always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Otoparkta bulut mutfak — sürekli yemek kokusu",
+      "body": "Otopark alanında sadece paket servise yemek üreten bir işletme (bulut mutfak) faaliyette. Sakinler 'bütün gün yemek kokuyor' ve gece gündüz kurye trafiği olduğunu söylüyor. Kalıcı koku kaynağı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+    },
+    {
+      "kind": "red",
+      "title": "Dar otopark yerleri",
+      "body": "Bodrumdaki birçok park yerinin bir tarafında duvar var; küçük araçtan büyüğünü park edip kapıları açmak imkansız. Misafir otoparkı da kısıtlı ve yönetim katı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Ses ve kum sızdıran camlar, ince duvarlar",
+      "body": "Sürme camlar iyi yalıtılmadığından dışarıdan ses ve kum sızıyor; duvarlar ince, komşu gürültüsü duyuluyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim şeffaflığı sorunu",
+      "body": "Dairelerin çoğu hâlâ geliştiricinin mülkiyetinde; masraf kalemleri ve yönetim kararları net paylaşılmıyor, malik birliği toplantı tutanakları verilmiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-orra-marina.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina tümüyle evcil hayvan dostu; geçmiş bir sakine göre yönetim köpek gezdirme ve hayvan bakım hizmeti bile sunmuş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3069/orra-marina-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Marina manzarası ve geniş balkonlar",
+      "body": "Özellikle köşe dairelerden tüm marinayı gören, ferah ve modern tasarımlı, geniş balkonlu daireler. Sakinlerin en çok övdüğü özellik.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-orra-marina"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güvenlik, olanaklar",
+      "body": "24 saat resepsiyon, kapalı devre kamera ve yerinde güvenlik; ısı ayarlı havuz, donanımlı spor salonu, sauna, jakuzi, buhar odası ve çocuk oyun alanı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/orra-marina/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07060432434082,
+    "lng": 55.13322830200195
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.686,
+    "scores_mean": 3.667,
+    "pf_mean": 3.714,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

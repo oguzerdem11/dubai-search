@@ -1,0 +1,201 @@
+{
+  "building_name": "Florence 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:32:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html",
+    "websearch_queries": [
+      "\"Florence 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Florence 2\" reddit dubai apartment review",
+      "\"Florence 2\" dubai expat forum review",
+      "\"Florence 2\" \"site:youtube.com\" tour review",
+      "\"Florence 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Florence 2\" dubai living tenant review pros cons",
+      "\"Florence 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Florence 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Florence 2, JVC bölgesinde DAMAC firmasının 2011'de tamamladığı 5 katlı alçak binalardan biri (Tuscan Residences kümesi). Yorum sitelerinde iki ayrı tablo var: PropertyFinder yorum sitesinde 9 değerlendirme ile 4.7/5 gibi yüksek bir puan, FlatReviews sitesinde ise 6 yorum ile 3.3/5 daha ortalama bir puan. Sakinlerin ortak övgüsü: geniş daireler (JVC'nin en büyük metrekarelerinden), sıkı ama güler yüzlü güvenlik, hızlı yanıt veren bakım ekibi, sıcaklığı ayarlı havuz, temiz ortak alanlar ve çatıda 2 ızgaralı BBQ alanı. Bina kümesinde kapalı otopark, spor salonu, açık havuz, çocuk oyun alanı, sauna/buharlı spa ve 7/24 kapalı devre kamera var. Bina kedi/köpek izinli.",
+  "overall_assessment": "Aileler için uygun, geniş daireli, bakımı iyi tarif edilen bir bina. Ancak iki ciddi uyarı var: (1) Sakinler duvarların çok ince olduğunu, komşu seslerinin rahat duyulduğunu söylüyor (ses yalıtımı zayıf). (2) Bir yorumda 'pişirme kokularının klima ünitelerinden yayıldığı, binanın havalandırma standardına uymadığı' belirtiliyor — bu koku sorunu 3 kedili hane için gezide mutlaka kontrol edilmeli. Ayrıca misafir otoparkı bulmak zor ve JVC bölgesinin sadece 2 giriş/çıkış kapısı olması yoğun saatte trafik yaratıyor. Hamamböceği/küf şikayeti kanıtlanmadı ama koku sinyali var.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2011,
+  "developer_year": "DAMAC Properties (2011)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking",
+          "source": "https://www.bayut.com/buildings/florence-jvc/"
+        },
+        {
+          "quote": "Guests will find a bit of trouble trying to get parking",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "I don't have any issues driving around the community as my house is located near the entrance and exit of JVC",
+          "source": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Florence JVC",
+          "source": "https://www.bayut.com/buildings/florence-jvc/"
+        },
+        {
+          "quote": "loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "the pet-friendly perks",
+          "source": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Cooking smells spread through AC units not meeting building codes",
+          "source": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+        },
+        {
+          "quote": "well-maintained common area, very clean shared gym and swimming pool",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "regular maintenance services, 24-hour CCTV security system",
+          "source": "https://www.bayut.com/buildings/florence-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "well maintained building with friendly but strict security",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "24-hour CCTV security with retail on the ground floor",
+          "source": "https://www.bayut.com/buildings/florence-jvc/"
+        },
+        {
+          "quote": "security and management are strict but fair",
+          "source": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "3 restaurants, 2 salons, 2 pharmacies, and 3 mini-marts within 300 Meters",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "self-contained, shops, cafés, and recreational facilities all within the neighborhood; Circle Mall is super convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "restaurants, supermarkets, schools nearby; Circle Mall in community",
+          "source": "https://www.bayut.com/buildings/florence-jvc/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "2 min drive from JSS School, family-oriented, friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "ideal for families, plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+        },
+        {
+          "quote": "calm and peaceful residential community",
+          "source": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Klimadan yayılan pişirme kokusu",
+      "body": "Bir sakin, pişirme kokularının klima üniteleri üzerinden dairelere yayıldığını ve binanın havalandırma standardına uymadığını yazmış. 3 kedili hane için gezide mutlaka koku/havalandırma kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Ses yalıtımı çok zayıf",
+      "body": "Duvarların 'kağıt kadar ince' olduğu, komşu seslerinin rahatça duyulduğu belirtilmiş. Ayrıca zemin kattaki restoranlardan gece gürültüsü ve inşaat gürültüsü şikayeti var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1675/tuscan-residences-florence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zor + JVC çıkış trafiği",
+      "body": "Misafirler park yeri bulmakta zorlanıyor. JVC bölgesinin Al Khail Yolu üzerinde sadece 2 giriş/çıkış kapısı var, yoğun saatte trafik sıkışıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + iyi bakım",
+      "body": "JVC'nin en büyük metrekarelerinden. Sıkı ama güler yüzlü güvenlik, hızlı bakım ekibi, sıcaklığı ayarlı havuz, temiz spor salonu, çatıda 2 ızgaralı BBQ alanı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-florence-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + kapalı otopark + spa",
+      "body": "Bina kedi/köpek izinli. Kapalı otopark, spor salonu, açık havuz, çocuk oyun alanı, sauna/buharlı spa, çatı bahçesi ve 7/24 kapalı devre kamera mevcut.",
+      "source_url": "https://www.bayut.com/buildings/florence-jvc/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064146041870117,
+    "lng": 55.20864486694336
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 9,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

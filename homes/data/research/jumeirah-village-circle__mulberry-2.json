@@ -1,0 +1,208 @@
+{
+  "building_name": "Mulberry 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:03:05Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mulberry-2.html",
+    "websearch_queries": [
+      "\"Mulberry 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Mulberry 2\" reddit dubai apartment review",
+      "\"Mulberry 2\" dubai expat forum review",
+      "\"Mulberry 2\" \"site:youtube.com\" tour review",
+      "\"Mulberry 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Mulberry 2\" dubai living tenant review pros cons",
+      "\"Mulberry 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Mulberry 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 4.5,
+    "gym_pool": 5.0,
+    "child_friendly": 4.5,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Mulberry 2, Jumeirah Village Circle (JVC) bölgesinde Emirates Garden 2 sitesinin parçası, 5 katlı alçak bir bina. PropertyFinder yorum sitesinde 4.4/5 puanla iyi değerlendirilmiş. Sakinler binayı temiz ve çok iyi bakımlı buluyor. 4 yıldır oturan bir kiracı 'her zaman temiz buldum, kötü koku yok' diyor; bir başkası dairelerin iç mekanının çok ferah olduğunu, havuz-spor salonu-saunanın bakımlı ve temiz tutulduğunu, güvenliğin iyi olduğunu, çatı katında bahçe ve küçük bir mangal alanı bulunduğunu anlatıyor. Bina kedi/köpek izinli olarak öne çıkıyor.\n\nKonum açısından girip çıkması kolay; 2-3 dakika yürüme mesafesinde market, eczane ve kuaför var, 5 dakika içinde yürünebilir 2-3 park mevcut. JVC genel olarak yeşil, yürünebilir ve kendi içinde her ihtiyacı karşılayan bir bölge (Circle Mall, çok sayıda kafe-restoran). Ana eksi, JVC'nin tek çıkış noktasındaki yoğun saatlerde oluşan trafik ve sınırlı toplu taşıma — araç kullananlar için sorun değil. Misafir otoparkı yorumlarda zayıf nokta (3/5) olarak işaretlenmiş, ancak her daireye en az bir kapalı otopark yeri tahsis ediliyor.\n",
+  "overall_assessment": "Mulberry 2, DAMAC Properties tarafından geliştirilen Emirates Garden 2 sitesinde 2010'da tamamlanmış 5 katlı bir bina.  PropertyFinder'da 4. 4/5 puan ve sakinlerden 'temiz, bakımlı, koku yok, kedi/köpek izinli, ferah daireler' geri bildirimleri alıyor.  Bakım (5/5), spor salonu/havuz (5/5) ve trafik erişimi (5/5) güçlü; misafir otoparkı (3/5) görece zayıf.  JVC bölgesinin ortak dezavantajı çıkış trafiği ve toplu taşıma eksikliği.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "her daireye en az bir kapalı otopark yeri tahsis ediliyor",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        },
+        {
+          "quote": "Guest Parking: 3.0/5 (misafir otoparkı zayıf nokta)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "Building facilities include covered parking space ... at least one parking space being dedicated to each unit",
+          "source": "https://www.bayut.com/buildings/mulberry-1-jvc/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building is also very pet friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "JVC is pet-friendly; check with landlord first",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "I found it always clean and no bad smells.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "Great quality and very well maintained ... The pool, gym and sauna are well maintained and clean.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "Maintenance rated 5.0/5; no pest/mold complaints surfaced in search results",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge: Front desk service provided",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        },
+        {
+          "quote": "24-hour on-site security with CCTV monitoring",
+          "source": "https://www.bayut.com/buildings/emirates-garden-2/"
+        },
+        {
+          "quote": "Security is good as well.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is a convenient store, pharmacy, ladies salon all at 2-3mins walk ... 2-3 walkable parks that is a 5min walk.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "Circle Mall is super convenient too ... so many food options, all kinds of cuisines",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "self-contained ... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... family-friendly community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+        },
+        {
+          "quote": "family-friendly community developed by Nakheel",
+          "source": "https://www.bayut.com/buildings/mulberry-1-jvc/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Temiz, koku yok",
+      "body": "4 yıldır oturan kiracı 'her zaman temiz buldum, kötü koku yok' diyor; bakım puanı 5/5. 3 kedi için olumlu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Sakin yorumu binayı 'çok pet-friendly' diye tanımlıyor, JVC genel olarak kedi/köpek dostu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "İyi bakımlı olanaklar",
+      "body": "Havuz, spor salonu, sauna ve buhar odası temiz ve bakımlı; çatı katı bahçesi ve mangal alanı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/emirates-garden-2/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zayıf",
+      "body": "PropertyFinder misafir otoparkını 3/5 puanlamış. Daire başına kapalı otopark var ama misafir yeri kısıtlı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC çıkış trafiği",
+      "body": "Bölgenin dar çıkış noktası yoğun saatlerde trafik yaratıyor, toplu taşıma sınırlı. Araç kullananlar için sorun değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-emirates-gardens-2-mulberry-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.050771713256836,
+    "lng": 55.205814361572266
+  },
+  "developer": "DAMAC Properties",
+  "developer_evidence": "ys above the ground. It is developed by Damac Properties and offers studios, 1 and 2-bedroom apa",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/mulberry-2/",
+  "year_completed": 2013,
+  "year_evidence": "ive from the building. It was launched in 2013 on Valentine’s Day and is an",
+  "developer_year": "DAMAC Properties (2013)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.929671Z",
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.371,
+    "scores_mean": 4.333,
+    "pf_mean": 4.429,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 12,
+    "pf_review_count": 8,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.37 → GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

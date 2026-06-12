@@ -1,0 +1,174 @@
+{
+  "building_name": "Marina Pearl",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:58:12Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html",
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/",
+    "propsearch": "https://propsearch.ae/dubai/marina-pearl",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews",
+    "websearch_queries": [
+      "\"Marina Pearl\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Pearl\" reddit dubai apartment review",
+      "\"Marina Pearl\" dubai expat forum review",
+      "\"Marina Pearl\" \"site:youtube.com\" tour review",
+      "\"Marina Pearl\" Dubai Marina maintenance management complaint",
+      "\"Marina Pearl\" dubai living tenant review pros cons",
+      "\"Marina Pearl\" Dubai Marina parking elevator noise",
+      "\"Marina Pearl\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Pearl, Dubai Marina'nın az katlı (6 katlı, sadece 70 daire) sakin binalarından biri. Naresco Group yaptı, 2006'da teslim edildi. Sakinlerin en çok övdüğü nokta: dairelerin Marina'daki çoğu binadan daha geniş olması ve fiyatına göre iyi değer vermesi. Bina otoparkında her daireye ayrılmış kapalı park yeri var, bu Marina'da önemli bir avantaj. İki asansör mevcut ve sakinler 'asansör için beklemek gerekmiyor' diyor.\n\nOlanaklar derli toplu: sıcaklığı ayarlanabilen yüzme havuzu, spa'lı bir spor salonu, çocuk oyun alanı, 7/24 resepsiyon, kapalı devre kamera ve güvenlik personeli, jeneratör destekli elektrik. Bina ve çevresi kedi/köpek izinli olarak tanımlanıyor; yine de kesin bina kuralını gezide resepsiyona teyit ettirmek gerekir.\n\nDikkat edilmesi gereken nokta, binaya özel internet yorumunun çok az olması (toplam 2-6 değerlendirme). Koku, böcek, küf, drenaj gibi bir şikayet kaydına rastlanmadı — ama bu 'temiz' kanıtı değil, sadece 'veri yok' demek; 2006 yapımı eski bir bina olduğu için gezi sırasında mutfak ve banyo giderlerini koklayıp nem/küf izine bakmak şart. Genel Dubai Marina yorumları bölgenin çok canlı, yürünebilir ve uluslararası olduğunu, ancak trafiğin (özellikle akşam saatleri ve kış turist sezonu) zorlayıcı olabileceğini söylüyor.",
+  "overall_assessment": "Marina Pearl, 2006 yapımı küçük ölçekli (70 daireli, 6 katlı) bir Naresco Group binası; geniş daireleri, daire başına ayrılmış kapalı otoparkı, havuz/spor salonu/7/24 resepsiyon olanakları ve kedi/köpek izinli olmasıyla makul bir aday. Binaya özel yorum sayısı çok az (Bayut'ta 4/5 ortalama, 2 değerlendirme) ve bu yorumlar olumlu (geniş daire, iyi değer). Koku/böcek/küf şikayeti kaydına rastlanmadı, ancak bina eski olduğundan gezide gider kokusu ve nem kontrolü yapılmalı; bölge canlı ama trafik yoğun.",
+  "developer": "Naresco Group",
+  "year_completed": 2006,
+  "developer_year": "Naresco Group (2006)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each apartment gets a slot for parking in Marina Pearl basement.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        },
+        {
+          "quote": "6 storeys, two basement levels, 70 residential units (basement parking levels).",
+          "source": "https://propsearch.ae/dubai/marina-pearl"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building and neighbourhood.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        },
+        {
+          "quote": "Marina Pearl, Dubai Marina, is located in a pet-friendly neighbourhood.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel hiçbir koku, böcek, hamamböceği veya küf şikayeti yorum kayıtlarında bulunamadı (PF + Bayut + propsearch tarandı, negatif bulgu yok).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        },
+        {
+          "quote": "Dedicated security staff with CCTV surveillance, intercom.",
+          "source": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... the sheer variety of restaurants, cafes and shops on your doorstep is hard to beat.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html"
+        },
+        {
+          "quote": "Close to tram, metro, beach & Marina Mall.",
+          "source": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pearl.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Daire başına kapalı otopark",
+      "body": "Her daireye bina bodrumunda ayrılmış bir park yeri veriliyor — Dubai Marina'da garanti otopark önemli avantaj.",
+      "source_url": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + iyi değer",
+      "body": "Sakin yorumu: 'Dairelerin hepsi Marina'daki çoğu daireden daha büyük' ve fiyatına göre iyi değer veriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2699/marina-pearl-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina ve çevresi kedi/köpek izinli olarak tanımlanıyor (3 kedi için uygun olabilir — gezide bina yönetimine kesin kuralı teyit ettir).",
+      "source_url": "https://www.bayut.com/buildings/marina-pearl-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Yorum sayısı çok az + eski bina",
+      "body": "Binaya özel sadece 2-6 değerlendirme var; koku/böcek verisi 'yok' (temiz kanıtı değil). 2006 yapımı olduğu için gezide gider kokusu ve nem/küf kontrolü şart.",
+      "source_url": "https://propsearch.ae/dubai/marina-pearl"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069690704345703,
+    "lng": 55.13423156738281
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

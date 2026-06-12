@@ -1,0 +1,196 @@
+{
+  "building_name": "Binghatti Heights",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:56:55Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html",
+    "websearch_queries": [
+      "\"Binghatti Heights\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Heights\" reddit dubai apartment review",
+      "\"Binghatti Heights\" dubai expat forum review",
+      "\"Binghatti Heights\" \"site:youtube.com\" tour review",
+      "\"Binghatti Heights\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Heights\" dubai living tenant review pros cons",
+      "\"Binghatti Heights\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina 2023 Ağustos'ta tamamlanmış yeni bir kule (Binghatti firması, 36 katlı, JVC District 10). Yeni olduğu için sakin yorumu henüz çok az — PropertyFinder'da binaya özel puan yok, 6 yorum da aslında JVC bölgesi geneli hakkında. Bina düzeyinde koku, böcek, hamamböceği, küf ya da asansör arızası gibi bir şikayet bulunamadı; bu olumlu ama 'kanıtlı temiz' demek için henüz yeterli geçmiş yok, gezide bizzat kontrol şart.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, güvenli, yeşil ve yürünebilir; her kilometrede park, kedi/köpek dostu alanlar, Circle Mall ve bol market/kafe var, ihtiyaçlar bölge içinde karşılanıyor. En sık şikayet ise giriş-çıkışlardaki dar yollar ve yoğun saatlerde trafik; ayrıca metro yok, araç şart. Bir sakin 'son iki yılda trafik çok kötüleşti, daireler kira için fazla küçük' diyerek taşınmayı düşündüğünü yazmış.\n\nBinanın olanakları geniş: yetişkin + çocuk havuzu, tam donanımlı spor salonu, yoga alanı, spa, BBQ alanları, spor sahası ve zemin katta market (Full Cart). 1 basement + 5 podyum katı otopark için tasarlanmış, tahsisli kapalı otopark var. Yeni bina avantajı + iyi olanaklar güçlü; ancak gerçek sakin geçmişi sınırlı olduğu için gezide bakım kalitesini, otopark havalandırmasını ve evcil hayvan iznini bina yönetimine bizzat sormak gerekiyor.",
+  "overall_assessment": "Binghatti Heights, 2023'te tamamlanmış yeni bir JVC kulesi; geniş olanaklara (havuz, spor salonu, spa, kapalı otopark, zemin kat market) sahip ancak bina düzeyinde sakin yorumu çok kısıtlı. Bölge geneli sakin, yeşil ve kedi/köpek dostu kabul ediliyor; ana dezavantaj trafik ve metro yokluğu. Koku/böcek/küf gibi eleyici bir şikayet bulunamadı, fakat yeni bina olduğundan kesin yargı için gezi şart.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2023,
+  "developer_year": "Binghatti Developers (2023, Ağustos'ta tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "36-storey tower consisting of 30 residential floors, 1 basement level, 5 podium levels, and a roof",
+          "source": "https://www.servicedapartments.ae/living-in-jvc-pros-cons-2026-rents/"
+        },
+        {
+          "quote": "Project value AED 165m, 36 storeys, JVC District 10 — completed August 2023",
+          "source": "https://propsearch.ae/dubai/binghatti-heights"
+        },
+        {
+          "quote": "Allocated parking and amenities typical of Binghatti developments; covered/podium parking arrangements",
+          "source": "https://www.binghatti.com/en/projects/binghatti-heights"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots ... There's a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        },
+        {
+          "quote": "the community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        },
+        {
+          "quote": "JVC is generally a pet-friendly community",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No resident reviews, complaints, or maintenance issues mentioned (odors, pest, mold, structural)",
+          "source": "https://propsearch.ae/dubai/binghatti-heights"
+        },
+        {
+          "quote": "Building fully completed August 2023 — new tower, no pest/mold complaints found in reviews",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "In-building retail: Full Cart Supermarket on ground floor; lobby present",
+          "source": "https://propsearch.ae/dubai/binghatti-heights"
+        },
+        {
+          "quote": "Comprehensive amenities including reception/lobby level at podium",
+          "source": "https://www.binghatti.com/en/projects/binghatti-heights"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... so many food options ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        },
+        {
+          "quote": "self-contained ... wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        },
+        {
+          "quote": "lack of public transport options and the heavy exit traffic during peak hours ... Good for those on a budget who drive",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        },
+        {
+          "quote": "one of Dubai's most family-friendly communities — low-traffic residential streets, nurseries and parks",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "quiet, convenient, and well-equipped place with a high quality of life",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023)",
+      "body": "Ağustos 2023'te tamamlandı; 36 katlı, eskime/bakım sorunu henüz yok ve bina düzeyinde koku/böcek/küf şikayeti bulunamadı.",
+      "source_url": "https://propsearch.ae/dubai/binghatti-heights"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş olanaklar",
+      "body": "Yetişkin + çocuk havuzu, tam donanımlı spor salonu, yoga alanı, spa, BBQ, spor sahası ve zemin katta market (Full Cart).",
+      "source_url": "https://www.binghatti.com/en/projects/binghatti-heights"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı tahsisli otopark",
+      "body": "1 bodrum + 5 podyum katı otopark için tasarlanmış, tahsisli kapalı park yeri.",
+      "source_url": "https://www.servicedapartments.ae/living-in-jvc-pros-cons-2026-rents/"
+    },
+    {
+      "kind": "red",
+      "title": "Metro yok + giriş-çıkış trafiği",
+      "body": "JVC'de metro yok, araç şart; sakinlerin en sık şikayeti dar çıkış yolları ve yoğun saat trafiği. Bir sakin 'son iki yılda trafik çok kötüleşti' diyerek taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel sakin geçmişi sınırlı",
+      "body": "Bina yeni olduğu için PropertyFinder'da binaya özel puan yok; 6 yorum da bina değil JVC bölgesi geneli hakkında. Bakım kalitesi gezide bizzat doğrulanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-heights.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06475830078125,
+    "lng": 55.20195007324219
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-heights",
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

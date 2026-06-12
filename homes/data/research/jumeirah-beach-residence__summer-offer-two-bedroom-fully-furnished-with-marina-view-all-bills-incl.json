@@ -1,0 +1,118 @@
+{
+  "building_name": "SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:18:05Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-summer-offer-two-bedroom-fully-furnished-with-marina-view-all-bills-incl.html",
+    "websearch_queries": [
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" reddit dubai apartment review",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" dubai expat forum review",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" \"site:youtube.com\" tour review",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" Jumeirah Beach Residence maintenance management complaint",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" dubai living tenant review pros cons",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" Jumeirah Beach Residence parking elevator noise",
+      "\"SUMMER OFFER !! TWO BEDROOM FULLY FURNISHED WITH MARINA VIEW !! ALL BILLS INCL.\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu kayıt gerçek bir bina değil — bir ilan reklam başlığı ('Yaz kampanyası, iki yatak odalı, eşyalı, Marina manzaralı, tüm faturalar dahil'). PropertyFinder yorum sayfası açılmadı (sayfa yok / 404). Dolayısıyla hangi kule olduğu belli değil ve binaya özel sakin yorumu, koku-böcek, evcil hayvan veya bakım bilgisi BULUNAMADI.\n\nJumeirah Beach Residence (JBR) genel olarak: Dubai Properties tarafından yapılmış, 2010'da tamamlanmış, deniz kıyısı boyunca 6 küme (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan) halinde 40 kuleden oluşan büyük bir yerleşim. Çok canlı; plaja sıfır, 'The Walk' boyunca 200'den fazla restoran ve dükkân var. En büyük şikâyet otopark: neredeyse her zaman ücretli ve pahalı, ayrıca bölgede trafik yoğun.\n\nKarar için: hangi kuleye ait gerçek bir ilan olduğu netleştirilmeden değerlendirilemez. İlan ilişkilendirilen gerçek kule (örn. Murjan 2, Rimal 6 vb.) belirlenip o kulenin yorumları ayrıca araştırılmalı.",
+  "overall_assessment": "Geçersiz/eksik kayıt: gerçek bina adı yerine ilan başlığı girilmiş, PropertyFinder yorum sayfası yok. Sadece JBR topluluk düzeyinde kanıtlı bilgi mevcut (Dubai Properties, 2010, 40 kule, çok canlı plaj yaşamı, otopark sorunlu). Binaya özgü hiçbir kanıt elde edilemediğinden çoğu kriter null bırakıldı.",
+  "developer": "Dubai Properties",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties (2010) — JBR topluluğunun geliştiricisi ve tamamlanma yılı; ilana ait spesifik kule belirsiz.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge and is almost always paid with expensive tickets, and traffic is heavy around the area almost all the time.",
+          "source": "https://www.propertyfinder.ae/en/buy/dubai/apartments-for-sale-jumeirah-beach-residence.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai, with direct beachfront access and over 200 restaurants and outlets at your doorstep along The Walk.",
+          "source": "https://www.propertyfinder.ae/en/buy/dubai/apartments-for-sale-jumeirah-beach-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina değil — ilan başlığı",
+      "body": "Bu kayıt PropertyFinder'da yorum sayfası olmayan (404) bir ilan reklam başlığı. Hangi JBR kulesi olduğu belirsiz; binaya özel hiçbir yorum/kanıt bulunamadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-summer-offer-two-bedroom-fully-furnished-with-marina-view-all-bills-incl.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sorunlu (JBR geneli)",
+      "body": "JBR'de otopark neredeyse her zaman ücretli ve pahalı, bölge trafiği yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/buy/dubai/apartments-for-sale-jumeirah-beach-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı plaj yaşamı (JBR geneli)",
+      "body": "Plaja sıfır, The Walk boyunca 200+ restoran/dükkân, Dubai'nin en hareketli bölgelerinden.",
+      "source_url": "https://www.propertyfinder.ae/en/buy/dubai/apartments-for-sale-jumeirah-beach-residence.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.50 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

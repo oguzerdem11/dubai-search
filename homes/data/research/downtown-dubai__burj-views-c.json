@@ -1,0 +1,184 @@
+{
+  "building_name": "Burj Views C",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:51:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html",
+    "websearch_queries": [
+      "\"Burj Views C\" Downtown Dubai review smell pest cockroach mold",
+      "\"Burj Views C\" reddit dubai apartment review",
+      "\"Burj Views C\" dubai expat forum review",
+      "\"Burj Views C\" \"site:youtube.com\" tour review",
+      "\"Burj Views C\" Downtown Dubai maintenance management complaint",
+      "\"Burj Views C\" dubai living tenant review pros cons",
+      "\"Burj Views C\" Downtown Dubai parking elevator noise",
+      "\"Burj Views C\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Burj Views C, Emaar yapımı (2009-2010) Downtown Dubai'de üç kuleli bir kompleksin parçası. Sakinler konumu çok övüyor: Dubai Mall ve Dancing Fountain'a 5 dakika yürüme, bir cepheden Burj Khalifa, diğer cepheden Business Bay kanal manzarası. Odalar geniş, yerleşim düzeni iyi; personel ve güvenlik güler yüzlü olarak tarif ediliyor. 7/24 resepsiyon (concierge), kapalı devre kamera ve kontrollü giriş mevcut. Her dairenin kapalı otopark yeri var (üç bodrum kat).\n\nDikkat edilecek noktalar var. Bir sakin, binanın hemen dışındaki misafir/açık otoparkın yeni bir inşaat projesi yüzünden kapandığını ve gürültü/toz beklediğini yazmış — gezide bu inşaatın durumunu mutlaka kontrol et. FlatReviews'taki eski yorumlarda A/C ve mutfakta zaman zaman su sızıntısı, eskiyen tesisat ve spor salonunda arızalı ekipman şikayetleri var; sızıntı uzun vadede küf riski taşıdığı için daireyi gezerken tavan/duvar leke ve nem kokusunu kontrol et.\n",
+  "overall_assessment": "Downtown Dubai'nin merkezinde, Emaar kalitesi ve güçlü konum avantajı olan prestijli bir bina.  Genel PF puanı 4/5 (12 yorum).  Yaşam canlılığı ve olanaklar üst düzey; otopark her daire için mevcut ancak misafir otoparkı sorunlu ve bitişikte yeni inşaat var.  Koku/böcek şikayeti yok ancak eski tesisat sızıntıları küf açısından gezide kontrol gerektiriyor.",
+  "developer": "Emaar Properties",
+  "year_completed": 2009,
+  "developer_year": "Emaar Properties (2009-2010, üç kule A/B/C ortak podyum)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Every apartment has a parking space",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "three levels of basement parking per tower, plus open guest parking",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        },
+        {
+          "quote": "the outside parking disappeared because they started to build a new project. So, I guess it will be very noisy and dusty soon.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet-friendly apartments available upon request",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No pest/cockroach/smell/mold mentions found in resident reviews",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "quite frequent water leakage from the a/c in the hall and in the kitchen (1-star finishing) — sızıntı küf riski",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "the complex feels well-maintained and modern over a decade after completion; no pest/smell issues mentioned",
+          "source": "https://homevy.com/blog/burj-views"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services offering baggage storage, safe deposit boxes, and ticket bookings",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        },
+        {
+          "quote": "24/7 concierge service combined with CCTV and controlled access",
+          "source": "https://homevy.com/blog/burj-views"
+        },
+        {
+          "quote": "friendly staffs and security",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "only 5 minutes walk to famous Dubai mall and Dancing fountain... front side facing Burj Khalifa while back side facing Business Bay canal",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        },
+        {
+          "quote": "Downtown Dubai is the vibrant heart of the city, offering a dynamic, urban lifestyle at the center of it all",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        },
+        {
+          "quote": "premium urban lifestyle with easy access to the Burj Khalifa, Dubai Mall and a variety of restaurants & cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "appeals to young professionals, couples, single executives, small families, and investors",
+          "source": "https://homevy.com/blog/burj-views"
+        },
+        {
+          "quote": "Highly recommend for family, good location, good amenities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        },
+        {
+          "quote": "upscale, cosmopolitan lifestyle... premium apartments with spectacular Burj Khalifa views",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bitişikte yeni inşaat — gürültü ve toz riski",
+      "body": "Bir sakin binanın dışındaki açık/misafir otoparkının yeni bir inşaat projesi başladığı için kapandığını, bölgenin gürültülü ve tozlu olacağını yazdı. Gezide inşaatın güncel durumu kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+    },
+    {
+      "kind": "red",
+      "title": "Tesisat/A-C su sızıntıları — küf riski",
+      "body": "Eski sakin yorumlarında A/C ve mutfakta sık su sızıntısı, eskiyen orijinal tesisat ve spor salonunda arızalı ekipman şikayetleri var. Sızıntı küf açısından risk; daire gezilirken tavan/duvar nem lekeleri ve koku kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + 7/24 resepsiyon",
+      "body": "Üç bodrum kat kapalı otopark, her dairenin kendi park yeri; 7/24 resepsiyon (concierge), kapalı devre kamera ve kontrollü giriş. Personel ve güvenlik güler yüzlü olarak tarif ediliyor.",
+      "source_url": "https://www.bayut.com/buildings/burj-views/"
+    },
+    {
+      "kind": "green",
+      "title": "Üstün konum ve olanaklar",
+      "body": "Dubai Mall ve Dancing Fountain'a 5 dakika yürüme; Burj Khalifa ve Business Bay kanal manzarası; 2 squash kortu, 2 spor salonu, yüzme havuzları, çocuk oyun alanı ve geniş BBQ alanı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-c.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

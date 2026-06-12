@@ -1,0 +1,169 @@
+{
+  "building_name": "The Zen Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:54:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html",
+    "websearch_queries": [
+      "\"The Zen Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"The Zen Tower\" reddit dubai apartment review",
+      "\"The Zen Tower\" dubai expat forum review",
+      "\"The Zen Tower\" \"site:youtube.com\" tour review",
+      "\"The Zen Tower\" Dubai Marina maintenance management complaint",
+      "\"The Zen Tower\" dubai living tenant review pros cons",
+      "\"The Zen Tower\" Dubai Marina parking elevator noise",
+      "\"The Zen Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "The Zen Tower, Dubai Marina'nın küçük ve sakin binalarından biri (15-16 katlı, sadece 68 daire). Daire sayısı az olduğu için spor salonu, havuz, jakuzi ve sauna hiç kalabalık olmuyor — sakinler bunu özellikle övüyor. Resepsiyon görevlisi ve güvenlik 24 saat, personel güler yüzlü olarak anılıyor. Konum güçlü: Marina yürüyüş yoluna ve JBR plajına yakın, Sheikh Zayed Yolu'na (SZR) doğrudan çıkış var. PropertyFinder yorum sitesinde 8 değerlendirmeyle 4.2/5 puan alıyor.\n\nEN KRİTİK NOKTA — YANGIN GEÇMİŞİ: Bu bina Mayıs 2018'de ciddi bir yangın geçirdi. Birinci kattaki bir dairede çıkan elektrik kaynaklı yangın, binanın yanıcı dış kaplaması (alüminyum kompozit panel) ve rüzgar yüzünden hızla yayıldı; 100'den fazla sakin tahliye edildi, 68 dairenin 39'u tamamen yeniden yapıldı, bodrumdaki havuz ve spor salonu yandı. İYİ HABER: 20 milyon AED'lik kapsamlı bir yenileme yapıldı, yanıcı kaplama tamamen söküldü (1 milyon AED), yangın bariyeri görevi gören yeni cam cephe (curtain wall) takıldı, klima ve iletişim sistemleri yenilendi, balkonda sigara/nargile/mangal kuralları sıkılaştırıldı. Bina Temmuz 2020'de yeniden açıldı. Yani içerisi aslında 2020'den beri yeni ama yangın geçmişi gezide mutlaka sorulmalı.\n\nKüçük bir uyarı: Misafir otoparkı 'her zaman dolu' diye birden fazla yorumda geçiyor. Sakinlerin kendi kapalı otoparkı var ama misafir gelince yer sorun olabiliyor. Hamamböceği/koku/küf konusunda Zen'e özel hiçbir şikayet bulunamadı; yine de tüm Marina binalarında ortak drenaj hattı riski olduğu için gezide drenaj kokusu kontrol edilmeli.",
+  "overall_assessment": "Konum, sakin atmosfer ve az daireli olması nedeniyle olanakların boş kalması bu binanın güçlü yanları; 2020'deki 20 milyon AED'lik tam yenileme iç mekanı modernleştirdi ve yeni yangın güvenliği sistemleri eklendi. Ancak 2018'deki büyük yangın geçmişi ve misafir otoparkının sürekli dolu olması dikkat edilmesi gereken noktalar. Kedi/köpek politikası hakkında hiçbir kanıt bulunamadı — bu bilgi mutlaka bina yönetiminden teyit edilmeli.",
+  "developer": "Wealthcare Investments Ltd",
+  "year_completed": 2008,
+  "developer_year": "Wealthcare Investments Ltd (master geliştirici Emaar Properties). Tamamlanma yılı kaynaklar arasında çelişkili: emlak siteleri (Bayut, Skyloov) 2008 diyor, The National ise 'orijinal olarak 2002'de inşa edildi' diyor. 2018 yangını sonrası 20 milyon AED'lik yenilemeyle iç mekan 2020'de tamamen yenilendi.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the guest parking is always full",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        },
+        {
+          "quote": "There is covered parking in The Zen. Visitors can use street parking space outside the building.",
+          "source": "https://www.bayut.com/buildings/the-zen/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Zen'e özel hamamböceği/koku/küf şikayeti bulunamadı; iç mekan 2020'de 20 milyon AED'lik yenilemeyle tamamen yenilendi.",
+          "source": "https://www.thenationalnews.com/uae/government/dubai-s-zen-tower-reopens-two-years-on-from-devastating-fire-after-dh20m-revamp-1.1041869"
+        },
+        {
+          "quote": "The maintenance staff works to keep the tower in a pristine condition.",
+          "source": "https://www.bayut.com/buildings/the-zen/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are available to welcome visitors and guests.",
+          "source": "https://www.bayut.com/buildings/the-zen/"
+        },
+        {
+          "quote": "24-hour security, with trained personnel and CCTV monitoring.",
+          "source": "https://www.bayut.com/buildings/the-zen/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very good place to stay, close to Marina Walk and JBR with direct access from SZR.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "2018 yangın geçmişi",
+      "body": "Mayıs 2018'de birinci kattaki elektrik arızasından çıkan yangın, yanıcı dış kaplama ve rüzgar yüzünden hızla yayıldı. 100'den fazla sakin tahliye edildi, 68 dairenin 39'u tamamen yeniden yapıldı, bodrum havuzu ve spor salonu yandı. Gezide yangın geçmişi ve sigorta/yapı durumu sorulmalı.",
+      "source_url": "https://www.thenationalnews.com/uae/government/dubai-s-zen-tower-reopens-two-years-on-from-devastating-fire-after-dh20m-revamp-1.1041869"
+    },
+    {
+      "kind": "green",
+      "title": "20 milyon AED tam yenileme (2020)",
+      "body": "Yangın sonrası kapsamlı yenileme: yanıcı kaplama tamamen söküldü, yangın bariyeri görevi gören yeni cam cephe takıldı, klima ve iletişim sistemleri modernize edildi, balkonda sigara/nargile/mangal kuralları sıkılaştırıldı. Bina Temmuz 2020'de yeniden açıldı — iç mekan fiilen yeni.",
+      "source_url": "https://www.thenationalnews.com/uae/government/dubai-s-zen-tower-reopens-two-years-on-from-devastating-fire-after-dh20m-revamp-1.1041869"
+    },
+    {
+      "kind": "green",
+      "title": "Az daireli, sakin olanaklar",
+      "body": "Sadece 68 daire olduğu için spor salonu, havuz ve spa hiç kalabalık olmuyor; personel güler yüzlü, güvenlik ve resepsiyon 24 saat.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı sürekli dolu",
+      "body": "Birden fazla sakin yorumunda misafir otoparkının her zaman dolu olduğu belirtiliyor. Sakinlerin kendi kapalı otoparkı var ama misafir gelince yer sorun olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-zen-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06753921508789,
+    "lng": 55.13105773925781
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/wealthcare-investments-ltd\">Wealthcare Investments Ltd</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/the-zen"
+}

@@ -1,0 +1,195 @@
+{
+  "building_name": "Summer 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:59:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-summer-2.html",
+    "websearch_queries": [
+      "\"Summer 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Summer 2\" reddit dubai apartment review",
+      "\"Summer 2\" dubai expat forum review",
+      "\"Summer 2\" \"site:youtube.com\" tour review",
+      "\"Summer 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Summer 2\" dubai living tenant review pros cons",
+      "\"Summer 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Summer 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nEn ciddi uyarı bakım ve drenaj. Bir sakin (FlatReviews, 1/5) balkon drenajının sık sık tıkandığını, yağmurda odanın su bastığını ve şikayetlere rağmen bakım ekibinin hiçbir adım atmadığını yazmış. Komşu Autumn kümesinde de (FlatReviews 3/5, 9 yorum) yapı kalitesi düşük, ses yalıtımı yok, asansörler kirli ve otopark yetersiz şikayetleri var. Drenaj tıkanması küf ve koku riski demek — 3 kedili hane için bu kritik. Doğrudan böcek/hamamböceği şikayeti bulunamadı ama drenaj sorunu sebebiyle bu kalemde temkinli kaldım.\n\nOlumlu tarafta JVC sakin, aileye uygun, yeşil ve trafiği düşük bir bölge; güvenlik için olumlu yorum var. Pet (kedi/köpek) konusunda Bayut kümeyi 'kedi/köpek izinli' gösteriyor ama PropertyFinder 'ev sahibine göre değişir, yönetime teyit ettir' diyor — kesin değil. Gezide drenajı/balkon giderini mutlaka kontrol et, kedi izninin yazılı olduğunu bina yönetiminden teyit ettir.",
+  "overall_assessment": "Pet izni belirsiz, yönetime teyit gerek.  Geliştirici Ishraqah, 2014.",
+  "developer": "Ishraqah (Seasons Development Ltd)",
+  "year_completed": 2014,
+  "developer_year": "Ishraqah / Seasons Development (2014)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each unit receives at least one covered parking space.",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "Yetersiz park yeri nedeniyle araçlar düzensiz şekilde park ediliyor (Autumn kümesi).",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "covered parking and central air conditioning",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-Friendly: Yes, the project accommodates pets",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "Pet policies in Summer 2 may vary depending on the landlord or property management, requiring direct confirmation with management.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        },
+        {
+          "quote": "Bir sakin pet-friendly olmasını olumlu bulmuştur (Seasons/Autumn kümesi).",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Balkon drenajı sık sık tıkanıyor ve yağmurda su sızıyor; bina en kötü şekilde bakılıyor.",
+          "source": "https://flatreviews.com/dubai/reviews/1406/seasons-community-summer-resident-reviews"
+        },
+        {
+          "quote": "2 tıkalı boru, arızalı klima, banyo sızıntıları yaşadım (Autumn kümesi, yapı kalitesi düşük).",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "No specific complaints about odors, pests, or maintenance issues were documented in PF reviews.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security and CCTV surveillance",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        },
+        {
+          "quote": "CCTV cameras are installed for the security; 24/7 maintenance staff.",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        },
+        {
+          "quote": "Güvenlik hizmeti fantastik (Seasons/Autumn kümesi).",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents praise the calm and peaceful atmosphere and green spaces.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        },
+        {
+          "quote": "JVC is one of Dubai's most family-friendly communities — low-traffic residential streets, parks, quiet atmosphere; the only problem is the lack of infrastructure and facilities in the circle.",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "Trafiksiz alan, iyi ön tasarım, hızlı karayolu erişimi (Seasons kümesi).",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC is one of Dubai's most family-friendly communities — several nurseries, parks, generally quiet.",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "Residents praise the calm and peaceful atmosphere and green spaces.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-15-seasons-community-summer-summer-2"
+        },
+        {
+          "quote": "Community garden with seating areas and kids' playing area (aile odaklı küme).",
+          "source": "https://www.bayut.com/buildings/summer-cluster/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Balkon drenajı tıkanıyor, oda su basıyor",
+      "body": "Bir sakin balkon giderinin sık sık tıkandığını, yağmurda odanın su bastığını ve bakım ekibinin defalarca şikayete rağmen müdahale etmediğini yazmış. Drenaj sorunu küf ve koku riski demek — 3 kedili hane için ciddi. Gezide balkon giderini ve banyoyu mutlaka kontrol et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1406/seasons-community-summer-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım ekibi zayıf, yapı kalitesi şikayetli",
+      "body": "Komşu Autumn kümesinde tıkalı borular, arızalı klima, banyo sızıntıları ve ses yalıtımı olmadığı şikayetleri var (FlatReviews 3/5). Bakım talepleri yavaş karşılanıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanak: havuz, sauna, spor salonu, kapalı otopark, kamera",
+      "body": "Isıtmalı havuz, sauna, buhar odası, spor salonu, çocuk oyun alanı, peyzajlı bahçe, daire başı en az 1 kapalı otopark, 7/24 güvenlik ve kapalı devre kamera. Hizmet bedeli ~11.84 AED/ft².",
+      "source_url": "https://www.bayut.com/buildings/summer-cluster/"
+    },
+    {
+      "kind": "green",
+      "title": "Sakin, aileye uygun, yeşil bölge",
+      "body": "JVC trafiği düşük, parkları ve kreşleri olan aile dostu bir bölge; sakin yorumları huzurlu atmosferi ve yeşil alanları övüyor.",
+      "source_url": "https://www.lived.ae/communities/jumeirah-village-circle"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06000518798828,
+    "lng": 55.202308654785156
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.333,
+    "scores_mean": 3.333,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

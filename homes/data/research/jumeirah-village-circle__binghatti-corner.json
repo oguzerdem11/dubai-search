@@ -1,0 +1,166 @@
+{
+  "building_name": "Binghatti Corner",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:03:25Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-corner.html",
+    "websearch_queries": [
+      "\"Binghatti Corner\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Corner\" reddit dubai apartment review",
+      "\"Binghatti Corner\" dubai expat forum review",
+      "\"Binghatti Corner\" \"site:youtube.com\" tour review",
+      "\"Binghatti Corner\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Corner\" dubai living tenant review pros cons",
+      "\"Binghatti Corner\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Corner\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Corner, JVC'de 2024'te tamamlanmış yeni bir kule (33 kat, geliştirici Binghatti). Yeni olduğu için böcek, küf veya koku şikayetine rastlanmadı; ancak doğrulanmış sakin puanı düşük. Tek doğrulanmış kiracı yorumu 3,1/5 vermiş ve şunlardan şikayet etmiş: gürültülü komşular, sürekli tekrarlayan yanlış yangın ve gaz kaçağı alarmları, havuzun 2 aydır tadilatta olması. Bu kişi 'kesinlikle tavsiye etmem, taşınmak için sabırsızlanıyorum' demiş.\n\n⚠️ EN ÖNEMLİ UYARI: Birden fazla kiralık ilanda bu binada 'evcil hayvan yasak' (no pets) yazıyor. 3 kedili haneniz için bu ciddi bir risk. Sözleşme imzalamadan önce bina yönetimine yazılı olarak 'kedi izni var mı' diye MUTLAKA teyit ettirin; yazılı onay alamazsanız bu bina elenir.\n",
+  "overall_assessment": "Yeni ve modern bir bina olması (2024, böcek/koku şikayeti yok) lehine; ancak evcil hayvan yasağı 3 kedili haneniz için potansiyel eleyici, ve tek doğrulanmış kiracı yorumu yönetim/değer/kalite tarafında zayıf (3,1/5, sürekli yanlış alarmlar ve gürültü). Pet iznini yazılı teyit ettirmeden ilerlemeyin.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2024,
+  "developer_year": "Binghatti Developers (2024 — inşaat Ekim 2022'de başladı, Mart 2024'te teslim edildi)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are four floors dedicated to parking in Binghatti Corner.",
+          "source": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+        },
+        {
+          "quote": "Residents enjoy premium amenities including ... dedicated parking.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/binghatti-developers-fze/binghatti-corner"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Binghatti Corner. This no-pets policy is consistently mentioned across multiple rental listings for the building.",
+          "source": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+        },
+        {
+          "quote": "Each building or building cluster may issue its own restrictions ... residents need to secure written approval from the landlord or building management before bringing a pet.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pest, cockroach, mold or smell complaints documented for the building (2024 completion, new tower).",
+          "source": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+        },
+        {
+          "quote": "Verified tenant review (3.1/5) lists noise and false alarms but mentions no pest, mold or smell issues.",
+          "source": "https://www.lived.ae/property/binghatti-corner"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The security staff of the building monitors it using CCTV cameras; the building has a lobby and podium-level retail.",
+          "source": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-corner.html"
+        },
+        {
+          "quote": "Absolutely nowhere to walk, so much sand and terrible air quality.",
+          "source": "https://www.lived.ae/property/binghatti-corner"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-corner.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (3 kedi riski)",
+      "body": "Birden fazla kiralık ilanda bina için 'evcil hayvan yasak' belirtiliyor. 3 kedili hane için potansiyel eleyici. Sözleşme öncesi bina yönetimine yazılı kedi izni teyidi ettirin.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "Sürekli yanlış yangın ve gaz alarmı + gürültü",
+      "body": "Doğrulanmış kiracı (3,1/5): 'Sayısız yanlış yangın alarmı, sayısız gaz kaçağı alarmı', gürültülü komşular ve havuzun 2 aydır tadilatta olması. 'Kesinlikle tavsiye etmem' demiş.",
+      "source_url": "https://www.lived.ae/property/binghatti-corner"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + 4 katlı otopark + hızlı asansör",
+      "body": "2024'te teslim edilmiş yeni kule (Binghatti). 4 kat kapalı otopark, çok sayıda hızlı asansör, CCTV güvenlik. Böcek/koku şikayeti bulunamadı.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-corner-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Yürünebilir, olanaklı bölge (JVC)",
+      "body": "Circle Mall, parklar, kafeler ve marketler yürüme mesafesinde. JVC sakinleri bölgeyi yeşil ve yürünebilir buluyor (trafik yoğun saatlerde dezavantaj).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-corner.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06406593322754,
+    "lng": 55.20151138305664
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-corner",
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.167,
+    "scores_mean": 3.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.17 → ORTA | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 ama premium+verified dev → cap atlanmadı, bonus",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

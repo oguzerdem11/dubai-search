@@ -1,0 +1,170 @@
+{
+  "building_name": "The Haven Gardens",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T11:02:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html",
+    "websearch_queries": [
+      "\"The Haven Gardens\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Haven Gardens\" reddit dubai apartment review",
+      "\"The Haven Gardens\" dubai expat forum review",
+      "\"The Haven Gardens\" \"site:youtube.com\" tour review",
+      "\"The Haven Gardens\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Haven Gardens\" dubai living tenant review pros cons",
+      "\"The Haven Gardens\" Jumeirah Village Circle parking elevator noise",
+      "\"The Haven Gardens\" dubai marina jbr review long term"
+    ],
+    "other": [
+      "https://propsearch.ae/dubai/the-haven-garden",
+      "https://www.propertyfinder.ae/en/new-projects/metrical-real-estate-development/haven-gardens",
+      "https://metricaldevelopment.com/the-haven-residences/",
+      "https://haven-residences.com/"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina ÇOK YENİ — geliştirici Metrical Real Estate Development tarafından yapıldı, teslim tarihi kaynaklara göre 2025 ortası ile 2026 ortası arasında değişiyor. Yani henüz uzun süredir oturan kiracıların gerçek deneyimi (koku, böcek, bakım, asansör) hakkında doğrulanmış yorum YOK. PropertyFinder'da bulunan 6 yorumun hepsi binaya değil, Jumeirah Village Circle MAHALLESİNE ait. Bu yüzden binaya özel puanlar düşük güvenilirlikte ve gezide yerinde teyit şart.\n\nMahalle hakkında sakinler genelde olumlu: sakin, yeşil, yürünebilir, her kilometrede bir park var, köpek/kedi sahipleri için uygun (köpek gezdirme alanları çok), Circle Mall ve marketler (Nesto) yakın, restoran seçeneği bol. Bina kendisi otelvari kiracı odaklı yönetim, 7/24 güvenlik, kapalı kamera, sonsuzluk havuzu, çocuk havuzu, spor salonu, iş merkezi (resepsiyon/kurye için olumlu sinyal) ve daire başına bir otopark sunuyor diye tanıtılıyor.\n\nEn büyük şikayet mahalle çapında TRAFİK: giriş-çıkışlar dar, yoğun saatte sıkışıyor, son iki yılda inşaat yoğunluğu ve kira artışı sakinleri rahatsız etmiş; bir sakin 'taşınmayı planlıyorum' demiş. Bina yeni olduğu için ilk yıl bakım kalitesini ve gerçek böcek/koku durumunu kimse henüz doğrulayamaz — bu yüzden gezide drenajı koklamak, mutfak/banyo sifonlarını ve daire başına otopark tahsisini yönetime yazılı teyit ettirmek gerekir.",
+  "overall_assessment": "The Haven Gardens, Metrical Real Estate Development'in JVC District 15'te yaptığı yeni bir kiralık-yönetimli proje (teslim 2025-2026). Bina özelinde doğrulanmış sakin yorumu yok; mevcut yorumlar JVC mahallesine ait ve genel olarak olumlu (sakin, yeşil, yürünebilir, evcil hayvan dostu, Circle Mall yakın) ama mahalle çapında ciddi trafik şikayeti var. Otopark daire başına bir adet, olanaklar iyi (havuz, spor salonu, 7/24 güvenlik, iş merkezi). Yeni bina olduğu için koku/böcek/bakım kalitesi gezide yerinde teyit edilmeli.",
+  "developer": "Metrical Real Estate Development",
+  "year_completed": 2025,
+  "developer_year": "Metrical Real Estate Development. Teslim yılı kaynaklara göre çelişkili: PropertyFinder yeni-proje sayfası 'Haziran 2025 beklenen teslim' diyor, propsearch.ae ise 'Mayıs 2026 teslim' diyor; inşaat Eylül 2023'te başlamış. Yani 2025 sonu - 2026 ortası arası teslim, çok yeni bina.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One parking space per unit",
+          "source": "https://propsearch.ae/dubai/the-haven-garden"
+        },
+        {
+          "quote": "Tanıtımda daire başına bir otopark belirtiliyor; misafir otoparkı bilgisi yok.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/metrical-real-estate-development/haven-gardens"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Can see a lot of pets. ... loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina çok yeni (2025-2026 teslim); herhangi bir koku/böcek/küf şikayeti kaynaklarda bulunamadı, ancak uzun vadeli kiracı deneyimi de henüz oluşmadı — gezide drenaj ve sifonlar koklanmalı.",
+          "source": "https://propsearch.ae/dubai/the-haven-garden"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24-hour security, ... a business centre ... tenant management services and offers facilities akin to a hotel",
+          "source": "https://propsearch.ae/dubai/the-haven-garden"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options. ... Big Nakheel mall is additionally coming.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        },
+        {
+          "quote": "Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        },
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + otelvari yönetim",
+      "body": "Metrical Real Estate Development tarafından 2025-2026 teslim; 7/24 güvenlik, kapalı kamera, iş merkezi, sonsuzluk havuzu, çocuk havuzu, spor salonu ve kiracı odaklı 'otel gibi' yönetim hizmeti sunuyor.",
+      "source_url": "https://propsearch.ae/dubai/the-haven-garden"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu mahalle",
+      "body": "JVC köpek/kedi sahipleri için uygun; her kilometrede park, köpek gezdirme alanları ve yürüyüş yolları var. 3 kedi için mahalle ortamı uygun, ancak binanın kendi evcil hayvan kuralı yönetime yazılı teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+    },
+    {
+      "kind": "red",
+      "title": "Mahalle trafiği ağır",
+      "body": "Sakinler JVC giriş-çıkışlarının dar olduğunu, yoğun saatte ciddi sıkıştığını, sürekli inşaat ve kira artışı olduğunu söylüyor; bir sakin 'taşınmayı planlıyorum' demiş. İşe (Mazaya BB1, JLT) gidiş-dönüşte yoğun saat süresi yerinde ölçülmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-gardens.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel doğrulanmış yorum yok (çok yeni)",
+      "body": "Bina henüz çok yeni olduğu için koku, böcek, bakım ve asansör konularında uzun vadeli kiracı yorumu yok. Mevcut tüm yorumlar bina değil mahalle hakkında. Gezide yerinde kontrol kritik.",
+      "source_url": "https://propsearch.ae/dubai/the-haven-garden"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

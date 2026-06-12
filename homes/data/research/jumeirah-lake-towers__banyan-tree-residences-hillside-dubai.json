@@ -1,0 +1,201 @@
+{
+  "building_name": "Banyan Tree Residences Hillside Dubai",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:24:29Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html",
+    "websearch_queries": [
+      "\"Banyan Tree Residences Hillside Dubai\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Banyan Tree Residences Hillside Dubai\" reddit dubai apartment review",
+      "\"Banyan Tree Residences Hillside Dubai\" dubai expat forum review",
+      "\"Banyan Tree Residences Hillside Dubai\" \"site:youtube.com\" tour review",
+      "\"Banyan Tree Residences Hillside Dubai\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Banyan Tree Residences Hillside Dubai\" dubai living tenant review pros cons",
+      "\"Banyan Tree Residences Hillside Dubai\" Jumeirah Lake Towers parking elevator noise",
+      "\"Banyan Tree Residences Hillside Dubai\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nSakinler binayı genelde olumlu anlatıyor: havuz güzel, spor salonu iyi donanımlı, otopark düzgün, resepsiyon personeli son derece yardımsever ve KOKU/havalandırma sorunu yok diyorlar (yeni bina avantajı). 24 saat resepsiyon, vale, bakım ve güvenlik ekibi mevcut. Kedi/köpek izinli ama 10 kg üst sınırı var — 3 kedi için sorun olmaz, kediler bu sınırın altında kalır.\n\nEn önemli uyarı: binanın yanındaki Canary Club'tan Perşembe-Cumartesi akşamları (Ekim-Mayıs arası, 20:00-01:00) yüksek müzik geliyor; alçak katlarda ve kulübe bakan cephede bu rahatsız edici olabiliyor ve bina yönetimi sorunu çözmeye pek istekli değil. Ayrıca bazı yorumlarda güvenlik personelinin kaba olduğu geçti. Gezi sırasında yüksek kat + kulübe bakmayan cephe tercih edin.",
+  "overall_assessment": "JLT'nin lüks segmentinde, 2020'de tamamlanmış, bakımlı ve resort olanaklarıyla öne çıkan bir bina.  Koku/böcek şikayeti yok, pet izinli (10 kg sınırı), resepsiyon/güvenlik/bakım 7/24.  Yüksek kat + sakin cephe ve fiyat teyidi ile değerlendirilmeli.",
+  "developer": "Sweid & Sweid (Banyan Tree ile ortak)",
+  "year_completed": 2020,
+  "developer_year": "Sweid & Sweid ve Banyan Tree ortaklığı (2020 tamamlandı). İnşaat Kasım 2016'da başladı, Nisan 2020'de teslim edildi. 31 kat, 235 daire.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "basement-level parking in Banyan Tree Dubai Residences for residents, while visitors can use the dedicated space on the ground level",
+          "source": "https://www.bayut.com/buildings/banyan-tree-residences/"
+        },
+        {
+          "quote": "nice parking",
+          "source": "https://www.luxhabitat.ae/developments/dubai/banyan-tree-residences/"
+        },
+        {
+          "quote": "Banyan Tree Residences has basement-level parking, providing easy parking options",
+          "source": "https://propsearch.ae/dubai/banyan-tree-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residences are small pet friendly with a limit of up to 10KGs",
+          "source": "https://www.luxhabitat.ae/developments/dubai/banyan-tree-residences/"
+        },
+        {
+          "quote": "it’s also pet friendly and loads of tiny but incredible neighbourhood restaurants",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        },
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... not just one but TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Positive aspects include: nice pool, well equipped gym, no ventilation/smell issues, nice parking",
+          "source": "https://www.luxhabitat.ae/developments/dubai/banyan-tree-residences/"
+        },
+        {
+          "quote": "completed in Apr 2020 ... avant-garde design, state-of-the-art facilities",
+          "source": "https://propsearch.ae/dubai/banyan-tree-residences"
+        },
+        {
+          "quote": "resort-style development with emphasis on lifestyle amenities",
+          "source": "https://www.bayut.com/buildings/banyan-tree-residences/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A dedicated 24-hour concierge, valet, maintenance and security team assist residents",
+          "source": "https://propsearch.ae/dubai/banyan-tree-residences"
+        },
+        {
+          "quote": "dedicated concierge service in the apartment building provides top-notch hospitality; 24-hour CCTV monitoring by dedicated security staff",
+          "source": "https://www.bayut.com/buildings/banyan-tree-residences/"
+        },
+        {
+          "quote": "Concierge Services ... 24-Hour Security & Video Surveillance",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-lake-towers-jlt/banyan-tree-residences"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks ... really lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points ... very walkable",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        },
+        {
+          "quote": "easy access to the metro, Marina and Sheikh Zayed Road. There are lots of super markets around, the area is safe and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        },
+        {
+          "quote": "amazing place for families and for living in the city close to places you need like restaurants, shops",
+          "source": "https://www.luxuryproperty.com/buy/two-bedroom-apartment-in-banyan-tree-residences-hillside-dubai-lp04224"
+        },
+        {
+          "quote": "a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-banyan-tree-residences-hillside-dubai.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni lüks bina, koku/havalandırma sorunu yok",
+      "body": "2020'de tamamlanmış resort tarzı bina; sakinler havalandırma/koku sorunu olmadığını, havuz, spor salonu ve otoparkın iyi olduğunu söylüyor.",
+      "source_url": "https://www.luxhabitat.ae/developments/dubai/banyan-tree-residences/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon, vale, bakım ve güvenlik",
+      "body": "Dedicated 24 saat resepsiyon, vale, bakım ve güvenlik ekibi; kapalı devre kamera izlemesi. Kargo/kurye teslimatı için resepsiyon avantajı.",
+      "source_url": "https://propsearch.ae/dubai/banyan-tree-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli (10 kg sınırı)",
+      "body": "Bina küçük evcil hayvan izinli, 10 kg üst sınırla. 3 kedi için sorun yok. JLT bölgesi de pet izinli, iki köpek parkı var.",
+      "source_url": "https://www.luxhabitat.ae/developments/dubai/banyan-tree-residences/"
+    },
+    {
+      "kind": "red",
+      "title": "Komşu Canary Club'tan gece müzik gürültüsü",
+      "body": "Perşembe-Cumartesi akşamları (Ekim-Mayıs, 20:00-01:00) yandaki Canary Club'tan yüksek müzik geliyor. Alçak katlarda ve kulübe bakan cephede rahatsız edici; bina yönetimi çözüme istekli değil. Yüksek kat + sakin cephe seçin.",
+      "source_url": "https://www.luxuryproperty.com/buy/two-bedroom-apartment-in-banyan-tree-residences-hillside-dubai-lp04224"
+    },
+    {
+      "kind": "red",
+      "title": "Bazı güvenlik personeli kaba bulunmuş",
+      "body": "Birkaç yorumda güvenlik personelinin kaba/profesyonel olmadığı geçti; ancak resepsiyon personeli genelde çok yardımsever anlatılıyor.",
+      "source_url": "https://www.luxuryproperty.com/buy/two-bedroom-apartment-in-banyan-tree-residences-hillside-dubai-lp04224"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077850341796875,
+    "lng": 55.155662536621094
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.667,
+    "scores_mean": 4.667,
+    "pf_mean": null,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.67 → EN-GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

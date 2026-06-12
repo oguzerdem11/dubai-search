@@ -1,0 +1,185 @@
+{
+  "building_name": "Me Do Re Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:23:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html",
+    "websearch_queries": [
+      "\"Me Do Re Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Me Do Re Tower\" reddit dubai apartment review",
+      "\"Me Do Re Tower\" dubai expat forum review",
+      "\"Me Do Re Tower\" \"site:youtube.com\" tour review",
+      "\"Me Do Re Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Me Do Re Tower\" dubai living tenant review pros cons",
+      "\"Me Do Re Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Me Do Re Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Me Do Re Tower, JLT'de (Cluster L) 2024 yılında tamamlanmış YENİ bir lüks kule. Tamamen yeni olduğu için sakinlerden gelen bağımsız yorum neredeyse hiç yok: PropertyFinder, Bayut ve fam Properties yorum sayfaları hepsi '0 yorum' gösteriyor. Bu yüzden koku, böcek, bakım gibi konularda gerçek kanıt yok — yeni bina olması olumlu sinyal ama doğrulanamıyor.\n\nBulunan az sayıda bina-spesifik geri bildirim KARIŞIK: Bir daire sahibi 'Hiçbir koşulda burada bir şey alıp kiralamayın; havuzu kullanmak, masa tenisi oynamak, misafir davet etmek — her şey için yönetimden onay almanız gerekiyor' diyerek bina yönetiminin aşırı katı/bürokratik olmasından şikâyetçi. Bir başka kişi satış ekibinin müşteri hizmetini 'soğuk ve yardımcı olmayan' bulmuş. Buna karşılık bir yorum binayı 'JLT'de premium, akıllı bina teknolojili, harika olanaklara sahip bir kule' diye övüyor.\n\nGenel JLT bölgesi ise çok güçlü: göl kenarı yürüyüş yolları, restoranlar, metro/tramvay, çok hareketli ve karışık milletten bir topluluk, iki köpek parkı ile bölgenin en kedi/köpek dostu yerlerinden. 3 kediniz için bölge uygun. Bina yeni ve olanakları zengin (havuz, çocuk havuzu, spor salonu, sauna, jakuzi, golf simülatörü, Spinneys market, kapalı otopark, akıllı güvenlik). Gezi sırasında bina yönetiminin kira sözleşmesindeki kuralarını (misafir/olanak kullanımı, evcil hayvan izni) mutlaka yazılı teyit ettirin — şikâyetlerin ana kaynağı burası.",
+  "overall_assessment": "Me Do Re Tower, 2024'te Me Do Re Properties tarafından tamamlanmış yeni bir JLT kulesi olduğundan sakin yorumu çok az; mevcut sinyaller yönetimin aşırı katı kurallarına işaret ediyor ama koku/böcek/bakım konusunda kanıt yok. Bölge (JLT) çok canlı, kedi/köpek dostu ve metro bağlantılı; bina olanakları zengin. Karar için bina yönetimi kurallarının ve evcil hayvan izninin gezi sırasında yazılı teyidi şart.",
+  "developer": "Me Do Re Properties (DMCC)",
+  "year_completed": 2024,
+  "developer_year": "Me Do Re Properties DMCC (2024 — inşaat Ocak 2020'de başladı, Ocak 2024'te tamamlandı; planlanan teslim Q3 2023 idi). 41 katlı, 4 bodrum otopark katı, JLT Cluster L. Mimar: APG Architecture & Planning Group, ana yüklenici China Railway 18th Bureau Group.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The substructure contains four basement levels which are used for parking.",
+          "source": "https://propsearch.ae/dubai/me-do-re-residential-tower"
+        },
+        {
+          "quote": "4 basement levels dedicated to parking",
+          "source": "https://www.dubaiproperty.news/offplan-property/jlt-medore-cluster-l"
+        },
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea (JLT bölge geneli yorumu).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks (JLT bölge yorumu).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "It's very walkable and pet-friendly (JLT bölge yorumu).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "You can expect a community vibe... it's also pet friendly (JLT bölge yorumu).",
+          "source": "https://renfaze.com/en/project/me-do-re-tower-at-jlt"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "2024'te tamamlanmış yeni bina; PF/Bayut/famProperties yorum sayfalarında koku, böcek, küf şikâyeti yok (0 yorum).",
+          "source": "https://famproperties.com/reviews/me-do-re-tower-prices"
+        },
+        {
+          "quote": "Completed by January 2024 — yeni inşaat, böcek/küf kaydı bulunmadı.",
+          "source": "https://propsearch.ae/dubai/me-do-re-residential-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "smart video intercom system... touchless systems across the building... Security includes 3D face recognition technology.",
+          "source": "https://propsearch.ae/dubai/me-do-re-residential-tower"
+        },
+        {
+          "quote": "Shared amenities typically feature... concierge services, covered parking, building lobbies, and security.",
+          "source": "https://renfaze.com/en/project/me-do-re-tower-at-jlt"
+        },
+        {
+          "quote": "CCTV cameras, Security, building lobby",
+          "source": "https://famproperties.com/reviews/me-do-re-tower-prices"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks... really lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... easy access to the metro, Marina and Sheikh Zayed Road.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "easy access to Sheikh Zayed Road, First Al Khail Street, and the DMCC Metro Station, close to dining spots.",
+          "source": "https://renfaze.com/en/project/me-do-re-tower-at-jlt"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "a community vibe with a mix of nationalities... the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+        },
+        {
+          "quote": "great family friendly and vibrant area... best of both worlds - coziness of a quiet family friendly area plus convenience.",
+          "source": "https://renfaze.com/en/project/me-do-re-tower-at-jlt"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024) + zengin olanaklar",
+      "body": "Me Do Re Properties tarafından Ocak 2024'te tamamlandı. Havuz, çocuk havuzu, spor salonu, yoga odası, jakuzi, sauna, buhar odası, basketbol sahası, golf simülatörü, masa tenisi, çocuk oyun alanı, Spinneys market, elektrikli araç şarjı, akıllı bina teknolojisi ve 3D yüz tanımalı güvenlik. 4 bodrum kapalı otopark katı.",
+      "source_url": "https://propsearch.ae/dubai/me-do-re-residential-tower"
+    },
+    {
+      "kind": "green",
+      "title": "JLT kedi/köpek dostu topluluk",
+      "body": "JLT, Dubai'nin en evcil hayvan dostu bölgelerinden; göl kenarı yürüyüş yolları yaya ve hayvan dostu, iki ayrı köpek parkı var (Cluster H ve Cluster V). 3 kedi için bölge uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-me-do-re-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yönetimi aşırı katı (onay bürokrasisi)",
+      "body": "Bir daire sahibi: 'Hiçbir koşulda burada bir şey alıp kiralamayın. Yapmak istediğiniz her şey için — masa tenisi oynamak, havuzu kullanmak, misafir davet etmek — neredeyse her şey için yönetimden onay almanız gerekiyor.' Gezi sırasında olanak kullanımı, misafir ve evcil hayvan kurallarını yazılı teyit ettirin.",
+      "source_url": "https://famproperties.com/reviews/me-do-re-tower-prices"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064632415771484,
+    "lng": 55.139957427978516
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

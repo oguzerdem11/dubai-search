@@ -1,0 +1,201 @@
+{
+  "building_name": "Saba Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:13:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html",
+    "websearch_queries": [
+      "\"Saba Tower 2\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Saba Tower 2\" reddit dubai apartment review",
+      "\"Saba Tower 2\" dubai expat forum review",
+      "\"Saba Tower 2\" \"site:youtube.com\" tour review",
+      "\"Saba Tower 2\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Saba Tower 2\" dubai living tenant review pros cons",
+      "\"Saba Tower 2\" Jumeirah Lake Towers parking elevator noise",
+      "\"Saba Tower 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 15
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Saba Tower 2, Jumeirah Lake Towers'ın (göllü kuleler bölgesi) Q kümesinde, Saba Group'un 2007'de bitirdiği 37 katlı bir kule. Genel olarak 'standartları, bitiş işçiliği ve olanakları JLT'deki çoğu kuleden daha iyi' diye övülüyor; kapılar ağır, duvarlar düzgün, güvenlik kuvvetli ve gürültü düşük. Bölge canlı: göl kenarı yürüyüş yolu, restoranlar, metro ve tramvay yakın, kedi/köpek izinli bir mahalle (iki ayrı köpek parkı var).\n\nAncak ciddi bir UYARI var: bakım ve nem sorunları. 2025 tarihli bir sakin yorumu doğrudan 'kontrolden çıkmış küf' (mold) ve 'hamamböceği' (roaches) ile su hasarından şikayet ediyor. 2016'da bir başka sakin dairede 'sızıntı ve nem' bildirmiş. Web aramasında ise merkezi soğutma (A/C) borularında kronik kaçaklar, asma tavandan damlayan su ve 'siyah nemli duvarlar' anlatılıyor; bina yönetiminin sorumluluk almaktan kaçındığı söyleniyor. Spor salonu makinelerinin kullanım sırasında durduğu ve gece kamyon gürültüsü de tekrarlanan şikayetler.\n\nOtopark ayrılmış (reserved) ama birkaç sakin 'sınırlı' olduğunu yazmış. Resepsiyon/lobi 7/24, güvenlik kart geçişli. 3 kedi için en kritik nokta küf ve hamamböceği şikayetleri — gezide dairenin tavanını, banyo/mutfak köşelerini ve A/C menfezlerini nem/küf açısından mutlaka kontrol ettir.",
+  "overall_assessment": "Saba Tower 2 konum ve olanak (göl kenarı, metro, kedi/köpek izinli mahalle, 7/24 resepsiyon, ayrılmış otopark) açısından güçlü; sakinler binayı JLT ortalamasının üstünde buluyor. Buna karşılık 2016'dan 2025'e uzanan tutarlı küf/nem/sızıntı ve hamamböceği şikayetleri, merkezi A/C kaçakları ve yönetimin sorumluluk almaması ciddi bir risk. 3 kedili hane için koku/böcek kalite eşiği açısından dikkatli olunmalı; daire bazında nem ve böcek kontrolü şart.",
+  "developer": "Saba Group",
+  "year_completed": 2007,
+  "developer_year": "Saba Group (2007) — 37 katlı, 354 daire, JLT Cluster Q. 20 ay gibi rekor sürede tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reserved parking in Saba Tower 2",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "Parking: Limited availability noted as negative (Mia, 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "limited parking cited (Hrayr, 2009)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's very walkable and pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "This is the best dog-friendly community in Dubai... not just one but TWO dog parks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "JLT is pet friendly with neighbourhood restaurants",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Mentions 'roaches' as a negative; 'Uncontrollable mold' cited as primary complaint; water damage (Lisboeta, 2025)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "seepage and dampness in the apartment (Pooja, 2016)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        },
+        {
+          "quote": "perennial leaks in central air-conditioning cooling pipes, water dripping from false ceilings and black moist walls, building management unwilling to take responsibility",
+          "source": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services and lobby",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "24-hour security and key card security access",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        },
+        {
+          "quote": "security is brilliant (Paigon, 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing... lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "lake area is filled with restaurants, gyms and salons... easy access to the metro, Marina and Sheikh Zayed Road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "ground-floor retail (supermarket, restaurants, pharmacy, salons, nursery), near Sheikh Zayed Road with public transportation",
+          "source": "https://www.bayut.com/buildings/saba-tower-2/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — gives JLT a nice community vibe rather than feeling overly touristy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "a community vibe with a mix of nationalities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        },
+        {
+          "quote": "great family friendly and vibrant area",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Küf ve hamamböceği şikayeti",
+      "body": "2025 tarihli sakin yorumu 'kontrolden çıkmış küf' ve 'hamamböceği' ile su hasarından şikayet ediyor; 2016'da da dairede sızıntı ve nem bildirilmiş. 3 kedili hane için kritik risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Merkezi soğutma (A/C) borularında kronik kaçak",
+      "body": "Asma tavandan damlayan su, siyah nemli duvarlar; bina yönetiminin sorumluluk almaktan kaçındığı bildirilmiş.",
+      "source_url": "https://www.expatforum.com/threads/opinions-on-saba-tower-2.82765/"
+    },
+    {
+      "kind": "red",
+      "title": "Gece kamyon gürültüsü ve spor salonu makineleri",
+      "body": "23:30-04:30 ve 06:00-11:30 arası kamyon/korna gürültüsü; spor salonu makineleri kullanım sırasında uyarısız duruyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "JLT ortalamasının üstünde bina kalitesi",
+      "body": "Sakinler binayı 'standartları, işçiliği ve olanakları JLT'deki çoğu kuleden daha iyi' diye övüyor; ağır kapılar, düzgün duvarlar, kuvvetli güvenlik, düşük gürültü.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1718/saba-2-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli, çok canlı mahalle",
+      "body": "Göl kenarı yürüyüş yolu, iki köpek parkı, restoranlar, metro/tramvay yakın; 7/24 resepsiyon ve güvenlik.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-saba-tower-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0762996673584,
+    "lng": 55.14533615112305
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 17,
+    "pf_review_count": 15,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

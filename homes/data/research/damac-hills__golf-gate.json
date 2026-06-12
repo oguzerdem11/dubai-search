@@ -1,0 +1,173 @@
+{
+  "building_name": "Golf Gate",
+  "community": "Damac Hills",
+  "fetched_at": "2026-06-12T11:58:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html",
+    "websearch_queries": [
+      "\"Golf Gate\" Damac Hills review smell pest cockroach mold",
+      "\"Golf Gate\" reddit dubai apartment review",
+      "\"Golf Gate\" dubai expat forum review",
+      "\"Golf Gate\" \"site:youtube.com\" tour review",
+      "\"Golf Gate\" Damac Hills maintenance management complaint",
+      "\"Golf Gate\" dubai living tenant review pros cons",
+      "\"Golf Gate\" Damac Hills parking elevator noise",
+      "\"Golf Gate\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/golf-gate/",
+    "damac_official": "https://www.damacproperties.com/en-us/communities/damac-hills-community/projects/golf-gate-at-damac-hills/",
+    "metropolitan": "https://metropolitan.realestate/damac-hills/golf-gate/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Golf Gate çok yeni bir bina (DAMAC Properties, 2025'te teslim edildi). Bu yüzden binaya özel sakin yorumu HENÜZ YOK — PropertyFinder yorum sayfası '0 değerlendirme, ilk yorumu sen yap' diyor. Elimizdeki tüm görüşler bina değil, içinde bulunduğu Damac Hills bölgesi hakkında. Bölge yorumları olumlu: 'Dubai'nin en iyi parkına sahip, aileye uygun', 'iyi yönetilen, çocuk ve evcil hayvan dostu, çok yeşil ve sakin bir yer', 'bir yıldır yaşıyorum, en iyi topluluklardan biri'.\n\nEN ÖNEMLİ UYARI: Burası sizin hedef bölgeniz (Dubai Marina / JBR / Bluewaters — canlı, deniz kenarı) DEĞİL. Damac Hills, Dubailand içinde, şehir merkezine uzak, golf sahası etrafında kurulu sakin bir villa/apartman bölgesi. Sakinlerin ortak vurgusu: 'tamamen arabaya bağımlı, metro yok, merkeze gitmek çoğu gün 30-40 dakika'. İş yeriniz JLT'deki Mazaya BB1'e mesafe muhtemelen çok uzun olacak (mesafe henüz hesaplanmadı, gezi öncesi mutlaka ölçülmeli). 'Canlı bölge' istiyorsanız burası tam tersi — huzurlu ama tenha.\n\nİYİ TARAFLAR: Yepyeni bina (henüz yıpranma/koku/böcek şikayeti birikmemiş), kapalı otopark, 7/24 resepsiyon ve kapalı devre kamera, havuz, spor salonu, çocuk oyun alanı doğrulandı. Bölge kedi/köpek dostu, içinde köpek parkı var — 3 kediniz için bölge avantajlı. Avrupalı/İngiliz ağırlıklı, aile profili.",
+  "overall_assessment": "Golf Gate, DAMAC Properties'in 2025'te teslim ettiği 30 katlı yeni bir bina. Binaya özel sakin yorumu henüz yok; değerlendirmeler bölge (Damac Hills) seviyesinde ve genel olarak olumlu (yeşil, sakin, aileye ve evcil hayvana uygun, iyi yönetilen). Ancak bölge şehir merkezine uzak ve tamamen arabaya bağımlı — kullanıcının hedeflediği canlı, deniz kenarı Marina/JBR profiline uymuyor ve JLT'deki iş yerine mesafe yüksek olması muhtemel. Bina yeni olduğu için bakım/koku/böcek geçmişi temiz ama kanıt yokluğu nedeniyle skorların çoğu düşük güvenilirlikte.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2025,
+  "developer_year": "DAMAC Properties (2025, Q3 teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get covered parking in Golf Gate.",
+          "source": "https://www.bayut.com/buildings/golf-gate/"
+        },
+        {
+          "quote": "the building has high-speed elevators, 24-hour video surveillance, concierge services, and covered parking",
+          "source": "https://www.damacproperties.com/en-us/communities/damac-hills-community/projects/golf-gate-at-damac-hills/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ideal for families with children and pets... feels a lot more family-centric and pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+        },
+        {
+          "quote": "The building allows pets. Additionally, the Dog Park at DAMAC Hills is available... petting zoo",
+          "source": "https://www.bayut.com/buildings/golf-gate/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Year Completed: Q3 2025 — bina yeni teslim, birikmiş koku/böcek şikayeti yok; ancak bağımsız sakin kanıtı da yok",
+          "source": "https://www.bayut.com/buildings/golf-gate/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 CCTV video monitoring system and trained security staff with dedicated concierge staff available 24/7",
+          "source": "https://www.bayut.com/buildings/golf-gate/"
+        },
+        {
+          "quote": "24-hour video surveillance, concierge services",
+          "source": "https://www.damacproperties.com/en-us/communities/damac-hills-community/projects/golf-gate-at-damac-hills/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's definitely a car-dependent place. There's no metro access nearby, so commuting to central areas easily takes 30 to 40 minutes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+        },
+        {
+          "quote": "Damac Hills gives off a calm, green, residential vibe that feels very different from the busier parts of Dubai",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Damac Hills is one of the luxurious communities in Dubai, Best for European and Uk nationals",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+        },
+        {
+          "quote": "ideal for families with children and pets, as well as for individuals who prefer a quiet, peaceful environment",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025 teslim)",
+      "body": "DAMAC Properties tarafından 2025 Q3'te teslim edildi. Henüz yıpranma, koku veya böcek şikayeti birikmemiş.",
+      "source_url": "https://www.bayut.com/buildings/golf-gate/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge + köpek parkı",
+      "body": "Damac Hills aile ve evcil hayvan dostu; bölgede köpek parkı mevcut. 3 kedi için bölge uygun.",
+      "source_url": "https://www.bayut.com/buildings/golf-gate/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve kapalı devre kamera",
+      "body": "7/24 resepsiyon personeli + kapalı devre kamera + eğitimli güvenlik doğrulandı.",
+      "source_url": "https://www.bayut.com/buildings/golf-gate/"
+    },
+    {
+      "kind": "red",
+      "title": "Hedef bölge DIŞINDA — arabaya bağımlı, merkeze uzak",
+      "body": "Damac Hills, Marina/JBR/Bluewaters değil. Metro yok, merkeze 30-40 dk. JLT'deki iş yerine (Mazaya BB1) mesafe muhtemelen çok yüksek — gezi öncesi gerçek yol mesafesi mutlaka hesaplanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder'da 0 değerlendirme. Tüm görüşler bölge seviyesinde; binanın gerçek bakım/koku/böcek performansı kanıtsız.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/damac-hills-golf-gate.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

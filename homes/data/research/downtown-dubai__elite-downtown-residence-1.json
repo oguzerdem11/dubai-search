@@ -1,0 +1,145 @@
+{
+  "building_name": "Elite Downtown Residence 1",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:39:33Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-elite-downtown-residence-1.html",
+    "websearch_queries": [
+      "\"Elite Downtown Residence 1\" Downtown Dubai review smell pest cockroach mold",
+      "\"Elite Downtown Residence 1\" reddit dubai apartment review",
+      "\"Elite Downtown Residence 1\" dubai expat forum review",
+      "\"Elite Downtown Residence 1\" \"site:youtube.com\" tour review",
+      "\"Elite Downtown Residence 1\" Downtown Dubai maintenance management complaint",
+      "\"Elite Downtown Residence 1\" dubai living tenant review pros cons",
+      "\"Elite Downtown Residence 1\" Downtown Dubai parking elevator noise",
+      "\"Elite Downtown Residence 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Elite Downtown Residence 1, Downtown Dubai'de Burj Khalifa ve Dubai Mall'a yürüme mesafesinde, 2022 başında (10 Şubat 2022) tamamlanmış görece yeni bir bina. Geliştiricisi Triplanet Range Group. 30 katlı, beş kat podyum otoparkı, kadın/erkek ayrı donanımlı spor salonu, açık havuz, 7/24 güvenlik ve resepsiyon (concierge) hizmeti içeriyor.\n\nDikkat edilmesi gereken nokta: PropertyFinder yorum sayfası boş döndü ve bağımsız sakin yorumu, Reddit/forum tartışması veya koku/böcek/küf şikâyeti içeren GÜVENİLİR bir kaynak bulunamadı. Yani bina hakkında olumlu da olumsuz da doğrulanmış sakin geri bildirimi yok — bu bir 'temiz' değil, 'bilgi yok' durumudur. Bina yeni olduğu için ağır bakım/böcek sorunu ihtimali düşük görünse de bu sadece dolaylı sinyal.\n\nKedi/köpek izni binaya özel olarak teyit edilemedi (Downtown Dubai genel olarak evcil hayvan dostu bölge ama bina yönetiminin kuralı ayrıdır). Gezi sırasında bina yönetimine 3 kedi için yazılı izin sorulmalı, çöp/drenaj kokusu koridorlarda kontrol edilmeli ve gerçek aidat/soğutma (chiller) ücretleri öğrenilmeli. Konum canlılık ve ulaşım açısından çok güçlü; eksik olan tek şey sakin deneyimi kanıtı.",
+  "overall_assessment": "Konumu (Downtown Dubai, Burj Khalifa/Dubai Mall yakını) ve yeni yapısı (2022, Triplanet Range Group) ile cazip; olanakları teyitli (5 kat otopark, havuz, spor salonu, 7/24 güvenlik, resepsiyon). Ancak hiçbir bağımsız sakin yorumu bulunamadığı için bakım, koku/böcek ve evcil hayvan kuralları doğrulanamadı — değerlendirme büyük ölçüde 'kanıt eksik' durumunda, gezide yerinde teyit şart.",
+  "developer": "Triplanet Range Group",
+  "year_completed": 2022,
+  "developer_year": "Triplanet Range Group (2022)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Five podium levels dedicated to parking",
+          "source": "https://www.bayut.com/buildings/elite-1-downtown-residence/"
+        },
+        {
+          "quote": "Covered Parking is listed among available amenities",
+          "source": "https://famproperties.com/faqs/elite-downtown-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The completion date of Elite Downtown Residence Dubai is February 10, 2022 (yeni bina, doğrulanmış koku/böcek şikâyeti bulunamadı)",
+          "source": "https://famproperties.com/faqs/elite-downtown-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "round-the-clock security and concierge services available",
+          "source": "https://www.bayut.com/buildings/elite-1-downtown-residence/"
+        },
+        {
+          "quote": "Security services are included in the amenities list",
+          "source": "https://famproperties.com/faqs/elite-downtown-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "located in Downtown Dubai in close proximity to the Burj Khalifa and The Dubai Mall, with shops & cafes on the ground floor",
+          "source": "https://www.bayut.com/buildings/elite-1-downtown-residence/"
+        },
+        {
+          "quote": "Elite Downtown Residence is located in Downtown Dubai",
+          "source": "https://famproperties.com/faqs/elite-downtown-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "premium residential complex with more than 400 luxury residences in Downtown Dubai",
+          "source": "https://metropolitan.realestate/downtown-dubai/elite-downtown-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022)",
+      "body": "10 Şubat 2022'de tamamlandı, geliştirici Triplanet Range Group. Yeni yapı olması ağır bakım/böcek riskini azaltır ancak tek başına garanti değildir.",
+      "source_url": "https://famproperties.com/faqs/elite-downtown-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü konum + olanaklar",
+      "body": "Burj Khalifa ve Dubai Mall'a yürüme mesafesi, 5 kat kapalı otopark, açık havuz, kadın/erkek ayrı spor salonu, 7/24 güvenlik ve resepsiyon.",
+      "source_url": "https://www.bayut.com/buildings/elite-1-downtown-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Sakin yorumu YOK — bilgi boşluğu",
+      "body": "PropertyFinder yorum sayfası boş; bağımsız sakin/forum/Reddit yorumu bulunamadı. Bakım kalitesi, koku/böcek durumu ve evcil hayvan kuralları gezide yerinde teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-elite-downtown-residence-1.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.20 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

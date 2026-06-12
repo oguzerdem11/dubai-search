@@ -1,0 +1,204 @@
+{
+  "building_name": "Marina Pinnacle",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:10:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html",
+    "websearch_queries": [
+      "\"Marina Pinnacle\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Pinnacle\" reddit dubai apartment review",
+      "\"Marina Pinnacle\" dubai expat forum review",
+      "\"Marina Pinnacle\" \"site:youtube.com\" tour review",
+      "\"Marina Pinnacle\" Dubai Marina maintenance management complaint",
+      "\"Marina Pinnacle\" dubai living tenant review pros cons",
+      "\"Marina Pinnacle\" Dubai Marina parking elevator noise",
+      "\"Marina Pinnacle\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Pinnacle (Tiger Tower), Tiger Properties'in 2011'de bitirdiği 73 katlı yüksek bir kule. PropertyFinder yorum sitesinde 4.1/5 görünse de (sadece 12 değerlendirme), bağımsız yorum sitesi flatreviews.com'da 25 değerlendirmeyle ortalama yalnızca 2.7/5 — yani gerçek sakin deneyimi çok daha kötü. Konum mükemmel: Marina Walk, iki tramvay durağı, metro ve marketler hemen yanıbaşında; bina dışından 30 saniyede taksi bulunuyor.\n\nAncak bu bina sizin için elenmeli. İki ölü sebep var: Birincisi, böcek ve küf sorunu ağır — sakinler 'Hamamböceği istilası, kaç kez ilaçlama yaptırsam da geri geliyorlar' (2020), 'taşındığımdan beri ciddi küf sorunu, giderek kötüleşiyor' (2014), 'her yer küf, bir hafta önce küfün üstüne boya çektiler' (2014) diyor. Koridorlarda çöp kokusu sürekli şikayet konusu: 'koridorlarda mide bulandıran çöp kokusu', 'çöp odası ve bacası kötü günlerde tüm binayı kokutuyor.' Üç kedili bir ev için bu kabul edilemez. İkincisi, bina kedi/köpek izinli DEĞİL (Bayut bina rehberi açıkça 'pet-friendly değil' diyor).\n\nEk riskler: Asansörler sık bozuluyor — 'üst katların asansörleri bir yıldan fazladır çalışmıyor' (2016), 'asansörler şaka gibi.' Otopark çok küçük: 'gördüğüm en küçük otopark, SUV'un varsa iyi şoför olsan iyi olur', misafir otoparkı yok. Bir sakin lobide 'şüpheli işlerle uğraşan tipler takılıyor' diyor. Yeni yönetimin sorunları çözdüğünü söyleyen birkaç olumlu yorum var ama küf/böcek/koku şikayetleri 2020'ye kadar sürüyor.",
+  "overall_assessment": "Konum açısından Dubai Marina'nın canlı, yürünebilir kalbinde ve ulaşım çok kolay; ancak bina kalite olarak zayıf: ağır küf ve hamamböceği istilası, koridorlarda çöp kokusu, sık bozulan asansörler ve dar otopark. En kritik olarak bina kedi/köpek izinli değil. Üç kedili hane ve sıfır koku/böcek toleransı kuralı gereği bu bina elenir.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "no guest parking ... lifts often brake",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        },
+        {
+          "quote": "tiniest Car Park ever. if u have an SUV u better be a good driver (Osama, Jun 2017)",
+          "source": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+        },
+        {
+          "quote": "Three dedicated parking levels with one space per apartment. Visitor parking available roadside.",
+          "source": "https://www.bayut.com/buildings/marina-pinnacle/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Pinnacle is not a pet-friendly residential building.",
+          "source": "https://www.bayut.com/buildings/marina-pinnacle/"
+        },
+        {
+          "quote": "Emaar Buildings such as Marina Promenade, Quays and Park Island allow pets ... but not all buildings accept pets",
+          "source": "https://dubaimarinalife.com/guide-to-pet-ownership-rules-and-facilities-in-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Roaches infestations, no matter how many times I called exterminators, they come back; Foul smell in the corridors (Shassah, Aug 2020)",
+          "source": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+        },
+        {
+          "quote": "severe mould problems since I moved in and it's steadily getting worse (Cathy, Nov 2014); mold everywhere, just a week ago they painted on top of the mold (Jessica, Oct 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+        },
+        {
+          "quote": "Residents refuse to put their garbage down the chute, resulting in cockroaches; Rubbish room and chute smells out the building on a bad day",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "warmly welcomed by reception security they are very professional and very quick to solve the issues",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        },
+        {
+          "quote": "clean high rise, good secured and a chill building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Nearby to 2 tram stations and Marina walk with pretty chill cafés and restaurants as well as 5-6 supermarkets. The best part you get a cab in less than 30 seconds outside your building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There are a lot of dodgy people from un-reputable professions hanging out in the lobby.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği istilası ve küf",
+      "body": "Sakinler tekrarlayan hamamböceği istilası ve giderek kötüleşen küf sorunu bildiriyor; küfün üstüne boya çekildiği aktarılıyor. Üç kedili ev için ciddi sağlık riski.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koridorlarda çöp kokusu",
+      "body": "Çöp odası ve çöp bacası kötü günlerde tüm binayı kokutuyor; koridorlarda sürekli mide bulandıran çöp kokusu şikayeti var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izinli değil",
+      "body": "Bayut bina rehberi binanın pet-friendly olmadığını açıkça belirtiyor. Üç kedi için eleyici.",
+      "source_url": "https://www.bayut.com/buildings/marina-pinnacle/"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör arızaları",
+      "body": "Üst katların asansörleri bir yıldan fazla çalışmadı; sakinler asansörlerin sık bozulduğunu ve tamirin uzun sürdüğünü söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Dar otopark, misafir otoparkı yok",
+      "body": "Otopark çok dar; SUV park etmek zor, misafir otoparkı bulunmuyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4572/marina-pinnacle-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve ulaşım",
+      "body": "İki tramvay durağı, metro, Marina Walk, kafeler ve 5-6 market yürüme mesafesinde; bina önünde 30 saniyede taksi bulunuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon/güvenlik olumlu",
+      "body": "Birkaç sakin resepsiyon ve güvenlik personelini profesyonel ve yardımsever buluyor; binayı temiz ve güvenli tanımlayanlar var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-pinnacle.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.088605880737305,
+    "lng": 55.14820861816406
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.833,
+    "scores_mean": 2.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Tiger Properties",
+  "developer_evidence": "Location: Dubai Marina\n*   Developer: Tiger Properties\n*   Date of completion: 2011\n*   Number",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/marina-pinnacle/",
+  "year_completed": 2011,
+  "year_evidence": "lding by Tiger Properties was completed in 2011. \n\nThe high-rise residential",
+  "developer_year": "Tiger Properties (2011)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.817269Z"
+}

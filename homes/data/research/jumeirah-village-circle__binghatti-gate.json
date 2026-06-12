@@ -1,0 +1,170 @@
+{
+  "building_name": "Binghatti Gate",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html",
+    "websearch_queries": [
+      "\"Binghatti Gate\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Gate\" reddit dubai apartment review",
+      "\"Binghatti Gate\" dubai expat forum review",
+      "\"Binghatti Gate\" \"site:youtube.com\" tour review",
+      "\"Binghatti Gate\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Gate\" dubai living tenant review pros cons",
+      "\"Binghatti Gate\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Gate\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Binghatti Gate, JVC bölgesinde Binghatti firmasının yaptığı, 2022'de tamamlanmış 132 daireli yeni bir bina. Daireler 1 ve 2 yatak odalı; bina turuncu desenli modern tasarımıyla biliniyor. Resepsiyon 7/24 açık, kapalı otopark var (her daireye en az bir park yeri), havuz, jakuzi, spor salonu, çocuk oyun alanı ve kapalı devre kamera güvenliği mevcut.\n\nSakin yorumları karışık. Bir kiracı 'harika bir deneyim, tasarım modern ve bakımlı, personel hep yardımcı, kesinlikle tavsiye ederim' demiş. Ancak başka yorumlarda 'düşük inşaat kalitesi ve giderilemeyen nem sorunu, sağlıklı bir yaşam alanı değil' şikayeti ve artan bina yönetim aidatları nedeniyle kira yenilemeyenler var. Nem/sağlık şikayeti gezide mutlaka kontrol edilmeli (banyo ve duvar köşelerinde küf, rutubet kokusu).\n\nBölge (JVC) genel olarak sakin, yeşil, yürüyüşe uygun ve kedi/köpek dostu olarak öne çıkıyor; Circle Mall ve marketler içeride. En büyük dezavantaj giriş-çıkışlardaki yoğun saat trafiği ve toplu taşımanın zayıf olması — araba kullananlar için uygun. Mazaya BB1 (JLT) iş yerine JVC mesafe olarak yakın.",
+  "overall_assessment": "Binghatti Gate, 2022 yapımı yeni bir bina olarak modern tasarım, kapalı otopark, 7/24 resepsiyon ve tam olanak seti sunuyor; bölgesi (JVC) yeşil, sakin ve evcil hayvan dostu. Ancak bazı sakinlerin dile getirdiği 'giderilemeyen nem' ve düşük inşaat kalitesi şikayeti ile yükselen aidatlar dikkat gerektiriyor. Bina özelinde doğrulanmış böcek/koku verisi bulunamadı; nem sorunu gezide bizzat kontrol edilmeli.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2022,
+  "developer_year": "Binghatti Developers (2022 tamamlandı; 2020'de başlatıldı, Ocak 2022'de teslim — Bayut 9 kat / 132 daire diyor).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can use the two podium levels for parking in Binghatti Gate, with each residential unit getting at least one parking space.",
+          "source": "https://www.bayut.com/buildings/binghatti-gate-jvc/"
+        },
+        {
+          "quote": "covered parking",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-binghatti-gate"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots, and it just makes day-to-day life nicer ... the community is well-served (JVC area)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+        },
+        {
+          "quote": "JVC embraces a pet-friendly outlook ... Residents need to secure written approval from the landlord or building management before bringing a pet, as not all units are officially pet-friendly.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "low construction quality and humidity issues that residents say cannot or won't be fixed, with concerns about it not being healthy to live there",
+          "source": "https://www.lived.ae/property/binghatti-corner"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A waiting area and desk service staff are available 24/7",
+          "source": "https://www.bayut.com/buildings/binghatti-gate-jvc/"
+        },
+        {
+          "quote": "24/7 CCTV video monitoring and trained security staff",
+          "source": "https://www.bayut.com/buildings/binghatti-gate-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming ... how green and walkable it is. There's a park almost every kilometre ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+        },
+        {
+          "quote": "Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + tam olanak",
+      "body": "2022 yapımı; kapalı otopark (her daireye ≥1 yer), havuz, jakuzi, spor salonu, çocuk oyun alanı, 7/24 resepsiyon ve kapalı devre kamera güvenliği.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-gate-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "Nem / inşaat kalitesi şikayeti",
+      "body": "Bazı sakinler 'giderilemeyen nem sorunu ve düşük inşaat kalitesi, sağlıklı bir yaşam alanı değil' demiş. Gezide banyo/duvar köşelerinde küf ve rutubet kokusu kontrol edilmeli.",
+      "source_url": "https://www.lived.ae/property/binghatti-corner"
+    },
+    {
+      "kind": "red",
+      "title": "Artan bina aidatları",
+      "body": "Yükselen yönetim aidatları nedeniyle bazı kiracıların yenileme yapmadığı belirtilmiş.",
+      "source_url": "https://www.lived.ae/property/binghatti-corner"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Yoğun saatlerde JVC giriş/çıkışları sıkışıyor, toplu taşıma zayıf — araba kullananlar için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-gate.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.062414169311523,
+    "lng": 55.19932174682617
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/binghatti-developers\">Binghatti Developers</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/binghatti-gate",
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

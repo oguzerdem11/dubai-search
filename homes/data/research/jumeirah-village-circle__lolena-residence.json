@@ -1,0 +1,173 @@
+{
+  "building_name": "Lolena Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:06:24Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html",
+    "websearch_queries": [
+      "\"Lolena residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Lolena residence\" reddit dubai apartment review",
+      "\"Lolena residence\" dubai expat forum review",
+      "\"Lolena residence\" \"site:youtube.com\" tour review",
+      "\"Lolena residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Lolena residence\" dubai living tenant review pros cons",
+      "\"Lolena residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Lolena residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Lolena Residence, Jumeirah Village Circle bölgesinde 5 katlı küçük bir bina. Al Masarat Real Estate yaptı, Temmuz 2019'da tamamlandı — yani görece yeni bir bina. Bu binaya özel sakin yorumu neredeyse hiç yok (PropertyFinder yorum sitesinde sadece 6 yorum var, hepsi bina hakkında değil genel bölge hakkında). Yani bina içi bakım, koku veya böcek konusunda kesin bir kanıtımız yok; bunlar gezide bizzat kontrol edilmeli.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, yeşil, yürünebilir, parkları çok, kedi/köpek dostu, içinde Circle Mall ve marketler (Nesto) var, her şey elinizin altında. En büyük şikayet giriş-çıkıştaki trafik (sabah-akşam yoğun saatlerde) ve bölgedeki sürekli inşaat gürültüsü. Bir sakin 'evler ödenen kiraya göre çok küçük, bölge pahalılaştı, taşınmayı düşünüyorum' demiş.\n\nİyi tarafı: bina yeni (2019), bina yönetimi kedi/köpeğe izin veriyor, bodrum otoparkı var, havuz/spor salonu/jakuzi/buhar odası ve 7/24 resepsiyon-güvenlik ile kapalı devre kamera mevcut. İş yerine (Mazaya BB1, JLT) JVC'den araçla makul mesafede. Riskli tarafı: binaya özel hiç yorum olmaması — gerçek bakım kalitesini ve böcek/koku durumunu göremiyoruz, gezide mutlaka teyit gerekli.",
+  "overall_assessment": "Lolena Residence, JVC District 12'de 2019'da Al Masarat Real Estate tarafından tamamlanmış 5 katlı yeni bir bina; havuz, spor salonu, jakuzi, buhar odası, 7/24 resepsiyon-güvenlik, kapalı devre kamera ve bodrum otoparkı sunuyor, kedi/köpeğe izin veriyor. Binaya özel sakin yorumu bulunamadı (sadece JVC bölge yorumları var: sakin, yeşil, yürünebilir ama giriş-çıkış trafiği ve inşaat gürültüsü şikayetli), bu yüzden bakım ve böcek/koku durumu kanıtsız ve gezide bizzat doğrulanmalı.",
+  "developer": "Al Masarat Real Estate",
+  "year_completed": 2019,
+  "developer_year": "Al Masarat Real Estate (2019)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Basement parking available; dedicated spots to residents.",
+          "source": "https://www.bayut.com/buildings/lolena-residence/"
+        },
+        {
+          "quote": "Basement car parking available (individual units note 'Yes' for parking).",
+          "source": "https://propsearch.ae/dubai/lolena-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Lolena Residence.",
+          "source": "https://www.bayut.com/buildings/lolena-residence/"
+        },
+        {
+          "quote": "JVC: loads of dog-friendly spots, pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Building guide contains no resident testimonials mentioning pest problems, cockroaches, mold, or odors.",
+          "source": "https://www.bayut.com/buildings/lolena-residence/"
+        },
+        {
+          "quote": "Bina yeni (Temmuz 2019 tamamlandı); binaya özel böcek/koku şikayeti kaydı bulunamadı.",
+          "source": "https://propsearch.ae/dubai/lolena-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service; CCTV security cameras.",
+          "source": "https://www.bayut.com/buildings/lolena-residence/"
+        },
+        {
+          "quote": "Swimming pool, gymnasium, Jacuzzi, steam and sauna room, basement car parking and 24-hour security.",
+          "source": "https://propsearch.ae/dubai/lolena-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is around you... Circle Mall is super convenient, Nesto is great for groceries, plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html"
+        },
+        {
+          "quote": "Self-contained: shops, cafés, and recreational facilities all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-lolena-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some calm and peaceful, ideal for families; warm, safe and friendly neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2019)",
+      "body": "Al Masarat Real Estate tarafından Temmuz 2019'da tamamlandı, 5 katlı; eski bina kaynaklı yıpranma riski düşük.",
+      "source_url": "https://propsearch.ae/dubai/lolena-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina yönetimi evcil hayvana izin veriyor — 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/lolena-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar tam",
+      "body": "Havuz, spor salonu, jakuzi, buhar/sauna, 7/24 resepsiyon-güvenlik, kapalı devre kamera, bodrum otoparkı.",
+      "source_url": "https://propsearch.ae/dubai/lolena-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok",
+      "body": "PropertyFinder yorum sitesinde binaya özel sakin yorumu yok (sadece 6 bölge yorumu). Bakım ve böcek/koku durumu kanıtsız — gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Bölge sakinleri sabah-akşam yoğun saatlerde giriş-çıkış trafiğinden ve sürekli inşaat gürültüsünden şikayetçi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lolena-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.057252883911133,
+    "lng": 55.21430206298828
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

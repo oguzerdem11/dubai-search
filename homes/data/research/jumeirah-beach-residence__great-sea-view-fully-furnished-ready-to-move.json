@@ -1,0 +1,128 @@
+{
+  "building_name": "Great Sea View | Fully Furnished | Ready to Move",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:29:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-great-sea-view-fully-furnished-ready-to-move.html",
+    "websearch_queries": [
+      "\"Great Sea View | Fully Furnished | Ready to Move\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" reddit dubai apartment review",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" dubai expat forum review",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" \"site:youtube.com\" tour review",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" dubai living tenant review pros cons",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" Jumeirah Beach Residence parking elevator noise",
+      "\"Great Sea View | Fully Furnished | Ready to Move\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — bu kayıt gerçek bir bina değil. 'Great Sea View | Fully Furnished | Ready to Move' bir emlak ilanının reklam başlığı; yanlışlıkla bina adı olarak kaydedilmiş. PropertyFinder yorum sayfası boş döndü (bu isimde bir bina yok) ve web aramalarında da yalnızca genel JBR ilanları çıktı, bu isimle eşleşen bir kule bulunamadı.\n\nJumeirah Beach Residence (JBR) altı ayrı konut bloğundan oluşur: Shams, Amwaj, Rimal, Bahar, Sadaf ve Murjan. Bu ilanın hangi kulede olduğu başlıktan anlaşılmadığı için otopark, kedi/köpek izni, koku/böcek, resepsiyon gibi BİNA-ÖZELİNDEKİ kriterler kanıtlı puanlanamaz — bunlar boş (null) bırakıldı.\n\nGenel olarak JBR; deniz kenarında, The Walk ve The Beach yaya bölgeleriyle Dubai'nin en canlı ve hareketli sahil topluluklarından biridir. Restoran, kafe, plaj ve mağaza yoğunluğu yüksektir; karma uluslararası bir kitle ve turist trafiği barındırır. Ancak bu listeyi değerlendirmek için ÖNCE ilanın hangi JBR kulesinde olduğu (Sadaf 3, Rimal 5 gibi) tespit edilmeli, sonra o kule özelinde yeniden araştırma yapılmalı.",
+  "overall_assessment": "Kayıt bir bina değil, bir ilan başlığı olduğu için bina düzeyinde değerlendirme yapılamadı. Yalnızca topluluk (JBR) bilgisi kanıtlıdır: Dubai Properties Group geliştirmesi, ana teslim 2010 (ilk faz 2007), altı konut bloğu (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan), sahil hattında yüksek canlılık. Doğru değerlendirme için ilanın spesifik kulesi belirlenip o kule için araştırma tekrarlanmalı.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties Group — JBR topluluğu (ilk faz 2007, tam teslim 2010). Not: bu, JBR ana topluluğunun geliştiricisi ve teslim yılıdır; ilanın hangi spesifik kuleye ait olduğu tespit edilemediği için kule-özelindeki teslim yılı bilinmiyor.",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR offers quick access to Jumeirah beach and luxury restaurants and clubs, with sea side views; it sits directly on the Arabian Gulf with easy access to a 1.7km stretch of beach.",
+          "source": "https://www.propertyfinder.ae/en/buy/dubai/properties-for-sale-jumeirah-beach-residence.html"
+        },
+        {
+          "quote": "Jumeirah Beach Residence is a 1.7 km long waterfront community on the coast of the Persian Gulf, containing 40 towers (35 residential, 5 hotels).",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "JBR area guide: lifestyle, infrastructure & attractions — beachfront promenade (The Walk/The Beach) with restaurants, cafes and retail.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is a residential development with six residential blocks (Shams, Amwaj, Rimal, Bahar, Sadaf, Murjan); a mixed upscale waterfront community popular with expats, families and tourists.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "Jumeirah Beach Residence Dubai area guide — neighbourhood overview, demographics and lifestyle.",
+          "source": "https://www.drivenproperties.com/dubai-properties-areas/jumeirah-beach-residence"
+        },
+        {
+          "quote": "JBR overview and lifestyle — upscale beachfront living attracting professionals and families.",
+          "source": "https://www.propertystellar.com/communities/dubai/jumeirah-beach-residence-jbr"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina adı geçersiz — ilan başlığı",
+      "body": "Bu kayıt gerçek bir bina değil; 'Great Sea View | Fully Furnished | Ready to Move' bir emlak ilanının reklam başlığı. PropertyFinder yorum sayfası boş döndü, bu isimde bina yok. Hangi JBR kulesi olduğu tespit edilemiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-great-sea-view-fully-furnished-ready-to-move.html"
+    },
+    {
+      "kind": "green",
+      "title": "JBR — canlı sahil topluluğu",
+      "body": "Jumeirah Beach Residence, deniz kenarında The Walk/The Beach yaya bölgeleriyle Dubai'nin en hareketli sahil topluluklarından; yüksek restoran/kafe/plaj yoğunluğu.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

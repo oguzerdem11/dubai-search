@@ -1,0 +1,169 @@
+{
+  "building_name": "Le Grand Chateau",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:33:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html",
+    "websearch_queries": [
+      "\"Le Grand Chateau\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Le Grand Chateau\" reddit dubai apartment review",
+      "\"Le Grand Chateau\" dubai expat forum review",
+      "\"Le Grand Chateau\" \"site:youtube.com\" tour review",
+      "\"Le Grand Chateau\" Jumeirah Village Circle maintenance management complaint",
+      "\"Le Grand Chateau\" dubai living tenant review pros cons",
+      "\"Le Grand Chateau\" Jumeirah Village Circle parking elevator noise",
+      "\"Le Grand Chateau\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina, özellikle 3 kedili bir hane için ciddi risk taşıyor. Bir sakin yorumu binada (B110 dairesi mutfağında) yüzlerce hamamböceği bulduğunu, ilaçlamaya rağmen firmanın 'tam temizlenmesi aylar sürer' dediğini anlatıyor. Aynı yorumda otoparkta her yere sızan su kaçağı, uzun süre kapalı kalan havuz ve ortak alanlarda kötü koku ile havuz/spor salonu tarafında klima olmaması da şikayet ediliyor. Koku ve böcek bizim için en katı eleme kriteri olduğundan bu sinyaller tek başına yeterince ağır.\n\nİkinci büyük sorun evcil hayvan politikası: bulgulara göre binada bina yönetimi özel izin vermedikçe evcil hayvan yasak (sadece engelli rehber/hizmet köpeklerine istisna). 3 kedili bir hane için bu doğrudan eleyici bir engel; taşınmadan önce yazılı bina yönetimi onayı alınmadan asla sözleşme imzalanmamalı.\n\nOlumlu tarafta: bina Al Fara'a Properties tarafından 2014'te bitirilmiş, 5 katlı alçak yoğunluklu bir kompleks; kapalı sakin otoparkı, havuz, spor salonu, 7/24 resepsiyon ve güvenlik (kapalı devre kamera) olanakları var ve daireler 'geniş' diye övülüyor. Bölge (JVC) yeşil, yürünebilir, parklı ve Circle Mall ile market/kafe açısından çok canlı. Ama bina içi koku/böcek ve evcil hayvan engeli, konumun ve olanakların avantajını gölgeliyor.",
+  "overall_assessment": "Le Grand Chateau, JVC'de Al Fara'a Properties'in 2014'te tamamladığı 5 katlı düşük yoğunluklu bir kompleks (185 daire + 15 dört yatak odalı villa). Olanaklar geniş (havuz, spor salonu, spa, tenis/squash kortu, 7/24 resepsiyon, kamera güvenliği, kapalı otopark) ve bölge canlı/yürünebilir. Ancak sakin geri bildirimleri arasında binada ciddi hamamböceği istilası, otopark su sızıntısı, uzun kapalı kalan havuz ve ortak alanda kötü koku gibi ağır şikayetler var; ayrıca evcil hayvanlar bina yönetimi özel izni olmadan yasak görünüyor. 3 kedili hane için hem koku/böcek hem de pet politikası açısından yüksek riskli.",
+  "developer": "Al Fara'a Properties",
+  "year_completed": 2014,
+  "developer_year": "Al Fara'a Properties (2014) — 16. yüzyıl Fransız Loire Vadisi şatolarından esinlenmiş, 5 katlı alçak yoğunluklu kompleks (185 daire + 15 villa).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking in Le Grand Chateau Dubai is reserved for residents.",
+          "source": "https://www.bayut.com/buildings/le-grand-chateau/"
+        },
+        {
+          "quote": "Residents reported leaks in the parking with infiltration everywhere.",
+          "source": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No pets are allowed at Le Grand Chateau unless specifically permitted by the juristic office, with exceptions only for service or guide dogs for persons with disabilities.",
+          "source": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One resident reported finding hundreds of cockroaches in the kitchen of unit B110, and despite pest control treatment, the company indicated it would take months to fully resolve the infestation.",
+          "source": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+        },
+        {
+          "quote": "Common areas reportedly smell bad and lack air conditioning in most common areas toward the pool and gym.",
+          "source": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour maintenance and concierge services are available; gated community with guards and CCTV surveillance.",
+          "source": "https://www.bayut.com/buildings/le-grand-chateau/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... so many food options... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html"
+        },
+        {
+          "quote": "It's green and walkable. There's a park almost every kilometre, loads of dog-friendly spots... The parks have also been upgraded recently, with basketball courts, padel, cricket nets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... Some districts are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html"
+        },
+        {
+          "quote": "The houses are way too small for the rent they are charging... it's become an extremely expensive area to live in. I am planning to leave.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği istilası (B110 mutfağı)",
+      "body": "Bir sakin, daire mutfağında yüzlerce hamamböceği bulduğunu, ilaçlamaya rağmen firmanın tam temizliğin aylar süreceğini söylediğini aktarıyor. 3 kedili hane için yüksek risk.",
+      "source_url": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su sızıntısı + kapalı havuz + kötü koku",
+      "body": "Aynı sakin otoparkta her yere sızan su kaçağı, sözleşme süresince uzun kapalı kalan havuz ve ortak alanlarda kötü koku ile havuz/spor salonu tarafında klima olmamasından şikayet ediyor.",
+      "source_url": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (özel izin gerekli)",
+      "body": "Bulgulara göre bina yönetimi özel izin vermedikçe evcil hayvan yasak; sadece engelli rehber/hizmet köpeklerine istisna. 3 kedi için eleyici engel.",
+      "source_url": "https://emiratesbz.com/dubai/le-grand-chateau-jumeirah-village-circle-6769"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş daireler + zengin olanaklar",
+      "body": "Sakinler dairelerin geniş olduğunu söylüyor. Bina havuz, spor salonu, spa, tenis/squash kortu, 7/24 resepsiyon ve kamera güvenliği sunuyor.",
+      "source_url": "https://www.bayut.com/buildings/le-grand-chateau/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı ve yürünebilir bölge (JVC)",
+      "body": "JVC yeşil, parklı, yürünebilir; Circle Mall, marketler ve çok sayıda kafe/restoran yakında. Bölge ailelere uygun ve güvenli bulunuyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-le-grand-chateau.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06401824951172,
+    "lng": 55.20750427246094
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.833,
+    "scores_mean": 2.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

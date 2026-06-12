@@ -1,0 +1,176 @@
+{
+  "building_name": "Indigo Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T19:34:48Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-furnished-2br-indigo-tower-jlt-szr-marina-view.html",
+    "websearch_queries": [
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" reddit dubai apartment review",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" dubai expat forum review",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" \"site:youtube.com\" tour review",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" dubai living tenant review pros cons",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" Jumeirah Lake Towers parking elevator noise",
+      "\"Furnished 2BR | Indigo Tower JLT | SZR & Marina View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 13
+  },
+  "pf_breakdown": {
+    "maintenance": 3.9,
+    "staff_security": 4.5,
+    "gym_pool": 4.3,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 4.2,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.8
+  },
+  "recommendation": "Indigo Tower, Sheikh Zayed Yolu üzerindeki JLT (Jumeirah Lake Towers) bölgesinde, Cluster D denilen ada grubunda, 35 katlı karma kullanımlı (hem ofis hem konut) bir bina. Metro durağına (DMCC) yürüme 5 dakika, çevrede kafeler ve göl manzarası var. PropertyFinder yorum sitesinde 13 değerlendirmeden ortalama 4.1/5 almış; sakinler bölgeyi canlı, aileye uygun ve güvenli buluyor, havuz/jakuzi/spor salonu gibi olanaklardan memnunlar. Resepsiyon (7/24) ve güvenlik puanı yüksek (4.5/5).\n\nAncak DİKKAT edilmesi gereken ciddi noktalar var. Bağımsız yorum sitesi flatreviews'de bir kiracı (Jane, İtalya) dairesine 'arada bir geri gelen kötü koku', dışarıdaki borulardan su sızıntısı, mutfak ve banyoda kötü işçilik (alçıpan üstünde delikler) ve yetersiz soğutma sistemi şikayeti yazmış; bozulan soğutma motorunun değişimi 2 hafta sürmüş. Web aramasında ayrıca bir sakinin '3 kez ilaçlama yaptırdığı halde hamamböceklerinin geri geldiğini ve taşınmak istediğini' söylediği aktarılıyor. Bakım puanı da diğer kategorilere göre düşük (3.9/5). 3 kediniz olduğu için koku ve böcek riski sizin önceliğiniz; bu yüzden bu bina yüksek riskli kategoride.\n\nÖzetle: konum ve olanaklar iyi, çoğu yorum olumlu, ama tekrar eden koku + sızıntı + hamamböceği şikayetleri 3 kedili bir hane için kabul edilemez seviyede risk taşıyor. Gezide mutlaka daire içinde drenaj/lavabo kokusunu kontrol edin ve binanın güncel ilaçlama programını bina yönetimine teyit ettirin.",
+  "overall_assessment": "Indigo Tower (JLT Cluster D, 2008) konum, metro yakınlığı ve olanaklar açısından güçlü; PropertyFinder'da 4.1/5 ve güvenlik/resepsiyon puanları yüksek. Fakat bağımsız kaynaklarda belgelenmiş tekrar eden kötü koku, su sızıntısı ve ısrarlı hamamböceği şikayetleri ve görece düşük bakım puanı (3.9), koku/böcek hassasiyeti olan bir hane için bu binayı riskli kılıyor.",
+  "developer": "Indigo Group (Jumeirah Properties Investments Ltd)",
+  "year_completed": 2008,
+  "developer_year": "Indigo Group / Jumeirah Properties Investments Ltd (2008). Not: bazı kaynaklarda 'Emirates Property Investments' olarak da geçiyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Indigo Tower has 300 covered parking spaces available; residential units come with allotted parking slots, while visitors park outside.",
+          "source": "https://www.bayut.com/buildings/indigo-tower/"
+        },
+        {
+          "quote": "Guest Parking: 3.8/5 (kategori puanı)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        },
+        {
+          "quote": "Parking: Yes (mentioned in transaction records for residential and commercial units).",
+          "source": "https://propsearch.ae/dubai/indigo-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Indigo Tower is located in a pet-friendly community. However, residents should check with landlords about the policy for their unit.",
+          "source": "https://www.bayut.com/buildings/indigo-tower/"
+        },
+        {
+          "quote": "Wei L.: 'best dog-friendly communities in Dubai' with walking paths and dog parks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Jane (Italy): 'bad smell manages to come back in my apartment every now and then'; ayrıca dış borulardan su sızıntısı.",
+          "source": "https://flatreviews.com/dubai/reviews/4588/indigo-tower-resident-reviews"
+        },
+        {
+          "quote": "One resident reported having pest control come 3 times with cockroaches continuing to return, expressing the desire to move out.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        },
+        {
+          "quote": "Maintenance: 3.9/5 (kategori puanı, diğer kriterlerin altında).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service; well-designed lobby; multiple high-speed elevators (6 total).",
+          "source": "https://www.bayut.com/buildings/indigo-tower/"
+        },
+        {
+          "quote": "Staff/Security: 4.5/5 (kategori puanı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Abhay M.: 'lively and safe neighborhood feel' with good evening atmosphere; Alson D.: 'perfect wholesome living experience' with community vibe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        },
+        {
+          "quote": "Located a 5-minute walk from DMCC Metro Station with access to best cafes.",
+          "source": "https://www.bayut.com/buildings/indigo-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parul C.: JLT 'great family friendly and vibrant'.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+        },
+        {
+          "quote": "Wei L.: 'best dog-friendly communities in Dubai'.",
+          "source": "https://flatreviews.com/dubai/reviews/4588/indigo-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tekrar eden koku ve hamamböceği şikayeti",
+      "body": "Bir kiracı dairesine arada bir geri gelen kötü koku bildirmiş; başka bir sakin 3 kez ilaçlama yaptırdığı halde hamamböceklerinin geri geldiğini söylemiş. 3 kedili hane için yüksek risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4588/indigo-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Su sızıntısı ve yetersiz soğutma",
+      "body": "Dış borulardan su sızıntısı, mutfak/banyoda kötü işçilik (alçıpan üstünde delikler) ve yetersiz soğutma sistemi; bozulan soğutma motorunun değişimi 2 hafta sürmüş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4588/indigo-tower-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve güçlü güvenlik",
+      "body": "7/24 resepsiyon hizmeti, yüksek güvenlik puanı (4.5/5), iyi tasarlanmış lobi ve 6 hızlı asansör. Kurye/paket teslimi için elverişli.",
+      "source_url": "https://www.bayut.com/buildings/indigo-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı konum, metroya yürüme mesafesi",
+      "body": "DMCC metro durağına 5 dakika yürüme, çevrede kafeler ve göl manzarası; aileye uygun ve canlı bölge yorumları.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-d-indigo-tower.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.929,
+    "scores_mean": 3.833,
+    "pf_mean": 4.071,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 15,
+    "pf_review_count": 13,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

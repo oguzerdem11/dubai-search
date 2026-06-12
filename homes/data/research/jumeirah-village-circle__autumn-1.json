@@ -1,0 +1,201 @@
+{
+  "building_name": "Autumn 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:05:46Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-autumn-1.html",
+    "websearch_queries": [
+      "\"Autumn 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Autumn 1\" reddit dubai apartment review",
+      "\"Autumn 1\" dubai expat forum review",
+      "\"Autumn 1\" \"site:youtube.com\" tour review",
+      "\"Autumn 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Autumn 1\" dubai living tenant review pros cons",
+      "\"Autumn 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Autumn 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Autumn 1, Jumeirah Village Circle bölgesindeki 'Seasons Community' adlı 8 alçak binalı (5 katlı) sitenin sonbahar kümesinin bir parçası. Bağımsız yorum sitesinde (FlatReviews) genel puan 3/5 (9 değerlendirme) — yani orta. Sakinler binayı sakin, yeşil ve yürünebilir buluyor; bekar ve çocuksuz çiftler için fiyat/m² açısından iyi değer diyorlar. Güvenlik birçok yorumda 'mükemmel' ve 'çok güvenli' olarak övülüyor.\n\nDikkat edilmesi gereken noktalar: Bir sakin (2015) inşaat kalitesini eleştirmiş — 'tıkalı ana giderler, bozuk tuvaletler' ve bina yönetiminin daire içi tamiratları yapmaktan kaçındığını söylemiş. Birden fazla sakin ses yalıtımının zayıf olduğundan, komşu çocuk seslerinin duyulduğundan şikayet etmiş. Otopark her daireye en az bir yer veriyor ama misafir otoparkı kısıtlı.\n\nKedi/köpek izinli olması (birden fazla kaynakta teyitli) 3 kedili haneniz için önemli artı. Ancak bölge çok sakin/banliyö tipi — Marina'nın canlı havasını istiyorsanız JVC daha durgun kalır. Gezide drenaj/gider kokusunu ve ses yalıtımını mutlaka test edin.",
+  "overall_assessment": "Autumn 1 (Seasons Community), JVC'de Ishraqah tarafından geliştirilmiş 2013-2014 tamamlanma tarihli, 5 katlı alçak binalardan oluşan kedi/köpek izinli bir site. Güvenlik ve sessizlik öne çıkan artıları; zayıf ses yalıtımı, eski bir inşaat-kalitesi/gider tıkanıklığı şikayeti ve kısıtlı misafir otoparkı ise dezavantajları. Bağımsız puan 3/5 ile orta seviyede; bekar/çift için iyi değer ama canlı bölge arayan biri için durgun.",
+  "developer": "Ishraqah Development Ltd",
+  "year_completed": 2013,
+  "developer_year": "Ishraqah Development Ltd (Seasons Development Ltd iştiraki), tamamlanma yaklaşık 2013-2014",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Underground parking in Autumn Cluster is available for residents. Each unit gets at least one parking space.",
+          "source": "https://www.bayut.com/buildings/autumn/"
+        },
+        {
+          "quote": "Klara (May 2015): Not enough parking spaces, only one pass per apartment",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "Building includes basement parking",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The complex is pet-friendly, allowing residents to keep animals.",
+          "source": "https://www.bayut.com/buildings/autumn/"
+        },
+        {
+          "quote": "Pet friendly, quiet place, and nice neighborhood.",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "green and walkable area with a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pests/Odors/Mold: No mentions in any of the 9 resident reviews",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "Paula (Sept 2015): Quality of construction is terrible... blocked main holes, broken toilets",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "24-hour CCTV security system with regular maintenance services",
+          "source": "https://www.bayut.com/buildings/autumn/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lobby with guest seating and concierge services available",
+          "source": "https://www.bayut.com/buildings/autumn/"
+        },
+        {
+          "quote": "Kunal (Feb 2015): Excellent security service",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "Dana (Oct 2014): Security is fantastic, feel so safe",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The area is described as quiet, low-rise buildings, apartments being quiet",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "quiet place, nice neighborhood; green and walkable with parks",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        },
+        {
+          "quote": "Seasons Community is a quiet residential cluster in JVC District 15",
+          "source": "https://propsearch.ae/dubai/seasons-community-autumn"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "For singles or couples without children, JVC Seasons Community is good value for money",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "Families (Raina, Dana) with children appreciate the quiet; mixed single/family expat community",
+          "source": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+        },
+        {
+          "quote": "Seasons Community by Ishraqah, family-oriented residential community in JVC",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/seasons-community/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Birden fazla kaynakta teyitli: site kedi/köpek izinli, çevrede köpek gezdirme alanları ve parklar var. 3 kedili haneniz için uygun.",
+      "source_url": "https://www.bayut.com/buildings/autumn/"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenlik öne çıkıyor",
+      "body": "Birçok sakin güvenliği 'mükemmel' ve 'çok güvenli' diye övüyor. Kapalı devre kamera 7/24, lobide resepsiyon hizmeti var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf ses yalıtımı",
+      "body": "Birden fazla sakin ses yalıtımının olmadığını, komşu çocuk seslerinin daireler ötesinden duyulduğunu söylüyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eski inşaat-kalitesi / gider tıkanıklığı şikayeti",
+      "body": "2015 tarihli bir yorum 'tıkalı ana giderler, bozuk tuvaletler' ve yönetimin daire içi tamiratı reddettiğini belirtiyor. Gezide drenaj/gider kokusunu test edin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1403/seasons-community-autumn-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Kısıtlı misafir otoparkı",
+      "body": "Her daireye bir otopark yeri veriliyor ama ek/misafir otoparkı kısıtlı.",
+      "source_url": "https://www.bayut.com/buildings/autumn/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.058961868286133,
+    "lng": 55.20272445678711
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

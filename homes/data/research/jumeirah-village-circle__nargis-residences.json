@@ -1,0 +1,166 @@
+{
+  "building_name": "Nargis Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T12:09:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html",
+    "websearch_queries": [
+      "\"Nargis Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Nargis Residences\" reddit dubai apartment review",
+      "\"Nargis Residences\" dubai expat forum review",
+      "\"Nargis Residences\" \"site:youtube.com\" tour review",
+      "\"Nargis Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Nargis Residences\" dubai living tenant review pros cons",
+      "\"Nargis Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Nargis Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Nargis Residence, JVC District 13'te 2019'da tamamlanmış küçük bir bina — bodrum otoparkı, zemin ve 4 konut katı, toplam alçak bir yapı. Daire tipleri stüdyo, 1 ve 2 yatak odası. Yıllık kira yaklaşık 84-85 bin AED bandında. Binanın havuzu, 7/24 kameralı güvenlik, resepsiyon ve merkezi soğutması var; ama spor salonu, çocuk oyun alanı ve sauna YOK (Bayut bina rehberi açıkça belirtiyor).\n\nEn önemli uyarı: Bu bina hakkında PropertyFinder, Bayut veya forumlarda TEK BİR sakin yorumu bile bulunamadı — PropertyFinder'da bina için 0 değerlendirme var, mevcut 6 yorum binaya değil tüm JVC bölgesine ait. Yani bina özelinde koku, böcek, bakım, asansör kalitesi hakkında somut sakin geri bildirimi YOK. Bölge genel yorumlarında bazı JVC binaları için 'koridor tavanlarında sızıntı' ve 'ses yalıtımı zayıf, komşunun konuşması/köpek havlaması duyuluyor' şikayetleri var ama bunlar Nargis'e özel değil.\n\nBölge (JVC) olarak: sakin, yeşil, parklı, yürünebilir ve belirgin biçimde kedi/köpek dostu bir mahalle — sakinler 'her kilometrede bir park', 'köpek gezdirme alanları', Circle Mall ve bol kafe/market diyor. Tek şikayet giriş-çıkışta trafik. Bina seçilirse gezide mutlaka yerinde teyit gerekir: ses yalıtımı, gerçek otopark yeri, böcek/koku ve havuz bakımı.",
+  "overall_assessment": "Nargis Residence, 2019 yapımı, alçak ve sakin bir JVC binası; havuz, kameralı güvenlik ve resepsiyon olanakları olsa da spor salonu ve çocuk alanı yok. Bina özelinde hiçbir doğrulanmış sakin yorumu bulunamadığı için kalite (koku/böcek/bakım) hakkında kesin yargı verilemez — kararlar bölge sinyallerine ve bina teknik bilgilerine dayanıyor. JVC bölgesi pet-dostu, yeşil ve yaşanabilir; ana risk trafik ve bina özelinde veri yokluğu. Gezide yerinde inceleme şart.",
+  "developer": "DenedimAmaYok",
+  "year_completed": 2019,
+  "developer_year": "Geliştirici firma 6+ kaynakta (Bayut, Propsearch, Metropolitan, PropertyDigger, WebSearch) bulunamadı. Tamamlanma yılı: 2019 (Bayut ve Propsearch teyitli).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: Single basement level (resident-only)",
+          "source": "https://www.bayut.com/buildings/nargis-residence/"
+        },
+        {
+          "quote": "The building features one basement level dedicated to parking",
+          "source": "https://propsearch.ae/dubai/nargis-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots... Can see a lot of pets",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina özelinde koku/böcek/küf şikayeti hiçbir kaynakta bulunamadı; PropertyFinder'da bina için 0 yorum var.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV monitoring; Concierge and guest services",
+          "source": "https://www.bayut.com/buildings/nargis-residence/"
+        },
+        {
+          "quote": "round the clock on-site security and CCTV monitoring... 24-hour security, maintenance and concierge services",
+          "source": "https://www.bayut.com/buildings/nargis-residence/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        },
+        {
+          "quote": "wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        },
+        {
+          "quote": "calm and peaceful atmosphere, making it a great place to live... ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina özelinde sakin yorumu YOK",
+      "body": "PropertyFinder'da Nargis Residence için 0 değerlendirme; Bayut ve Propsearch'te de sakin yorumu yok. Mevcut tüm yorumlar JVC bölgesine ait, binaya değil. Koku/böcek/bakım kalitesi bina özelinde doğrulanamadı — gezide yerinde kontrol zorunlu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Spor salonu ve çocuk alanı yok",
+      "body": "Bayut bina rehberi: 'the building lacks amenities like a health club, children's play area and sauna.' Sadece havuz var.",
+      "source_url": "https://www.bayut.com/buildings/nargis-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC genelinde trafik ve ses yalıtımı şikayetleri",
+      "body": "Bölge yorumlarında giriş-çıkış trafiği ve bazı binalarda 'tüm iç/dış konuşmalar, çocuk ve köpek sesleri salonda duyuluyor' ile 'koridor tavanlarında sızıntı' şikayetleri var. Nargis'e özel değil ama JVC'de yaygın; gezide ses yalıtımı dinle.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Pet-dostu, yeşil ve yürünebilir bölge",
+      "body": "JVC sakinleri: her kilometrede park, köpek gezdirme alanları, Circle Mall, bol kafe ve market. Sakin, güvenli, aile dostu mahalle.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nargis-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon + kameralı güvenlik + havuz + merkezi soğutma",
+      "body": "Bayut/Propsearch: 7/24 kameralı güvenlik, resepsiyon ve misafir hizmetleri, yüksek hızlı asansör, havuz, peyzajlı bahçe, merkezi A/C, bodrum otoparkı.",
+      "source_url": "https://www.bayut.com/buildings/nargis-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

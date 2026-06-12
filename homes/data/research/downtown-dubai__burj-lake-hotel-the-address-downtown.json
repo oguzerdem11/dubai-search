@@ -1,0 +1,162 @@
+{
+  "building_name": "Burj Lake Hotel - The Address DownTown",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:54:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html",
+    "websearch_queries": [
+      "\"Burj Lake Hotel - The Address DownTown\" Downtown Dubai review smell pest cockroach mold",
+      "\"Burj Lake Hotel - The Address DownTown\" reddit dubai apartment review",
+      "\"Burj Lake Hotel - The Address DownTown\" dubai expat forum review",
+      "\"Burj Lake Hotel - The Address DownTown\" \"site:youtube.com\" tour review",
+      "\"Burj Lake Hotel - The Address DownTown\" Downtown Dubai maintenance management complaint",
+      "\"Burj Lake Hotel - The Address DownTown\" dubai living tenant review pros cons",
+      "\"Burj Lake Hotel - The Address DownTown\" Downtown Dubai parking elevator noise",
+      "\"Burj Lake Hotel - The Address DownTown\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında 5 yıldızlı bir otel olan 'The Address Downtown'ın konut katlarıdır (servisli rezidans). Burj Khalifa'nın hemen yanında, Dubai Mall'a üstü kapalı yaya köprüsüyle bağlı, Dubai'nin en prestijli ve en pahalı binalarından biri. PropertyFinder yorum sitesinde 11 değerlendirme var, ortalama 4,6/5 — çok yüksek. 20 yıldır Dubai'de yaşayan bir sakin 'bakım, kalite, güvenlik, resepsiyon ve yönetim açısından yaşadığım en iyi bina' diyor.\n\n",
+  "overall_assessment": "The Address Downtown, Emaar tarafından 2008'de tamamlanan, Burj Khalifa'nın yanındaki 63 katlı ikonik servisli otel-rezidans.  Konum, bakım kalitesi, güvenlik ve resepsiyon hizmeti birinci sınıf (PF 4,6/5, 11 yorum).",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008) — Burj Khalifa Geliştirme Bölgesi'nde 63 katlı, ~302 m yükseklikte servisli otel-rezidans. 2015 yangını sonrası 2018'de yenilendi.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building offers 24-hour security, parking, housekeeping, and full maintenance services. Address Downtown provides free parking for guests.",
+          "source": "https://www.silverdoor.com/serviced-apartments/uae/dubai/downtown/"
+        },
+        {
+          "quote": "Most popular facilities include free parking, 24-hour front desk and valet service.",
+          "source": "https://www.servicedapartments.ae/area-guide/the-address-downtown/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Address Hotels + Resorts does not accept pets.",
+          "source": "https://www.addresshotels.com/en/faq/"
+        },
+        {
+          "quote": "Some listings show properties marked as pet-friendly, though this may depend on the specific building or unit.",
+          "source": "https://www.bringfido.com/lodging/421"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "I find this building, The Address Downtown, residence floors, to be the very best in terms of maintenance, quality of residences, security... and management.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        },
+        {
+          "quote": "The building offers 24-hour... housekeeping, and full maintenance services.",
+          "source": "https://www.silverdoor.com/serviced-apartments/uae/dubai/downtown/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "to be the very best in terms of maintenance, quality of residences, security, restaurants, concierge and reception, and management.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        },
+        {
+          "quote": "Security and concierge services are available, providing convenience and safety for residents; 24-hour front desk.",
+          "source": "https://www.servicedapartments.ae/area-guide/the-address-downtown/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the vibrant heart of the city... Home to iconic landmarks such as the Burj Khalifa and The Dubai Mall, along with the captivating Dubai Fountain.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        },
+        {
+          "quote": "connected with elevated pedestrian bridge to Dubai Mall. An iconic building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "this centrality and popularity come with trade-offs—higher rental and purchase costs, heavy tourist footfall, and traffic congestion, particularly during peak hours and weekends.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        },
+        {
+          "quote": "premium urban lifestyle... perfect for both families and professionals. The only downside is it gets busy with tourists, especially during weekends.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yangın geçmişi (2015 yılbaşı gecesi)",
+      "body": "31 Aralık 2015 gecesi binada büyük bir yangın çıktı; elektrik kısa devresi nedeniyle dış cephe tutuştu. Bina 2018'de yenilenip yeni dış kaplama ile yeniden açıldı. Bir sakin PF yorumunda hâlâ yangın güvenliği için ek bakım gerektiğini belirtiyor.",
+      "source_url": "https://en.wikipedia.org/wiki/2015_Dubai_hotel_fire"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası belirsiz/kısıtlı",
+      "body": "Address otel zinciri resmi SSS sayfasında evcil hayvan kabul edilmediğini belirtiyor; bazı rezidans ilanları evcil dostu görünüyor. 3 kedi için yönetime mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.addresshotels.com/en/faq/"
+    },
+    {
+      "kind": "green",
+      "title": "Birinci sınıf bakım, güvenlik ve konum",
+      "body": "20 yıldır Dubai'de yaşayan bir sakin bakım, kalite, güvenlik, resepsiyon ve yönetim açısından yaşadığı en iyi bina olduğunu söylüyor. Dubai Mall'a üstü kapalı yaya köprüsüyle bağlı, Burj Khalifa manzaralı. PF 4,6/5 (11 yorum).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-lake-hotel-the-address-downtown.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.8,
+    "scores_mean": 4.8,
+    "pf_mean": null,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 15,
+    "pf_review_count": 11,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.80 → EN-GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

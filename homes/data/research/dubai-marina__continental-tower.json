@@ -1,0 +1,205 @@
+{
+  "building_name": "Continental Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:38:56Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html",
+    "websearch_queries": [
+      "\"Continental Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Continental Tower\" reddit dubai apartment review",
+      "\"Continental Tower\" dubai expat forum review",
+      "\"Continental Tower\" \"site:youtube.com\" tour review",
+      "\"Continental Tower\" Dubai Marina maintenance management complaint",
+      "\"Continental Tower\" dubai living tenant review pros cons",
+      "\"Continental Tower\" Dubai Marina parking elevator noise",
+      "\"Continental Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 3.7,
+    "staff_security": 3.8,
+    "gym_pool": 3.3,
+    "child_friendly": 3.7,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 2.3
+  },
+  "recommendation": "Manzara ve konum bu binanın en güçlü yanı: Marina kıyısında, JBR ve plaja birkaç dakika yürüme, tramvay durağı yanı başında. Sakinler 'daire ferah, doğal ışık bol, koridordan bile Marina manzarası var' diyor. Ama kedi/köpek sahibi bir aile için bina kesinlikle uygun DEĞİL — emlak sitesi Bayut açıkça 'bu bina kedi/köpek izinli değil' yazıyor. 3 kedinizle burası baştan eleniyor.\n\nİkinci ciddi sorun temizlik ve böcek: bir sakin 'mutfakta küçük hamamböcekleri ve terastan garip böcekler çıktı, ilaçlama 3 kez geldi ama küçük hamamböcekleri hâlâ geliyor' diyor. Bakım tarafında da 'neredeyse 2 ay tüm bina susuz/klimasız kaldı', 'her ay bir şey oluyor — su sızıntıları veya büyük klima arızaları' şikayetleri var. Havuz ve spor salonu için 'berbat, beklenti kurmayın' yorumu mevcut.\n\nGüvenlik zayıf görünüyor: bir sakin 'garajdan bisikletim çalındı, kimse ilgilenmedi', 'güvenlik yardımcı değil, her yerden binaya girilebiliyor, kamera yok' demiş. Ayrıca dairelerin çoğu kısa dönem (günlük) kiralandığı için tatilci kalabalığı, gürültü ve partiler düzenli komşuyu rahatsız ediyor. Konum harika ama kedi yasağı + böcek + bakım sorunları sizin haneniz için ciddi risk.",
+  "overall_assessment": "Continental Tower konum ve manzara olarak Marina'nın güçlü binalarından (3.5/5, 12 yorum), tramvay ve JBR plajına yürüme mesafesinde. Ancak kedi/köpek izni olmayan bir bina olması 3 kedili haneniz için doğrudan eleyici; buna ek olarak teyitli hamamböceği şikayeti, uzun süreli klima/su arızaları, zayıf güvenlik (garaj hırsızlığı) ve günlük kiralık daire kalabalığı yaşam kalitesini düşürüyor. Misafir otoparkı da çok zayıf (2.3/5).",
+  "developer": "Continental Investments",
+  "year_completed": 2016,
+  "developer_year": "Continental Investments (2016, 30 katlı, ~250 daire)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "No guest parking, but 4 levels of parking for residents.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "There is covered parking in Continental Tower for residents and visitors. One parking space is allocated for each apartment.",
+          "source": "https://www.bayut.com/buildings/continental-tower/"
+        },
+        {
+          "quote": "Guest Parking rated 2.3/5; no guest parking despite 4 resident parking levels.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Continental Tower is not a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/continental-tower/"
+        },
+        {
+          "quote": "Continental Tower is not a pet-friendly building.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "suffered from small cockroaches in kitchen and strange insects from the terrace, pest control came 3 times...small cockroaches still come",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        },
+        {
+          "quote": "every month something happens like leakages or big AC issues",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "Pool Cleanliness: couldnt get in due to the cleanliness level of the tower",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "5 elevators, one of which is for service people (like delivery guys and maintenance). You dont even need to wait for a lift.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "Building security is monitored round the clock by guards and CCTV cameras; room service, daily housekeeping and maintenance services provided upon request.",
+          "source": "https://www.bayut.com/buildings/continental-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Amazing location on the Marina with few mins walk to the beach and JBR; next to tram station.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... variety of restaurants, cafés and shops on your doorstep.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "Traffic Accessibility 4.0/5, Peace & Quiet 4.0/5; close to metro, tram and bus.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "usually the owners use their apartments for short term rent... a lot of tourists.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "a lot of people stay for few nights only and they absolutely don't care about neighbors: parties, stealing water bottles or groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek yasağı",
+      "body": "Emlak sitesi Bayut ve PropertyFinder açıkça 'bu bina kedi/köpek izinli değil' yazıyor. 3 kedili haneniz için doğrudan eleyici.",
+      "source_url": "https://www.bayut.com/buildings/continental-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği şikayeti",
+      "body": "Bir sakin: 'Mutfakta küçük hamamböcekleri ve terastan garip böcekler çıktı, ilaçlama 3 kez geldi ama hâlâ geliyor.'",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Klima ve su sızıntısı arızaları",
+      "body": "'Neredeyse 2 ay tüm bina klimasız kaldı' ve 'her ay su sızıntısı veya büyük klima arızası oluyor' şikayetleri var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf güvenlik + garaj hırsızlığı",
+      "body": "'Garajdan bisikletim çalındı, kimse ilgilenmedi. Güvenlik yardımcı değil, her yerden binaya girilebiliyor, kamera yok.' Misafir otoparkı puanı 2.3/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-continental-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Günlük kiralık daire kalabalığı",
+      "body": "Dairelerin çoğu kısa dönem (günlük) kiralanıyor; tatilci partileri ve gürültü düzenli komşuyu rahatsız ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve manzara",
+      "body": "Marina kıyısında, JBR plajına ve tramvaya yürüme mesafesi. 'Koridordan bile Marina manzarası var, daireler ferah ve doğal ışık bol.'",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-continental-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Servis asansörü + 24/7 güvenlik",
+      "body": "5 asansör (biri kurye/bakım için ayrı), 7/24 güvenlik, resepsiyon hizmetleri. Kurye/teslimat için elverişli.",
+      "source_url": "https://www.bayut.com/buildings/continental-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080215454101562,
+    "lng": 55.13917922973633
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.217,
+    "scores_mean": 3.0,
+    "pf_mean": 3.543,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 4,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

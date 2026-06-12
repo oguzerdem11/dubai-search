@@ -1,0 +1,164 @@
+{
+  "building_name": "The Autograph",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T13:52:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html",
+    "websearch_queries": [
+      "\"The Autograph\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Autograph\" reddit dubai apartment review",
+      "\"The Autograph\" dubai expat forum review",
+      "\"The Autograph\" \"site:youtube.com\" tour review",
+      "\"The Autograph\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Autograph\" dubai living tenant review pros cons",
+      "\"The Autograph\" Jumeirah Village Circle parking elevator noise",
+      "\"The Autograph\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/the-autograph-jvc/",
+    "pf_new_projects": "https://www.propertyfinder.ae/en/new-projects/green-group/the-autograph"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina çok yeni — 2024'ün başında Green Group tarafından bitirilmiş, sadece 6 katlı küçük bir proje. Bu yüzden henüz binaya özel sakin yorumu (koku, böcek, bakım şikayeti) yok; PropertyFinder'da binanın kendi puanı bile oluşmamış, oradaki 6 yorumun hepsi bina değil bölge (Jumeirah Village Circle) hakkında. Yani 'sakinler ne diyor' diye somut bir kanıtımız henüz yok — bu binayı kesin bir adaylık veya eleme için erken.\n\nBölge (JVC) için sakinler genelde olumlu: sakin, yeşil, yürünebilir, kedi/köpek izinli parkların çok olduğu, çarşı (Circle Mall) ve marketlerin (Nesto) içeride olduğu rahat bir mahalle diyorlar. En çok şikayet edilen şey giriş-çıkış noktalarındaki sabah/akşam trafiği ve devam eden inşaat gürültüsü; bir sakin daireler küçük ama kiralar yüksek diye taşınmayı düşündüğünü yazmış.\n\nİlan tarafında binanın tanıtım bilgileri iyi görünüyor: her daireye bir kapalı otopark, 7/24 resepsiyon/güvenlik, kapalı devre kamera, havuz, spor salonu, kedi/köpek izinli olduğu belirtiliyor. Ama bunlar geliştirici/ilan vaadi — gezide yerinde teyit etmek şart. Yeni bina avantajı temizlik ve modern tesisat; dezavantajı ise gerçek yaşam geri bildiriminin olmaması.",
+  "overall_assessment": "The Autograph, JVC District 10'da Green Group'un 2024 başında bitirdiği 6 katlı yeni bir bina. Binaya özel sakin yorumu henüz yok; PropertyFinder'daki yorumlar bölge geneli (sakin, yeşil, yürünebilir, kedi/köpek izinli ama giriş-çıkış trafiği ve inşaat sorunlu). İlan bilgilerine göre kapalı otopark, 7/24 resepsiyon, kapalı devre kamera, havuz, spor salonu ve kedi/köpek izni var, fakat bunlar yerinde teyit edilmeli. Yeni olduğu için temiz ve modern; ama gerçek yaşam geri bildirimi olmadığından kesin değerlendirme için erken.",
+  "developer": "Green Group (Green Properties Development Company)",
+  "year_completed": 2024,
+  "developer_year": "Green Group / Green Properties Development Company (2024, Q1)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered parking spaces, one per unit, add to the convenience of the overall living experience.",
+          "source": "https://www.bayut.com/buildings/the-autograph-jvc/"
+        },
+        {
+          "quote": "Covered parking in The Autograph, JVC, is available.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/green-group/the-autograph"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Autograph is pet-friendly, welcoming all members of your family.",
+          "source": "https://www.bayut.com/buildings/the-autograph-jvc/"
+        },
+        {
+          "quote": "There's always something going on... loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The desk service staff is available 24/7, offering concierge and guest services to both residents and visitors.",
+          "source": "https://www.bayut.com/buildings/the-autograph-jvc/"
+        },
+        {
+          "quote": "24-hour security and CCTV monitoring to ensure the safety of all residents.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/green-group/the-autograph"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2024)",
+      "body": "Green Group tarafından 2024 başında tamamlandı, 6 katlı. Modern tesisat, henüz yıpranma yok.",
+      "source_url": "https://www.bayut.com/buildings/the-autograph-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + kapalı otopark + 7/24 resepsiyon",
+      "body": "İlan bilgilerine göre her daireye bir kapalı otopark, 7/24 resepsiyon/güvenlik, kapalı devre kamera, havuz ve spor salonu var. Gezide teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/new-projects/green-group/the-autograph"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "Bina çok yeni olduğu için koku, böcek, bakım gibi gerçek yaşam geri bildirimi bulunamadı; PropertyFinder'da bina puanı bile oluşmamış. Kesin değerlendirme için erken.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği ve inşaat",
+      "body": "JVC sakinleri giriş-çıkış noktalarındaki yoğun trafikten ve devam eden inşaattan şikayetçi; bir sakin daireler küçük ama kiralar yüksek diye taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-autograph.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064725875854492,
+    "lng": 55.204498291015625
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

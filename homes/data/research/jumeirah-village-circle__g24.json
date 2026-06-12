@@ -1,0 +1,179 @@
+{
+  "building_name": "G24",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:52:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html",
+    "websearch_queries": [
+      "\"G24\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"G24\" reddit dubai apartment review",
+      "\"G24\" dubai expat forum review",
+      "\"G24\" \"site:youtube.com\" tour review",
+      "\"G24\" Jumeirah Village Circle maintenance management complaint",
+      "\"G24\" dubai living tenant review pros cons",
+      "\"G24\" Jumeirah Village Circle parking elevator noise",
+      "\"G24\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "G24, Jumeirah Village Circle bölgesinde 2017'de yapımına başlanıp 2020'de tamamlanmış 17 katlı görece yeni bir bina. Binaya özel sakin yorumu hiçbir kaynakta bulunamadı (PropertyFinder yorum sitesinde '0 değerlendirme' yazıyor), bu yüzden değerlendirme büyük ölçüde bina özellikleri ve bölge geneli yorumlar üzerinden yapıldı. Olumlu yanı: bina açıkça kedi/köpek izinli ve hatta zemin katında 'Pet Avenue' adında bir evcil hayvan dükkanı var — 3 kedili bir hane için güçlü bir sinyal. Kapalı otopark, spor salonu, yüzme havuzu, kapalı devre kamera ile güvenlik ve 7/24 bakım personeli var.",
+  "overall_assessment": "Binaya özel hamamböceği, koku veya drenaj şikayeti hiçbir kaynakta görülmedi; 2020 yapımı görece yeni bir bina olması ve içinde evcil hayvan dükkanı bulunması artı puan. Ancak binaya özel sakin yorumu yok, bu yüzden bakım kalitesi ve koku/böcek durumu gezide yerinde teyit edilmeli. JVC bölgesi genel olarak sakin, yeşil, yürünebilir ve evcil hayvan dostu; Circle Mall, marketler ve kafeler yürüme mesafesinde. En büyük dezavantaj bölge geneli: yoğun saatlerde giriş-çıkış trafiği ve süregelen inşaat. İş yeri JLT/Mazaya'ya ulaşım araba ile yapılmalı, toplu taşıma zayıf.",
+  "developer": "Mr Ziyad Ghazal (Rokane)",
+  "year_completed": 2020,
+  "developer_year": "Mr Ziyad Ghazal / Rokane (2020) — yapımına Ocak 2017'de başlandı, mimari danışman Safeer Engineering Consultants",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can use covered parking in G24 Tower, Dubai. Visitors will find free street parking options right outside the building.",
+          "source": "https://www.bayut.com/buildings/g-24-tower-jvc/"
+        },
+        {
+          "quote": "G24 Tower is a 17-storey residential building... fully equipped gym, outdoor swimming pool, covered parking, and 24-hour security.",
+          "source": "https://dubricks.com/project/g24-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/g-24-tower-jvc/"
+        },
+        {
+          "quote": "Pet Avenue (pet shop) operates among the ground-floor commercial spaces of the building",
+          "source": "https://propsearch.ae/dubai/g-24-residence"
+        },
+        {
+          "quote": "Dog and cat ownership is allowed in JVC, with requirements including annual vaccination",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Maintenance staff is present round the clock for daily processes and residents' queries.",
+          "source": "https://www.bayut.com/buildings/g-24-tower-jvc/"
+        },
+        {
+          "quote": "G 24 Residence completed in 2020, construction began January 2017 — relatively new building, no pest/smell complaints found in any source.",
+          "source": "https://propsearch.ae/dubai/g-24-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Trained security staff is present and aided by a CCTV system. Maintenance staff is present round the clock.",
+          "source": "https://www.bayut.com/buildings/g-24-tower-jvc/"
+        },
+        {
+          "quote": "24-hour security; dedicated concierge/reception desk not explicitly confirmed in sources.",
+          "source": "https://dubricks.com/project/g24-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking... self-contained with shops, cafés, and recreational facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+        },
+        {
+          "quote": "Circle Mall (0.2 km away) within walking distance; gyms, pharmacies, restaurants nearby.",
+          "source": "https://propsearch.ae/dubai/g-24-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... loads of dog-friendly spots... great for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + binada evcil hayvan dükkanı",
+      "body": "Bina açıkça evcil hayvan dostu ve zemin katında 'Pet Avenue' adlı bir evcil hayvan dükkanı bulunuyor. 3 kedili hane için güçlü artı.",
+      "source_url": "https://www.bayut.com/buildings/g-24-tower-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Görece yeni bina (2020) + tam olanak seti",
+      "body": "2020 tamamlanmış 17 katlı bina; kapalı otopark, spor salonu, yüzme havuzu, kapalı devre kamera ile güvenlik ve 7/24 bakım personeli mevcut.",
+      "source_url": "https://propsearch.ae/dubai/g-24-residence"
+    },
+    {
+      "kind": "red",
+      "title": "JVC bölge trafiği (bölge geneli)",
+      "body": "Sakinler yoğun saatlerde JVC giriş-çıkışlarında ağır trafik ve dar çıkışlardan, süregelen inşaattan şikayet ediyor. Toplu taşıma zayıf, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder yorum sitesinde G24 için '0 değerlendirme' var; bakım kalitesi ve koku/böcek durumu gezide yerinde teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-g24.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06778335571289,
+    "lng": 55.21504592895508
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

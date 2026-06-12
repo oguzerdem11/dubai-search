@@ -1,0 +1,175 @@
+{
+  "building_name": "City Walk Residential Building 22",
+  "community": "City Walk",
+  "fetched_at": "2026-06-10T23:56:40Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/city-walk-city-walk-residential-building-22.html",
+    "websearch_queries": [
+      "\"City Walk Residential Building 22\" City Walk review smell pest cockroach mold",
+      "\"City Walk Residential Building 22\" reddit dubai apartment review",
+      "\"City Walk Residential Building 22\" dubai expat forum review",
+      "\"City Walk Residential Building 22\" \"site:youtube.com\" tour review",
+      "\"City Walk Residential Building 22\" City Walk maintenance management complaint",
+      "\"City Walk Residential Building 22\" dubai living tenant review pros cons",
+      "\"City Walk Residential Building 22\" City Walk parking elevator noise",
+      "\"City Walk Residential Building 22\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 4.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "City Walk, Dubai'nin merkezinde Meraas'ın geliştirdiği şık bir yaşam bölgesi; mağazalar, restoranlar ve yeşil alanlarla çevrili canlı ama düzenli bir muhit. Building 22 bu bölgedeki 7 katlı bir konut binası; PropertyFinder yorum sitesinde tek bir değerlendirme var ama o da çok olumlu: 4.7/5, sakin 'aileye uygun, çok iyi bakımlı, harika konum, sakin bir mahalle, personel çok yardımsever' diyor. Bakım ve güvenlik puanları 5/5.\n\nİyi yönler: kapalı otopark, 7/24 resepsiyon ve kapalı devre kamera güvenliği, tam donanımlı spor salonu ve açık havuz var. City Walk genel olarak kedi/köpek izinli bir bölge — komşu Central Park'ta köpek parkı bile mevcut, yani 3 kedi için bina politikası açısından bölge uygun görünüyor (kesin teyit için bina yönetimine sorulmalı).\n\nDikkat edilmesi gereken nokta: sadece TEK yorum olması, binanın gerçek günlük yaşam kalitesi (koku, böcek, asansör, gürültü) hakkında bağımsız doğrulamayı zayıf bırakıyor. Bina ~9 yaşında (2017 civarı). Merkezi konum yoğun saatlerde trafik anlamına gelebilir. Gezi sırasında çöp odası/drenaj kokusunu kokla, otopark havalandırmasını ve kedi izninin yazılı olduğunu bina yönetiminden teyit ettir.",
+  "overall_assessment": "City Walk Building 22, Meraas'ın merkezi yaşam bölgesinde 7 katlı, ~2017 yapımı bir konut binası. Tek PropertyFinder yorumu çok olumlu (4.7/5, bakım ve güvenlik 5/5) ancak örneklem çok küçük olduğundan koku/böcek gibi kritik konularda bağımsız kanıt sınırlı. Kapalı otopark, 7/24 resepsiyon ve güvenlik, spor salonu ve havuz mevcut; bölge kedi/köpek izinli. Canlılık yüksek, demografi aileye uygun ve sakin. Genel olarak umut verici ama düşük yorum sayısı nedeniyle yerinde teyit gerektiren bir aday.",
+  "developer": "Meraas",
+  "year_completed": 2017,
+  "developer_year": "Meraas (2017 civarı — PropertyFinder bina yaşını 9 yıl gösteriyor)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking in Building 22",
+          "source": "https://www.bayut.com/buildings/building-22-jumeirah/"
+        },
+        {
+          "quote": "Guest parking: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "City Walk is a pet-friendly community, and many residents walk their dogs along the landscaped boulevards",
+          "source": "https://homes4life.ae/blog/city-walk-dubai-2/"
+        },
+        {
+          "quote": "Pet-Friendly Apartments for Rent in City Walk",
+          "source": "https://www.propertyfinder.ae/en/ltp/pet-friendly-apartments-for-rent-in-city-walk"
+        },
+        {
+          "quote": "You will find a separate dog park in Central Park",
+          "source": "https://providentestate.com/blog/pet-friendly-areas-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "well maintained ... Maintenance: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+        },
+        {
+          "quote": "family friendly, well maintained with a great location",
+          "source": "https://www.bayut.com/buildings/building-22-jumeirah/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "dedicated concierge staff are available 24/7",
+          "source": "https://www.bayut.com/buildings/building-22-jumeirah/"
+        },
+        {
+          "quote": "24/7 CCTV video monitoring system and trained security staff",
+          "source": "https://www.bayut.com/buildings/building-22-jumeirah/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a few steps away from the vibrant center of city walk",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+        },
+        {
+          "quote": "City Walk is a creative lifestyle space ... fusion of international retail offerings, gourmet restaurants, luxurious residences, and hotels",
+          "source": "https://meraas.com/en/master-development/city-walk"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "family friendly ... calm neighborhood ... away from the traffic and noise",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+        },
+        {
+          "quote": "Child friendly: 5.0/5, Peace and quiet: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok olumlu (ama tek) sakin yorumu",
+      "body": "PropertyFinder yorum sitesinde 4.7/5; sakin 'aileye uygun, çok iyi bakımlı, harika konum, sakin mahalle, personel çok yardımsever' diyor. Bakım ve güvenlik 5/5. Uyarı: sadece 1 yorum var, örneklem küçük.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/city-walk-city-walk-residential-city-walk-residential-building-22"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bölge",
+      "body": "City Walk genel olarak kedi/köpek izinli bir muhit; komşu Central Park'ta köpek parkı var. 3 kedi için bölge uygun, ancak bina yönetiminden yazılı teyit alınmalı.",
+      "source_url": "https://homes4life.ae/blog/city-walk-dubai-2/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon, güvenlik ve kapalı otopark",
+      "body": "Bina 7/24 resepsiyon, eğitimli güvenlik, kapalı devre kamera, tam donanımlı spor salonu, açık havuz ve kapalı otopark sunuyor.",
+      "source_url": "https://www.bayut.com/buildings/building-22-jumeirah/"
+    },
+    {
+      "kind": "red",
+      "title": "Merkezi konum = yoğun saatlerde trafik",
+      "body": "Bölgenin merkezi ve popüler konumu nedeniyle yoğun saatlerde trafik yaşanabilir.",
+      "source_url": "https://www.bayut.com/buildings/building-22-jumeirah/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.200220108032227,
+    "lng": 55.26458740234375
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.386,
+    "scores_mean": 4.167,
+    "pf_mean": 4.714,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 3,
+    "pf_review_count": 1,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.39 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | evidence=3 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

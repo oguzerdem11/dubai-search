@@ -1,0 +1,186 @@
+{
+  "building_name": "Vida Dubai Mall Tower 1",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:34:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-vida-dubai-mall-tower-1.html",
+    "websearch_queries": [
+      "\"Vida Dubai Mall Tower 1\" Downtown Dubai review smell pest cockroach mold",
+      "\"Vida Dubai Mall Tower 1\" reddit dubai apartment review",
+      "\"Vida Dubai Mall Tower 1\" dubai expat forum review",
+      "\"Vida Dubai Mall Tower 1\" \"site:youtube.com\" tour review",
+      "\"Vida Dubai Mall Tower 1\" Downtown Dubai maintenance management complaint",
+      "\"Vida Dubai Mall Tower 1\" dubai living tenant review pros cons",
+      "\"Vida Dubai Mall Tower 1\" Downtown Dubai parking elevator noise",
+      "\"Vida Dubai Mall Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Vida Dubai Mall Tower 1, Emaar'ın Downtown Dubai'de Dubai Mall'a klimalı bir köprüyle bağlı, markalı ve otel hizmetli (serviced) bir kulesi. 2020'de tamamlanmış, 57-58 katlı, yeni ve bakımlı bir bina; Burj Khalifa ve Dubai Çeşmeleri manzaralı. Vida Hotels yönetiminde olduğu için 7/24 resepsiyon, kat hizmeti ve sürekli teknik bakım var — temizlik ve hizmet tarafı çok güçlü görünüyor (otel misafir yorumları 5/5, 'kusursuz temiz', 'kötü koku yok' diyor).\n\nEN BÜYÜK RİSK — KEDİ/KÖPEK: Birden fazla emlak ve rezervasyon sitesi, sakinlere ait dairelerde evcil hayvana izin verilmediğini belirtiyor (otelin sadece belirli odalarında ek ücretle izin var). 3 kediniz için bu ciddi bir eleme nedeni; mutlaka bina yönetimine ve emlakçıya yazılı teyit ettirin.\n",
+  "overall_assessment": "Emaar'ın Downtown Dubai'deki yeni (2020) markalı serviced residence kulesi; Dubai Mall'a kapalı köprüyle bağlı, Vida Hotels yönetiminde, resepsiyon/kat hizmeti/bakım çok güçlü ve konum son derece canlı.",
+  "developer": "Emaar Properties (Emaar Development)",
+  "year_completed": 2020,
+  "developer_year": "Emaar Properties / Emaar Development (Ekim 2017 inşaat başlangıcı, Ocak 2020 tamamlanma)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Yes, included with units. Basement level dedicated to parking.",
+          "source": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+        },
+        {
+          "quote": "Residents enjoy free on-site private parking, and the substructure contains one basement level which is used for parking.",
+          "source": "https://www.booking.com/hotel/ae/vida-dubai-mall.html"
+        },
+        {
+          "quote": "Listed amenity: Free parking",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Vida Dubai Mall apartments for residents.",
+          "source": "https://www.booking.com/hotel/ae/vida-dubai-mall.html"
+        },
+        {
+          "quote": "Pets are allowed only in specific pet-friendly rooms and floors with an additional cost... This policy applies to the hotel, not the residential apartments.",
+          "source": "https://www.vidahotels.com/en/pet-friendly-rooms/"
+        },
+        {
+          "quote": "Pets are not allowed at Vida Residence Downtown.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d19516549-Reviews-Vida_Residence_Downtown_Emaar-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No foreign smells in the hotel ... perfectly looked after with a super nice perfume in the air",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "The room was spotless ... spotless hotel (no pest/cockroach/mold complaints found)",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Completed January 2020, managed by Vida Hotels and Resorts; no pest/smell/maintenance complaints documented.",
+          "source": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Managed by Vida Hotels and Resorts, suggesting professional hospitality-style services (front desk/reception).",
+          "source": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+        },
+        {
+          "quote": "Being serviced apartments, they complement residents with maid's service and round-the-clock maintenance service.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Vida Dubai Mall ... serviced and branded apartments, lively address managed under Vida hotel operations.",
+          "source": "https://properties.emaar.com/en/properties/vida-dubai-mall/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "seamlessly connects to The Dubai Mall through a dedicated air-conditioned bridge ... uninterrupted views of Burj Khalifa and The Dubai Fountain.",
+          "source": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+        },
+        {
+          "quote": "Bordering the vibrant Sheikh Mohammed bin Rashid Boulevard and its myriad of restaurants and cafés.",
+          "source": "https://www.luxhabitat.ae/developments/dubai/vida-residences-dubai-mall/"
+        },
+        {
+          "quote": "well-connected transport links with the Burj Khalifa/Dubai Mall metro station nearby through an air-conditioned bridge.",
+          "source": "https://www.booking.com/hotel/ae/vida-dubai-mall.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "upscale addition to Downtown Dubai ... serviced and branded apartments, 'live, work, play' lifestyle.",
+          "source": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+        },
+        {
+          "quote": "units starting from AED 1,607,888 (high-end buyer/tenant profile).",
+          "source": "https://www.propertyfinder.ae/en/buy/dubai/apartments-for-sale-downtown-dubai-vida-residences-dubai-mall.html"
+        },
+        {
+          "quote": "Guests have called out the attentive and professional service ... modern and clean rooms (premium, mixed tourist/professional profile).",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Sakin dairelerinde kedi/köpek izni yok (sinyal)",
+      "body": "Birden fazla emlak/rezervasyon sitesi, Vida Dubai Mall sakin dairelerinde evcil hayvana izin verilmediğini belirtiyor; otelin sadece belirli odalarında ek ücretle izin var. 3 kedili hane için olası eleme nedeni — bina yönetimine yazılı teyit ettirin.",
+      "source_url": "https://www.booking.com/hotel/ae/vida-dubai-mall.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + otel düzeyinde bakım ve resepsiyon",
+      "body": "2020 tamamlanma, Vida Hotels yönetimi, 7/24 resepsiyon, kat hizmeti ve sürekli teknik bakım. Otel misafir yorumları 5/5 — 'kusursuz temiz', 'kötü koku yok'.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d32730204-Reviews-Vida_Dubai_Mall-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Konum: Dubai Mall'a kapalı köprü, Burj Khalifa manzarası",
+      "body": "Dubai Mall'a klimalı köprüyle bağlı, Sheikh Mohammed bin Rashid Bulvarı üzerinde, Burj Khalifa ve çeşme manzaralı — çok canlı bir konum.",
+      "source_url": "https://propsearch.ae/dubai/vida-residences-dubai-mall"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "building_name": "Stonehenge Residences II",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html",
+    "websearch_queries": [
+      "\"Stonehenge Residences II\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Stonehenge Residences II\" reddit dubai apartment review",
+      "\"Stonehenge Residences II\" dubai expat forum review",
+      "\"Stonehenge Residences II\" \"site:youtube.com\" tour review",
+      "\"Stonehenge Residences II\" Jumeirah Village Circle maintenance management complaint",
+      "\"Stonehenge Residences II\" dubai living tenant review pros cons",
+      "\"Stonehenge Residences II\" Jumeirah Village Circle parking elevator noise",
+      "\"Stonehenge Residences II\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — 2026'da tamamlanmış (Segrex Development yapımı). PropertyFinder yorum sayfasında binaya ait TEK BİR sakin yorumu bile yok ('0 yorum, ilk yorumu sen yap' yazıyor). Yani binanın gerçek bakım, koku, böcek, otopark, asansör performansı hakkında kanıt YOK. Yeni bina avantajı (henüz yıpranmamış, modern tesisat) ile yeni bina riski (yönetim oturmamış, sakin deneyimi test edilmemiş) bir arada.\n\nElimizdeki tek somut bilgi geliştiricinin tanıtım sayfasından: her daireye özel otopark, çatıda yüzme havuzu, jimnastik salonu, lobi kafe/restoran ve ÖNEMLİSİ kedi/köpek için ayrılmış çim alanlar (Remram Community Park yanı). Bina 10 katlı, 10. katta 4 çatı dairesi var. Pet (kedi/köpek) için olumlu sinyal var ama bunlar geliştirici reklamı, sakin teyidi değil.\n\nBölge (JVC) genel olarak yeşil, yürünebilir, kedi/köpek dostu, parklı ve günlük ihtiyaçların hepsi yürüme mesafesinde (Circle Mall, marketler, kafeler). Tek şikayet giriş-çıkışta sıkışan trafik. Karar: Binayı gezmeden eleme veya seçme yapma — sakin geçmişi olmadığı için gezide drenaj kokusu, böcek izi, asansör çalışması, otopark havalandırması bizzat kontrol edilmeli.",
+  "overall_assessment": "Stonehenge Residences II, JVC District 15'te 2026'da tamamlanmış yepyeni bir Segrex Development projesi. Binaya özel sakin yorumu hiç bulunmadığından bakım/koku/böcek gibi kritik kriterler kanıtsız (null bırakıldı). Geliştirici verisine göre her daireye özel kapalı otopark, çatı havuzu, jimnastik ve kedi/köpek için ayrılmış çim alanlar mevcut. Bölge JVC kaliteli yaşam, yeşil alan ve yürünebilirlik sunuyor; tek dezavantaj rush-hour çıkış trafiği. Gezide bizzat fiziksel kontrol şart.",
+  "developer": "Segrex Development",
+  "year_completed": 2026,
+  "developer_year": "Segrex Development (2026)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "private parking space for each apartment",
+          "source": "https://www.segrexdevelopment.com/stonehenge-2"
+        },
+        {
+          "quote": "Residents will get covered parking in Stonehenge Residences, JVC, Dubai.",
+          "source": "https://www.bayut.com/buildings/stonehenge-residences/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "specially designated lawns for pets within Remram Community Park area",
+          "source": "https://www.segrexdevelopment.com/stonehenge-2"
+        },
+        {
+          "quote": "loads of dog-friendly spots... it just makes day-to-day life nicer (JVC community review)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Lobby café and restaurant, three sofa areas in the lobby for meetings and gatherings",
+          "source": "https://www.segrexdevelopment.com/stonehenge-2"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+        },
+        {
+          "quote": "self-contained... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... Good for those on a budget who drive (JVC community reviews)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (2026)",
+      "body": "Segrex Development tarafından 2026'da tamamlandı, 10 katlı. Modern tesisat, henüz yıpranmamış. Çatı havuzu, jimnastik, lobi kafe/restoran.",
+      "source_url": "https://www.segrexdevelopment.com/stonehenge-2"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli sinyali",
+      "body": "Geliştirici sayfasında kedi/köpek için ayrılmış çim alanlar belirtiliyor (Remram Community Park yanı). JVC genel olarak kedi/köpek dostu. NOT: Geliştirici reklamı — bina yönetimine bizzat teyit ettir.",
+      "source_url": "https://www.segrexdevelopment.com/stonehenge-2"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye özel otopark",
+      "body": "Geliştiriciye göre her daireye özel kapalı otopark tahsisli. Gezide havalandırma ve koku kontrol et.",
+      "source_url": "https://www.segrexdevelopment.com/stonehenge-2"
+    },
+    {
+      "kind": "red",
+      "title": "Sakin yorumu HİÇ YOK — kanıtsız bina",
+      "body": "PropertyFinder'da binaya ait 0 yorum ('ilk yorumu sen yap'). Bakım, koku, böcek, asansör, otopark performansı hakkında gerçek sakin deneyimi yok. Yönetim oturmamış olabilir. Gezide her şeyi bizzat kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC çıkış trafiği",
+      "body": "Birden fazla JVC sakini giriş-çıkış noktalarında rush-hour trafiğinden ve dar çıkıştan şikayetçi. Toplu taşıma sınırlı, araba şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residences-ii.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059221267700195,
+    "lng": 55.20439147949219
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.75,
+    "scores_mean": 3.75,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

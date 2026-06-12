@@ -1,0 +1,195 @@
+{
+  "building_name": "Vida Residences Dubai Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:20:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html",
+    "websearch_queries": [
+      "\"Vida Residences Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"Vida Residences Dubai Marina\" reddit dubai apartment review",
+      "\"Vida Residences Dubai Marina\" dubai expat forum review",
+      "\"Vida Residences Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"Vida Residences Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"Vida Residences Dubai Marina\" dubai living tenant review pros cons",
+      "\"Vida Residences Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"Vida Residences Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina Marina'nın en yeni ve en iyi bakımlı binalarından biri. Emaar'ın 2022'de tamamladığı, Vida Hotels tarafından otel standardında yönetilen 57 katlı yeni bir kule. Sakinler PropertyFinder yorum sitesinde 5 üzerinden 4,2 puan vermiş (8 değerlendirme) ve bir yorumda 'Marina'nın en güzel binası ve en iyi daireleri' deniyor. Aynı kompleksteki otel tarafı seyahat yorum sitesi TripAdvisor'da 5 üzerinden 4,9 (988 yorum) ile Dubai'deki 898 otel arasında 11. sırada — yorumlarda 'kusursuz temiz, çok iyi bakımlı' tekrar tekrar geçiyor. Bina yeni ve otel yönetiminde olduğu için koku, böcek veya küf şikâyeti hiç bulunamadı; bu 3 kedili haneniz için büyük bir artı.\n\nDikkat edilmesi gereken iki nokta var. Birincisi: kedi/köpek izni konusunda kaynaklar çelişiyor — uzun dönem kiralık daireler için 'kedi/köpek izinli' deniyor ama otel/günlük kiralama tarafında 'evcil hayvan yasak' yazıyor. Bina otel yönetiminde olduğu için bu kuralı KİRALAMADAN ÖNCE bina yönetimine yazılı teyit ettirmeniz şart (3 kedi için). İkincisi: bir sakin, bina cephesindeki uzun aydınlatmaların her iki yanda gece 11'e kadar parladığını ve erken yatmak isteyince rahatsız edici olduğunu söylemiş.\n",
+  "overall_assessment": "Emaar'ın 2022'de tamamladığı, Vida Hotels tarafından otel standardında işletilen yeni 57 katlı bir kule.  Temizlik ve bakım sinyalleri çok güçlü (TripAdvisor 4,9/5, 988 yorum; PF 4,2/5), koku/böcek/küf şikâyeti yok.  Canlı Marina konumu, güçlü resepsiyon/güvenlik hizmeti.",
+  "developer": "Emaar Properties",
+  "year_completed": 2022,
+  "developer_year": "Emaar Properties (2022) — Vida Hotels and Resorts ortaklığıyla işletiliyor, 57 katlı, 360 daire + 158 otel odası",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents have access to parking, concierge service, apartment maintenance and 24-hour security.",
+          "source": "https://www.emaar.com/en/properties/vida-residences-dubai-marina"
+        },
+        {
+          "quote": "Premium facilities are managed by Vida Hotels and Resorts; building includes parking.",
+          "source": "https://vida-dubai.com/"
+        },
+        {
+          "quote": "Parking listed among building amenities, no parking complaints found.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Residential/long-term: Vida Residences is pet-friendly, suitable for expats and families with pets — but check specific building policies.",
+          "source": "https://marinadubai.ae/developments/vida-residences"
+        },
+        {
+          "quote": "Hotel/short-term booking: Pets are not allowed.",
+          "source": "https://www.booking.com/hotel/ae/vida-residences-dubai-marina-by-emaar.html"
+        },
+        {
+          "quote": "Pet policy çelişkili — bina otel yönetiminde, yazılı teyit gerekiyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Rooms are spotless, fresh and extremely comfortable; property is impeccably clean, beautifully maintained.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25001438-Reviews-Vida_Dubai_Marina_Yacht_Club-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Bina 2022'de tamamlandı, yeni; PF yorumlarında koku/böcek/küf şikâyeti yok.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        },
+        {
+          "quote": "Otel standardında temizlik ve bakım, Vida Hotels yönetimi.",
+          "source": "https://www.emaar.com/en/properties/vida-residences-dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge service and 24-hour security available; hotel reception in the same complex.",
+          "source": "https://www.emaar.com/en/properties/vida-residences-dubai-marina"
+        },
+        {
+          "quote": "Staff receive high praise for professionalism and attentiveness; reception/front desk standard.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25001438-Reviews-Vida_Dubai_Marina_Yacht_Club-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Yacht club ve resepsiyon zemin katta, Vida Hotels işletmesi.",
+          "source": "https://vida-dubai.com/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle; always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        },
+        {
+          "quote": "Marina location central and walkable, restaurants/shopping/metro within 5 minutes.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25001438-Reviews-Vida_Dubai_Marina_Yacht_Club-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents from all over the globe; recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+        },
+        {
+          "quote": "Premium Emaar serviced tower, draws professionals and affluent international tenants/guests.",
+          "source": "https://www.emaar.com/en/properties/vida-residences-dubai-marina"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + otel standardı bakım",
+      "body": "Emaar 2022'de tamamladı, Vida Hotels yönetiyor. TripAdvisor 4,9/5 (988 yorum) 'kusursuz temiz'. Koku/böcek/küf şikâyeti yok — 3 kedi için ideal.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25001438-Reviews-Vida_Dubai_Marina_Yacht_Club-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü resepsiyon + 7/24 güvenlik",
+      "body": "Otel resepsiyonu + concierge zemin katta; kargo/kurye teslimi sorunsuz.",
+      "source_url": "https://www.emaar.com/en/properties/vida-residences-dubai-marina"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili",
+      "body": "Uzun dönem kiralık için 'kedi/köpek izinli' deniyor ama otel/günlük tarafında 'yasak'. Bina otel yönetiminde — 3 kedi için kiralamadan ÖNCE yazılı teyit alın.",
+      "source_url": "https://www.booking.com/hotel/ae/vida-residences-dubai-marina-by-emaar.html"
+    },
+    {
+      "kind": "red",
+      "title": "Cephe aydınlatması gece rahatsız ediyor",
+      "body": "Bir sakin: bina cephesindeki uzun aydınlatmalar her iki yanda gece 11'e kadar parlıyor, erken yatmak isteyince dikkat dağıtıcı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-vida-residences-dubai-marina.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07237434387207,
+    "lng": 55.136287689208984
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "building_name": "Mass Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T12:09:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html",
+    "websearch_queries": [
+      "\"Mass Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Mass Residence\" reddit dubai apartment review",
+      "\"Mass Residence\" dubai expat forum review",
+      "\"Mass Residence\" \"site:youtube.com\" tour review",
+      "\"Mass Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Mass Residence\" dubai living tenant review pros cons",
+      "\"Mass Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Mass Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Mass Residence çok yeni bir bina — 2025 yılında (Q4 2025 / Mayıs sonu) teslim edilmiş, 6 katlı küçük bir proje (yaklaşık 69 daire). Bu yüzden binaya özel sakin yorumu HENÜZ YOK; PropertyFinder yorum sayfasında binanın kendisi için değil, sadece Jumeirah Village Circle bölgesi için 6 genel yorum var. Yani koku/böcek, bakım kalitesi, asansör, otopark gibi konularda gerçek sakin deneyimi kanıtı bulunamadı. Bina markette 'sıfır' sayılır.\n\nBölge (JVC) yorumları olumlu: sakin, yeşil, çok sayıda park, yürünebilir, kedi/köpek dostu alanlar, Circle Mall ve bol kafe/market içeride. En sık şikayet giriş-çıkış trafiği (özellikle sabah/akşam) ve hızlı yapılaşma nedeniyle gürültü/inşaat. Bir sakin 'evler kiraya göre çok küçük, fiyatlar çok arttı' diyerek taşınmayı planladığını yazmış.\n\nGeliştirici Jaiedco Real Estate Development tarafından havuz, çocuk havuzu, spor salonu, çocuk oyun alanı, 7/24 resepsiyon, 7/24 güvenlik ve zemin katta dükkanlar/kafeler reklamı yapılıyor; ancak bunlar henüz sakinlerce teyit edilmedi (geliştirici vaadi). Bina yeni olduğu için böcek/koku açısından erken dönemde temiz olması beklenir ama bu KANIT değil, sadece yaş kaynaklı varsayım. Karar için: gezide bizzat otoparkı, drenajı, su basıncını ve resepsiyonun gerçekten 7/24 çalışıp çalışmadığını kontrol etmek şart.",
+  "overall_assessment": "Mass Residence, JVC District 11'de Jaiedco tarafından 2025'te teslim edilen 6 katlı yeni bir bina; binaya özel sakin yorumu/puanı henüz oluşmadığından çoğu kriter düşük güvenle değerlendirildi. Bölge canlı, yeşil ve kedi/köpek dostu; başlıca dezavantaj JVC giriş-çıkış trafiği ve süregelen inşaat. Olanaklar (havuz, spor salonu, resepsiyon, güvenlik) geliştirici tarafından duyuruluyor ama sakin teyidi yok. Bina yeni olduğu için pest/koku riski düşük varsayılır, fakat bu kanıt değildir — gezide yerinde doğrulama gerekir.",
+  "developer": "Jaiedco Real Estate Development",
+  "year_completed": 2025,
+  "developer_year": "Jaiedco Real Estate Development (2025 — Q4 2025 teslim, JVC District 11, ~69 daire, 6 katlı)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Parking: Yes (individual unit transactions note parking)",
+          "source": "https://propsearch.ae/dubai/mass-residence"
+        },
+        {
+          "quote": "Mid-rise residential building in JVC District 11 with on-site parking",
+          "source": "https://jaiedco.com/mass-residence/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots... Can see a lot of pets",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        },
+        {
+          "quote": "the pet-friendly perks... walk-friendly capabilities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Yeni teslim bina (Q4 2025), bilinen koku/böcek/küf şikayeti bulunamadı — sakin yorumu henüz yok",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        },
+        {
+          "quote": "Completed 2025, no pest/mold complaints found in listings",
+          "source": "https://propsearch.ae/dubai/mass-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24/7 Concierge Services, 24-Hour Security, ground-floor retail & cafés",
+          "source": "https://jaiedco.com/mass-residence/"
+        },
+        {
+          "quote": "ground-floor commercial outlets including minimart and salon",
+          "source": "https://propsearch.ae/dubai/mass-residence"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Circle Mall is super convenient... so many food options, all kinds of cuisines, plus salons, small shops",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        },
+        {
+          "quote": "self-contained... shops, cafés, and recreational facilities all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        },
+        {
+          "quote": "next to Circle Mall in JVC, with on-site retail & cafés",
+          "source": "https://propsearch.ae/dubai/mass-residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... great place to live for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+        },
+        {
+          "quote": "ideal for families and young professionals alike",
+          "source": "https://www.bayut.com/new-projects/dubai/jumeirah-village-circle-jvc/jvc-district-11/mass-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025 teslim)",
+      "body": "Jaiedco tarafından 2025'te (Q4) teslim edilmiş 6 katlı yeni proje; eskimeye bağlı bakım/koku/böcek sorunları henüz oluşmamış. Ancak bina yeni olduğu için gerçek sakin yorumu da yok.",
+      "source_url": "https://propsearch.ae/dubai/mass-residence"
+    },
+    {
+      "kind": "green",
+      "title": "JVC kedi/köpek dostu bölge",
+      "body": "Bölge yorumlarında bol park, köpek gezdirme alanları ve 'çok sayıda evcil hayvan görülüyor' ifadeleri var. Bina kuralı ayrıca teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar duyuruldu (teyit gerek)",
+      "body": "Geliştirici havuz, çocuk havuzu, spor salonu, çocuk oyun alanı, 7/24 resepsiyon ve güvenlik vaat ediyor. Sakin teyidi yok — gezide doğrula.",
+      "source_url": "https://jaiedco.com/mass-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Birçok bölge yorumu sabah/akşam yoğun saatlerde dar çıkışlardan kaynaklı trafiği ve süregelen inşaat gürültüsünü şikayet ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder'da binanın kendisi için yorum/puan yok (sadece JVC bölge yorumları). Koku/böcek, bakım ve otopark kalitesi gerçek deneyimle doğrulanmamış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-mass-residence.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

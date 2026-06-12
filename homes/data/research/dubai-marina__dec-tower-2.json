@@ -1,0 +1,148 @@
+{
+  "building_name": "DEC Tower 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-05-28T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dec-tower-2.html",
+    "bayut_buildings": "https://www.bayut.com/buildings/dec-tower-2/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 4.5,
+    "gym_pool": 4.0,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 4.5,
+    "traffic_accessibility": 3.0,
+    "guest_parking": 3.0
+  },
+  "recommendation": "🚨 ELENDİ — BANYO KOKUSU + KÜF + BÖCEK + DRENAJ SORUNU (FlatReviews 8 yorum, 2.9/5 genel)\n\nPropertyFinder'da 2 bina-spesifik yorum vardı (pozitif) AMA FlatReviews.com'da DEC Towers (1+2 birleşik) 8 yorum ve genel puan 2.9/5. Çok sayıda koku/küf/böcek şikayeti.\n\n📋 Sakinler ne diyor (FlatReviews 8 değerlendirme, ortalama 2.9/5 — DEC Towers genel):\n• Jana (2015, 1/5, 2 dairede 2 yıl yaşamış): '🚨 Paslı banyolar + koku. Yatak odasında KÜF. Penceresi sızdırıyor, her şeyi duyuyorsun.'\n• Punam (2015, 1/5, çocuklu aile): '🚨 TUVALET KOKUSU TÜM DAİREDE. AC açınca koku KÖTÜLEŞİYOR. Yüksek gürültü.'\n• Gianfranco (2014, 2/5, 16 ay oturmuş): 'Penceresiz banyo + BANYO KOKUSU. Üst kattan SU SIZINTISI. Asansör sürekli bakımda.'\n• Maria (2014, 3/5): 'DRENAJ SORUNU + BANYO KOKUSU. Soğutma sistemi bozuk. Havuz ısı kontrolsüz. Spor salonu paslı/eski.'\n• Jana (2014, 2/5): 'HER YERDE KÜF. Bina AC sorunu. BÖCEK SORUNU.'\n• Mohamed (2008'den beri sakin): 'Kötü bakım. Alt katlarda yol gürültüsü.'\n• PF Bogdan (4.5/5): 'Çok iyi konumda, yeni havuz alanı, devasa daireler.' (2 yıl önce, az pozitif yorum)\n• PF Tamim (3.5/5): 'Marina Walk'a 5 dk, yakında güzel cami.'\n\n⚠️ NEDEN ELENDİ: 5+ sakinden gelen smell/küf/böcek/drenaj şikayetleri açık ve net. PropertyFinder'daki 2 pozitif yorum yetersiz örnek. Smell/pest puanı 2/5 → KALİTE ELEYİCİ tetiklendi. 3 kedi için kabul edilemez. AYRICA: 2 yatak odalı dairede sadece 1 park, hafta sonu zor.\n\n🏢 Olanaklar (emlak sitesinde teyitli): kedi/köpek izinli, sakine 1 park (2BR için bile), dış havuz, gym, sauna, buhar odası, jakuzi, 7/24 resepsiyon, 7/24 kapalı devre kamera. Geliştirici: Dheeraj Group & East Coast LLC (2008), 26 kat, 106.59m.\n\n💰 Mali: 5 ilan var, yıllık 75-90 bin AED.\n\n🚗 İş yerine (Mazaya BB1, JLT): araba 7.8 dakika (4.76 km), yürüme 32 dakika (2.39 km).\n\n🔍 Gezide ne yap: ELENMİŞ, gezi gerekmez. Ama gerçekten ziyaret edersen banyoları kokla (5+ sakin şikayet etmiş), küf izi ara (yatak odası, banyo), drenaj test et.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "WebSearch: '2 yatak odalı dairede sadece 1 park, hafta sonu zor.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        },
+        {
+          "quote": "Site puanı: Misafir Otoparkı 3.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dec-tower-2.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: 'Pet izinli.'",
+          "source": "https://www.bayut.com/buildings/dec-tower-2/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "🚨 Punam (2015): 'TUVALET KOKUSU TÜM DAİREDE. AC açınca koku KÖTÜLEŞİYOR.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        },
+        {
+          "quote": "🚨 Jana (2015): 'Paslı banyolar + koku. Yatak odasında KÜF.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        },
+        {
+          "quote": "🚨 Jana (2014): 'HER YERDE KÜF. BÖCEK SORUNU.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        },
+        {
+          "quote": "Gianfranco (2014): 'Penceresiz banyo + banyo kokusu. Üst kattan su sızıntısı.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        },
+        {
+          "quote": "Maria (2014): 'Drenaj sorunu + banyo kokusu.'",
+          "source": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: '7/24 resepsiyon + 7/24 kapalı devre kamera.'",
+          "source": "https://www.bayut.com/buildings/dec-tower-2/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Bogdan: 'Marina Walk'a yakın, çevrede bol mağaza.' Tamim: 'Marina Walk'a 5 dk.'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-dec-tower-2.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "no_data",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "🚨 SMELL: 5+ sakin banyo kokusu + küf + böcek şikayeti (FlatReviews 2014-2015)",
+      "body": "Punam: 'Tuvalet kokusu tüm dairede, AC açınca kötüleşiyor.' Jana: 'Yatak odasında küf, paslı banyolar.' Maria: 'Drenaj sorunu + banyo kokusu.' Jana (2): 'Her yerde küf, böcek sorunu.' Smell/pest 2/5 → ELENDİ.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "FlatReviews 8 yorum 2.9/5 — 'kaçınılması gereken bina' yorumu",
+      "body": "FlatReviews ortalama 2.9/5. Forum: 'DEC Tower kesin kaçınılması gereken.' 6 yıl içinde 30 yaşında görünüm.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2234/dec-towers-resident-reviews"
+    }
+  ],
+  "real_distance_to_bb1": {
+    "driving_source": "OSRM router.project-osrm.org",
+    "driving_km": 4.76,
+    "driving_min": 7.8,
+    "walking_source": "OSM routing.openstreetmap.de routed-foot",
+    "walking_km": 2.39,
+    "walking_min": 32,
+    "note": "DEC Tower 2 → BB1. Sürüş 4.76 km / 7.8 dk, yürüme 2.39 km / 32 dk."
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.64,
+    "scores_mean": 3.4,
+    "pf_mean": 4.0,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 2,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2005,
+  "year_evidence": "nding 106.59 metres tall. Its construction started in 2005 and was completed in 2008. It",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.791869Z"
+}

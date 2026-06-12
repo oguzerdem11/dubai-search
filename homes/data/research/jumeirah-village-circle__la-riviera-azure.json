@@ -1,0 +1,189 @@
+{
+  "building_name": "La Riviera Azure",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T13:52:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html",
+    "websearch_queries": [
+      "\"La Riviera Azure\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"La Riviera Azure\" reddit dubai apartment review",
+      "\"La Riviera Azure\" dubai expat forum review",
+      "\"La Riviera Azure\" \"site:youtube.com\" tour review",
+      "\"La Riviera Azure\" Jumeirah Village Circle maintenance management complaint",
+      "\"La Riviera Azure\" dubai living tenant review pros cons",
+      "\"La Riviera Azure\" Jumeirah Village Circle parking elevator noise",
+      "\"La Riviera Azure\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina hakkında sakinlerden gelen GERÇEK yorum bulunamadı — PropertyFinder yorum sayfası tamamen boş (0 değerlendirme), Bayut ve diğer sitelerde de sakin yorumu yok. Sadece bölge (JVC) hakkında genel yorumlar var. Yani binanın içini değerlendirmek için elde kanıt yok; bu büyük bir belirsizlik. Bina yeni sayılır (Mayıs 2022'de tamamlandı), 5 katlı küçük bir bina (yaklaşık 66 daire), geliştiricisi Riviera Group. 1. katta havuz ve spor salonu, bodrum katında otopark, zemin katında bir pet shop (evcil hayvan dükkanı) ve kuaför var.\n\nEvcil hayvan konusunda DİKKAT: çelişkili bilgi var. Tatil kiralaması yapan bir firma (GuestReady) 'evcil hayvan yasak' diyor, ama binanın zemin katında pet shop bulunması ve JVC bölgesinin genel olarak kedi/köpek dostu olması tersini düşündürüyor. Bina yönetiminin kuralı NET değil — 3 kediniz için bu mutlaka kiralama öncesi bina yönetimine teyit ettirilmeli.\n\nBölge (JVC) sakinleri olumlu konuşuyor: yeşil, yürünebilir, parklar bol, Circle Mall ve marketler yakın, sakin ve güvenli aile ortamı. En büyük şikayet giriş-çıkışlardaki trafik ve süregelen inşaat gürültüsü. İş yerinize (JLT) mesafe JVC'den makul. Bina küçük olduğu için muhtemelen resepsiyon/concierge yok — kargo teslimi nasıl oluyor, gezide sorulmalı.",
+  "overall_assessment": "La Riviera Azure, Riviera Group tarafından geliştirilen, 2022'de tamamlanmış 5 katlı küçük (~66 daire) yeni bir bina. Bina-seviyesinde hiçbir sakin yorumu bulunamadığı için iç değerlendirme kanıtsız — bu en büyük zayıflık. Yeni bina olması koku/böcek riskini azaltır ama teyit edilemez. Evcil hayvan politikası çelişkili ve mutlaka teyit gerektirir. Bölge (JVC) yaşam kalitesi yüksek; trafik tek belirgin dezavantaj.",
+  "developer": "Riviera Group (Riviera Developments)",
+  "year_completed": 2022,
+  "developer_year": "Riviera Group / Riviera Developments (2022 — inşaat Ocak 2018'de başladı, Mayıs/Temmuz 2022'de tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Five-storey residential building with one basement level for parking.",
+          "source": "https://propsearch.ae/dubai/la-riviera-azure"
+        },
+        {
+          "quote": "the apartment features free on-site private parking. Additionally, the substructure contains one basement level which is used for parking.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-10/la-riviera-azure/"
+        },
+        {
+          "quote": "Transaction records confirm units include parking spaces.",
+          "source": "https://propsearch.ae/dubai/la-riviera-azure"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at La Riviera Azure properties.",
+          "source": "https://book.guestready.com/properties/dubai/la-riviera-azure-tower-in-jvc/68828"
+        },
+        {
+          "quote": "The guide documents two ground-floor commercial outlets (a pet shop and salon).",
+          "source": "https://propsearch.ae/dubai/la-riviera-azure"
+        },
+        {
+          "quote": "There's loads of dog-friendly spots ... it just makes day-to-day life nicer (JVC genel yorumu).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "0 Reviews — Be the first to review La Riviera Azure (bina-özel koku/böcek şikayeti bulunamadı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        },
+        {
+          "quote": "Finished in May 2022 after construction began January 2018 (yeni bina, böcek riski görece düşük).",
+          "source": "https://propsearch.ae/dubai/la-riviera-azure"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Five-storey residential building (küçük bina — concierge/resepsiyon teyidi yok).",
+          "source": "https://propsearch.ae/dubai/la-riviera-azure"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming ... so many food options ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        },
+        {
+          "quote": "Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        },
+        {
+          "quote": "Circle Mall which is 10 minutes from the apartment ... two nearby malls.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/la-riviera-estate/la-riviera-azure"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+        },
+        {
+          "quote": "16 schools nearby that have achieved either of two highest government inspection ratings of 'Very Good' or 'Outstanding'.",
+          "source": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/la-riviera-estate/la-riviera-azure"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina-özel sakin yorumu YOK",
+      "body": "PropertyFinder yorum sayfası tamamen boş (0 değerlendirme), Bayut ve diğer sitelerde de bina sakininden yorum yok. Binanın içi (bakım, asansör, koku, gürültü) hakkında kanıtlı bilgi yok — gezide her şeyi yerinde kontrol edin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası ÇELİŞKİLİ — teyit şart",
+      "body": "Bir tatil kiralama firması 'evcil hayvan yasak' diyor, ama zemin katta pet shop var ve JVC kedi/köpek dostu bir bölge. 3 kediniz için bina yönetimine kiralama ÖNCESİ mutlaka teyit ettirin.",
+      "source_url": "https://book.guestready.com/properties/dubai/la-riviera-azure-tower-in-jvc/68828"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022)",
+      "body": "İnşaat Ocak 2018'de başladı, Mayıs/Temmuz 2022'de tamamlandı. Yeni bina olması bakım ve böcek riskini görece azaltır.",
+      "source_url": "https://propsearch.ae/dubai/la-riviera-azure"
+    },
+    {
+      "kind": "green",
+      "title": "Havuz, spor salonu ve bodrum otopark",
+      "body": "1. katta havuz ve spor salonu, bodrum katında kapalı otopark mevcut. Akıllı ev teknolojisiyle donatılmış daireler.",
+      "source_url": "https://www.zeuscapital.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/la-riviera-estate/la-riviera-azure"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat",
+      "body": "Bölge sakinleri en çok giriş-çıkış noktalarındaki yoğun trafikten ve süregelen inşaat gürültüsünden şikayet ediyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-la-riviera-azure.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.061365127563477,
+    "lng": 55.20362091064453
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

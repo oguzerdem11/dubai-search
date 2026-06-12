@@ -1,0 +1,198 @@
+{
+  "building_name": "Marina Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:10:26Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html",
+    "websearch_queries": [
+      "\"Marina Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Tower\" reddit dubai apartment review",
+      "\"Marina Tower\" dubai expat forum review",
+      "\"Marina Tower\" \"site:youtube.com\" tour review",
+      "\"Marina Tower\" Dubai Marina maintenance management complaint",
+      "\"Marina Tower\" dubai living tenant review pros cons",
+      "\"Marina Tower\" Dubai Marina parking elevator noise",
+      "\"Marina Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.9,
+    "staff_security": 5.0,
+    "gym_pool": 4.8,
+    "child_friendly": 4.8,
+    "peace_and_quiet": 4.2,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.8
+  },
+  "recommendation": "Marina Tower, Dubai Marina'nın en eski ama en iyi yönetilen binalarından biri olarak öne çıkıyor. Emaar'ın yaptığı, 2006'da tamamlanmış 33 katlı bir bina; 2013'ten beri Select Group sahibi. Sakinler binayı yorum sitesinde 4,5/5 ile çok yüksek puanlamış (12 değerlendirme). En güçlü yanı bakım ve güvenlik: bina içi (kendi) bakım ekibi var, bir sorun çıktığında hemen gelip tamir ediyorlar; güvenlik ve resepsiyon 5/5 puanla 'ilgili ve yardımsever' diye övülüyor. Konum mükemmel — Marina yürüyüş yoluna (Marina Walk) doğrudan çıkış, plaja ve restoranlara yürüme mesafesi, hemen yanında Carrefour/Zoom market var. Bir sakin 2014'ten beri Marina'da yaşadığını ve 'Marina'daki en iyi bina bu' dediğini yazmış; çoğunlukla aile ve çalışan profesyoneller oturuyor.",
+  "overall_assessment": "Genel olarak Marina Tower güçlü bir aday: yüksek puan (4,5/5), çok iyi bakım (4,9/5) ve güvenlik (5/5), aileye uygun ve canlı konum. İki dikkat noktası var: (1) Gürültü — Marina kıyısına bakan tarafta gece gündüz müzikli teknelerin ve yakındaki cami hoparlörünün sesi bir sakini rahatsız etmiş; aynı kişi binanın genel kalitesini 'orta' bulup yenilenmesi gerektiğini söylemiş (bina 20 yaşında). (2) Misafir otoparkı zayıf (3,8/5) — sakinler için bodrum otoparkı var ama misafirler sokağa park ediyor. Kedi/köpek politikası kaynaklar arasında çelişkili görünüyor; gezi öncesi bina yönetimine mutlaka teyit ettirilmeli.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Parking spread across four basement floors",
+          "source": "https://www.bayut.com/buildings/marina-tower/"
+        },
+        {
+          "quote": "Guest parking scored lowest at 3.8/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Marina Tower has basement parking ... guests and visitors have to settle for street parking",
+          "source": "https://propsearch.ae/dubai/marina-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Marina Tower allows pets, though one property management listing states pets aren't allowed, so verify the current pet policy directly with building management",
+          "source": "https://www.bayut.com/buildings/marina-tower/"
+        },
+        {
+          "quote": "majority of residents being family-oriented and professionals",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "in-house maintenance team. If there's an issue in your home, the team can inspect and fix it immediately",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Maintenance rated 4.9/5; Well maintained common facilities (Gym, swimming pool, child play area)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Dubai Marina towers are interconnected through common areas and waste systems, so pests can move between units — general Marina caveat, not specific to Marina Tower",
+          "source": "https://dubaiclean.com/pest-control-services-dubai-marina-your-complete-guide-to-pest-free-living/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A 24-hour concierge desk is present in the lobby",
+          "source": "https://www.bayut.com/buildings/marina-tower/"
+        },
+        {
+          "quote": "attentive and helpful security and concierge in the building further enhance the experience",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Staff/Security rated highest at 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "sitting on the Walk with direct access to the Promenade for great walks ... walking distance to the beach, Marina Mall, JBR, JLT",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "Walking distance to the beach and restaurants, with a Carrefour supermarket right next door",
+          "source": "https://www.bayut.com/buildings/marina-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Well-managed tower with a majority of residents being family-oriented and professionals",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "perfect for Families as very quiet day and night",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-dubai-marina-towers"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Bina içi bakım ekibi + 5/5 güvenlik",
+      "body": "Binanın kendi bakım ekibi var; ev içi bir sorunda hemen gelip tamir ediyorlar. Güvenlik ve resepsiyon yorumlarda 5/5 ile 'ilgili ve nazik' diye övülmüş. Bakım puanı 4,9/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Marina yürüyüş yoluna doğrudan çıkış",
+      "body": "Bina doğrudan Marina Walk (sahil yürüyüş yolu) üzerinde; plaja, restoranlara ve markete yürüme mesafesinde. Hemen yanında Carrefour/Zoom market var. Bir sakin 2014'ten beri Marina'da yaşadığını ve burayı 'Marina'daki en iyi bina' bulduğunu yazmış.",
+      "source_url": "https://www.bayut.com/buildings/marina-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Tekne/cami gürültüsü ve eskimiş bina kalitesi",
+      "body": "Bir sakin gece gündüz müzikli teknelerin ve yakındaki cami hoparlörünün sesinden şikayetçi; binanın genel kalitesini 'orta' bulup dikkatlice yenilenmesi gerektiğini söylemiş. Bina 2006 yapımı (20 yaşında). Sessizlik puanı 4,2/5 — Marina'ya bakan tarafta gürültü daha fazla olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası çelişkili — teyit şart",
+      "body": "Kaynaklardan biri kedi/köpek izinli diyor, başka bir kiralama ilanı izinli değil diyor. Gezi öncesi bina yönetimine 3 kedi için yazılı teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/marina-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083770751953125,
+    "lng": 55.145076751708984
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.411,
+    "scores_mean": 4.333,
+    "pf_mean": 4.529,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.41 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "outlets. The high-rise was developed by Emaar Properties and later acquired by Select Group in 2",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/marina-tower/",
+  "year_completed": 2006,
+  "year_evidence": "oors above the ground. It was completed in 2006 and offers 202 apartments and",
+  "developer_year": "Emaar Properties (2006)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.826084Z"
+}

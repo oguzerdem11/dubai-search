@@ -1,0 +1,155 @@
+{
+  "building_name": "Marina Sail",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-05-28T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html",
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-sail/",
+    "web_search": "WebSearch: 'Marina Sail Dubai Marina developer chiller'"
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 4.1,
+    "staff_security": 4.9,
+    "gym_pool": 3.9,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 4.1,
+    "guest_parking": 3.1
+  },
+  "developer_year": "32 Group, 2006 (yapım 2004 başladı), 22 kat, 64 daire — emlak sitesi + WebSearch",
+  "recommendation": "🏆 GÜÇLÜ ADAY — Personel 4.9/5 (Marina'da EN YÜKSEK), soğutma BEDAVA, geniş daireler\n\nKoku/böcek şikayeti yok. Personel puanı 4.9/5 (Marina'nın en yüksek puanlarından), 7/24 resepsiyon var, kapalı devre kamera 7/24. Soğutma (chiller) bedava — Sally A. sakini açıkça belirtmiş. Sadece 64 daire — küçük, kalabalık değil.\n\n📋 Sakinler ne diyor (PropertyFinder sitesinde 8 değerlendirme, ortalama 4.0/5):\n• Sally A. (5+ yıl önce): 'Daireler gerçekten geniş, aydınlık ve ışıklı. Güvenlik personeli yardımsever, hizmet ücretleri Marina'nın diğer binalarına göre düşük. Soğutma (chiller) hizmeti bedava.'\n• Mozi (6 yıl önce): 'Daire harika, aydınlık, parlak ve çok geniş. Resepsiyon çok dostane, olanaklar çok iyi. Marina Walk konumu.'\n• Lana (6 yıl önce): 'Marina Sail Tower'da yaşamak mükemmel — Marina'nın kalbinde, olanaklar ve JBR plajına yakın.'\n• Q.A. (6 yıl önce): 'Bina muhteşem — Marina manzarası, iki sauna, Marina Walk'a doğrudan erişim.'\n• Lucy (7 yıl önce): 'Plaja, AVM'ye, marina ve metroya 6 dk — geniş konut + olağanüstü erişim birleşimi.'\n• Marti (6+ yıl önce, 2.0/5): '⚠️ Geniş daireler harika layout ama bitirme kötü, spor salonu/havuz çok yetersiz, ciddi ses yalıtımı sorunu. Yakındaki şantiye gürültüsü.'\n\n⚠️ DİKKAT: Marti (6+ yıl önce) ses yalıtımı şikayeti yapmış — eski yorum, sonraki 5+ yorumda bu konuda sessiz. Yine de gezide test et.\n\n🏢 Olanaklar (emlak sitesinde teyitli): tam donanım spor salonu, havuz, çocuk oyun alanı, BBQ alanı, etkinlik için toplum salonu, 7/24 kapalı devre kamera, yüksek hızlı asansör. 7/24 bekleme alanı + masa hizmet personeli (resepsiyon + misafir hizmetleri). Sakine ayrılmış kapalı otopark. SOĞUTMA BEDAVA. Geliştirici: 32 Group (2006, yapım 2004 başladı), 22 kat, 64 daire — küçük butik.\n\n💰 Mali: 1 ilan var, soğutma bedava (sakin yorumuna ve WebSearch'e göre).\n\n🚗 İş yerine (Mazaya BB1, JLT): araba 7.5 dakika (4.29 km), yürüme 23 dakika (1.7 km) — iş yerine YAKIN.\n\n🔍 Gezide ne yap:\n• Bina yönetiminden YAZILI kedi izni iste (emlak sitesi pet belirtmedi, WebSearch 'kapı kapı sor' dedi)\n• Soğutma bedavalığını sözleşmede teyit et (kira fiyatı buna göre değerlendir)\n• 7/24 resepsiyonu kontrol et (personel 4.9/5 demiş)\n• Ses yalıtımını test et — Marti eski şikayet yapmış, hala sorun mu?\n• Daire içi geniş alanı doğrula (Sally + Mozi + Q.A. ortak yorum)\n• Komşulara konuş — koku/böcek olur mu, gürültü\n• 2 saunayı gör (Q.A. demişti)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: 'Sakine kapalı otopark.'",
+          "source": "https://www.bayut.com/buildings/marina-sail/"
+        },
+        {
+          "quote": "Site puanı: Misafir Otoparkı 3.1/5 (zayıf)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "WebSearch: 'Pets welcome at Marina Sail; pet size ve fee için arayıp doğrula.'",
+          "source": "https://dubaimls.ae/blog/marina-sail-dubai-marina/"
+        },
+        {
+          "quote": "İlan etiketi: Pets Allowed (PA)",
+          "source": "İlan etiketi"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "8 Site yorumda koku/böcek/drenaj şikayeti YOK",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        },
+        {
+          "quote": "Site puanı: Bakım 4.1/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: '7/24 bekleme alanı ve masa hizmet personeli — resepsiyon ve misafir hizmetleri.'",
+          "source": "https://www.bayut.com/buildings/marina-sail/"
+        },
+        {
+          "quote": "Site puanı: Personel/Güvenlik 4.9/5 — Marina'da EN YÜKSEK",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        },
+        {
+          "quote": "Sally A.: 'Güvenlik personeli yardımsever.' Mozi: 'Resepsiyon çok dostane.'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Q.A.: 'Marina Walk'a doğrudan erişim.' Lucy: 'Plaja, AVM'ye, marina ve metroya 6 dk.'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Site puanı: Çocuk dostu 4.4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Personel 4.9/5 — Marina'da EN YÜKSEK + 7/24 resepsiyon",
+      "body": "Site puanı: Personel/Güvenlik 4.9/5 (Marina'da en yüksek). Emlak sitesi: '7/24 bekleme alanı ve masa hizmet personeli.' Sally A.: 'Güvenlik personeli yardımsever.'",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+    },
+    {
+      "kind": "green",
+      "title": "Soğutma bedava + geniş daireler + küçük butik (64 daire)",
+      "body": "Sally A.: 'Soğutma hizmeti bedava. Daireler gerçekten geniş. Hizmet ücretleri Marina'nın altında.' 32 Group, 22 kat, 64 daire — kalabalık değil.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+    },
+    {
+      "kind": "red",
+      "title": "Ses yalıtımı şikayeti (6+ yıl önce, izole)",
+      "body": "Marti (6+ yıl önce, 2.0/5): 'Ciddi ses yalıtımı sorunu, yakındaki şantiye gürültüsü, gym/havuz yetersiz.' Sonraki yorumlarda bu konuda sessiz — yenilenmiş olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-sail.html"
+    }
+  ],
+  "real_distance_to_bb1": {
+    "driving_source": "OSRM router.project-osrm.org",
+    "driving_km": 4.29,
+    "driving_min": 7.5,
+    "walking_source": "OSM routing.openstreetmap.de routed-foot",
+    "walking_km": 1.7,
+    "walking_min": 23,
+    "note": "Marina Sail → BB1. Sürüş 4.29 km / 7.5 dk, yürüme 1.7 km / 23 dk. Marina'nın iş yerine yakın bölgesinde."
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.106,
+    "scores_mean": 4.167,
+    "pf_mean": 4.014,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 8,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.11 → GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

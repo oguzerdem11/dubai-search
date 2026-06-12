@@ -1,0 +1,181 @@
+{
+  "building_name": "JW Marriott Hotel Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:38:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html",
+    "websearch_queries": [
+      "\"JW Marriott Hotel Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"JW Marriott Hotel Marina\" reddit dubai apartment review",
+      "\"JW Marriott Hotel Marina\" dubai expat forum review",
+      "\"JW Marriott Hotel Marina\" \"site:youtube.com\" tour review",
+      "\"JW Marriott Hotel Marina\" Dubai Marina maintenance management complaint",
+      "\"JW Marriott Hotel Marina\" dubai living tenant review pros cons",
+      "\"JW Marriott Hotel Marina\" Dubai Marina parking elevator noise",
+      "\"JW Marriott Hotel Marina\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/jw-marriott-hotel-marina",
+    "tripadvisor_residences": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html",
+    "bringfido_pet_policy": "https://www.bringfido.com/lodging/113592"
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — bu bir otel-servisli rezidans, normal kiralık daire değil. Bina eskiden 'The Address Dubai Marina' adıyla biliniyordu; Emaar tarafından yapıldı (2013), 2024 başında JW Marriott markasına geçti. Doğrudan Dubai Marina alışveriş merkezine bağlı, 38 katlı, lüks bir kule. PropertyFinder yorum sitesinde 4.6/5 (12 değerlendirme) ile yüksek puanlı: sakinler resepsiyon personelini, manzaraları (özellikle güney cepheli daireler), sonsuzluk havuzunu ve mall bağlantısını çok övüyor. 'Marina'nın en iyi binası', '5 yıldız olanaklar' diyenler var.\n\n\nNegatif sakin sinyalleri de var: Bir kiracı (2021) 'ilk 6 ay bakım ekibi iki haftada bir geldi, bir keresinde tüm eşyalarım küf doluydu' demiş — küf riski not edilmeli. Başka bir sakin hafta sonları (Cuma-Cumartesi) düzenlenen partilerin müziğinin daireye kadar geldiğini, gürültüden çalışamadığını söylüyor. Havuzun kalabalık ve bakımsız (kuş pisliği) olduğu, çek karşılıksız çıkarsa 1000 AED ceza gibi katı yönetim politikaları da şikayet edilmiş.",
+  "overall_assessment": "JW Marriott Hotel Marina (eski adıyla The Address Dubai Marina) Emaar yapımı 2013 tamamlanmış, 38 katlı, 646 üniteli lüks bir otel-servisli rezidans; mall'a doğrudan bağlı, konum ve olanaklar mükemmel ve PF'de 4. 6/5.  Bu profil için uygun olmayan, doğrulanması gereken bir aday.",
+  "developer": "Emaar Properties",
+  "year_completed": 2013,
+  "developer_year": "Emaar Properties (2013, Kasım) — eskiden 'The Address Dubai Marina', 2024'te JW Marriott markasına geçti. 38 kat, 646 ünite.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Address Dubai Marina provides free parking for guests; free valet parking is available onsite.",
+          "source": "https://www.bringfido.com/lodging/113592"
+        },
+        {
+          "quote": "Some units include parking (varies by unit); transaction data shows units both with and without parking options.",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Address Dubai Marina doesn't allow cats. Address Hotels does not accept pets.",
+          "source": "https://www.bringfido.com/lodging/113592"
+        },
+        {
+          "quote": "Frequently Asked Questions | Address Hotels & Resorts — pet policy.",
+          "source": "https://www.addresshotels.com/en/faq/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "In the first 6 months the maintenance team had to visit my apartment every second week because something wasn't working. Once all my stuff was full of mold!!",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "The residence pool is covered with bird poo.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Excellent staff in the residence's reception. 5 Star facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "Strict delivery policies reported by a long-term resident (management 'not helpful at all').",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "Property is directly attached to Marina Mall. Excellent infinity pool with a bar and restaurant.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "Central location in Dubai Marina provides convenient access to shopping and the beach.",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "646 luxury hotel and serviced apartment units — upscale serviced residence with transient hotel population.",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/evcil hayvan kabul edilmiyor",
+      "body": "Address Hotels zinciri evcil hayvan kabul etmiyor; arama sonucu 'Address Dubai Marina kedi kabul etmiyor' diyor. 3 kedili hane için muhtemel eleyici — gezi öncesi yönetime kesin teyit ettirin.",
+      "source_url": "https://www.bringfido.com/lodging/113592"
+    },
+    {
+      "kind": "red",
+      "title": "Küf ve sık bakım sorunu",
+      "body": "Bir kiracı (2021): ilk 6 ayda bakım iki haftada bir gelmiş, bir keresinde 'tüm eşyalarım küf doluydu' demiş. Daire nem/küf riski açısından gezide kontrol edilmeli.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hafta sonu parti gürültüsü",
+      "body": "Sakin: Cuma-Cumartesi her hafta partiler düzenleniyor, müzik daireye kadar geliyor, gürültüden çalışılamıyor. Havuz da kalabalık ve bakımsız (kuş pisliği) şikayeti var.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d23243569-Reviews-Address_Dubai_Marina_Residences-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve olanaklar",
+      "body": "Dubai Marina alışveriş merkezine doğrudan bağlı, 4. katta sonsuzluk havuzu ve restoran, mükemmel resepsiyon personeli. PF'de 4.6/5 (12 yorum). Emaar yapımı, yüksek kalite inşaat.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077327728271484,
+    "lng": 55.140316009521484
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/emaar-properties\">Emaar Properties</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+}

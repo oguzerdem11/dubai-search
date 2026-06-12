@@ -1,0 +1,160 @@
+{
+  "building_name": "Turnkey Highspec | Upgrade 2 bed furnished",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T01:03:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-turnkey-highspec-upgrade-2-bed-furnished.html",
+    "websearch_queries": [
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" reddit dubai apartment review",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" dubai expat forum review",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" \"site:youtube.com\" tour review",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" dubai living tenant review pros cons",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" Jumeirah Beach Residence parking elevator noise",
+      "\"Turnkey Highspec | Upgrade 2 bed furnished\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu bir bina adı değil, bir ilanın pazarlama başlığı ('Turnkey Highspec | Upgrade 2 bed furnished'). İlanın gerçekte bulunduğu bina, Jumeirah Beach Residence (JBR) içindeki SADAF 7 kulesidir (45 katlı, 2007'de Dubai Properties tarafından tamamlandı). Aşağıdaki değerlendirme bu gerçek bina için yapılmıştır.\n\nEN ÖNEMLİ UYARI: Emlak sitesi Bayut'un bina rehberinde 'Sadaf 7 kedi/köpek izinli bir bina DEĞİLDİR' diye açıkça yazıyor. 3 kediniz olduğu için bu bina sizin için doğrudan eleyici niteliktedir. Taşınmadan önce bina yönetimine (resepsiyon) evcil hayvan iznini mutlaka yazılı teyit ettirin; çoğu JBR/Sadaf kulesi evcil hayvana kapalıdır.\n\nİYİ YANLAR: JBR Dubai'nin en canlı sahil bölgelerinden — plaj, The Walk yürüyüş yolu, restoranlar ve tramvay durağı 5 dakika yürüme mesafesinde. Bina olanakları güçlü: ısıtmalı havuz, tam donanımlı spor salonu, sauna/buhar odası, 7/24 kapalı devre kameralı güvenlik, resepsiyon ve kapıcı hizmeti, her daireye 1 kapalı otopark. Soğutma Empower bölgesel sistemi üzerinden. RİSKLER: Ziyaretçi/misafir otoparkı yok (sokakta ücretli park), bölge turist yoğunluğu nedeniyle kalabalık ve trafikli olabilir. Sakin yorumu (PropertyFinder/Bayut yorum puanı) bu özel sayfada bulunamadı, dolayısıyla koku/böcek/bakım hakkında doğrudan sakin geri bildirimi YOK — gezide drenajı koklayın ve bina yönetiminden bakım geçmişini sorun.",
+  "overall_assessment": "İlan başlığı gerçek bir bina ismi olmadığından araştırma, ilanın bulunduğu gerçek bina olan JBR Sadaf 7 üzerinden yapıldı. Bina konum ve olanak açısından güçlü (sahil, tramvay, havuz/spor/sauna, 7/24 güvenlik, resepsiyon, daire başına 1 otopark) ancak Bayut'a göre evcil hayvana KAPALI olması 3 kedili hane için bu binayı eleyici yapıyor. Koku/böcek/bakım konusunda doğrudan sakin yorumu bulunamadı; bu nedenle bu kriterler düşük güvenle işaretlendi ve yerinde teyit şart.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group (2007) — Sadaf kümesi 2004'te başlayıp 2007'de tamamlandı; Sadaf 7 Aralık 2007.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One space per residential unit; no visitor parking (street paid parking only)",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        },
+        {
+          "quote": "dedicated car parking spaces",
+          "source": "https://www.propertystellar.com/buildings/dubai/sadaf-jumeirah-beach-residence-jbr"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Sadaf 7 is not a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bayut bina rehberinde koku/böcek/küf/bakım şikayeti belirtilmemiş; ancak doğrudan sakin yorumu da bulunamadı",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV cameras throughout; concierge, intercom, waste disposal",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        },
+        {
+          "quote": "modern elevators, 24-hour security",
+          "source": "https://www.propertystellar.com/buildings/dubai/sadaf-jumeirah-beach-residence-jbr"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A tram station near Sadaf 7 is only 5 minutes away on foot, and within 10-minute walk of The Walk and Marina Beach",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        },
+        {
+          "quote": "Residents have easy access to tourist spots, hotels, beaches and entertainment places",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JBR is often visited by tourists; overcrowded streets and roads",
+          "source": "https://www.bayut.com/buildings/sadaf-7/"
+        },
+        {
+          "quote": "JBR is one of the most popular beachfront living areas in Dubai",
+          "source": "https://propsearch.ae/dubai/jumeirah-beach-residence"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izinli DEĞİL",
+      "body": "Bayut bina rehberi: 'Sadaf 7 is not a pet-friendly building'. 3 kedili hane için doğrudan eleyici. Yönetime yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/sadaf-7/"
+    },
+    {
+      "kind": "red",
+      "title": "Yanlış bina kaydı (ilan başlığı)",
+      "body": "Kayıttaki isim gerçek bina değil, bir ilanın pazarlama başlığı. Gerçek bina: JBR Sadaf 7.",
+      "source_url": "https://www.bayut.com/buildings/sadaf-7/"
+    },
+    {
+      "kind": "red",
+      "title": "Ziyaretçi otoparkı yok",
+      "body": "Her daireye 1 kapalı park var ama misafir otoparkı yok; çevrede sadece ücretli sokak parkı.",
+      "source_url": "https://www.bayut.com/buildings/sadaf-7/"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü olanaklar + sahil konumu",
+      "body": "Isıtmalı havuz, tam donanımlı spor salonu, sauna/buhar, 7/24 kameralı güvenlik, resepsiyon; tramvay ve plaj 5-10 dk yürüme.",
+      "source_url": "https://www.bayut.com/buildings/sadaf-7/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

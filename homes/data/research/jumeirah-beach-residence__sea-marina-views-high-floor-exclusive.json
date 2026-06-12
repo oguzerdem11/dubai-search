@@ -1,0 +1,159 @@
+{
+  "building_name": "Sea & Marina Views | High Floor | Exclusive",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:09:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-marina-views-high-floor-exclusive.html",
+    "websearch_queries": [
+      "\"Sea & Marina Views | High Floor | Exclusive\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Sea & Marina Views | High Floor | Exclusive\" reddit dubai apartment review",
+      "\"Sea & Marina Views | High Floor | Exclusive\" dubai expat forum review",
+      "\"Sea & Marina Views | High Floor | Exclusive\" \"site:youtube.com\" tour review",
+      "\"Sea & Marina Views | High Floor | Exclusive\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Sea & Marina Views | High Floor | Exclusive\" dubai living tenant review pros cons",
+      "\"Sea & Marina Views | High Floor | Exclusive\" Jumeirah Beach Residence parking elevator noise",
+      "\"Sea & Marina Views | High Floor | Exclusive\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT: Bu bir gerçek bina adı değil — emlak ilanının pazarlama başlığı ('Deniz ve Marina Manzarası | Yüksek Kat | Özel'). Hangi JBR kulesi olduğu belli değil, bu yüzden aşağıdaki değerlendirme JBR bölgesinin GENELİNE ait sakin yorumlarına dayanıyor; tek bir binaya özel değil. Gerçek değerlendirme için ilanın hangi kulede olduğu (örn. Sadaf, Murjan, Rimal, Bahar, Amwaj, Shams) öğrenilmeli.\n\nJBR genelinde sakinlerin ortak şikayeti pis kanalizasyon kokusu: bir sakin 'sabah 7 ve akşam 7'de daire dayanılmaz lağım kokusuyla doluyor', bir diğeri 'kanalizasyon yüzünden dairemde çok kötü koku var' demiş; çatlamış kanalizasyon boruları tekrar tekrar geçiyor. Bakım 'çok zayıf' olarak tanımlanıyor, sürekli bir şeyler bozuluyor, su sızıntıları ve patlayan borular sık. Otopark sorunlu: klima suyu damlıyor ve sel basıp arabalara zarar veriyor, 'Dubai'nin en kirli otoparklarından' deniyor. Akşamları trafik/korna gürültüsü ve komşu otellerden gece 1-2'ye kadar gelen parti sesi de şikayet konusu.\n\nİyi yönü konum: plaja sıfır, The Walk yürüme mesafesinde, yüksek katlarda gerçekten geniş deniz ve marina manzarası var. Ama koku ve bakım sorunları nedeniyle 3 kedili bir hane için riskli; somut kuleyi öğrenmeden ve gezide drenajı/kokuyu bizzat kontrol etmeden adım atılmamalı. Kedi/köpek izni konusunda kaynaklar çelişiyor — bina yönetimine mutlaka teyit ettirilmeli.",
+  "overall_assessment": "Bu kayıt gerçek bir bina değil, bir ilan başlığı; veriler JBR bölgesinin genelinden geliyor (flatreviews: 25 yorumda 3.4/5). Bölge genelinde tekrarlayan kanalizasyon kokusu, zayıf bakım, otopark su baskını ve gürültü şikayetleri var; konum ve manzara güçlü. Tek binaya özgü kanıt bulunmadığı için skorların güveni düşük-orta; hangi JBR kulesi olduğu netleşmeden kesin değerlendirme yapılamaz.",
+  "developer": "Dubai Properties",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Dubai Properties (JBR projesi Ağustos 2002'de başladı, kuleler ~2007-2010 arası tamamlandı — tek kule belli olmadığı için kesin yıl yok)",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Otopark 'berbat durumda', sel basıyor ve klima suyu arabalara damlıyor; 'Dubai'nin en kirli otoparklarından'.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "JBR area guide — bölge ve bina altyapısı hakkında.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bir kaynak 'JBR'de evcil hayvan izinli' diyor.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "flatreviews özeti ise 'evcil hayvan izinli değil' diyor — kaynaklar çelişkili, bina yönetimine teyit şart.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "'Sabah 7 ve akşam 7'de daire dayanılmaz lağım kokusuyla doluyor'; 'kanalizasyon yüzünden dairemde çok kötü koku var'; çatlamış kanalizasyon boruları.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "JBR'de bildirilen yaygın haşere sorunları: tahtakurusu, hamamböceği, sivrisinek, kemirgen.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "Bir kiracı tuvalet tıkanması, bozuk aspiratör, lağım kokusu ve dairede gezen hamamböceği bildirdi.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Plaja sıfır, The Walk at JBR yürüme mesafesinde; dükkan ve restoranlar çok yakın, canlı sahil yaşamı.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "JBR 1.7 km uzunluğunda sahil topluluğu, 40 kule (35 konut + 5 otel), yürüyüş bandı çok hareketli.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JBR karma yabancı/expat profili olan turistik ve yerleşik sahil topluluğu.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina değil — ilan başlığı",
+      "body": "'Sea & Marina Views | High Floor | Exclusive' bir kule adı değil, pazarlama başlığı. Hangi JBR kulesi olduğu netleşmeden bina-spesifik karar verilemez.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-marina-views-high-floor-exclusive.html"
+    },
+    {
+      "kind": "red",
+      "title": "Tekrarlayan lağım/kanalizasyon kokusu",
+      "body": "Birden fazla sakin sabah-akşam dayanılmaz kanalizasyon kokusu ve çatlamış lağım borularından şikayetçi. 3 kedili hane için ciddi risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf bakım ve otopark su baskını",
+      "body": "Bakım 'çok zayıf', sızıntı/patlayan boru sık; otoparka klima suyu damlıyor ve sel basıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve manzara güçlü",
+      "body": "Plaja sıfır, The Walk yürüme mesafesinde, yüksek katlarda geniş deniz/marina manzarası.",
+      "source_url": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.2,
+    "scores_mean": 3.2,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

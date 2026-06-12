@@ -1,0 +1,187 @@
+{
+  "building_name": "Rose 2",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:06:03Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html",
+    "websearch_queries": [
+      "\"Rose 2\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Rose 2\" reddit dubai apartment review",
+      "\"Rose 2\" dubai expat forum review",
+      "\"Rose 2\" \"site:youtube.com\" tour review",
+      "\"Rose 2\" Jumeirah Village Circle maintenance management complaint",
+      "\"Rose 2\" dubai living tenant review pros cons",
+      "\"Rose 2\" Jumeirah Village Circle parking elevator noise",
+      "\"Rose 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nDikkat: Binanın KENDİSİNE ait yorum neredeyse hiç yok. PropertyFinder yorum sayfasında 6 değerlendirme var ama hepsi Rose 2 yerine genel JVC bölgesi hakkında. JVC için sakinler bölgeyi 'sakin, yeşil, yürünebilir, kedi/köpek dostu, her ihtiyaç yakında (Circle Mall, marketler, kafeler)' diye övüyor; tek şikayet giriş-çıkışta yoğun saat trafiği ve sürekli inşaat. Bölge genelinde 'koridorlarda hamamböceği' şikayeti de geçti — ama bu Rose 2'ye özel değil, JVC genel sinyali.\n\n3 kediniz için koku/böcek konusu kritik olduğundan ve binaya özel kanıt bulunamadığından, bu bina ancak yerinde gezilip drenaj/koku/böcek durumu doğrulanırsa düşünülmeli. Küçük 5 katlı bina olduğu için ayrı bir resepsiyon/kurye masası teyit edilemedi; sadece güvenlik personeli ve kamera var.",
+  "overall_assessment": "Ancak binaya özel sakin yorumu bulunamadı; eldeki tüm yorumlar JVC bölgesi geneline ait ve bölgede genel 'koridorda hamamböceği' sinyali mevcut.  Koku/böcek konusunda binaya özel kanıt olmadığından, karar yerinde gezi ve bina yönetimine teyit ettirme şartına bağlı.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2010,
+  "developer_year": "DAMAC Properties (2010) — inşaat 2008'de başladı, 2010'da tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Rose 2 Jumeirah Village Circle for residents",
+          "source": "https://www.bayut.com/buildings/rose-2-jvc/"
+        },
+        {
+          "quote": "building features including covered parking ... 24/7 security",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+        },
+        {
+          "quote": "Good for those on a budget who drive ... heavy exit traffic during peak hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Rose 2 is a pet-friendly project",
+          "source": "https://www.bayut.com/buildings/rose-2-jvc/"
+        },
+        {
+          "quote": "building features including ... pets allowed",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "tenant concerns include ... cleanliness issues after years of occupation, and cockroaches in corridors",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+        },
+        {
+          "quote": "No resident reviews, ratings, or complaints regarding smell, pests, cockroaches, mold ... were included",
+          "source": "https://www.bayut.com/buildings/rose-2-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Security staff takes care of the safety of residents with the help of a CCTV system",
+          "source": "https://www.bayut.com/buildings/rose-2-jvc/"
+        },
+        {
+          "quote": "building features including ... 24/7 security",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are so many food options, all kinds of cuisines, plus salons, small shops ... Circle Mall is super convenient too. Nesto is great for groceries",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        },
+        {
+          "quote": "There is also a mall within the community, so daily needs can be met without having to travel outside",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        },
+        {
+          "quote": "Restaurants and grocery store on-site",
+          "source": "https://www.bayut.com/buildings/rose-2-jvc/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        },
+        {
+          "quote": "JVC is one of Dubai's most family-friendly communities with low-traffic residential streets, several nurseries, parks",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Rose 2 evcil hayvan dostu bir proje; JVC bölgesi genel olarak köpek gezdirme alanları ve parklarıyla biliniyor. 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/rose-2-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar tam ve teyitli",
+      "body": "Kapalı otopark, havuz, tam donanımlı spor salonu, sauna/buhar odası, çocuk oyun alanı, kapalı devre kamera-güvenlik, merkezi soğutma ve zemin katta market/restoran.",
+      "source_url": "https://www.bayut.com/buildings/rose-2-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC genelinde koridor böceği sinyali",
+      "body": "Bölge genelinde 'koridorlarda hamamböceği' ve yıllarca kullanım sonrası temizlik şikayetleri var. Rose 2'ye özel kanıt yok — gezide drenaj/koku/böcek mutlaka kontrol edilmeli.",
+      "source_url": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-12/emirates-gardens/rose-2/"
+    },
+    {
+      "kind": "red",
+      "title": "Çıkış trafiği ve sürekli inşaat",
+      "body": "Sakinler JVC giriş-çıkışının dar olduğunu, yoğun saatlerde ağır trafik oluştuğunu ve bölgede durmayan inşaat olduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-rose-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.052326202392578,
+    "lng": 55.21482849121094
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

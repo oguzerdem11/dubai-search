@@ -1,0 +1,186 @@
+{
+  "building_name": "South Ridge 1",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:55:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html",
+    "websearch_queries": [
+      "\"South Ridge 1\" Downtown Dubai review smell pest cockroach mold",
+      "\"South Ridge 1\" reddit dubai apartment review",
+      "\"South Ridge 1\" dubai expat forum review",
+      "\"South Ridge 1\" \"site:youtube.com\" tour review",
+      "\"South Ridge 1\" Downtown Dubai maintenance management complaint",
+      "\"South Ridge 1\" dubai living tenant review pros cons",
+      "\"South Ridge 1\" Downtown Dubai parking elevator noise",
+      "\"South Ridge 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.7,
+    "gym_pool": 4.7,
+    "child_friendly": 4.7,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 3.8
+  },
+  "recommendation": "South Ridge 1, Downtown Dubai'nin merkezinde, Burj Khalifa ve Dubai Mall'a yürüme mesafesinde, Emaar tarafından yapılmış (2008) 44 katlı bir kule. Sakinler binayı temiz, bakımlı ve aile dostu buluyor; site puanı PropertyFinder yorum sitesinde 4.3/5 (12 değerlendirme). Önündeki büyük park, gölgeli oturma alanı ve çocukların rahatça oynayabildiği yeşil alan en çok övülen yönler. Havuz, spor salonu, skuaş ve badminton kortları sakinler tarafından çok beğeniliyor; güvenlik personeli güler yüzlü ve yardımsever olarak anılıyor.\n\nOlumsuz tarafta ciddi bir şikayet yok ama dikkat edilecek noktalar var: bina yönetiminin dış bakım yüklenicisi (M-Plus) yavaş yanıt veriyor, gelmeleri zaman alabiliyor. Misafir otoparkı bazen sıkıntılı olabiliyor (misafir otopark puanı 3.8/5). Bölge çok canlı ama hafta sonu ve tatil dönemlerinde turist yoğunluğu ve trafik artıyor; ayrıca Downtown pahalı bir bölge, market alışverişi bile diğer semtlerden yüksek.\n",
+  "overall_assessment": "South Ridge 1, Emaar'ın 2008'de tamamladığı, iyi bakımlı ve aile dostu bir Downtown kulesi; site puanı 4.3/5, güvenlik ve olanaklar yüksek puanlı, koku/böcek şikayeti yok, kedi/köpek izinli. Zayıf noktalar misafir otoparkı, yavaş bakım yüklenicisi ve Downtown'un yüksek yaşam maliyeti/turist trafiği.",
+  "developer": "Emaar Properties",
+  "year_completed": 2008,
+  "developer_year": "Emaar Properties (2008)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Residents receive reserved parking spaces depending on their apartment types. The building has two basement levels dedicated to parking.",
+          "source": "https://www.bayut.com/buildings/south-ridge-1/"
+        },
+        {
+          "quote": "Guest Parking: 3.8/5 — sometimes parking can be a hassle for the guests",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+        },
+        {
+          "quote": "Each apartment is allocated a covered parking space within secure podium levels; additional visitor parking is available.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in the building.",
+          "source": "https://www.bayut.com/buildings/south-ridge-1/"
+        },
+        {
+          "quote": "there is a good community feel...residents walk their dogs",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        },
+        {
+          "quote": "Pets are allowed in this complex (Tower 5 hariç pet yasak — Tower 1 izinli).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Our community is clean and family friendly. I like everything about our South Ridge community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html"
+        },
+        {
+          "quote": "Very neat and clean and well maintained with a huge park in front of the building.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+        },
+        {
+          "quote": "No mentions of pests, odors or mold found in resident feedback; building described as extremely well run and maintained.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities include ... concierge service",
+          "source": "https://www.bayut.com/buildings/south-ridge-1/"
+        },
+        {
+          "quote": "security staff are very friendly and helpful",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html"
+        },
+        {
+          "quote": "Staff/Security: 4.7/5 — highlighted as a key strength by residents",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Great amenities nearby including Spinnys, Caribou, dry cleaner, beauty salon, daycare, restaurants and parks outside.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html"
+        },
+        {
+          "quote": "Easy access to Burj Khalifa, Dubai Mall and a variety of restaurants & cafes; the area is vibrant.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+        },
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart, offering an upscale, cosmopolitan lifestyle in the center of it all.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/downtown-dubai-south-ridge"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Family oriented but quiet. Love the park down here ... Kids can run around all day.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html"
+        },
+        {
+          "quote": "Good quality of materials. Peaceful location. Recommended for families.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+        },
+        {
+          "quote": "Child Friendly: 4.7/5 — green area in front of the Towers where families gather in the evenings.",
+          "source": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Aile dostu, bakımlı bina + büyük park",
+      "body": "Sakinler binayı temiz, iyi yönetilen ve aile dostu buluyor; önünde gölgeli büyük park, çocukların oynadığı yeşil alan, havuz, spor salonu ve kortlar mevcut. Güvenlik personeli güler yüzlü (4.7/5).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-south-ridge-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina evcil hayvan izinli; sakinler köpeklerini gezdiriyor. (Aynı sitedeki South Ridge 5 kulesi pet yasak — bu kule Tower 1 izinli.)",
+      "source_url": "https://flatreviews.com/dubai/reviews/1891/south-ridge-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Bakım yüklenicisi yavaş + misafir otoparkı sıkıntılı",
+      "body": "Bina yönetiminin dış bakım firması (M-Plus) yavaş yanıt veriyor, gelmeleri zaman alıyor. Misafir otoparkı bazen zor (puan 3.8/5). Ayrıca Downtown pahalı ve hafta sonu turist trafiği yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-south-ridge-south-ridge-1"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.226,
+    "scores_mean": 4.167,
+    "pf_mean": 4.314,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 20,
+    "pf_review_count": 12,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.23 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

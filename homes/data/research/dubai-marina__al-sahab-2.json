@@ -1,0 +1,198 @@
+{
+  "building_name": "Al Sahab 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T11:05:55Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html",
+    "websearch_queries": [
+      "\"Al Sahab 2\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Sahab 2\" reddit dubai apartment review",
+      "\"Al Sahab 2\" dubai expat forum review",
+      "\"Al Sahab 2\" \"site:youtube.com\" tour review",
+      "\"Al Sahab 2\" Dubai Marina maintenance management complaint",
+      "\"Al Sahab 2\" dubai living tenant review pros cons",
+      "\"Al Sahab 2\" Dubai Marina parking elevator noise",
+      "\"Al Sahab 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Al Sahab 2, Dubai Marina'nın denize ve Marina yürüyüş yoluna en yakın köşesinde, Emaar yapımı bir bina. Sakinler en çok konumu övüyor: JBR, Marina Mall, sinema, plaj, tramvay ve metro yürüme mesafesinde; arabayla Marina'ya giriş-çıkış köşe konum sayesinde kolay. Birçok sakin uzun süre (3, 5, hatta 7 yıl) kalmış ve memnun; Emaar'ın bakım ve güvenliği iyi yönettiğini, yüksek katların çok sessiz olduğunu, 2024 Nisan'daki şiddetli yağmurda bile hasar olmadığını söylüyor.\n\nEn önemli uyarı: bina ESKİ. Bir sakin 'çok eskimiş, daireler içeriden çok eski, acilen modernizasyon lazım; spor salonu ekipmanları çok eski ve sık bozuluyor' diyor. Havuzun güzel, personelin iyi olduğu söyleniyor ama daire içleri yenilenmemiş. Ayrıca tüm Marina gibi hafta sonları trafik ve araç motoru sesi gürültü yaratabiliyor — alçak/kavşağa bakan daireler yerine yüksek kat + Marina cephesi seçmek bu sorunu çözüyor.\n\nKoku/böcek konusunda hiçbir şikayet bulunamadı (olumlu işaret), kedi/köpek izinli ve otopark her daireye tahsisli. Eski ama bakımlı, konumu mükemmel bir aday; gezide daire içi durumunu, mutfağı ve klima/banyo yaşını mutlaka kontrol et.",
+  "overall_assessment": "Emaar yapımı, Dubai Marina'nın köşe konumunda, denize ve Marina yürüyüşüne çok yakın eski (2000'lerin ortası) bir bina. Bakım ve güvenlik Emaar tarafından iyi yönetiliyor, koku/böcek şikayeti yok, kedi/köpek izinli, otopark tahsisli ve bölge son derece canlı. Ana zayıflık binanın yaşı: daire içleri ve spor salonu ekipmanı eskimiş, hafta sonu trafik gürültüsü var. Yüksek kat + Marina cephesi seçilirse güçlü bir aday.",
+  "developer": "Emaar Properties",
+  "year_completed": 2004,
+  "developer_year": "Emaar Properties (yapım 2002, tamamlanma ~2004). Not: bir arama özeti 'Mayıs 2018' dedi ama bu, binayı 'çok eskimiş' diye anlatan ve 7 yıldır oturan sakin yorumlarıyla çelişiyor; ağırlıklı kaynaklar 2004'ü gösteriyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each residential unit has an allocated spot for parking in the tower while visitors can avail street parking for their cars.",
+          "source": "https://www.bayut.com/buildings/al-sahab-tower-2/"
+        },
+        {
+          "quote": "they have guest parking which is a blessing",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "Al Sahab 2 offers sheltered parking for residents ensuring their vehicles remain safe and secure, visitors may need help finding parking spaces due to the limited number of visitor parking spots",
+          "source": "https://dubaimls.ae/blog/al-sahab-tower-2-in-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Al Sahab Tower 2 is a pet-friendly residential building.",
+          "source": "https://www.bayut.com/buildings/al-sahab-tower-2/"
+        },
+        {
+          "quote": "Al Sahab 2 is a pet-friendly residential tower where residents are allowed to keep pets in their apartments, but they must follow certain guidelines... register their pets with the building management and provide proof of vaccination",
+          "source": "https://dubaimls.ae/blog/al-sahab-tower-2-in-dubai-marina/"
+        },
+        {
+          "quote": "A Luxurious Waterfront Residence — pet-friendly building details",
+          "source": "https://arabmls.org/al-sahab-tower-2-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Emaar manages maintenance and security so really well maintained, no security issues.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "No damage at all during the heavy rain in 2024 April.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "Hiçbir kaynakta koku/küf/böcek/hamamböceği şikayeti bulunamadı; tek olumsuzluk binanın eskiliği (daire içi), drenaj/koku değil.",
+          "source": "https://www.bayut.com/buildings/al-sahab-tower-2/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff very good",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "Emaar manages maintenance and security so really well maintained, no security issues.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "The tower is well maintained, with facilities that are well maintained; Emaar manages maintenance and security.",
+          "source": "https://dubaimls.ae/blog/al-sahab-tower-2-in-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "close to JBR, Marina mall, cinema, beach, metro station. I walk to bluewaters island and all around the marina walk.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "best location with easy access needed to: JBR, Marina walk, Light Tram, restaurants. all within 5-10 walking distance",
+          "source": "https://dubaimls.ae/blog/al-sahab-tower-2-in-dubai-marina/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        },
+        {
+          "quote": "High end and amazing location: Spacious apartments (Emaar build), with a nice view on the Marina",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Emaar bakımı + 2024 yağmurda hasar yok",
+      "body": "Bakım ve güvenlik Emaar tarafından yönetiliyor; sakinler bina çok bakımlı diyor ve 2024 Nisan'daki şiddetli yağmurda hiç hasar olmadığını belirtiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi/köpek izinli; sahiplerin yönetime kayıt ve aşı belgesi vermesi, ortak alanlarda tasma/taşıyıcı kullanması gerekiyor.",
+      "source_url": "https://www.bayut.com/buildings/al-sahab-tower-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — denize/Marina yürüyüşüne yakın köşe",
+      "body": "JBR, Marina Mall, sinema, plaj, tramvay ve metro yürüme mesafesinde; köşe konum sayesinde arabayla Marina'ya giriş-çıkış kolay.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina çok eski — daire içleri ve spor salonu yenilenmemiş",
+      "body": "Bir sakin 'çok eskimiş, daireler içeriden çok eski, acil modernizasyon lazım; spor salonu ekipmanı çok eski ve sık bozuluyor' diyor. Havuz güzel ama daire içleri dönemine göre eski.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+    },
+    {
+      "kind": "red",
+      "title": "Hafta sonu trafik/araç motoru gürültüsü",
+      "body": "Kavşağa bakan alçak daireler hafta sonu trafik ve araç motoru gürültüsünden etkileniyor; yüksek kat + Marina cephesi seçenler gürültü sorunu yaşamadığını söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-sahab-2.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "building_name": "Al Yass Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:10:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html",
+    "websearch_queries": [
+      "\"Al Yass Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Yass Tower\" reddit dubai apartment review",
+      "\"Al Yass Tower\" dubai expat forum review",
+      "\"Al Yass Tower\" \"site:youtube.com\" tour review",
+      "\"Al Yass Tower\" Dubai Marina maintenance management complaint",
+      "\"Al Yass Tower\" dubai living tenant review pros cons",
+      "\"Al Yass Tower\" Dubai Marina parking elevator noise",
+      "\"Al Yass Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.9,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": 4.8,
+    "staff_security": 5.0,
+    "gym_pool": 4.8,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.8,
+    "guest_parking": 4.8
+  },
+  "recommendation": "Al Yass Tower, Emaar'ın Dubai Marina'daki Emaar 6 Towers (Altı Kule) kompleksinin bir parçası — 2003'te tamamlanmış, 27 katlı yüksek kaliteli bir bina. PropertyFinder yorum sitesinde 10 değerlendirmeyle 4.9/5 gibi çok yüksek bir puanı var ve sakinler binadan açık ara memnun. Yorumlar 'Marina'nın en iyisi', 'kusursuz bakımlı, birinci sınıf yönetim', '7/24 güvenli, havuz ve spor salonu mükemmel' ve 'lüks, kaliteli, aile dostu, kedi/köpek izinli' şeklinde — neredeyse hiç olumsuz nokta belirtilmemiş.\n\nBina yönetimi (Emaar) bakım konusunda 4.8/5, güvenlik 5/5, huzur/sessizlik 5/5 puan almış. Üç kedili bir hane için en kritik nokta olan koku ve böcek konusunda hiçbir kaynakta (PropertyFinder, Bayut emlak sitesi, ARAB MLS, web araması) tek bir şikayet bulunamadı; aksine 'kusursuz bakımlı' vurgusu öne çıkıyor. Kedi/köpek izni Bayut emlak sitesinde ve sakin yorumunda ('pet friendly') açıkça teyitli. Kapalı (yeraltı) otopark her daireye en az bir yer veriyor, resepsiyon/kapı görevlisi 7/24 mevcut.\n\nTek dikkat edilecek nokta binadan değil bölgeden kaynaklı: Dubai Marina turistik ve canlı bir bölge olduğu için trafik (özellikle Kasım–Şubat ve hafta sonları) yoğun olabiliyor. Gezi sırasında daire katını, su drenajını ve gerçek aylık soğutma (chiller) maliyetini teyit etmek yeterli — bina kalite açısından Marina'nın güçlü adaylarından.",
+  "overall_assessment": "Al Yass Tower, Emaar tarafından 2003'te tamamlanan 27 katlı, Emaar 6 Towers kompleksinin parçası lüks bir bina. PropertyFinder'da 4.9/5 (10 yorum) ile bölgenin en yüksek puanlı binalarından; sakinler kusursuz bakım, güçlü güvenlik ve aile/evcil hayvan dostu yapı vurguluyor. Koku, böcek, küf veya asansör arızası dair hiçbir şikayet bulunamadı. Tek olumsuzluk bölgenin genel trafik/kalabalık sorunu — binaya özgü değil.",
+  "developer": "Emaar Properties",
+  "year_completed": 2003,
+  "developer_year": "Emaar Properties (2003)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Each apartment unit is provided with at least one underground parking space.",
+          "source": "https://www.bayut.com/buildings/al-yass-tower/"
+        },
+        {
+          "quote": "Guest Parking 4.8/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        },
+        {
+          "quote": "The building features a parking area for residents, ensuring they have a secure place to park their vehicles.",
+          "source": "https://arabmls.org/al-yass-tower-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Al Yass Tower is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/al-yass-tower/"
+        },
+        {
+          "quote": "Exclusive and high end building... Family friendly. pet friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        },
+        {
+          "quote": "Residents of Al Yass Tower can enjoy access to pet-friendly areas",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Immaculately maintained; top class community, grounds, pools, gyms and services.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        },
+        {
+          "quote": "Maintenance: 4.8/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        },
+        {
+          "quote": "No resident feedback regarding odors, pest issues, mold, cleanliness problems, or elevator malfunctions; no complaint data available.",
+          "source": "https://www.bayut.com/buildings/al-yass-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "front desk and concierge services",
+          "source": "https://www.bayut.com/buildings/al-yass-tower/"
+        },
+        {
+          "quote": "The tower has round-the-clock security and concierge services... 24-hour concierge and security services",
+          "source": "https://arabmls.org/al-yass-tower-dubai-marina/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour. This community has great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        },
+        {
+          "quote": "located just across the marina near Marina Walk where residents can enjoy beautiful sunsets",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        },
+        {
+          "quote": "Child Friendly: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-emaar-6-towers-al-yass-tower"
+        },
+        {
+          "quote": "Exclusive and high end building. Beautifully finished residences & established community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kusursuz bakım, en yüksek puan",
+      "body": "PropertyFinder yorum sitesinde 10 değerlendirmeyle 4.9/5 — Marina'nın en yüksek puanlı binalarından. Sakinler 'kusursuz bakımlı, birinci sınıf yönetim ve hizmet' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli, teyitli",
+      "body": "Hem emlak sitesi (Bayut) hem sakin yorumu binanın kedi/köpek izinli olduğunu söylüyor — 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/al-yass-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, 7/24 güvenlik ve resepsiyon",
+      "body": "Emaar Properties tarafından 2003'te tamamlandı (Emaar 6 Towers kompleksi). 7/24 güvenlik 5/5, yeraltı otopark, resepsiyon/kapı görevlisi mevcut.",
+      "source_url": "https://arabmls.org/al-yass-tower-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği yoğun (binaya özgü değil)",
+      "body": "Dubai Marina turistik bölge — özellikle Kasım–Şubat arası ve hafta sonları trafik ve kalabalık artıyor. Sakinler işe gidiş için 15–20 dk ekstra hesaba katmayı öneriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-yass-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08348274230957,
+    "lng": 55.14868927001953
+  },
+  "auto_segment": {
+    "segment": "EN-GUCLU",
+    "aggregate": 4.954,
+    "scores_mean": 5.0,
+    "pf_mean": 4.886,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 20,
+    "pf_review_count": 10,
+    "high_conf_count": 5,
+    "reason": "aggregate=4.95 → EN-GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

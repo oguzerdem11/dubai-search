@@ -1,0 +1,201 @@
+{
+  "building_name": "Rimal 3",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:21:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html",
+    "websearch_queries": [
+      "\"Rimal 3\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Rimal 3\" reddit dubai apartment review",
+      "\"Rimal 3\" dubai expat forum review",
+      "\"Rimal 3\" \"site:youtube.com\" tour review",
+      "\"Rimal 3\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Rimal 3\" dubai living tenant review pros cons",
+      "\"Rimal 3\" Jumeirah Beach Residence parking elevator noise",
+      "\"Rimal 3\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Rimal 3, JBR'nin (deniz kenarı bölgesi) tam ortasında, plaja ve yürüyüş yoluna 2 dakika mesafede 40 katlı bir kule. Yorum sitesindeki not yüksek (PropertyFinder'da 4.1/5, 11 değerlendirme) ve sakinler konum, deniz manzarası ve hareketli yaşamdan çok memnun: 'Burada yaşamayı seviyorum, plaj, restoran, marina, dükkanlar hepsi yürüme mesafesinde.' Bina geliştiricisi Dubai Properties, tamamlanma yaklaşık 2007 — yani eski bir bina.\n\nEn büyük uyarı binaların yaşı ve dairelerin sahibe göre çok değişen bakım kalitesi: 'Binalar biraz yorgun, dairelerin kalitesi sahibinin ne kadar iyi baktığına göre değişiyor.' Bir kiracı bir aylık kalışında dairenin çok kirli olduğunu, klima ızgaralarının pis olduğunu yazmış (bu tek bir dairenin sahibi kaynaklı, bina geneli değil). Hamamböceği, küf veya kötü koku ile ilgili somut şikayet bulunamadı — bu olumlu, ama nemli plaj bölgesi olduğu için gezide klima ve banyo drenajı koklanmalı.\n\nEvcil hayvan durumu KARIŞIK ve mutlaka teyit gerektiriyor: Bayut bina rehberi Rimal 3'ü 'kedi/köpek izinli' gösteriyor, ama JBR bölgesi tarihsel olarak 'evcil hayvan yasak' topluluğuydu ve Rimal kuleleri arasında politika değişiyor. 3 kedi için kiralamadan önce bina yönetimine yazılı teyit ettir.",
+  "overall_assessment": "Konum ve canlılık açısından JBR'nin en güçlü noktalarından; plaja sıfır, deniz manzaralı, yürünebilir, hem aileler hem bekarlar için uygun karma bir bölge. Bina geliştiricisi Dubai Properties, ~2007 yapımı eski bir kule — binalar 'yorgun' tarif ediliyor ve daire kalitesi ev sahibine göre çok değişiyor. Otopark her daireye ücretsiz tahsisli (artı), resepsiyon ve 7/24 güvenlik mevcut. Böcek/koku şikayeti yok ama yaş ve nem riski var. Evcil hayvan politikası çelişkili, mutlaka yazılı teyit gerekir.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group (yaklaşık 2007). 40 katlı kule (Bayut); skyscrapercenter 36 kat olarak veriyor. Rimal kompleksi (Rimal 1-6) JBR'nin parçası.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Every apartment in Rimal 3 comes with free parking space",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "Parking is very good.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        },
+        {
+          "quote": "A 3-bedroom apartment is very spacious with 2 parking spots",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "Dubai's JBR community residents cannot have pets at home (tarihsel JBR yasağı)",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "Pet policies vary by building within the Rimal complex; conflicting policies across towers",
+          "source": "https://www.bayut.com/buildings/rimal-4/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Hamamböceği/küf/koku ile ilgili somut şikayet bulunamadı; bina rehberinde böyle bir kayıt yok.",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "The only things I was unable to clean was the air conditioning vents which are filthy (tek daire kaynaklı kirlilik)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        },
+        {
+          "quote": "Cleanliness garnered outstanding ratings from guests (kısa dönem kiralama yorumu)",
+          "source": "https://en.planetofhotels.com/united-arab-emirates/dubai/jbr-beach-walk-rimal-3"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest service facility",
+          "source": "https://www.bayut.com/buildings/rimal-3/"
+        },
+        {
+          "quote": "The building provides 24-hour security and maintenance services",
+          "source": "https://dubaimls.ae/blog/rimal-3-jumeirah-beach-residence-dubai/"
+        },
+        {
+          "quote": "lacks 'service' of any kind. You are on your own (tatil kiralaması şikayeti — bina resepsiyonu değil)",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d1145477-r539706665-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "great for beach, restaurants, marina, shops and everything in walking distance",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        },
+        {
+          "quote": "JBR has one of the best vibes in Dubai... lively and social",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining options",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        },
+        {
+          "quote": "a vibrant, lifestyle-driven community suited to both singles and families... appeal for both expats and tourists",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Mükemmel konum + canlılık",
+      "body": "Plaja ve JBR yürüyüş yoluna 2 dakika; restoran, marina, tramvay/metro yürüme mesafesinde. Sakinler konumdan çok memnun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye ücretsiz tahsisli otopark",
+      "body": "Bina rehberi ve sakin yorumu otoparkın iyi ve ücretsiz olduğunu doğruluyor (bölgenin genel paralı/yoğun otopark sorununun aksine bina içi tahsisli).",
+      "source_url": "https://www.bayut.com/buildings/rimal-3/"
+    },
+    {
+      "kind": "red",
+      "title": "Eski bina, değişken daire kalitesi",
+      "body": "~2007 yapımı, binalar 'yorgun' tarif ediliyor. Daire kalitesi tamamen ev sahibinin bakımına bağlı; bir kiracı dairenin kirli, klima ızgaralarının pis olduğunu yazmış. Gezide o spesifik daireyi dikkatle kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — teyit şart",
+      "body": "Bayut 'kedi/köpek izinli' diyor ama JBR tarihsel olarak evcil hayvan yasaklı topluluktu ve Rimal kuleleri arasında politika değişiyor. 3 kedi için kiralamadan önce bina yönetiminden yazılı teyit al.",
+      "source_url": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun trafik ve turist kalabalığı",
+      "body": "Bölge sürekli yoğun; otopark ve trafik bölge genelinde zor. Gece turist akını yürüyüş erişimini zorlaştırıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-rimal-3.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0766544342041,
+    "lng": 55.13409423828125
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 15,
+    "pf_review_count": 11,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

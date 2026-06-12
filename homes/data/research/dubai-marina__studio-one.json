@@ -1,0 +1,198 @@
+{
+  "building_name": "Studio One",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T19:51:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html",
+    "websearch_queries": [
+      "\"Studio One\" Dubai Marina review smell pest cockroach mold",
+      "\"Studio One\" reddit dubai apartment review",
+      "\"Studio One\" dubai expat forum review",
+      "\"Studio One\" \"site:youtube.com\" tour review",
+      "\"Studio One\" Dubai Marina maintenance management complaint",
+      "\"Studio One\" dubai living tenant review pros cons",
+      "\"Studio One\" Dubai Marina parking elevator noise",
+      "\"Studio One\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Studio One, Marina'nın yeni ve kaliteli binalarından. PropertyFinder yorum sitesinde 12 değerlendirme ile 4.3/5 puan almış. Geliştirici Select Group — Dubai'nin en iyi firmalarından biri olarak biliniyor ve daire içi malzeme/işçilik kalitesi sürekli övülüyor. Sakinler 'otelde kalıyormuş gibi', 'daireler ferah ve gün boyu bol ışık alıyor', 'Marina'nın en iyi binalarından' diyor. 2019'da tamamlandığı için eski binalardaki yıpranma sorunları henüz görülmüyor.\n\nEn çok dile getirilen artı: konum (Marina Yürüyüş Yolu binanın hemen önünde, yanında büyük market ve kafeler), kaliteli olanaklar (havuz, düzgün spor salonu, sauna) ve misafir otoparkının olması. 3 yıldır oturan bir sakin 'profil kurumsal çalışanlar ve turistler' diyor. Otopark her daireye en az bir yer veriyor, ayrıca misafir otoparkı var.\n\nDikkat edilmesi gerekenler: Bina Sheikh Zayed Yolu'na (otoyol) çok yakın, alt katlarda otoyol gürültüsü olabiliyor — ancak sakinler 'büyük sorun değil' diyor. Eskiden ağır olan trafik, arkadaki yeni çıkış yolu açıldıktan sonra büyük ölçüde çözülmüş. Kedi/köpek konusunda kaynaklar çelişkili: bir bina rehberi 'kedi/köpek izinli' derken, kısa dönem kiralayan bazı işletmeler kendi dairelerinde hayvan kabul etmiyor — bu yüzden gezi sırasında bina yönetimine net teyit ettirilmeli. Koku/böcek ile ilgili hiçbir şikayet bulunamadı (yeni bina), ancak tatil-kiralama yorumlarında bazı dairelerde 'kirli klima' şikayeti var; bu işletmeye bağlı temizlik sorunu, binanın yapısal sorunu değil.",
+  "overall_assessment": "Studio One, Select Group'un 2019'da tamamladığı, Marina Yürüyüş Yolu üzerinde konumlu yeni ve yüksek kaliteli bir bina. 4.3/5 PropertyFinder puanı, güçlü malzeme kalitesi, iyi olanaklar (havuz, spor salonu, sauna), misafir otoparkı ve canlı konumu ile güçlü bir aday. Ana riskler otoyol gürültüsü (alt katlar) ve net teyit gerektiren kedi/köpek politikası. Koku/böcek şikayeti yok.",
+  "developer": "Select Group",
+  "year_completed": 2019,
+  "developer_year": "Select Group (2019)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is a two-level basement parking in Studio One Dubai Marina, with every apartment given at least one parking space. Guest parking is also available.",
+          "source": "https://www.bayut.com/buildings/studio-one-tower/"
+        },
+        {
+          "quote": "Guest parking also available. High quality amenities/facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        },
+        {
+          "quote": "Two basement levels dedicated to parking; individual units include parking spaces.",
+          "source": "https://propsearch.ae/dubai/studio-one"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly residence.",
+          "source": "https://www.bayut.com/buildings/studio-one-tower/"
+        },
+        {
+          "quote": "Pets are not permitted to ensure comfort and hygiene for all guests (holiday-home operator policy).",
+          "source": "https://www.deluxehomes.com/building/studio-one/"
+        },
+        {
+          "quote": "Pet Policy: Not specified in available documentation.",
+          "source": "https://propsearch.ae/dubai/studio-one"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It's a new building so there's almost no issues in the property.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        },
+        {
+          "quote": "No tenant complaints regarding smell, pests, cockroaches, mold or cleanliness mentioned in the building profile.",
+          "source": "https://www.bayut.com/buildings/studio-one-tower/"
+        },
+        {
+          "quote": "Some guests reported dirty AC units (short-term holiday-rental operator issue, not building-level).",
+          "source": "https://www.booking.com/reviews/ae/hotel/stunning-marina-view-luxury-studio.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Well-decorated lobby with guest services; CCTV monitoring and maintenance staff.",
+          "source": "https://www.bayut.com/buildings/studio-one-tower/"
+        },
+        {
+          "quote": "24-hour security; ground-level retail outlets.",
+          "source": "https://propsearch.ae/dubai/studio-one"
+        },
+        {
+          "quote": "Very convenient with supermarket, cafe and beauty salons around.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Marina walk in front of the building and a big grocery store next to the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        },
+        {
+          "quote": "Located at the heart of the Marina, next to the SZR highway... Very convenient with supermarket, cafe and beauty salons around.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... variety of restaurants, cafes and shops on your doorstep.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-studio-one"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Profile of people living in this building are corporate professionals and tourists.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        },
+        {
+          "quote": "The building attracts corporate professionals and tourists.",
+          "source": "https://www.booking.com/reviews/ae/hotel/stunning-marina-view-luxury-studio.html"
+        },
+        {
+          "quote": "Many tourists love staying in this building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve yüksek kaliteli bina",
+      "body": "2019'da Select Group tarafından tamamlandı; daire içi malzeme/işçilik kalitesi sakinler tarafından sürekli övülüyor, 'otelde kalıyormuş gibi' deniyor. Yeni olması nedeniyle yıpranma/koku/böcek sorunu raporlanmamış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+    },
+    {
+      "kind": "green",
+      "title": "Marina Yürüyüş Yolu önünde + misafir otoparkı",
+      "body": "Bina Marina Yürüyüş Yolu'nun hemen önünde, yanında büyük market var. Her daireye en az 1 otopark yeri ayrılmış, ayrıca misafir otoparkı mevcut.",
+      "source_url": "https://www.bayut.com/buildings/studio-one-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Otoyol gürültüsü (alt katlar)",
+      "body": "Bina Sheikh Zayed Yolu'na (otoyol) çok yakın; alt katlarda gürültü olabiliyor. Sakinler 'büyük sorun değil' dese de gezide kontrol edilmeli — yüksek kat tercih edin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-studio-one.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası çelişkili",
+      "body": "Bir bina rehberi 'kedi/köpek izinli' derken bazı kısa dönem kiralama işletmeleri kendi dairelerinde hayvan kabul etmiyor. 3 kedi için bina yönetimine net teyit ettirilmeli.",
+      "source_url": "https://www.deluxehomes.com/building/studio-one/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.068933486938477,
+    "lng": 55.128814697265625
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/select-group\">Select Group</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/studio-one"
+}

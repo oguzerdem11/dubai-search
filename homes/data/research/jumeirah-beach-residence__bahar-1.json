@@ -1,0 +1,197 @@
+{
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:07:10Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html",
+    "websearch_queries": [
+      "\"Bahar 1\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Bahar 1\" reddit dubai apartment review",
+      "\"Bahar 1\" dubai expat forum review",
+      "\"Bahar 1\" \"site:youtube.com\" tour review",
+      "\"Bahar 1\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Bahar 1\" dubai living tenant review pros cons",
+      "\"Bahar 1\" Jumeirah Beach Residence parking elevator noise",
+      "\"Bahar 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bahar 1, JBR sahil şeridinin (Jumeirah Beach Residence) en hareketli kümelerinden birinde, plaja sıfır 52 katlı bir kule. Sakinler konumu çok seviyor: 'JBR'de 6 yıldan fazla yaşadım, kolaylık, çocuklar ve yaşam tarzı açısından en iyi konumlardan biri' diyen biri var. Plaj, restoranlar, tramvay ve metro yürüme mesafesinde; çok canlı, sosyal bir bölge. Ama bu canlılığın bedeli var: gürültü, kalabalık turist ve trafik.\n\nEn büyük iki sorun otopark ve koku. Sakinler 'misafir otoparkı yok, Marina'dan çıkış kâbus, sola dönüş/U dönüşü yok' diyor. Bağımsız yorum sitesi FlatReviews'da otopark 'gördüğüm en kirli ve dağınık otoparklardan biri', üstündeki restoranlardan gelen yağ kokusu ve bir komşunun çöp bacasına inşaat malzemesi atmasıyla 'koridorlar aylarca koktu' şikâyetleri var. JBR'nin yüksek neminde küf de kronik bir risk.\n\nEN KRİTİK: JBR ana topluluğunda (Co-Owners Association tüzüğü) akvaryum dışında HİÇBİR evcil hayvan yasak — kedi de dâhil. Bu, 3 kedili bir hane için bu binayı baştan riskli kılar. Bazı kısa dönem kiralık ilanları 'pet allowed' dese de bu topluluk kuralıyla çelişiyor; kiralamadan önce bina yönetimine yazılı teyit ettirmeden adım atılmamalı.",
+  "overall_assessment": "Bahar 1, konum ve yaşam tarzı açısından JBR'nin en güçlü noktalarından birinde (plaj, restoran, tramvay/metro yürüme mesafesi) ama yönetim/bakım tarafı zayıf: yavaş bakım yanıtı (2 haftaya kadar), kirli ve pahalı otopark, restoran/çöp kaynaklı koku şikâyetleri ve JBR'nin nemine bağlı küf riski öne çıkıyor. Üç kedili hane için en büyük engel, JBR ana topluluğunun katı evcil hayvan yasağıdır; bu teyit edilmeden bina değerlendirilmemeli.",
+  "developer": "Dubai Properties Group (TECOM Group ortaklığıyla)",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group + TECOM Group (2007). 52 katlı, ~171 m yüksekliğinde; JBR'nin Bahar kümesinin parçası (inşaat 2004'te başladı, 2007'de tamamlandı).",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Good building to live in but one big issue is how to exit parking and leave marina... no u turn no left turn allowed... also no guest parking and heavy traffic at the marina.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        },
+        {
+          "quote": "one of the dirtiest and messiest parkings I've ever seen, trash all over the floor; asking visitors to pay 20AED per hour is outrageous.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-bahar-1.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "an owner or resident shall not allow pets of any kind in their unit, save for aquariums (JBR Co-Owners Association Constitution).",
+          "source": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+        },
+        {
+          "quote": "No Pets Allowed in Jumeirah Beach Residence.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "no pets allowed (policy explicitly mentioned in resident reviews).",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a garbage duct got stuck by a neighbor who threw construction material through the chute, leaving all corridors smelling for months.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "a smell, probably coming from the restaurants above, strong restaurants smell in parking area.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Due to high humidity in JBR, fungus infestation can be a chronic issue, requiring specialized treatment to eliminate fungi and moulds.",
+          "source": "https://thehealthyhome.me/en/ae/services/pest-control"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bahar 1 features several amenities such as covered parking, gymnasium, swimming pool and 24-hour concierge services.",
+          "source": "https://propsearch.ae/dubai/bahar-1"
+        },
+        {
+          "quote": "Security were friendly but in the parking area would always change.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... you walk out of your building and you're on a wide sandy beach... cafés, restaurants, ice cream spots and casual hangouts.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... plenty of dining options, easy access to JBR Beach and Bluewaters.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        },
+        {
+          "quote": "The area is like a giant playground... lots to do for kids and adults alike, forever awake.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        },
+        {
+          "quote": "Reviews from residents of UK, Jordan, Malaysia, Colombia, Russia, USA, South Africa, India; mix of singles, couples, and families with children.",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "Most of the apartments are big and most liked by families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "JBR topluluğu evcil hayvan yasağı",
+      "body": "Jumeirah Beach Residence ana topluluk tüzüğü (Co-Owners Association) akvaryum dışında hiçbir evcil hayvana izin vermiyor — kedi dâhil. 3 kedili hane için en kritik engel; kiralamadan önce bina yönetiminden yazılı teyit şart.",
+      "source_url": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+    },
+    {
+      "kind": "red",
+      "title": "Çöp bacası ve otopark kokusu",
+      "body": "Çöp bacasının tıkanmasıyla koridorların aylarca koktuğu, otoparkta üstteki restoranlardan gelen güçlü koku şikâyetleri var. JBR neminde küf riski de kronik.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark ve çıkış sorunu",
+      "body": "Misafir otoparkı yok, ücretli ve pahalı (20 AED/saat), bodrum kirli; Marina'dan araçla çıkış zor (U/sola dönüş yasak), yoğun trafik.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yavaş bakım yanıtı",
+      "body": "Bakım taleplerine yanıt 2 haftaya kadar gecikiyor; servis ücretine rağmen bakım hizmetinin yetersiz olduğu şikâyetleri var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve yaşam tarzı",
+      "body": "Plaja sıfır, restoran/kafe bolluğu, tramvay ve metro yürüme mesafesinde; çok canlı, aileler ve bekarlar için uygun karma topluluk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.833,
+    "scores_mean": 2.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 17,
+    "pf_review_count": 11,
+    "high_conf_count": 3,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

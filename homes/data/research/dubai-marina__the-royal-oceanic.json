@@ -1,0 +1,173 @@
+{
+  "building_name": "The Royal Oceanic",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:54:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html",
+    "websearch_queries": [
+      "\"The Royal Oceanic\" Dubai Marina review smell pest cockroach mold",
+      "\"The Royal Oceanic\" reddit dubai apartment review",
+      "\"The Royal Oceanic\" dubai expat forum review",
+      "\"The Royal Oceanic\" \"site:youtube.com\" tour review",
+      "\"The Royal Oceanic\" Dubai Marina maintenance management complaint",
+      "\"The Royal Oceanic\" dubai living tenant review pros cons",
+      "\"The Royal Oceanic\" Dubai Marina parking elevator noise",
+      "\"The Royal Oceanic\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.1,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Karışık bir bina: konum mükemmel ama eski yapı (2008-2009) ve sürekli inşaat sorunları yorumlara hakim. Sakinlerin bir kısmı binayı çok seviyor, bir kısmı ise asansör ve gürültü yüzünden 'tavsiye etmem' diyor.\n\nEn ciddi şikayet asansörler: bir sakin 'asansörler sürekli bozuk, sadece bir tanesi çalışıyor, insanlar servis asansörüne binmek için yarışıyor' diyor. Ayrıca binaya bitişik yeni bir ek bina inşaatı var; sabah erkenden başlayan matkap ve çekiç sesleri gün boyu sürüyor. 27. kattan aşağıda trafik gürültüsü de duyuluyor. Spor salonunun zayıf olduğu (tek çalışan koşu bandı) belirtilmiş.\n\nÖte yandan 4 yıldır oturan bir sakin binayı 'hafife alınan, en iyi kulelerden biri' diye övüyor: bakımın iyi olduğunu, çok şeyin yenilendiğini, pencerelerin iyi ses yalıtımı yaptığını, şiddetli yağmurda bile su sızmadığını ve otoparkın ertesi gün temizlendiğini söylüyor. Personel ve güvenlik de olumlu anılıyor. Koku, böcek veya küf şikayetine rastlanmadı. Genel tablo: konumu seven, daire seçerken yüksek kat (27+) ve inşaatın bittiğini teyit eden biri için olabilir; sessizlik isteyen için riskli.",
+  "overall_assessment": "The Royal Oceanic, Dubai Marina'da 2008-2009 civarı tamamlanmış 35 katlı, 232 daireli eski bir kule. Konum ve manzara güçlü; bakım bazı sakinlere göre iyi ve bina kısmen yenilenmiş. Ancak asansörlerin sürekli bozuk olması ve bitişikteki inşaatın yarattığı gürültü tekrarlanan ciddi şikayetler. Koku/böcek/küf sinyali yok. Yüksek katta ve inşaat bitmişse değerlendirilebilir, aksi halde temkinli yaklaşılmalı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "parking area was cleaned the next day (şiddetli yağmur sonrası otopark ertesi gün temizlendi)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+        },
+        {
+          "quote": "Amenities include parking spaces for residents and 24-hour security",
+          "source": "https://propsearch.ae/dubai/the-royal-oceanic"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Hiçbir yorumda koku, hamamböceği, böcek veya küf şikayeti yok; bir sakin şiddetli yağmurda tek damla su girmediğini ve otoparkın temiz tutulduğunu belirtiyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+        },
+        {
+          "quote": "FlatReviews yorumlarında da böcek/küf/koku sorunu kayıtlı değil (8 yorum incelendi).",
+          "source": "https://flatreviews.com/dubai/reviews/3928/the-royal-oceanic-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amazing staff and securities. Great place to live in. (Personel ve güvenlik çok iyi)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+        },
+        {
+          "quote": "security staff...always friendly and helpful; 24-hour security",
+          "source": "https://flatreviews.com/dubai/reviews/3928/the-royal-oceanic-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle... always energy.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-royal-oceanic"
+        },
+        {
+          "quote": "Location is just perfect near to everything. (Konum her şeye yakın)",
+          "source": "https://flatreviews.com/dubai/reviews/3928/the-royal-oceanic-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-royal-oceanic"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Asansörler sürekli bozuk",
+      "body": "Bir sakin: 'Asansörler sürekli bozuk, sadece bir tanesi çalışıyor, insanlar servis asansörüne binmek için çaresizce yarışıyor.' Eski bir bina olduğu için asansör güvenilirliği gezide mutlaka sorulmalı/test edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bitişik inşaat ve gürültü",
+      "body": "Binaya bitişik yeni bir ek bina inşaatı var; sabah erkenden başlayan matkap ve çekiç sesleri gün boyu sürüyor. 27. kattan aşağıda trafik gürültüsü de rahatsız edici. İnce duvarlar ve gıcırdayan zeminden komşu sesleri duyuluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+    },
+    {
+      "kind": "red",
+      "title": "Eski bina (2008-2009)",
+      "body": "Bina 2008-2009 civarı tamamlanmış; yaşının yorumlara yansıdığı belirtiliyor (ses yalıtımı, asansör, spor salonu yıpranması). Spor salonu zayıf — tek çalışan koşu bandı şikayeti var.",
+      "source_url": "https://propsearch.ae/dubai/the-royal-oceanic"
+    },
+    {
+      "kind": "green",
+      "title": "Yenileme + iyi bakım (uzun süreli sakin)",
+      "body": "4 yıldır oturan sakin: 'Bakım iyi, binada çok şey yenilendi, pencereler çok iyi ses yalıtımı yapıyor, şiddetli yağmurda tek damla su girmedi, otopark ertesi gün temizlendi.' Personel ve güvenlik olumlu anılıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-royal-oceanic.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.084396362304688,
+    "lng": 55.14204025268555
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 12,
+    "pf_review_count": 10,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.20 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Select Group",
+  "developer_evidence": "d 4-bedroom apartments\n*   A project by Select Group\n*   The project was completed in 2009\n*",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/the-royal-oceanic/",
+  "year_completed": 2009,
+  "year_evidence": "ect Group\n*   The project was completed in 2009\n*   Balcony in almost each re",
+  "developer_year": "Select Group (2009)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.846075Z"
+}

@@ -1,0 +1,185 @@
+{
+  "building_name": "Bonnington Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:13:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-bonnington-tower",
+    "bayut_buildings": "https://www.bayut.com/buildings/bonnington-tower-jlt/",
+    "websearch_queries": [
+      "\"Bonnington Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Bonnington Tower\" reddit dubai apartment review",
+      "\"Bonnington Tower\" dubai expat forum review",
+      "\"Bonnington Tower\" \"site:youtube.com\" tour review",
+      "\"Bonnington Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Bonnington Tower\" dubai living tenant review pros cons",
+      "\"Bonnington Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Bonnington Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": 4.4,
+    "staff_security": 4.6,
+    "gym_pool": 4.4,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 4.3,
+    "guest_parking": 3.9
+  },
+  "recommendation": "Bonnington Tower aslında bir otel-rezidans (serviced apartment) kulesi — Bonnington Hotels Ltd tarafından 2008'de tamamlandı, 40+ kat, 271 servisli daire artı otel odaları. Sakinler genel olarak çok memnun: PropertyFinder yorum sitesinde 8 değerlendirme ortalama 4.3/5, bakım 4.4, güvenlik/personel 4.6 gibi yüksek puanlar var. Bir sakin 'Daireler tam ideal boyutta, kapalı havuz alanı ve bar servisi harika' demiş; bir diğeri 'Harika bina, personel, konum ve olanaklar' diye yazmış. Resepsiyon 24 saat, kapalı devre kamera ve 7/24 güvenlik mevcut, soğutma Empower üzerinden sağlanıyor.\n\nEN ÖNEMLİ UYARI — KEDİ SORUNU: Bayut emlak sitesi bu binayı açıkça 'kedi/köpek izinli DEĞİL, evcil hayvan kabul edilmiyor' olarak listeliyor. Sizin 3 kediniz olduğu için bu bina büyük risk taşıyor; başvurmadan önce bina yönetimine evcil hayvan politikasını mutlaka teyit ettirin. JLT bölgesi genel olarak çok kedi/köpek dostu olsa da bu KULENİN kendi kuralı farklı görünüyor.\n\nDiğer dikkat noktası: 40+ kat için sadece 3 asansör var, yoğun saatlerde bekleme olabiliyor. Koku/böcek konusunda hiçbir şikayet bulunamadı, bina servisli/otel standardında temiz görünüyor. Konum çok canlı: göl kenarı yürüyüş yolu, restoranlar, metro ve tramvay yakın.",
+  "overall_assessment": "Bonnington Tower, bakım ve güvenlik puanları yüksek (4.3/5 genel), temiz ve canlı bir JLT otel-rezidans kulesi; en büyük çekincesi Bayut'un 'evcil hayvan kabul edilmiyor' kaydı — 3 kedili hane için kritik, mutlaka bina yönetimine teyit ettirilmeli. İkincil sorun 40+ kata sadece 3 asansör. Koku/böcek şikayeti yok.",
+  "developer": "Bonnington Hotels Ltd.",
+  "year_completed": 2008,
+  "developer_year": "Bonnington Hotels Ltd. (2008)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Free valet parking services available for residents, guests, and visitors; reserved parking.",
+          "source": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+        },
+        {
+          "quote": "Guest Parking: 3.9/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-bonnington-tower"
+        },
+        {
+          "quote": "The building offers round the clock security, front desk service and reserved parking.",
+          "source": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets Policy: Not pet-friendly; pets are not permitted.",
+          "source": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+        },
+        {
+          "quote": "JLT is pet friendly... This is the best dog-friendly community in Dubai (community-level, building kuralı ayrı).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pest/smell complaints documented; residents praise cleanliness and maintenance of building.",
+          "source": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+        },
+        {
+          "quote": "Maintenance: 4.4/5 — no smell/pest complaints in reviews.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-bonnington-tower"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service available, front desk service, well-designed lobby.",
+          "source": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+        },
+        {
+          "quote": "Staff/Security: 4.6/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-bonnington-tower"
+        },
+        {
+          "quote": "5 Star Hotel Apartment with full hotel-style reception and services.",
+          "source": "https://www.jlt-dubai.com/jumeirah-lake-towers-dubai-project/Jumeirah-Lake-Towers/Bonnington-Tower-210.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks... lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons... very walkable. Easy access to metro, Marina and Sheikh Zayed Road.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html"
+        },
+        {
+          "quote": "Within a 10-minute walk from JLT Metro Station; infinity pool, sauna, jacuzzi, 5 restaurants and bars.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1449900-Reviews-Voco_Bonnington_Dubai_By_Ihg-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A mix of people living here — young professionals, couples, and families — a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html"
+        },
+        {
+          "quote": "Community vibe with a mix of nationalities; the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-bonnington-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan kabul edilmiyor (kedi sorunu)",
+      "body": "Bayut emlak sitesi binayı 'pet-friendly değil, evcil hayvan kabul edilmiyor' olarak listeliyor. 3 kedili hane için kritik risk — başvurudan önce bina yönetimine mutlaka teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+    },
+    {
+      "kind": "red",
+      "title": "40+ kata sadece 3 asansör",
+      "body": "Bina 40+ katlı ama yalnızca 3 asansör var; yoğun saatlerde dairenize ulaşmada gecikme olabiliyor.",
+      "source_url": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bakım ve güvenlik puanı",
+      "body": "PropertyFinder'da genel 4.3/5 (8 değerlendirme); bakım 4.4, güvenlik/personel 4.6. Otel-rezidans standardında temizlik ve 7/24 resepsiyon/kamera.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-bonnington-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Servisli daire — temiz, koku/böcek şikayeti yok",
+      "body": "Otel işletmeli servisli daire; koku, küf veya hamamböceği şikayetine rastlanmadı. Soğutma Empower üzerinden.",
+      "source_url": "https://www.bayut.com/buildings/bonnington-tower-jlt/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067426681518555,
+    "lng": 55.142086029052734
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.014,
+    "scores_mean": 3.833,
+    "pf_mean": 4.286,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 12,
+    "pf_review_count": 8,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.01 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

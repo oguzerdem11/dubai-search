@@ -1,0 +1,200 @@
+{
+  "building_name": "Bay Central",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:02:46Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html",
+    "websearch_queries": [
+      "\"Bay Central\" Dubai Marina review smell pest cockroach mold",
+      "\"Bay Central\" reddit dubai apartment review",
+      "\"Bay Central\" dubai expat forum review",
+      "\"Bay Central\" \"site:youtube.com\" tour review",
+      "\"Bay Central\" Dubai Marina maintenance management complaint",
+      "\"Bay Central\" dubai living tenant review pros cons",
+      "\"Bay Central\" Dubai Marina parking elevator noise",
+      "\"Bay Central\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bay Central, Marina Walk'a (deniz kıyısı yürüyüş yolu) doğrudan açılan, binanın içinde ZOOM süpermarketi bulunan, konumu çok beğenilen bir kule. Sakinler havuzu (büyük havuz + gölgeli çocuk havuzu + spa), 49. kattaki manzaralı spor salonunu ve binanın Marina'nın diğer binalarına kıyasla iyi bakımlı oluşunu övüyor. JBR plajı, Marina Mall, restoran ve barlar yürüme mesafesinde; tramvay/metro bağlantısı kolay.\n\nAncak ciddi şikayetler var. Birden fazla sakin yangın alarmının neredeyse her gün, hatta gece 3-5 arası çalıp durduğunu ve artık kimsenin ciddiye almadığını yazmış. Misafir otoparkı kronik sorun — kafelerin vale parkı yüzünden ziyaretçilere birkaç dakikalık yer bile kalmıyor. Koridorlarda çöp kokusu, karınca istilası ve mutfak lavabosu/klima menfezlerinden kanalizasyon kokusu bildiren yorumlar mevcut. Asansörlerin (5 adet) sık sık 1-2'sinin arızalı ve gürültülü olduğu, bakımın yavaş olduğu söyleniyor. Daireler küçük, duvarlar ince (komşu sesleri, asansör önünde çocuk bağırışları duyuluyor) ve mutfaklar eski/kullanışsız olarak tarif ediliyor; karşıdaki Atelier M gece kulübünün sabah 3'e kadar gürültü yaptığını söyleyen de var.\n\n3 kedili bir hane için koku/karınca/kanalizasyon sinyalleri ve misafir otoparkı sorunu dikkatle gezilmesi gereken konular; mutfak menfezlerini ve drenajı yerinde koklamak, kaçıncı kata bakan dairede kalınacağını ve gece kulübü/trafik gürültüsünü kontrol etmek şart.",
+  "overall_assessment": "Bay Central konum ve olanaklar (havuz, spa, spor salonu, Promenade'e doğrudan erişim, bina içi süpermarket) açısından güçlü; Marina'nın iyi bakımlı binalarından sayılıyor. Ancak günlük yangın alarmı, koridorlarda çöp/kanalizasyon kokusu, karınca istilası bildirimleri, kronik misafir otoparkı sıkıntısı, gürültülü/arızalı asansörler ve ince duvarlar ciddi minus noktaları. Select Group yapımı, 2012 tamamlanma — yaşça orta yaşlı bir kule.",
+  "developer": "Select Group",
+  "year_completed": 2012,
+  "developer_year": "Select Group (2012) — Bay Central Developments Ltd iştiraki üzerinden geliştirildi, Aralık 2012'de tamamlandı (West + Central konut kuleleri + InterContinental otel kulesi, toplam 747 daire).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Guest parking need improvement, as available vallet parking for cafes didn't left any place for visitors to park even for few minutes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "there is parking problem of visitors / Parking is OK",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "parking spaces...unusable either because of bad positioning",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Ants infestation...Garbage smell in corridors",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "constant sewage smell in apartments from kitchen sinks and air conditioning vents, and also in hallways / garbage smell can often be felt in building corridors",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "humidity levels around the marina canal are consistently higher...this moisture supports cockroach and ant activity in drainage areas",
+          "source": "https://flatreviews.com/dubai/reviews/30/dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Central tower reception through the car park not so nice.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "the security is good",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "Security is a joke",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "you have a direct access to the Promenade, where the tower also has a ZOOM Supermarket now and the sea and the Walk area is a 5-10 minute stroll.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "Location is most loved, as many places in a nearby vicinity (JBR Walk, Marina mall, restaurants and bars, beach).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "The building is adjacent to the Marina Walk.",
+          "source": "https://www.expatforum.com/threads/marina-building-reviews.300617/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "Very good for young people: The location is really good if you don't have to drive on weekends.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Yangın alarmı neredeyse her gün çalıyor",
+      "body": "Birden fazla sakin yangın alarmının gece 3-5 arası dahil neredeyse her gün çaldığını, artık kimsenin ciddiye almadığını yazıyor. Güvenlik açısından riskli bir alışkanlık yaratıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Koridorda çöp/kanalizasyon kokusu + karınca",
+      "body": "Koridorlarda çöp kokusu, mutfak lavabosu ve klima menfezlerinden kanalizasyon kokusu ve karınca istilası bildiren yorumlar var. 3 kedili hane için gezide drenaj/menfez koklanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı kronik sorun",
+      "body": "Kafelerin vale parkı yüzünden ziyaretçilere birkaç dakikalık yer bile kalmıyor; sakinler tekrar tekrar misafir parkı sorunundan şikayetçi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+    },
+    {
+      "kind": "red",
+      "title": "Asansörler gürültülü ve sık arızalı",
+      "body": "5 asansörün sık sık 1-2'sinin arızalı, gürültülü olduğu ve özellikle yazın sorun yaşandığı belirtiliyor; bakım yavaş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İnce duvarlar + gece kulübü gürültüsü",
+      "body": "Duvarlar ince — komşu bebek ağlaması, asansör önünde çocuk bağırışları duyuluyor. Karşıdaki Atelier M gece kulübü sabah 3'e kadar gürültü yapıyor. Mutfaklar eski/kullanışsız.",
+      "source_url": "https://www.expatforum.com/threads/marina-building-reviews.300617/"
+    },
+    {
+      "kind": "green",
+      "title": "Marina'nın iyi bakımlı kulesi + üst düzey havuz/spa/spor salonu",
+      "body": "Bina, Marina'daki birçok binaya göre iyi bakımlı. Büyük havuz + gölgeli çocuk havuzu + spa, 49. katta manzaralı ve düzenli spor salonu mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+    },
+    {
+      "kind": "green",
+      "title": "Promenade'e doğrudan erişim + bina içi süpermarket",
+      "body": "Kuleden Marina Walk/Promenade'e doğrudan çıkış var; binanın içinde ZOOM süpermarketi bulunuyor, deniz ve Walk 5-10 dakika yürüme mesafesinde.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078475952148438,
+    "lng": 55.13777542114258
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 4,
+    "evidence": 15,
+    "pf_review_count": 11,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

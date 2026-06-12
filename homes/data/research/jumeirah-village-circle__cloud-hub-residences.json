@@ -1,0 +1,170 @@
+{
+  "building_name": "Cloud Hub Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:47:36Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html",
+    "websearch_queries": [
+      "\"Cloud Hub Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Cloud Hub Residences\" reddit dubai apartment review",
+      "\"Cloud Hub Residences\" dubai expat forum review",
+      "\"Cloud Hub Residences\" \"site:youtube.com\" tour review",
+      "\"Cloud Hub Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Cloud Hub Residences\" dubai living tenant review pros cons",
+      "\"Cloud Hub Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Cloud Hub Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Cloud Hub Residences, JVC bölgesinin 10. mahallesinde, 2022 Temmuz'da tamamlanmış 5 katlı, 60 daireli yeni bir bina. Ünlü tasarım firması Pininfarina tarafından tasarlanmış, ortak çalışma alanları ve ortak yaşam konsepti üzerine kurulu modern bir proje. Binanın kendi resmi tanıtımına göre çatı katında açık havuz, spor salonu, 7/24 resepsiyonlu giriş, akıllı kapı kilitleri, sesli yalıtımlı yatak odaları ve kedi/köpek izinli olanaklar bulunuyor.\n\nDikkat edilmesi gereken nokta: Bu bina için emlak yorum sitelerinde (PropertyFinder, Bayut) BİNAYA ÖZEL sakin yorumu bulunamadı — yalnızca JVC bölgesi hakkında genel yorumlar mevcut. Yani gerçek sakinlerin temizlik, bakım, koku/böcek, otopark gibi konulardaki deneyimleri henüz doğrulanamadı. Yeni bir bina olması olumlu (eski binaların drenaj/küf sorunları beklenmez) ama kanıtlanmış kullanıcı geri bildirimi yok.\n\nBölge olarak JVC sakinleri çok memnun: parklar, yürüyüş yolları, Circle Mall, çok sayıda kafe/market, güvenli ve aile dostu bir atmosfer öne çıkıyor. Köpek gezdirme alanları ve kedi/köpek izinli yapısıyla evcil hayvan sahipleri için uygun. Tek şikayet giriş-çıkışlardaki trafik (özellikle yoğun saatlerde) ve süregelen inşaat gürültüsü. Gezi sırasında MUTLAKA: otoparkın daireye dahil olup olmadığını sor, 3 kedi için yönetimin yazılı izin politikasını teyit ettir, ortak alanların ve çöp alanının temizliğini/kokusunu kontrol et, çatı havuzunun gerçekten aktif olup olmadığına bak.",
+  "overall_assessment": "JVC District 10'da 2022'de tamamlanmış, Pininfarina tasarımı, 60 daireli yeni bir ortak-yaşam binası. Resmi tanıtıma göre havuz, spor salonu, 7/24 resepsiyon ve kedi/köpek izinli olanaklar mevcut. Ancak binaya özel bağımsız sakin yorumu bulunamadı — değerlendirme bölge yorumları ve resmi tanıtım üzerine kurulu, bu nedenle koku/böcek ve otopark gibi kritik konular yerinde teyit edilmeli.",
+  "developer": "L.K. Investments Limited",
+  "year_completed": 2022,
+  "developer_year": "L.K. Investments Limited — tasarım Pininfarina (Temmuz 2022 tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly facilities are available",
+          "source": "https://cloudhubresidences.com/"
+        },
+        {
+          "quote": "There’s always... loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        },
+        {
+          "quote": "Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The project was completed by July 2022. (yeni bina — drenaj/küf/böcek şikayeti bulunamadı)",
+          "source": "https://propsearch.ae/dubai/cloud-hub-residences"
+        },
+        {
+          "quote": "Soundproofed bedrooms... rooftop pool... modern building (koku/böcek şikayetine dair kayıt yok)",
+          "source": "https://cloudhubresidences.com/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour reception with concierge",
+          "source": "https://cloudhubresidences.com/"
+        },
+        {
+          "quote": "residents are welcomed with 24 hours reception with a concierge guaranteeing comfort and security",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-cloud-hub-residences.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lots of parks, supermarkets, restaurant options. Overall good.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        },
+        {
+          "quote": "shops, cafés, and recreational facilities, all within the neighborhood... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        },
+        {
+          "quote": "There is also a mall within the community, so daily needs can be met without having to travel outside.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022) + Pininfarina tasarımı",
+      "body": "2022 Temmuz'da tamamlanmış, ünlü tasarım firması Pininfarina imzalı 5 katlı, 60 daireli modern ortak-yaşam binası. Eski binalardaki drenaj/küf sorunları beklenmez.",
+      "source_url": "http://88designbox.com/architecture/cloud-hub-the-new-pininfarina-project-in-dubai-4323.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + 7/24 resepsiyon",
+      "body": "Resmi tanıtıma göre evcil hayvan dostu olanaklar, 7/24 resepsiyonlu giriş, çatı havuzu, spor salonu ve sesli yalıtımlı yatak odaları mevcut.",
+      "source_url": "https://cloudhubresidences.com/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK — teyit gerek",
+      "body": "PropertyFinder ve Bayut'ta bu binaya özel sakin değerlendirmesi bulunamadı; sadece JVC bölge yorumları var. Otopark, koku/böcek ve gerçek bakım kalitesi gezide yerinde teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Bölge sakinleri yoğun saatlerde giriş-çıkış trafiği ve süregelen inşaattan şikayetçi; tek çıkışın dar olması trafiği artırıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-cloud-hub-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059396743774414,
+    "lng": 55.20570373535156
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.20 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

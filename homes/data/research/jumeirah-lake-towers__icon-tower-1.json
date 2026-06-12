@@ -1,0 +1,195 @@
+{
+  "building_name": "Icon Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:16:02Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html",
+    "websearch_queries": [
+      "\"Icon Tower 1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Icon Tower 1\" reddit dubai apartment review",
+      "\"Icon Tower 1\" dubai expat forum review",
+      "\"Icon Tower 1\" \"site:youtube.com\" tour review",
+      "\"Icon Tower 1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Icon Tower 1\" dubai living tenant review pros cons",
+      "\"Icon Tower 1\" Jumeirah Lake Towers parking elevator noise",
+      "\"Icon Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Icon Tower 1, JLT'de (Jumeirah Göl Kuleleri) Mazaya Holding tarafından 2008'de tamamlanmış 40 katlı bir bina. Bölgenin kendisi sakinler tarafından çok beğeniliyor: göl kenarı yürüyüş yolları, restoranlar, metro/tramvay yakınlığı, parklar ve kedi/köpek izinli ortam öne çıkıyor. JLT genel olarak Dubai'nin en dengeli, güvenli ve canlı yaşam alanlarından biri olarak tarif ediliyor; iki ayrı köpek parkı, koşu pisti ve aile dostu bir atmosfer var.\n\nAncak binanın kendisine dair ciddi uyarılar var. Sakin yorum sitelerinde (flatreviews ve emlak yorumları) tekrarlayan su sızıntısı, yüksek nem, duvar boyasının kabarması/küf ve hamamböceği şikayetleri geçiyor; bir yorumda nemin kaynağını bina yönetiminin bile çözemediği, başka yorumlarda ise ucuz/kötü işçilik ve şikayetlere yönetim/güvenliğin geç ya da kaba yanıt verdiği belirtiliyor. Olumlu tarafta da yorumlar var (dost güvenlik, alt katta 24 saat market, iyi havuz/spor salonu, sessiz komşular) — yani deneyim daire sahibine ve bakıma göre çok değişken.\n\n3 kedili bir hane için en kritik nokta nem/küf/böcek şikayetleridir; bu yüzden bina gezilmeden ve daire içi durum yerinde görülmeden tercih edilmemeli. JLT'nin konum avantajları güçlü ama bu spesifik binanın bakım geçmişi temkinli yaklaşmayı gerektiriyor.",
+  "overall_assessment": "JLT konumu (göl, parklar, metro, kedi/köpek izinli, canlı ve güvenli) çok güçlü; fakat Icon Tower 1'in kendisinde nem, su sızıntısı, küf ve hamamböceği ile ilgili tekrar eden sakin şikayetleri var ve yönetim yanıtı tutarsız. Konum 5 üzerinden yüksek, bina bakımı ise riskli — özellikle 3 kedili hane için nem/böcek sorunu eleyici niteliğinde, mutlaka yerinde kontrol gerekiyor.",
+  "developer": "Mazaya Holding Company",
+  "year_completed": 2008,
+  "developer_year": "Mazaya Holding Company (2008) — 40 kat yer üstü, 3 kat bodrum, 151 m, 4 hızlı asansör.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking available; building has CCTV security with staff on standby.",
+          "source": "https://www.bayut.com/buildings/icon-tower-1/"
+        },
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea as well.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html"
+        },
+        {
+          "quote": "Generally positive on traffic ('no problems with any traffic'), but guest parking noted as problematic with a lot of nearby construction.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It's very walkable and pet-friendly... This is the best dog-friendly community in Dubai, with TWO dog parks (Cluster H and Cluster V).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html"
+        },
+        {
+          "quote": "Pet-friendly building with a dog park within JLT community.",
+          "source": "https://www.bayut.com/buildings/icon-tower-1/"
+        },
+        {
+          "quote": "JLT consistently described as pet friendly with lakeside pedestrian/dog walking paths.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building experiences continuous issues including water leaks, cockroaches, mold, and smells, along with constant drilling works.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-m-icon-tower-1.html"
+        },
+        {
+          "quote": "Humidity is a big issue in the building/apartments and maintenance don't know where it is coming from; dampness causing wall paint to peel.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        },
+        {
+          "quote": "No tenant complaints regarding smell, pest, cockroach, or mold mentioned in the official building listing (counterpoint).",
+          "source": "https://www.bayut.com/buildings/icon-tower-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services; CCTV security with staff on standby; apartment intercoms.",
+          "source": "https://www.bayut.com/buildings/icon-tower-1/"
+        },
+        {
+          "quote": "Friendly security and a 24 Hour shop downstairs.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        },
+        {
+          "quote": "When tenants complain, security sometimes doesn't answer phones (counterpoint on responsiveness).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-m-icon-tower-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive in the evenings with people running, families walking, kids playing — a lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html"
+        },
+        {
+          "quote": "Lake area filled with restaurants, gyms and salons; easy metro and tram access; very walkable.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-lake-towers-jlt-cluster-m-icon-tower-1"
+        },
+        {
+          "quote": "Pool and gym consistently praised; 24 hour shop downstairs.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A mix of people — young professionals, couples, and families — gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html"
+        },
+        {
+          "quote": "Neighbors described as extremely friendly and 'mostly Arabs and Indians'.",
+          "source": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+        },
+        {
+          "quote": "Family-friendly and vibrant area; mix of nationalities.",
+          "source": "https://www.bayut.com/buildings/icon-tower-1/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Nem, küf ve hamamböceği şikayetleri",
+      "body": "Sakin yorumlarında tekrarlayan yüksek nem, duvar boyasının kabarması, su sızıntısı, küf ve hamamböceği şikayetleri var. 3 kedili hane için kritik — gezide drenaj kokulanması ve daire içi nem mutlaka kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4348/icon-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim/güvenlik yanıt sorunu",
+      "body": "Bazı sakinler şikayetlerde güvenliğin telefona çıkmadığını, yönetimin bahane ürettiğini ve bakım personelinin kaba olduğunu belirtiyor. Deneyim daire sahibine göre değişken.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-m-icon-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu, çok canlı konum (JLT)",
+      "body": "JLT göl kenarı yürüyüş yolları, iki köpek parkı, restoranlar, metro/tramvay yakınlığı ile Dubai'nin en dengeli ve güvenli bölgelerinden biri olarak tarif ediliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-icon-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar tam (havuz, spor salonu, resepsiyon)",
+      "body": "Havuz, jakuzi, sauna, buhar odası, spor salonu, çocuk oyun alanı, BBQ, kapalı devre kamera, resepsiyon ve 4 hızlı asansör mevcut. Geliştirici Mazaya Holding (2008).",
+      "source_url": "https://www.bayut.com/buildings/icon-tower-1/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.064767837524414,
+    "lng": 55.13881301879883
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

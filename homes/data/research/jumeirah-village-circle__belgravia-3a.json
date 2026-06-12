@@ -1,0 +1,157 @@
+{
+  "building_name": "Belgravia 3A",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:47:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-3a.html",
+    "websearch_queries": [
+      "\"Belgravia 3A\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Belgravia 3A\" reddit dubai apartment review",
+      "\"Belgravia 3A\" dubai expat forum review",
+      "\"Belgravia 3A\" \"site:youtube.com\" tour review",
+      "\"Belgravia 3A\" Jumeirah Village Circle maintenance management complaint",
+      "\"Belgravia 3A\" dubai living tenant review pros cons",
+      "\"Belgravia 3A\" Jumeirah Village Circle parking elevator noise",
+      "\"Belgravia 3A\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Belgravia 3A, JVC bölgesinde Ellington Properties tarafından yapılmış 6 katlı, 260 daireli yeni sayılabilecek bir bina (Aralık 2021 teslim). Ellington, Dubai'de kaliteli ve özenli iç tasarımıyla bilinen butik bir geliştirici; bina yeni olduğu için ciddi bakım, koku veya böcek şikayetine internette rastlanmadı. Ancak dikkat: PropertyFinder yorum sitesinde bu binaya ait hiç değerlendirme bulunamadı, dolayısıyla sakinlerin doğrudan görüşü elimizde YOK — bu yüzden temizlik/koku puanları temkinli ve düşük güvenle verildi. Gezide bizzat teyit şart.\n\nBölge olarak JVC sakin, yeşil ve yürünebilir; parklar ve kedi/köpek gezdirilebilen alanlar var. Binanın bahçeli zemin kat daireleri (maisonette) evcil hayvan için elverişli olarak tanıtılıyor; komşu Ellington binaları (Belgravia Heights) açıkça kedi/köpek izinli olarak geçiyor, bu da bu bina için olumlu işaret ama kesin kural binadan teyit edilmeli. Havuz, spor salonu, çocuk oyun alanı, yoga alanı, oyun/TV odası ve bahçe gibi olanaklar mevcut; kapalı otopark daireye dahil ve 7/24 kameralı güvenlik var.\n",
+  "overall_assessment": "Yeni ve kaliteli geliştirici (Ellington) yapımı, bakım/koku sorunu raporlanmamış, olanakları zengin ve büyük olasılıkla evcil hayvan dostu bir bina; ancak doğrudan sakin yorumu bulunamadığı için güven düşük ve hedef bölge (Marina) dışında, JVC'nin sakin banliyö karakterinde.",
+  "developer": "Ellington Properties",
+  "year_completed": 2021,
+  "developer_year": "Ellington Properties (2021)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking - Yes - mentioned in transaction records as included with units",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        },
+        {
+          "quote": "Residents get covered parking in the Belgravia Heights (komşu Ellington binası)",
+          "source": "https://www.bayut.com/buildings/belgravia-heights-2/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The development includes 'maisonettes' - ground floor homes with ample garden space for your pets and children to run around in.",
+          "source": "https://www.binayah.com/dubai-projects/ellington-belgravia-3/"
+        },
+        {
+          "quote": "Belgravia Heights 2 is a pet-friendly building (komşu Ellington binası).",
+          "source": "https://www.bayut.com/buildings/belgravia-heights-2/"
+        },
+        {
+          "quote": "JVC: green and walkable, with parks almost every kilometer and dog-friendly spots.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/belgravia-3/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No maintenance/pest/smell complaints documented on this page (2021 teslim, yeni bina).",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residential building provides 24-hour security with video surveillance.",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/belgravia-3/"
+        },
+        {
+          "quote": "Amenities include games and TV room, lobby/garden — resepsiyon/lobi mevcut.",
+          "source": "https://propsearch.ae/dubai/belgravia-3"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents describe the area as having 'an easy, comfortable vibe' with things going on but 'never feels too busy or overwhelming.'",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/belgravia-3/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Tenants appreciate how green and walkable the area is, with parks and dog-friendly spots — 'genuinely one of our favourite parts of living here.' (aile/expat profili)",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-15/belgravia-3/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kaliteli geliştirici + yeni bina",
+      "body": "Ellington Properties yapımı, Aralık 2021 teslim. Ellington özenli iç tasarım ve kaliteli yapımıyla biliniyor; bina yeni olduğu için ciddi bakım sorunu raporlanmamış.",
+      "source_url": "https://propsearch.ae/dubai/belgravia-3"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan elverişli işaretler",
+      "body": "Bahçeli zemin kat daireleri evcil hayvanlar için tanıtılıyor; komşu Ellington binaları kedi/köpek izinli. JVC parklı, köpek gezdirmeye uygun yeşil bölge. Kesin kural binadan teyit edilmeli.",
+      "source_url": "https://www.binayah.com/dubai-projects/ellington-belgravia-3/"
+    },
+    {
+      "kind": "red",
+      "title": "Hedef bölge dışı + sakin yorum yok",
+      "body": "JVC, kullanıcının hedefi olan Dubai Marina/JBR/Bluewaters dışında, daha sakin banliyö. PropertyFinder'da bu binaya hiç sakin yorumu bulunamadı — temizlik/koku verisi gezide bizzat teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-3a.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05970001220703,
+    "lng": 55.199485778808594
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

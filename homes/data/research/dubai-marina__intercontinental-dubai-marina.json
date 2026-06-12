@@ -1,0 +1,166 @@
+{
+  "building_name": "InterContinental Dubai Marina",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T10:31:17Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-intercontinental-dubai-marina.html",
+    "websearch_queries": [
+      "\"InterContinental Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"InterContinental Dubai Marina\" reddit dubai apartment review",
+      "\"InterContinental Dubai Marina\" dubai expat forum review",
+      "\"InterContinental Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"InterContinental Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"InterContinental Dubai Marina\" dubai living tenant review pros cons",
+      "\"InterContinental Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"InterContinental Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — Burası normal bir kiralık apartman DEĞİL, beş yıldızlı bir OTELDİR. 'InterContinental Dubai Marina' aslında bir otel binası; içinde 132 otel odası + 196 servisli (otel hizmetli) daire var. Yani günlük temizlik, resepsiyon, restoran gibi otel hizmetleriyle gelir ve fiyatları normal Marina kiralarının çok üzerindedir. Uzun süreli aile yaşamı için tasarlanmış sıradan bir bina değildir.\n\nEN ÖNEMLİSİ: Bu otel evcil hayvan KABUL ETMİYOR (kedi/köpek yasak). Sizin 3 kediniz olduğu için bu bina bu nedenle tek başına uygun değildir. Otel kaynakları açıkça 'Pets are not allowed' (evcil hayvan kabul edilmiyor) diyor.\n",
+  "overall_assessment": "InterContinental Dubai Marina, Select Group tarafından geliştirilen ve 2012'de tamamlanan Bay Central projesinin doğu kulesinde yer alan beş yıldızlı bir otel/servisli daire binasıdır (39 kat, 328 ünite). Konum Marina'nın kalbinde ve olanaklar güçlü olsa da, bina sıradan bir kiralık apartman değil otel hizmetli daire konseptidir; bu da yüksek maliyet ve evcil hayvan yasağı anlamına gelir. 3 kedili bir aile için evcil hayvan yasağı eleyici bir engeldir. Binaya özel sakin yorumu bulunamadı; PropertyFinder sayfasındaki 6 yorum bina değil genel Dubai Marina bölgesi hakkındadır.",
+  "developer": "Select Group",
+  "year_completed": 2012,
+  "developer_year": "Select Group (2012) — Bay Central projesinin doğu kulesi, beş yıldızlı InterContinental oteli.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Free valet parking service is also available onsite",
+          "source": "https://www.bayut.com/buildings/intercontinental-dubai-marina-dubai-marina/"
+        },
+        {
+          "quote": "Complimentary parking is available ... free on-site parking is available",
+          "source": "https://www.intercontinentaldubaimarina.com/"
+        },
+        {
+          "quote": "1 Parking",
+          "source": "https://www.booking.com/hotel/ae/intercontinental-dubai-marina.en-gb.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at InterContinental Dubai Marina.",
+          "source": "https://www.ihg.com/intercontinental/hotels/gb/en/dubai/dxbpl/hoteldetail"
+        },
+        {
+          "quote": "Evcil hayvan kabul edilmeyen otel — servisli daire konsepti",
+          "source": "https://www.intercontinentaldubaimarina.com/residences"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "three housekeeping services per week (haftada üç kez profesyonel temizlik) — koku/böcek şikayeti bulunamadı",
+          "source": "https://www.intercontinentaldubaimarina.com/residencesandrooms"
+        },
+        {
+          "quote": "ranked #32 of 894 hotels in Dubai, rated 4 of 5",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d7176425-Reviews-InterContinental_Dubai_Marina_by_IHG-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "round the clock front-desk services with multilingual staff",
+          "source": "https://www.bayut.com/buildings/intercontinental-dubai-marina-dubai-marina/"
+        },
+        {
+          "quote": "24 saat çok dilli resepsiyon — otel lobisi paket/kurye için hazır",
+          "source": "https://www.intercontinentaldubaimarina.com/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-intercontinental-dubai-marina.html"
+        },
+        {
+          "quote": "directly opposite the Dubai Tram JBR station 1 in the centre of Dubai Marina",
+          "source": "https://propsearch.ae/dubai/intercontinental-dubai-marina"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "it is known for being a tourist community, it gets extremely busy during the winter months",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-intercontinental-dubai-marina.html"
+        },
+        {
+          "quote": "132 guest rooms, 196 fully serviced residences — otel olduğu için sakinler geçici/turist ağırlıklı",
+          "source": "https://www.bayut.com/buildings/intercontinental-dubai-marina-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan YASAK",
+      "body": "Otel evcil hayvan kabul etmiyor (kedi/köpek yasak). 3 kedili aile için tek başına eleyici engel.",
+      "source_url": "https://www.ihg.com/intercontinental/hotels/gb/en/dubai/dxbpl/hoteldetail"
+    },
+    {
+      "kind": "red",
+      "title": "Bu bir otel — sıradan kiralık apartman değil",
+      "body": "Beş yıldızlı otel/servisli daire konsepti. Otel hizmetleri + yüksek fiyat; uzun süreli normal aile kirası için pahalı ve uygun değil.",
+      "source_url": "https://propsearch.ae/dubai/intercontinental-dubai-marina"
+    },
+    {
+      "kind": "green",
+      "title": "Merkezi konum + güçlü olanaklar",
+      "body": "Marina merkezi, Tramvay JBR durağı karşısı, ücretsiz vale otoparkı, havuz, 7/24 spor salonu, 8 restoran, 24 saat resepsiyon.",
+      "source_url": "https://www.bayut.com/buildings/intercontinental-dubai-marina-dubai-marina/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 6,
+    "high_conf_count": 4,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

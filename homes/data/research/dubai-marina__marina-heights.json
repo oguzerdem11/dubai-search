@@ -1,0 +1,193 @@
+{
+  "building_name": "Marina Heights",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:51:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html",
+    "websearch_queries": [
+      "\"Marina Heights\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Heights\" reddit dubai apartment review",
+      "\"Marina Heights\" dubai expat forum review",
+      "\"Marina Heights\" \"site:youtube.com\" tour review",
+      "\"Marina Heights\" Dubai Marina maintenance management complaint",
+      "\"Marina Heights\" dubai living tenant review pros cons",
+      "\"Marina Heights\" Dubai Marina parking elevator noise",
+      "\"Marina Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Heights, Dubai Marina'nın girişinde, tramvayın hemen üstünde duran eski ama çok iyi bakımlı bir kule. Sakinler bu binayı Marina'nın en iyilerinden biri olarak anlatıyor: '5 yıldır buradayım, Marina'nın en iyi binalarından biri' diyor uzun süreli bir kiracı. Konum en güçlü yanı — Sheikh Zayed Yolu'na her iki yönde de çok kolay çıkış, Marina yürüyüş yoluna saniyeler, metro 6-8 dakika yürüme mesafesinde. Daireler geniş, ses ve sıcaklık yalıtımı iyi, iç tasarım sade ve temiz. Marina'nın en iyi donanımlı spor salonu ve gerçekten yüzülebilen uzun bir havuzu olduğu defalarca tekrarlanıyor.\n\nGüvenlik personeli güler yüzlü ve profesyonel olarak övülüyor, bina kapalı devre kamera ile 7/24 korunuyor, resepsiyon hizmeti mevcut. Bina kedi/köpek izinli. Otopark sakinler için kolay ama daire başına genelde bir yer veriliyor ve misafir otoparkı yok — bu tek belirgin eksik. Koku, böcek, hamamböceği veya küf konusunda bu binaya özel hiçbir şikâyet bulunamadı; sakinler tam tersine 'eski olmasına rağmen hep yeni ve temiz gibi' diyor.\n\nDikkat edilmesi gereken nokta gürültü: tramvay hattının binanın hemen altında olması ve geçmişte yapım çalışmaları bazı kiracılar tarafından gece gürültüsü olarak şikâyet edilmiş (örneğin gece 2'de tramvay ray temizliği). Genel olarak konum, bakım ve fiyat/performans açısından Marina'nın güçlü adaylarından biri.",
+  "overall_assessment": "Marina Heights, 2006'da Abdulsalam Al Rafi Group tarafından tamamlanmış 55 katlı, 380 daireli bir kule. PropertyFinder'da 4.4/5 (12 yorum), FlatReviews'da 4.4/5 (8 yorum) ile Marina'nın yüksek puanlı binalarından. Eski olmasına rağmen bakımı çok iyi, konumu (tramvay altta, Sheikh Zayed Yolu'na kolay çıkış, Marina yürüyüş yoluna yakın) öne çıkıyor. Geniş daireler, güçlü spor salonu ve uzun havuz, güler yüzlü güvenlik, pet izinli politika ve resepsiyon artıları. Tek belirgin eksikler: misafir otoparkı yok ve tramvay/yapım kaynaklı gece gürültüsü şikâyetleri. Koku/böcek konusunda bu binaya özel olumsuz kanıt yok.",
+  "developer": "Abdulsalam Al Rafi Group",
+  "year_completed": 2006,
+  "developer_year": "Abdulsalam Al Rafi Group (2006) — 55 kat, 380 daire, mimari danışman RMJM Dubai",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the parking is easy",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        },
+        {
+          "quote": "One parking slot per apartment, No guest parking",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        },
+        {
+          "quote": "Parking: Four basement floors; visitor parking outside building",
+          "source": "https://www.bayut.com/buildings/marina-heights-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly policy",
+          "source": "https://www.bayut.com/buildings/marina-heights-tower/"
+        },
+        {
+          "quote": "Pets allowed (October 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building though old, is extremely well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        },
+        {
+          "quote": "the maintenance is a big upside of the tower - it always feels like new and clean",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        },
+        {
+          "quote": "All public areas are always well maintained (July 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV; Concierge services",
+          "source": "https://www.bayut.com/buildings/marina-heights-tower/"
+        },
+        {
+          "quote": "Very secure building (July 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        },
+        {
+          "quote": "friendly security staff",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "seconds away from the Marina promenade ... unbeatable access to Sheikh Zayed road",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        },
+        {
+          "quote": "Great location with nearby shops, restaurants, and public transport",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+        },
+        {
+          "quote": "fantastic neighbors, people actually know each other, unlike the typical Dubai anonymous neighborhood",
+          "source": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Eski ama çok iyi bakımlı",
+      "body": "5 yıldır oturan bir kiracı binayı 'eski olmasına rağmen hep yeni ve temiz gibi' ve 'Marina'nın en iyi binalarından biri' olarak anlatıyor. Birden fazla yorumda bakım, temizlik ve güler yüzlü güvenlik övülüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Hem Bayut bina rehberi hem sakin yorumları binanın evcil hayvan izinli olduğunu belirtiyor.",
+      "source_url": "https://www.bayut.com/buildings/marina-heights-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Marina'nın en iyi spor salonu + uzun havuz",
+      "body": "Sakinler binanın Marina'daki en iyi donanımlı spor salonuna ve gerçekten yüzülebilen uzun bir havuza sahip olduğunu tekrar tekrar vurguluyor. Sauna ve jakuzi de mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Daire başına genelde tek otopark yeri veriliyor; misafir/ziyaretçi için bina içinde yer yok. Sakinler bunu eksik olarak belirtiyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Tramvay/yapım kaynaklı gece gürültüsü",
+      "body": "Tramvay hattı binanın hemen altında. Bazı kiracılar gece gürültüsünden (örn. gece 2'de tramvay ray temizliği) ve geçmiş yapım çalışmalarından şikâyet etmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3665/marina-heights-tower-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.0870418548584,
+    "lng": 55.14838409423828
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

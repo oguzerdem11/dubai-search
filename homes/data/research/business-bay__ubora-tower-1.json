@@ -1,0 +1,170 @@
+{
+  "building_name": "Ubora Tower 1",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:54:19Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-tower-1.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1",
+    "bayut_buildings": "https://www.bayut.com/buildings/ubora-tower-1/",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ubora_Towers",
+    "websearch_queries": [
+      "\"Ubora Tower 1\" Business Bay review smell pest cockroach mold",
+      "\"Ubora Tower 1\" reddit dubai apartment review",
+      "\"Ubora Tower 1\" dubai expat forum review",
+      "\"Ubora Tower 1\" \"site:youtube.com\" tour review",
+      "\"Ubora Tower 1\" Business Bay maintenance management complaint",
+      "\"Ubora Tower 1\" dubai living tenant review pros cons",
+      "\"Ubora Tower 1\" Business Bay parking elevator noise",
+      "\"Ubora Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": 3.6,
+    "staff_security": 4.2,
+    "gym_pool": 4.0,
+    "child_friendly": 4.4,
+    "peace_and_quiet": 3.8,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 3.8
+  },
+  "recommendation": "Ubora Tower 1, Business Bay'in merkezinde, Dubai Kanalı kıyısında 58 katlı bir kule. Sakinlerin bina hakkındaki görüşleri ikiye bölünmüş durumda. Olumlu yorum yazanlar binayı 'Business Bay'deki tüm binalara göre çok temiz ve sessiz', daireleri geniş ve kullanışlı, akıllı giriş sistemi ve güvenliği (7/24) iyi buluyor. Olumsuz tarafta ise bakım ve bina yönetimi en büyük şikayet konusu: bir sakin 'sürekli su sızıntısı, bozuk asansörler veya huzurunuzu kaçıran bir şeyler oluyor; binlerce kez bildiriyorsunuz ama umursamıyorlar' diyor.\n\nBir diğer önemli risk: binanın çevresindeki inşaat faaliyeti. Bir sakin 'binanın etrafında 3 gürültülü inşaat var, daire içi çok gürültülü' ve 'havuzun etrafında inşaat işçileri var, mahremiyetinizi bozuyor' demiş. Bu yorumlar birkaç yıllık olabilir; gezide bölgedeki inşaatın bitip bitmediği yerinde kontrol edilmeli.\n\nKoku, böcek veya küf ile ilgili doğrudan bir şikayet bulunamadı; ancak tekrarlayan su sızıntısı şikayeti küf riski açısından gezide kontrol edilmeli. Kedi/köpek izni konusunda hiçbir kaynakta net bilgi bulunamadı — bina yönetimine teyit ettirilmeli. Ayrıca bu bina iş yerine (Mazaya BB1, JLT) uzak bir konumda (Business Bay, JLT değil); ulaşım süresi ayrıca hesaplanmalı.",
+  "overall_assessment": "Merkezi konum ve geniş daireler artısı; bakım/yönetim zayıflığı, tekrarlayan su sızıntısı ve asansör arızaları ile çevre inşaat gürültüsü eksisi olan, görüşlerin kutuplaştığı orta seviye bir bina. Kedi/köpek politikası teyit edilemedi.",
+  "developer": "Bando C&E Ltd",
+  "year_completed": 2011,
+  "developer_year": "Bando C&E Ltd (2011) — inşaat Ekim 2006'da başladı, 2011'de tamamlandı. 58 kat. Kaynak: Wikipedia + Bayut.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Tenants get dedicated spaces for parking; finding guest parking might get tricky during peak hours.",
+          "source": "https://www.bayut.com/buildings/ubora-tower-1/"
+        },
+        {
+          "quote": "Misafir otoparkı (guest parking) puanı 3.8/5; trafik/otopark yoğun saatlerde zorlayıcı olabilir.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Hiçbir kaynakta koku, hamamböceği, böcek veya küf şikayeti bulunamadı.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+        },
+        {
+          "quote": "There is always leakage, broken elevators or something happening to take your peace. (Tekrarlayan su sızıntısı — küf riski açısından gezide kontrol edilmeli, doğrudan küf şikayeti yok.)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "CCTV security and guarded gates; visitor lobby services available.",
+          "source": "https://www.bayut.com/buildings/ubora-tower-1/"
+        },
+        {
+          "quote": "have nice security 24 hours ... smart access with good managements",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+        },
+        {
+          "quote": "Staff/Security puanı 4.2/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Inside building there r too many activities, quiet, around there r 24/7 super market and restaurants and the units r big and useful.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+        },
+        {
+          "quote": "One of the most central and vibrant locations of Dubai - plenty of restaurants, cafes and hotels; the Dubai Canal is great for evening walks.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+        },
+        {
+          "quote": "Ubora Towers sit right in Business Bay, close to Burj Khalifa and Dubai Mall, with pools, gym, retail outlets and cafes.",
+          "source": "https://uaecolumn.com/ubora-tower-dubai-united-arab-emirates/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "For families and bachelors it's ideal for being in the middle of the city, with Burj views.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+        },
+        {
+          "quote": "Business Bay is very work-driven but also quite residential; home to professionals and entrepreneurs with high-rise residential towers.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tekrarlayan su sızıntısı ve bozuk asansör",
+      "body": "Bir sakin 'sürekli su sızıntısı, bozuk asansörler' yaşandığını ve yönetimin 'binlerce kez bildirilmesine rağmen umursamadığını' belirtiyor. Bakım puanı 3.6/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-ubora-towers-ubora-tower-1"
+    },
+    {
+      "kind": "red",
+      "title": "Çevre inşaat gürültüsü ve havuz mahremiyeti",
+      "body": "Bir sakin 'binanın etrafında 3 gürültülü inşaat var, daire içi çok gürültülü' ve 'havuzun etrafında inşaat işçileri mahremiyeti bozuyor' demiş. Gezide inşaatın bitip bitmediği kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Temiz, sessiz bina + akıllı giriş ve 7/24 güvenlik",
+      "body": "Olumlu yorumlar binayı 'Business Bay'deki binalara göre çok temiz ve sessiz', geniş daireli, akıllı giriş sistemli ve iyi güvenlikli buluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-ubora-towers-ubora-tower-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Merkezi, canlı konum",
+      "body": "Dubai Kanalı kıyısında, Burj Khalifa ve Dubai Mall'a yakın; 7/24 market, restoran ve kafelerle canlı bir bölge.",
+      "source_url": "https://uaecolumn.com/ubora-tower-dubai-united-arab-emirates/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.869,
+    "scores_mean": 3.8,
+    "pf_mean": 3.971,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 5,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.87 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=7 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

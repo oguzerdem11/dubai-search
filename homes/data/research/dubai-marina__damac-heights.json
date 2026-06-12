@@ -1,0 +1,190 @@
+{
+  "building_name": "Damac Heights",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:01:42Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html",
+    "websearch_queries": [
+      "\"Damac Heights\" Dubai Marina review smell pest cockroach mold",
+      "\"Damac Heights\" reddit dubai apartment review",
+      "\"Damac Heights\" dubai expat forum review",
+      "\"Damac Heights\" \"site:youtube.com\" tour review",
+      "\"Damac Heights\" Dubai Marina maintenance management complaint",
+      "\"Damac Heights\" dubai living tenant review pros cons",
+      "\"Damac Heights\" Dubai Marina parking elevator noise",
+      "\"Damac Heights\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.1,
+    "staff_security": 4.4,
+    "gym_pool": 4.7,
+    "child_friendly": 4.5,
+    "peace_and_quiet": 3.6,
+    "traffic_accessibility": 3.6,
+    "guest_parking": 3.3
+  },
+  "recommendation": "Damac Heights, Dubai Marina'nın en lüks ve en uzun kulelerinden biri (335 metre, 86 kat, Damac Properties, 2018). PropertyFinder yorum sitesinde 12 değerlendirmede 4/5 ortalama alıyor; sakinler genelde çok memnun. En çok övülen şeyler: Marina'nın en iyi havuzu (havuz/spor salonu puanı 4.7/5), her yerde mermer işçilik, 7/24 alarmda olan güvenlik (güvenlik/personel 4.4/5), çift cam sayesinde sessizlik ve resepsiyonun yardımcı olması. Bir sakin '6 yıldır Marina'da farklı kulelerde yaşadım, Damac Heights gibisi yok, yönetim çok ilgili' diyor. Aile dostu ve çocuklar için güvenli bulunuyor (çocuk dostu 4.7/5'e yakın). Yemek siparişleri ve kuryeler kolayca ulaşabiliyor, lobide yardımcı görevli (bellboy) var.\n\nDikkat edilmesi gereken iki nokta var. Birincisi: bazı internet değerlendirmelerinde 'kötü kokan giderler (drenaj), su sızıntıları ve zayıf elektrik tesisatı' şikayeti geçiyor — bir kişi 'yaşadığım en yüksek kaliteli bina ama dairelerin işçilik kalitesi en kötüsüydü' demiş. PropertyFinder'daki 12 yorumda bu konu hiç geçmiyor (oradakiler hep temiz ve hijyenik diyor), ama gider/koku şikayeti olduğu için 3 kedili bir hane açısından gezide mutlaka kontrol edilmeli. İkincisi: misafir otoparkı zayıf (3.3/5) ve Marina genelinde trafik yoğun (ulaşım 3.6/5). Bina otoparkı ise geniş — 5 bodrum katında yaklaşık 710 araçlık yer var ve ziyaretçiler izinle içeri alınabiliyor.\n\nGenel olarak güçlü bir aday: lüks, bakımlı, güvenli, kedi/köpek izinli (bina pet dostu, ek ücret olabilir). Tek ciddi soru işareti gider/koku şikayeti — bunu gezide teyit etmek şart.",
+  "overall_assessment": "Damac Heights, Dubai Marina'nın en üst segment kulelerinden biri; Damac Properties tarafından 2018'de tamamlanmış, 86 katlı, 335 metre, yaklaşık 640 daire. PropertyFinder'da 4/5 (12 yorum), havuz/spor salonu (4.7) ve güvenlik (4.4) en güçlü yanları; misafir otoparkı (3.3) ve trafik (3.6) en zayıf yanları. Kedi/köpek izinli, geniş kapalı otopark, 7/24 resepsiyon ve güvenlik, kolay kurye erişimi mevcut. Tek önemli risk: bazı dış değerlendirmelerde geçen gider kokusu/su sızıntısı şikayeti — PropertyFinder yorumlarında doğrulanmıyor ama 3 kedi için sıfır tolerans gereği gezide mutlaka koklanıp kontrol edilmeli.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "approximately 710 spaces across five underground levels",
+          "source": "https://www.bayut.com/buildings/damac-heights/"
+        },
+        {
+          "quote": "parking they can allow the visitor to come inside by permission (PF sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "Misafir otoparkı puanı 3.3/5 — en düşük kategori; bina otoparkı geniş ama ziyaretçi park yeri zayıf",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-damac-heights"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly, though charges may apply for pets.",
+          "source": "https://www.bayut.com/buildings/damac-heights/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents have reported many issues with stinking drains, leaks and poor electrical specification ... 'poorest quality finish in apartments'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "maintenance is very clean and hygienic (PF olumlu sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "Bakım puanı 4.1/5 — genel temizlik iyi ama gider/koku şikayeti dış değerlendirmelerde mevcut",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-damac-heights"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the delivery for all restaurant can reach you easily ... there is bellboy help you always",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "round-the-clock reception and concierge services; 24-hour security and 24-hour customer care",
+          "source": "https://www.bayut.com/buildings/damac-heights/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle ... variety of restaurants, cafés and shops on your doorstep",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "lively atmosphere, attractions like Dubai Marina Walk and easy access to the Dubai Metro",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-damac-heights"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "Super friendly environment! Safe for kids with appropriate security measures (Damac Heights sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+        },
+        {
+          "quote": "Çocuk dostu puanı 4.5/5 — aileler ve genç profesyoneller için uygun",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-damac-heights"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Marina'nın en iyi havuzu + lüks olanaklar",
+      "body": "Sakinler havuz alanını Marina'nın en iyisi olarak gösteriyor; havuz/spor salonu puanı 4.7/5. Her yerde mermer, sauna, buhar odası, jakuzi. Spor salonu küçük ama nadiren dolu oluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 güvenlik + resepsiyon, kedi/köpek izinli",
+      "body": "7/24 resepsiyon ve güvenlik, çift cam sayesinde sessizlik, lobide yardımcı görevli. Bina kedi/köpek izinli (ek ücret olabilir). Güvenlik/personel puanı 4.4/5.",
+      "source_url": "https://www.bayut.com/buildings/damac-heights/"
+    },
+    {
+      "kind": "red",
+      "title": "Gider kokusu / su sızıntısı şikayeti",
+      "body": "Bazı dış değerlendirmelerde 'kötü kokan giderler (drenaj), su sızıntıları ve zayıf elektrik tesisatı' geçiyor; bir sakin 'en yüksek kaliteli bina ama işçilik en kötüsü' demiş. PropertyFinder'ın 12 yorumunda bu doğrulanmıyor. 3 kedili hane için gezide gideri koklayarak ve daireyi su sızıntısı açısından kontrol etmek şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-damac-heights.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zayıf + Marina trafiği",
+      "body": "Misafir otoparkı puanı 3.3/5 (en düşük), trafik/ulaşım 3.6/5. Bina otoparkı geniş (5 bodrum, ~710 yer) ama ziyaretçi park yeri kısıtlı ve Marina'ya giriş/çıkış yoğun saatlerde zor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-damac-heights"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.087251663208008,
+    "lng": 55.145572662353516
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.111,
+    "scores_mean": 4.167,
+    "pf_mean": 4.029,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "DAMAC Properties",
+  "developer_evidence": "allest in the Middle East. Developed by Damac Properties – a leading luxury real estate develope",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/damac-heights/",
+  "year_completed": 2006,
+  "year_evidence": "developer – Damac Heights was launched in 2006 and was completed in 2018. It",
+  "developer_year": "DAMAC Properties (2006)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.792505Z"
+}

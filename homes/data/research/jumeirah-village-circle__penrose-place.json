@@ -1,0 +1,170 @@
+{
+  "building_name": "Penrose Place",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-penrose-place.html",
+    "websearch_queries": [
+      "\"Penrose Place\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Penrose Place\" reddit dubai apartment review",
+      "\"Penrose Place\" dubai expat forum review",
+      "\"Penrose Place\" \"site:youtube.com\" tour review",
+      "\"Penrose Place\" Jumeirah Village Circle maintenance management complaint",
+      "\"Penrose Place\" dubai living tenant review pros cons",
+      "\"Penrose Place\" Jumeirah Village Circle parking elevator noise",
+      "\"Penrose Place\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina hakkında bulunan yorumlar son derece olumsuz. TripAdvisor'da 5 üzerinden 1.0 puanla 3 ayrı sakin değerlendirmesi var ve hepsi 'sakın oturmayın' diyor. En ciddi sorun: binanın her yerinde hamamböceği istilası bildirilmiş (Mayıs 2024). Bunun yanında bakımın berbat olduğu, yönetimin mesajları sürekli görmezden geldiği, bozuk eşyaları (TV, fırın, ocak, klima, duş, perde) aylarca tamir etmediği yazılmış.\n\nDaha da rahatsız edici olan: bir sakin, nem sorununu çözmek için duvarlarına HABERSİZ benzin sürüldüğünü, üstelik evde küçük çocuk varken yapıldığını anlatıyor. Bir başkası havuz alanının iğrenç durumda olduğunu ve şikayetlere rağmen hiçbir işlem yapılmadığını söylüyor. Ocak 2026 tarihli yeni bir yorumda bina çevresinde gece geç saatlere kadar süren inşaat gürültüsünden ve başkaları yemek pişirince çalan yangın alarmının sabah 6:20'de bile uyandırdığından şikayet ediliyor.\n\nBu bina 3 kediniz ve sessiz/temiz bir yaşam arayışınız için yüksek riskli. Hamamböceği istilası tek başına eleyici bir sorun. Ayrıca JVC, Dubai Marina/JBR gibi canlı bir bölge değil; iş yerinize (Mazaya BB1, JLT) görece uzak. Eğer yine de değerlendirecekseniz, gezi sırasında mutfak/banyo drenajını koklayın, böcek izi arayın ve havuz alanını mutlaka görün.",
+  "overall_assessment": "JVC District 13'te yer alan 6 katlı orta yükseklikte bir bina. Geliştirici kaynaklarda çelişiyor (propsearch: Falgris Holding Ltd / 2021; PropertyFinder: Segrex Development / 2022). Bina bir kısım kanalda servisli/otel-daire olarak da kiralanıyor (Booking, Agoda kayıtları var). Bağımsız yorumlar ezici biçimde olumsuz: hamamböceği istilası, ihmal edilen bakım, görmezden gelen yönetim ve gürültü sorunları öne çıkıyor. Bu nedenle kullanıcının kriterleri (temizlik, sessizlik, 3 kedi) açısından yüksek riskli kabul edilmeli.",
+  "developer": "Falgris Holding Ltd (propsearch) / Segrex Development (PropertyFinder area-insights) — kaynaklar çelişiyor",
+  "year_completed": "2021-2022 (kaynaklar arası çelişki: propsearch 2021, PF 2022)",
+  "developer_year": "Falgris Holding Ltd veya Segrex Development (2021-2022) — kaynaklar çelişiyor, teyit gerekli",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "one basement level which is used for parking",
+          "source": "https://propsearch.ae/dubai/penrose-place"
+        },
+        {
+          "quote": "Residents of Penrose Place benefit from dedicated, covered parking spaces within the building; Visitor parking is available in designated areas",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        },
+        {
+          "quote": "The apartment features free private parking",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet policies in Penrose Place may vary depending on the property management's regulations. Prospective residents are encouraged to confirm the current pet policy with the building management",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Cockroach infestation throughout building (May 2024, 1/5 rating)",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "I had GASOLINE all over my walls last week to stop the damp — applied without consent near children",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "There is a cockroach infestation throughout the building",
+          "source": "https://www.tripadvisor.com/ShowUserReviews-g295424-d25753355-r1045670842-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Elegant lobby with concierge services",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        },
+        {
+          "quote": "Management jsut ignores messages and requests constantly",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere, making it a great place to live (4.8 rating)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        },
+        {
+          "quote": "Community praised for green and walkable qualities with a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        },
+        {
+          "quote": "traffic has gotten extremely bad and the exit is too narrow",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-penrose-place"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği istilası (binanın her yerinde)",
+      "body": "TripAdvisor'da Mayıs 2024 tarihli 1/5 puanlı yorumda binanın her yerinde hamamböceği istilası olduğu bildirilmiş. 3 kedi ve temizlik hassasiyeti için kesin eleyici risk.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim ve bakım berbat",
+      "body": "Sakinler yönetimin mesajları sürekli görmezden geldiğini, bozuk eşyaların (TV, fırın, ocak, klima, duş) aylarca tamir edilmediğini ve nem için duvarlara habersiz benzin sürüldüğünü (evde çocuk varken) yazıyor.",
+      "source_url": "https://www.tripadvisor.com/ShowUserReviews-g295424-d25753355-r1045670842-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü: gece inşaatı + hatalı yangın alarmı",
+      "body": "Ocak 2026 yorumunda gece geç saatlere kadar süren inşaat gürültüsü ve komşular yemek pişirince çalan, sabah 6:20'de bile uyandıran yangın alarmı şikayeti var.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Havuz alanı bakımsız",
+      "body": "Mart 2024 yorumunda havuz alanının iğrenç durumda olduğu ve şikayetlere rağmen hiçbir işlem yapılmadığı belirtilmiş.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d25753355-Reviews-Penrose_Place_Dubai_JVC-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05219078063965,
+    "lng": 55.21171188354492
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 2.75,
+    "scores_mean": 2.75,
+    "pf_mean": null,
+    "smell": 1,
+    "smell_red": false,
+    "non_smell_red_count": 4,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=1 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "building_name": "Shams (JBR) — \"Furnished 2BR High Floor Marina View\" ilanı",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T04:41:46Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-furnished-2br-high-floor-marina-view-jbr-shams.html",
+    "websearch_queries": [
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" reddit dubai apartment review",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" dubai expat forum review",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" \"site:youtube.com\" tour review",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" dubai living tenant review pros cons",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" Jumeirah Beach Residence parking elevator noise",
+      "\"Furnished 2BR | High Floor | Marina View | JBR Shams\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": 4.4,
+    "staff_security": 4.4,
+    "gym_pool": 4.8,
+    "child_friendly": 4.8,
+    "peace_and_quiet": 4.2,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.8
+  },
+  "recommendation": "Bu ilan aslında JBR'nin 'Shams' kümesindeki bir daire (ilan başlığı bina ismi gibi yazılmış). En kritik nokta: JBR sitesinde KESİN evcil hayvan yasağı var. Site sahipler birliği anayasası, dairede ve ortak alanlarda akvaryum dışında hiçbir hayvana izin vermiyor; bu kural sıkı uygulanıyor ve gevşetilmesi beklenmiyor (kaynaklar: Expat Echo Dubai, Emirates 24/7). 3 kediniz olduğu için bu bina sizin için uygun değil — yasak nedeniyle elenmesi gerekir.\n\nBina kalitesinin kendisi iyi: PropertyFinder yorum sitesinde 5 değerlendirme üzerinden 4.4/5 ortalama. Sakinler havuz, spor salonu (4.8/5), çocuk olanakları (4.8/5) ve bakımı (4.4/5) övüyor. 24/7 teslimatlı 3 market ve eczane site içinde. Koku/böcek/küf şikayetine rastlanmadı, bina temiz ve bakımlı görünüyor.\n\nEn çok şikayet edilen konu otopark: sakinler 'otopark en büyük sorun, neredeyse her zaman ücretli ve cezalar pahalı' diyor (misafir otoparkı puanı 3.8/5). Ayrıca bina çok canlı ve hareketli — 'müzik, yürüyen insanlar, teslimatlar, plaj hareketi' — sessizlik isteyene göre değil.",
+  "overall_assessment": "Shams (JBR) kaliteli ve bakımlı, plaj kenarında çok canlı bir bina; bina puanı 4.4/5 ve koku/böcek şikayeti yok. Ancak JBR sitesi genelinde anayasal düzeyde sıkı evcil hayvan yasağı var (akvaryum hariç), bu da 3 kedili haneniz için kesin eleyici. Otopark da pahalı ve sorunlu. Bina iyi olsa da pet yasağı nedeniyle uygun değil.",
+  "developer": "Dubai Properties",
+  "year_completed": 2009,
+  "developer_year": "Dubai Properties (2009) — JBR'nin Shams kümesi, master geliştirici Dubai Properties (Dubai Holding iştiraki).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+        },
+        {
+          "quote": "Misafir otoparkı puanı 3.8/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+        },
+        {
+          "quote": "Spacious parking in Shams with spaces allocated per apartment size.",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 0,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a pet-free community; an owner or resident shall not allow pets of any kind in their unit, save for aquariums (Co-Owners Association Constitution).",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "The no-pet policy in Dubai's upscale Jumeirah Beach Residence is strictly in effect and unlikely to be eased.",
+          "source": "https://www.emirates247.com/news/emirates/no-pet-policy-to-stay-at-dubai-s-jbr-2012-07-15-1.467193"
+        },
+        {
+          "quote": "JBR developed by Dubai Properties; residential apartments under Co-Owners Association rules.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Bakım puanı 4.4/5; site içinde tam donanımlı bakım ekibi mevcut.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+        },
+        {
+          "quote": "On-site maintenance staff; CCTV monitored; clean high-end lobby and cafeteria.",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Has gym, pool, 3 supermarkets and pharmacy with delivery service 24/7.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+        },
+        {
+          "quote": "High-end lobby for its guests with cafeteria services.",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Energetic and fun, not quiet — music, people walking by, deliveries, beach activity.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+        },
+        {
+          "quote": "JBR is a famous beachfront community with The Walk and The Beach; restaurants, shops and beaches at the doorstep.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Upscale beachfront residential community, 35 residential + 5 hotel towers, mixed international residents and tourists.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "Çocuk olanakları 4.8/5, kreş ve çocuk oyun alanı — aile dostu yapı.",
+          "source": "https://www.bayut.com/buildings/shams-jbr/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı — kesin eleyici (3 kedi)",
+      "body": "JBR sitesinde sahipler birliği anayasası akvaryum dışında hiçbir evcil hayvana izin vermiyor. Kural sıkı uygulanıyor ve gevşetilmesi beklenmiyor. 3 kediniz için bu bina kullanılamaz.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark pahalı ve sorunlu",
+      "body": "Sakinler otoparkın en büyük sorun olduğunu, neredeyse her zaman ücretli olduğunu ve ceza ücretlerinin yüksek olduğunu söylüyor. Misafir otoparkı puanı 3.8/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-shams-shams-1"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bina puanı ve olanaklar",
+      "body": "PropertyFinder'da 4.4/5 (5 yorum). Spor salonu/havuz 4.8/5, çocuk olanakları 4.8/5, bakım 4.4/5. Site içinde 7/24 teslimatlı 3 market, eczane, sauna, jakuzi, buhar odası.",
+      "source_url": "https://www.bayut.com/buildings/shams-jbr/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı, plaj kenarı konum",
+      "body": "JBR Walk ve The Beach plaj şeridi kapıda; restoran, mağaza ve plaj hareketi yoğun. Canlı bölge tercih edenler için ideal.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072742839005,
+    "lng": 55.131304264069
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.749,
+    "scores_mean": 3.333,
+    "pf_mean": 4.371,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 9,
+    "pf_review_count": 5,
+    "high_conf_count": 2,
+    "reason": "aggregate=3.75 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

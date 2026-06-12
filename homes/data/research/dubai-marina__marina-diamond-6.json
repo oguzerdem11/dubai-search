@@ -1,0 +1,185 @@
+{
+  "building_name": "Marina Diamond 6",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:18:57Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6",
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-diamond-6/",
+    "websearch_queries": [
+      "\"Marina Diamond 6\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Diamond 6\" reddit dubai apartment review",
+      "\"Marina Diamond 6\" dubai expat forum review",
+      "\"Marina Diamond 6\" \"site:youtube.com\" tour review",
+      "\"Marina Diamond 6\" Dubai Marina maintenance management complaint",
+      "\"Marina Diamond 6\" dubai living tenant review pros cons",
+      "\"Marina Diamond 6\" Dubai Marina parking elevator noise",
+      "\"Marina Diamond 6\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 3.9,
+    "staff_security": 4.4,
+    "gym_pool": 4.3,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": 4.1,
+    "guest_parking": 3.7
+  },
+  "recommendation": "Marina Diamond 6, Marina'nın orta yükseklikteki (20 katlı, 190 daire) uygun fiyatlı binalarından. Site puanı 5 üzerinden 4 (12 değerlendirme) ve sakinlerin en çok övdüğü iki şey: metro/tramvay durağına karşıdan karşıya yakınlık ve iyi durumdaki spor salonu + yüzme havuzu. 'Yaşanacak en iyi ve uygun fiyatlı binalardan', 'çok erişilebilir', 'iyi personel' yorumları öne çıkıyor. Marina Yürüyüş Yolu'na (Marina Walk) 100 metreden az.\n\nDikkat edilmesi gereken nokta: birden fazla sakin dairelerin küçük ve iç tasarımının zayıf olduğunu söylüyor ('çok küçük daireler ve yerleşim çok kötü'). Yani metrekare/oda yerleşimi gezide mutlaka kontrol edilmeli. Ayrıca Dubai Marina geneli için ortak şikayet trafik ve kış aylarındaki turist kalabalığı — bu binaya değil bölgeye ait.\n\nKoku/böcek açısından: bu bina için özel bir hamamböceği veya koku şikayeti BULUNAMADI. Aramalarda çıkan hamamböceği/küf şikayetleri komşu kuleler olan Marina Diamond 5 ve Marina Diamond 1'e ait (doğrulandı), Diamond 6'ya değil. Yine de bina bakım puanı 3.9 (orta) olduğundan, gezi sırasında koridor ve balkon gider/sifon kokusu bizzat kontrol edilmeli.",
+  "overall_assessment": "Metro ve tramvaya yapışık konumu, iyi havuz/spor salonu ve uygun fiyatıyla pratik bir Marina seçeneği; bina özelinde ciddi koku/böcek şikayeti yok, ancak daireler küçük ve yerleşimi zayıf olabilir, bakım puanı orta seviyede.",
+  "developer": "Diamond Investments LLC",
+  "year_completed": 2008,
+  "developer_year": "Diamond Investments LLC (2008) — 20 katlı, 190 daire; tasarım Al Ajmi.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "two floors dedicated to parking ... each apartment getting at least one parking space",
+          "source": "https://www.bayut.com/buildings/marina-diamond-6/"
+        },
+        {
+          "quote": "Guest Parking: 3.7/5 (bina puan ayrıntısı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6"
+        },
+        {
+          "quote": "parking with reserved spaces for all residents",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-6.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "neighborhood is described as mostly pet friendly",
+          "source": "https://flatreviews.com/dubai/reviews/30/dubai-marina-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Diamond 6 için özel koku/böcek şikayeti yok; site puanı 4/5, 'iyi personel' ve 'iyi bakımlı' yorumları",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+        },
+        {
+          "quote": "Most pest/smell complaints appear associated with Marina Diamond 5 and generic Marina Diamond units rather than Diamond 6",
+          "source": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+        },
+        {
+          "quote": "Maintenance: 3.9/5 (orta seviye bakım puanı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service",
+          "source": "https://www.bayut.com/buildings/marina-diamond-6/"
+        },
+        {
+          "quote": "Staff/Security: 4.4/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6"
+        },
+        {
+          "quote": "24-hour concierge ... state-of-the-art security system with CCTV cameras",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-6.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "next to metro station, easy accessibility. Walk to marina promenade anytime less thn 100mts",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+        },
+        {
+          "quote": "Right on Al Marsa Street, right across the Tram Station and Metro Station",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-diamonds-marina-diamond-6"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Metro ve tramvaya yapışık konum",
+      "body": "Bina Al Marsa Caddesi üzerinde, tramvay ve metro istasyonunun tam karşısında; Marina Yürüyüş Yolu'na 100 metreden az.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+    },
+    {
+      "kind": "green",
+      "title": "İyi havuz, spor salonu ve resepsiyon",
+      "body": "İki havuz (yetişkin + çocuk), iyi donanımlı spor salonu, sauna/buhar odası, 7/24 resepsiyon ve kapalı devre kamera güvenliği. Personel puanı 4.4/5.",
+      "source_url": "https://www.bayut.com/buildings/marina-diamond-6/"
+    },
+    {
+      "kind": "red",
+      "title": "Küçük daireler, zayıf iç yerleşim",
+      "body": "Birden fazla sakin dairelerin çok küçük ve yerleşiminin kötü olduğunu söylüyor — gezide metrekare ve oda planı kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-6.html"
+    },
+    {
+      "kind": "red",
+      "title": "Komşu kulelerde böcek geçmişi (bu binada değil)",
+      "body": "Marina Diamond 5 ve Diamond 1'de hamamböceği/küf şikayetleri var; Diamond 6'da doğrulanmış böyle bir şikayet yok ama aynı site içinde olduğu için gezide koridor/balkon gider kokusu bizzat kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3117/marina-diamond-1-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.080615997314453,
+    "lng": 55.145809173583984
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.032,
+    "scores_mean": 4.0,
+    "pf_mean": 4.08,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.03 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

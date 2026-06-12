@@ -1,0 +1,191 @@
+{
+  "building_name": "Cascades Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:17:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html",
+    "websearch_queries": [
+      "\"Cascades Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Cascades Tower\" reddit dubai apartment review",
+      "\"Cascades Tower\" dubai expat forum review",
+      "\"Cascades Tower\" \"site:youtube.com\" tour review",
+      "\"Cascades Tower\" Dubai Marina maintenance management complaint",
+      "\"Cascades Tower\" dubai living tenant review pros cons",
+      "\"Cascades Tower\" Dubai Marina parking elevator noise",
+      "\"Cascades Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "\nİki önemli dezavantaj var: Bina Sheikh Zayed Yolu'na çok yakın olduğu için bir sakin 'Balkonlarda ve havuz çevresinde yola yakınlık nedeniyle gürültülü olabiliyor' diyor. Ayrıca Marina'da olmasına rağmen su manzarası YOK ('marina üzerinde olmasına rağmen su manzarası sunmuyor') ve spor salonu küçük ('Spor salonu küçük tarafta, ancak bir antrenman için yeterli'). Bu yüzden manzara veya sessizlik öncelikse uygun değil.\n\nKoku, böcek, küf veya hamamböceği ile ilgili hiçbir şikayet hiçbir kaynakta bulunamadı; bina temiz ve iyi yönetilen olarak tanımlanıyor. Yine de Marina'nın genel nemi nedeniyle gezide drenajı ve mutfak altını kontrol etmek mantıklı. Kediler için bina pet-friendly (kedi/köpek izinli) olarak listeleniyor ancak spesifik kiracı deneyimi doğrulanamadı — sözleşme öncesi bina yönetimine teyit ettir.",
+  "overall_assessment": "Pet-friendly, yer altı otopark (üst+alt seviye), havuz, spor salonu (küçük), 7/24 resepsiyon mevcut.  Ana zayıf yanları: Sheikh Zayed Yolu'na yakınlık kaynaklı gürültü, su manzarasının olmaması ve küçük spor salonu.  Koku/böcek şikayeti yok.",
+  "developer": "Mustafa bin Abdul Latif Group",
+  "year_completed": 2006,
+  "developer_year": "Mustafa bin Abdul Latif Group (2006)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Upper and lower parking.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "underground parking with at least one space per unit",
+          "source": "https://www.bayut.com/buildings/the-cascades/"
+        },
+        {
+          "quote": "Building amenities include underground parking",
+          "source": "https://www.bayut.com/buildings/the-cascades/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building accommodates pets, as it is described as pet-friendly",
+          "source": "https://www.bayut.com/buildings/the-cascades/"
+        },
+        {
+          "quote": "Most units in Cascades Tower come with pet-friendly policies",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/properties-for-rent-dubai-marina-cascades-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very well maintained and very conveniently located. Highly recommend",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "On entering the building we felt a sense of calm, neat & friendly feel. Reasonably priced, well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "The guide contains no resident reviews, complaints, or reports regarding pests, odors, mold",
+          "source": "https://www.bayut.com/buildings/the-cascades/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "large lobby with a 24-hour front desk",
+          "source": "https://www.bayut.com/buildings/the-cascades/"
+        },
+        {
+          "quote": "Good security and friendly staff",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "Staff are loyal and long serving.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Next to the Metro. Short walk to Marina walk, mall and Jbr.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "situated within 50m of DMCC metro station",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Family friendly, neat & calm apartment",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        },
+        {
+          "quote": "Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "İyi bakım + sadık personel",
+      "body": "Sakinler binayı 'çok iyi bakımlı' ve personeli 'sadık, uzun yıllardır çalışan' olarak tanımlıyor. Güvenlik ve resepsiyon övülüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Metroya 50 metre",
+      "body": "DMCC metro istasyonunun 50 metre yakınında, Marina yürüyüş yolu ve Marina Mall yürüme mesafesinde — ulaşım çok kolay.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yola yakınlık kaynaklı gürültü",
+      "body": "Bir sakin: 'Balkonlarda ve havuz çevresinde yola (Sheikh Zayed Yolu) yakınlık nedeniyle gürültülü olabiliyor.' Sessizlik isteyen için risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Su manzarası yok + küçük spor salonu",
+      "body": "Marina'da olmasına rağmen su manzarası sunmuyor; spor salonu küçük ('sadece bir antrenmana yetecek kadar').",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cascades-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.072832107543945,
+    "lng": 55.13800811767578
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

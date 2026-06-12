@@ -1,0 +1,182 @@
+{
+  "building_name": "Marina Wharf 1",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html",
+    "websearch_queries": [
+      "\"Marina Wharf 1\" Dubai Marina review tenant maintenance pest",
+      "\"Marina Wharf 1\" Dubai developer year built completion tower",
+      "\"Marina Wharf 1\" reddit dubai apartment review pets parking",
+      "\"Marina Wharf 1\" Dubai pets cat dog policy concierge lobby reception"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-wharf-1/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1996/marina-wharf-resident-reviews"
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Wharf 1, Dubai Marina'nın deniz tarafında (JBR plajına 3 dakika yürüme) konumlanmış 29 katlı, 146 daireli bir bina. Sakinlerin geneli çok memnun: PropertyFinder yorum sitesinde 12 değerlendirme ortalaması 4,1/5. En çok övülen yanlar yeni ve modern spor salonu, palmiyelerle çevrili 'vaha gibi' havuz ve mangal (BBQ) alanı, Marina yürüyüş yoluna doğrudan çıkış, güleryüzlü güvenlik/personel ve binanın temizliği. Birkaç sakin 'Marina'da paranın karşılığını en iyi veren bina' diyor. Bina yönetimi sürekli iyileştirme yapıyor; squash kortu, basketbol potası, bilardo ve masa tenisi gibi olanaklar da eklenmiş.\n\nDikkat edilmesi gereken iki nokta var. Birincisi otopark: bir sakin (2014) bodrum otoparkının çok dar olduğunu, küçük araçların bile zorlandığını, çiziklere ve göçüklere yol açtığını yazmış. Misafir otoparkı konusunda çelişki var — bazı yorumlar 'misafire ayrılmış park yeri var' derken, başka bir sakin 'misafir otoparkı yok, zorluk yaşıyoruz' demiş. İkincisi, eski bir yorumda (2017) güvenlik personelinin kart unutulduğunda saygısız davrandığı şikayeti var; ancak daha yeni yorumlar personeli 'çok güleryüzlü' diye övüyor, yani durum düzelmiş olabilir.\n\nKoku, böcek, hamamböceği, küf veya drenaj sorunu hiçbir kaynakta (PropertyFinder, Bayut, FlatReviews) geçmiyor; tersine birden çok sakin binanın temiz tutulduğunu söylüyor. Bina kedi/köpek izinli. 3 kedili bir hane için temizlik ve pet politikası açısından olumlu görünüyor; geziye gidilirse otoparkın darlığı ve misafir park yeri durumu yerinde teyit edilmeli.",
+  "overall_assessment": "Marina Wharf 1, fiyat/performans açısından Dubai Marina'nın güçlü adaylarından. Deniz ve Marina yürüyüş yoluna doğrudan erişim, yeni spor salonu/havuz/mangal alanı, temiz bina ve güleryüzlü personel öne çıkıyor (PF 4,1/5, 12 yorum). Bina kedi/köpek izinli ve koku/böcek şikayeti yok. Ana zayıflık dar bodrum otoparkı ve misafir park yeri belirsizliği; bir eski güvenlik şikayeti yeni yorumlarda düzelmiş görünüyor.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered Parking in Wharf 1 Dubai Marina provides at least one space to every apartment.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-1/"
+        },
+        {
+          "quote": "basement parking is so narrow that it gets difficult for even a Yaris to enter ... scratches and even dents. No guest parking available.",
+          "source": "https://flatreviews.com/dubai/reviews/1996/marina-wharf-resident-reviews"
+        },
+        {
+          "quote": "Great location ... Challenge in guest parking",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Wharf 1 is a pet-friendly building. This means both cats and dogs are generally allowed.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-1/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the building is very clean. A super value for money",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        },
+        {
+          "quote": "Moderately maintained. It's kept clean and the maintenance guys are just a call away.",
+          "source": "https://flatreviews.com/dubai/reviews/1996/marina-wharf-resident-reviews"
+        },
+        {
+          "quote": "No pest/cockroach/mold complaints mentioned in the available content.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Both towers have grand lobbies that feature a front-desk with 24-hour guest services, comfortable sitting areas and intercom facilities.",
+          "source": "https://www.bayut.com/buildings/marina-wharf-1/"
+        },
+        {
+          "quote": "Super friendly security and staff.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the best location tower in marina next to the JBR beach direct access. Amazing view to the sea and marina.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        },
+        {
+          "quote": "I love the entrance from the Marina promenade, so easy to go walking or running! ... Easy access to the beach!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Plaja ve Marina yürüyüş yoluna doğrudan erişim",
+      "body": "JBR plajına 3 dakika yürüme; Marina promenadına bina girişinden doğrudan çıkış. Sakinler 'Marina'nın kalbinde, denizin yanında en iyi konum' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni spor salonu, havuz ve mangal alanı + sürekli iyileştirme",
+      "body": "Sakinler spor salonunu 'Marina'nın en iyilerinden, yeni ekipmanlı', havuzu palmiyelerle çevrili 'vaha gibi' diye övüyor. Squash kortu, basketbol, bilardo, masa tenisi de var. Yönetim sürekli iyileştirme yapıyor.",
+      "source_url": "https://www.bayut.com/buildings/marina-wharf-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli ve temiz bina",
+      "body": "Bina pet-friendly (kedi ve köpek izinli). Birden çok sakin binanın temiz tutulduğunu belirtiyor; koku/böcek/küf şikayeti hiçbir kaynakta yok.",
+      "source_url": "https://www.bayut.com/buildings/marina-wharf-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Dar bodrum otoparkı — araç çizik/göçük riski",
+      "body": "Bir sakin bodrum otoparkının çok dar olduğunu, küçük araçların bile zorlandığını, çizik ve göçüklere yol açtığını yazmış. Geziye gidilince park yeri genişliği yerinde ölçülmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1996/marina-wharf-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı belirsizliği",
+      "body": "Yorumlar çelişkili: bazıları 'misafire ayrılmış park yeri var' derken bir başkası 'misafir otoparkı yok' demiş. PF yorumunda da 'misafir otoparkında zorluk' notu var. Bina yönetimine teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-wharf-1.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2010,
+  "year_evidence": "Wharf was started in 2007 and completed in 2010. The architect of the project",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.829693Z"
+}

@@ -1,0 +1,174 @@
+{
+  "building_name": "Global Lake View (ilan başlığı 'Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included' olarak yanlış kaydedilmiş — gerçek bina Global Lake View, JLT Cluster E)",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-11T19:42:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-ready-to-move-2br-fully-furnished-global-lake-view-all-facilities-included.html",
+    "websearch_queries": [
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" reddit dubai apartment review",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" dubai expat forum review",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" \"site:youtube.com\" tour review",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" dubai living tenant review pros cons",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" Jumeirah Lake Towers parking elevator noise",
+      "\"Ready to Move 2BR | Fully Furnished | Global Lake View | All Facilities Included\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": 3.7,
+    "staff_security": 4.0,
+    "gym_pool": 3.9,
+    "child_friendly": 3.6,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 3.9,
+    "guest_parking": 3.5
+  },
+  "recommendation": "DİKKAT: Bu ilan başlığı sistemde yanlış 'bina adı' olarak kaydedilmiş. Başlık aslında bir ilanın reklam metni; gerçek bina Jumeirah Lake Towers'ın E kümesindeki Global Lake View kulesi (Nakheel yapımı, 2010). Aşağıdaki değerlendirme bu gerçek binaya aittir.\n\nSakinler binayı orta-iyi buluyor: PropertyFinder yorum sitesinde 11 değerlendirmeyle ortalama 3.8/5. Konum en güçlü yönü — metro kapının önünde, çevrede market/eczane ve göl yürüyüş yolu var, aile dostu ve kedi/köpek izinli bir topluluk. Otopark her daireye en az bir yer veriyor.\n\nEN BÜYÜK RİSK koku ve böcek: Bir sakin klima menfezlerinden gelen kanalizasyon kokusu ve sızıntı şikayeti (bir yıl süren sorun, 'uzak durun' uyarısı) yazmış; başka bir sakin de ilk haftada hamamböceği bulmuş. 3 kedili haneniz için bu kritik bir uyarı — gezide drenajı/klima menfezini koklamak ve bina yönetimine böcek ilaçlama geçmişini sormak şart. Yönetim şeffaflığı konusunda da şikayet var (ödenen olanakların kapalı olması).",
+  "overall_assessment": "Global Lake View (JLT Cluster E, Nakheel 2010), konumu güçlü orta segment bir bina; metro ve göle yakın, otopark her daireye dahil, kedi/köpek izinli. Ancak klima menfezlerinden kanalizasyon kokusu + sızıntı şikayeti ve erken dönem hamamböceği raporu, koku/böcek hassasiyeti yüksek bir hane için ciddi risk oluşturuyor; PF ortalaması 3.8/5 ile orta düzeyde.",
+  "developer": "Nakheel Properties",
+  "year_completed": 2010,
+  "developer_year": "Nakheel Properties (2010) — JLT Cluster E, 34 kat (+3 bodrum), WS Atkins mimari.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Every apartment is given at least one car parking space",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        },
+        {
+          "quote": "Guest Parking: 3.5/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Both reviewers rated own and guest parking at 5 stars",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "noted as part of a pet-friendly community with walking paths around lakes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Pets Policy: Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "leakages and sewer smell coming from AC vents, describing a year-long ordeal and cautioning others away",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "Finishing, found some cockroaches within the first week",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building offers concierge services with maintained lobby",
+          "source": "https://www.bayut.com/buildings/global-lake-view/"
+        },
+        {
+          "quote": "Staff/Security: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "excellent location, near all supermarkets, pharmacies and lake",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        },
+        {
+          "quote": "the metro is at your doorstep",
+          "source": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Society is friendly and co operative not like other JLT building. Very nice building for family",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Klima menfezinden kanalizasyon kokusu + sızıntı",
+      "body": "Bir sakin klima menfezlerinden gelen kanalizasyon kokusu ve su sızıntısını bir yıl boyunca çözdürememiş, başkalarına 'uzak durun' demiş. Gezide menfezi koklayın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+    },
+    {
+      "kind": "red",
+      "title": "Erken dönem hamamböceği",
+      "body": "Bir sakin taşındıktan sonra ilk hafta hamamböceği bulduğunu yazmış. 3 kedili hane için ilaçlama geçmişi sorulmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yönetim şeffaflığı",
+      "body": "Sakin, ödenen ama erişilemeyen olanaklardan ve 'ne zaman açık olduğunu asla bilemezsiniz' şeklinde yönetim şeffaflığı eksikliğinden şikayetçi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+    },
+    {
+      "kind": "green",
+      "title": "Metro ve göl kapının önünde",
+      "body": "Metro istasyonu, marketler, eczaneler ve göl yürüyüş yolu çok yakın; aile dostu ve kedi/köpek izinli topluluk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3001/global-lake-view-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Yakın dönemde bakım iyileşmesi",
+      "body": "Yeni yönetim şirketiyle bakım tepki süresinin büyük ölçüde iyileştiği ve binanın iyi durumda tutulduğu belirtiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-e-global-lake-view.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.803,
+    "scores_mean": 3.833,
+    "pf_mean": 3.757,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 11,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

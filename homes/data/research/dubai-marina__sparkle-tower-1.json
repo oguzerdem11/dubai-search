@@ -1,0 +1,202 @@
+{
+  "building_name": "Sparkle Tower 1",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:00:26Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sparkle-tower-1.html",
+    "websearch_queries": [
+      "\"Sparkle Tower 1\" Dubai Marina review smell pest cockroach mold",
+      "\"Sparkle Tower 1\" reddit dubai apartment review",
+      "\"Sparkle Tower 1\" dubai expat forum review",
+      "\"Sparkle Tower 1\" \"site:youtube.com\" tour review",
+      "\"Sparkle Tower 1\" Dubai Marina maintenance management complaint",
+      "\"Sparkle Tower 1\" dubai living tenant review pros cons",
+      "\"Sparkle Tower 1\" Dubai Marina parking elevator noise",
+      "\"Sparkle Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sparkle Tower 1, Dubai Marina'nın su kenarında, üzeri binlerce Swarovski kristaliyle kaplı 29 katlı bir lüks kulesi. Tebyan adlı firma yaptı, 2019'da tamamlandı — yani nispeten yeni ve bakımlı bir bina. Kısa süreli kiralama (tatil dairesi) yorumları ağırlıklı olduğu için bina hakkında uzun vadeli oturan kiracı yorumu az; bulunanlar genelde temizlikten, manzaradan ve resepsiyon personelinden memnun. Bir misafir 'kusursuz temiz, manzara muhteşem, personel harika' derken; bir başkası yangın alarmının her sabah çalması, klima ve gaz ocağı arızaları ve zayıf bina yönetiminden şikâyetçi olmuş. Bu olumsuz yorum tatil dairesi işletmecisine ait olabilir, bina yönetimini birebir yansıtmayabilir.\n\nEn kritik nokta: kedi/köpek durumu net değil ve çelişkili. Emlak sitesi Bayut bina kılavuzunda 'pet-friendly (kedi/köpek izinli) değil' yazıyor; buna karşılık tatil kiralama siteleri 'talep üzerine evcil hayvan kabul' diyor. Tatil kiralama izniyle uzun dönem kira sözleşmesindeki bina yönetim kuralı farklı şeyler olabilir. 3 kediniz için bu binayı düşünüyorsanız, sözleşme öncesi bina yönetimine (resepsiyon) kedi iznini MUTLAKA yazılı teyit ettirin — aksi halde risk yüksek.\n\nKoku/böcek konusunda binaya özel bir şikâyet kanıtı bulunamadı; ancak Marina kanalı boyunca nem yüksek olduğu için bölge genelinde hamamböceği riski var. Otopark (her daireye kapalı yer + vale), iki açık havuz + çatıda sonsuzluk havuzu, tam donanımlı spor salonu, sauna, 7/24 resepsiyon ve kapalı devre kamera güçlü yanları. Bina konumu metro, plaj ve Marina yürüyüş yoluna çok yakın.",
+  "overall_assessment": "Yeni (2019), bakımlı, olanakları zengin bir lüks bina; otopark, havuz, spor salonu ve 7/24 resepsiyon güçlü. Ancak uzun dönem oturan kiracı yorumu az ve evcil hayvan politikası çelişkili (Bayut 'izinli değil' diyor) — 3 kedi için sözleşme öncesi yazılı teyit şart. Bölge canlı ve ulaşımı kolay ama Marina trafiği ve nem kaynaklı böcek riski genel dezavantajlar.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: One covered space per unit; valet service available",
+          "source": "https://www.bayut.com/buildings/sparkle-tower-1/"
+        },
+        {
+          "quote": "Parking: Yes (confirmed in transaction details for individual units)",
+          "source": "https://propsearch.ae/dubai/sparkle-towers"
+        },
+        {
+          "quote": "Residents enjoy dedicated covered parking within Sparkle Towers, while visitors can utilize designated spaces outside the building.",
+          "source": "https://www.dubaimarinaresidence.com/dubai-marina-residence-project/Dubai-Marina/Sparkle-Towers-1775.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet Policy: Not pet-friendly",
+          "source": "https://www.bayut.com/buildings/sparkle-tower-1/"
+        },
+        {
+          "quote": "Pets are allowed on request with no extra charges.",
+          "source": "https://www.booking.com/hotel/ae/guesta-sparkle-tower-dubai-marina.html"
+        },
+        {
+          "quote": "one of the cons of living in Dubai Marina is that it is not a pet-friendly community in general",
+          "source": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "spotlessly clean throughout the building",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21194055-Reviews-Sparkle_Tower_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "cockroaches are the most frequent complaint from Marina residents ... humidity levels around the marina canal are consistently higher ... this moisture supports cockroach and ant activity in drainage areas",
+          "source": "https://www.pestcontrol.ae/pest-control-dubai-marina"
+        },
+        {
+          "quote": "No complaints about smell, pests, cockroaches, mold ... were documented in resident reviews",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-sparkle-towers-sparkle-tower-1"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour guest and concierge services are available",
+          "source": "https://www.bayut.com/buildings/sparkle-tower-1/"
+        },
+        {
+          "quote": "24-hour staff with CCTV surveillance",
+          "source": "https://www.bayut.com/buildings/sparkle-tower-1/"
+        },
+        {
+          "quote": "Dedicated residents' lounge; On-demand limousine service",
+          "source": "https://propsearch.ae/dubai/sparkle-towers"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-sparkle-towers-sparkle-tower-1"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle ... the sheer variety of restaurants, cafés and shops on your doorstep is hard to beat.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sparkle-tower-1.html"
+        },
+        {
+          "quote": "The building is opposite the marina and close to all restaurants and the sea.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d21194055-Reviews-Sparkle_Tower_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sparkle-tower-1.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-sparkle-towers-sparkle-tower-1"
+        },
+        {
+          "quote": "luxury towers, and lively atmosphere ... a perfect mix of modern living, dining, and entertainment",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-sparkle-tower-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili — kedi iznini teyit et",
+      "body": "Emlak sitesi Bayut bina kılavuzunda 'pet-friendly (kedi/köpek izinli) değil' yazıyor; tatil kiralama siteleri ise 'talep üzerine evcil hayvan kabul' diyor. 3 kedi için sözleşme öncesi bina yönetimine (resepsiyon) kedi iznini yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/sparkle-tower-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Tek olumsuz yorum: yangın alarmı + klima + gaz arızası",
+      "body": "Bir misafir 'korkunç konaklama' demiş: yangın alarmı her sabah sebepsiz çalmış, klima arızaları ve gaz ocağı sorunları olmuş, bina hizmeti/yönetimi zayıf. Bu yorum tatil dairesi işletmecisine ait olabilir, bina yönetimini birebir yansıtmayabilir.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21194055-Reviews-Sparkle_Tower_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve olanakları zengin lüks bina",
+      "body": "2019'da Tebyan tarafından tamamlandı (7 yıllık). Her daireye kapalı otopark + vale, iki açık havuz + çatıda sonsuzluk havuzu, tam donanımlı spor salonu, sauna/jakuzi, 7/24 resepsiyon, kapalı devre kamera, merkezi soğutma. Cephe Swarovski kristalleriyle kaplı.",
+      "source_url": "https://www.bayut.com/buildings/sparkle-tower-1/"
+    },
+    {
+      "kind": "green",
+      "title": "Temizlik ve personel olumlu yorumlanmış",
+      "body": "Bir kiracı 'bina baştan aşağı kusursuz temiz, Marina manzarası muhteşem, personel harika' demiş.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d21194055-Reviews-Sparkle_Tower_Residence-Dubai_Emirate_of_Dubai.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071483612060547,
+    "lng": 55.13209915161133
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "community developed by master developer Emaar Properties. Spanning across 50 million sq. ft. are",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/sparkle-tower-1/",
+  "year_completed": 2019,
+  "year_evidence": "ruction commenced in 2014 and completed in 2019 while handover also began wit",
+  "developer_year": "Emaar Properties (2019)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.842037Z"
+}

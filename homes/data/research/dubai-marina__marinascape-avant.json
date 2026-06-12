@@ -1,0 +1,189 @@
+{
+  "building_name": "Marinascape Avant",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T09:29:12Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-avant.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-marinascape-marinascape-avant",
+    "bayut_buildings": "https://www.bayut.com/buildings/marinascape-avant/",
+    "propsearch": "https://propsearch.ae/dubai/trident-marinascape",
+    "wikipedia": "https://en.wikipedia.org/wiki/MarinaScape",
+    "websearch_queries": [
+      "\"Marinascape Avant\" Dubai Marina review smell pest cockroach mold",
+      "\"Marinascape Avant\" reddit dubai apartment review",
+      "\"Marinascape Avant\" dubai expat forum review",
+      "\"Marinascape Avant\" \"site:youtube.com\" tour review",
+      "\"Marinascape Avant\" Dubai Marina maintenance management complaint",
+      "\"Marinascape Avant\" dubai living tenant review pros cons",
+      "\"Marinascape Avant\" Dubai Marina parking elevator noise",
+      "\"Marinascape Avant\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 5.0,
+    "gym_pool": 5.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 1.0
+  },
+  "recommendation": "Marinascape Avant, Trident firmasının 2008-2009'da bitirdiği, denize sıfır küçük ve butik bir kule (sadece 26 kat, 80 daire artı 2 çatı katı). PropertyFinder yorum sitesinde tek bir değerlendirme var ve genel puanı 4,3/5 — yani sakin geri bildirimi çok sınırlı, kesin yargı için yeterli yorum yok. Var olan puanlar güvenlik, havuz/spor salonu, çocuk dostu olma ve sessizlik açısından 5/5 ile çok iyi görünüyor; bakım 4/5 ile iyi.\n\nİki net uyarı var. Birincisi: misafir otoparkı puanı 1/5, yani eve gelen misafirleriniz araç park edecek yer bulamaz (her dairenin kendi kapalı park yeri var ama misafir için yok). İkincisi: bir sakin bina yönetiminden şikayetçi — 'Bina yönetimi ve personeli berbat, her iş çok uzun sürüyor' demiş; aynı kişi güvenlik ekibini ise çok iyi bulmuş. Spor salonundaki bazı makinelerin bozuk olduğu da belirtilmiş.\n\nİyi yanı: kedi/köpek izinli bir bina, her daireye ayrılmış kapalı otopark, yedek güçle çalışan 3 hızlı asansör, kapalı devre kamera, sonsuzluk havuzu, sauna ve yat kulübü gibi olanaklar var. Koku, böcek veya hamamböceği ile ilgili binaya özel hiçbir şikayet bulunamadı — ancak Dubai Marina genelinde nemli aylarda hamamböceği bilinen bir risk, geziye gidince mutfak ve banyo drenajını koklamakta fayda var.",
+  "overall_assessment": "Trident'in 2008-2009'da tamamladığı butik bir Marina kulesi. Sakin yorumu çok az (PF'de tek yorum, 4,3/5) bu yüzden güçlü bir yargı kurmak zor. Olumlu sinyaller: güvenlik, havuz, sessizlik puanları yüksek; kedi/köpek izinli; her daireye kapalı otopark. Olumsuz sinyaller: misafir otoparkı yok (1/5) ve bir sakin bina yönetiminin yavaş/kötü olduğundan şikayetçi. Koku/böcek konusunda binaya özel kanıt yok.",
+  "developer": "Trident International Holdings",
+  "year_completed": 2009,
+  "developer_year": "Trident International Holdings (2008-2009). 26 katlı, 104 m, 80 daire + 2 çatı katı. Marinascape kompleksinin daha kısa kulesi (diğeri Oceanic Tower).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Reserved car parks for each unit; covered parking that provides parking space to every apartment as per its size.",
+          "source": "https://propsearch.ae/dubai/trident-marinascape"
+        },
+        {
+          "quote": "Underground parking is available for residents.",
+          "source": "https://www.bayut.com/buildings/marinascape-avant/"
+        },
+        {
+          "quote": "Guest Parking: 1.0/5 — there is no guest parking in the building.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-marinascape-marinascape-avant"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The tower is a pet-friendly residence.",
+          "source": "https://www.bayut.com/buildings/marinascape-avant/"
+        },
+        {
+          "quote": "Marinascape Avant is a pet-friendly residence.",
+          "source": "https://arabmls.org/marinascape-avant-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel koku/böcek/küf şikayeti bulunamadı (PF, Bayut, propsearch yorumlarında yok).",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-marinascape-marinascape-avant"
+        },
+        {
+          "quote": "Cockroaches are the most frequent complaint from Marina residents (genel bölge riski, binaya özel değil).",
+          "source": "https://www.pestcontrol.ae/pest-control-dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff/Security: 5.0/5.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-marinascape-marinascape-avant"
+        },
+        {
+          "quote": "24-hour maintenance, CCTV, three high speed elevators.",
+          "source": "https://propsearch.ae/dubai/trident-marinascape"
+        },
+        {
+          "quote": "The security team is described as really good.",
+          "source": "https://www.bayut.com/buildings/marinascape/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-avant.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. There's always energy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-avant.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-avant.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-avant.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina kedi/köpek izinli olarak tanıtılıyor (Bayut ve ARAB MLS teyitli). 3 kedi için uygun olabilir, geziye gidince bina yönetimine yazılı teyit ettirin.",
+      "source_url": "https://www.bayut.com/buildings/marinascape-avant/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark",
+      "body": "Her dairenin kendi ayrılmış kapalı park yeri var; yedek güçle çalışan 3 hızlı asansör ve kapalı devre kamera mevcut.",
+      "source_url": "https://propsearch.ae/dubai/trident-marinascape"
+    },
+    {
+      "kind": "red",
+      "title": "Bina yönetimi yavaş (sakin şikayeti)",
+      "body": "Bir sakin: 'Bina yönetimi ve personeli berbat, her iş çok uzun sürüyor.' Aynı kişi güvenlik ekibini iyi bulmuş. Bakım taleplerinin ne kadar sürdüğünü geziye gidince sorun.",
+      "source_url": "https://www.bayut.com/buildings/marinascape/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "PF misafir otoparkı puanı 1/5. Eve gelen misafirler araç park edemez; çevredeki ücretli/sokak parkına bağımlı.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-trident-marinascape-marinascape-avant"
+    },
+    {
+      "kind": "green",
+      "title": "Zengin olanaklar",
+      "body": "Sonsuzluk havuzu, sauna, sıcaklık kontrollü iç havuz, squash kortu, bilardo, yat kulübü, çocuk oyun alanı. PF'de havuz/spor salonu puanı 5/5 (ancak salonda bazı makineler bozuk denmiş).",
+      "source_url": "https://www.bayut.com/buildings/marinascape-avant/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083145141601562,
+    "lng": 55.1468391418457
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.214,
+    "scores_mean": 4.167,
+    "pf_mean": 4.286,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 5,
+    "pf_review_count": 1,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.21 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=5 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

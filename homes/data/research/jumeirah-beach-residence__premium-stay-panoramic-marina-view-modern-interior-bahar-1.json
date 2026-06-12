@@ -1,0 +1,189 @@
+{
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-11T04:42:07Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-premium-stay-panoramic-marina-view-modern-interior-bahar-1.html",
+    "websearch_queries": [
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" reddit dubai apartment review",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" dubai expat forum review",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" \"site:youtube.com\" tour review",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" Jumeirah Beach Residence maintenance management complaint",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" dubai living tenant review pros cons",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" Jumeirah Beach Residence parking elevator noise",
+      "\"**Premium Stay** | Panoramic Marina View, Modern Interior | Bahar 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": 4.2,
+    "staff_security": 4.3,
+    "gym_pool": 3.8,
+    "child_friendly": 4.5,
+    "peace_and_quiet": 3.8,
+    "traffic_accessibility": 2.8,
+    "guest_parking": 2.8
+  },
+  "recommendation": "Bahar 1, JBR'nin (deniz kenarı, The Walk yürüyüş yolu) 52 katlı kulelerinden biri. Dubai Properties Group yapımı, 2007'de tamamlanmış. Site puanı 3,7/5 (5 değerlendirme). Konum ve yaşam canlılığı en güçlü yanı: deniz, plaj, onlarca restoran ayağının altında. Çocuk dostu puanı yüksek (4,5/5), bakım ve güvenlik puanları da iyi (4,2 ve 4,3).\n\nEn büyük zayıflık otopark ve trafik. Sakinler diyor ki: 'Otopark en büyük sorun, neredeyse her yer ücretli ve cezalar pahalı.' Misafir otoparkı binada YOK; her daireye en az bir kapalı park yeri var. Bölge hafta sonu ve yoğun saatlerde çok kalabalıklaşıyor, trafik puanı düşük (2,8/5).\n\nKoku/böcek konusunda dikkat: bina özelinde net şikayet bulunamadı ama JBR genelinde sakinler ağır kanalizasyon kokusu ('7am ve 7pm dayanılmaz lağım kokusu', 'çatlamış iç kanalizasyon boruları') ve nem/eski drenaj kaynaklı hamamböceği problemi bildiriyor. Gezi sırasında bu mutlaka yerinde test edilmeli. Kedi/köpek politikası bina için doğrulanamadı — JBR genelinde kısıtlı sinyaller var, yönetime bizzat sorulmalı.",
+  "overall_assessment": "Bahar 1, konum ve canlılık açısından JBR'nin en iyi noktalarından biri; bakım ve güvenlik puanları tatmin edici, çocuklu aileler için uygun. Ancak otopark sıkıntısı, trafik yoğunluğu ve JBR genelinde raporlanan kanalizasyon kokusu/böcek riski ciddi çekinceler. Bina özelinde koku şikayeti bulunamadı ama bölge sinyali güçlü olduğundan gezide drenaj ve koku mutlaka denetlenmeli; kedi politikası yönetime teyit ettirilmeli.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group (2007)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Secured parking with at least one slot per unit. There is no visitors' parking in the building.",
+          "source": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Guest Parking: 2.8/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "no pets allowed",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Pets Policy: Not mentioned (Bahar 1 özelinde doğrulanamadı)",
+          "source": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "unbearable stench of sewage - 7am and 7pm...thick vile stench; cracked internal sewage pipes",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Cockroaches are a common problem in JBR, entering through older drainage systems.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "Maintenance: 4.2/5 (bina özelinde net koku/böcek şikayeti bulunamadı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services to its residents",
+          "source": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Staff/Security: 4.3/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Jumeirah Beach Residence is a great place to live by the beach. It has nice views, many restaurants, and a fun atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        },
+        {
+          "quote": "energetic and fun, not quiet, with constant activity",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        },
+        {
+          "quote": "The closest bus station is Jumeirah Beach Residence Station 1, reachable within 2 minutes on foot.",
+          "source": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Child Friendly: 4.5/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+        },
+        {
+          "quote": "Residents span multiple nationalities (Australian, British, Dutch, Jordanian, Egyptian, Canadian, Indian, Colombian, South African) with varying family structures.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Deniz kenarı + canlı yaşam",
+      "body": "JBR The Walk üzerinde; plaj, restoranlar, tramvay/otobüs 2 dk yürüme. Canlılık puanı en yüksek kriter.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+    },
+    {
+      "kind": "green",
+      "title": "Bakım ve güvenlik iyi",
+      "body": "Site puanına göre bakım 4,2/5, personel/güvenlik 4,3/5. 7/24 resepsiyon ve güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok + bölge otopark sorunlu",
+      "body": "Binada misafir park yeri yok; her daireye 1 kapalı yer var. Bölgede otopark ücretli ve pahalı, misafir otopark puanı 2,8/5.",
+      "source_url": "https://www.bayut.com/buildings/bahar-1-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "JBR genelinde kanalizasyon kokusu / böcek riski",
+      "body": "Bölge sakinleri ağır lağım kokusu ve çatlak kanalizasyon borusu bildiriyor; eski drenaj nedeniyle hamamböceği JBR'de yaygın. Bina özelinde net şikayet yok ama gezide drenaj/koku mutlaka kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Trafik yoğun",
+      "body": "Hafta sonu ve yoğun saatlerde bölge tıkanıyor; ulaşım/trafik puanı 2,8/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-1"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077203,
+    "lng": 55.13566
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.597,
+    "scores_mean": 3.5,
+    "pf_mean": 3.743,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 5,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

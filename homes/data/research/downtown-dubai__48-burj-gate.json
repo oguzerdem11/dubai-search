@@ -1,0 +1,166 @@
+{
+  "building_name": "48 Burj Gate",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:38:36Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html",
+    "websearch_queries": [
+      "\"48 Burj gate\" Downtown Dubai review smell pest cockroach mold",
+      "\"48 Burj gate\" reddit dubai apartment review",
+      "\"48 Burj gate\" dubai expat forum review",
+      "\"48 Burj gate\" \"site:youtube.com\" tour review",
+      "\"48 Burj gate\" Downtown Dubai maintenance management complaint",
+      "\"48 Burj gate\" dubai living tenant review pros cons",
+      "\"48 Burj gate\" Downtown Dubai parking elevator noise",
+      "\"48 Burj gate\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 9
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 4.7,
+    "gym_pool": 3.7,
+    "child_friendly": 4.7,
+    "peace_and_quiet": 4.3,
+    "traffic_accessibility": 4.3,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Burj Khalifa ve Dubai Mall'un tam yanında, metro istasyonunun karşısında, üst segment bir kule. Sakinler binayı çok temiz buluyor, paylaşımlı daire yok ve alt kattaki Sofitel otelinin havuz/spor olanaklarını indirimli kullanabiliyorlar. Yorum sitesinde (PropertyFinder) 9 değerlendirme ortalaması 4.4/5; bakım puanı 5/5 ile çok güçlü, resepsiyon ve güvenlik personeli övülüyor. Koku, küf, hamamböceği ya da drenaj şikayetine hiçbir kaynakta rastlanmadı — bu, 3 kedili bir hane için olumlu bir sinyal.\n\n\nKedi/köpek izni Bayut bina rehberinde 'pet-friendly' olarak geçiyor ama bunu tek ve genel bir kaynak söylüyor; bina yönetimine doğrudan teyit ettirilmeli. Geziye gidilirse: kaçıncı katın boşalacağını, kedi izni için yönetimin yazılı kuralını, otopark katını ve aylık ödeme planını sorun.",
+  "overall_assessment": "48 Burj Gate, Downtown Dubai'nin merkezinde, Sofitel oteliyle aynı kompleksi paylaşan üst segment bir konut kulesi; bakım, temizlik ve güvenlik tarafında güçlü (PF 4. 4/5, bakım 5/5), koku/böcek şikayeti yok, 8 katlı kapalı otoparkı ve resepsiyon hizmeti var.",
+  "developer": "Tanmeya National Development & Real Estate Investment",
+  "year_completed": 2014,
+  "developer_year": "Tanmeya National Development & Real Estate Investment (2014) — inşaat 2008'de başladı, Şubat 2014'te tamamlandı; 182 daire, ~48-51 kat.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are eight levels of covered parking in 48 Burj Gate for residents.",
+          "source": "https://www.bayut.com/buildings/48-burj-gate/"
+        },
+        {
+          "quote": "Guest Parking: 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-place-48-burj-gate"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/48-burj-gate/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very clean, no shared apartments, you can use Sofitel facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html"
+        },
+        {
+          "quote": "Maintenance: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-place-48-burj-gate"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Tenants praise the great concierge and reception services.",
+          "source": "https://www.bayut.com/buildings/48-burj-gate/"
+        },
+        {
+          "quote": "Very good staffs, wonderful place.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html"
+        },
+        {
+          "quote": "Staff/Security: 4.7/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-place-48-burj-gate"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Downtown Dubai is the city's pulsating heart, offering an upscale, cosmopolitan lifestyle in the center of it all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html"
+        },
+        {
+          "quote": "Premium urban lifestyle with easy access to the Burj Khalifa, Dubai Mall and a variety of restaurants & cafes.",
+          "source": "https://www.bayut.com/buildings/48-burj-gate/"
+        },
+        {
+          "quote": "Directly opposite the Dubai Mall/Burj Khalifa Metro Station.",
+          "source": "https://www.bayut.com/buildings/48-burj-gate/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The area is vibrant and perfect for both families and professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html"
+        },
+        {
+          "quote": "Premium apartments with spectacular Burj Khalifa views... ideal for those who value luxury and city-center living.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-place-48-burj-gate"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Bakım ve temizlik çok güçlü, koku/böcek şikayeti yok",
+      "body": "Yorum sitesinde bakım 5/5; sakinler binayı 'çok temiz, paylaşımlı daire yok' diye tanımlıyor. Hamamböceği, küf, koku veya drenaj sorununa hiçbir kaynakta rastlanmadı — 3 kedili hane için olumlu.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/downtown-dubai-burj-place-48-burj-gate"
+    },
+    {
+      "kind": "green",
+      "title": "Sofitel otel olanakları ve resepsiyon hizmeti",
+      "body": "Sakinler alt kattaki Sofitel'in havuz/spa olanaklarını indirimli kullanabiliyor; resepsiyon ve güvenlik personeli övülüyor. 8 katlı kapalı otopark mevcut.",
+      "source_url": "https://www.bayut.com/buildings/48-burj-gate/"
+    },
+    {
+      "kind": "red",
+      "title": "Spor salonu zayıf, hedef bölge dışında",
+      "body": "Birden fazla sakin spor salonunu 'çok zayıf' buluyor (havuz güzel). Ayrıca konum Downtown Dubai — hedeflenen Dubai Marina/JBR/Bluewaters dışında ve işe (JLT) daha uzak.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-48-burj-gate.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.254,
+    "scores_mean": 4.167,
+    "pf_mean": 4.386,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 11,
+    "pf_review_count": 9,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.25 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

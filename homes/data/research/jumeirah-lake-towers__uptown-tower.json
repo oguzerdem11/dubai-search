@@ -1,0 +1,155 @@
+{
+  "building_name": "Uptown Tower",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T17:41:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-uptown-tower.html",
+    "websearch_queries": [
+      "\"Uptown Tower\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Uptown Tower\" reddit dubai apartment review",
+      "\"Uptown Tower\" dubai expat forum review",
+      "\"Uptown Tower\" \"site:youtube.com\" tour review",
+      "\"Uptown Tower\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Uptown Tower\" dubai living tenant review pros cons",
+      "\"Uptown Tower\" Jumeirah Lake Towers parking elevator noise",
+      "\"Uptown Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina 2023 yılında açılmış, çok yeni ve son derece lüks bir kule. Accor otel grubunun 'SO/' markasıyla işletiliyor; en üst 28 katı 227 markalı daireden oluşuyor ve aynı binada 5 yıldızlı bir otel de var. Henüz çok yeni olduğu için PropertyFinder yorum sitesinde tek bir sakin değerlendirmesi bile yok — yani gerçek oturanların deneyimi hakkında elimizde kanıt bulunmuyor. Koku, böcek, bakım gibi konularda ne olumlu ne olumsuz bir veri var; bina yeni ve profesyonel otel yönetimiyle çalıştığı için sorun beklenmez ama bu doğrulanmış değil.\n\n",
+  "overall_assessment": "Uptown Tower, DMCC tarafından geliştirilen ve Accor'un SO/ markasıyla işletilen, 2023'te tamamlanmış 78 katlı ultra-lüks bir karma kule (otel + markalı daireler + ofis).  Olanakları üst düzey (havuz, spa, spor salonu, 7/24 resepsiyon, sinema, çocuk kulübü) ve konumu Uptown Dubai'nin canlı merkezinde.",
+  "developer_year": "DMCC (Dubai Multi Commodities Centre)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Most apartments come with covered parking, security, and access to shared amenities such as a gym and pool",
+          "source": "https://www.bayut.com/mybayut/uptown-jlt/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "completed and ready for leasing and booking commercial and residential units (2023) — no resident complaints about smell, mold or pests found in any source",
+          "source": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services",
+          "source": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+        },
+        {
+          "quote": "188 luxury hotel rooms and suites... operated by Accor Hotels (SO/ Uptown Dubai brand)",
+          "source": "https://propsearch.ae/dubai/uptown-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "a two-level central plaza on the podium with coffee shops, restaurants, retail spaces and entertainment zones",
+          "source": "https://propsearch.ae/dubai/uptown-tower"
+        },
+        {
+          "quote": "JLT is extremely well connected, where you can walk, cycle or use the metro to get to your destination",
+          "source": "https://www.bayut.com/mybayut/uptown-jlt/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "227 ultra-exclusive SO/ Uptown Dubai Residences... offering unparalleled luxury",
+          "source": "https://uptowndubai.ae/en/uptown-tower"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hiç sakin yorumu yok",
+      "body": "Bina 2023'te açıldığı için PropertyFinder yorum sayfası mevcut değil (404); koku/böcek/bakım hakkında gerçek oturan deneyimi doğrulanamıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-uptown-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Üst düzey olanaklar + 7/24 resepsiyon",
+      "body": "Havuz, spa, spor salonu, sinema, çocuk kulübü, ortak çalışma alanları ve 24 saat resepsiyon. Accor otel standardında yönetim.",
+      "source_url": "https://www.bayut.com/mybayut/uptown-tower-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı merkezi konum",
+      "body": "Uptown Dubai'nin restoran/mağaza dolu meydanı, Sheikh Zayed Yolu'na yakın, metro ve yürüyüş bağlantıları güçlü.",
+      "source_url": "https://propsearch.ae/dubai/uptown-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060768127441406,
+    "lng": 55.14122009277344
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.4,
+    "scores_mean": 4.4,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.40 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "DMCC (Dubai Multi Commodities Centre)",
+  "merge_history": [
+    {
+      "ts": "2026-06-11T14:16:29.246699Z",
+      "source": "merge_developer_year.py",
+      "external_source": "phase3",
+      "confidence": "med"
+    }
+  ],
+  "verified_dev_year": true,
+  "developer_evidence": "Uptown Tower developed by Dubai Multi Commodities Centre (DMCC), designed by Adrian Smith + Gordon Gill, built by Six Construct (BESIX Group)",
+  "developer_source_url": "https://en.wikipedia.org/wiki/Uptown_Dubai",
+  "year_completed": 2023
+}

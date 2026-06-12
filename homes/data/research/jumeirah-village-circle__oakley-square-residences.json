@@ -1,0 +1,170 @@
+{
+  "building_name": "Oakley Square Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:51:59Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oakley-square-residences.html",
+    "websearch_queries": [
+      "\"Oakley Square Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Oakley Square Residences\" reddit dubai apartment review",
+      "\"Oakley Square Residences\" dubai expat forum review",
+      "\"Oakley Square Residences\" \"site:youtube.com\" tour review",
+      "\"Oakley Square Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Oakley Square Residences\" dubai living tenant review pros cons",
+      "\"Oakley Square Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Oakley Square Residences\" dubai marina jbr review long term"
+    ],
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences",
+    "propsearch": "https://propsearch.ae/dubai/oakley-square-residences",
+    "ellington": "https://ellingtonproperties.ae/en/property-for-sale/oakley-square-residences-jumeirah-village-circle"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina 2023 sonunda tamamlanmış yeni bir proje. Yapan firma Ellington Properties (SOL Properties ortaklığıyla) — Dubai'de kaliteli işçiliğiyle bilinen bir geliştirici. 5 katlı, 269 daireli alçak bir bina; her daireye 1 kapalı otopark düşüyor. Olanaklar zengin: havuz, tam donanımlı spor salonu, sinema odası, çocuk oyun alanı, padel kortu, bisiklet deposu ve elektrikli araç şarjı var.\n\nBina çok yeni olduğu için sadece o binaya özel sakin yorumu neredeyse yok. PropertyFinder yorum sayfasındaki 6 yorum aslında genel Jumeirah Village Circle bölgesi hakkında — sakinler bölgeyi sakin, yeşil, yürünebilir ve kedi/köpek dostu (her kilometrede park, köpek gezdirme alanları) buluyor. Bölge puanı 5 üzerinden 4.8 ve binadaki uzun dönem doluluk %98.6 — yani insanlar girip kalıyor.\n\nDikkat edilecek nokta: Bu bina Dubai Marina'da DEĞİL, iç bölgede (JVC) yer alıyor — sizin öncelikli bölgeniz Marina/JBR'den farklı, daha sessiz ve aile ağırlıklı. Bölgenin en çok şikayet edilen yanı giriş-çıkış noktalarındaki yoğun trafik (özellikle sabah-akşam). Ayrıca binaya özel koku/böcek/bakım geçmişi henüz oluşmadığı için bu konuda kesin bir veri yok; gezi sırasında mutlaka yerinde kontrol edilmeli.",
+  "overall_assessment": "Oakley Square Residences, 2023'te Ellington Properties tarafından tamamlanmış yeni ve kaliteli olanaklara sahip bir JVC binası; daire başına otopark, havuz, spor salonu ve sinema gibi olanaklar mevcut. En büyük belirsizlik binanın yeni olması nedeniyle sakin yorumlarının çok az olması ve binanın hedef bölge olan Marina dışında, iç kesimde (JVC) yer alması. Bölge geneli olumlu (sakin, yeşil, kedi/köpek dostu, %98.6 doluluk) ama JVC trafiği tekrarlayan bir şikayet.",
+  "developer": "Ellington Properties",
+  "year_completed": 2023,
+  "developer_year": "Ellington Properties (SOL Properties ortaklığıyla, Ellington Sol Real Estate Development) — Aralık 2023'te tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: One space allocated per unit",
+          "source": "https://propsearch.ae/dubai/oakley-square-residences"
+        },
+        {
+          "quote": "Additional amenities include ... bicycle storage, electric vehicle charging stations",
+          "source": "https://www.propertyfinder.ae/en/new-projects/ellington/oakley-square-residences"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oakley-square-residences.html"
+        },
+        {
+          "quote": "the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Completion Year: December 2023 (yeni bina, herhangi bir koku/böcek/küf şikayeti kaynaklarda bulunamadı)",
+          "source": "https://propsearch.ae/dubai/oakley-square-residences"
+        },
+        {
+          "quote": "Long-term Occupancy Rate: 98.6%",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "two lobbies with hotel-style lounge areas",
+          "source": "https://metropolitan.realestate/jumeirah-village-circle/oakley-square-residences/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options ... Circle Mall is super convenient too.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oakley-square-residences.html"
+        },
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere ... It offers plenty of parks and green spaces",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oakley-square-residences.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina, kaliteli geliştirici",
+      "body": "Aralık 2023'te tamamlandı; yapan firma Ellington Properties (SOL Properties ortaklığı). Eski bina kaynaklı bakım/koku sorunu riski düşük.",
+      "source_url": "https://propsearch.ae/dubai/oakley-square-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Daire başına otopark + zengin olanaklar",
+      "body": "Her daireye 1 kapalı otopark; havuz, spor salonu, sinema odası, padel kortu, bisiklet deposu, elektrikli araç şarjı.",
+      "source_url": "https://www.propertyfinder.ae/en/new-projects/ellington/oakley-square-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek doluluk + kedi/köpek dostu bölge",
+      "body": "Uzun dönem doluluk %98.6. JVC sakinleri bölgeyi köpek dostu (her km'de park) ve aile dostu buluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-11-oakley-square-residences"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafiği + Marina değil",
+      "body": "Bölgenin en sık şikayeti giriş-çıkış noktalarındaki yoğun trafik (sabah-akşam). Ayrıca bina hedef bölge Marina'da değil, daha sessiz iç kesimde (JVC). Binaya özel sakin yorumu çok az.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-oakley-square-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060033798217773,
+    "lng": 55.212093353271484
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

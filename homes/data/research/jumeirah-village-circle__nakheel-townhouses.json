@@ -1,0 +1,158 @@
+{
+  "building_name": "Nakheel Townhouses",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:33:15Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html",
+    "websearch_queries": [
+      "\"Nakheel Townhouses\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Nakheel Townhouses\" reddit dubai apartment review",
+      "\"Nakheel Townhouses\" dubai expat forum review",
+      "\"Nakheel Townhouses\" \"site:youtube.com\" tour review",
+      "\"Nakheel Townhouses\" Jumeirah Village Circle maintenance management complaint",
+      "\"Nakheel Townhouses\" dubai living tenant review pros cons",
+      "\"Nakheel Townhouses\" Jumeirah Village Circle parking elevator noise",
+      "\"Nakheel Townhouses\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bir apartman değil, müstakil sıra-ev (townhouse) sitesi. JVC bölgesinin 12. mahallesinde, her evin kendi bahçesi ve 2 kapalı/ayrılmış otopark yeri olan, aileye yönelik sakin bir yerleşim. Geliştiricisi Nakheel; evler 2013-2015 arası teslim edilmiş. Binaya özel PropertyFinder puanı yok (site '0 değerlendirme' gösteriyor); elimizdeki 6 yorum bina değil genel JVC bölgesi yorumu, o yüzden bina-içi bakım/temizlik hakkında doğrudan kanıt sınırlı.\n\nSakinler ne diyor: Bölge için ortak tema 'sakin, yeşil, yürünebilir, güvenli ve aile dostu'. Bir sakin 'her kilometrede bir park, bol köpek-dostu alan' diyor — kedi/köpek için olumlu işaret, ayrıca her evin özel bahçesi var. Circle Mall, marketler (Nesto), kafeler hemen içeride; günlük ihtiyaç için dışarı çıkmaya gerek kalmıyor.\n\nNe riskli: En sık şikayet trafik — giriş/çıkışların dar olması ve yoğun saatte sıkışma. Bir sakin 'evler ödenen kiraya göre fazla küçük, ayrılmayı planlıyorum' demiş ve sürekli inşaat gürültüsünden yakınmış. Metro yok, ulaşım tamamen araca bağlı. Koku/böcek/küf konusunda olumsuz bir kayıt bulunamadı (bu olumlu sayılır ama doğrudan teyit de yok). Sıra-ev olduğu için resepsiyon/lobi yoktur; kargo doğrudan kapıya gelir, güvenlik kapalı devre kamera ile sağlanır.",
+  "overall_assessment": "Nakheel Townhouses, JVC District 12'de Nakheel tarafından yapılmış (2013-2015 teslim) müstakil sıra-ev sitesidir. Güçlü yönleri: her eve 2 kapalı otopark, özel bahçe, kapalı devre kamera güvenliği, merkezi soğutma ve aileye/evcil hayvana uygun yeşil bir çevre. Zayıf yönleri: JVC'nin kronik trafik/giriş-çıkış sıkışıklığı, sürekli inşaat gürültüsü, metro olmaması ve bazı sakinlerin kiraya göre evi küçük bulması. Binaya özel yorum puanı bulunmadığı için bakım/temizlik kanıtı dolaylıdır; gezide bina yönetimi ve evcil hayvan iznini yazılı teyit ettirmek gerekir.",
+  "developer": "Nakheel Properties",
+  "year_completed": 2013,
+  "developer_year": "Nakheel Properties (2013-2015 arası teslim — JVC'de 615 villa/townhouse 2013'te, ek 90 villa 2015'te teslim edildi; Kaynak: Khaleej Times)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "each of the townhouses for rent in Nakheel Townhouse has 2 allocated parking slots",
+          "source": "https://www.bayut.com/area-guides/nakheel-townhouse/"
+        },
+        {
+          "quote": "Each townhouse includes a dedicated, covered parking space for residents, typically accommodating two vehicles.",
+          "source": "https://stridehomes.ae/blog/nakheel-townhouse"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+        },
+        {
+          "quote": "The community was good ... with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere ... a quiet, convenient, and well-equipped place with a high quality of life.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing ... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-12-nakheel-townhouses"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+        },
+        {
+          "quote": "A family-centric community in Dubai offering a combination of urban living in a village setting.",
+          "source": "https://www.bayut.com/area-guides/nakheel-townhouse/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Her eve 2 kapalı otopark + özel bahçe",
+      "body": "Müstakil sıra-ev; her evin 2 ayrılmış kapalı otoparkı, özel bahçesi, kapalı devre kamera güvenliği ve merkezi soğutması var. Evcil hayvanlı ve araba sahibi haneler için elverişli.",
+      "source_url": "https://www.bayut.com/area-guides/nakheel-townhouse/"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan/yeşil çevre dostu bölge",
+      "body": "Sakinler 'her kilometrede park, bol köpek-dostu alan' diyor; her evin bahçesi olması 3 kedi için avantaj. Evcil hayvan iznini yine de yazılı teyit ettir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafiği ve dar giriş/çıkış",
+      "body": "En sık şikayet: yoğun saatte ağır trafik, dar çıkışlar, sürekli inşaat gürültüsü. Bir sakin 'evler kiraya göre çok küçük, ayrılmayı planlıyorum' demiş. Metro yok — ulaşım tamamen araca bağlı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-nakheel-townhouses.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum puanı yok",
+      "body": "PropertyFinder bu site için '0 değerlendirme' gösteriyor; eldeki 6 yorum genel JVC bölgesi yorumu. Bina-içi bakım/temizlik/böcek hakkında doğrudan kanıt yok — gezide yönetimden teyit gerek.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-12-nakheel-townhouses"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.056472778320312,
+    "lng": 55.21689224243164
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 4,
+    "pf_review_count": 0,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.20 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=4 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

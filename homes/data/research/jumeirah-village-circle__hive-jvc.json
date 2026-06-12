@@ -1,0 +1,181 @@
+{
+  "building_name": "Hive JVC",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:43:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hive-jvc.html",
+    "websearch_queries": [
+      "\"Hive JVC\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hive JVC\" reddit dubai apartment review",
+      "\"Hive JVC\" dubai expat forum review",
+      "\"Hive JVC\" \"site:youtube.com\" tour review",
+      "\"Hive JVC\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hive JVC\" dubai living tenant review pros cons",
+      "\"Hive JVC\" Jumeirah Village Circle parking elevator noise",
+      "\"Hive JVC\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina sıradan bir kiralık daire değil — bir 'ortak yaşam' (coliving) binası. Yani daireler mobilyalı kiralanıyor, kira KİŞİ BAŞI hesaplanıyor ve elektrik-su-internet-bakım hepsi kiraya dahil. 2-4 odalı daireler kişi başı daha ucuz çünkü o dairede yabancılarla paylaşımlı kalınıyor. Bu, eşinizle özel ve bağımsız bir daire arayan bir aile için temelde uygun değil; tek başına yaşayan genç çalışanlar için tasarlanmış.\n\nİkinci kritik nokta: bina YETİŞKİNLERE ÖZEL (18 yaş üstü), küçük çocuklu ailelere daire vermiyor. Sizin çocuğunuz olmadığı için bu sizi doğrudan engellemez ama binanın hedef kitlesini gösteriyor — partiler, çatı katında yoga, DJ geceleri, ortak mutfak gibi sürekli sosyal etkinlikler düzenleniyor. Çok canlı ama çok da hareketli/gürültülü bir ortam.\n\nOlumlu yanı: bina yeni (2021 tamamlandı), kedi/köpek kesinlikle izinli (hatta evcil hayvan bakım/tımar köşesi var), bodrumda iki kat kapalı otopark var, çatıda havuz ve spor salonu mevcut. Koku/böcek konusunda hiçbir olumsuz yorum bulunamadı. Ama ortak yaşam modeli + kişi başı fiyatlandırma, 3 kedili bir çift için pratik bir seçenek olmaktan uzak.",
+  "overall_assessment": "Hive JVC, A.R.M. Holding ile Hive Coliv ortaklığının geliştirdiği, Dubai Real Estate Centre'a ait, 2021'de tamamlanmış 6 katlı, yaklaşık 117 daireli bir ortak yaşam (coliving) binasıdır. Mobilyalı, tüm faturalar dahil, esnek kira (30 gün ihbarla çıkış) ve kişi başı fiyatlandırma sunar; yetişkinlere özeldir (18+) ve evcil hayvan dostudur. Çatı havuzu, spor salonu, ortak çalışma alanı, sinema ve sürekli sosyal etkinliklerle çok canlı bir genç-profesyonel topluluğudur. Yeni ve bakımlı olması, kedi izni ve otoparkı artı; ancak paylaşımlı/kişi-başı model, 3 kedili bir çift için bağımsız daire ihtiyacıyla örtüşmez.",
+  "developer": "A.R.M. Holding / Hive Coliv (sahibi: Dubai Real Estate Centre)",
+  "year_completed": 2021,
+  "developer_year": "A.R.M. Holding ve Hive Coliv ortaklığı, Dubai Real Estate Centre mülkiyetinde (2021'de tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The substructure contains two basement levels which are used for parking.",
+          "source": "https://propsearch.ae/dubai/hive-jvc"
+        },
+        {
+          "quote": "Hive JVC project overview confirming two-level basement parking structure.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/indigo-ville/hive-jvc"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "HIVE warmly welcomes pets.",
+          "source": "https://www.propertyfinder.ae/blog/hive-jvc/"
+        },
+        {
+          "quote": "Every apartment in the building is pet-friendly, and the pet grooming facility only adds to the long list of amenities.",
+          "source": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+        },
+        {
+          "quote": "HIVE is a pet friendly community.",
+          "source": "https://cometohive.com/location/hive-jumeirah-village-circle/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Yeni bina (2021 tamamlandı), bakım kiraya dahil profesyonel yönetim; hiçbir koku/böcek/küf şikayeti bulunamadı.",
+          "source": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+        },
+        {
+          "quote": "Rent at HIVE is fully inclusive of all bills, including utilities, maintenance and WiFi.",
+          "source": "https://www.propertyfinder.ae/blog/hive-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Profesyonel yönetimli ortak yaşam binası; lobi, ortak çalışma alanı ve One Life Cafe ile personel mevcut — resepsiyon/teslimat noktası bu yapıda olağan ama açıkça teyit edilmedi.",
+          "source": "https://www.propertyfinder.ae/blog/hive-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There are lots of free events for tenants including DJs, rooftop yoga sessions, seminars and free BBQs to make people feel part of a community.",
+          "source": "https://www.propertyfinder.ae/blog/hive-jvc/"
+        },
+        {
+          "quote": "Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes... a park almost every kilometre.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hive-jvc.html"
+        },
+        {
+          "quote": "HIVE regularly hosts lively events for the residents from potlucks to music events.",
+          "source": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "HIVE is an adult-only community (18+), and as such, they do not accept applications from families with young children.",
+          "source": "https://www.propertyfinder.ae/blog/hive-jvc/"
+        },
+        {
+          "quote": "Designed for urban professionals looking for a hassle-free way to live; a great place to meet new people, network, and be part of a community.",
+          "source": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek tam serbest",
+      "body": "Her daire evcil hayvan dostu, ayrıca binada evcil hayvan bakım/tımar köşesi var. 3 kedi için engel yok.",
+      "source_url": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + her şey dahil",
+      "body": "2021'de tamamlandı; mobilyalı, elektrik-su-internet-bakım kiraya dahil, esnek sözleşme (30 gün ihbarla çıkış).",
+      "source_url": "https://www.propertyfinder.ae/blog/hive-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "Ortak yaşam — kişi başı fiyatlandırma",
+      "body": "Bu bağımsız bir aile dairesi değil; kira kişi başı hesaplanıyor ve büyük daireler yabancılarla paylaşımlı. Eşi ve 3 kedisiyle özel daire arayan bir çift için yapısal olarak uygun değil.",
+      "source_url": "https://www.bayut.com/mybayut/hive-jvc-dubai/"
+    },
+    {
+      "kind": "red",
+      "title": "Yetişkinlere özel (18+) topluluk",
+      "body": "Bina küçük çocuklu ailelere daire vermiyor; hedef kitle tek başına yaşayan genç profesyoneller, sürekli sosyal etkinlikler (DJ, parti, ortak mutfak) düzenleniyor — sakin bir aile ortamı değil.",
+      "source_url": "https://www.propertyfinder.ae/blog/hive-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği",
+      "body": "Sakinler JVC'nin yoğun saatlerde giriş-çıkış trafiğinden ve dar çıkış yolundan şikayetçi; toplu taşıma da sınırlı, araba gerekiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hive-jvc.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05235481262207,
+    "lng": 55.20599365234375
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

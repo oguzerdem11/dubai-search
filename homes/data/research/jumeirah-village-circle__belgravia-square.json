@@ -1,0 +1,197 @@
+{
+  "building_name": "Belgravia Square",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:52:42Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html",
+    "websearch_queries": [
+      "\"Belgravia Square\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Belgravia Square\" reddit dubai apartment review",
+      "\"Belgravia Square\" dubai expat forum review",
+      "\"Belgravia Square\" \"site:youtube.com\" tour review",
+      "\"Belgravia Square\" Jumeirah Village Circle maintenance management complaint",
+      "\"Belgravia Square\" dubai living tenant review pros cons",
+      "\"Belgravia Square\" Jumeirah Village Circle parking elevator noise",
+      "\"Belgravia Square\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Belgravia Square, Ellington Properties'in 2023 sonunda tamamladığı yeni ve nitelikli bir bina (5 katlı, 225 daire, JVC District 14). Ellington Dubai'de tasarım ve bakım kalitesiyle bilinen üst segment bir geliştirici; bina çok yeni olduğu için henüz hamamböceği, küf, koku veya bakım sorunu bildiren tek bir sakin yorumu bile yok. Bu hem iyi haber (yıpranma yok) hem de uyarı: bağımsız sakin deneyimi henüz oluşmadı, gezi sırasında bizzat teyit şart.\n\nPropertyFinder yorum sitesinde binaya özel HİÇ değerlendirme yok (0 yorum) — eldeki tüm yorumlar Jumeirah Village Circle mahallesi geneli için. Sakinler mahalleyi yeşil, yürünebilir, kedi/köpek dostu, parkları bol ve Circle Mall + market + kafelerle kendi kendine yeten bir yer olarak övüyor. En sık şikayet: giriş-çıkışlardaki dar yollar yüzünden sabah-akşam trafik sıkışması ve toplu taşımanın zayıf olması (araba şart).\n\nBina yeni, olanaklar güçlü (havuz, spor salonu, çocuk havuzu, kulüp odası, bahçe, kapalı bodrum otoparkı — daire başına 1 yer). 3 kediniz için JVC'nin pet dostu kimliği avantaj; ancak Belgravia Square'in KENDİ evcil hayvan politikası kaynaklarda net teyit edilemedi, bina yönetimine sorulmalı. İş yerinize (JLT, Mazaya BB1) JVC görece yakın ama trafik saatlerinde değişken.",
+  "overall_assessment": "Ellington imzalı, 2023 tamamlanmış yeni bina; düşük yıpranma ve güçlü olanaklar artı, ancak bağımsız sakin yorumu yokluğu nedeniyle koku/böcek/bakım performansı doğrulanamıyor. JVC mahallesi pet dostu, yeşil ve kendine yeten; ana dezavantaj trafik ve toplu taşıma eksikliği. Gezide bina yönetiminden pet politikası, otopark ve drenaj/koku durumu bizzat teyit edilmeli.",
+  "developer": "Ellington Properties",
+  "year_completed": 2023,
+  "developer_year": "Ellington Properties (2023 — Kasım 2023'te tamamlandı, inşaat Mayıs 2018'de başladı, 5 katlı çift L-blok, 225 daire)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Secure basement parking; the project provides 1 parking space per apartment.",
+          "source": "https://propsearch.ae/dubai/belgravia-square"
+        },
+        {
+          "quote": "Parking (basement level) listed among building amenities.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "Secure basement parking is available as a feature of the development.",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/belgravia-square-jumeirah-village-circle"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "JVC ... the parks to the pet-friendly perks (community known for dog-friendly spots).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "Sister Ellington building Belgravia 2 in JVC allows pets; Belgravia Square specific policy to be confirmed with management.",
+          "source": "https://www.bayut.com/buildings/belgravia-2/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No building-specific reviews; 0 reviews for Belgravia Square — no pest, mold or smell complaints found.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "Completed November 2023 by Ellington Properties — new building, no maintenance/pest issues reported.",
+          "source": "https://propsearch.ae/dubai/belgravia-square"
+        },
+        {
+          "quote": "Web search for 'Belgravia Square maintenance pest cockroach mold' returned no building-specific complaints.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-belgravia-square.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amenities include an attractive lobby space, residents-only clubhouse and changing rooms.",
+          "source": "https://propsearch.ae/dubai/belgravia-square"
+        },
+        {
+          "quote": "Lobby space listed among building amenities; concierge not explicitly confirmed for this 5-storey building.",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/belgravia-square-jumeirah-village-circle"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. Circle Mall is super convenient too. Nesto is great for groceries, plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "A reasonable place to live with a good central location ... well-served by local supermarkets and the new mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "There are so many food options, all kinds of cuisines, plus salons, small shops, printing places.",
+          "source": "https://propsearch.ae/dubai/belgravia-square"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+        },
+        {
+          "quote": "Appeals to various tenant profiles, from corporate professionals to families.",
+          "source": "https://propsearch.ae/dubai/belgravia-square"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve nitelikli bina (Ellington, 2023)",
+      "body": "Kasım 2023'te tamamlandı; Dubai'de tasarım/bakım kalitesiyle bilinen Ellington Properties yaptı. Düşük yıpranma, modern olanaklar (havuz, spor salonu, kulüp odası, bahçe, çocuk havuzu).",
+      "source_url": "https://propsearch.ae/dubai/belgravia-square"
+    },
+    {
+      "kind": "green",
+      "title": "Daire başına kapalı otopark + güçlü olanaklar",
+      "body": "Bodrum katta güvenli otopark, daire başına 1 yer. Havuz, spor salonu, kulüp odası, çocuk oyun alanı ve bahçe mevcut.",
+      "source_url": "https://ellingtonproperties.ae/en/property-for-sale/belgravia-square-jumeirah-village-circle"
+    },
+    {
+      "kind": "green",
+      "title": "JVC pet dostu ve yürünebilir",
+      "body": "Mahalle kedi/köpek dostu, her kilometrede park, Circle Mall ve market/kafe bol. Kendine yeten, yeşil bir bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-spesifik sakin yorumu YOK — doğrulanamadı",
+      "body": "PropertyFinder'da binaya özel 0 değerlendirme var; tüm yorumlar JVC mahallesi geneli. Koku/böcek/bakım performansı bağımsız teyit edilemedi. Gezi sırasında bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği ve zayıf toplu taşıma",
+      "body": "Sakinler dar çıkışlar yüzünden sabah-akşam trafik sıkışmasından ve toplu taşıma eksikliğinden şikayetçi; araba şart. İş yerine ulaşım trafik saatinde değişken olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-square.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.048561096191406,
+    "lng": 55.20402526855469
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

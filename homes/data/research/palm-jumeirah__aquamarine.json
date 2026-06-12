@@ -1,0 +1,174 @@
+{
+  "building_name": "Aquamarine",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:50:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-aquamarine.html",
+    "websearch_queries": [
+      "\"Aquamarine\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Aquamarine\" reddit dubai apartment review",
+      "\"Aquamarine\" dubai expat forum review",
+      "\"Aquamarine\" \"site:youtube.com\" tour review",
+      "\"Aquamarine\" Palm Jumeirah maintenance management complaint",
+      "\"Aquamarine\" dubai living tenant review pros cons",
+      "\"Aquamarine\" Palm Jumeirah parking elevator noise",
+      "\"Aquamarine\" dubai marina jbr review long term"
+    ],
+    "bayut_aquamarine": "https://www.bayut.com/buildings/aquamarine/",
+    "bayut_tiara": "https://www.bayut.com/buildings/tiara-residences/",
+    "flatreviews_tiara": "https://flatreviews.com/dubai/reviews/859/tiara-residences-resident-reviews",
+    "palmdubaijumeirah": "https://www.palmdubaijumeirah.com/palm-jumeirah-dubai-projects/aquamarine"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Aquamarine, Palm Jumeirah'taki Tiara Residences sitesinin 7 binasından biri (16 katlı, Zabeel Properties yapımı, 2009 tamamlandı). Konum prestijli: deniz manzarası, özel plaj, yürüyüş/koşu parkurları, lüks restoranlar ve resepsiyon hizmeti var. Sakinler bölgeyi 'lüks, sakin, ailelere uygun' diye övüyor ama 'biraz izole, her şey pahalı ve toplu taşıma zayıf, arabaya bağımlısın' diyor.\n\nEn büyük şikâyet OTOPARK. Sakinler 2 yatak odalı daireye sadece 1 araçlık yer verildiğini, ikinci yer kiralanamadığını, misafir otoparkının çok az ve çok pahalı olduğunu söylüyor (İsveçli sakin Hans: 'İki yatak odam için tek otopark çok az, ikincisini kiralama imkânı yok'). Ayrıca güvenliğin misafirlere karşı kaba davrandığı ve ortak alanların (havuz, gym, bodrum otopark) yatırım beklediği, sitenin biraz eskimeye başladığı belirtiliyor. Andaz otelinin eklenmesiyle havuzun kalabalıklaştığı not edilmiş.\n",
+  "overall_assessment": "Aquamarine prestijli Palm Jumeirah'ta, bakımlı ve olanaklı bir Tiara binası; kedi/köpek izinli, resepsiyon ve kapalı otoparklı.  Ancak sakinlerin başlıca şikâyeti otopark yetersizliği (daire başına tek yer, misafir yeri kıt ve pahalı) ile güvenliğin misafirlere kaba tavrı ve ortak alanların eskimesi.  Binaya özel koku/böcek şikâyeti bulunamadı, bölgesel nem riski geçerli.",
+  "developer": "Zabeel Properties",
+  "year_completed": 2009,
+  "developer_year": "Zabeel Properties (2009)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One car park for my two bed is one to little...no possibility to hire a second one. Guest parking VERY few and extremely expensive.",
+          "source": "https://flatreviews.com/dubai/reviews/859/tiara-residences-resident-reviews"
+        },
+        {
+          "quote": "Covered parking in Aquamarine Palm Jumeirah Dubai is available to residents.",
+          "source": "https://www.bayut.com/buildings/aquamarine/"
+        },
+        {
+          "quote": "Visitor parking provision is almost non-existent with no option of available off-street parking nearby; only one car park allocated for a two-bedroom unit.",
+          "source": "https://www.bayut.com/buildings/tiara-residences/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pets.",
+          "source": "https://www.bayut.com/buildings/aquamarine/"
+        },
+        {
+          "quote": "Aquamarine is a pet-friendly building.",
+          "source": "https://www.palmdubaijumeirah.com/palm-jumeirah-dubai-projects/aquamarine"
+        },
+        {
+          "quote": "Tiara Residences is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/tiara-residences/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Aquamarine'e özel hamamböceği/küf/koku şikâyeti bulunamadı; Palm Jumeirah genelinde nem ve dalga kaynaklı atık nedeniyle hamamböceği bölgesel olarak yaygın olabilir.",
+          "source": "https://dubaiclean.com/why-palm-jumeirah-homes-smell-different-and-what-you-can-do-about-it/"
+        },
+        {
+          "quote": "Tiara Residences sakin yorumlarında koku/küf/böcek sorunu belirtilmemiş.",
+          "source": "https://flatreviews.com/dubai/reviews/859/tiara-residences-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock security with CCTV; Concierge and guest services; on-site supermarket, laundry and restaurant.",
+          "source": "https://www.bayut.com/buildings/aquamarine/"
+        },
+        {
+          "quote": "Management attempting to restrict external service providers' access; endless procedures for move-ins/move-outs and deliveries.",
+          "source": "https://www.bayut.com/buildings/tiara-residences/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The lifestyle here is very polished, with some of the most posh restaurants, beach clubs, gyms and cafés within the Palm's reach... but it can feel a bit isolated compared to the more lively areas of the city.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-aquamarine.html"
+        },
+        {
+          "quote": "Great mix of restaurants, cafes, and leisure options, all within easy reach; perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-aquamarine.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Palm Jumeirah is a place you live if you only prefer premium living, the one percent... perfect for luxury, views and that iconic waterfront lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-aquamarine.html"
+        },
+        {
+          "quote": "The area is well maintained, secure, and perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-aquamarine.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Otopark yetersiz",
+      "body": "2 yatak odalı daireye tek araçlık yer; ikinci yer kiralanamıyor, misafir otoparkı çok az ve pahalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/859/tiara-residences-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Güvenlik misafirlere kaba + ortak alanlar eskiyor",
+      "body": "Sakinler güvenliğin misafirlere kaba davrandığını; havuz, gym ve bodrum otoparkın yatırım beklediğini, sitenin eskimeye başladığını söylüyor.",
+      "source_url": "https://www.bayut.com/buildings/tiara-residences/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + tam olanak",
+      "body": "Pet-friendly, kapalı otopark, havuz/sauna/jakuzi, donanımlı spor salonu, resepsiyon, 7/24 kamera güvenliği, bina içi market/çamaşırhane/restoran.",
+      "source_url": "https://www.bayut.com/buildings/aquamarine/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

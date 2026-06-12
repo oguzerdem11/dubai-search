@@ -1,0 +1,212 @@
+{
+  "building_name": "The Waves Tower A",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:06:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html",
+    "websearch_queries": [
+      "\"The Waves Tower A\" Dubai Marina review smell pest cockroach mold",
+      "\"The Waves Tower A\" reddit dubai apartment review",
+      "\"The Waves Tower A\" dubai expat forum review",
+      "\"The Waves Tower A\" \"site:youtube.com\" tour review",
+      "\"The Waves Tower A\" Dubai Marina maintenance management complaint",
+      "\"The Waves Tower A\" dubai living tenant review pros cons",
+      "\"The Waves Tower A\" Dubai Marina parking elevator noise",
+      "\"The Waves Tower A\" dubai marina jbr review long term"
+    ],
+    "bayut_buildings": "https://www.bayut.com/buildings/the-waves-tower-a/",
+    "flatreviews": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews",
+    "arabmls": "https://arabmls.org/the-waves-tower-a-dubai-marina/",
+    "propsearch": "https://propsearch.ae/dubai/the-waves"
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler bu binayı Marina'nın en iyilerinden biri olarak gösteriyor: yorum sitesi PropertyFinder'da 12 değerlendirme üzerinden 4,6/5 puan, ki bu bizim listemizdeki en yüksek puanlardan biri. Sakinler özellikle güler yüzlü ve dikkatli güvenlik personelinden, yenilenmiş spor salonundan, tenis kortundan, çocuk kulübünden, havuz kenarındaki mini su parkından ve etkinlik salonundan övgüyle bahsediyor. Aileler için çok uygun bulunuyor, konum (metroya, JBR plajına ve Marina yürüyüş yoluna yakın) sürekli artı olarak gösteriliyor.\n\nİki gerçek dikkat noktası var. Birincisi gürültü: bina Marina köprülerinden birine çok yakın, birkaç sakin gece gündüz süren yol gürültüsünden ve hafta sonları/tatillerde jet ski-yat sesinden şikayet etmiş. İkincisi otopark: kapalı otopark var ama 'ikinci araba için yer yok' ve ek yer kiralanamıyor şikayetleri mevcut. Ayrıca 2015 tarihli birkaç eski yorumda yönetim/bakım zayıflığı (sızıntılar, havuz temizliği, B3 otoparkının yıkanmaması) ve bir yorumda çöp alanlarında hamamböceği geçiyor — ancak bunlar eski ve daha yeni yorumlar temizlik açısından olumlu.\n\nGenel olarak güçlü bir aday. Gezide otopark durumunu (ikinci araç + ücret), köprü tarafındaki dairelerde gece gürültüsünü ve çöp/bodrum alanlarında böcek-koku durumunu mutlaka kontrol et.",
+  "overall_assessment": "DAMAC Properties tarafından 2006'da tamamlanan 27 katlı The Waves Tower A, Dubai Marina'nın en yüksek puanlı binalarından (PropertyFinder 4,6/5). Güvenlik, havuz, tenis kortu ve yenilenmiş spor salonu gibi olanaklar ve aile dostu atmosfer güçlü yönleri. Zayıf yönleri köprüye yakınlıktan kaynaklı gürültü ve ikinci araç için otopark sıkıntısı; eski yorumlarda bakım kalitesi ve çöp alanında böcek uyarısı geçse de güncel yorumlar olumlu. Pet-friendly olarak listeleniyor.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Total lack of parking for second car, no rental spaces available; management promised extra spaces but couldn't deliver",
+          "source": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+        },
+        {
+          "quote": "Covered parking is available for residents",
+          "source": "https://www.bayut.com/buildings/the-waves-tower-a/"
+        },
+        {
+          "quote": "Carpark B3 is NEVER washed! I mean never",
+          "source": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/the-waves-tower-a/"
+        },
+        {
+          "quote": "Very family friendly building... Family friendly and fully renovated gym",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "The Waves Tower A iconic residential building profile (pet allowance not contradicted)",
+          "source": "https://arabmls.org/the-waves-tower-a-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Additional complaints mention poor housekeeping of common places and cockroaches in garbage areas (eski/dolaylı sinyal)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-the-waves-tower-a.html"
+        },
+        {
+          "quote": "The pool is very clean and well maintained, the jacuzzi is equally clean",
+          "source": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+        },
+        {
+          "quote": "Well-maintained amenities... a wonderful place to call home; property is very calm and safe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security and concierge services",
+          "source": "https://propsearch.ae/dubai/the-waves"
+        },
+        {
+          "quote": "attentive staff ensuring security... CCTV system",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "Security personnel monitoring the screens as there are cameras installed",
+          "source": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "Great location... availability of bikes just in front of the building; location next to the metro and easy to grab a taxi",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "Near JBR beach, Marina Walk, Marina mall, restaurants, and supermarkets",
+          "source": "https://propsearch.ae/dubai/the-waves"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe; highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "Very family friendly building which is great for us; kids can enjoy mini waterpark by the pool",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Marina'nın en yüksek puanlı binalarından (4,6/5)",
+      "body": "PropertyFinder yorum sitesinde 12 değerlendirme üzerinden 4,6/5 — güvenlik, havuz, tenis kortu, yenilenmiş spor salonu ve aile dostu olanaklar sürekli övülüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-tower-a.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + zengin olanaklar",
+      "body": "Emlak sitesi Bayut bina için kedi/köpek izinli (pet-friendly) diyor; havuz, tenis kortu, çocuk su parkı, sauna/buhar odası, etkinlik salonu, kapalı otopark, 7/24 güvenlik ve resepsiyon mevcut.",
+      "source_url": "https://www.bayut.com/buildings/the-waves-tower-a/"
+    },
+    {
+      "kind": "red",
+      "title": "Köprü kaynaklı gece gürültüsü",
+      "body": "Bina Marina köprülerinden birine çok yakın; sakinler gece gündüz süren yol gürültüsünden ve hafta sonları jet ski/yat seslerinden şikayet etmiş. Köprü tarafındaki daireleri tercih etme.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İkinci araç için otopark yok",
+      "body": "Kapalı otopark var ama ikinci araba için ek yer bulunamıyor; yönetim ek yer sözü verip karşılayamamış. B3 otoparkının hiç yıkanmadığı şikayeti de mevcut.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1999/the-waves-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Eski yorumlarda bakım + çöp alanında böcek uyarısı",
+      "body": "2015 tarihli yorumlarda sızıntı, havuz temizliği sorunları; bir özet yorumda çöp alanlarında hamamböceği geçiyor. Eski ve dolaylı sinyal — gezide bodrum/çöp alanını koklayıp böcek kontrolü yap.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-waves-the-waves-tower-a.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07080841064453,
+    "lng": 55.134361267089844
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "DAMAC Properties",
+  "developer_evidence": "Location: Dubai Marina\n*   Developer: DAMAC Properties\n*   Date of completion: 2006\n*   Number",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/the-waves-tower-a/",
+  "year_completed": 2006,
+  "year_evidence": "sure options. The project was completed in 2006. [Dubai Marina](https://www.b",
+  "developer_year": "DAMAC Properties (2006)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.847435Z"
+}

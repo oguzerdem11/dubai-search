@@ -1,0 +1,200 @@
+{
+  "building_name": "The Point Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:41:37Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-1-bedroom-apartment-for-rent-the-pointe-tower.html",
+    "websearch_queries": [
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" reddit dubai apartment review",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" dubai expat forum review",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" \"site:youtube.com\" tour review",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" Dubai Marina maintenance management complaint",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" dubai living tenant review pros cons",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" Dubai Marina parking elevator noise",
+      "\"1-Bedroom Apartment for Rent | The Pointe Tower\" dubai marina jbr review long term"
+    ],
+    "bayut": "https://www.bayut.com/buildings/the-point/",
+    "propsearch": "https://propsearch.ae/dubai/the-point",
+    "select_group": "https://www.select-group.ae/developments/the-point",
+    "famproperties": "https://famproperties.com/reviews/the-point"
+  },
+  "pf_overall_rating": {
+    "score": 4.0,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": 4.3,
+    "staff_security": 4.5,
+    "gym_pool": 4.4,
+    "child_friendly": 4.2,
+    "peace_and_quiet": 3.7,
+    "traffic_accessibility": 3.6,
+    "guest_parking": 3.6
+  },
+  "recommendation": "DİKKAT: Bu binada sakinler drenajdan (gider/kanalizasyon borularından) sürekli gelen kötü koku ve karınca sorunundan şikayetçi. Bir sakin yorumunda aynen şöyle yazıyor: 'Binanın karınca sorunu var ve giderlerden sürekli kötü bir koku geliyor.' Evde 3 kedi olacağı için bu çok ciddi bir uyarı — koku ve böcek bu hane için kabul edilemez seviyede.\n\nİyi yanları da var: Konum Marina'nın en iyilerinden — Marina yürüyüş yoluna (Marina Walk) sıfır, JBR plajına 2 dakika yürüme, tramvay durağı (JBR2) hemen önünde, çevrede bol restoran. Birçok sakin binanın çok temiz olduğunu, spor salonu/sauna/resepsiyonun sürekli yenilendiğini ve dairelerin ferah olduğunu söylüyor. PropertyFinder yorum sitesinde genel puan 5 üzerinden 4.0 (11 değerlendirme), bakım 4.3, personel/güvenlik 4.5.\n\nAma iki ek olumsuzluk daha var: (1) Bazı sakinler güvenlik personelini 'kaba, nezaketsiz, Dubai'de gördüğüm en kötü personel' diye tanımlıyor ve arabanı 1 dakika bıraksan bile uyardıklarını söylüyor. (2) Gece korna ve trafik gürültüsü oluyor ('konumun bedelini gürültüyle ödüyorsun'). Olumlu: bina kedi/köpek izinli (emlak sitesi Bayut teyitli). Karar: koku/böcek sorunu nedeniyle riskli — gezide mutlaka giderleri koklayın ve mevcut sakinlere böcek durumunu sorun.",
+  "overall_assessment": "The Point Tower (Select Group, 2009), Dubai Marina'nın yürüyüş yoluna sıfır, JBR plajına çok yakın, canlı ve değerli bir konuma sahip 27 katlı bina. Temizlik, sürekli yenilenen olanaklar (spor salonu, sauna, resepsiyon) ve manzara güçlü yönleri; PropertyFinder ortalaması 4.0/5. Ancak sakin yorumlarında giderlerden sürekli kötü koku ve karınca sorunu ile güvenlik personeli kabalığı ve gece gürültüsü tekrar eden olumsuzluklar. 3 kedili hane için koku/böcek sorunu eleyici niteliktedir.",
+  "developer": "Select Group",
+  "year_completed": 2009,
+  "developer_year": "Select Group (2009)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "secure underground parking",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        },
+        {
+          "quote": "Guest Parking 3.6/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "Security staff will run around constantly harassing you if you leave your car parked for 1 minute but allow huge flows of traffic to be created by non residents parking outside the gates",
+          "source": "https://famproperties.com/reviews/the-point"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The Point Dubai Marina is a pet-friendly building",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        },
+        {
+          "quote": "Child Friendly 4.2/5 (genel aile dostu profil)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building seems to have an issue with ants and there is constantly a bad smell from the drains",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "Maintenance 4.3/5 (bakım puanı yüksek ama koku/karınca şikayeti tekrar ediyor)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "the tower is super clean, very good interior design and always being renovated",
+          "source": "https://famproperties.com/reviews/the-point"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge service is provided",
+          "source": "https://www.bayut.com/buildings/the-point/"
+        },
+        {
+          "quote": "Staff/Security 4.5/5; around the clock security",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "always being renovated (like Gym, Sauna, Steam, Reception...)",
+          "source": "https://famproperties.com/reviews/the-point"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "less than 2 mins walk from JBR beach, right on marina with lots of nice restaurants",
+          "source": "https://famproperties.com/reviews/the-point"
+        },
+        {
+          "quote": "direct access to Marina Walk",
+          "source": "https://www.select-group.ae/developments/the-point"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+        },
+        {
+          "quote": "prestigious position directly overlooking the iconic Dubai Marina Yacht Club",
+          "source": "https://www.select-group.ae/developments/the-point"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenajdan sürekli kötü koku + karınca",
+      "body": "Sakin yorumu: giderlerden (kanalizasyon borularından) sürekli kötü koku geliyor ve binada karınca sorunu var. 3 kedili hane için ciddi uyarı — gezide giderleri koklayın ve sakinlere sorun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+    },
+    {
+      "kind": "red",
+      "title": "Güvenlik personeli şikayeti",
+      "body": "Bazı sakinler güvenlik personelini kaba ve nezaketsiz buluyor; arabayı 1 dakika bıraksan bile uyardıklarını, ama kapı önündeki yabancı araç trafiğine göz yumduklarını söylüyor.",
+      "source_url": "https://famproperties.com/reviews/the-point"
+    },
+    {
+      "kind": "red",
+      "title": "Gece korna ve trafik gürültüsü",
+      "body": "Konum canlı ama gürültülü: gece korna sesleri olağan. PropertyFinder huzur/sessizlik puanı 3.7/5, trafik/ulaşım 3.6/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-point.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Emlak sitesi Bayut binayı açıkça 'pet-friendly' (kedi/köpek izinli) olarak belirtiyor.",
+      "source_url": "https://www.bayut.com/buildings/the-point/"
+    },
+    {
+      "kind": "green",
+      "title": "Temiz ve sürekli yenilenen bina",
+      "body": "Sakinler binanın çok temiz olduğunu; spor salonu, sauna, buhar odası ve resepsiyonun sürekli yenilendiğini söylüyor. Bakım puanı 4.3/5.",
+      "source_url": "https://famproperties.com/reviews/the-point"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — Marina Walk'a sıfır",
+      "body": "Marina yürüyüş yoluna sıfır, JBR plajına ~2 dakika yürüme, tramvay durağı (JBR2) hemen önünde, çevrede bol restoran.",
+      "source_url": "https://www.select-group.ae/developments/the-point"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.817,
+    "scores_mean": 3.667,
+    "pf_mean": 4.043,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 13,
+    "pf_review_count": 11,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

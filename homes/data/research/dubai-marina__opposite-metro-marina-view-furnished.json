@@ -1,0 +1,153 @@
+{
+  "building_name": "Opposite metro | Marina View | Furnished",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:37:12Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-opposite-metro-marina-view-furnished.html",
+    "websearch_queries": [
+      "\"Opposite metro | Marina View | Furnished\" Dubai Marina review smell pest cockroach mold",
+      "\"Opposite metro | Marina View | Furnished\" reddit dubai apartment review",
+      "\"Opposite metro | Marina View | Furnished\" dubai expat forum review",
+      "\"Opposite metro | Marina View | Furnished\" \"site:youtube.com\" tour review",
+      "\"Opposite metro | Marina View | Furnished\" Dubai Marina maintenance management complaint",
+      "\"Opposite metro | Marina View | Furnished\" dubai living tenant review pros cons",
+      "\"Opposite metro | Marina View | Furnished\" Dubai Marina parking elevator noise",
+      "\"Opposite metro | Marina View | Furnished\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu ilan başlığı (\"Metro karşısı | Marina View | Eşyalı\") aslında Dubai Marina'daki gerçek bir bina olan Marina View Towers'a (A ve B kuleleri) ait. Bina New City Developers tarafından yapılmış, 2007'de tamamlanmış, toplam 410 daireli iki kuleden oluşuyor. Konum güçlü yanı: metro/tram'a yürüme mesafesi, Marina Walk ve plaja 5 dakika, çevrede bol restoran — canlı bir bölge.\n\nSakinlerin görüşleri karışık. Bir bağımsız yorum sitesinde (flatreviews.com) 7 değerlendirme üzerinden ortalama 3.7/5 verilmiş. Olumlu yorumlar konumu, restoranları ve alttaki yoga kulübünü övüyor. Ancak ciddi uyarılar da var: spor salonunun çok kötü olduğu, klimanın hiç çalışmadığı ve ekipmanın eski/bozuk olduğu; resepsiyon personelinin bir yoruma göre kaba olduğu (başka bir yorumda ise yardımsever bulunmuş — tutarsız). En önemlisi, bir sakin doğrudan \"Drains!\" (drenaj/gider sorunu) şikayeti yapmış — bu, koku riski açısından dikkat edilmesi gereken bir sinyal.\n\nBina temel olanaklara sahip (kapalı/bodrum otopark, 7/24 güvenlik ve resepsiyon, kapalı devre kamera, havuz, spa, jakuzi, sauna, çocuk oyun alanı, merkezi soğutma). Kedi/köpek politikası hiçbir kaynakta teyit edilemedi — 3 kediniz için bu KRİTİK; gezi öncesi bina yönetimine mutlaka yazılı teyit ettirin. Drenaj/gider şikayeti nedeniyle gezi sırasında banyo ve mutfak giderlerini koklamak şart.",
+  "overall_assessment": "Marina View Towers (New City Developers, 2007), Dubai Marina'nın merkezi ve canlı bir konumunda, metro ve plaja yürüme mesafesinde, 410 daireli olgun bir kompleks. Otopark, 7/24 güvenlik/resepsiyon ve havuz gibi temel olanaklar mevcut. Ancak bağımsız yorumlarda 3.7/5 ortalama, kötü/bakımsız spor salonu, tutarsız personel kalitesi ve doğrudan bir drenaj (gider) şikayeti öne çıkıyor. Kedi/köpek politikası teyit edilemedi. Drenaj sinyali ve eksik pet teyidi, 3 kedili hane için gezi öncesinde mutlaka kapatılması gereken iki risk.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007) — iki kule (A ve B), toplam 410 daire. Kaynak: bayut.com/buildings/marina-view-tower ve propsearch.ae",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ample parking with dedicated spot in the basement for residents",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A negative mention of 'Drains!' as an issue",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front-desk help and concierge and maintenance service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "The staff are rude. They never smile and are not willing to help.",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Lots of restaurants around ... 5 minute walk to the beach and marina",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "Dubai Marina Mall is a 3-minute drive away, and The Walk, JBR is about 5 to 7-minutes away",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reviewers from diverse backgrounds: Germany, United Kingdom, Australia, Malaysia, Uzbekistan, India, and Europe",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenaj (gider) şikayeti",
+      "body": "Bir sakin doğrudan gider/drenaj sorununu şikayet etmiş. Koku riski — gezide banyo ve mutfak giderlerini koklayın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Spor salonu kötü ve bakımsız",
+      "body": "Yorumlara göre spor salonu çok kötü, klima hiç çalışmıyor, ekipman eski ve bozuk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Personel kalitesi tutarsız",
+      "body": "Bir yorum personelin kaba olduğunu, başka bir yorum yardımsever olduğunu söylüyor — tutarsız resepsiyon hizmeti.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 güvenlik, resepsiyon ve kapalı otopark",
+      "body": "Bodrum katında ayrılmış otopark, 7/24 resepsiyon ve güvenlik, kapalı devre kamera ve interkom mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı konum — metro ve plaja yürüme mesafesi",
+      "body": "Metro/tram'a yürüme mesafesi, Marina Walk ve plaja yaklaşık 5 dakika, çevrede bol restoran.",
+      "source_url": "https://propsearch.ae/dubai/marina-view-towers"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

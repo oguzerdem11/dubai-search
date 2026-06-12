@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karşılaştırma Modu — Prototip</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+<style>
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f6f3;
+  --bg-tertiary: #efede8;
+  --bg-info: #e6f1fb;
+  --bg-danger: #fcebeb;
+  --bg-success: #eaf3de;
+  --bg-warning: #faeeda;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b6b6b;
+  --text-tertiary: #999999;
+  --text-info: #0c447c;
+  --text-danger: #791f1f;
+  --text-success: #27500a;
+  --text-warning: #633806;
+  --border: rgba(0,0,0,0.12);
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 2rem 1rem;
+  line-height: 1.6;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.75rem;
+  border: 0.5px solid var(--border);
+}
+.comp-header { padding-bottom: 12px; border-bottom: 0.5px solid var(--border); margin-bottom: 1rem; }
+.comp-title { font-size: 20px; font-weight: 500; margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
+.comp-subtitle { font-size: 13px; color: var(--text-secondary); margin: 0; }
+.proto-tag { display: inline-block; background: #FCEABE; color: #6B4D0E; font-size: 10px; padding: 2px 8px; border-radius: var(--radius-md); margin-left: 8px; font-weight: 500; }
+.summary-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 1rem; }
+.summary-card { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px; }
+.summary-icon { font-size: 16px; color: var(--text-secondary); margin-bottom: 4px; display: block; }
+.summary-label { color: var(--text-secondary); font-size: 10px; display: block; }
+.summary-value { font-weight: 500; font-size: 12px; color: var(--text-primary); display: block; line-height: 1.3; margin-top: 2px; }
+.compare-table-wrapper { overflow-x: auto; border-radius: var(--radius-lg); border: 0.5px solid var(--border); margin-bottom: 1rem; }
+table.compare-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+table.compare-table th, table.compare-table td { padding: 8px 12px; text-align: left; border-bottom: 0.5px solid var(--border); vertical-align: middle; }
+table.compare-table th { background: var(--bg-secondary); font-weight: 500; font-size: 11px; color: var(--text-secondary); }
+table.compare-table th.building-header { font-size: 13px; color: var(--text-primary); padding: 12px; }
+table.compare-table th.building-header .b-name { font-weight: 500; }
+table.compare-table th.building-header .b-loc { font-size: 10px; color: var(--text-secondary); font-weight: 400; margin-top: 2px; }
+table.compare-table tr.section-row td { background: var(--bg-secondary); font-size: 10px; color: var(--text-secondary); padding: 6px 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.4px; }
+table.compare-table .row-label { color: var(--text-secondary); font-size: 11px; width: 150px; }
+table.compare-table .value-cell { position: relative; }
+table.compare-table .value-cell.winner { background: rgba(29, 158, 117, 0.08); font-weight: 500; padding-right: 24px; }
+table.compare-table .value-cell.winner::after { content: '★'; position: absolute; top: 50%; right: 8px; transform: translateY(-50%); color: #1D9E75; font-size: 11px; }
+table.compare-table .value-cell.loser { color: var(--text-tertiary); }
+table.compare-table td.score-cell { font-size: 16px; font-weight: 500; }
+.chip-mini { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 4px; font-weight: 500; }
+.chip-yes { background: var(--bg-success); color: var(--text-success); }
+.chip-no { background: var(--bg-danger); color: var(--text-danger); }
+.winners-panel { background: var(--bg-info); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 1rem; }
+.winners-panel h3 { font-size: 12px; font-weight: 500; margin: 0 0 10px; color: var(--text-info); text-transform: uppercase; letter-spacing: 0.5px; }
+.winners-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.winner-row { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.winner-icon { font-size: 14px; color: var(--text-info); }
+.winner-label { color: var(--text-secondary); }
+.winner-name { font-weight: 500; color: var(--text-primary); }
+.final-verdict { background: var(--bg-success); border-radius: var(--radius-md); padding: 14px 16px; font-size: 13px; line-height: 1.6; color: var(--text-success); }
+.note-box { background: var(--bg-warning); color: var(--text-warning); border-radius: var(--radius-md); padding: 10px 12px; font-size: 12px; margin-top: 1rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="comp-header">
+    <p class="comp-title">
+      <i class="ti ti-arrows-shuffle"></i>
+      Karşılaştırma modu
+      <span class="proto-tag">PROTOTİP</span>
+    </p>
+    <p class="comp-subtitle">3 örnek bina · Her satırda en iyi performans yıldız ile işaretlendi</p>
+  </div>
+
+  <div class="summary-cards">
+    <div class="summary-card">
+      <i class="ti ti-trophy summary-icon"></i>
+      <span class="summary-label">En yüksek skor</span>
+      <span class="summary-value">Marina Crown<br>27/35</span>
+    </div>
+    <div class="summary-card">
+      <i class="ti ti-cash summary-icon"></i>
+      <span class="summary-label">En ucuz</span>
+      <span class="summary-value">Marina Crown<br>85k AED</span>
+    </div>
+    <div class="summary-card">
+      <i class="ti ti-car summary-icon"></i>
+      <span class="summary-label">İşe en yakın</span>
+      <span class="summary-value">Bay Central<br>8 dk</span>
+    </div>
+    <div class="summary-card">
+      <i class="ti ti-snowflake summary-icon"></i>
+      <span class="summary-label">Chiller free</span>
+      <span class="summary-value">Sadece<br>Marina Crown</span>
+    </div>
+  </div>
+
+  <div class="compare-table-wrapper">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th style="width: 150px;"></th>
+          <th class="building-header">
+            <div class="b-name">The Point Tower</div>
+            <div class="b-loc">Dubai Marina · 74 m²</div>
+          </th>
+          <th class="building-header">
+            <div class="b-name">Marina Crown</div>
+            <div class="b-loc">Dubai Marina · 78 m²</div>
+          </th>
+          <th class="building-header">
+            <div class="b-name">Bay Central</div>
+            <div class="b-loc">Business Bay · 72 m²</div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="section-row"><td colspan="4">Genel</td></tr>
+        <tr>
+          <td class="row-label">Toplam skor</td>
+          <td class="value-cell score-cell loser">22/35</td>
+          <td class="value-cell score-cell winner">27/35</td>
+          <td class="value-cell score-cell">24/35</td>
+        </tr>
+        <tr>
+          <td class="row-label">Yıllık fiyat</td>
+          <td class="value-cell">90,000 AED</td>
+          <td class="value-cell winner">85,000 AED</td>
+          <td class="value-cell">88,000 AED</td>
+        </tr>
+        <tr>
+          <td class="row-label">Aylık (USD)</td>
+          <td class="value-cell">$2,042</td>
+          <td class="value-cell winner">$1,929</td>
+          <td class="value-cell">$1,997</td>
+        </tr>
+        <tr>
+          <td class="row-label">Daire boyutu</td>
+          <td class="value-cell">74 m²</td>
+          <td class="value-cell winner">78 m²</td>
+          <td class="value-cell loser">72 m²</td>
+        </tr>
+        <tr>
+          <td class="row-label">Banyo</td>
+          <td class="value-cell">2</td>
+          <td class="value-cell">2</td>
+          <td class="value-cell winner">2.5</td>
+        </tr>
+
+        <tr class="section-row"><td colspan="4">Mesafe</td></tr>
+        <tr>
+          <td class="row-label">BB1 (araba)</td>
+          <td class="value-cell loser">15 dk</td>
+          <td class="value-cell">10 dk</td>
+          <td class="value-cell winner">8 dk</td>
+        </tr>
+        <tr>
+          <td class="row-label">BB1 (yürüme)</td>
+          <td class="value-cell loser">~50 dk</td>
+          <td class="value-cell">~45 dk</td>
+          <td class="value-cell winner">~25 dk</td>
+        </tr>
+
+        <tr class="section-row"><td colspan="4">Puanlar (0-5)</td></tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-parking"></i> Otopark</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell winner">5/5</td>
+          <td class="value-cell loser">3/5</td>
+        </tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-paw"></i> Pet</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell winner">5/5</td>
+        </tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-bug"></i> Koku/böcek</td>
+          <td class="value-cell loser">2/5</td>
+          <td class="value-cell winner">5/5</td>
+          <td class="value-cell">4/5</td>
+        </tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-package"></i> Kurye</td>
+          <td class="value-cell">3/5</td>
+          <td class="value-cell winner">4/5</td>
+          <td class="value-cell">3/5</td>
+        </tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-walk"></i> Canlılık</td>
+          <td class="value-cell winner">5/5</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell loser">3/5</td>
+        </tr>
+        <tr>
+          <td class="row-label"><i class="ti ti-users"></i> Demografi</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell">4/5</td>
+          <td class="value-cell loser">3/5</td>
+        </tr>
+
+        <tr class="section-row"><td colspan="4">Olanaklar</td></tr>
+        <tr>
+          <td class="row-label">Chiller Free</td>
+          <td class="value-cell loser"><span class="chip-mini chip-no">YOK</span></td>
+          <td class="value-cell winner"><span class="chip-mini chip-yes">VAR</span></td>
+          <td class="value-cell loser"><span class="chip-mini chip-no">YOK</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">Pool</td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+        </tr>
+        <tr>
+          <td class="row-label">GYM</td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+          <td class="value-cell"><span class="chip-mini chip-yes">VAR</span></td>
+        </tr>
+
+        <tr class="section-row"><td colspan="4">Diğer</td></tr>
+        <tr>
+          <td class="row-label">Ödeme planı</td>
+          <td class="value-cell loser">Belirsiz</td>
+          <td class="value-cell winner">4 çek</td>
+          <td class="value-cell">2 çek</td>
+        </tr>
+        <tr>
+          <td class="row-label">Furnishing</td>
+          <td class="value-cell">Eşyalı</td>
+          <td class="value-cell">Boş</td>
+          <td class="value-cell">Kısmi</td>
+        </tr>
+        <tr>
+          <td class="row-label">Salik tahmini</td>
+          <td class="value-cell loser">~260 AED/ay</td>
+          <td class="value-cell loser">~260 AED/ay</td>
+          <td class="value-cell winner">~0 AED/ay</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="winners-panel">
+    <h3>🏆 Şampiyonlar özeti</h3>
+    <div class="winners-grid">
+      <div class="winner-row"><i class="ti ti-trophy winner-icon"></i><span class="winner-label">Toplam skor:</span><span class="winner-name">Marina Crown (27/35)</span></div>
+      <div class="winner-row"><i class="ti ti-cash winner-icon"></i><span class="winner-label">Fiyat:</span><span class="winner-name">Marina Crown (85k)</span></div>
+      <div class="winner-row"><i class="ti ti-ruler winner-icon"></i><span class="winner-label">Alan:</span><span class="winner-name">Marina Crown (78 m²)</span></div>
+      <div class="winner-row"><i class="ti ti-car winner-icon"></i><span class="winner-label">İş mesafesi:</span><span class="winner-name">Bay Central (8 dk)</span></div>
+      <div class="winner-row"><i class="ti ti-snowflake winner-icon"></i><span class="winner-label">Chiller free:</span><span class="winner-name">Marina Crown</span></div>
+      <div class="winner-row"><i class="ti ti-walk winner-icon"></i><span class="winner-label">Canlılık:</span><span class="winner-name">The Point (5/5)</span></div>
+      <div class="winner-row"><i class="ti ti-bug winner-icon"></i><span class="winner-label">Koku/böcek:</span><span class="winner-name">Marina Crown (5/5)</span></div>
+      <div class="winner-row"><i class="ti ti-credit-card winner-icon"></i><span class="winner-label">Ödeme:</span><span class="winner-name">Marina Crown (4 çek)</span></div>
+    </div>
+  </div>
+
+  <div class="final-verdict">
+    <strong>🎯 Önerim: Marina Crown</strong> belirgin şekilde en iyi seçim. 8 kategoride şampiyon, sadece <strong>canlılık</strong> (The Point) ve <strong>iş mesafesi</strong> (Bay Central) konularında geride. Bütçen 5k AED tasarruf, daire 4 m² daha büyük, chiller free olduğu için yıllık ~12k AED tasarruf, 4 çek ödeme avantajı. Tek dezavantajı: <strong>boş daire</strong> — mobilya için 25-50k AED bir kerelik harcama gerekir. Eğer Marina'nın gece hareketliliği senin için kritik değilse <strong>önce Marina Crown'a git gör.</strong>
+  </div>
+
+  <div class="note-box">
+    <strong>⚠️ Not:</strong> Bu prototip <strong>hayali 3 bina</strong> ile yapıldı. Gerçek scraping sonuçlarını aldığında bu görünüm aynı yapıyla otomatik dolacak. Marina Crown ve Bay Central <strong>uydurma binalar</strong>, sadece tasarımı görebilmen için.
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+  "building_name": "Skyview Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:47:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html",
+    "websearch_queries": [
+      "\"Skyview Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Skyview Tower\" reddit dubai apartment review",
+      "\"Skyview Tower\" dubai expat forum review",
+      "\"Skyview Tower\" \"site:youtube.com\" tour review",
+      "\"Skyview Tower\" Dubai Marina maintenance management complaint",
+      "\"Skyview Tower\" dubai living tenant review pros cons",
+      "\"Skyview Tower\" Dubai Marina parking elevator noise",
+      "\"Skyview Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Skyview Tower konum olarak çok güçlü — plaja 5 dakika yürüme, JBR The Walk, restoranlar ve Marina yürüyüş yolu hemen yanı başında. Ancak sakinlerin en çok şikayet ettiği konu BAKIM. PropertyFinder yorum sitesinde 12 değerlendirmeyle ortalama 3.4/5; bağımsız yorum sitesi flatreviews.com'da ise 9 yorumla sadece 2.8/5. Birden fazla sakin havuz, jakuzi, sauna ve buhar odasının 6 aydan uzun süredir kapalı olduğunu, dört soğutma ünitesinden sadece birinin çalıştığını, spor salonu aletlerinin bozuk ve kirli olduğunu, koridor lambalarının değişmediğini (sakinlerin kendi parasıyla yaptırdığını) yazıyor. Bir kiracı 608 numaralı dairede 2 yıl kaldıktan sonra 'klima sürekli su kaçırıyordu, kullanmasanız bile ücretini ödüyorsunuz, ev sahibi ve bina yönetimi tamamen ilgisizdi' diyor.\n\nBina ağırlıklı olarak Airbnb/tatil kiralaması ile dolu. Birden fazla yorumcu 'turistler için iyi ama aile veya uzun süre kalmak isteyenler için uygun değil' diyor. Güvenlik zayıf: otopark bariyerleri çalışmıyor, kapılar geçiş kartı istemiyor, 'herkes binaya girip istediği kata çıkabiliyor' uyarısı var; gündüz güvenliği ise 'soğuk/yardımsever değil' olarak tarif edilmiş.\n\nOtopark ücretsiz ve dört kat kapalı ama zemin kattaki restoran ile paylaşılıyor — perşembe akşamları yer bulmak zor. Olumlu yanlar: deniz/marina manzarası, geniş daireler ve plaja yakınlık herkesin övdüğü noktalar. Klima su kaçırması + soğutma arızaları nem/küf riski doğurabileceğinden gezide bu mutlaka kontrol edilmeli.",
+  "overall_assessment": "Mükemmel konum (plaja ve Marina yürüyüş yoluna 5 dk) ama ciddi bakım ve yönetim sorunlarıyla gölgelenmiş bir bina. Ortak olanaklar (havuz/jakuzi/sauna/spor salonu) aylarca kapalı kalmış, soğutma sistemi büyük oranda arızalı, güvenlik/giriş kontrolü çok zayıf ve bina büyük ölçüde Airbnb turist trafiğiyle dolu. Aile/uzun dönem yaşam için ortalamanın altında; sadece konum öncelikliyse ve daire özel olarak iyi bakımlıysa düşünülebilir.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "completely free parking - although one barrier doesn't even work ... Since we are sharing the bays with the restaurant...you are lucky if on a Thursday night you manage to find one single space",
+          "source": "https://flatreviews.com/dubai/reviews/3544/skyview-tower-resident-reviews"
+        },
+        {
+          "quote": "the only drawback is the limited availability of guest parking but now they are offering more guest parkings",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        },
+        {
+          "quote": "four levels of covered parking",
+          "source": "https://www.bayut.com/buildings/skyview-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The air conditioning system is leaking, and even if you don't use it, you're still expected to pay for it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest services and concierge staff available; CCTV monitoring system with trained staff",
+          "source": "https://www.bayut.com/buildings/skyview-tower/"
+        },
+        {
+          "quote": "anyone can enter the building at all time ... Security has no phone to call them to in the building",
+          "source": "https://flatreviews.com/dubai/reviews/3544/skyview-tower-resident-reviews"
+        },
+        {
+          "quote": "Restaurant on Ground Floor",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "5 Min walk from beach, Restaurant on Ground Floor ... So close to the beach, great restaurants and the best that Marina has to offer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        },
+        {
+          "quote": "the ease of walking to the beach, JBR The Walk, Dubai Marina and Dubai Media City. There are amenities literally on the front door",
+          "source": "https://flatreviews.com/dubai/reviews/3544/skyview-tower-resident-reviews"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is good for tourists as most of the apartments are on Air BNB and likes. Great location for tourists but not a place for the family and the ones who wants to stay for long.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        },
+        {
+          "quote": "1 BR Luxury in Skyview Tower - Dubai Marina (Airbnb listing) ... Studio apartment in Sky View Tower Dubai Marina (Airbnb listing)",
+          "source": "https://www.airbnb.com/rooms/869969395114099663"
+        },
+        {
+          "quote": "The building is very good and Family oriented, 5 Min walk from beach",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Ortak olanaklar aylarca kapalı",
+      "body": "Havuz, jakuzi, sauna ve buhar odası 6 aydan uzun süredir kapalı; dört soğutma ünitesinden sadece biri çalışıyor; spor salonu aletleri bozuk ve kirli. Birden fazla sakin 'sıfır bakım' diyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3544/skyview-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Klima su kaçırması (nem/küf riski)",
+      "body": "608 numaralı dairede 2 yıl kalan kiracı klimanın sürekli su kaçırdığını ve kullanılmasa bile ücretlendirildiğini yazıyor. Soğutma arızalarıyla birlikte nem/küf riski — gezide kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf güvenlik ve giriş kontrolü",
+      "body": "Otopark bariyerleri çalışmıyor, kapılar geçiş kartı istemiyor, 'herkes binaya girip istediği kata çıkabiliyor'. Gündüz güvenliği yardımsever değil olarak tarif edilmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3544/skyview-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Ağırlıklı Airbnb/turist trafiği",
+      "body": "Dairelerin çoğu Airbnb tatil kiralamasında; sakin 'turistler için iyi, aile ve uzun dönem için değil' diyor. Sürekli giriş-çıkış ve gürültü riski.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — plaja 5 dk",
+      "body": "Plaja, JBR The Walk'a, Marina yürüyüş yoluna ve restoranlara yürüme mesafesinde; metroya 15 dk yürüme. Geniş daireler ve deniz/marina manzarası sakinlerin ortak övgüsü.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-skyview-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083942413330078,
+    "lng": 55.142555236816406
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.50 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2010,
+  "year_evidence": "project of Halcon Real Estate completed in 2010. [Dubai Marina](https://www.b",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.841345Z"
+}

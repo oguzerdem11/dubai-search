@@ -1,0 +1,198 @@
+{
+  "building_name": "Al Mesk Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:20:14Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html",
+    "websearch_queries": [
+      "\"Al Mesk Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Mesk Tower\" reddit dubai apartment review",
+      "\"Al Mesk Tower\" dubai expat forum review",
+      "\"Al Mesk Tower\" \"site:youtube.com\" tour review",
+      "\"Al Mesk Tower\" Dubai Marina maintenance management complaint",
+      "\"Al Mesk Tower\" dubai living tenant review pros cons",
+      "\"Al Mesk Tower\" Dubai Marina parking elevator noise",
+      "\"Al Mesk Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Al Mesk Tower, Marina'nın merkezinde Emaar'ın yaptığı 6 kuleli grubun (Emaar 6 Towers) bir parçası. PropertyFinder yorum sitesinde 11 değerlendirme ortalaması 4.5/5 — Marina için yüksek bir puan. Sakinler binayı 'bölgenin en iyilerinden', 'manzara ve konum harika', 'metro, market ve restoranlara çok yakın' diye övüyor. Emaar yapımı olması ve kapalı otopark, havuz, spor salonu, sauna, 7/24 güvenlik, resepsiyon (concierge) ve kapalı devre kamera bulunması güçlü yanları.\n\nEn önemli uyarı GÜRÜLTÜ ve KISA DÖNEM KİRALAMA. Bir sakin '3. kat dairemizin havuz manzarası güzeldi ama üst kattaki çocuklar, alt kattaki tadilat ve yan dairedeki AirBnb'nin gürültüsü bize fazla geldi' diyor. Binada çok sayıda tatil-kiralama/AirBnb dairesi var (Golden Casa, Deluxe Holiday Homes, Marriott Homes & Villas gibi şirketler bu binada günlük kiralama yapıyor) — bu da değişken komşular ve gürültü demek. Ayrıca 'misafir otoparkı bazen yetmiyor' şikayeti var; otopark dairesi olanlar için sorun değil ama misafir park yeri kısıtlı.\n\nKedi/köpek konusunda kaynaklar genel olarak bina 'pet-friendly' diyor, ama bazı tatil-kiralama ilanları 'evcil hayvan kabul edilmiyor' yazıyor — bu daire sahibine/yönetim şirketine göre değişebilir. 3 kedi için gezi öncesi bina yönetimine evcil hayvan kuralını mutlaka yazılı teyit ettir. Bina 2003 yapımı (23 yıllık) — yaşına rağmen Emaar bakımı ve yüksek PF puanı olumlu, ama gezide ortak alanların ve daire içi tesisatın yaşını kontrol et.",
+  "overall_assessment": "Marina merkezinde, metro ve Marina Walk'a yürüme mesafesinde, Emaar yapımı yüksek puanlı (4.5/5) köklü bir kule. Konum, olanaklar ve bakım güçlü; ana riskler gürültü, binadaki yoğun günlük-kiralama (AirBnb) kültürü, sınırlı misafir otoparkı ve evcil hayvan kuralındaki belirsizlik. Doğru daire seçilirse (yüksek kat, AirBnb komşusu olmayan) iyi bir aday.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amazing place to live, with lovely surroundings, but sometimes there is not enough guest parking",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "There is covered parking in Al Mesk Tower for residents.",
+          "source": "https://www.bayut.com/buildings/al-mesk-tower/"
+        },
+        {
+          "quote": "covered parking structure serves the building (guest parking limited)",
+          "source": "https://dubaimls.ae/blog/al-mesk-tower-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Mesk Tower Dubai Marina is pet-friendly.",
+          "source": "https://www.bayut.com/buildings/al-mesk-tower/"
+        },
+        {
+          "quote": "Conflicting reports: building is pet-friendly though some vacation rental listings indicate pets not allowed at certain units — varies by owner/management.",
+          "source": "https://dubaimls.ae/blog/al-mesk-tower-dubai-marina/"
+        },
+        {
+          "quote": "Pet-friendly building (Emaar 6 Towers)",
+          "source": "https://arabmls.org/al-mesk-tower-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "11 yorumun hiçbirinde koku, küf, böcek veya drenaj şikayeti yok; sakinler 'one of the best in the area' diyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "No resident feedback regarding smell, pests, cleanliness or maintenance issues found.",
+          "source": "https://www.bayut.com/buildings/al-mesk-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and guest services; security staff on duty with full CCTV coverage.",
+          "source": "https://www.bayut.com/buildings/al-mesk-tower/"
+        },
+        {
+          "quote": "The tower offers 24-hour concierge and guest services.",
+          "source": "https://dubaimls.ae/blog/al-mesk-tower-dubai-marina/"
+        },
+        {
+          "quote": "24-hour security",
+          "source": "https://arabmls.org/al-mesk-tower-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community... great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "Great building and area to live. Very close to metro and shops and restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "Located in the heart of Dubai Marina, adjacent to Dubai Metro Station, close to Marina Walk.",
+          "source": "https://arabmls.org/al-mesk-tower-dubai-marina/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "Emaar 6 Towers community is known for its sense of community, making it an ideal choice for families and individuals alike.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+        },
+        {
+          "quote": "Ideal choice for families and individuals; close to schools, shopping and entertainment.",
+          "source": "https://arabmls.org/al-mesk-tower-dubai-marina/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, yüksek bina puanı",
+      "body": "Emaar 6 Towers grubunun parçası; PropertyFinder'da 11 yorum ortalaması 4.5/5. Sakinler 'bölgenin en iyilerinden', konum ve manzara harika diyor. Kapalı otopark, havuz, spor salonu, sauna, 7/24 güvenlik, resepsiyon ve kapalı devre kamera mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli (teyit gerek)",
+      "body": "Bayut ve diğer kaynaklar binayı pet-friendly olarak gösteriyor. Ancak bazı günlük-kiralama ilanları 'evcil hayvan yok' diyor — kural daire sahibine göre değişebilir. 3 kedi için bina yönetimine yazılı teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/al-mesk-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü + yoğun günlük kiralama (AirBnb)",
+      "body": "Bir sakin 'üst kattaki çocuklar, alt kattaki tadilat ve yan dairedeki AirBnb gürültüsü fazla geldi' diyor. Binada Golden Casa, Deluxe Holiday Homes, Marriott Homes & Villas gibi şirketler günlük kiralama yapıyor — değişken komşu ve gürültü riski. Yüksek kat ve AirBnb komşusu olmayan daire seç.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yetersiz",
+      "body": "Sakin yorumu: 'sometimes there is not enough guest parking'. Daire otoparkı sorun değil ama misafir park yeri kısıtlı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-mesk-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.084335327148438,
+    "lng": 55.14925003051758
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 13,
+    "pf_review_count": 11,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "er is a 40-storey building developed by Emaar Properties. The project was launched in 2002 and c",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/al-mesk-tower/",
+  "year_completed": 2002,
+  "year_evidence": "r Properties. The project was launched in 2002 and completed in 2003. This h",
+  "developer_year": "Emaar Properties (2002)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.780691Z"
+}

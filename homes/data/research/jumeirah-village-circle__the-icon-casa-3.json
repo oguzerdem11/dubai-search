@@ -1,0 +1,162 @@
+{
+  "building_name": "The Icon Casa 3",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:42:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html",
+    "websearch_queries": [
+      "\"The Icon Casa 3\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Icon Casa 3\" reddit dubai apartment review",
+      "\"The Icon Casa 3\" dubai expat forum review",
+      "\"The Icon Casa 3\" \"site:youtube.com\" tour review",
+      "\"The Icon Casa 3\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Icon Casa 3\" dubai living tenant review pros cons",
+      "\"The Icon Casa 3\" Jumeirah Village Circle parking elevator noise",
+      "\"The Icon Casa 3\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina (The Icon Casa 3) çok yeni — 2023'te tamamlanmış, 6 katlı küçük bir bina, JVC District 12'de. PropertyFinder'da binaya özel SAKİN yorumu yok; bulunan 6 yorumun hepsi genel Jumeirah Village Circle bölgesi hakkında. Yani binanın kendi temizliği, böcek/koku durumu, asansör ve bakım kalitesi hakkında doğrulanmış bir sakin geri bildirimi bulunamadı. Bina yeni olduğu için (3 yaşında) eskimeye bağlı sorunlar henüz beklenmez ama bu bir kanıt değil, sadece bir not.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, yeşil, yürünebilir, her kilometrede bir park, kedi/köpek izinli alanlar, Circle Mall ve bol market/kafe var. En sık şikayet ise giriş-çıkış trafiği — özellikle sabah ve akşam saatlerinde JVC çıkışları dar olduğu için sıkışıyor. Bir sakin 'bölge son 2 yılda çok pahalandı, evler küçük ama kira yüksek, taşınmayı düşünüyorum' demiş. Toplu taşıma zayıf, araba şart.\n\nBina olanakları (emlak sitesi verisi): kapalı otopark (daireye tahsisli), havuz, spor salonu, çocuk oyun alanı, 7/24 güvenlik ve kapalı devre kamera, merkezi soğutma. Geliştiricinin (The Icon Casa Properties) genel binalarında kedi/köpek izinli politika belirtiliyor; ama Casa 3'e özel net teyit yok. Gezide MUTLAKA binaya özel sorulmalı.",
+  "overall_assessment": "The Icon Casa 3, JVC District 12'de 2023 yapımı yeni ve küçük (6 katlı) bir bina. Binaya özel sakin yorumu bulunamadığından bakım, koku/böcek ve yönetim kalitesi doğrulanamadı; bölge yorumları olumlu (sakin, yeşil, yürünebilir) ama JVC çıkış trafiği en büyük şikayet. Olanaklar yeterli görünüyor (kapalı otopark, havuz, spor salonu, güvenlik) fakat pet politikası ve temizlik gezide bizzat teyit edilmeli.",
+  "developer": "The Icon Casa Properties",
+  "year_completed": 2023,
+  "developer_year": "The Icon Casa Properties (2023). Mimari danışman Em Square Engineering Consultants, müteahhit MAK Oasis Contracting. İnşaat 2020-2023.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Covered parking with reserved spaces per apartment",
+          "source": "https://www.bayut.com/buildings/the-icon-casa/"
+        },
+        {
+          "quote": "Covered parking (allocated for residents)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-the-icon-casa"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pet-friendly complex",
+          "source": "https://www.bayut.com/buildings/the-icon-casa/"
+        },
+        {
+          "quote": "loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24-hour security & CCTV surveillance",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-the-icon-casa"
+        },
+        {
+          "quote": "24-hour concierge and guest services",
+          "source": "https://www.bayut.com/buildings/the-icon-casa/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming... so green and walkable... a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+        },
+        {
+          "quote": "There is also a mall within the community... several dining options available, offering a variety of cuisines",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+        },
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023)",
+      "body": "2023'te tamamlanmış, 6 katlı küçük bina. Eskimeye bağlı bakım/böcek sorunları için henüz erken; ancak bu bir kanıt değil, sadece olumlu sinyal.",
+      "source_url": "https://propsearch.ae/dubai/the-icon-casa-3"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli (geliştirici politikası)",
+      "body": "The Icon Casa binaları için kedi/köpek izinli politika belirtiliyor; bölge de köpek dostu. Casa 3'e özel net teyit yok — gezide bina yönetimine sorun.",
+      "source_url": "https://www.bayut.com/buildings/the-icon-casa/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC çıkış trafiği",
+      "body": "Sakinlerin en sık şikayeti: JVC giriş-çıkışları dar, sabah/akşam saatlerinde sıkışıyor. Toplu taşıma zayıf, araba şart. Bir sakin 'çıkış çok dar, trafiği artırıyor' demiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel yorum yok",
+      "body": "PropertyFinder'da Icon Casa 3'e özel sakin yorumu bulunamadı (6 yorumun hepsi genel JVC). Temizlik, koku/böcek, asansör ve bakım kalitesi doğrulanamadı — gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-icon-casa-3.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.057342529296875,
+    "lng": 55.21487045288086
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.60 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

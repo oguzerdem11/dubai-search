@@ -1,0 +1,165 @@
+{
+  "building_name": "Lana Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:14:22Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html",
+    "websearch_queries": [
+      "\"Lana Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Lana Tower\" reddit dubai apartment review",
+      "\"Lana Tower\" dubai expat forum review",
+      "\"Lana Tower\" \"site:youtube.com\" tour review",
+      "\"Lana Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"Lana Tower\" dubai living tenant review pros cons",
+      "\"Lana Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"Lana Tower\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/lana-tower",
+    "fazwaz": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/lana-tower",
+    "tripadvisor_stella_stays": "https://www.tripadvisor.com/Hotel_Review-g295424-d27704880-Reviews-Stella_Stays_Lana_Tower_Jvc_Dubai-Dubai_Emirate_of_Dubai.html",
+    "flatreviews_jvc": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Lana Tower, Jumeirah Village Circle bölgesinde 20 katlı bir konut binası; geliştiricisi Orient Gate Real Estate, 2020 sonunda tamamlanmış. Binaya özel sakin yorumu çok az: PropertyFinder yorum sayfasındaki 6 yorum aslında bina değil, JVC bölgesi geneliyle ilgili. Bu yüzden bina hakkında elimizde sağlam, bağımsız kanıt sınırlı — birçok puanın güven derecesi düşük.\n\nEn dikkat çeken bina-içi sinyal, binada faaliyet gösteren kısa dönem kiralık (Stella Stays Lana Tower) için TripAdvisor'da verilen 1/5 puan (2 değerlendirme): bir misafir odasında 'çok kötü bir koku' olduğunu, temizliğe rağmen geçmediğini ve odada kalamadıklarını yazmış. Başka bir misafir ise binanın karşısındaki 3 şantiyeden gelen gürültünün sabahın erken saatlerinde uyuttuğunu söylemiş. Bu koku şikayeti tek kaynak olsa da, 3 kedili bir hane için risklidir ve mutlaka yerinde teyit edilmeli. JVC'nin genel sorunu olan giriş-çıkış trafiği ve süregelen inşaat yorumlarda sık tekrarlanıyor.\n",
+  "overall_assessment": "Bina-özel kanıt zayıf: PF'deki 6 yorum bölge geneli, binaya dair değil. Tek somut bina-içi sinyal Stella Stays'in TripAdvisor 1/5 puanı — bir odada giderilemeyen ağır koku ve karşıdaki şantiyelerden erken saat gürültüsü. Olanaklar (havuz, spor salonu, otopark, çocuk oyun alanı, koşu parkuru) ve pet-dostu JVC bölgesi artı; ancak koku şikayeti 3 kedili hane için yerinde teyit gerektirir. Net karar için ek bina-özel sakin yorumu lazım.",
+  "developer": "Orient Gate Real Estate",
+  "year_completed": 2020,
+  "developer_year": "Orient Gate Real Estate (2020 sonu / Q4 2020 tamamlandı). Mimar: Al Khawajah Engineering Consultancy. 20 katlı, JVC District 17.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Lana Tower features a gymnasium, swimming pool, and kids' play area. Additional amenities include parking and a jogging track.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/lana-tower"
+        },
+        {
+          "quote": "Lana Tower JVC, 20-storey residential building, JVC District 17 — building info page.",
+          "source": "https://propsearch.ae/dubai/lana-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building is listed as pet friendly.",
+          "source": "https://propsearch.ae/dubai/lana-tower"
+        },
+        {
+          "quote": "There’s a park almost every kilometre, loads of dog-friendly spots... from the parks to the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Upon checking in we felt very bad smell in our room # 601 we couldn't stay there. After housekeeping refreshing the room, the problem persisted.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d27704880-Reviews-Stella_Stays_Lana_Tower_Jvc_Dubai-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html"
+        },
+        {
+          "quote": "This neighborhood is known for its calm and peaceful atmosphere... It offers plenty of parks and green spaces.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-lana-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina içinde koku şikayeti",
+      "body": "Binada faaliyet gösteren kısa dönem kiralık (Stella Stays Lana Tower) TripAdvisor'da 1/5 puan aldı. Bir misafir oda 601'de 'çok kötü koku' olduğunu, temizliğe rağmen geçmediğini ve kalamadıklarını yazdı. Tek kaynak ama 3 kedili hane için risk — gezide drenaj/banyo kokusu bizzat teyit edilmeli.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d27704880-Reviews-Stella_Stays_Lana_Tower_Jvc_Dubai-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Karşıda şantiye gürültüsü",
+      "body": "Bir misafir binanın karşısında 3 inşaat alanı olduğunu, sabahın erken saatinde gürültüyle uyandıklarını belirtti. JVC genelinde süregelen inşaat ve giriş-çıkış trafiği yorumlarda sık tekrarlanıyor.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d27704880-Reviews-Stella_Stays_Lana_Tower_Jvc_Dubai-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge ve bina",
+      "body": "Bina pet-friendly olarak listeleniyor; JVC bölgesi her kilometrede park, köpek gezdirme alanları ve yeşil yürüyüş yollarıyla evcil hayvan dostu olarak biliniyor.",
+      "source_url": "https://propsearch.ae/dubai/lana-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar tam",
+      "body": "Havuz, spor salonu, çocuk oyun alanı, otopark ve koşu parkuru bina olanakları arasında. Zemin katta Subway, restoran ve matbaa var; günlük ihtiyaçlar yürüme mesafesinde.",
+      "source_url": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/jumeirah-village-circle-jvc/lana-tower"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.060060501098633,
+    "lng": 55.21625900268555
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/orient-gate-real-estate\">Orient Gate Real Estate</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/lana-tower",
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.6,
+    "scores_mean": 3.6,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "building_name": "Marina View Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:29:43Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-close-to-metro-0-commission-limited-time-offer.html",
+    "websearch_queries": [
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" reddit dubai apartment review",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" dubai expat forum review",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" \"site:youtube.com\" tour review",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" Dubai Marina maintenance management complaint",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" dubai living tenant review pros cons",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" Dubai Marina parking elevator noise",
+      "\"Marina View - Close to Metro- 0 commission- Limited Time Offer\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Not: Bu ilan başlığı ('Close to Metro - 0 commission - Limited Time Offer') sadece pazarlama metni; gerçek bina Dubai Marina'daki Marina View Tower (iki kuleli kompleks: A ve B). Koordinatlar bunu doğruluyor.\n\nBina hakkında bağımsız sakin yorumu BULUNAMADI — ne PropertyFinder yorum sayfasında, ne Bayut'ta, ne de FlatReviews gibi sakin sitelerinde bu binaya özel değerlendirme çıktı. Dolayısıyla koku/böcek, demografi gibi yaşanmışlığa dayalı kriterler için elimizde kanıt yok; gezi sırasında yerinde kontrol şart. (Web aramasında çıkan hamamböceği şikayeti 'Marina View Hotel Apartments' adlı AYRI bir otel-apart için, bu konut binası değil — karıştırılmamalı.)\n\nResmi bina bilgileri olumlu: New City Developers tarafından 2007'de tamamlanmış, Tower A 23 kat / Tower B 11 kat, toplam 410 daire. Olanaklar arasında kapalı (bodrum) otopark, sıcaklık kontrollü havuz, spor salonu, sauna/spa, jakuzi, çocuk oyun alanı, 24 saat resepsiyon + bakım servisi ve kapalı devre kamera var. Metroya yürüme mesafesi avantajlı. Kedi/köpek 'talep üzerine, ek ücretle' kabul ediliyor görünüyor ama bu bilgi rezervasyon sitelerinden geldiği için kesin değil — bina yönetimine teyit ettirilmeli.",
+  "overall_assessment": "Marina View Tower (New City Developers, 2007; 410 daire, A/B kuleleri) konum ve olanak açısından iyi — kapalı otopark, 24 saat resepsiyon, havuz/spor salonu, metroya yakın. Ancak bina-spesifik sakin yorumu hiçbir kaynakta bulunamadığı için koku/böcek ve demografi gibi kritik kriterler kanıtsız kaldı; karar öncesi yerinde inceleme zorunlu.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "residents getting a dedicated spot in the basement, while guests and visitors have to settle for street parking",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "There is ample parking in Marina View Tower Dubai, with residents getting a dedicated spot in the basement",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-a/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are allowed on request, and charges may apply at some Marina View Tower properties",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-b/"
+        },
+        {
+          "quote": "Hidden Gem in the Heart of Dubai Marina Pet Policy",
+          "source": "https://www.bringfido.co.uk/lodging/1701116"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front-desk help and maintenance service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Along with 24-hour front-desk help, Marina View Towers Dubai Marina offers concierge and maintenance service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-a/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina View Tower two-tower residential complex located in Dubai Marina, walking distance to metro",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "Marina View Towers - Dubai",
+          "source": "https://propsearch.ae/dubai/marina-view-towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + 24 saat resepsiyon",
+      "body": "Sakinlere bodrumda ayrılmış otopark, 24 saat resepsiyon, bakım servisi ve kapalı devre kamera. Havuz, spor salonu, sauna/spa, jakuzi mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Metroya yürüme mesafesi",
+      "body": "Dubai Marina merkezinde, metro istasyonuna yakın konum — canlı bölge.",
+      "source_url": "https://propsearch.ae/dubai/marina-view-towers"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-spesifik sakin yorumu yok",
+      "body": "PropertyFinder, Bayut ve FlatReviews dahil hiçbir kaynakta bu binaya özel sakin değerlendirmesi bulunamadı. Koku/böcek, gürültü, demografi kriterleri kanıtsız — gezide yerinde kontrol şart. (Web'de çıkan hamamböceği şikayeti AYRI bir mülk olan 'Marina View Hotel Apartments' için, bu bina değil.)",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-close-to-metro-0-commission-limited-time-offer.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069069258795,
+    "lng": 55.13441226301
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.25,
+    "scores_mean": 4.25,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 0,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.25 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

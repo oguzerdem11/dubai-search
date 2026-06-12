@@ -1,0 +1,179 @@
+{
+  "building_name": "Binghatti Phantom",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:42:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html",
+    "websearch_queries": [
+      "\"Binghatti Phantom\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Binghatti Phantom\" reddit dubai apartment review",
+      "\"Binghatti Phantom\" dubai expat forum review",
+      "\"Binghatti Phantom\" \"site:youtube.com\" tour review",
+      "\"Binghatti Phantom\" Jumeirah Village Circle maintenance management complaint",
+      "\"Binghatti Phantom\" dubai living tenant review pros cons",
+      "\"Binghatti Phantom\" Jumeirah Village Circle parking elevator noise",
+      "\"Binghatti Phantom\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina ÇOK YENİ — Ekim 2025'te tamamlanmış, yani şu an sadece 8 aylık. Bu yüzden binanın kendisi hakkında gerçek sakin yorumu, bakım geçmişi veya böcek/koku şikayeti HENÜZ YOK. PropertyFinder yorum sayfasındaki 6 yorum binayı değil, sadece Jumeirah Village Circle mahallesini anlatıyor. Bu binayı değerlendirirken bina-içi deneyimden çok mahallenin genel özelliklerine ve binanın yeni olmasının avantajına bakıyoruz.\n\nMahalle tarafı genel olarak olumlu: sakinler bölgeyi sakin, yeşil ve yürünebilir buluyor, neredeyse her kilometrede park var, kedi/köpek gezdirmeye uygun alanlar mevcut, Circle Mall ve bol market/kafe yakın. En sık şikayet edilen konu ise giriş-çıkıştaki yoğun trafik (özellikle işe gidiş-dönüş saatlerinde, çıkış yolu dar). Bir sakin 'mahalle 2 yıl öncesine kadar çok iyiydi ama trafik çok kötüleşti ve kiralar pahalandı' diyerek taşınmayı düşündüğünü yazmış.\n\nBina yepyeni olduğu için tesisler (havuz, geniş spor salonu, 24 saat resepsiyon, padel kortu, çocuk oyun alanı, BBQ) sıfır durumda olmalı; 4 katlı kapalı otopark ve 24 saat güvenlik teyitli. Risk: yeni binalarda ilk yıllarda yönetim ve bakım kalitesi henüz oturmamış olabilir; gerçek performans 1-2 yıl içinde belli olur. Kedileriniz için bina yönetiminin pet (kedi/köpek) iznini taşınmadan ÖNCE yazılı teyit ettirmeniz şart — çünkü binanın kendi kuralı hakkında kamuya açık bilgi bulunamadı.",
+  "overall_assessment": "Binghatti Phantom, Binghatti Developers tarafından yapılmış ve Ekim 2025'te teslim edilmiş 45 katlı, 354 daireli yeni bir kule (JVC District 17). Bina o kadar yeni ki bina-özel sakin yorumu, bakım veya böcek/koku verisi henüz oluşmamış; eldeki tüm yorumlar mahalle (JVC) seviyesinde ve genel olarak olumlu (sakin, yeşil, yürünebilir, kedi/köpek dostu, Circle Mall yakın) ama giriş-çıkış trafiği belirgin bir dezavantaj. Tesisler ve otopark güçlü, ancak yeni bina olması nedeniyle yönetim/bakım kalitesi henüz kanıtlanmamış. Kedi izni mutlaka yazılı teyit edilmeli.",
+  "developer": "Binghatti Developers",
+  "year_completed": 2025,
+  "developer_year": "Binghatti Developers (2025)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Four levels of parking in Binghatti Phantom are available.",
+          "source": "https://www.bayut.com/buildings/binghatti-phantom/"
+        },
+        {
+          "quote": "24-hour security, maintenance and waste disposal services",
+          "source": "https://www.bayut.com/buildings/binghatti-phantom/"
+        },
+        {
+          "quote": "Good for those on a budget who drive. (JVC sakin yorumu — bölge araba odaklı)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... (JVC mahalle yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        },
+        {
+          "quote": "the community was good... with the walk-friendly capabilities, the parks to the pet-friendly perks (JVC sakin yorumu)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina Ekim 2025'te tamamlandı; hiçbir kaynakta böcek/koku/küf şikayeti bulunamadı — ancak bina yeni olduğu için şikayet yokluğu kanıt değil.",
+          "source": "https://www.bayut.com/buildings/binghatti-phantom/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "grand lobby where concierge services are provided",
+          "source": "https://www.bayut.com/buildings/binghatti-phantom/"
+        },
+        {
+          "quote": "The project features a superb communal swimming pool, a huge gym, a 24-hour concierge",
+          "source": "https://www.binghatti.com/en/projects/binghatti-phantom"
+        },
+        {
+          "quote": "24-hour security, maintenance and waste disposal services for residents",
+          "source": "https://www.bayut.com/buildings/binghatti-phantom/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        },
+        {
+          "quote": "It's fairly easy to reach areas like the Marina or Downtown from here when there isn't traffic.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yepyeni bina (Ekim 2025)",
+      "body": "Binghatti Developers tarafından Ekim 2025'te teslim edilmiş 45 katlı, 354 daireli kule. Tesisler ve daireler sıfır durumda; havuz, geniş spor salonu, padel kortu, 4 katlı kapalı otopark, 24 saat resepsiyon ve güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-phantom/"
+    },
+    {
+      "kind": "green",
+      "title": "24 saat resepsiyon + güvenlik",
+      "body": "Büyük bir lobide 24 saat resepsiyon hizmeti, ayrıca 24 saat güvenlik, bakım ve çöp toplama hizmeti veriliyor. Kargo/kurye teslimi için elverişli.",
+      "source_url": "https://www.binghatti.com/en/projects/binghatti-phantom"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği (mahalle sorunu)",
+      "body": "Birçok JVC sakini giriş-çıkış noktalarındaki yoğun trafikten, dar çıkış yolundan ve süren inşaattan şikayetçi. Bir sakin bu yüzden taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-binghatti-phantom.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel veri yok — yönetim kalitesi kanıtlanmamış",
+      "body": "Bina çok yeni olduğu için sakin yorumu, bakım geçmişi ve böcek/koku verisi henüz oluşmamış. Yeni binalarda yönetim kalitesi ilk 1-2 yılda oturur; gerçek performans belirsiz. Kedi (pet) izni binadan yazılı teyit edilmeli.",
+      "source_url": "https://www.bayut.com/buildings/binghatti-phantom/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05936050415039,
+    "lng": 55.21699142456055
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

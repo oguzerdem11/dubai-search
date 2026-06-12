@@ -1,0 +1,163 @@
+{
+  "building_name": "Venus 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:55:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-venus-1.html",
+    "websearch_queries": [
+      "\"Venus 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Venus 1\" reddit dubai apartment review",
+      "\"Venus 1\" dubai expat forum review",
+      "\"Venus 1\" \"site:youtube.com\" tour review",
+      "\"Venus 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Venus 1\" dubai living tenant review pros cons",
+      "\"Venus 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Venus 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Venus 1, Jumeirah Village Circle'da bulunan 5 katlı düşük yükseklikte bir konut binası. Binanın kendisine ait özel sakin yorumu bulunamadı — PropertyFinder, Bayut ve Dubizzle'da yapısal yorum sayfaları boş. Bu yüzden bina hakkındaki değerlendirme büyük ölçüde bölge (JVC) genel geri bildirimine ve emlak sitelerinin teknik bilgilerine dayanıyor. Genel JVC bölgesi 25 yoruma göre 5 üzerinden 3 alıyor; sakinler bakım, temizlik ve gürültü konusunda karışık görüş bildirmiş, bazıları konum ve yönetimden memnun.\n\n\nRiskli yanlar: Bayut bölgedeki devam eden inşaatın rahatsızlık verebileceğini açıkça belirtiyor (toz, gürültü). Tamamlanma yılı kaynaklar arasında çelişkili (2017 ve 2026 olarak geçiyor), bu yüzden binanın yaşı kesin değil. Koku/böcek konusunda binaya özel olumsuz kanıt bulunamadı ancak doğrulanmış olumlu kanıt da yok — gezi sırasında mutlaka yerinde kontrol gerekli.",
+  "overall_assessment": "Bina özelinde sakin yorumu bulunamadığı için güven düşük; değerlendirme bölge genel verisine dayanıyor (JVC 3/5).  Çevredeki devam eden inşaat ve çelişkili tamamlanma yılı (2017 vs 2026) dikkat edilmesi gereken belirsizlikler.  Koku/böcek için bina-özel kanıt yok, gezi sırasında yerinde doğrulama şart.",
+  "developer": "Hatim Al Ghaouti",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Hatim Al Ghaouti geliştirdi, Al Asri Engineering Consultant tasarladı. Tamamlanma yılı kaynaklarda çelişkili (2017 ve 2026 olarak geçiyor), kesin doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get dedicated slots for parking in Venus 1 Building, with each unit allotted at least one vehicle parking space.",
+          "source": "https://www.bayut.com/buildings/venus-1/"
+        },
+        {
+          "quote": "Facilities in Venus 1 include covered parking, a kid's play area, a swimming pool and a fully equipped gymnasium.",
+          "source": "https://www.propertystellar.com/buildings/dubai/venus-1-jvc"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pet-friendly policy",
+          "source": "https://www.bayut.com/buildings/venus-1/"
+        },
+        {
+          "quote": "Venus 1 Residence is pet-friendly, allowing residents to bring their pets with them.",
+          "source": "https://jumeirahvillagecircle.net/venus-1-residence/"
+        },
+        {
+          "quote": "JVC Pet Ownership Rules: Apartments & Registration",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel koku/böcek/küf şikayeti bulunamadı; ongoing construction in the area can cause inconveniences (toz).",
+          "source": "https://www.bayut.com/buildings/venus-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lobby concierge services",
+          "source": "https://www.bayut.com/buildings/venus-1/"
+        },
+        {
+          "quote": "24-hour CCTV security system and regular maintenance services",
+          "source": "https://www.propertystellar.com/buildings/dubai/venus-1-jvc"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Jumeirah Village Circle receives an overall rating of 3 based on 25 reviews",
+          "source": "https://flatreviews.com/dubai/reviews/67/jumeirah-village-circle-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has mixed tenant feedback; some residents noting concerns about maintenance, cleanliness, and noise levels, though others report satisfaction with management and location.",
+          "source": "https://www.lived.ae/communities/jumeirah-village-circle"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Birden fazla kaynak binanın kedi/köpek izinli olduğunu teyit ediyor — 3 kedili hane için uygun.",
+      "source_url": "https://jumeirahvillagecircle.net/venus-1-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark",
+      "body": "Her daireye en az bir kapalı otopark yeri ayrılmış, misafirler sokağa park edebiliyor.",
+      "source_url": "https://www.bayut.com/buildings/venus-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Çevrede devam eden inşaat",
+      "body": "Bayut bölgedeki devam eden inşaatın toz/gürültü gibi rahatsızlıklara yol açabileceğini belirtiyor.",
+      "source_url": "https://www.bayut.com/buildings/venus-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Tamamlanma yılı belirsiz",
+      "body": "Kaynaklar tamamlanma yılını çelişkili veriyor (2017 ve 2026). Binanın gerçek yaşı doğrulanamadı — gezi öncesi yönetime sorulmalı.",
+      "source_url": "https://thecityregistry.com/terminal/prop-buildings/venus-1"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.05763053894043,
+    "lng": 55.21869659423828
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.67 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

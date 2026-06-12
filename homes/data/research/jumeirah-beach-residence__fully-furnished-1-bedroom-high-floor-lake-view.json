@@ -1,0 +1,180 @@
+{
+  "building_name": "Fully Furnished 1 Bedroom | High Floor | Lake View",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T00:55:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-fully-furnished-1-bedroom-high-floor-lake-view.html",
+    "websearch_queries": [
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" reddit dubai apartment review",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" dubai expat forum review",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" \"site:youtube.com\" tour review",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" dubai living tenant review pros cons",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" Jumeirah Beach Residence parking elevator noise",
+      "\"Fully Furnished 1 Bedroom | High Floor | Lake View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — bu kayıt gerçek bir bina değil, bir ilan başlığı. PropertyFinder'da 'Mobilyalı 1 Yatak Odası | Yüksek Kat | Göl Manzarası' diye geçen bu isim, belirli bir kuleyi göstermiyor; sadece ilanın reklam başlığı yanlışlıkla bina ismi olarak kaydedilmiş. Jumeirah Beach Residence (JBR) ise tek bir bina değil; sahil boyunca 40 kuleden oluşan büyük bir site (Amwaj, Bahar, Murjan, Rimal, Sadaf, Shams blokları). Bu yüzden dairenin tam olarak hangi kulede olduğu bu veriden anlaşılmıyor ve binaya özel (otopark kokusu, asansör, o binanın bakımı gibi) güvenilir bir puan vermek mümkün değil.\n\nSite genel olarak ne sunuyor: JBR Dubai'nin en canlı, en hareketli sahil bölgelerinden biri — 1,7 km plaj, 'The Walk' yürüyüş aksı, yüzlerce restoran ve mağaza. Sakinler genç çalışanlar, çiftler ve karışık yabancı nüfustan oluşuyor; aile de var ama bölgenin ruhu sosyal ve hareketli. Kapalı otopark (daire başı 1 yer), resepsiyon ve 7/24 güvenlik standart. Kedi/köpek genelde izinli ama bina bina değişiyor, mutlaka o kulenin yönetimine teyit ettirilmeli.\n\nRiskli yanı: JBR genelinde bazı sakinler hamamböceği, lağım kokusu ve zayıf bakım şikayeti yazmış (özellikle eski kulelerde); bazıları ise bakımı ve güvenliği övmüş — yani kuleden kuleye, hatta yönetim firmasına göre çok değişiyor. Akşamları 'The Walk' ve Sheikh Zayed Yolu çıkışında ciddi trafik var, gece geç saatlere kadar otel/sahil gürültüsü olabiliyor. Bu daire için ilk yapılacak iş: ilanın hangi kulede olduğunu netleştirip o kule için ayrı araştırma yapmak.",
+  "overall_assessment": "Kayıt gerçek bir bina değil, bir PropertyFinder ilan başlığı; gerçek kule kimliği belirsiz olduğundan binaya özel puanlama yapılamadı. Sadece JBR site geneli için kanıtlı bilgiler verildi: çok canlı sahil bölgesi, karışık yabancı nüfus, kapalı otopark ve resepsiyon standart, kedi/köpek genelde izinli ama binaya göre değişir. Koku/böcek ve bakım konusunda site genelinde hem olumlu hem olumsuz sakin yorumları var — kuleye göre değiştiği için bu dairenin hangi kulede olduğu netleştirilmeden karar verilemez.",
+  "developer": "Dubai Properties",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Jumeirah Beach Residence sitesini Dubai Properties (Dubai Properties Group) geliştirdi; site 2002-2007 arası inşa edilip teslim edildi (Wikipedia). Ancak bu ilanın hangi kuleye ait olduğu belirsiz olduğundan o binanın kesin tamamlanma yılı doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The residential complex is equipped with a large parking lot, with apartment owners entitled to 1 parking space.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Buildings are equipped with high-speed elevators, 24-hour video surveillance, security, concierge services and convenient parking.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "good attitude of security and parking attendants.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed at JBR. However, policies may vary by building, as some properties indicate different pet restrictions.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Jumeirah Beach Residence (JBR) – Area Guide",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "One tenant reported bathroom clogging, broken exhaust, sewage odor, and cockroaches crawling in their unit.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Common pest problems in Jumeirah Beach Residence include bed bugs, cockroaches, mosquitoes, and rodents.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        },
+        {
+          "quote": "common areas clean and well maintained ... in house maintenance company also very very good.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "security, concierge services and convenient parking.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "very good staff and maintenance service.",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "set along a 1.7 km stretch of shoreline ... proximity to the newly built public beach, lots of restaurants, and hotels with bars.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "the community's lively atmosphere appealing to singles and couples due to its active social scene.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Jumeirah Beach Residence (JBR) is one of the most popular waterfront communities in Dubai.",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR attracts a diverse mix of residents, including young professionals, families, and expatriates from various cultural backgrounds.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Jumeirah Beach Residence (JBR) – Area Guide",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Bina kimliği belirsiz — bu bir ilan başlığı",
+      "body": "'Mobilyalı 1 Yatak Odası | Yüksek Kat | Göl Manzarası' gerçek bir bina adı değil; JBR 40 kuleli bir site. Dairenin hangi kulede olduğu netleştirilmeden binaya özel değerlendirme yapılamaz.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    },
+    {
+      "kind": "red",
+      "title": "JBR genelinde koku/böcek şikayetleri var",
+      "body": "Bazı sakinler hamamböceği, lağım kokusu ve zayıf bakım bildirmiş; site genelinde hamamböceği, tahtakurusu ve kemirgen sorunları geçiyor. Kuleye göre değişiyor — bu daire için gezide drenajı koklamak ve böcek izi aramak şart.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Çok canlı sahil konumu",
+      "body": "1,7 km plaj, The Walk, yüzlerce restoran ve mağaza; Dubai'nin en hareketli sahil bölgelerinden.",
+      "source_url": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek genelde izinli + resepsiyon ve güvenlik standart",
+      "body": "JBR'de evcil hayvan genelde izinli (binaya göre değişir, teyit gerek); kapalı otopark, resepsiyon ve 7/24 güvenlik standart.",
+      "source_url": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.20 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

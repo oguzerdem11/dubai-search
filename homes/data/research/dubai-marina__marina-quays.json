@@ -1,0 +1,169 @@
+{
+  "building_name": "Marina Quays",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-05-28T00:00:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html",
+    "bayut_buildings": "https://www.bayut.com/buildings/marina-quays/"
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 4.0,
+    "gym_pool": 4.5,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 3.5,
+    "guest_parking": 3.0
+  },
+  "recommendation": "🚨 ELENDİ — YANGIN ALARMI haftada birçok kez (yalan) + gürültü kabusu\n\nFlatReviews 8 yorum, A. (2017) ve Axel (2016) açıkça yangın alarmı şikayeti yaptı: 'Yangın alarmı haftada birçok kez, gece gündüz, öngörülemez.' 2015'ten beri devam eden sorun. Aynı zamanda hafta sonu 04:00'te korna sesi. Otopark basement 3 (çok derin).\n\n📋 Sakinler ne diyor (FlatReviews 8 değerlendirme, ortalama 3.6/5):\n• A. (Şubat 2017, 1/5, İspanya): '🚨 Yangın alarmı haftada birçok kez, öngörülemez. Sürekli korna, trafik gürültüsü.'\n• Axel (Ekim 2016, 1/5, Belçika): '🚨 Yangın alarmı yalan/yanlış. Hafta sonu 04:00'te korna, çocuk çığlıkları. Bodrum 3 otopark çok derin, varış süresine ekliyor.'\n• Simone (5/5): 'Manzara harika, 2. katta bile sessiz.' (pozitif istisna)\n• Diğer pozitif: Pia, Parmida (5/5) marina manzara övgüsü.\n\n⚠️ NEDEN ELENDİ: 2 sakin (2 farklı yıl) yangın alarmı sorununu doğruladı. Bu yapısal sorun = uyku düzeni bozucu. Smell/pest puanı 3/5 (gürültü stres) + bina yönetimi yangın alarmı düzeltmemiş. 3 kedi + uzaktan çalışma için kabul edilemez.\n\n🏢 Olanaklar: Emaar, 2010, kompleks (North 9 + East 9 + West 41 kat). 7/24 resepsiyon, sinema salonu, squash kortu, sauna, sonsuzluk havuzu. Pet-friendly community ama ev sahibi teyit gerek.\n\n💰 Mali: 1 ilan var.\n\n🚗 İş yerine (Mazaya BB1, JLT): araba 9.7 dakika (6.52 km), yürüme 29 dakika (2.2 km).\n\n🔍 Gezide ne yap: ELENMİŞ, gezi gerekmez. Yangın alarmı sorunu yapısal.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: 'Sakine ayrılmış kapalı otopark + yeterli ziyaretçi park.'",
+          "source": "https://www.bayut.com/buildings/marina-quays/"
+        },
+        {
+          "quote": "Site puanı: Misafir Otoparkı 3.0/5 (zayıf)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: 'Pet-friendly community, sakinler ev sahibiyle teyit etmeli.'",
+          "source": "https://www.bayut.com/buildings/marina-quays/"
+        },
+        {
+          "quote": "İlan etiketi: Pets Allowed (PA)",
+          "source": "İlan etiketi"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "🚨 FlatReviews: A. ve Axel 2 ayrı yıl yangın alarmı (haftada birçok kez), bodrum 3 otopark, gece korna şikayeti — yapısal yönetim sorunu",
+          "source": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+        },
+        {
+          "quote": "2 Site yorumda koku/böcek şikayeti YOK (gürültü şikayeti var, koku değil)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+        },
+        {
+          "quote": "Site puanı: Bakım 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: '7/24 resepsiyon hizmeti, elegant lobi + intercom sistemi sakinler ve misafirler için.'",
+          "source": "https://www.bayut.com/buildings/marina-quays/"
+        },
+        {
+          "quote": "Site puanı: Personel/Güvenlik 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Emlak sitesi: 'Sinema salonu, squash kortu, sauna, perakende alanı, BBQ.'",
+          "source": "https://www.bayut.com/buildings/marina-quays/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Site puanı: Çocuk dostu 4.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "🚨 YANGIN ALARMI: haftada birçok kez (2015'ten beri)",
+      "body": "A. (2017): 'Yangın alarmı haftada birçok kez, öngörülemez.' Axel (2016): 'Yangın alarmı yalan/yanlış. Hafta sonu 04:00'te korna.'",
+      "source_url": "https://flatreviews.com/dubai/reviews/1661/marina-quays-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar geliştirmesi + 7/24 resepsiyon + sinema/squash",
+      "body": "Emlak sitesi: 'Emaar Properties, 2010. Sinema salonu, squash kortu, sauna, perakende. 7/24 resepsiyon, elegant lobi + intercom.'",
+      "source_url": "https://www.bayut.com/buildings/marina-quays/"
+    },
+    {
+      "kind": "red",
+      "title": "Sadece 2 sakin yorumu + 10+ yıl önce — veri yetersiz",
+      "body": "PropertyFinder sitesinde sadece 2 bina-spesifik yorum, ikisi 10+ yıl önce. Güncel kaliteyi göstermez. Gezi şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+    },
+    {
+      "kind": "red",
+      "title": "Gürültü şikayeti (Dirk 10 yıl önce) + Sessizlik 3.0/5",
+      "body": "Dirk (10+ yıl önce): 'Çok gürültü kirliliği.' Sessizlik puanı 3.0/5 — zayıf. Gezide test et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-quays.html"
+    }
+  ],
+  "real_distance_to_bb1": {
+    "driving_source": "OSRM router.project-osrm.org",
+    "driving_km": 6.52,
+    "driving_min": 9.7,
+    "walking_source": "OSM routing.openstreetmap.de routed-foot",
+    "walking_km": 2.2,
+    "walking_min": 29,
+    "note": "Marina Quays → BB1. Sürüş 6.52 km / 9.7 dk, yürüme 2.2 km / 29 dk."
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.786,
+    "scores_mean": 3.833,
+    "pf_mean": 3.714,
+    "smell": 3,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 10,
+    "pf_review_count": 2,
+    "high_conf_count": 4,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Emaar Properties",
+  "developer_evidence": "Marina Quays is a premium project by Emaar Properties. Built over the marine, the complex con",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/marina-quays/",
+  "year_completed": 2004,
+  "year_evidence": "e water-front development was launched in 2004 and was completed in 2010. Th",
+  "developer_year": "Emaar Properties (2004)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.818273Z"
+}

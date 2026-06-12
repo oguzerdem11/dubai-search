@@ -1,0 +1,165 @@
+{
+  "building_name": "Casa Grande",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:59:56Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html",
+    "websearch_queries": [
+      "\"Casa Grande\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Casa Grande\" reddit dubai apartment review",
+      "\"Casa Grande\" dubai expat forum review",
+      "\"Casa Grande\" \"site:youtube.com\" tour review",
+      "\"Casa Grande\" Jumeirah Village Circle maintenance management complaint",
+      "\"Casa Grande\" dubai living tenant review pros cons",
+      "\"Casa Grande\" Jumeirah Village Circle parking elevator noise",
+      "\"Casa Grande\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Casa Grande, JVC District 11'de 2022'de tamamlanmış yeni ve küçük bir bina (6 katlı + bodrum otopark). Geliştiricisi Al Jadeed Holding. Binaya ÖZEL sakin yorumu hiçbir kaynakta bulunamadı — PropertyFinder yorum sitesinde Casa Grande için sıfır değerlendirme var. Bu yüzden bina içi bakım, koku, böcek gibi konularda elimizde KANIT YOK; sadece bölge (JVC) geneli yorumlar mevcut.\n\nBölge tarafı olumlu: sakinler JVC'yi yeşil, yürünebilir, kedi/köpek dostu, her ihtiyacın (market, kafe, Circle Mall) yürüme mesafesinde olduğu sakin bir mahalle olarak anlatıyor. En sık şikayet, sabah/akşam giriş-çıkış noktalarındaki trafik ve süren inşaat gürültüsü. Bir sakin 'evler ödenen kiraya göre çok küçük, bölge pahalandı' diyerek taşınmayı düşündüğünü yazmış.\n\nBina yeni olduğu için fiziksel durumu büyük ihtimalle iyi, ama hiçbir sakin geri bildirimi olmaması bir belirsizlik. Gezide bina yönetimine bakım sıklığını, hamamböceği/koku geçmişini ve kedi izninin yazılı olup olmadığını mutlaka sor.",
+  "overall_assessment": "Casa Grande, 2022 yapımı yeni ve butik (6 katlı) bir JVC binası; geliştirici Al Jadeed Holding, master geliştirici Nakheel. Olanaklar var: havuz, spor salonu, bodrumda kapalı otopark, güvenlik/kapalı devre kamera, resepsiyon-lobi, çocuk oyun alanı. Kedi/köpek izinli. Ancak binaya özel sakin yorumu hiçbir kaynakta (PF, Bayut, propsearch, forumlar) bulunamadı — değerlendirme bölge geneli sinyallere dayanıyor, bina içi koku/böcek/bakım kalitesi DOĞRULANAMADI.",
+  "developer": "Al Jadeed Holding Ltd",
+  "year_completed": 2022,
+  "developer_year": "Al Jadeed Holding Ltd (2022). Master geliştirici Nakheel. 6 katlı + 1 bodrum (otopark) butik bina, JVC District 11. Mimar Eng. Adnan Saffarini.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "one basement level which is used for parking",
+          "source": "https://propsearch.ae/dubai/casa-grande"
+        },
+        {
+          "quote": "The building includes covered parking",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-11/casa-grande/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed at Casa Grande.",
+          "source": "https://propsearch.ae/dubai/casa-grande"
+        },
+        {
+          "quote": "loads of dog-friendly spots... There are so many food options... pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a reception/waiting room... a lobby in the building... CCTV security",
+          "source": "https://propsearch.ae/dubai/casa-grande"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "shops, cafés, and recreational facilities, all within the neighborhood, so there's rarely a need to go elsewhere",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        },
+        {
+          "quote": "Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        },
+        {
+          "quote": "well-served by local supermarkets and the new mall",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Hem bina hem bölge evcil hayvan dostu; JVC'de köpek gezdirme alanları çok. 3 kediniz için uygun ama yazılı izni bina yönetiminden teyit ettirin.",
+      "source_url": "https://propsearch.ae/dubai/casa-grande"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni ve butik bina (2022)",
+      "body": "6 katlı, 2022 tamamlanmış; kapalı otopark, havuz, spor salonu, güvenlik kamerası, resepsiyon-lobi mevcut.",
+      "source_url": "https://propsearch.ae/dubai/casa-grande"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder, Bayut ve forumlarda Casa Grande'ye özel tek yorum bulunamadı. Bina içi koku/böcek/bakım kalitesi doğrulanamıyor — gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği ve inşaat",
+      "body": "Bölge sakinleri sabah/akşam trafiğin ağır olduğunu, çıkışların dar olduğunu ve süren inşaat gürültüsünü en büyük sorun olarak gösteriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-casa-grande.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.063854217529297,
+    "lng": 55.21672058105469
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/al-jadeed-holding-ltd\">Al Jadeed Holding Ltd</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/casa-grande",
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=3.80 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

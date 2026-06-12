@@ -1,0 +1,167 @@
+{
+  "building_name": "High Floor | Unfurnished | Well Maintained",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T00:44:40Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-high-floor-unfurnished-well-maintained.html",
+    "websearch_queries": [
+      "\"High Floor | Unfurnished | Well Maintained\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"High Floor | Unfurnished | Well Maintained\" reddit dubai apartment review",
+      "\"High Floor | Unfurnished | Well Maintained\" dubai expat forum review",
+      "\"High Floor | Unfurnished | Well Maintained\" \"site:youtube.com\" tour review",
+      "\"High Floor | Unfurnished | Well Maintained\" Jumeirah Beach Residence maintenance management complaint",
+      "\"High Floor | Unfurnished | Well Maintained\" dubai living tenant review pros cons",
+      "\"High Floor | Unfurnished | Well Maintained\" Jumeirah Beach Residence parking elevator noise",
+      "\"High Floor | Unfurnished | Well Maintained\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — bu bir bina değil, ilan başlığı. 'High Floor | Unfurnished | Well Maintained' gerçek bir bina ismi değil; PropertyFinder'da bir ilanın başlığı yanlışlıkla bina adı olarak kaydedilmiş (tıpkı daha önceki 'Dubai Marina' hatalı kaydı gibi). Bu yüzden bu kayda özel sakin yorumu veya yapı bilgisi bulunamadı. Aşağıdaki değerlendirme, ilanın bulunduğu Jumeirah Beach Residence (JBR) bölgesinin geneli içindir — tek tek hangi kulede olduğu belli değil.\n\nJBR genelinde sakinler bölünmüş durumda. Olumlu yan: konum mükemmel — deniz kenarı, yürüyüş yolu (The Walk), restoranlar, plaj erişimi, son derece canlı ve sosyal bir yaşam. Olumsuz yan ise ciddi: FlatReviews'te 25 yorumda ortalama 3,4/5 puan var ve tekrar eden şikayetler kanalizasyon/lağım kokusu (sabah 7 ve akşam 7'de 'dayanılmaz' diye tarif edilmiş), otoparkta su sızıntısı ve pis koku, klima sistemi kokusu ve hamamböceği görülmesi. Bakım için 'çok zayıf, sürekli bir şeyler bozuluyor' ve tamiratın 2 haftaya kadar uzadığı belirtiliyor. Bazı kulelerde 'evcil hayvan yasak' politikası var.\n\n3 kediniz için kanalizasyon kokusu + hamamböceği sinyalleri ve evcil hayvan yasağı riski bu kayıt için ciddi uyarı. Önce hangi gerçek kulede (örn. Sadaf, Murjan, Bahar, Rimal, Shams, Amwaj) olduğu netleştirilmeli, sonra o kuleye özel araştırma yapılmalı; bu haliyle güvenilir bir karar verilemez.",
+  "overall_assessment": "Bu kayıt gerçek bir bina değil, PropertyFinder'da yanlış kaydedilmiş bir ilan başlığıdır; dolayısıyla bina-seviyesi puanlama yapılamaz. Bulgular yalnızca JBR bölgesinin genel sakin yorumlarına dayanır: konum ve canlılık çok güçlü, ancak kanalizasyon kokusu, otopark su sızıntısı, hamamböceği ve zayıf bakım şikayetleri yaygın. Doğru kule belirlenmeden değerlendirilmemeli.",
+  "developer": "Dubai Properties",
+  "year_completed": 2010,
+  "developer_year": "Dubai Properties (The Walk kısmı 2007 tamamlandı, ana proje 2010). Kaynak: Wikipedia + Dubai Properties (dp.ae).",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Flooding and AC water dripping onto vehicles, causing paint damage; described as one of the dirtiest parkings with trash and debris",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Parking garage has 'disgusting smell' from leaking pipes",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "'No pets allowed' policy noted in reviews",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Recurring sewage stench at 7am and 7pm, described as 'unbearable'; AC system smells; moisture buildup noted",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "Bathroom clogging, broken exhaust, sewage odors, and cockroaches crawling in apartments",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Common pest problems documented at JBR include bed bugs, cockroaches, mosquitoes, and rodents",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Waterfront community with The Walk, restaurants, private beach access, very lively and social",
+          "source": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+        },
+        {
+          "quote": "JBR: lifestyle, property, infrastructure & attractions — beachfront promenade, dining, entertainment",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents from Australia, Jordan, UK, Canada, Egypt and others; mix of singles, couples, and families with children",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina değil — hatalı kayıt",
+      "body": "'High Floor | Unfurnished | Well Maintained' bir bina ismi değil, bir ilanın başlığıdır. Hangi gerçek JBR kulesinde olduğu belirlenmeli, sonra o kuleye özel araştırma yapılmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-high-floor-unfurnished-well-maintained.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu (JBR geneli)",
+      "body": "Sabah 7 ve akşam 7'de tekrar eden 'dayanılmaz' lağım kokusu; klima ve otoparkta da koku şikayetleri.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği / haşere (JBR geneli)",
+      "body": "Dairelerde hamamböceği, ayrıca tahtakurusu, sivrisinek ve kemirgen şikayetleri raporlanmış.",
+      "source_url": "https://www.tripadvisor.com/Hotel_Review-g295424-d1145477-Reviews-Jumeirah_Beach_Residence-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark su sızıntısı + pis koku",
+      "body": "Tavandan/klimadan su damlaması araç boyasına zarar veriyor; otopark kirli ve kötü kokulu.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf bakım",
+      "body": "'Bina bakımı çok zayıf, sürekli bir şeyler bozuluyor'; tamirat 2 haftaya kadar uzayabiliyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum ve canlılık",
+      "body": "Deniz kenarı, The Walk yürüyüş yolu, plaj, restoranlar — son derece canlı ve sosyal yaşam.",
+      "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.0,
+    "scores_mean": 3.0,
+    "pf_mean": null,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

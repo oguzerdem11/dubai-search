@@ -1,0 +1,214 @@
+{
+  "building_name": "The Torch",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:01:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html",
+    "websearch_queries": [
+      "\"The Torch\" Dubai Marina review smell pest cockroach mold",
+      "\"The Torch\" reddit dubai apartment review",
+      "\"The Torch\" dubai expat forum review",
+      "\"The Torch\" \"site:youtube.com\" tour review",
+      "\"The Torch\" Dubai Marina maintenance management complaint",
+      "\"The Torch\" dubai living tenant review pros cons",
+      "\"The Torch\" Dubai Marina parking elevator noise",
+      "\"The Torch\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.7,
+    "count": 62
+  },
+  "pf_breakdown": {
+    "maintenance": 4.1,
+    "staff_security": 4.6,
+    "gym_pool": 3.7,
+    "child_friendly": 3.7,
+    "peace_and_quiet": 3.5,
+    "traffic_accessibility": 3.3,
+    "guest_parking": 2.9
+  },
+  "recommendation": "Bu binada kedi/köpek YASAK — birden fazla bağımsız kaynak teyit ediyor (emlak sitesi Bayut, sakin yorum sitesi flatreviews). 3 kedili bir hane için bu tek başına eleyici bir engel. Kira ilanlarındaki bazı tatil/günlük kiralama birimlerinde 'hayvan kabul' yazsa da, bina yönetiminin genel kuralı 'hayvan yasak'. Mutlaka kontrata bakılmadan girilmemeli.\n\nİkinci büyük risk yangın geçmişi: bina İKİ kez yandı (Şubat 2015 ve Ağustos 2017), her ikisinde de dış kaplama (cephe paneli) alev aldı. İyi haber, 2017 sonrası dış kaplama tamamen yenilendi ve yangına dayanıklılık fazlasıyla güçlendirildi; sakinler 'devasa yenileme yapıldı, güvenlik için çok para harcandı' diyor. Yine de bu geçmiş bilinmeli.\n\nÜçüncü sorun koku ve bakım: sakin yorum sitesinde 'küf kontrolden çıktı', 'evdeki giderler sürekli kokuyor' ve 'klima sisteminden sürekli kötü koku geliyor, defalarca temizlettik fayda etmedi' şikayetleri var. Klimalar daireler arası bağlı olduğu için komşunun sorununu çekebiliyorsunuz. Buna karşılık konum mükemmel (Marina'nın göbeği, metro/tramvay/plaj yürüme mesafesi), resepsiyon ve güvenlik personeli çok övülüyor (PF staff/güvenlik puanı 4.6/5), spor salonu yenilenmiş. Asansörlerde yüksek katlarda sık arıza (15+ dakika bekleme) şikayeti de var.",
+  "overall_assessment": "The Torch, Dubai Marina'nın merkezinde, konum ve personel açısından güçlü ama üç ciddi engeli olan bir bina: (1) kedi/köpek yasağı — 3 kedili hane için eleyici, (2) iki kez yangın geçmişi (2015 + 2017, dış kaplama sonradan tamamen yenilendi), (3) küf/gider kokusu ve daireler arası bağlı klima sisteminden kaynaklı koku şikayetleri. Resepsiyon/güvenlik (4.6/5) ve bakım (4.1/5) iyi, konum birinci sınıf; ama hayvan yasağı tek başına bu haneyi eliyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "686 spots for parking in The Torch for residents and visitors. Free on-site private parking is available.",
+          "source": "https://www.bayut.com/buildings/the-torch/"
+        },
+        {
+          "quote": "Guest parking received the lowest category score (2.9/5)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-torch"
+        },
+        {
+          "quote": "sometimes difficult for guest parking",
+          "source": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at The Torch. This policy is consistently mentioned across multiple sources.",
+          "source": "https://www.booking.com/hotel/ae/torch-tower-apartment-in-dubai-marina.html"
+        },
+        {
+          "quote": "Multiple reviews confirm 'Pets are not allowed' in the building",
+          "source": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+        },
+        {
+          "quote": "Pets policy: Not allowed (bina genel kuralı)",
+          "source": "https://www.bayut.com/buildings/the-torch/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Mold situation has gotten out of control; drains throughout the house always smell",
+          "source": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+        },
+        {
+          "quote": "Consistent bad smells from air-con system; the system cleaned numerous times to no avail. AC in each apartment is linked with another apartment...you will reek the repercussions",
+          "source": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+        },
+        {
+          "quote": "Cockroaches everywhere (vacation rental review)",
+          "source": "https://www.tripadvisor.in/VacationRentalReview-g295424-d3862224-THE_TORCH_DUBAI_MARINA-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour front desk help and concierge services are available for all.",
+          "source": "https://www.bayut.com/buildings/the-torch/"
+        },
+        {
+          "quote": "The staff are very friendly and helpful - in the reception area, in the office... great staff who are extremely helpful",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html"
+        },
+        {
+          "quote": "Concierge, cleaning, maintenance and security staff described as lovely and helpful; Staff/Security 4.6/5",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-torch"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "In the heart of Dubai Marina, walking distance to Barasti beach club and the marina promenade, 2 steps from the metro",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html"
+        },
+        {
+          "quote": "Location is also center-city Marina; walking distance to many beach clubs and restaurants, bars, and coffee shops",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html"
+        },
+        {
+          "quote": "Dubai Marina is a lively and vibrant place to live... Marina Walk has plenty of places to eat, drink",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-torch"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents appear to be majority professional european expats living alone, in couples or with friends",
+          "source": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+        },
+        {
+          "quote": "people from all around the world, you could experience different culture",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html"
+        },
+        {
+          "quote": "The building attracts people from all around the world, creating a diverse resident base",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-torch"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek YASAK",
+      "body": "Bina yönetimi hayvan kabul etmiyor — birden fazla kaynak teyit ediyor. 3 kedili hane için eleyici engel.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İki kez yangın geçmişi (2015 + 2017)",
+      "body": "Bina dış kaplaması 21 Şubat 2015 ve 4 Ağustos 2017'de iki kez alev aldı; her ikisinde de yanıcı cephe panelleri yangını yaydı. Can kaybı olmadı, bina tahliye edildi.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Marina_Torch"
+    },
+    {
+      "kind": "green",
+      "title": "Yangın sonrası dış kaplama tamamen yenilendi",
+      "body": "2017 sonrası dış kaplama (cephe) baştan aşağı değiştirildi, yangına dayanıklılık güçlendirildi. Sakinler 'devasa yenileme yapıldı, güvenlik için çok para harcandı' diyor. Spor salonu da yenilendi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-the-torch.html"
+    },
+    {
+      "kind": "red",
+      "title": "Küf ve gider kokusu",
+      "body": "Sakin yorumlarında 'küf kontrolden çıktı', 'giderler sürekli kokuyor' ve klima sisteminden sürekli kötü koku şikayetleri. Klimalar daireler arası bağlı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Yüksek katlarda asansör arızası",
+      "body": "Yüksek katlarda 8 asansörden biri-ikisi sürekli arızalı, 15+ dakika bekleme şikayeti. Misafir otoparkı da yetersiz (PF 2.9/5).",
+      "source_url": "https://flatreviews.com/dubai/reviews/3356/the-torch-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Personel ve güvenlik çok iyi",
+      "body": "Resepsiyon, güvenlik ve bakım personeli övülüyor (PF staff/güvenlik 4.6/5, bakım 4.1/5). Kapı kartlı erişim güvenliği güçlendirildi.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-the-torch"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.087751388549805,
+    "lng": 55.14762878417969
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.574,
+    "scores_mean": 3.5,
+    "pf_mean": 3.686,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 70,
+    "pf_review_count": 62,
+    "high_conf_count": 4,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer": "Select Group",
+  "developer_evidence": "he Marina Torch, a high-rise project by Select Group was completed in 2011. With a total bui",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/the-torch/",
+  "year_completed": 2011,
+  "year_evidence": "e project by Select Group was completed in 2011. With a total built-up area o",
+  "developer_year": "Select Group (2011)",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.846763Z"
+}

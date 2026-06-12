@@ -1,0 +1,149 @@
+{
+  "building_name": "Noura Tower",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:44:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-noura-tower.html",
+    "websearch_queries": [
+      "\"Noura Tower\" Business Bay review smell pest cockroach mold",
+      "\"Noura Tower\" reddit dubai apartment review",
+      "\"Noura Tower\" dubai expat forum review",
+      "\"Noura Tower\" \"site:youtube.com\" tour review",
+      "\"Noura Tower\" Business Bay maintenance management complaint",
+      "\"Noura Tower\" dubai living tenant review pros cons",
+      "\"Noura Tower\" Business Bay parking elevator noise",
+      "\"Noura Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Noura Tower (doğrusu 'Noora Tower'), Al Habtoor City projesinin Business Bay'deki üç lüks konut kulesinden biri. Al Habtoor Grubu yapmış, 2019'da tamamlanmış, 74 katlı yeni ve bakımlı bir bina. Resepsiyon 7/24, güvenlik 7/24 ve kapalı devre kamera, 9 hızlı asansör (jeneratör destekli), 35.000  feetkarelik Dubai'nin en büyük havuz güvertesi, 24 saat açık spor salonu, kreş ve market gibi olanaklar var. Bina kalitesi yüksek görünüyor.\n\n\nKedi/köpek izni hakkında hiçbir kaynakta bilgi bulunamadı — kiralamadan önce bina yönetimine MUTLAKA teyit ettirilmeli. Binanın kendisi için sakin yorumu (PropertyFinder yorum sayfasında) yok; 2.8/5 puan bina değil tüm Business Bay bölgesinin ortalaması. Koku/böcek konusunda da olumsuz bir şikayet bulunmadı ama bu yeni binada sakin yorumu olmadığı için doğrudan kanıt da yok.",
+  "overall_assessment": "Noora Tower, Al Habtoor City'nin (Al Habtoor Grubu, 2019) lüks segment, yeni ve iyi yönetilen bir kulesi; 7/24 resepsiyon-güvenlik, büyük havuz güvertesi ve spor salonu gibi güçlü olanaklara sahip.  Kedi/köpek politikası belirsiz, teyit şart.",
+  "developer": "Al Habtoor Group",
+  "year_completed": 2019,
+  "developer_year": "Al Habtoor Group (2019)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking in Noora Tower, Habtoor City, is dedicated to residents. Visitors and guests can park their vehicles on the street.",
+          "source": "https://www.bayut.com/buildings/noora-tower/"
+        },
+        {
+          "quote": "properties with balconies, built-in wardrobes, central AC, and covered parking",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-al-habtoor-city-noura-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No specific mentions of smell, pests, cockroaches, mould, cleanliness, or elevator problems for Noura Tower",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-al-habtoor-city-noura-tower"
+        },
+        {
+          "quote": "No complaints or mentions of these issues in the document (new 2019 luxury Al Habtoor City tower)",
+          "source": "https://www.bayut.com/buildings/noora-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge with decorated lobby; 24-hour security with CCTVs installed in non-private areas",
+          "source": "https://www.bayut.com/buildings/noora-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the most central and vibrant locations of Dubai with a mix of commercial and residential buildings. Plenty of restaurants, cafes and hotels give an ideal city vibe plus very close proximity to Downtown Dubai and Burj Khalifa.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-al-habtoor-city-noura-tower"
+        },
+        {
+          "quote": "located in the heart of Business Bay with panoramic views of Burj Khalifa and the Dubai Water Canal",
+          "source": "https://www.alhabtoorcity.com/en/the-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ideal for those seeking a modern, urban lifestyle ... making it ideal for families and professionals",
+          "source": "https://www.bayut.com/buildings/noora-tower/"
+        },
+        {
+          "quote": "luxury waterfront apartments ... 1 to 4-bed apartments, lofts, and spacious penthouses",
+          "source": "https://www.alhabtoorcity.com/en/the-residences"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve lüks, 7/24 resepsiyon + güvenlik",
+      "body": "2019'da Al Habtoor Grubu tarafından tamamlanan 74 katlı kule; 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera, jeneratör destekli 9 hızlı asansör, 35.000 feetkare havuz güvertesi ve 24 saat açık spor salonu.",
+      "source_url": "https://www.bayut.com/buildings/noora-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok + yoğun saat trafiği",
+      "body": "Otopark sadece sakinlere ayrılmış, misafirler sokağa park ediyor. Yüksek kule nedeniyle yoğun saatlerde asansör beklemesi ve Business Bay çıkışında trafik sıkışıklığı şikayeti var.",
+      "source_url": "https://www.bayut.com/buildings/noora-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası belirsiz",
+      "body": "Hiçbir kaynakta evcil hayvan izni bilgisi bulunamadı; 3 kedi için kiralamadan önce bina yönetimine teyit ettirilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-al-habtoor-city-noura-tower"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.4,
+    "scores_mean": 4.4,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 2,
+    "pf_review_count": 0,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.40 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

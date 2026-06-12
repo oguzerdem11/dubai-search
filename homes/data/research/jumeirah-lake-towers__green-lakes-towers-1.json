@@ -1,0 +1,207 @@
+{
+  "building_name": "Green Lakes Towers 1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:21:17Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-green-lakes-towers-1.html",
+    "websearch_queries": [
+      "\"Green Lakes Towers 1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Green Lakes Towers 1\" reddit dubai apartment review",
+      "\"Green Lakes Towers 1\" dubai expat forum review",
+      "\"Green Lakes Towers 1\" \"site:youtube.com\" tour review",
+      "\"Green Lakes Towers 1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Green Lakes Towers 1\" dubai living tenant review pros cons",
+      "\"Green Lakes Towers 1\" Jumeirah Lake Towers parking elevator noise",
+      "\"Green Lakes Towers 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 20
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 4.8,
+    "gym_pool": 4.5,
+    "child_friendly": 4.3,
+    "peace_and_quiet": 4.3,
+    "traffic_accessibility": 4.4,
+    "guest_parking": 3.5
+  },
+  "recommendation": "Green Lakes Towers 1, Jumeirah Lake Towers'ın (göller bölgesi) S kümesinde yer alan 34 katlı, ASAM Investments yapımı bir konut kulesi. PropertyFinder yorum sitesinde 20 değerlendirme üzerinden 4.3/5 ortalama almış; özellikle güvenlik ekibi (4.8/5) ve bakım (4.5/5) çok güçlü. Sakinler binayı 'JLT'nin en iyilerinden' diye tanımlıyor: geniş daireler, yüksek tavanlar, Marina manzarası ve metro/tramvaya yürüme mesafesi öne çıkan artılar.\n\nSizin için en önemli iki konu olumlu görünüyor. Koku/böcek açısından temiz: bir sakin doğrudan 'diğer dairelerden gürültü veya koku rahatsızlığı yok' diyor ve hamamböceği/küf/drenaj şikayetine rastlanmadı. Kedi/köpek izinli bir bina — JLT'nin en kedi-köpek dostu bölgelerinden, kümeye yakın iki köpek parkı var. 3 kediniz için bina yönetiminden yazılı izin (pet addendum) almanız yine de şart.\n\nDikkat edilecek noktalar: misafir otoparkı zayıf (3.5/5, 'misafir otoparkı yok' şikayeti) — ama daireye ait kapalı otopark dahil. Sakinler Sheikh Zayed Yolu ve gölün karşısındaki camiden gelen gürültüden, kümede düzgün market eksikliğinden ve banyo tasarımından şikayetçi. Soğutma (chiller) servis ücretine dahil, bu mali açıdan avantaj.",
+  "overall_assessment": "İyi bakımlı, güvenliği güçlü, kedi/köpek izinli ve koku/böcek şikayeti olmayan sağlam bir JLT kulesi; metro ve göl yürüyüşü gibi yaşam kalitesi artıları var, başlıca eksileri misafir otoparkı, çevre gürültüsü ve kümede market eksikliği.",
+  "developer": "ASAM Investments",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "ASAM Investments (mimar: ARCH group). Tam tamamlanma yılı kaynaklarda doğrulanamadı; JLT inşaatının büyük kısmı 2008'de yapıldı ama bu kuleye özel kesin yıl bulunamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "each of the units also comes with individual parking",
+          "source": "https://metropolitan.realestate/jumeirah-lake-towers/green-lakes-towers/"
+        },
+        {
+          "quote": "Underground parking area available",
+          "source": "https://www.bayut.com/buildings/green-lakes-1/"
+        },
+        {
+          "quote": "Guest parking: 3.5/5; 'no guest parking' complaint",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pet-friendly with two dog parks—one in Cluster H, one in Cluster V.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Green Lakes Towers apartments in JLT are pet-friendly",
+          "source": "https://anika-property.com/pet-friendly-buildings-in-neighborhood-jlt/"
+        },
+        {
+          "quote": "designated pet relief areas and waste disposal bags and bins",
+          "source": "https://petsinthecity.me/2026-dubai-pet-friendly-apt-guide-for-jlt-marina-downtown/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No noise or smell disturbance from other apartments.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Very good maintenance; one of the best buildings in JLT in terms of upkeep",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Well-maintained facilities with upkeep that sets it apart in the area.",
+          "source": "https://www.bayut.com/buildings/green-lakes-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "well-decorated lobby with guest services",
+          "source": "https://www.bayut.com/buildings/green-lakes-1/"
+        },
+        {
+          "quote": "The security team makes you feel right at home with friendly greetings and prompt assistance.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "CCTV monitoring with security staff; high-speed elevators",
+          "source": "https://www.bayut.com/buildings/green-lakes-1/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Metro station is a stone's throw away with tram connection nearby.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Peaceful walk around the lake behind the building provides relaxation.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "no proper grocery stores around, lack of infrastructure in the cluster",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff are very friendly and helpful with a great community atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Child friendly: 4.3/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        },
+        {
+          "quote": "Apartment sizes are bigger than average for the area with high ceilings and great Marina views.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik ve bakım",
+      "body": "PropertyFinder yorum sitesinde güvenlik 4.8/5, bakım 4.5/5. Sakinler 'JLT'nin en iyi bakımlı binalarından' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + iki köpek parkı",
+      "body": "Bina kedi/köpek izinli; kümeye yakın iki köpek parkı var. 3 kediniz için bina yönetiminden yazılı izin alın.",
+      "source_url": "https://anika-property.com/pet-friendly-buildings-in-neighborhood-jlt/"
+    },
+    {
+      "kind": "green",
+      "title": "Koku/böcek şikayeti yok",
+      "body": "Bir sakin 'diğer dairelerden gürültü veya koku rahatsızlığı yok' diyor; hamamböceği/küf/drenaj şikayetine rastlanmadı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+    },
+    {
+      "kind": "green",
+      "title": "Soğutma ücretsiz (chiller dahil)",
+      "body": "Bayut'a göre bölge soğutma (chiller) servis ücretine dahil — mali avantaj.",
+      "source_url": "https://www.bayut.com/buildings/green-lakes-1/"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı zayıf",
+      "body": "Misafir otoparkı 3.5/5; 'misafir otoparkı yok' şikayeti var. Daireye ait kapalı otopark mevcut.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+    },
+    {
+      "kind": "red",
+      "title": "Çevre gürültüsü ve market eksikliği",
+      "body": "Sakinler Sheikh Zayed Yolu ve gölün karşısındaki camiden gürültü, kümede düzgün market olmaması ve banyo tasarımından şikayetçi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.078325271606445,
+    "lng": 55.14790344238281
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.331,
+    "scores_mean": 4.333,
+    "pf_mean": 4.329,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 28,
+    "pf_review_count": 20,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.33 → GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

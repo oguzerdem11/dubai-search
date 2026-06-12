@@ -1,0 +1,173 @@
+{
+  "building_name": "Full See View & Ain View | Bills Included | 2BR +Maid",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T14:34:21Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-full-see-view-ain-view-bills-included-2br-maid.html",
+    "websearch_queries": [
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" Dubai Marina review smell pest cockroach mold",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" reddit dubai apartment review",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" dubai expat forum review",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" \"site:youtube.com\" tour review",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" Dubai Marina maintenance management complaint",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" dubai living tenant review pros cons",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" Dubai Marina parking elevator noise",
+      "\"Full See View & Ain View | Bills Included | 2BR +Maid\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.7,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 4.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "DİKKAT: Bu ilan başlığı gerçek bir bina adı değil — bir emlakçının ilan başlığı. Koordinat (25.0899, 55.1482), 'Ain Dubai manzarası' vurgusu ve TripAdvisor'daki 'Luxurious 2BR in Stella Maris, Ain & Marina View' kaydı bu dairenin STELLA MARIS kulesinde olduğunu güçlü şekilde gösteriyor. Aşağıdaki değerlendirme Stella Maris binası içindir; gezi sırasında dairenin gerçekten Stella Maris'te olduğunu emlakçıya teyit ettirin.\n\nStella Maris, Bloom Holding'in 2022'de tamamladığı 53 katlı, 313 daireli yeni bir kule. Marina'nın su kenarına ve yürüyüş yoluna doğrudan çıkışı var; konum olarak çok canlı bir nokta. PropertyFinder yorum sitesinde tek bir değerlendirme var ama o da çok olumlu (4.7/5): bakım 5/5, güvenlik 5/5, huzur 5/5, misafir otoparkı 5/5. Sakin yorumu şöyle diyor: 'Muhteşem bina, prestijli konum, Marina ve yürüyüş yoluna direkt erişim, her açıdan manzara harika; ayrı kadın/erkek spor salonu, sauna, sinema, çocuk alanı, havuz.'\n\nEn büyük zayıflık: sadece 1 yorum var, yani sakin geri bildirimi çok sınırlı. Bina yeni olduğu için koku/böcek şikayetine rastlanmadı (artı), ama bu 'temiz' anlamına da gelmiyor — kanıt yok. Evcil hayvan konusunda da net resmi kural bulunamadı; Marina genelde kedi/köpek izinli ama bina yönetimine MUTLAKA teyit ettirin (3 kediniz için kritik).",
+  "overall_assessment": "İlan başlığı sahte/jenerik; gerçek bina büyük olasılıkla Stella Maris (Bloom Holding, 2022, 53 kat, 313 daire). Yeni, prestijli, su kenarı konumlu bir kule; mevcut tek PF yorumu çok olumlu (4.7/5, bakım ve güvenlik 5/5) ve 6 kat otopark mevcut. Ancak yorum tabanı çok ince ve evcil hayvan politikası belgelenmemiş — kedi izni ve koku/böcek durumu gezide yerinde doğrulanmalı.",
+  "developer": "Bloom Holding",
+  "year_completed": 2022,
+  "developer_year": "Bloom Holding (2022) — 53 katlı, 313 daireli kule, Stella Maris (ilan başlığı bina adı değil, koordinat+manzara eşleşmesiyle tespit edildi)",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "six dedicated floors for parking",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "Guest Parking: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "secure, covered parking within the building's podium levels; each apartment is allocated at least one parking space",
+          "source": "https://propsearch.ae/dubai/stella-maris-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "generally considered pet-friendly, with many residents keeping pets in their apartments, though residents should check with the building management regarding specific pet policies",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "Dubai Marina is noted as one of the most popular pet-friendly places in Dubai",
+          "source": "https://www.bayut.com/mybayut/pet-friendly-communities-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No resident reviews mentioned smell, pests, cockroaches, mold, cleanliness issues",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Maintenance: 5.0/5; regular maintenance services",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "spacious lobby and concierge staff to welcome guests",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "24-hour CCTV video surveillance",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "direct access to Marina and promenade, kids loved, views from all angles are fantastic",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "Premium Location...direct access to Marina and promenade",
+          "source": "https://famproperties.com/reviews/stella-maris-tower"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Child Friendly: 5.0/5; Kids Area, Kids pool area",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+        },
+        {
+          "quote": "private club, swimming pool, landscaped gardens, kids' play areas",
+          "source": "https://www.bayut.com/buildings/stella-maris/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "İlan başlığı gerçek bina adı değil",
+      "body": "Bu kayıt bir emlakçı ilan başlığı ('Full See View & Ain View | Bills Included | 2BR +Maid'). Koordinat ve manzara eşleşmesiyle Stella Maris olduğu tespit edildi ama %100 kesin değil — gezide bina adını teyit ettirin.",
+      "source_url": "https://www.tripadvisor.com/VacationRentalReview-g295424-d26688949-or20-Luxurious_2BR_in_Stella_Maris_Ain_Marina_View-Dubai_Emirate_of_Dubai.html"
+    },
+    {
+      "kind": "red",
+      "title": "Çok az sakin yorumu",
+      "body": "PropertyFinder yorum sitesinde sadece 1 değerlendirme var. Olumlu ama tek bir yorum güvenilir bir resim vermez; koku/böcek ve evcil hayvan konuları yerinde doğrulanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-stella-maris.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina + güçlü bakım/güvenlik",
+      "body": "Bloom Holding'in 2022'de tamamladığı kule; bakım 5/5, güvenlik 5/5, 24 saat kapalı devre kamera, resepsiyon. 6 kat otopark.",
+      "source_url": "https://www.bayut.com/buildings/stella-maris/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.089967,
+    "lng": 55.148283
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.586,
+    "scores_mean": 4.5,
+    "pf_mean": 4.714,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 3,
+    "pf_review_count": 1,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.59 → EN-GUCLU | smell=4 + smell red flag → cap ORTA | evidence=3 → cap ORTA-IYI",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

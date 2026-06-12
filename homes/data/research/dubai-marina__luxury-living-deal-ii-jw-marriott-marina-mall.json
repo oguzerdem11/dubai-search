@@ -1,0 +1,179 @@
+{
+  "building_name": "JW Marriott Hotel Marina (eski adı The Address Dubai Marina)",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:39:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-luxury-living-deal-ii-jw-marriott-marina-mall.html",
+    "websearch_queries": [
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" Dubai Marina review smell pest cockroach mold",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" reddit dubai apartment review",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" dubai expat forum review",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" \"site:youtube.com\" tour review",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" Dubai Marina maintenance management complaint",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" dubai living tenant review pros cons",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" Dubai Marina parking elevator noise",
+      "\"Luxury Living Deal II Jw Marriott Marina Mall\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 18
+  },
+  "pf_breakdown": {
+    "maintenance": 4.8,
+    "staff_security": 4.9,
+    "gym_pool": 4.9,
+    "child_friendly": 4.6,
+    "peace_and_quiet": 4.3,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 4.4
+  },
+  "recommendation": "Bu ilanın 'Luxury Living Deal II' başlığı emlakçının uydurduğu bir isim — gerçekte bina, Dubai Marina Mall'a doğrudan kapı ile bağlı olan JW Marriott Hotel Marina (2024'e kadar adı The Address Dubai Marina idi). Emaar'ın 2013'te bitirdiği 38 katlı lüks bir otel + servisli daire kompleksi. Yorum sitesi puanı çok yüksek: 18 değerlendirmede 5 üzerinden 4.6. Sakinler 'resepsiyon personeli mükemmel', 'tavandan tabana camlardan muhteşem manzara', 'sonsuzluk havuzu bar ve restoranlı', 'Dubai Marina Mall'a doğrudan giriş' diyor. Bakım (4.8) ve personel/güvenlik (4.9) puanları Marina'nın en yükseklerinden; koku, böcek, küf veya drenaj şikâyeti hiçbir kaynakta yok.\n\n\nÖzetle: konum, bakım ve olanaklar açısından Marina'nın en iyilerinden biri, ama evcil hayvan politikası ve fiyat bu hane için muhtemelen eleyici. Gezi öncesi telefonla 'uzun dönem kiracı 3 kedi ile kalabilir mi' ve 'yıllık kira' sorulmadan zaman kaybetmeyin.",
+  "overall_assessment": "JW Marriott Hotel Marina (eski The Address Dubai Marina), Emaar'ın 2013'te tamamladığı, Dubai Marina Mall'a bağlı 38 katlı lüks servisli rezidans.  Yorum puanı 4. 6/5 (18 yorum), bakım ve personel mükemmel, koku/böcek şikâyeti yok.",
+  "developer": "Emaar Properties",
+  "year_completed": 2013,
+  "developer_year": "Emaar Properties (2013) — 38 katlı, 646 üniteli lüks otel + servisli daire; D P Architects (Singapur) tasarımı, 2024'te The Address Dubai Marina'dan JW Marriott Hotel Marina adına geçti.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 4.4/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "646-unit luxury hotel and serviced apartments with full hotel facilities",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The Dubai Marriott Harbour Hotel & Suites does not allow dogs or cats. The JW Marriott Marquis Hotel Dubai does not allow pets.",
+          "source": "https://www.bringfido.com/lodging/291"
+        },
+        {
+          "quote": "Servisli otel-rezidans yapısı; rezidans tarafının uzun dönem kedi politikası hiçbir kaynakta teyit edilemedi",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance: 4.8/5 — koku, böcek, küf veya drenaj şikâyeti hiçbir yorumda geçmiyor",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "cleanliness noted positively, well-maintained pool area, high quality construction",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1553922-Reviews-JW_Marriott_Hotel_Marina-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Staff/Security: 4.9/5",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "Excellent staff in the residence's reception.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "Residents have access to hotel reception and full facilities",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Direct access to Dubai Marina mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "features direct access to Dubai Marina and Dubai Marina Mall, with restaurants and leisure facilities",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        },
+        {
+          "quote": "Excellent location near the marina and shopping mall",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d1553922-Reviews-JW_Marriott_Hotel_Marina-Dubai_Emirate_of_Dubai.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "5 Star facilities, luxury serviced residence — uluslararası, üst gelir profili",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+        },
+        {
+          "quote": "646-unit luxury hotel and serviced apartments, Emaar Properties",
+          "source": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Çok yüksek yorum puanı (4.6/5, 18 yorum)",
+      "body": "Bakım 4.8, personel/güvenlik 4.9, havuz/spor salonu 4.9. Marina'nın en yüksek puanlı binalarından.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-jw-marriott-hotel-marina.html"
+    },
+    {
+      "kind": "green",
+      "title": "Dubai Marina Mall'a doğrudan kapı bağlantısı",
+      "body": "Bina AVM'ye iç geçişle bağlı; alışveriş, restoran ve metro/tramvay erişimi çok kolay.",
+      "source_url": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, 2013 — sağlam inşaat",
+      "body": "646 üniteli lüks otel + servisli daire; D P Architects tasarımı, otel düzeyinde olanaklar (sonsuzluk havuzu, spa, spor salonu).",
+      "source_url": "https://propsearch.ae/dubai/jw-marriott-hotel-marina"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek izni muhtemelen YOK",
+      "body": "Servisli otel-rezidans. Marriott'un diğer Dubai otelleri (Harbour, Marquis) evcil hayvan kabul etmiyor; bu rezidansın 3 kedi için yazılı izni teyit edilemedi. Gezi öncesi mutlaka telefonla sorun.",
+      "source_url": "https://www.bringfido.com/lodging/291"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.077434,
+    "lng": 55.140271
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.334,
+    "scores_mean": 4.167,
+    "pf_mean": 4.586,
+    "smell": 5,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 22,
+    "pf_review_count": 18,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.33 → GUCLU | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

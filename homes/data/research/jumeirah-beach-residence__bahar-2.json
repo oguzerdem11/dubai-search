@@ -1,0 +1,196 @@
+{
+  "building_name": "Bahar 2",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T20:21:14Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html",
+    "websearch_queries": [
+      "\"Bahar 2\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Bahar 2\" reddit dubai apartment review",
+      "\"Bahar 2\" dubai expat forum review",
+      "\"Bahar 2\" \"site:youtube.com\" tour review",
+      "\"Bahar 2\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Bahar 2\" dubai living tenant review pros cons",
+      "\"Bahar 2\" Jumeirah Beach Residence parking elevator noise",
+      "\"Bahar 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 8
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bahar 2, deniz kıyısındaki Jumeirah Beach Residence (JBR) yerleşkesinin 7 kuleden oluşan Bahar bloğunun bir parçası; 2007'de Dubai Properties tarafından tamamlanmış, 34 katlı bir bina. Yorum sitesi PropertyFinder'da 4,4/5 (8 değerlendirme) ile iyi bir puana sahip. Sakinler ve bina sahipleri en çok 'deniz manzarası' ve 'plaja, sinemaya, restoranlara yürüme mesafesi' diye övüyor; bir mülk sahibi 'manzaralar çok güzel, çok aile dostu, plaja yakın' demiş. Bir başka sakin 'yeni binalar yükseldiği için deniz manzarası kapanmayan ender binalardan biri, bölge 7/24 canlı' diyor.\n\nDikkat edilmesi gereken nokta çöp ve koku. Yerleşke geneli için yazılmış eski sakin yorumlarında (2014-2015) çöp bacasının tıkanması yüzünden 'koridorlarda aylarca dayanılmaz koku' olduğu, otoparkın kirli olduğu ve klima sularının araçlara damladığı şikayetleri var. Bu yorumlar eski ve tüm Bahar bloğu için yazılmış; yine de 3 kediniz olduğu için bu konu gezide mutlaka yerinde koklanıp bina yönetimine sorulmalı. Ayrıca bir sakin (2014) evcil hayvanın yasak olduğunu yazmış — bu mutlaka kira sözleşmesi öncesi bina yönetimine teyit ettirilmeli.\n\nOtopark JBR genelinde en büyük sorun: çoğu yer ücretli ve ziyaretçi park yeri bulmak zor; sakinlere bodrumda tahsisli yer veriliyor ama ziyaretçi otoparkı pahalı. Bölge turist yoğunluğu nedeniyle her zaman kalabalık ve gürültülü; sakin değil, hareketli bir yaşam isteyenler için ideal.",
+  "overall_assessment": "Bahar 2, JBR'nin deniz manzarası kapanmamış ender binalarından biri olarak konum ve canlılık açısından güçlü; plaja, raylı sisteme ve restoranlara yürüme mesafesinde, aile dostu bir bina. Ancak Bahar bloğu için yazılmış eski yorumlarda çöp bacası kaynaklı koku ve kirli otopark şikayetleri var ve bir yorumda evcil hayvan yasağından söz ediliyor — 3 kedili bir hane için koku/böcek ve evcil hayvan politikası gezi sırasında yerinde mutlaka doğrulanmalı.",
+  "developer": "Dubai Properties",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties (2007)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents can find covered parking in Bahar 2... allocated parking spot in the basement. Visitors can avail GreenParking... underground parking can accommodate more than 700 cars.",
+          "source": "https://www.bayut.com/buildings/bahar-2/"
+        },
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive. Busy area and getting parking is difficult.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+        },
+        {
+          "quote": "dirtiest parking in Dubai, AC water dripping on cars, water leaks; visitor parking 20 AED/hour",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Boris (Dec 2014): pets banned / evcil hayvan yasak",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Camilo (Jan 2015): garbage chute blockage, 'stench was unbearable', drainage problems",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        },
+        {
+          "quote": "garbage duct got stuck... leaving all corridors smelling for months, with the stench being unbearable",
+          "source": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+        },
+        {
+          "quote": "AYL (Nov 2014): restaurant smell intense around the park, garbage left by restaurant staff",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour video surveillance security system with regular maintenance services; maintenance staff available throughout the day",
+          "source": "https://www.bayut.com/buildings/bahar-2/"
+        },
+        {
+          "quote": "security staff works 24 hours, building is safe and secure",
+          "source": "https://www.bayut.com/buildings/bahar-2/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... walk out of your building and you're on a wide sandy beach. The Boardwalk... cafés, restaurants, ice cream spots. Everything feels lively and social.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+        },
+        {
+          "quote": "the area is alive 24/7 you can always walk and see tourists. Unlike anything else in Dubai. Love JBR & Bahar",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+        },
+        {
+          "quote": "JBR is a vibrant, lifestyle-driven community... lively atmosphere with plenty of dining options, easy access to JBR Beach and Bluewaters",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-beach-residence-bahar-bahar-2"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "I own an apartment there, lovely views and very family oriented and close to the beach, cinema and the new five building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+        },
+        {
+          "quote": "JBR is the family and singles spot for mix crowds... filled with beaches and easy access to tram and metro",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+        },
+        {
+          "quote": "Suzie (Jun 2014): ideal for families with babies — play areas, green spaces",
+          "source": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Deniz manzarası kapanmamış ender bina",
+      "body": "Sakinlere göre Bahar 2, yeni kuleler yükselmesine rağmen deniz manzarası kapanmayan ender binalardan biri; plaja, sinemaya ve restoranlara yürüme mesafesinde, aile dostu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-bahar-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Olanaklar tam: havuz, spor salonu, jakuzi, sauna",
+      "body": "Bina geniş yüzme havuzu, donanımlı spor salonu, sauna/buhar odası, jakuzi ve çocuk oyun alanı sunuyor. Merkezi klima ve 7/24 güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/bahar-2/"
+    },
+    {
+      "kind": "red",
+      "title": "Çöp bacası kokusu (eski yorumlar, gezide teyit et)",
+      "body": "Bahar bloğu için yazılmış 2014-2015 sakin yorumlarında çöp bacasının tıkanması yüzünden koridorlarda aylarca dayanılmaz koku oluştuğu yazıyor. Yorumlar eski ve blok geneli; 3 kedi için gezide drenajı/koridoru mutlaka koklayın ve bina yönetimine sorun.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark kirli + ziyaretçi park yeri pahalı",
+      "body": "JBR genelinde otopark en büyük sorun: çoğu yer ücretli, ziyaretçi park yeri pahalı (saatlik ~20 AED). Eski yorumlarda otoparkın kirli olduğu ve klima sularının araçlara damladığı şikayeti var.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı sinyali — TEYİT ET",
+      "body": "Bir sakin (2014) Bahar'da evcil hayvanın yasak olduğunu yazmış. Tek ve eski kaynak; 3 kediniz olduğu için kira sözleşmesi öncesi bina yönetimine MUTLAKA teyit ettirin.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1515/bahar-resident-reviews"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07667350769043,
+    "lng": 55.135032653808594
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 8,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer_evidence": "BR, Dubai. The building is a project of Dubai Properties and TECOM Group. It is a part of Bahar,",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/bahar-2/",
+  "year_evidence": "ich consists of seven towers. Completed in 2007, Bahar 2 JBR stands at 11.37",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.856816Z"
+}

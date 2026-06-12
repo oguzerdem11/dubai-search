@@ -1,0 +1,149 @@
+{
+  "building_name": "The Residence By Prestige One",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:55:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html",
+    "websearch_queries": [
+      "\"The Residence By Prestige One\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Residence By Prestige One\" reddit dubai apartment review",
+      "\"The Residence By Prestige One\" dubai expat forum review",
+      "\"The Residence By Prestige One\" \"site:youtube.com\" tour review",
+      "\"The Residence By Prestige One\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Residence By Prestige One\" dubai living tenant review pros cons",
+      "\"The Residence By Prestige One\" Jumeirah Village Circle parking elevator noise",
+      "\"The Residence By Prestige One\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — geliştirici Prestige One, teslim 2025-2026 (en son haberlerde Nisan 2026 teslim tamamlandı). Bu yüzden binaya özel sakin yorumu HENÜZ YOK. PropertyFinder'da görünen 6 yorum binaya değil, Jumeirah Village Circle bölgesine ait. Bina hakkında koku, böcek, otopark, asansör gibi kritik konularda gerçek sakin tecrübesi bulunamadı — bu büyük bir bilinmezlik.\n\nBölge (JVC) hakkında sakinler genelde olumlu: sakin, yeşil, yürünebilir, her kilometrede park var, kedi/köpek dostu noktalar çok, Circle Mall ve marketler yakın. Ana şikayet: giriş-çıkışta yoğun saat trafiği ve devam eden inşaat gürültüsü. Bir sakin 'kiralar çok pahalandı, evler kira için fazla küçük' diyerek taşınmayı planladığını yazmış.\n\nBina yeni olduğu için olanaklar modern: havuz, jakuzi, spor salonu, açık hava sineması, mini golf, BBQ, elektrikli araç şarjı, çocuk oyun alanı, otopark dahil. Ama 'yeni bina' bilinmeyen bakım kalitesi demek — gezide drenaj kokusunu, kapı/pencere işçiliğini ve evcil hayvan kuralını mutlaka yerinde teyit ettir.",
+  "overall_assessment": "The Residence By Prestige One, JVC District 12'de yeni teslim edilmiş G+5 (zemin + 5 kat) bir bina. Geliştirici Prestige One Developments; teslim 2025 Q1 olarak ilan edilmiş, en güncel habere göre teslim Nisan 2026'da tamamlandı. Binaya özel sakin yorumu bulunamadı; mevcut tüm yorumlar bölge (JVC) seviyesinde ve genel olarak olumlu (sakin, yeşil, yürünebilir, evcil hayvan dostu, mall ve market yakın) ama yoğun saat trafiği ve inşaat şikayeti var. Modern olanaklar mevcut, ancak bakım/koku/böcek/otopark performansı bina çok yeni olduğu için doğrulanamadı — yerinde inceleme şart.",
+  "developer": "Prestige One Developments",
+  "year_completed": 2025,
+  "developer_year": "Prestige One Developments (teslim 2025 Q1 ilan edildi, en güncel habere göre teslim Nisan 2026'da tamamlandı)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Parking Included (specific quantity not stated)",
+          "source": "https://insidedubaiestate.com/the-residence-by-prestige-one"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There’s a park almost every kilometre, loads of dog-friendly spots... the community was good with the walk-friendly capabilities, the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+        },
+        {
+          "quote": "the housing development features dog parks and playgrounds, and there is also a pet-friendly cafe where pets are welcome",
+          "source": "https://westates.com/property/the-residence-by-prestige-one/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There’s always something going on, but it never feels too busy... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+        },
+        {
+          "quote": "self-contained... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... JVC has multiple districts, some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+        },
+        {
+          "quote": "Jumeirah Village Circle is a centrally located residential community in Dubai that is a favorite among expats",
+          "source": "https://insidedubaiestate.com/the-residence-by-prestige-one"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina + modern olanaklar",
+      "body": "2025-2026 teslim. Havuz, jakuzi, spor salonu, açık hava sineması, mini golf, BBQ, elektrikli araç şarjı, çocuk oyun alanı, otopark dahil.",
+      "source_url": "https://insidedubaiestate.com/the-residence-by-prestige-one"
+    },
+    {
+      "kind": "green",
+      "title": "Evcil hayvan dostu bölge",
+      "body": "JVC'de her kilometrede park, köpek dostu noktalar ve evcil hayvan kabul eden kafe var. 3 kedi için bölge uygun (bina kuralı yerinde teyit edilmeli).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "Bina çok yeni teslim edildiği için koku, böcek, bakım, otopark, asansör konularında gerçek sakin tecrübesi bulunamadı. Kalite doğrulanamıyor — gezide yerinde kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve inşaat",
+      "body": "Sakinler giriş-çıkışta yoğun saat trafiğinden ve devam eden inşaat gürültüsünden şikayetçi. Çıkış noktaları dar.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-residence-by-prestige-one.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.052438735961914,
+    "lng": 55.216835021972656
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

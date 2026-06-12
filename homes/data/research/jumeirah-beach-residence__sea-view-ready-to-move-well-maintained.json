@@ -1,0 +1,133 @@
+{
+  "building_name": "SEA VIEW | READY TO MOVE | WELL-MAINTAINED",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T11:24:27Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-view-ready-to-move-well-maintained.html",
+    "websearch_queries": [
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" reddit dubai apartment review",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" dubai expat forum review",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" \"site:youtube.com\" tour review",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" Jumeirah Beach Residence maintenance management complaint",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" dubai living tenant review pros cons",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" Jumeirah Beach Residence parking elevator noise",
+      "\"SEA VIEW | READY TO MOVE | WELL-MAINTAINED\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "DİKKAT — Bu gerçek bir bina adı değil. 'SEA VIEW | READY TO MOVE | WELL-MAINTAINED' ifadesi, emlakçının ilana koyduğu bir reklam başlığı (deniz manzaralı, taşınmaya hazır, bakımlı). PropertyFinder yorum sitesinde bu isimde bir bina sayfası YOK (arama sonucu boş döndü) ve internette bu isimle gerçek bir kule bulunamadı. Dolayısıyla bu spesifik 'bina' için sakin yorumu, bakım puanı, otopark/koku/böcek gibi bina-seviyesi değerlendirme yapmak mümkün değil.\n\nİlan, Jumeirah Beach Residence (JBR) bölgesinde. JBR genel olarak Dubai'nin en canlı sahil topluluklarından biri: 1.7 km plaj, 35-40 kule, Shams/Amwaj/Rimal/Bahar/Sadaf/Murjan kümelerine bölünmüş. Genel kanı plaj erişimi ve canlılık açısından çok güçlü. Ancak bölge genelinde bakım yorumları KARIŞIK — bazı sakinler 'bakım çok zayıf, e-posta/telefonla sürekli takip gerekiyor' derken bazıları 'personel ve bakım çok iyi, ortak alanlar temiz' diyor. Ayrıca JBR bölgesi için hamamböceği/tahtakurusu gibi haşere şikayetleri kayıtlara geçmiş (bölge-seviyesi, binaya özel değil).\n\nNet öneri: Gerçek değerlendirme için ilanın HANGİ kulede olduğu (örn. Sadaf 5, Murjan 1, Bahar 4 gibi) emlakçıdan öğrenilmeli. O zaman gerçek bina adıyla araştırma yapılabilir. Bu başlıkla devam edilemez.",
+  "overall_assessment": "Bu kayıt gerçek bir binayı değil, bir ilanın reklam başlığını temsil ediyor; bu yüzden bina-seviyesi puanlama yapılamadı. Yalnızca JBR bölge bilgisi mevcut: canlı sahil topluluğu (güçlü), bakım yorumları karışık, bölge genelinde haşere şikayetleri kayıtlı. Gerçek kule adı öğrenilmeden değerlendirme eksik kalır — 3 kedili hane için koku/böcek riski binaya göre değişeceğinden mutlaka gerçek kule adıyla yeniden araştırılmalı.",
+  "developer": "DenedimAmaYok",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "null",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Common pest problems in Jumeirah Beach Residence include bed bugs, cockroaches, mosquitoes, and rodents.",
+          "source": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is one of Dubai's most vibrant and recognisable waterfront communities, stretching along 1.7 kilometres of pristine beachfront.",
+          "source": "https://aqardxb.com/en/jumeirah-beach-residence-blog/"
+        },
+        {
+          "quote": "Jumeirah Beach Residence (JBR) – Area Guide, divided into clusters including Shams, Amwaj, Rimal, Bahar, Sadaf and Murjan.",
+          "source": "https://www.bayut.com/area-guides/jumeirah-beach-residence-jbr/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Demand for JBR properties is driven by a broad mix of end-users, long-term residents, and short-term rental investors who benefit from the area's international recognition and high occupancy rates.",
+          "source": "https://metropolitan.realestate/jbr/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Gerçek bina adı değil — değerlendirilemez",
+      "body": "'SEA VIEW | READY TO MOVE | WELL-MAINTAINED' bir reklam başlığı; bu isimde gerçek bir kule yok ve PropertyFinder yorum sayfası bulunamadı. İlanın hangi JBR kulesinde olduğu emlakçıdan öğrenilip yeniden araştırılmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-sea-view-ready-to-move-well-maintained.html"
+    },
+    {
+      "kind": "red",
+      "title": "JBR bölgesinde haşere şikayetleri (bölge-seviyesi)",
+      "body": "JBR genelinde hamamböceği, tahtakurusu, sivrisinek ve kemirgen şikayetleri kayıtlı. 3 kedili hane için riskli — gerçek kule adıyla koku/böcek araştırması şart.",
+      "source_url": "https://247fm.ae/pest-control-services-jumeirah-beach-residence-jbr/"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgede karışık bakım yorumları",
+      "body": "Bazı JBR sakinleri bakımın çok zayıf olduğunu, sürekli takip gerektiğini söylüyor; bazıları ise iyi olduğunu belirtiyor. Binaya göre değişiyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/272/jumeirah-beach-residence-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı sahil topluluğu",
+      "body": "JBR 1.7 km plaj, The Walk yürüyüş yolu, restoran/dükkan yoğunluğu ile Dubai'nin en canlı bölgelerinden. Canlılık tercih eden kullanıcı için güçlü.",
+      "source_url": "https://aqardxb.com/en/jumeirah-beach-residence-blog/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

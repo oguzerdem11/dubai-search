@@ -1,0 +1,177 @@
+{
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:36:01Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html",
+    "websearch_queries": [
+      "\"Zada Tower\" Business Bay review smell pest cockroach mold",
+      "\"Zada Tower\" reddit dubai apartment review",
+      "\"Zada Tower\" dubai expat forum review",
+      "\"Zada Tower\" \"site:youtube.com\" tour review",
+      "\"Zada Tower\" Business Bay maintenance management complaint",
+      "\"Zada Tower\" dubai living tenant review pros cons",
+      "\"Zada Tower\" Business Bay parking elevator noise",
+      "\"Zada Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Zada Tower, DAMAC Properties tarafından yapılmış 2023'te tamamlanmış YENİ bir bina (30 kat + 4 bodrum otopark, 699 daire — hepsi 1 yatak odalı). Yeni olması büyük artı: eski binalardaki drenaj/koku/böcek sorunlarının henüz oluşmadığı bir yapı. Ancak binanın kendisine ait sakin yorumu neredeyse hiç yok — PropertyFinder'da binaya özel tek bir kısa yorum var ('Business Bay'in en iyi binası, çok keyifli') ve geri kalan 5 yorum binayı değil genel Business Bay bölgesini anlatıyor. Yani koku, böcek, asansör, bakım gibi kritik konularda gerçek kanıt YOK; bu konularda mutlaka gezide kendiniz kontrol etmelisiniz.\n\nKonum çok güçlü: Business Bay Dubai'nin merkezi, Downtown ve Dubai Mall'a çok yakın, Sheikh Zayed Yolu ve metro yakın, kanal kenarı yürüyüş için güzel. Restoran, kafe, spor salonu bol. Olanaklar tarafında kapalı/podyum otopark, sıcaklık kontrollü havuz, spor salonu, çocuk oyun alanı, peyzajlı bahçe, açık hava sineması, 7/24 resepsiyon ve güvenlik teyitli (geliştirici ve emlak sitelerinden).\n\nEn büyük dikkat noktası: Business Bay iş odaklı bir bölge, çok kira-çıkış (transactional) hareketi var, güçlü 'komşuluk/topluluk' hissi zayıf olabilir ve yoğun saatlerde trafik sıkışık. 3 kedi için kritik olan kedi/köpek izni konusunda HİÇBİR kanıt bulunamadı — bina yönetimine pet politikasını mutlaka teyit ettirin.",
+  "overall_assessment": "Zada Tower konum ve yeni yapı açısından güçlü (DAMAC, 2023, merkezi Business Bay, tam olanaklı), ancak binaya özel sakin geri bildirimi yok denecek kadar az olduğu için koku/böcek/bakım/pet izni gibi eleyici kriterlerde doğrulanmış veri bulunmuyor; bu nedenle güçlü bir 'gör ve teyit et' adayı, kör kabul edilemez.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2023,
+  "developer_year": "DAMAC Properties (2023, Island Oasis Properties iştiraki üzerinden; 30 kat + 4 bodrum, 699 adet 1 yatak odalı daire)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "podium parking ... four basement levels dedicated to parking",
+          "source": "https://propsearch.ae/dubai/zada-tower"
+        },
+        {
+          "quote": "covered parking, and the tower includes four basement levels dedicated to parking",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/business-bay/zada-tower/"
+        },
+        {
+          "quote": "ample parking",
+          "source": "https://www.damacproperties.com/en/blog/damac-zada-tower-business-bay-2378/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Construction commenced in April 2019 and reached full completion by June 2023 (yeni bina, henüz koku/böcek şikayeti yok)",
+          "source": "https://propsearch.ae/dubai/zada-tower"
+        },
+        {
+          "quote": "Best building in Bussines Bay! Very pleasant",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour security, maintenance and concierge services are available in the tower, with an elegant lobby featuring 24-hour reception",
+          "source": "https://www.damacproperties.com/en/blog/damac-zada-tower-business-bay-2378/"
+        },
+        {
+          "quote": "lobbies, ... security",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/business-bay/zada-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "One of the most central and vibrant locations of Dubai - mix of commercial and residential buildings. Plenty of restaurants, cafes and hotels - giving an ideal city vibe",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        },
+        {
+          "quote": "There are loads of cafés, gyms, and restaurants, and the canal side is genuinely a highlight",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        },
+        {
+          "quote": "Located near the Business Bay Metro Station with easy access to Sheikh Zayed Road",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/business-bay/zada-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "while it's very work-driven, it's also quite residential, so you get a mix of both",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        },
+        {
+          "quote": "for families and bachelors its ideal for being the middle of the city",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        },
+        {
+          "quote": "home to numerous offices ... making it one of the city's prime destinations for professionals and entrepreneurs",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023, DAMAC)",
+      "body": "Nisan 2019'da başlayıp Haziran 2023'te tamamlanmış; eski binalardaki drenaj/koku/böcek birikimi henüz oluşmamış. Geliştirici DAMAC Properties.",
+      "source_url": "https://propsearch.ae/dubai/zada-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Tam olanak + 4 bodrum otopark",
+      "body": "Sıcaklık kontrollü havuz, spor salonu, çocuk oyun alanı, peyzajlı bahçe, açık hava sineması, 7/24 resepsiyon-güvenlik, 4 bodrum katı otopark.",
+      "source_url": "https://www.damacproperties.com/en/blog/damac-zada-tower-business-bay-2378/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu yok",
+      "body": "PropertyFinder'da binaya ait tek kısa olumlu yorum var; koku/böcek/bakım/asansör hakkında doğrulanmış sakin geri bildirimi bulunamadı. Gezide kendiniz kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Pet (kedi/köpek) izni teyitsiz",
+      "body": "3 kedi için kritik olan pet politikası hakkında hiçbir kanıt yok. Bina yönetimine mutlaka teyit ettirin.",
+      "source_url": "https://www.bayut.com/to-rent/apartments/dubai/business-bay/zada-tower/"
+    },
+    {
+      "kind": "red",
+      "title": "Business Bay trafik + transactional ortam",
+      "body": "Yoğun saatlerde trafik sıkışık, çok kira-çıkış hareketi var, topluluk hissi zayıf olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-zada-tower.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.2,
+    "scores_mean": 4.2,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.20 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

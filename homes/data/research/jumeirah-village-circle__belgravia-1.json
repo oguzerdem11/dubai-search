@@ -1,0 +1,173 @@
+{
+  "building_name": "Belgravia 1",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:48:45Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html",
+    "websearch_queries": [
+      "\"Belgravia 1\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Belgravia 1\" reddit dubai apartment review",
+      "\"Belgravia 1\" dubai expat forum review",
+      "\"Belgravia 1\" \"site:youtube.com\" tour review",
+      "\"Belgravia 1\" Jumeirah Village Circle maintenance management complaint",
+      "\"Belgravia 1\" dubai living tenant review pros cons",
+      "\"Belgravia 1\" Jumeirah Village Circle parking elevator noise",
+      "\"Belgravia 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.8,
+    "count": 7
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Belgravia 1, Ellington Properties'in JVC'deki ilk projesi (Kasım 2014'te başlandı, Nisan 2017'de tamamlandı). 181 daireli alçak bir bina (bodrum + zemin + 4 kat). Geliştirici kalitesi ve iç mekan işçiliği yorumlarda öne çıkıyor: 15 yıldır Dubai'de yaşayan bir sakin 'Burada 4 yıldır oturuyorum, şimdiye kadar yaşadığım en güzel bina, Avrupa standardında iç mekan ve harika olanaklar. Ellington'ın yaptığı her binayı tavsiye ederim' diyor. PropertyFinder sitesinde 7 değerlendirmeyle 4.8/5 puan, ancak yorumların çoğu binadan çok JVC bölgesi hakkında.\n\nBina kedi/köpek izinli; her daireye en az bir bodrum otopark yeri veriliyor; havuz, spor salonu, çocuk oyun alanı, resepsiyonlu lobi ve 7/24 kapalı devre kamera mevcut. Koku, böcek veya küf yönünde bağımsız bir şikayet kanıtına rastlanmadı — Ellington'ın yüksek bitiş kalitesi ve nispeten yeni bina olması olumlu sinyal, ancak bina-özel yorum az olduğu için kesin değil.\n\nBölge tarafında en sık dile getirilen sorun yoğun saatlerdeki giriş/çıkış trafiği ve süregelen inşaat. Bir sakin son iki yılda trafiğin çok kötüleştiğini ve kiraların pahalılaştığını söyleyip taşınmayı düşündüğünü belirtmiş. JVC kendi kendine yeten bir yer: Circle Mall, marketler, kafeler ve parklar yürüme mesafesinde; toplu taşıma zayıf, araba sahipleri için uygun.",
+  "overall_assessment": "Belgravia 1, Ellington Properties imzalı, 2017'de teslim edilmiş kaliteli alçak bir JVC binası; pozitif sakin geri bildirimi, kedi/köpek izni, daire başına otopark ve resepsiyonlu lobi ile sağlam bir aday. Bina-özel koku/böcek şikayeti bulunmuyor ancak yorum hacmi düşük; bölgenin ana zayıflığı yoğun saat trafiği ve toplu taşıma eksikliği. İş yerine (JLT) yakınlığı ayrıca hesaplanmalı.",
+  "developer": "Ellington Properties",
+  "year_completed": 2017,
+  "developer_year": "Ellington Properties (2017)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each unit gets at least one vehicle parking space. Basement parking available; street parking for guests.",
+          "source": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+        },
+        {
+          "quote": "Residents can park their vehicles in the basement... dedicated parking spaces ensuring residents and visitors have convenient access to secure parking.",
+          "source": "https://famproperties.com/jumeirah-village-circle-dubai/belgravia"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in the Belgravia buildings. Belgravia 1, JVC is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+        },
+        {
+          "quote": "JVC is one of Dubai's most pet-friendly communities with dog-friendly parks and walking tracks.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "European standard finishes of the interior and amazing facilities. Can recommend any building made by Ellington Properties.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        },
+        {
+          "quote": "Regular maintenance services ensure that all facilities are kept in optimal condition. 24-hour CCTV security system.",
+          "source": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Welcoming lobby with concierge services; multiple high-speed elevators.",
+          "source": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+        },
+        {
+          "quote": "24-hour CCTV security system along with regular maintenance services.",
+          "source": "https://www.propertystellar.com/buildings/dubai/belgravia-1-jvc"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... so many food options, salons, small shops. Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces... a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        },
+        {
+          "quote": "The community is well-served by local supermarkets and the new mall.",
+          "source": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood... JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        },
+        {
+          "quote": "Live here since 4 years... the best and nicest building I have ever lived in. European standard finishes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Ellington kalitesi + uzun süreli memnun sakin",
+      "body": "15 yıllık Dubai sakini 4 yıldır burada oturuyor ve 'şimdiye kadar yaşadığım en güzel bina, Avrupa standardında iç mekan' diyor. Geliştirici Ellington Properties, Nisan 2017 teslim.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli + daire başına otopark",
+      "body": "Bina pet-friendly; her daireye en az bir bodrum otopark yeri veriliyor. JVC genel olarak köpek dostu parklarıyla biliniyor.",
+      "source_url": "https://www.bayut.com/buildings/belgravia-1-jvc/"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş/çıkış trafiği ve inşaat",
+      "body": "Birden çok sakin yoğun saatlerde dar çıkışlardan kaynaklı ağır trafikten ve süregelen inşaattan şikayetçi. Bir sakin kiraların pahalılaşması ve trafik yüzünden taşınmayı düşündüğünü yazmış. Toplu taşıma zayıf — araba gerekli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-belgravia-1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.049762725830078,
+    "lng": 55.20423126220703
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 11,
+    "pf_review_count": 7,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

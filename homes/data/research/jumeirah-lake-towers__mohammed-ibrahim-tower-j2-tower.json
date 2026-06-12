@@ -1,0 +1,198 @@
+{
+  "building_name": "Mohammed Ibrahim Tower (J2 Tower)",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-12T11:21:45Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-mohammed-ibrahim-tower-j2-tower.html",
+    "websearch_queries": [
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" reddit dubai apartment review",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" dubai expat forum review",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" \"site:youtube.com\" tour review",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" dubai living tenant review pros cons",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" Jumeirah Lake Towers parking elevator noise",
+      "\"Mohammed Ibrahim Tower (J2 Tower)\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 2.8,
+    "count": 3
+  },
+  "pf_breakdown": {
+    "maintenance": 2.7,
+    "staff_security": 2.3,
+    "gym_pool": 2.7,
+    "child_friendly": 3.0,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 3.7,
+    "guest_parking": 2.3
+  },
+  "recommendation": "Bina, sakinlerin kendi puanlamasında 5 üzerinden 2.8 alıyor (3 değerlendirme) ve en ciddi sorun böcek/koku tarafında. Bir sakinin uzun yorumunda bina için 'bina böcek ve lağım sineği (drain fly) ile dolu, neredeyse hiç ilaçlama yapılmıyor' deniyor; ayrıca 'her ay yangın alarmı çalıyor, boru kaçakları, kanalizasyon kokusu ve su kesintileri' şikayetleri var. Spor salonunun 10 yıldır bozuk ve kullanılamaz olduğu söyleniyor. Bakım puanı 2.7, güvenlik/personel 2.3 ile düşük.\n\nKonum olarak Jumeirah Lake Towers'ın güçlü yanları geçerli: göl kenarı yürüyüş yolu, metro/tram, restoranlar, marketler ve çok canlı bir mahalle hayatı. JLT geneli kedi/köpek konusunda çok rahat (iki ayrı köpek parkı, yürüyüş yolları). Daire içleri büyük ve göl/bahçe manzaralı terasları var; sakinlere ayrılmış (reserved) otopark yeri ve 3 bodrum kat otopark mevcut.\n\nAncak 3 kedili bir hane için koku ve böcek şikayeti tek başına bu binayı riskli kılar. Kanalizasyon kokusu + lağım sineği + düzenli ilaçlama yapılmaması, kalite eşiğinin altında. Bina 2010'da tamamlanmış (16 yıllık) ve eski binalarda görülen tipik altyapı sorunları burada açıkça raporlanmış. Konum iyi olsa da bina içi koşullar nedeniyle dikkatli olunmalı; gezide drenajı/kokuyu mutlaka kontrol etmeli.",
+  "overall_assessment": "Konumu (JLT, metro/tram yakını, canlı göl kenarı) güçlü ama bina kendisi sakin puanlamasında zayıf (2.8/5). Böcek/lağım sineği istilası, kanalizasyon kokusu, aylık çalan yangın alarmı ve su kesintisi gibi tekrarlayan bakım sorunları raporlanmış; 3 kedili hane için koku/böcek riski eleyici düzeyde. Sakinlere ayrılmış otopark ve resepsiyon/concierge artı, fakat personel/güvenlik (2.3) ve bakım (2.7) düşük.",
+  "developer": "DenedimAmaYok",
+  "year_completed": 2010,
+  "developer_year": "Geliştirici firma doğrulanamadı (DenedimAmaYok). Tamamlanma yılı 2010 (Bayut, SkyscraperCenter ve birden çok emlak kaynağında 46 katlı bina olarak 2010 belirtiliyor).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents get reserved spaces for parking in J2 Tower, and the building has 3 levels of basement dedicated for parking.",
+          "source": "https://www.bayut.com/buildings/mohammed-ibrahim-tower/"
+        },
+        {
+          "quote": "3 basement levels dedicated to parking with reserved resident spaces",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "Guest Parking: 2.3/5 (misafir otoparkı zayıf, ama sakin otoparkı ayrılmış)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "This is the best dog-friendly communities in Dubai... it has not just one but TWO dog parks!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        },
+        {
+          "quote": "It’s very walkable and pet-friendly, so you always get your steps in.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities, it’s also pet friendly",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Infested with bugs and drain flies. rarely seen pest control done",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        },
+        {
+          "quote": "fire alarm goes off monthly, pipe leakages, sewage smell, water disruptions",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "The building is infested with bugs and drain flies with rarely seen pest control done. These pests don't go away with localized pest control.",
+          "source": "https://www.bayut.com/buildings/mohammed-ibrahim-tower/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge and help desk",
+          "source": "https://www.bayut.com/buildings/mohammed-ibrahim-tower/"
+        },
+        {
+          "quote": "The tower offers amenities including a swimming pool, gym, and 24-hour security... 24-hour security services.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "Staff/Security: 2.3/5 (resepsiyon var ama personel hizmeti zayıf puanlanmış)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the lakeside walkways come alive with people running, families going for walks, and kids playing around the parks. It gives the area a really lively and safe neighborhood feel",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... easy access to the metro, Marina and Sheikh Zayed Road.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "Traffic accessibility rated 3.7/5; very close to Metro",
+          "source": "https://www.bayut.com/buildings/mohammed-ibrahim-tower/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "the mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities... loads of tiny but incredible neighbourhood restaurants",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+        },
+        {
+          "quote": "JLT is a great family friendly and vibrant area.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Böcek ve lağım sineği istilası",
+      "body": "Sakin yorumu: bina böcek ve lağım sineği (drain fly) ile dolu, neredeyse hiç ilaçlama yapılmıyor; lokal ilaçlama işe yaramıyor. 3 kedili hane için ciddi risk.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kanalizasyon kokusu + altyapı sorunları",
+      "body": "Her ay çalan yangın alarmı, boru kaçakları, kanalizasyon kokusu ve su kesintileri raporlanmış. Bakım puanı 2.7/5.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+    },
+    {
+      "kind": "red",
+      "title": "Eski/bozuk spor salonu ve düşük personel hizmeti",
+      "body": "Spor salonu ekipmanının 10 yıldır bozuk ve kullanılamaz olduğu, bakıma erişimin tek güvenlik görevlisi üzerinden zor olduğu belirtiliyor. Personel/güvenlik puanı 2.3/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Sakinlere ayrılmış otopark",
+      "body": "Sakinler için ayrılmış (reserved) otopark yeri ve 3 bodrum kat otopark mevcut.",
+      "source_url": "https://www.bayut.com/buildings/mohammed-ibrahim-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı ve kedi/köpek dostu konum",
+      "body": "JLT göl kenarı, metro/tram, restoranlar; iki köpek parkı, yürünebilir ve evcil hayvan dostu mahalle.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-lake-towers-jlt-cluster-j-mohammed-ibrahim-tower-j2-tower"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.426,
+    "scores_mean": 3.833,
+    "pf_mean": 2.814,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 7,
+    "pf_review_count": 3,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

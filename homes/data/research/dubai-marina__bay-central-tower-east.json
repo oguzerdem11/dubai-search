@@ -1,0 +1,190 @@
+{
+  "building_name": "Bay Central Tower East",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:23:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central-tower-east.html",
+    "websearch_queries": [
+      "\"Bay Central Tower East\" Dubai Marina review smell pest cockroach mold",
+      "\"Bay Central Tower East\" reddit dubai apartment review",
+      "\"Bay Central Tower East\" dubai expat forum review",
+      "\"Bay Central Tower East\" \"site:youtube.com\" tour review",
+      "\"Bay Central Tower East\" Dubai Marina maintenance management complaint",
+      "\"Bay Central Tower East\" dubai living tenant review pros cons",
+      "\"Bay Central Tower East\" Dubai Marina parking elevator noise",
+      "\"Bay Central Tower East\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 3
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 4.7,
+    "gym_pool": 3.7,
+    "child_friendly": 3.3,
+    "peace_and_quiet": 3.0,
+    "traffic_accessibility": 3.7,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Bay Central, 2012'de Select Group tarafından tamamlanan üç kuleli bir su kenarı kompleksi (Central, Intercontinental otel kulesi ve West kuleleri; toplam 747 konut). PropertyFinder yorum sitesinde bina puanı 3.6/5 (3 değerlendirme), bağımsız yorum sitesi flatreviews'da ise 3.5/5 (13 değerlendirme) — orta seviye. Konum ve manzara herkesçe övülüyor: tam kapı önünde tramvay ve otobüs durağı var, Marina yürüyüş yoluna ve denize sıfır. Sakinlerden Aaron 'iyi bakımlı, havuz ve spor salonu güzel' diyor.\n\nAncak ciddi koku ve böcek şikayetleri var ve bunlar 3 kedili bir hane için kritik. Bir sakin (Pera) 'daire tertemiz tutulmasına rağmen karınca istilası fark ediliyor' ve 'çöp bacasından gelen çöp kokusu bina koridorlarında sıkça hissediliyor' demiş. Başka yorumlarda mutfak lavabolarından ve klima menfezlerinden gelen lağım kokusu ile koridorlarda dairelere giren küçük sineklerden bahsediliyor. Asansörlerle ilgili de kronik sorun var: '5 asansörün hepsi aynı anda hiç çalışmadı, biri ya da ikisi hep arızalı.'\n\nOtopark sınırlı görünüyor — bir sakin park yerlerinin yarısının duvar/kolon nedeniyle kullanılamaz konumda olduğunu, başka biri misafir otoparkı olmadığını söylüyor. Güvenlikle ilgili çelişkili yorumlar var: bazıları 'güvenlik harika' derken bir sakin 'güvenlik şaka gibi, herkes binaya girebiliyor' demiş. Gezi sırasında çöp bacası kokusunu ve drenajı bizzat koklayın, böcek ilaçlaması sıklığını ve kedi izninin bina yönetimi tarafından yazılı teyidini mutlaka isteyin.",
+  "overall_assessment": "Konum, manzara ve toplu taşıma açısından güçlü ama tekrarlayan koku (çöp bacası, lağım), karınca/sinek ve asansör sorunları nedeniyle 3 kedili hane için riskli bir bina. Bakım puanı fena değil (4.0) fakat sorunların kronik olması dikkat çekici. Otopark ve misafir otoparkı zayıf.",
+  "developer": "Select Group",
+  "year_completed": 2012,
+  "developer_year": "Select Group (2012). Üç kuleli su kenarı kompleksi; West ve Central kulelerinde toplam 747 konut, Intercontinental kulesinde otel.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "half of them being unusable either because of bad positioning (walls, pillars)",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "Chris: Noted 'No Guest Parking' as negative",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "Guest parking: 3.0/5 (kategori puanı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Ants infestation is noticeable even though apartment is kept impeccably clean",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "Garbage smell can often be felt in building corridors coming from garbage chute",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "Residents report constant sewage smells in apartments from kitchen sinks and through air conditioning vents; constant problems with gnats in the hallway that get into apartments",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The security staff is great and looking after the two buildings",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        },
+        {
+          "quote": "Intercontinental Tower acts as a hub for the entire development and provides a range of services to the residential towers",
+          "source": "https://en.wikipedia.org/wiki/Bay_Central"
+        },
+        {
+          "quote": "Staff/Security: 4.7/5 (kategori puanı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        },
+        {
+          "quote": "the public transport is great - both a tram and bus stop right outside the front and the overall location in relevance to the mall, hotels, restaurants & bars is just great",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "live opposite Atelier M night club...extremely noisy till 3am",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents from: Germany, UK, USA, Egypt, Brazil, France, Sweden, Europe",
+          "source": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+        },
+        {
+          "quote": "Child friendly: 3.3/5 (kategori puanı)",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Koku sorunu — çöp bacası ve lağım",
+      "body": "Sakinler bina koridorlarında çöp bacasından gelen çöp kokusundan, ayrıca mutfak lavaboları ve klima menfezlerinden gelen lağım kokusundan şikayetçi.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Böcek — karınca ve küçük sinekler",
+      "body": "Daire temiz tutulsa bile karınca istilası fark ediliyor; koridorlarda dairelere giren küçük sinek (gnat) sorunu var. 3 kedili hane için risk.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Asansör arızaları kronik",
+      "body": "5 asansörün hepsi aynı anda hiç çalışmamış; her zaman biri ya da ikisi arızalı. Ayrıca 3 yıldır çözülemeyen yanlış yangın alarmları bildiriliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-bay-central-bay-central-west.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark sınırlı + misafir otoparkı yok",
+      "body": "Park yerlerinin yarısı duvar/kolon nedeniyle kullanılamaz konumda; misafir otoparkı bulunmuyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve toplu taşıma mükemmel",
+      "body": "Kapı önünde tramvay ve otobüs durağı, Marina yürüyüş yoluna ve denize sıfır, restoran/bar/AVM yakın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1712/bay-central-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Havuz ve spor salonu iyi bakımlı",
+      "body": "Bir sakin 'iyi bakımlı bir kompleks, havuz ve spor salonu güzel' diyor; güvenlik personeli iki binaya birden bakıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-bay-central-bay-central-tower-east"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07900619506836,
+    "lng": 55.13823318481445
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.611,
+    "scores_mean": 3.6,
+    "pf_mean": 3.629,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 7,
+    "pf_review_count": 3,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

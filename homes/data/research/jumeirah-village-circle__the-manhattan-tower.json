@@ -1,0 +1,201 @@
+{
+  "building_name": "The Manhattan Tower",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:49:20Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html",
+    "websearch_queries": [
+      "\"The Manhattan Tower\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Manhattan Tower\" reddit dubai apartment review",
+      "\"The Manhattan Tower\" dubai expat forum review",
+      "\"The Manhattan Tower\" \"site:youtube.com\" tour review",
+      "\"The Manhattan Tower\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Manhattan Tower\" dubai living tenant review pros cons",
+      "\"The Manhattan Tower\" Jumeirah Village Circle parking elevator noise",
+      "\"The Manhattan Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "The Manhattan Tower, JVC bölgesinde 2011'de Al Fara'a Properties tarafından tamamlanmış 17 katlı, 355 daireli bir bina. Zemin katında Choithrams marketi, eczane ve çamaşırhane var; sakinler market ve eczaneden ücretsiz teslimat aldıklarını, çocuk oyun alanlarının bol olduğunu, bakımın hızlı ve kaliteli olduğunu söylüyor. Havuz, jimnastik salonu (buhar ve sauna odalı), 7/24 güvenlik ve resepsiyon mevcut. Otopark üç bodrum katında geniş ve kapalı; sakinler otoparka, güvenliğe ve evcil hayvan dostluğuna 5/5 puan vermiş.\n\nYorum sayısı az (FlatReviews'te 7 değerlendirme, ortalama 3,6/5). Tek belirgin şikayet 2015 tarihli bir sakinin '7/24 gürültülü jeneratörler' yorumu; bunun dışında koku, böcek, küf veya hamamböceği şikayetine rastlanmadı. JVC genelinde bazı binalarda hamamböceği sorunu raporlansa da bu özellikle Manhattan Tower'a ait bir bulgu değil, gezide drenaj ve böcek durumu yine de kokla/kontrol edilmeli.\n\nBölge (JVC) yeşil, yürünebilir ve kedi/köpek dostu parklarıyla seviliyor; Circle Mall ve marketler yakında. Ana dezavantaj: giriş-çıkışlardaki dar yollar ve yoğun saatlerde trafik, ayrıca toplu taşımanın zayıf olması — araba kullananlar için uygun. İş yeri (JLT) mesafesi ayrıca hesaplanmalı.",
+  "overall_assessment": "Al Fara'a Properties'in 2011'de tamamladığı 17 katlı, 355 daireli bu bina, zemin kat marketi (Choithrams), eczane, havuz, jimnastik, 7/24 güvenlik ve resepsiyon ile kendine yeterli bir yaşam sunuyor; evcil hayvana açık ve üç bodrum katlı geniş kapalı otoparkı var. Az sayıdaki yorum genelde olumlu (3,6/5), bakım hızlı ve evcil hayvan/otopark/güvenlik 5/5; tek şikayet jeneratör gürültüsü ve bölgenin trafiği. Koku/böcek şikayeti kanıtlanmadı ancak yorum havuzu küçük olduğu için gezide bizzat doğrulanmalı.",
+  "developer": "Al Fara'a Properties",
+  "year_completed": 2011,
+  "developer_year": "Al Fara'a Properties (2011) — 17 katlı, 355 daire; inşaat Kasım 2008'de başlamış, Aralık 2011'de bitmiş.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Three basement levels with ample covered spaces",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        },
+        {
+          "quote": "Multiple residents rated own and guest parking highly (5 stars), no specific complaints",
+          "source": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+        },
+        {
+          "quote": "covered parking among unit amenities",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-the-manhattan-tower"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Manhattan Tower",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        },
+        {
+          "quote": "One resident rated pet-friendliness at 5 stars, no negative comments",
+          "source": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+        },
+        {
+          "quote": "JVC: loads of dog-friendly spots, pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pest/Cockroach/Smell/Mold: No mentions in any reviews",
+          "source": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+        },
+        {
+          "quote": "good maintenance and fast service, good finishing quality",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        },
+        {
+          "quote": "Maintenance is good and fast (Sandy, 2016)",
+          "source": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge desk to assist the residents",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        },
+        {
+          "quote": "Choithrams supermarket below the building, free delivery from pharmacies and other supermarkets",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-the-manhattan-tower"
+        },
+        {
+          "quote": "Residents rated security 5 stars",
+          "source": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "ground-floor supermarket (Choithrams), pharmacy, and laundry services",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        },
+        {
+          "quote": "Everything you need is around you... Circle Mall is super convenient too. Nesto is great for groceries, plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+        },
+        {
+          "quote": "self-contained: shops, cafés, and recreational facilities all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+        },
+        {
+          "quote": "calm and peaceful... ideal for families, plenty of parks and greenery",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+        },
+        {
+          "quote": "numerous play areas for kids, children's play area amenity",
+          "source": "https://www.bayut.com/buildings/the-manhattan/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Evcil hayvana açık + dog-friendly bölge",
+      "body": "Bina yönetimi evcil hayvanlara izin veriyor; JVC parkları kedi/köpek dostu. 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/the-manhattan/"
+    },
+    {
+      "kind": "green",
+      "title": "Zemin katta market + eczane + 7/24 resepsiyon",
+      "body": "Choithrams marketi, eczane ve çamaşırhane bina içinde; eczane ve marketlerden ücretsiz teslimat. 7/24 resepsiyon desk kargo için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-10-the-manhattan-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Geniş kapalı otopark (3 bodrum kat)",
+      "body": "Üç bodrum katında geniş kapalı otopark; sakinler otoparka 5/5 verdi.",
+      "source_url": "https://www.bayut.com/buildings/the-manhattan/"
+    },
+    {
+      "kind": "red",
+      "title": "Jeneratör gürültüsü şikayeti",
+      "body": "2015 tarihli bir sakin '7/24 gürültülü jeneratörler' yorumu yapmış. Gezide gürültü seviyesi kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/2829/the-manhattan-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafiği + zayıf toplu taşıma",
+      "body": "Sakinler giriş-çıkış yollarının dar olduğunu, yoğun saatlerde trafiğin ağırlaştığını ve toplu taşımanın zayıf olduğunu belirtiyor. Araba kullananlar için uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-manhattan-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.068607330322266,
+    "lng": 55.20742416381836
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

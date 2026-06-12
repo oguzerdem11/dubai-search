@@ -1,0 +1,173 @@
+{
+  "building_name": "Paramount Tower Hotel & Residences",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:58:08Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html",
+    "pf_area_insights": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences",
+    "wikipedia": "https://en.wikipedia.org/wiki/Paramount_Tower_Hotel_%26_Residences",
+    "websearch_queries": [
+      "\"Paramount Tower Hotel & Residences\" Business Bay review smell pest cockroach mold",
+      "\"Paramount Tower Hotel & Residences\" reddit dubai apartment review",
+      "\"Paramount Tower Hotel & Residences\" dubai expat forum review",
+      "\"Paramount Tower Hotel & Residences\" \"site:youtube.com\" tour review",
+      "\"Paramount Tower Hotel & Residences\" Business Bay maintenance management complaint",
+      "\"Paramount Tower Hotel & Residences\" dubai living tenant review pros cons",
+      "\"Paramount Tower Hotel & Residences\" Business Bay parking elevator noise",
+      "\"Paramount Tower Hotel & Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": 3.4,
+    "staff_security": 4.6,
+    "gym_pool": 4.4,
+    "child_friendly": 4.2,
+    "peace_and_quiet": 3.4,
+    "traffic_accessibility": 3.6,
+    "guest_parking": 4.0
+  },
+  "recommendation": "Burası DAMAC'ın yaptığı, otel ile konutu aynı çatı altında toplayan üst segment bir kule (üst katlarda Paramount markalı otel, üzerinde konutlar). Konum çok merkezi: kanal kenarı, Dubai Mall ve Burj Khalifa'ya çok yakın, metro yürüme mesafesinde. Yorum sitesi PropertyFinder'da bina puanı 5 değerlendirme üzerinden 3.9/5 — orta-iyi. Güvenlik/resepsiyon (4.6) ve havuz/spor salonu (4.4) puanları yüksek; bir sakin 'iş bölgesinin en iyi yüksek kulesi, bakımlı, kaliteli hizmet' diyor.\n\nAncak ciddi uyarılar var. Bir sakin 'açıklanamayan su sızıntıları var, bina görevlisi kendi ağzıyla her gün sızıntılara müdahale ettiklerini söyledi' diyor — bu sürekli nem/küf riski demek, 3 kedili bir ev için dikkat edilecek konu. Aynı kişi havuzun göründüğünden kirli olduğunu, havalandırmaların saç dolu olduğunu yazıyor. Soğutma (klima) faturaları yüksek: sağlayıcı ISTA'nın tarifesi başka yerlerin yaklaşık 3 katı deniyor — yıllık maliyeti ciddi şişirir. Bir başka sakin 'yönetim zayıf, temel ihtiyaçları bile karşılayamıyor' diyor ve binada yoğun günlük kiralama (Airbnb) yüzünden sakinlere kısıtlayıcı kurallar getirildiğini belirtiyor; bu da komşuların sürekli değişmesi (geçici turist trafiği) anlamına gelir.\n",
+  "overall_assessment": "Merkezi konum, otel seviyesi hizmet ve güçlü güvenlik/havuz puanlarıyla cazip görünen üst segment bir DAMAC kulesi; fakat 'her gün sızıntıya müdahale' itirafı (nem/küf riski), kirli havuz şikayeti, normalin 3 katı soğutma faturası ve yoğun günlük kiralama (geçici komşu trafiği) ciddi olumsuzluklar.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2021,
+  "developer_year": "DAMAC Properties (2021 tamamlandı, Şubat 2022 açıldı; ana müteahhit China State Construction, mimar LACASA, 66 kat)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Misafir otoparkı puanı 4.0/5; binada otopark mevcut.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+        },
+        {
+          "quote": "Business Bay sakinleri: otopark ve trafik zirve saatlerde yoğunlaşabilir.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are leaks that cannot be explained, in maintenance own words 'we are responding to leaks everyday'.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+        },
+        {
+          "quote": "The pool is quite dirty. The vents are full of hair and there's a layer of black in the ridges of the pool.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Personel/güvenlik puanı 4.6/5 — otel seviyesi resepsiyon ve hizmet mevcut.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+        },
+        {
+          "quote": "2 restoran, 2 bar, spa, otel resepsiyonu bulunan markalı otel-konut yapısı.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Dubai'nin en merkezi ve canlı bölgelerinden biri - bol restoran, kafe ve otel; Downtown ve Burj Khalifa'ya çok yakın, kanal kenarı akşam yürüyüşleri için harika.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+        },
+        {
+          "quote": "Metro, otobüs ve taksilerin kolayca ulaşıldığı, Dubai Mall'a neredeyse komşu merkezi konum.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Aşırı Airbnb (günlük kiralama) kullanımı çok sayıda soruna yol açıyor, sakinlere kısıtlayıcı kurallar getirilmesine neden oluyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+        },
+        {
+          "quote": "Business Bay biraz 'işlemsel' hissettirebilir; çoğu kişi iş için orada, güçlü bir topluluk havası her zaman yok.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Sürekli su sızıntısı (nem/küf riski)",
+      "body": "Bir sakin, açıklanamayan sızıntılar olduğunu ve bina görevlisinin 'her gün sızıntılara müdahale ediyoruz' dediğini aktarıyor. Sürekli su sızıntısı nem ve küf riski demektir — kedili bir ev için gezide mutlaka kontrol edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Çok yüksek soğutma (klima) faturası",
+      "body": "Soğutma faturası sağlayıcısı ISTA'nın tarifesinin başka yerlerin yaklaşık 3 katı olduğu belirtiliyor. Yıllık yaşam maliyetini ciddi artırır; kira + soğutma birlikte hesaplanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Yoğun günlük kiralama (Airbnb) ve zayıf yönetim",
+      "body": "Sakinler binada aşırı günlük (Airbnb) kiralama olduğunu, bunun sorunlara ve sakinlere kısıtlayıcı kurallara yol açtığını, yönetimin zayıf olduğunu söylüyor. Sürekli değişen geçici komşu trafiği anlamına gelir.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+    },
+    {
+      "kind": "red",
+      "title": "Kirli havuz şikayeti",
+      "body": "Bir sakin havuzun göründüğünden kirli olduğunu, havalandırmaların saç dolu ve kenarlarda siyah tabaka olduğunu yazıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik/resepsiyon ve olanaklar",
+      "body": "Personel/güvenlik puanı 4.6/5, havuz/spor salonu 4.4/5. Otel seviyesi resepsiyon, açık havuz, spor salonu, spa, 2 restoran ve 2 bar mevcut. Bir sakin 'iş bölgesinin en iyi yüksek kulesi, bakımlı, kaliteli hizmet' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/business-bay-paramount-tower-hotel-residences"
+    },
+    {
+      "kind": "green",
+      "title": "Çok merkezi konum",
+      "body": "Kanal kenarı, Dubai Mall ve Burj Khalifa'ya çok yakın, metro/otobüs/taksi yürüme mesafesinde. Akşam yürüyüşleri ve sosyal hayat için canlı bölge.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-paramount-tower-hotel-residences.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.857,
+    "scores_mean": 3.8,
+    "pf_mean": 3.943,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 7,
+    "pf_review_count": 5,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

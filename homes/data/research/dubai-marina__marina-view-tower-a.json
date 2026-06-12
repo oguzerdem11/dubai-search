@@ -1,0 +1,174 @@
+{
+  "building_name": "Marina View Tower A",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:37:40Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html",
+    "websearch_queries": [
+      "\"Marina View Tower A\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina View Tower A\" reddit dubai apartment review",
+      "\"Marina View Tower A\" dubai expat forum review",
+      "\"Marina View Tower A\" \"site:youtube.com\" tour review",
+      "\"Marina View Tower A\" Dubai Marina maintenance management complaint",
+      "\"Marina View Tower A\" dubai living tenant review pros cons",
+      "\"Marina View Tower A\" Dubai Marina parking elevator noise",
+      "\"Marina View Tower A\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler konum ve manzarayı çok övüyor: bina tam Marina kanalına bakıyor, Marina Mall, tramvay ve metroya yürüme mesafesinde, JBR ve plaja 10 dakika. Bir sakin 'hayatımın en güzel manzarası, tam Marina manzarası' diyor. Otopark iyi — bodrumda sabit yer, misafir otoparkı da binanın hemen yanında ve 5 üzerinden 5 puanlanmış. 7/24 güvenlik ve resepsiyon var.\n\nEN ÖNEMLİ RİSK — pencereler: Birden fazla sakin pencerelerin gün boyu ve gece güneş ısısıyla genleşip büzülerek 'çat çat' ses çıkardığını, alışmanın aylar sürdüğünü yazıyor. Bir sakin 'A kulesinde ölümcül kusurlar var, cam çok kötü malzeme' diyor. Ayrıca duvarlar ince, komşuları rahat duyuyorsunuz. Bakım tarafında drenaj (gider) sorunu, spor salonu ekipmanının çok eski olması ve klimanın çalışmaması şikayetleri var; bina '2008 yapımı, biraz eskimiş' olarak tanımlanıyor. Resepsiyon personeli için karışık yorumlar — kimi 'güler yüzlü ve yardımcı', kimi 'asla gülümsemez, yardım etmez' diyor.\n\nKedi/köpek politikası hakkında hiçbir kaynak bilgi vermiyor — gezide bina yönetimine MUTLAKA 3 kedi için izin teyit ettirin. Gezide pencereleri birkaç saat dinleyin, gider kokusunu kontrol edin, dairenin kaçıncı katta olduğunu ve komşu sesini sorun.",
+  "overall_assessment": "Marina View Tower A konum (kanal manzarası, Marina Walk'a 3 dk, plaja 10 dk) ve otopark açısından güçlü, ancak yapısal pencere kusuru (ısıyla genleşip ses çıkaran camlar) ve ince duvarlar nedeniyle ciddi konfor riski taşıyor. 2008 yapımı, biraz eskimiş bir bina; drenaj ve eski spor salonu/klima şikayetleri var. PropertyFinder genel puanı 3.6/5 (12 yorum). Kedi izni teyit edilmeden ilerlenmemeli.",
+  "developer": "New City Developers",
+  "year_completed": 2008,
+  "developer_year": "New City Developers (2008) — 24 katlı, A ve B kuleleri toplam 410 daire",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The guest parking is a minor issue as you get free parking right next to the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        },
+        {
+          "quote": "Own and guest parking rated 5 stars by multiple residents.",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "Residents get a dedicated spot in the basement.",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Drain problems noted as a negative aspect.",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "The waterfront location means humidity levels around the marina canal are consistently higher, supporting cockroach and ant activity in drainage areas.",
+          "source": "https://propsearch.ae/dubai/marina-view-towers"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour front-desk help, concierge and maintenance service.",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        },
+        {
+          "quote": "24-hour security is listed among facility offerings.",
+          "source": "https://propsearch.ae/dubai/marina-view-tower-a"
+        },
+        {
+          "quote": "Maintenance and security are good.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Excellent location in the middle of the marina. Next to marina mall, restaurants all around, access to the marina walk.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        },
+        {
+          "quote": "Short walk to JBR and the beach, proximity to Marina Mall and the tram/metro.",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Pencere yapı kusuru — ısıyla çat çat sesi",
+      "body": "Birden fazla sakin: pencere camları güneş ısısıyla genleşip büzülerek gün boyu ve gece patlama/çat sesi çıkarıyor, alışmak aylar sürüyor, 'kötü malzeme kullanılmış'. Gezide pencereleri birkaç saat dinleyin.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+    },
+    {
+      "kind": "red",
+      "title": "İnce duvarlar — komşu sesi",
+      "body": "Sakin: 'Duvarlar ince, çoğu zaman komşularınızı rahatça duyabiliyorsunuz.'",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+    },
+    {
+      "kind": "red",
+      "title": "Drenaj + eski tesisat",
+      "body": "Gider (drenaj) sorunu, spor salonu ekipmanı çok eski, klima çalışmıyor; bina 2008 yapımı, biraz eskimiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Konum + manzara + otopark",
+      "body": "Marina kanalı tam manzarası, Marina Walk'a 3 dk, plaja 10 dk; bodrum sabit otopark + misafir otoparkı yanında; 7/24 güvenlik.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-tower-a.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07896614074707,
+    "lng": 55.14255905151367
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

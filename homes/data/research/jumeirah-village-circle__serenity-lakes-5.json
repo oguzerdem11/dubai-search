@@ -1,0 +1,175 @@
+{
+  "building_name": "Serenity Lakes 5",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:38:44Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html",
+    "websearch_queries": [
+      "\"Serenity Lakes 5\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Serenity Lakes 5\" reddit dubai apartment review",
+      "\"Serenity Lakes 5\" dubai expat forum review",
+      "\"Serenity Lakes 5\" \"site:youtube.com\" tour review",
+      "\"Serenity Lakes 5\" Jumeirah Village Circle maintenance management complaint",
+      "\"Serenity Lakes 5\" dubai living tenant review pros cons",
+      "\"Serenity Lakes 5\" Jumeirah Village Circle parking elevator noise",
+      "\"Serenity Lakes 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Serenity Lakes 5, Jumeirah Village Circle (JVC) bölgesinde 5 katlı küçük bir bina. AWTAD Real Estate'in başlattığı, sonradan Gulf Land Property Developers'ın devraldığı proje 2022'de tamamlanmış — yani nispeten yeni. Bina özelinde PropertyFinder'da 6 yorum görünüyor ama hepsi bölge (JVC) hakkında; binanın kendisine dair sakin yorumu, koku/böcek/bakım şikayeti ya da övgüsü internette bulunamadı. Bu yüzden bina-içi yaşam kalitesi konusunda elimizde doğrudan kanıt yok.\n\nBölge genelinde sakinler JVC'yi sakin, güvenli, yeşil ve yürünebilir buluyor: her kilometrede bir park, kedi/köpekle yürüyüşe uygun alanlar, Circle Mall ve bol kafe/market var. En sık şikayet trafik — JVC giriş/çıkışları dar ve sabah/akşam saatlerinde yoğunlaşıyor; toplu taşıma da zayıf, bu yüzden araba sahibi olanlar için daha uygun. Bir sakin son iki yılda inşaatın artmasından ve kiraların pahalılaşmasından şikayet edip taşınmayı düşündüğünü yazmış.\n\nOtopark, her daireye ayrılmış kapalı park yeri olarak birden fazla kaynakta teyitli — bu artı. Ancak 5 katlı küçük bir bina olduğu için tam resepsiyon/concierge hizmeti olup olmadığı belirsiz; gezi sırasında lobi ve kurye/teslimat düzenini yerinde sormak gerekir. Genel olarak yeni ve sakin bir bölgede mütevazı bir bina; karar vermeden önce binayı bizzat görüp koku, asansör ve teslimat konularını teyit etmek şart.",
+  "overall_assessment": "Serenity Lakes 5, 2022'de tamamlanmış 5 katlı yeni bir JVC binası (AWTAD başlatmış, Gulf Land devralmış). Bina özelinde sakin yorumu ya da koku/böcek/bakım şikayeti bulunamadı; eldeki tüm geri bildirim bölge seviyesinde. JVC sakin, yeşil, yürünebilir ve kedi/köpek dostu bulunuyor; en büyük dezavantaj giriş/çıkış trafiği ve zayıf toplu taşıma. Daireye ayrılmış kapalı otopark teyitli. Bina-içi yaşam kalitesi için doğrudan kanıt olmadığından temkinli yaklaşılmalı, gezide yerinde teyit gerekli.",
+  "developer": "Gulf Land Property Developers (başlangıçta AWTAD Real Estate)",
+  "year_completed": 2022,
+  "developer_year": "Gulf Land Property Developers — projeyi AWTAD Real Estate başlattı, sonradan Gulf Land devraldı; tamamlanma 2022 (propsearch.ae'ye göre inşaat Haziran 2014'te başladı, Eylül 2022'de bitti).",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "covered parking is provided with allocated spaces for each residential unit",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-10/serenity-lakes-5/"
+        },
+        {
+          "quote": "Parking: Yes (units include parking)",
+          "source": "https://propsearch.ae/dubai/serenity-lakes-5"
+        },
+        {
+          "quote": "Residents benefit from secure, covered parking spaces allocated within the building. Visitor parking is available in designated areas",
+          "source": "https://youandhouseproperties.com/property/serenity-lakes-5-jvc-district-10-jumeirah-village-circle-jvc-dubai/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots, and it just makes day-to-day life nicer",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        },
+        {
+          "quote": "from the parks to the pet-friendly perks",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        },
+        {
+          "quote": "There’s a park almost every kilometre, loads of dog-friendly spots",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/jumeirah-village-circle-district-10-serenity-lakes"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing... shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        },
+        {
+          "quote": "well-served by local supermarkets and the new mall",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "expect expat families, young professionals, corporate relocations, and established residents seeking community living",
+          "source": "https://www.bayut.com/to-rent/apartments/dubai/jumeirah-village-circle-jvc/jvc-district-10/serenity-lakes-5/"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        },
+        {
+          "quote": "quiet, convenient, and well-equipped place with a high quality of life",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Daireye ayrılmış kapalı otopark",
+      "body": "Her konuta ayrılmış kapalı otopark yeri olduğu birden fazla emlak kaynağında belirtiliyor; ziyaretçi için de ayrı park alanı var.",
+      "source_url": "https://youandhouseproperties.com/property/serenity-lakes-5-jvc-district-10-jumeirah-village-circle-jvc-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "Yeni bina (2022)",
+      "body": "Bina 2022'de tamamlanmış; eski binalara göre tesisat/yapı sorunu riski daha düşük. Geliştirici AWTAD başlatmış, Gulf Land devralmış.",
+      "source_url": "https://propsearch.ae/dubai/serenity-lakes-5"
+    },
+    {
+      "kind": "green",
+      "title": "JVC kedi/köpek dostu, yeşil ve yürünebilir",
+      "body": "Bölge sakinleri her kilometrede park, köpek dostu alanlar ve yürüyüş kültüründen övgüyle bahsediyor — 3 kedili hane için bölge uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş/çıkış trafiği ve zayıf toplu taşıma",
+      "body": "Sakinler dar çıkışlar ve yoğun saat trafiğinden şikayetçi; toplu taşıma sınırlı. Araba kullananlar için daha uygun. Bir sakin artan inşaat ve pahalılaşan kiralar nedeniyle taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina-özel yorum yok — yaşam kalitesi belirsiz",
+      "body": "Binanın kendisine dair sakin yorumu, koku/böcek/bakım/asansör kanıtı bulunamadı; tüm geri bildirim bölge seviyesinde. Gezide bina-içi koku, asansör, lobi ve teslimat düzeni yerinde teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-serenity-lakes-5.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.061655044555664,
+    "lng": 55.20375442504883
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

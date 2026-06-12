@@ -1,0 +1,154 @@
+{
+  "building_name": "Marina View Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:34:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-view-vacant-two-parking-spaces.html",
+    "websearch_queries": [
+      "\"Marina View | Vacant | Two Parking Spaces\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina View | Vacant | Two Parking Spaces\" reddit dubai apartment review",
+      "\"Marina View | Vacant | Two Parking Spaces\" dubai expat forum review",
+      "\"Marina View | Vacant | Two Parking Spaces\" \"site:youtube.com\" tour review",
+      "\"Marina View | Vacant | Two Parking Spaces\" Dubai Marina maintenance management complaint",
+      "\"Marina View | Vacant | Two Parking Spaces\" dubai living tenant review pros cons",
+      "\"Marina View | Vacant | Two Parking Spaces\" Dubai Marina parking elevator noise",
+      "\"Marina View | Vacant | Two Parking Spaces\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina View Tower, Dubai Marina'nın eski (2007) ama köklü iki kuleli bir projesi (A kulesi 23 kat, B kulesi 11 kat, toplam 410 daire). Bağımsız yorum sitesi flatreviews'te ortalama puan 3,7/5 (7 değerlendirme) — orta seviye. İlan başlığı 'Marina View | Vacant | Two Parking Spaces' yanıltıcı; gerçek bina Marina View Tower.\n\nSakinler ne diyor: Personel için 'yardımsever ve sorun olduğunda hep hazır' (Mayıs 2015) gibi olumlu yorumlar var. Ama olumsuz taraf da net: bir sakin negatif madde olarak doğrudan 'Drenaj!' yazmış (Temmuz 2014); spor salonu için 'klima hiç çalışmıyor, ekipman çok eski' (Ocak 2015); güvenlik o kadar sıkı ki 'balkonda az duman olsa yangın alarmı çalıyor' (Ekim 2014). Dubai Marina genelinde ortak drenaj hatları üzerinden hamamböceği yayılımı bilinen bir risk, bu yüzden drenaj şikâyeti ciddiye alınmalı.\n\nÖNEMLİ AYRIM: Google'da çıkan hamamböceği/koku şikâyetleri ('hamamböceği buzdolabında yürüyordu') AYRI bir tesise ait — 'Marina View Hotel Apartments' adlı otel daireleri. Bu, araştırılan oturmaya yönelik Marina View Tower ile aynı bina DEĞİL; karıştırılmamalı. Yine de gezi sırasında drenaj/koku mutlaka yerinde kontrol edilmeli.",
+  "overall_assessment": "Marina View Tower, New City Developers tarafından Aralık 2007'de tamamlanmış, Dubai Marina'da konumlanmış iki kuleli orta-yüksek bir konut projesidir. Olanaklar (rezerve bodrum otoparkı, sıcaklık kontrollü havuz, spa/sauna içeren spor salonu, 7/24 resepsiyon, kapalı devre kamera ve interkom) iyi; kedi/köpek izinlidir. Ancak tek bağımsız sakin yorumu kaynağında ortalama puan orta (3,7/5) ve bir sakin doğrudan drenaj sorununu işaret etmiş. Konum canlılığı Marina'nın en güçlü yanı. Drenaj sinyali ve eski yapı nedeniyle yerinde koku/böcek kontrolü şart.",
+  "developer": "New City Developers",
+  "year_completed": 2007,
+  "developer_year": "New City Developers (2007) — A kulesi 23 kat, B kulesi 11 kat, toplam 410 daire",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents receive reserved basement parking spots. Street parking is available nearby for guests.",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-b/"
+        },
+        {
+          "quote": "dedicated spot in the basement for residents; street parking for guests",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in Marina View Tower 2 Dubai.",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-b/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "'Drains!' listed as a negative (July 2014)",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        },
+        {
+          "quote": "In buildings where hundreds of apartments share the same vertical drainage stack, a pest infestation in one unit can have direct access to every other floor (Dubai Marina geneli risk)",
+          "source": "https://alphaarabianuae.com/pest-control-in-dubai-marina/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A 24-hour front desk provides concierge and maintenance services, with intercoms enabling guest coordination.",
+          "source": "https://www.bayut.com/buildings/marina-view-tower-b/"
+        },
+        {
+          "quote": "24-hour front-desk help and maintenance service; CCTV cameras and intercom service",
+          "source": "https://www.bayut.com/buildings/marina-view-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina View Towers, Dubai Marina — overall rating 3.7/5 based on 7 reviews; prime Marina location",
+          "source": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Drenaj şikâyeti (eski yorum)",
+      "body": "Bir sakin değerlendirmesinde olumsuz madde olarak doğrudan 'Drenaj!' yazılmış (Temmuz 2014). Dubai Marina'da ortak dikey drenaj hatları hamamböceği yayılımının ana yolu olduğundan, gezide daire ve banyo/mutfak giderleri koklanarak kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Spor salonu eski + klima sorunu",
+      "body": "'Spor salonu berbat, klima hiç çalışmıyor, ekipman çok eski' (Ocak 2015). 2007 yapımı binada genel yıpranma sinyali.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1477/marina-view-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bayut bina rehberi: 'Pets are allowed in Marina View Tower 2 Dubai.' 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower-b/"
+    },
+    {
+      "kind": "green",
+      "title": "Rezerve bodrum otoparkı + 7/24 resepsiyon",
+      "body": "Her daireye rezerve bodrum otoparkı; 7/24 resepsiyon, kapalı devre kamera ve interkom mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-view-tower/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.071500778198,
+    "lng": 55.128898620605
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

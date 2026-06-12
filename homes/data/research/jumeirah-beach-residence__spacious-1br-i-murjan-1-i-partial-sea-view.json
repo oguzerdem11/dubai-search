@@ -1,0 +1,198 @@
+{
+  "building_name": "Murjan 1",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-12T00:49:32Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-spacious-1br-i-murjan-1-i-partial-sea-view.html",
+    "websearch_queries": [
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" reddit dubai apartment review",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" dubai expat forum review",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" \"site:youtube.com\" tour review",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" dubai living tenant review pros cons",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" Jumeirah Beach Residence parking elevator noise",
+      "\"Spacious 1BR I Murjan 1 I Partial Sea View\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.9,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": 4.0,
+    "staff_security": 4.3,
+    "gym_pool": 4.2,
+    "child_friendly": 4.8,
+    "peace_and_quiet": 3.5,
+    "traffic_accessibility": 3.5,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Murjan 1, Jumeirah Beach Residence'ın (JBR) deniz kenarındaki Murjan kümesinde, Dubai Properties tarafından yapılmış 46 katlı eski ama konumu çok güçlü bir kule. Plaja 10 dakika yürüme, 'The Walk' restoran/mağaza şeridi hemen yanında — bölge son derece canlı ve aileler için sevilen bir yer. Site puanı 5 üzerinden 3.9 (6 değerlendirme); bakım, güvenlik ve çocuk dostu olma yönünden iyi notlar alıyor.\n\nİki tane çok ciddi sorun var. Birincisi: JBR'de RESMİ olarak EVCİL HAYVAN YASAĞI uygulanıyor — bina yönetiminin yazılı bildirimlerine göre kedi ve köpekler dairelerde ve ortak alanlarda tutulamıyor (tek istisna görme engelliler için rehber köpek). Sizin 3 kediniz olduğu için bu bina baştan uygun değil. İkincisi: sakinler hamamböceği, karınca ve örümcek sorununun çok yaygın olduğunu, hatta otoparkta 'yengeç büyüklüğünde hamamböcekleri' bulunduğunu yazıyor; ayrıca klimadan kötü koku şikayetleri de var.\n\nArtı yönleri (deniz, canlılık, plaj, dört havuz, resepsiyon ve 7/24 güvenlik) güçlü olsa da, hem kesin evcil hayvan yasağı hem de koku/böcek şikayetleri bu binayı sizin için elemeye yeterli. Otopark da dairesine 1 kapalı yer veriyor ama misafir otoparkı pahalı ve hafta sonu trafiği yoğun.",
+  "overall_assessment": "Murjan 1, JBR'nin deniz kenarındaki canlı konumu ve iyi olanaklarıyla cazip görünse de, JBR genelindeki resmi evcil hayvan yasağı (3 kedi için kesin eleyici) ve sakinlerin sıkça bildirdiği hamamböceği/karınca/koku sorunları nedeniyle bu hane için uygun değildir. Bina puanı orta (3.9/5), bakım ve güvenlik iyi, bölge aileler ve çiftler için sevilen bir yer; ancak iki temel kriterde (evcil hayvan ve koku/böcek) başarısız.",
+  "developer": "Dubai Properties Group",
+  "year_completed": 2007,
+  "developer_year": "Dubai Properties Group. JBR projesi 2002'de başlatıldı, genel tamamlanma 2010; Murjan kümesi ~2007 civarı (komşu Murjan 5 Aralık 2007'de tamamlandı). Murjan 1 için kesin ay/yıl tek kaynakta net değil — yaklaşık 2007.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Parking is the biggest challenge, it's almost always paid, and tickets are expensive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        },
+        {
+          "quote": "Murjan is the only building with a large Green Parking. None of the JBR buildings have a large Green Parking for guests.",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Parking: dedicated covered parking with one parking slot per unit",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR is a pet-free community, and dogs and other pets are not allowed to be kept in apartments and common areas.",
+          "source": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+        },
+        {
+          "quote": "Dubai's JBR community residents cannot have pets at home.",
+          "source": "https://www.emirates247.com/lifestyle/living/dubai-s-jbr-community-residents-cannot-have-pets-at-home-2012-12-04-1.485786"
+        },
+        {
+          "quote": "Murjan is still subject to the same no-pet policy as the rest of the JBR community.",
+          "source": "https://emirates.estate/area-guides/jumeirah-beach-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Cockroaches, ants, spiders are all too common. The parking area has cockroaches almost the size of crabs.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        },
+        {
+          "quote": "bad smell from the air conditioner ... liking water from the selling",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Cleanliness needs improvement, with cockroaches, ants, and spiders being common.",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge services are available in the tower.",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        },
+        {
+          "quote": "Security guards are available 24-hour in the tower.",
+          "source": "https://www.bayut.com/buildings/murjan-1/"
+        },
+        {
+          "quote": "resident access cards required for security, surveillance cameras and proper fire safety checks, with friendly and helpful security staff",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The Murjan cluster is ideal for beach lovers, a 10-minute walk to the beach, with ample amenities and close access to 'THE WALK'.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        },
+        {
+          "quote": "honking is ridiculous...the music does carry from the Meydan Beach Club",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "Too much noise outside from the lambos and fancy cars until 3/4am.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very child friendly building and location and is wonderful for families and couples.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+        },
+        {
+          "quote": "People are so friendly and there are kids everywhere",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        },
+        {
+          "quote": "lovely community...especially if you have kids",
+          "source": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı (resmi)",
+      "body": "JBR genelinde bina yönetimi yazılı bildirimlerle evcil hayvanları (kedi/köpek) dairelerde ve ortak alanlarda yasaklıyor. 3 kedili hane için kesin eleyici.",
+      "source_url": "http://www.expatechodubai.com/pets/no-pets-allowed-in-jumeirah-beach-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve böcek sorunu",
+      "body": "Sakinler hamamböceği, karınca ve örümceğin yaygın olduğunu, otoparkta 'yengeç büyüklüğünde' hamamböcekleri bulunduğunu bildiriyor. Ayrıca klimadan kötü koku şikayeti var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı pahalı + hafta sonu trafiği",
+      "body": "Misafir otoparkı neredeyse her zaman ücretli ve pahalı; hafta sonu binaya giriş-çıkış trafiği yoğun. Misafir otoparkı puanı 3.0/5.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-murjan-murjan-1.html"
+    },
+    {
+      "kind": "green",
+      "title": "Konum ve canlılık çok güçlü",
+      "body": "Plaja 10 dk yürüme, The Walk restoran/mağaza şeridi yanı başında, dört havuz ve ortak spor salonu. Aileler ve çiftler için sevilen, çocuk dostu bir bölge.",
+      "source_url": "https://flatreviews.com/dubai/reviews/828/murjan-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Resepsiyon ve 7/24 güvenlik",
+      "body": "24 saat resepsiyon ve güvenlik, giriş kartlı erişim, kapalı devre kameralar ve düzenli yangın güvenliği kontrolleri mevcut.",
+      "source_url": "https://www.bayut.com/buildings/murjan-1/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.56,
+    "scores_mean": 3.333,
+    "pf_mean": 3.9,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 18,
+    "pf_review_count": 6,
+    "high_conf_count": 6,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "building_name": "No.9",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:53:47Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-no-9.html",
+    "websearch_queries": [
+      "\"No.9\" Dubai Marina review smell pest cockroach mold",
+      "\"No.9\" reddit dubai apartment review",
+      "\"No.9\" dubai expat forum review",
+      "\"No.9\" \"site:youtube.com\" tour review",
+      "\"No.9\" Dubai Marina maintenance management complaint",
+      "\"No.9\" dubai living tenant review pros cons",
+      "\"No.9\" Dubai Marina parking elevator noise",
+      "\"No.9\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "No.9, Select Group firmasının 2018'de tamamladığı görece yeni bir kule (34-37 kat, 223 daire). Bina özelinde sakin yorumu çok az: PropertyFinder yorum sitesinde binaya ait puanlanmış değerlendirme yok, sadece Dubai Marina bölgesi geneli için yorumlar var. Bu yüzden bina hakkındaki yargı temkinli olmalı — koku, böcek, bakım gibi konularda ne olumlu ne olumsuz somut kanıt bulunabildi.\n\nOlumlu yanı: Yeni bir bina olması ve bilinen bir geliştirici (Select Group) tarafından yapılması. Olanaklar emlak sitelerinde teyitli — her daireye en az bir kapalı otopark yeri, sıcaklığı ayarlı yüzme havuzu, çocuk havuzu, spor salonu, 7/24 resepsiyon (front desk) ve kapalı devre kamera ile güvenlik. Zemin katta Carrefour market, restoran ve kuaför var, yani günlük ihtiyaç çok yakın.\n\nRiskli yanı: Dubai Marina'nın bilinen sorunu olan trafik ve giriş-çıkış zorluğu burada da geçerli; sakinler özellikle yoğun saatlerde ve hafta sonları kalabalık ve yol çalışmalarından şikayetçi. Ayrıca binanın inşaatı 2015'te Marina duvarındaki bir yarıktan su basması nedeniyle gecikmişti — bu eski bir olay ama suya yakın konum nedeniyle gezide nem/drenaj kontrolü önemli. Kedi/köpek konusunda bina kesin yasak koymuyor ama her daire sahibinin (ev sahibinin) kuralı değişebilir, mutlaka teyit ettirilmeli.",
+  "overall_assessment": "No.9, Select Group'un 2018'de teslim ettiği modern bir Dubai Marina kulesi; olanakları (kapalı otopark, havuz, spor salonu, 7/24 resepsiyon, güvenlik) güçlü ve günlük ihtiyaçlar zemin katta. Ancak bina özelinde sakin yorumu neredeyse yok, bu yüzden bakım ve temizlik kalitesi gezide yerinde doğrulanmalı; bölgenin genel trafik/kalabalık sorunu ve suya yakın konum nedeniyle nem-drenaj kontrolü önerilir.",
+  "developer": "Select Group",
+  "year_completed": 2018,
+  "developer_year": "Select Group (2018)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Each unit is assigned one parking spot, with larger units having multiple spaces.",
+          "source": "https://www.bayut.com/buildings/no-9/"
+        },
+        {
+          "quote": "For residents, there is dedicated and secured parking in No. 9. Guests need to find parking outside the tower.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-no-9"
+        },
+        {
+          "quote": "Building offers parking (noted in transaction records as Yes)",
+          "source": "https://propsearch.ae/dubai/no-9"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Located in Dubai Marina, which allows small pets; residents should ask the landlord about building rules about pets.",
+          "source": "https://www.bayut.com/buildings/no-9/"
+        },
+        {
+          "quote": "No. 9 is located in Dubai Marina, which allows small pets.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-no-9"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina özelinde koku, böcek, küf veya drenaj şikayeti içeren herhangi bir sakin yorumu bulunamadı (PF binaya ait 0 puanlı yorum).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-no-9.html"
+        },
+        {
+          "quote": "The webpage contains no resident reviews, maintenance complaints, pest issues, mold concerns or cleanliness feedback.",
+          "source": "https://www.bayut.com/buildings/no-9/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "On-ground security staff and high-tech CCTV cameras with 24-hour front desk; magnificently designed lobby for guests to wait.",
+          "source": "https://www.bayut.com/buildings/no-9/"
+        },
+        {
+          "quote": "Ground floor includes Flourly restaurant, Carrefour Market supermarket and Luxury Purple 7 salon.",
+          "source": "https://propsearch.ae/dubai/no-9"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-no-9.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The Marina Walk is a genuine highlight.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-no-9"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-no-9.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-no-9"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina, bilinen geliştirici",
+      "body": "Select Group tarafından 2018'de tamamlandı (34-37 kat, 223 daire). Görece yeni yapı.",
+      "source_url": "https://propsearch.ae/dubai/no-9"
+    },
+    {
+      "kind": "green",
+      "title": "Güvenli kapalı otopark + 7/24 resepsiyon",
+      "body": "Her daireye en az bir kapalı otopark yeri tahsisli, büyük daireler birden fazla. 7/24 resepsiyon, kapalı devre kamera ve güvenlik personeli mevcut.",
+      "source_url": "https://www.bayut.com/buildings/no-9/"
+    },
+    {
+      "kind": "green",
+      "title": "Zemin katta market + restoran",
+      "body": "Binanın zemin katında Carrefour market, restoran ve kuaför var; günlük ihtiyaçlar çok yakın.",
+      "source_url": "https://propsearch.ae/dubai/no-9"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği ve kalabalık",
+      "body": "Sakinler Dubai Marina'nın giriş-çıkış zorluğundan, yoğun saat trafiğinden ve yol çalışmalarından şikayetçi; hafta sonları turistik kalabalık artıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-no-9.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde sakin yorumu yok — belirsizlik",
+      "body": "PropertyFinder'da binaya ait puanlanmış değerlendirme yok. Bakım/temizlik kalitesi yerinde gözle doğrulanmalı. 2015'te inşaat sırasında Marina duvarı yarığından su basmıştı; suya yakın konum nedeniyle nem/drenaj kontrolü önerilir.",
+      "source_url": "https://propsearch.ae/dubai/no-9"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.083330154418945,
+    "lng": 55.144752502441406
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "building_name": "Stonehenge Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T10:05:18Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html",
+    "websearch_queries": [
+      "\"Stonehenge Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Stonehenge Residence\" reddit dubai apartment review",
+      "\"Stonehenge Residence\" dubai expat forum review",
+      "\"Stonehenge Residence\" \"site:youtube.com\" tour review",
+      "\"Stonehenge Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Stonehenge Residence\" dubai living tenant review pros cons",
+      "\"Stonehenge Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Stonehenge Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Stonehenge Residence çok yeni bir bina — geliştirici Segrex Development, teslim Temmuz 2025 (yani yaklaşık 1 yıllık). Bu yüzden binanın kendisine ait sakin yorumu, puanı veya küf/böcek/koku şikayeti henüz YOK. PropertyFinder yorum sayfasında sadece Jumeirah Village Circle bölgesine ait genel yorumlar var; binaya özel bir değerlendirme bulunamadı.\n\nBölge (JVC) hakkında sakinler genelde olumlu: çok yeşil ve yürünebilir, neredeyse her kilometrede park var, kedi/köpek dostu alanlar bol, içinde Circle Mall ve Nesto market var, kafe ve restoran çeşidi fazla. Tek tekrarlanan şikayet sabah-akşam yoğun saatlerde giriş/çıkış trafiği ve dar çıkış noktaları; ayrıca bölgede sürekli inşaat olduğundan bazı kısımlar gürültülü ve kiralar son yıllarda epey yükselmiş. Bir sakin 'daireler ödenen kiraya göre fazla küçük' diyerek taşınmayı düşündüğünü yazmış.\n\nBina yeni olduğu için bakım kalitesi henüz kanıtlanmadı — avantaj (eski bina kokusu/böceği yok) olabileceği gibi, yönetimin oturmamış olması riski de var. Gezide kontrol edilmesi gereken her şey (drenaj kokusu, böcek izi, asansör hızı, otopark havalandırması, gerçek kapalı otopark tahsisi) bizzat yerinde teyit edilmeli. Geliştirici reklamı 'kapalı otopark, 3 bodrum kat, resepsiyon, 7/24 güvenlik, merkezi soğutma' diyor ama bunlar henüz sakin tarafından doğrulanmadı.",
+  "overall_assessment": "Segrex Development tarafından yapılmış, Temmuz 2025'te teslim edilen yeni bir JVC binası. Bina özelinde hiç sakin yorumu/puanı yok; mevcut tüm veri ya geliştirici/ilan tanıtımı ya da JVC bölge geneli yorumu. JVC bölgesi yeşil, yürünebilir, kedi/köpek dostu ve olanakları bol ama giriş/çıkış trafiği ve sürekli inşaat gürültüsü dezavantajı var. Otopark, resepsiyon ve olanaklar tanıtımda iyi görünüyor fakat hepsi gezide yerinde teyit edilmeli; bakım kalitesi bina yeni olduğu için henüz bilinmiyor.",
+  "developer": "Segrex Development",
+  "year_completed": 2025,
+  "developer_year": "Segrex Development (2025, Temmuz teslim)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents will get covered parking in Stonehenge Residences, JVC, Dubai.",
+          "source": "https://www.bayut.com/buildings/stonehenge-residences/"
+        },
+        {
+          "quote": "Private parking space is provided for each apartment; the substructure contains three basement levels used for parking.",
+          "source": "https://famproperties.com/jumeirah-village-circle-dubai/stonehenge-residences"
+        },
+        {
+          "quote": "Stonehenge I project details — Segrex Development",
+          "source": "https://www.segrexdevelopment.com/stonehenge"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The property lists pets among its amenities.",
+          "source": "https://www.bayut.com/buildings/stonehenge-residences/"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... it makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Bina Temmuz 2025'te teslim edildi (Segrex Development) — yeni bina, herhangi bir küf/böcek/koku şikayeti veya bina yorumu bulunamadı.",
+          "source": "https://www.bayut.com/buildings/stonehenge-residences/"
+        },
+        {
+          "quote": "Construction began February 2023, expected completion Q3/July 2025.",
+          "source": "https://www.segrexdevelopment.com/stonehenge"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24/7 security with CCTV monitoring; on-site café and restaurant; high-speed elevators.",
+          "source": "https://www.bayut.com/buildings/stonehenge-residences/"
+        },
+        {
+          "quote": "Stonehenge Residences amenities and building services — Segrex Development",
+          "source": "https://www.segrexdevelopment.com/stonehenge"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you. There are so many food options... Circle Mall is super convenient too. Nesto is great for groceries.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+        },
+        {
+          "quote": "It offers plenty of parks and green spaces, perfect for walking, relaxing and enjoying the outdoors without feeling crowded.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+        },
+        {
+          "quote": "A reasonable place to live with a good central location... Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2025) — eski bina sorunları yok",
+      "body": "Segrex Development tarafından Temmuz 2025'te teslim edildi. Bina yeni olduğu için eski binalarda görülen drenaj kokusu, küf ve böcek geçmişi yok; ancak bakım kalitesi henüz kanıtlanmadı.",
+      "source_url": "https://www.segrexdevelopment.com/stonehenge"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark — daire başına özel yer",
+      "body": "Tanıtıma göre 3 bodrum kat kapalı otopark, her daireye özel park yeri. Gezide gerçekten tahsisli ve havalandırmalı olduğunu teyit et.",
+      "source_url": "https://famproperties.com/jumeirah-village-circle-dubai/stonehenge-residences"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş/çıkış trafiği ve sürekli inşaat",
+      "body": "Sakinler sabah-akşam yoğun saatlerde dar çıkış noktalarında ağır trafik ve bölgede aralıksız inşaat gürültüsünden şikayetçi. Bir sakin 'daireler kiraya göre fazla küçük' diyerek taşınmayı düşünüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-stonehenge-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "Bina çok yeni olduğu için PropertyFinder, Bayut veya forumlarda binaya ait gerçek sakin değerlendirmesi/puanı bulunamadı. Tüm olanak iddiaları geliştirici tanıtımına dayanıyor, yerinde teyit şart.",
+      "source_url": "https://www.bayut.com/buildings/stonehenge-residences/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.059114456176758,
+    "lng": 55.20627212524414
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.83 → ORTA-IYI | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

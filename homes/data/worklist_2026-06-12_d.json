@@ -1,0 +1,406 @@
+{
+  "date": "2026-06-12-batch4",
+  "count": 100,
+  "buildings": [
+    {
+      "community": "Business Bay",
+      "building_name": "Atria SA"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Urban Oasis"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "MAG 900"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Opera Grand"
+    },
+    {
+      "community": "Al Jaddaf",
+      "building_name": "Jaddaf Views"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Dubai Mall Residences"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Standpoint Tower 2"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Jash Hamad"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "building_name": "Park Horizon"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Boulevard Central Tower 2"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Act Towers"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "building_name": "Bloom Towers C"
+    },
+    {
+      "community": "Bur Dubai",
+      "building_name": "1 Residences - 2"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Residences 8"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "Sobha Creek Vista Heights Tower A"
+    },
+    {
+      "community": "Dubai South (Dubai World Central)",
+      "building_name": "Urbana 2"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Boulevard Central Tower 1"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Lofts West"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Al Khushkar"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Jash Falqa"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Al Msalli"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Executive Tower M"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "The Paragon by IGO"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Residence 110"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "29 Burj Boulevard Tower 2"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Executive Tower K"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Address Residence Fountain Views 3"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "Sobha Creek Vistas Reserve Tower B"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Al Dabas"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "building_name": "Park Heights 2"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Address Residences Dubai Opera Tower 2"
+    },
+    {
+      "community": "Barsha Heights (Tecom)",
+      "building_name": "Mercure Dubai Barsha Heights Hotel Suites & Apartments"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "Sobha Creek Vistas Grande"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Manazel Al Safa"
+    },
+    {
+      "community": "Al Furjan",
+      "building_name": "Equiti Home B"
+    },
+    {
+      "community": "Dubai Creek Harbour (The Lagoons)",
+      "building_name": "Creekside 18 A"
+    },
+    {
+      "community": "Dubai Creek Harbour (The Lagoons)",
+      "building_name": "Palace Residence North"
+    },
+    {
+      "community": "Dubai Creek Harbour (The Lagoons)",
+      "building_name": "Breeze at Creek Beach Building 2"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Elite Business Bay Residence"
+    },
+    {
+      "community": "Sheikh Zayed Road",
+      "building_name": "Duja Tower"
+    },
+    {
+      "community": "Arjan",
+      "building_name": "Joya Blanca Residences"
+    },
+    {
+      "community": "Dubai Marina",
+      "building_name": "Marriott Harbour Hotel and Suites"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Executive Tower L"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Burj Royale"
+    },
+    {
+      "community": "Dubai Creek Harbour (The Lagoons)",
+      "building_name": "Summer at Creek Beach Building 4"
+    },
+    {
+      "community": "DIFC",
+      "building_name": "Central Park Residential Tower"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "The Fairmont Palm Residence South"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Downtown Views II"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Oceana Southern"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Address Residences Dubai Opera Tower 1"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "building_name": "Prive Residence"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "BLVD Heights Tower 1"
+    },
+    {
+      "community": "Al Jaddaf",
+      "building_name": "Binghatti Avenue"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Azure Residences"
+    },
+    {
+      "community": "Zabeel",
+      "building_name": "Downtown Views II Tower 2"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "UPSIDE Living"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Burj Crown"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Aykon City Tower C"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Ahad Residences"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "building_name": "Signature Livings"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Al Hatimi"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Fairview Residency"
+    },
+    {
+      "community": "Arjan",
+      "building_name": "Q Gardens Boutique Residences"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "The Sterling East"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "building_name": "Pantheon Elysee"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Al Nabat"
+    },
+    {
+      "community": "Dubai Harbour",
+      "building_name": "Marina Vista Tower 2"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Mayfair Tower"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "The Bay"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "Sobha Creek Vistas Reserve"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Yansoon 8"
+    },
+    {
+      "community": "Deira",
+      "building_name": "Abu Hail Road"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "The Bay Residence"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Millennium Binghatti Residences"
+    },
+    {
+      "community": "Umm Suqeim",
+      "building_name": "Asayel"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Emerald"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "The Fairmont Palm Residence North"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Miska 3"
+    },
+    {
+      "community": "Barsha Heights (Tecom)",
+      "building_name": "Citadines Metro Central Hotel Apartments"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Yansoon 5"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "The Residences 1"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Golden Mile 3"
+    },
+    {
+      "community": "Zabeel",
+      "building_name": "Downtown Views II Tower 1"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Vezul Residence"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Elite Downtown Residence"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "The Opus"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Capital Bay Tower A"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Dunya Tower"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "15 Northside Tower 2"
+    },
+    {
+      "community": "Bur Dubai",
+      "building_name": "1 Residences - 1"
+    },
+    {
+      "community": "Town Square",
+      "building_name": "Ascot Residences"
+    },
+    {
+      "community": "Dubai Studio City",
+      "building_name": "Samana Golf Avenue"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "Forte 2"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "The Palm Tower"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "building_name": "Five Palm Jumeirah"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "Sobha Hartland"
+    },
+    {
+      "community": "Business Bay",
+      "building_name": "Executive Tower B"
+    },
+    {
+      "community": "Mohammed Bin Rashid City",
+      "building_name": "District One"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "building_name": "Collective Tower 2"
+    },
+    {
+      "community": "Downtown Dubai",
+      "building_name": "RP Heights"
+    }
+  ]
+}

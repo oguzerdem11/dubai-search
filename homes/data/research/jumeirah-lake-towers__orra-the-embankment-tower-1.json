@@ -1,0 +1,131 @@
+{
+  "building_name": "Orra The Embankment Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T20:27:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-orra-the-embankment-tower-1.html",
+    "websearch_queries": [
+      "\"Orra The Embankment Tower 1\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Orra The Embankment Tower 1\" reddit dubai apartment review",
+      "\"Orra The Embankment Tower 1\" dubai expat forum review",
+      "\"Orra The Embankment Tower 1\" \"site:youtube.com\" tour review",
+      "\"Orra The Embankment Tower 1\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Orra The Embankment Tower 1\" dubai living tenant review pros cons",
+      "\"Orra The Embankment Tower 1\" Jumeirah Lake Towers parking elevator noise",
+      "\"Orra The Embankment Tower 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina çok yeni — teslimi 2024 civarına denk geliyor ve henüz oturanların yazdığı tek bir yorum bile yok. PropertyFinder yorum sayfası boş, Bayut bina sayfası açılmıyor, internette gerçek kiracı/sahip geri bildirimi bulunamadı. Yani kokudan böceğe, asansörden yönetime kadar hiçbir sakin deneyimini kanıtla doğrulayamadık.\n\nKağıt üstünde olanaklar güçlü: 20 metrelik yüzme havuzu, çocuk havuzu, aile jakuzisi, tam donanımlı spor salonu, sauna/buhar odası, spa, resepsiyon (concierge), koşu parkuru ve kapalı otopark teyitli. Bina iki kuleli bir otel+konut projesi (14 ve 48 katlı, toplam ~470 daire), tüm daireler eşyalı teslim ediliyor. Jumeirah Lake Towers bölgesi genel olarak kedi/köpek izinli ve göl kenarı yürüyüş alanlarıyla biliniyor, ama bunlar bölge geneli — bu binaya özel kural teyit edilmedi.\n\nGeliştirici tarafında bir karışıklık var: proje orijinalde Orra Real Estate Development tarafından 2013'te başlatılmış (eski iptal edilmiş 'Corporate Tower' yerine), sonradan Prestige One Developments adıyla yeniden pazarlanmış. Sonuç: yatırım/olanak profili iyi görünüyor ama gerçek yaşam kalitesi henüz kanıtsız. Karar vermeden önce mutlaka yerinde gezilmeli ve binanın kaç yıldır oturulduğu sorulmalı.",
+  "overall_assessment": "Orra The Embankment Tower 1, JLT'de yeni teslim edilmiş eşyalı bir otel+konut projesi. Olanaklar (havuz, spor salonu, spa, resepsiyon, kapalı otopark) teyitli ve cazip; ancak hiçbir sakin yorumu, bakım/koku/böcek verisi veya bağımsız geri bildirim bulunamadı. Bina yeni olduğu için pest riski teorik olarak düşük olsa da kanıt olmadığından sakin-deneyimi puanları boş bırakıldı. Gezide bina yaşı, yönetim kalitesi ve kat seçimi netleştirilmeli.",
+  "developer": "Prestige One Developments (yeniden başlatma; orijinal geliştirici Orra Real Estate Development)",
+  "year_completed": 2024,
+  "developer_year": "Prestige One Developments — proje orijinalde Orra Real Estate Development tarafından 2013'te başlatıldı, sonradan yeniden pazarlandı; teslim ~2024.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Parking: Yes (confirmed in transaction records). Amenities include high-speed elevators and covered parking.",
+          "source": "https://propsearch.ae/dubai/orra-the-embankment"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "JLT is described as one of the best dog-friendly communities in Dubai, with two dog parks; majority of buildings permit animals — but no building-specific policy confirmed for Orra The Embankment.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-lake-towers.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Amenities include concierge services and a grand entrance lobby with high-speed elevators.",
+          "source": "https://propsearch.ae/dubai/orra-the-embankment"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Located in the heart of one of Dubai's most vibrant districts, with lakefront walking routes and dining nearby.",
+          "source": "https://www.propertyfinder.ae/en/new-projects/prestige-one-developments/orra-the-embankment"
+        }
+      ]
+    },
+    "demographics": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni teslim, eşyalı, güçlü olanaklar",
+      "body": "20 m havuz, çocuk havuzu, jakuzi, tam donanımlı spor salonu, sauna/buhar, spa, resepsiyon, koşu parkuru ve kapalı otopark teyitli. Tüm daireler eşyalı teslim.",
+      "source_url": "https://propsearch.ae/dubai/orra-the-embankment"
+    },
+    {
+      "kind": "red",
+      "title": "Hiç sakin yorumu yok — kanıtsız",
+      "body": "PropertyFinder yorum sayfası boş, bağımsız kiracı/sahip geri bildirimi bulunamadı. Bina çok yeni; bakım, koku/böcek ve yönetim kalitesi yerinde gezilmeden değerlendirilemez.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-orra-the-embankment-tower-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Geliştirici/teslim tarihi karışıklığı",
+      "body": "Proje 2013'te Orra Real Estate Development ile başladı, sonradan Prestige One Developments adıyla yeniden pazarlandı. Teslim tarihi kaynaklarda 2021 ile Q2 2024 arasında değişiyor — gezide kesin yaş sorulmalı.",
+      "source_url": "https://propsearch.ae/dubai/orra-the-embankment"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06492042541504,
+    "lng": 55.141788482666016
+  },
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

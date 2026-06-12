@@ -1,0 +1,176 @@
+{
+  "building_name": "Burj Views A",
+  "community": "Downtown Dubai",
+  "fetched_at": "2026-06-12T11:42:07Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-a.html",
+    "websearch_queries": [
+      "\"Burj Views A\" Downtown Dubai review smell pest cockroach mold",
+      "\"Burj Views A\" reddit dubai apartment review",
+      "\"Burj Views A\" dubai expat forum review",
+      "\"Burj Views A\" \"site:youtube.com\" tour review",
+      "\"Burj Views A\" Downtown Dubai maintenance management complaint",
+      "\"Burj Views A\" dubai living tenant review pros cons",
+      "\"Burj Views A\" Downtown Dubai parking elevator noise",
+      "\"Burj Views A\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.5,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": 4.5,
+    "staff_security": 5.0,
+    "gym_pool": 4.4,
+    "child_friendly": 4.6,
+    "peace_and_quiet": 4.5,
+    "traffic_accessibility": 4.3,
+    "guest_parking": 4.1
+  },
+  "recommendation": "Burj Views A, Downtown Dubai'nin tam göbeğinde, Emaar yapımı üç kuleli bir kompleksin parçası. Yorum sitesinde puanı yüksek (5 üzerinden 4.5, 12 değerlendirme): sakinler dairelerin ferah olduğunu, görevli ve güvenlik ekibinin yardımsever olduğunu, binanın bakımlı olduğunu ve konumun mükemmel olduğunu (Dubai Mall ve Burj Khalifa yürüme mesafesinde, metroya yakın) söylüyor. Her daireye kapalı otopark düşüyor; resepsiyon (concierge) 7/24 çalışıyor, 24 saat güvenlik var. Kedi/köpek talep üzerine izinli görünüyor.\n\nDikkat edilmesi gereken noktalar var: birden fazla sakin koridorlarda zaman zaman su sızıntısı, salon ve mutfaktaki klimadan su kaçağı, ve mutfak dolaplarının kalitesiz olduğunu (menteşelerin kırık, değişiminin zor olduğunu) bildirmiş. Hamamböceği, küf ya da kötü koku şikayeti hiçbir kaynakta görülmedi, ancak tekrarlayan su kaçakları nem/küf riski açısından gezide mutlaka kontrol edilmeli. Ayrıca misafir otoparkı yetersiz ('dışarıdaki misafir otoparkı hep dolu'), koridorlardan ses geçişi ve yakındaki yol/inşaat gürültüsü de bazı sakinler tarafından eleştirilmiş.\n\nBölge canlı ve prestijli ama pahalı; sadece kira değil market alışverişi bile belirgin şekilde yüksek. Konum, manzara ve yaşam tarzı önceliyse güçlü bir seçenek; gezide klima/su kaçağı izlerini, mutfak dolaplarını ve pencerelerin ses yalıtımını yakından inceleyin.",
+  "overall_assessment": "Emaar yapımı, bakımı ve güvenliği yüksek puanlı, Downtown Dubai'nin merkezinde prestijli bir bina; en büyük artıları konum, ferah daireler ve güçlü olanaklar (kapalı otopark, 7/24 resepsiyon, havuz, spor salonu). En büyük zayıflığı orijinal tesisat/klima kaynaklı tekrarlayan su kaçakları ve düşük kaliteli mutfak dolapları; bunlar nem riski olarak izlenmeli. Böcek/koku/küf şikayeti yok.",
+  "developer": "Emaar Properties",
+  "year_completed": 2010,
+  "developer_year": "Emaar Properties (2009-2010 arası teslim; kaynaklar 2009 ile 2010 arasında değişiyor, çoğunlukla 2010 tamamlanma olarak geçiyor). Tower A 38 katlı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Every apartment has a parking space",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "Three basement levels per tower with covered parking",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        },
+        {
+          "quote": "Guest Parking 4.1/5; 'Excellent surroundings, there is no guest parking.'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly apartments are available upon request",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "No reviews mentioned issues with smell, pests, cockroaches, or mold",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+        },
+        {
+          "quote": "time to time appears some leaks in corridors... quite frequent water leakage from the a/c in the hall and in the kitchen",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "Article praises cleanliness and maintenance standards; no pest or mold mentions",
+          "source": "https://homevy.com/blog/burj-views"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Round-the-clock concierge with baggage storage, ticket booking, and express check-in/out",
+          "source": "https://www.bayut.com/buildings/burj-views/"
+        },
+        {
+          "quote": "Staff/Security 5.0/5; 'Friendly staffs, good maintenance, and perfect location'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Right next to Burj Khalifa... With The Dubai Mall just there as well, everything feels very elevated and very convenient",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+        },
+        {
+          "quote": "Situated in the heart of the city; presence of a 24-hour Carrefour is very convenient",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "One of the most sought-after locations in Dubai; vibrant social scene",
+          "source": "https://homevy.com/blog/burj-views"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One of the best areas for bachelors with lots of light, spacious units",
+          "source": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+        },
+        {
+          "quote": "Perfect for both families and professionals; premium urban lifestyle",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yüksek bakım ve güvenlik puanı",
+      "body": "Emaar yapımı; yorum sitesinde bakım 4.5/5, görevli/güvenlik 5.0/5. Sakinler 'çok bakımlı', 'yardımsever görevliler', 7/24 güvenlik diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/downtown-dubai-burj-views-burj-views-a.html"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye kapalı otopark + 7/24 resepsiyon",
+      "body": "Her kulede üç bodrum katı kapalı otopark, her daireye bir park yeri; 24 saat resepsiyon (concierge) ve güvenlik.",
+      "source_url": "https://www.bayut.com/buildings/burj-views/"
+    },
+    {
+      "kind": "red",
+      "title": "Tekrarlayan su/klima kaçağı + zayıf mutfak dolapları",
+      "body": "Birden fazla sakin koridorlarda su sızıntısı, salon ve mutfaktaki klimadan sık su kaçağı, ve kolay kırılan/zor değişen mutfak dolabı menteşeleri bildirdi. Nem/küf riski — gezide kontrol edilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yetersiz + gürültü",
+      "body": "Misafir otoparkı 'hep dolu', koridorlardan ses geçiyor, yakındaki yol/inşaat gürültüsü ve pencere ses yalıtımı eksikliği eleştirildi.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1214/burj-view-towers-resident-reviews"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.394,
+    "scores_mean": 4.333,
+    "pf_mean": 4.486,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.39 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

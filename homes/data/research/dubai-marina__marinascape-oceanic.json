@@ -1,0 +1,197 @@
+{
+  "building_name": "Marinascape Oceanic",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:05:54Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-oceanic.html",
+    "websearch_queries": [
+      "\"Marinascape Oceanic\" Dubai Marina review smell pest cockroach mold",
+      "\"Marinascape Oceanic\" reddit dubai apartment review",
+      "\"Marinascape Oceanic\" dubai expat forum review",
+      "\"Marinascape Oceanic\" \"site:youtube.com\" tour review",
+      "\"Marinascape Oceanic\" Dubai Marina maintenance management complaint",
+      "\"Marinascape Oceanic\" dubai living tenant review pros cons",
+      "\"Marinascape Oceanic\" Dubai Marina parking elevator noise",
+      "\"Marinascape Oceanic\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marinascape Oceanic, Dubai Marina'nın deniz kenarındaki ikiz kuleli Trident Marinascape projesinin bir parçası (2008'de Trident International Holdings tarafından tamamlandı, 34 katlı). Sakinler binanın konumunu ve manzarasını çok seviyor: tramvay, metro ve Sheikh Zayed Yolu'na çok yakın, daireler geniş ve bol pencereli. Güvenlik ekibi 'gerçekten iyi' diye övülüyor.\n\nAncak ciddi uyarılar var. Bina yönetimi defalarca 'berbat' olarak nitelendiriliyor — 'her iş sonsuza kadar sürüyor', ortak alanlar bakımsız ve eski görünüyor, sorunlara ilgisizler. Spor salonu, havuz ve spa kötü durumda ve bakımsız; havuz çok küçük ve neredeyse gün boyu gölgede. Tekrarlayan klima (A/C) arızaları var ve işletmesi pahalı. En önemlisi, birkaç sakin Marina Walk'taki alttaki restoranlardan gelen yemek kokusunun daireye ve spa alanına sızdığından şikayetçi (drenaj/küf/böcek kokusu değil, restoran kokusu).\n\nKedi/köpek izinli (birden fazla kaynak teyit etti) ve sakinler için kapalı otopark mevcut — ama misafir otoparkı yok. 24 saat resepsiyon var. Özetle: konum ve pet politikası güçlü, ama yönetim kalitesi ve daireye sızan koku ciddi riskler. Gezide kokuyu mutlaka kontrol et.",
+  "overall_assessment": "Marinascape Oceanic konum, geniş daireler ve kedi/köpek izni açısından cazip ama zayıf bina yönetimi, bakımsız ortak alanlar/olanaklar, tekrarlayan klima arızaları ve alttaki restoranlardan daireye sızan yemek kokusu nedeniyle önemli riskler taşır. Koku şikayeti pest/küf kaynaklı değil restoran kaynaklı olduğundan eleyici seviyede değil ama gezide bizzat doğrulanmalı.",
+  "developer": "Trident International Holdings",
+  "year_completed": 2008,
+  "developer_year": "Trident International Holdings (2008)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents will find covered parking in Marinascape Oceanic Tower.",
+          "source": "https://www.bayut.com/buildings/marinascape-oceanic/"
+        },
+        {
+          "quote": "there is no guest parking in the building. However, there is a covered parking lot in Marinascape Dubai Marina for residents.",
+          "source": "https://www.bayut.com/buildings/marinascape/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/marinascape-oceanic/"
+        },
+        {
+          "quote": "Pets are allowed in Marinascape Tower Dubai. When asked security in Bayside and Marinascape they both said yes regarding pet policies.",
+          "source": "https://www.expatwoman.com/dubai/forum/dubai-northern-emirates/please-anyone-know-of-any-dog-friendly-flats-in-dubai-marina-jbr"
+        },
+        {
+          "quote": "pet-friendly environment confirmed for Marinascape buildings",
+          "source": "https://www.bayut.com/buildings/marinascape/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The spa area blighted by smells from restaurants on Marina Walk below.",
+          "source": "https://flatreviews.com/dubai/reviews/900/trident-marinascape-resident-reviews"
+        },
+        {
+          "quote": "The smell that comes into the apartment from the restaurants downstairs is a concern.",
+          "source": "https://flatreviews.com/dubai/reviews/900/trident-marinascape-resident-reviews"
+        },
+        {
+          "quote": "the spa area blighted by smells from restaurants on Marina Walk below.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-marinascape-marinascape-oceanic.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "A 24-hour concierge provides guest services.",
+          "source": "https://www.bayut.com/buildings/marinascape-oceanic/"
+        },
+        {
+          "quote": "The security team here are really good.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-marinascape-marinascape-oceanic.html"
+        },
+        {
+          "quote": "covered parking, elevators, CCTV system, 24-hour concierge",
+          "source": "https://www.bayut.com/buildings/marinascape-oceanic/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-oceanic.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-oceanic.html"
+        },
+        {
+          "quote": "The location is amazing, close to the tram, metro and SZR.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-marinascape-marinascape-oceanic.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-oceanic.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marinascape-oceanic.html"
+        },
+        {
+          "quote": "apartments being large with plenty of windows",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-marinascape-marinascape-oceanic.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Daireye sızan restoran kokusu",
+      "body": "Birden fazla sakin, Marina Walk'taki alttaki restoranlardan gelen yemek kokusunun daireye ve spa alanına sızdığından şikayetçi. Drenaj/küf kaynaklı değil ama yine de rahatsız edici. Gezide pencere açıkken kokuyu kontrol et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/900/trident-marinascape-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Zayıf bina yönetimi ve bakımsız ortak alanlar",
+      "body": "Sakinler yönetimi 'berbat' olarak niteliyor: her iş sonsuza kadar sürüyor, ortak alanlar eski ve bakımsız, sorunlara ilgisizler. Spor salonu/havuz/spa kötü durumda.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-trident-marinascape-marinascape-oceanic.html"
+    },
+    {
+      "kind": "red",
+      "title": "Tekrarlayan klima (A/C) arızaları",
+      "body": "Belgeli ve tekrarlayan klima sorunları var; işletmesi pahalı. The National gazetesi ve Wikipedia'da da belgelenmiş.",
+      "source_url": "https://flatreviews.com/dubai/reviews/900/trident-marinascape-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Birden fazla kaynak binanın kedi/köpek izinli olduğunu teyit etti. 3 kedili hane için uygun.",
+      "source_url": "https://www.bayut.com/buildings/marinascape-oceanic/"
+    },
+    {
+      "kind": "green",
+      "title": "İyi güvenlik ekibi + 24 saat resepsiyon",
+      "body": "Sakinler güvenlik ekibini 'gerçekten iyi' diye övüyor; 24 saat resepsiyon ve kapalı devre kamera mevcut. Kargo teslimatı için uygun.",
+      "source_url": "https://www.bayut.com/buildings/marinascape-oceanic/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.082429885864258,
+    "lng": 55.146636962890625
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 10,
+    "pf_review_count": 6,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

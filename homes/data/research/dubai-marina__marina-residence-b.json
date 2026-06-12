@@ -1,0 +1,172 @@
+{
+  "building_name": "Marina Residence B",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-12T10:19:35Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html",
+    "websearch_queries": [
+      "\"Marina Residence B\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Residence B\" reddit dubai apartment review",
+      "\"Marina Residence B\" dubai expat forum review",
+      "\"Marina Residence B\" \"site:youtube.com\" tour review",
+      "\"Marina Residence B\" Dubai Marina maintenance management complaint",
+      "\"Marina Residence B\" dubai living tenant review pros cons",
+      "\"Marina Residence B\" Dubai Marina parking elevator noise",
+      "\"Marina Residence B\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": 4.2,
+    "staff_security": 4.2,
+    "gym_pool": 4.8,
+    "child_friendly": 4.8,
+    "peace_and_quiet": 4.4,
+    "traffic_accessibility": 4.2,
+    "guest_parking": 3.0
+  },
+  "recommendation": "Marina Residence B, Dubai Marina'nın büyük gökdelenlerine göre daha küçük ve alçak (16-17 katlı) bir bina. Bu yüzden sakinler 'daha samimi bir topluluk hissi, hoş komşular' diyor. En güçlü yanı konum: metro ve tram durağının girişi binanın hemen yanında, Marina Mall 3-5 dakika yürüme, JBR plajı kısa yürüyüş mesafesinde. Site puanı 5 üzerinden 4.2 (PropertyFinder yorum sitesinde 11 değerlendirme) ve özellikle olanaklar çok beğeniliyor: 2 havuz (biri çatıda, jakuzi ve saunalı), yeni ve geniş spor salonu, masa tenisi, BBQ alanı ve çocuk oyun alanı. Sakinler 'iyi bakımlı', 'aileler ve çocuklar için güvenli', 'güvenlik görevlileri güler yüzlü, kiracılar çoğunlukla profesyonel yabancılar' diye yazıyor.\n\nEn net olumsuz nokta bina yönetimi: bir sakin tamir talebinde yönetimin 'çok profesyonelce davranmadığını, mesajları görmezden gelip kaba davrandığını' anlatıp binayı tavsiye etmediğini yazmış. Misafir otoparkı puanı da düşük (5 üzerinden 3) — her daireye bir kapalı otopark veriliyor ama ikinci araç ya da misafir için yer sıkıntısı olabilir.\n\nKoku, böcek veya küf ile ilgili bu binaya özel doğrulanmış bir şikayete rastlanmadı (yorumlar genel olarak temizlik açısından olumlu/sessiz). Bina kedi/köpek izinli olarak geçiyor. Konumu, olanakları ve aile dostu havasıyla mantıklı bir aday; gezide yönetimin ne kadar ilgili olduğunu ve otopark durumunu yerinde teyit etmek önemli.",
+  "overall_assessment": "Marina Residence B; metro/tram bitişiği konumu, 2 havuz + jakuzi + sauna + yenilenmiş spor salonu gibi güçlü olanakları ve aile dostu, küçük-ölçekli topluluk havasıyla öne çıkan, site puanı 4.2/5 olan iyi bakımlı bir bina. Başlıca zayıf noktaları ilgisiz/yardımcı olmayan bina yönetimi ve sınırlı misafir otoparkı; koku/böcek konusunda bu binaya özel olumsuz kanıt bulunamadı.",
+  "developer": "Sharaf Group",
+  "year_completed": 2006,
+  "developer_year": "Sharaf Group (2006) — Dubai Marina'da ikiz kuleli, 16-17 katlı bir proje. Bayut'ta geliştirici Sharaf Group, tamamlanma 2006 olarak geçiyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Secure basement parking area is available. All apartment units come with dedicated parking spaces.",
+          "source": "https://www.bayut.com/buildings/marina-residence-b/"
+        },
+        {
+          "quote": "Misafir otoparkı kategorisi 3.0/5 — en düşük puan; her daireye bir yer veriliyor, ikinci araç için yer sıkıntısı sinyali.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "Three levels of basement parking, providing covered spaces for residents.",
+          "source": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Marina Residence Tower B in Dubai Marina is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/marina-residence-b/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building is well maintained with great new gym, 2 pools and BBQ area as well as playground.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "No resident reviews mentioned pests, smell, mold or elevator issues (bu binaya özel olumsuz kayıt yok).",
+          "source": "https://www.bayut.com/buildings/marina-residence-b/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Friendly security and the tenants are mostly professional Expats.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "The tower features dedicated security staff offering round-the-clock services.",
+          "source": "https://www.bayut.com/buildings/marina-residence-b/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The best feature is the metro and tram station entrance which is right alongside the entrance to the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "The property is next to the metro station, a 3-5 min walk to the Marina Mall and very close to JBR beach.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "Dubai Marina is very lively and vibrant; the Marina Walk/Promenade is the highlight with great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Friendly security and the tenants are mostly professional Expats. A very pleasant environment overall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        },
+        {
+          "quote": "Tower is smaller than usual towers in Marina so better community feel and nice people.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "İlgisiz bina yönetimi",
+      "body": "Bir sakin tamir sürecinde bina yöneticisinin kaba davrandığını, mesajları görmezden gelip hiç bilgi vermediğini ve bu yüzden binayı tavsiye etmediğini yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+    },
+    {
+      "kind": "red",
+      "title": "Sınırlı misafir/ikinci araç otoparkı",
+      "body": "Misafir otoparkı puanı 5 üzerinden 3. Her daireye bir kapalı otopark veriliyor; ikinci araç veya misafir için yer sıkıntısı olabilir.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+    },
+    {
+      "kind": "green",
+      "title": "Metro/tram girişi bina yanında",
+      "body": "Metro ve tram durağı binanın hemen girişinde; Marina Mall 3-5 dk, JBR plajı kısa yürüme mesafesinde. Marina trafiğinden Al Marsa caddesi tarafından kolay çıkış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü olanaklar + aile dostu",
+      "body": "2 havuz (biri çatıda jakuzi ve saunalı), yeni geniş spor salonu, masa tenisi, BBQ alanı, çocuk havuzu ve oyun alanı. Küçük kule olduğu için daha samimi topluluk hissi.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-b.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.191,
+    "scores_mean": 4.167,
+    "pf_mean": 4.229,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 13,
+    "pf_review_count": 11,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.19 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

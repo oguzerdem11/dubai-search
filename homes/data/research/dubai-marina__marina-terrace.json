@@ -1,0 +1,180 @@
+{
+  "building_name": "Marina Terrace",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:08:38Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html",
+    "websearch_queries": [
+      "\"Marina Terrace\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Terrace\" reddit dubai apartment review",
+      "\"Marina Terrace\" dubai expat forum review",
+      "\"Marina Terrace\" \"site:youtube.com\" tour review",
+      "\"Marina Terrace\" Dubai Marina maintenance management complaint",
+      "\"Marina Terrace\" dubai living tenant review pros cons",
+      "\"Marina Terrace\" Dubai Marina parking elevator noise",
+      "\"Marina Terrace\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Terrace, Dubai Marina'nın en iyi konumlarından birinde: deniz koyuna (marina) doğrudan çıkış, Sheikh Zayed Yolu'na sadece 1 kırmızı ışıkla erişim ve marina ile Atlantis'in en açık manzarası. Sakinler binayı çok övüyor: 'Marina'da yaşadığım en iyi binalardan biri, daireler ortalamadan büyük, eski olduğu için daha sağlam yapılmış.' PropertyFinder yorum sitesinde 12 değerlendirme ortalaması 4.3/5. Resepsiyon ve ortak alanlar şu sıralar tam bir yenileme (refurbishment) sürecinde — yorumcular bunu olumlu, 'sonuçların harika olacağı' sözüyle aktarıyor. Personel ve güvenlik özellikle takdir ediliyor; kapalı devre kamera her katta, 7/24 resepsiyon mevcut.\n\nEn önemli olumsuzluk: bir sakin 'Marina Terrace'a kesinlikle taşınmayın ya da almayın, bu bina hiç bitmeyen bir şantiye, sürekli matkap sesi var — Marina Terrace Facebook grubuna bakın' diyor. Bu, devam eden yenileme çalışmalarının gürültüsüyle örtüşüyor. Daire içleri 'yorgun', malzeme ve tadilat ihtiyacı olduğunu söyleyenler de var (dış/ortak alan iyi ama daire içi orta).\n\nKoku ya da böcek (hamamböceği/küf) şikayetine rastlanmadı — bu kriterde temiz görünüyor ama yorum sayısı sınırlı olduğu için gezi sırasında mutlaka teyit edilmeli. Kedi/köpek politikası hakkında kanıtlı bilgi bulunamadı; bina yönetimine sorulmalı.",
+  "overall_assessment": "Damac Properties'in yaklaşık 2005 (teslim Şubat 2006) tamamladığı 38 katlı, ~200 daireli bir kule. Konum ve manzara olarak Marina'nın en iyilerinden, daireler ortalamadan büyük ve yapı sağlam. PropertyFinder'da 4.3/5 (12 yorum) ile iyi puanlı; güvenlik (kapalı devre kamera + üniformalı görevli), 7/24 resepsiyon ve iki bodrum katı ücretsiz otoparkı artı yönleri. Şu an devam eden ortak alan yenilemesi hem fırsat hem de gürültü kaynağı — 'hiç bitmeyen şantiye, sürekli matkap' şikayeti ciddi bir uyarı. Daire içleri tadilat isteyebilir. Koku/böcek sinyali yok ama az yorum nedeniyle gezide doğrulanmalı; kedi/köpek izni belirsiz.",
+  "developer": "DAMAC Properties",
+  "year_completed": 2005,
+  "developer_year": "DAMAC Properties (2002'de duyuruldu, ~2005 tamamlandı, daireler Şubat 2006'da teslim edildi). 38 katlı, ~200 daire, 183 m yükseklik.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There are two basement levels allocated for free car parking.",
+          "source": "https://www.bayut.com/buildings/marina-terrace/"
+        },
+        {
+          "quote": "Marina Terrace has limited parking spaces for guests and experiences congestion of roads during peak hours.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-terrace"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "security and maintenance portray a good asset in the management of this building and are very much appreciated",
+          "source": "https://flatreviews.com/dubai/reviews/3835/marina-terrace-resident-reviews"
+        },
+        {
+          "quote": "Marina Terrace yorumlarının hiçbirinde hamamböceği, küf, koku ya da drenaj şikayeti geçmiyor (12 PF yorumu + flatreviews + Bayut taraması).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        },
+        {
+          "quote": "Being an older building feels more solidly built. The apartments are larger than the average.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service is available.",
+          "source": "https://www.bayut.com/buildings/marina-terrace/"
+        },
+        {
+          "quote": "The staff are also giving their best to make everyone's life as pleasant as possible.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        },
+        {
+          "quote": "Marina Terrace has a 24-hour concierge service so there is always an attendant available to answer requests and queries.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/compounds-and-towers/dubai-marina-marina-terrace"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Direct access to the marina for a walk or get access to restaurants, shops... The location is the best in the marina thanks to its easy access to SZR (1 red light only).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The population in the tower is also of very good quality and with low turnaround or airbnbs.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Sürekli inşaat/matkap gürültüsü",
+      "body": "Bir sakin: 'Marina Terrace'a kesinlikle taşınmayın ya da almayın — bu bina hiç bitmeyen bir şantiye, sürekli matkap çalışıyor. Marina Terrace Facebook grubuna bakın.' Devam eden ortak alan yenilemesiyle örtüşüyor; gezide gürültü saatlerini sorun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+    },
+    {
+      "kind": "red",
+      "title": "Daire içleri yorgun, tadilat isteyebilir",
+      "body": "Yorumlar dış cephe/yapı iyi olsa da daire içlerinin 'yorgun' olduğunu, daha iyi malzeme ve yenileme gerektiğini belirtiyor. Eski bina (2005).",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+    },
+    {
+      "kind": "green",
+      "title": "Ortak alan + resepsiyon tam yenileniyor",
+      "body": "Sakin: 'Olanaklar ve resepsiyon alanları tam bir yenilemeden geçiyor, sakinlere ve yatırımcılara harika sonuçlar vaat ediyor.'",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+    },
+    {
+      "kind": "green",
+      "title": "Marina'nın en iyi konumu ve manzarası",
+      "body": "Marina koyuna doğrudan çıkış, Sheikh Zayed Yolu'na 1 kırmızı ışıkla erişim, marina ve Atlantis'in en açık manzarası. Daireler ortalamadan büyük, eski olduğu için daha sağlam yapılmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-terrace.html"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü güvenlik + 7/24 resepsiyon",
+      "body": "Üniformalı görevliler, her katta kapalı devre kamera, giriş kontrol sistemi ve 7/24 resepsiyon. İki bodrum katı ücretsiz otopark.",
+      "source_url": "https://www.bayut.com/buildings/marina-terrace/"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08441734313965,
+    "lng": 55.14487838745117
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.4,
+    "scores_mean": 4.4,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.40 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

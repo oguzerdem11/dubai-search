@@ -1,0 +1,195 @@
+{
+  "building_name": "Cayan Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:13:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html",
+    "websearch_queries": [
+      "\"Cayan Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Cayan Tower\" reddit dubai apartment review",
+      "\"Cayan Tower\" dubai expat forum review",
+      "\"Cayan Tower\" \"site:youtube.com\" tour review",
+      "\"Cayan Tower\" Dubai Marina maintenance management complaint",
+      "\"Cayan Tower\" dubai living tenant review pros cons",
+      "\"Cayan Tower\" Dubai Marina parking elevator noise",
+      "\"Cayan Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.8,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Burgu gibi kıvrılan ünlü kulesiyle Marina'nın simge binalarından biri. 2013 yapımı olmasına rağmen bakımlı görünüyor; sonsuzluk havuzu, sauna ve buz banyosu gibi olanaklarıyla sakinlerin çoğu memnun. Resepsiyon ve güvenlik personeli kibar ve yardımsever olarak anlatılıyor, lobide 24 saat hizmet masası ve kapalı devre kamera var. Kurye/teslimat ve canlı bölge açısından çok güçlü.\n\nAncak iki ciddi uyarı var. Birincisi GÜRÜLTÜ: yan parselde devam eden gökdelen inşaatı yüzünden gece dahil 7/24 gürültü ve çevrede çılgın trafik şikayeti birden fazla sakinden geliyor. Bir sakin 'fiyatına değmez artık' diyor. İkincisi SU: musluktan zaman zaman kahverengi (paslı) su geldiği yine birkaç yorumda tekrarlanıyor; ayrıca klima/havalandırmadan sinek geldiğine dair şikayet var. Hamamböceği/küf şikayeti bulamadım ama su ve sinek konusu temizlik açısından dikkat gerektirir.\n\nEn kritik konu KEDİ: Birden çok kaynak (emlak sitesi rehberi ve konaklama platformları) Cayan Tower'da evcil hayvana 'genelde izin verilmediğini' söylüyor. Bu kaynaklar kısa dönem kiralama odaklı olduğu için kesin değil ama 3 kediniz için risk yüksek — kiralamadan önce bina yönetimine mutlaka yazılı teyit ettirin.",
+  "overall_assessment": "Cayan Tower, Marina'nın prestijli ve canlı konumunda, bakımlı ve güçlü olanaklara sahip ikonik bir bina; ancak yan parseldeki inşaattan kaynaklanan 7/24 gürültü, ara sıra gelen kahverengi su ve evcil hayvan iznine dair belirsizlik nedeniyle, özellikle 3 kedili bir hane için kiralama öncesi bina yönetiminden yazılı pet teyidi alınması ve gürültü durumunun gezide bizzat kontrol edilmesi şart.",
+  "developer": "Cayan Investment and Development",
+  "year_completed": 2013,
+  "developer_year": "Cayan Investment and Development (The Cayan Group), 2013'te tamamlandı (75 kat, 570 daire, mimar SOM)",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One of the main concerns is that guest and taxi parking in this area can be quite crowded.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "Free private parking is available for residents with prior reservations. There is a spacious 5-storey parking space just behind the tower where guests and visitors can park their cars for free.",
+          "source": "https://www.bayut.com/buildings/cayan-tower/"
+        },
+        {
+          "quote": "Allocated parking described as smooth; however, guest parking was always tight.",
+          "source": "https://www.lived.ae/property/cayan-tower-dubai-marina"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are generally not allowed in the tower, according to the guide's considerations section.",
+          "source": "https://www.bayut.com/buildings/cayan-tower/"
+        },
+        {
+          "quote": "Pets are not allowed in Cayan Tower short-term rentals.",
+          "source": "https://www.deluxehomes.com/building/cayan-tower/"
+        },
+        {
+          "quote": "Pets are not allowed according to booking platforms.",
+          "source": "https://www.booking.com/hotel/ae/cayan-tower-dubai-marina.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Water comes brown sometimes, construction noise all the time",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "I don't know why the water is brown, not usual for an expensive house.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "Some tenants reported water leaks in their apartments and problems with flies in the air conditioning.",
+          "source": "https://www.lived.ae/property/cayan-tower-dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There is a 24-hour desk help and concierge service in the lobby.",
+          "source": "https://www.bayut.com/buildings/cayan-tower/"
+        },
+        {
+          "quote": "building staff were super polite and helpful",
+          "source": "https://www.lived.ae/property/cayan-tower-dubai-marina"
+        },
+        {
+          "quote": "The building offers robust security with 24-hour CCTV coverage and trained security staff.",
+          "source": "https://www.bayut.com/buildings/cayan-tower/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities, known for its stunning skyline, luxury towers, and lively atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        },
+        {
+          "quote": "A very nice luxury place for living in Marina.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "7/24 inşaat gürültüsü",
+      "body": "Yan parseldeki gökdelen inşaatı yüzünden gece dahil sürekli gürültü ve ağır trafik şikayeti birden fazla sakinden geliyor. 'NOISE PROBLEM (24/7 even at NIGHT)' ve 'no longer worth the price' yorumları var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Musluktan kahverengi (paslı) su",
+      "body": "Birden çok sakin musluktan zaman zaman kahverengi su geldiğini bildiriyor. Pahalı bir bina için olağandışı; içme/kullanma suyu kalitesini gezide kontrol ettirin.",
+      "source_url": "https://www.lived.ae/property/cayan-tower-dubai-marina"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan izni belirsiz/sınırlı",
+      "body": "Emlak rehberi ve konaklama siteleri 'evcil hayvana genelde izin yok' diyor. 3 kedi için yüksek risk — bina yönetiminden yazılı teyit alınmadan kiralama yapılmamalı.",
+      "source_url": "https://www.bayut.com/buildings/cayan-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "Güçlü olanaklar ve bakım",
+      "body": "Sonsuzluk havuzu, sauna ve buz banyosu, donanımlı spor salonu; 2013 yapımı olmasına rağmen bina taze ve bakımlı görünüyor. Resepsiyon/güvenlik kibar.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-cayan-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.08672523498535,
+    "lng": 55.145206451416016
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 18,
+    "pf_review_count": 12,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

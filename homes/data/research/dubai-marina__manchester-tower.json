@@ -1,0 +1,199 @@
+{
+  "building_name": "Manchester Tower",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:06:13Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html",
+    "websearch_queries": [
+      "\"Manchester Tower\" Dubai Marina review smell pest cockroach mold",
+      "\"Manchester Tower\" reddit dubai apartment review",
+      "\"Manchester Tower\" dubai expat forum review",
+      "\"Manchester Tower\" \"site:youtube.com\" tour review",
+      "\"Manchester Tower\" Dubai Marina maintenance management complaint",
+      "\"Manchester Tower\" dubai living tenant review pros cons",
+      "\"Manchester Tower\" Dubai Marina parking elevator noise",
+      "\"Manchester Tower\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Manchester Tower, Dubai Marina'nın eski binalarından (2007 yapımı). Sakin yorumları çelişkili: PropertyFinder yorum sitesinde 12 değerlendirmede 3.4/5 ortalama var, ama FlatReviews adlı yorum sitesinde 2 sakin sadece 2/5 vermiş. En sık tekrarlanan şikayet KOKU. Bir sakin 'Garip koku, spor salonu çok eski ve kirli' demiş; başka bir kaynakta 'Klimadan sürekli kötü koku geliyor (hem dairelerde hem ortak alanlarda)' yazılmış. 3 kediniz için bu koku sorunu ciddi bir risk.\n\nOlumlu tarafta bazı sakinler binayı övüyor: 'Bu yıl ev sahibi oldum, beklentilerimi aştı. Bina eski ama bakım ekibi ve güvenlik çok düzenli tutuyor. Fiyat/konum oranını yenmek imkansız.' Bir başkası 'Resepsiyon çok yardımcı, Marina'nın en iyi asansörleri, hiç gecikme yok' demiş. Konum güçlü — plaja birkaç dakika, Marina yürüyüş yolu yakın.\n\nEn büyük endişe: tekrarlanan koku şikayeti + sürekli değişen bakım şirketi + 'su deposu temizliğinde dairelere su sızıntısı' bilgisi. Otopark sadece sakinlere, misafir park yeri yok ve yeni gelenler park yerini kapabiliyor. Pet/kedi-köpek izni veriliyor (emlak sitelerinde teyitli), bu olumlu.",
+  "overall_assessment": "Manchester Tower konum ve fiyat açısından cazip ama bina yaşının getirdiği bakım ve özellikle KOKU sorunları öne çıkıyor. Birden fazla bağımsız kaynakta klimadan/ortak alandan gelen garip koku şikayeti var; bu 3 kedili bir hane için ciddi risk oluşturur. Güvenlik ve resepsiyon olumlu, kedi/köpek izni mevcut, ancak misafir otoparkı yok ve bakım kalitesi tutarsız. Gezide koku mutlaka yerinde kontrol edilmeli.",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking space can easily be over taken by newcomers, and there is no parking space for guests",
+          "source": "https://flatreviews.com/dubai/reviews/4705/manchester-tower-resident-reviews"
+        },
+        {
+          "quote": "Parking for residents is provided, but not for guests.",
+          "source": "https://propsearch.ae/dubai/manchester-tower"
+        },
+        {
+          "quote": "Covered parking available for residents",
+          "source": "https://www.bayut.com/buildings/manchester-tower/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "the building is pet-friendly",
+          "source": "https://www.bayut.com/buildings/manchester-tower/"
+        },
+        {
+          "quote": "Amenities include a small pool, gym, concierge service, daycare and pet-friendly facilities.",
+          "source": "https://propsearch.ae/dubai/manchester-tower"
+        },
+        {
+          "quote": "Manchester Tower ... pet-friendly facilities",
+          "source": "https://arabmls.org/manchester-tower-dubai-marina/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Weird smell, gym very old and dirty. ... Very strange smell.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        },
+        {
+          "quote": "There is always bad smells that comes from the AC (inside appartments and common areas)",
+          "source": "https://flatreviews.com/dubai/reviews/4705/manchester-tower-resident-reviews"
+        },
+        {
+          "quote": "Bad smells inside appartments and common areas ... Rating: 1/5 stars for smell",
+          "source": "https://flatreviews.com/dubai/reviews/4705/manchester-tower-resident-reviews"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Very helpful conceirge and the building has its own maintenance team.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        },
+        {
+          "quote": "A waiting area and desk service staff operate 24/7, providing concierge and guest services to both residents and visitors.",
+          "source": "https://www.bayut.com/buildings/manchester-tower/"
+        },
+        {
+          "quote": "concierge service",
+          "source": "https://propsearch.ae/dubai/manchester-tower"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        },
+        {
+          "quote": "Amazing location, few mins from beach.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        },
+        {
+          "quote": "Dubai Marina is one of Dubai's most vibrant waterfront communities, known for its stunning skyline, luxury towers, and lively atmosphere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        },
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe ... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Tekrarlanan koku şikayeti",
+      "body": "Birden fazla bağımsız kaynakta garip/kötü koku şikayeti var — klimadan ve ortak alanlardan geldiği belirtiliyor. 3 kedili hane için ciddi risk; gezide mutlaka yerinde koklayın.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4705/manchester-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Tutarsız bakım + su sızıntısı",
+      "body": "Sakinler her yıl bakım şirketinin değiştiğini ve su deposu temizliği sırasında dairelere su sızıntısı olduğunu bildiriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/4705/manchester-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Misafir otoparkı yok",
+      "body": "Otopark sadece sakinlere; misafir park yeri yok ve yeni gelenler park yerini kapabiliyor, dışarıda park bulmak zor.",
+      "source_url": "https://propsearch.ae/dubai/manchester-tower"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bina emlak sitelerinde pet-friendly (kedi/köpek izinli) olarak teyitli.",
+      "source_url": "https://www.bayut.com/buildings/manchester-tower/"
+    },
+    {
+      "kind": "green",
+      "title": "İyi asansör + yardımcı resepsiyon",
+      "body": "Sakinler asansörlerin Marina'nın en iyilerinden olduğunu (gecikme yok) ve resepsiyonun çok yardımcı olduğunu, güvenliğin iyi tutulduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-manchester-tower.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06791877746582,
+    "lng": 55.13212966918945
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2007,
+  "year_evidence": "tial building in Dubai Marina completed in 2007. The project is developed by",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.806407Z"
+}

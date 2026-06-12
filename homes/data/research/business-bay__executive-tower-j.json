@@ -1,0 +1,186 @@
+{
+  "building_name": "Executive Tower J",
+  "community": "Business Bay",
+  "fetched_at": "2026-06-12T11:46:55Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-executive-tower-j.html",
+    "websearch_queries": [
+      "\"Executive Tower J\" Business Bay review smell pest cockroach mold",
+      "\"Executive Tower J\" reddit dubai apartment review",
+      "\"Executive Tower J\" dubai expat forum review",
+      "\"Executive Tower J\" \"site:youtube.com\" tour review",
+      "\"Executive Tower J\" Business Bay maintenance management complaint",
+      "\"Executive Tower J\" dubai living tenant review pros cons",
+      "\"Executive Tower J\" Business Bay parking elevator noise",
+      "\"Executive Tower J\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 11
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Executive Tower J, Business Bay'deki 12 kuleli büyük Executive Towers sitesinin bir parçası (geliştirici: Dubai Properties, yaklaşık 2009-2010 tamamlandı). PropertyFinder yorum sitesinde puanı yüksek: 4.3/5, 11 değerlendirme. Sakinler en çok merkezi konumu, 7/24 güvenliği, kibar personeli ve zemin kattaki Bay Avenue çarşısını (restoran, kafe, çocuk oyun alanı) övüyor. Bir sakin 'Çok güvenli bina, çok kibar personel' demiş; bir diğeri 'Dubai'deki en iyi yaşam yerlerinden biri, metroya yürüme mesafesi' demiş.\n\nAncak ÜÇ ciddi uyarı var. Birincisi su tesisatı/drenaj: birden fazla eski sakin lavaboların sürekli tıkandığını, sızıntının yaygın olduğunu ve bazı bölümlerde kanalizasyon borusu sorunları yaşandığını yazmış ('lavabolar düzenli tıkanıyor', 'sızıntı yaygın sorun'). Bu, koku/böcek riski açısından önemli. İkincisi evcil hayvan politikası çelişkili: 2010 tarihli bir sakin yorumu 'sitede evcil hayvan yasak' diyor, oysa komşu kule (Tower B) için 'yönetim onayıyla izinli' bilgisi var — 3 kedili bir hane için bu MUTLAKA yönetime sorulmalı, netleşmeden taşınma riskli. Üçüncüsü otopark hırsızlığı/güvenlik: 'tahsisli otoparkını çalanlar ve zayıf güvenlik' şikayeti var; ayrıca geçmişte çöp bacasında küçük yangın ve gaz kaçağı yaşanmış, personelin durumu yönetemediği aktarılmış.\n",
+  "overall_assessment": "Merkezi konum, güçlü güvenlik ve zengin olanaklarıyla popüler bir site; ancak tekrarlanan tesisat/drenaj/kanalizasyon şikayetleri (koku riski), çelişkili ve muhtemelen kısıtlı evcil hayvan politikası, otopark hırsızlığı şikayetleri ve yüksek kira (~157k AED ort.  Evcil hayvan izni ve drenaj durumu yerinde teyit edilmeden ciddi aday değil.",
+  "developer": "Dubai Properties",
+  "year_completed": 2009,
+  "developer_year": "Dubai Properties (2009-2010). Executive Tower J, 12 kuleli Executive Towers sitesinin parçası; 42 katlı, ~170 m (West Heights 4 olarak da bilinir).",
+  "scores": {
+    "parking": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Executive Towers for residents. There is ample parking space for guests as well.",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "people stealing your allocated parking and lack lustre security",
+          "source": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+        },
+        {
+          "quote": "The parking and traffic can get bit intense especially during peak hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-executive-tower-j.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No pets allowed in the community (Dennis, 2010 yorumu)",
+          "source": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+        },
+        {
+          "quote": "Pets are allowed in Executive Tower B Business Bay Dubai, though you may have to check with the management before bringing in a dog (komşu kule — çelişkili)",
+          "source": "https://www.bayut.com/buildings/executive-tower-b/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Awful finish and plumbing is terrible, sinks block regularly",
+          "source": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+        },
+        {
+          "quote": "Lot of plumbing issues and I have heard leakage is a common problem",
+          "source": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+        },
+        {
+          "quote": "small issues with sewage pipes in some parts of the buildings",
+          "source": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "concierge services ... medical first aid center with 24-hour on-call doctor",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        },
+        {
+          "quote": "24/7 Security. Very secured building. very kind staffs",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-executive-tower-j.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Entire Bay Avenue is ideal for children & the entire family. Numerous Restaurant and Cafe options.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-executive-tower-j.html"
+        },
+        {
+          "quote": "There are loads of cafés, gyms, and restaurants, and the canal side is genuinely a highlight",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-executive-towers-executive-tower-j"
+        },
+        {
+          "quote": "Bay Avenue Mall (170,000 sq. ft. retail space)",
+          "source": "https://www.bayut.com/buildings/executive-towers/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Excellent Community and Family Living. Cosmopolitan.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/business-bay-executive-tower-j.html"
+        },
+        {
+          "quote": "it's also quite residential, so you get a mix of both ... it can feel a little transactional. A lot of people are there for work",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/business-bay-executive-towers-executive-tower-j"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Su tesisatı ve drenaj sorunları (koku riski)",
+      "body": "Birden fazla eski sakin lavaboların düzenli tıkandığını, sızıntının yaygın olduğunu ve bazı bölümlerde kanalizasyon borusu sorunları yaşandığını yazmış. Drenaj/kanalizasyon = koku ve böcek riski; yerinde mutlaka koklanmalı.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası çelişkili / muhtemelen kısıtlı",
+      "body": "2010 tarihli bir sakin 'sitede evcil hayvan yasak' demiş; komşu kule için ise 'yönetim onayıyla izinli' bilgisi var. 3 kedi için netleşmeden taşınmak riskli — bina yönetimine yazılı teyit ettirilmeli.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+    },
+    {
+      "kind": "red",
+      "title": "Otopark hırsızlığı ve zayıf güvenlik şikayeti",
+      "body": "Bir sakin tahsisli otoparkının çalındığını ve güvenliğin zayıf olduğunu, 'geçici çözüm' bakım hizmeti verildiğini aktarmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+    },
+    {
+      "kind": "red",
+      "title": "Geçmişte çöp bacası yangını ve gaz kaçağı",
+      "body": "Çöp bacasında küçük bir yangın ve gaz kaçağı yaşanmış; personelin durumu yönetemediği, sakinlerin ne olduğunu tahmin etmek zorunda kaldığı aktarılmış.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1329/executive-towers"
+    },
+    {
+      "kind": "green",
+      "title": "Merkezi konum + 7/24 güvenlik + zengin olanaklar",
+      "body": "Metroya yürüme mesafesi, Downtown/Burj Khalifa'ya çok yakın, zemin katta Bay Avenue çarşısı (restoran, kafe, çocuk oyun alanı), havuz/sauna/jakuzi, spor salonu, resepsiyon ve 7/24 doktor hizmeti. Sakinler güvenliği ve personeli övüyor.",
+      "source_url": "https://www.bayut.com/buildings/executive-towers/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 3,
+    "evidence": 13,
+    "pf_review_count": 11,
+    "high_conf_count": 1,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

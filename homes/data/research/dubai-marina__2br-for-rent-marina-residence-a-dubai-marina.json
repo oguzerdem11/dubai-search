@@ -1,0 +1,159 @@
+{
+  "building_name": "Marina Residence A",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T19:43:42Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-2br-for-rent-marina-residence-a-dubai-marina.html",
+    "websearch_queries": [
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" Dubai Marina review smell pest cockroach mold",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" reddit dubai apartment review",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" dubai expat forum review",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" \"site:youtube.com\" tour review",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" Dubai Marina maintenance management complaint",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" dubai living tenant review pros cons",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" Dubai Marina parking elevator noise",
+      "\"2BR for Rent | Marina Residence A | Dubai Marina\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.4,
+    "count": 2
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 4.5,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 4.0,
+    "guest_parking": 2.5
+  },
+  "recommendation": "Marina Residence A, Sharaf Group'un 2006'da bitirdiği 16-17 katlı, sadece 172 daireli az katlı bir bina. Yüksek kulelerin aksine sakinleri 'kendimi evimde hissettim, asansörde herkes selam veriyor, sosyalleşme için Facebook grubumuz bile var' diyor — küçük ve samimi bir komşuluk havası var. PropertyFinder yorum sitesinde genel puan 4.4/5 (sadece 2 değerlendirme — az sayıda). Bakım ve güvenlik puanı tam (5/5), sakinler 'bina çok iyi bakılıyor, güvenlik görevlileri her zaman yardımcı ve çok kibar' diyor.\n\nEn zayıf yön ulaşım ve misafir otoparkı. Bir sakin 'işe gidiş-geliş açısından çok zor, Marina'ya girip çıkmak hiç kolay değil' demiş; başka biri 'trafik özellikle yoğun saatlerde sinir bozucu, yol çalışmaları da sıkışıklığı artırdı' diye yazmış. Misafir otoparkı puanı düşük (2.5/5) — kendi kapalı otoparkı var (3 bodrum kat) ama misafir park yeri kısıtlı.\n\nBöcek/koku konusunda bu binaya özel hiçbir şikayet bulunamadı; bakım puanının tam olması olumlu işaret. Ancak Marina genelinde kanal nemi yaz aylarında hamamböceği aktivitesini artırdığı için, gezi sırasında mutfak ve banyo drenajını koklamak yine de şart. Kedi/köpek politikası için hiçbir kaynakta net bilgi bulunamadı — bina yönetimine mutlaka teyit ettirilmeli.",
+  "overall_assessment": "Sharaf Group tarafından 2006'da tamamlanan, 172 daireli, 16-17 katlı az katlı bir bina; PropertyFinder'da 4.4/5 (2 yorum) ile bakım ve güvenlik tarafında çok güçlü, samimi komşuluk havası olan bir yer. İki havuz, iki spor salonu, BBQ alanı, çocuk oyun alanı, 7/24 resepsiyon ve kapalı bodrum otoparkı mevcut. Ana zayıflıklar Marina'ya giriş-çıkış trafiği ve sınırlı misafir otoparkı. Böcek/koku ve kedi-köpek politikası için bu binaya özel doğrulanmış veri yok; her ikisi de gezi sırasında yerinde kontrol edilmeli.",
+  "developer": "Sharaf Group",
+  "year_completed": 2006,
+  "developer_year": "Sharaf Group (2006)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Parking: Three basement levels with covered parking",
+          "source": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+        },
+        {
+          "quote": "Guest parking: 2.5/5 (kategori puanı düşük)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+        },
+        {
+          "quote": "car parking and 24-hour security; transaction records showing units with parking",
+          "source": "https://propsearch.ae/dubai/marina-residence-towers"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance: 5.0/5; 'The building is well maintained' — binaya özel koku/böcek şikayeti bulunamadı",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+        },
+        {
+          "quote": "Humidity levels around the marina canal are consistently higher... supports cockroach and ant activity in drainage areas (Marina geneli, binaya özel değil)",
+          "source": "https://www.pestcontrol.ae/pest-control-dubai-marina"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge: 24-hour front desk; Security: 24-hour security with key card access",
+          "source": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+        },
+        {
+          "quote": "Staff/Security: 5.0/5; 'the security staff are always happy to help and are extremely polite'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "I felt at home...everyone says hi in the lift and we also have a Facebook group to organise socialising events",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+        },
+        {
+          "quote": "BBQ area, communal gardens, children's playing area, two swimming pools — Dubai Marina canlı bölge içinde",
+          "source": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "nice community feel due to not being too high... Neighbors are friendly, residents using a Facebook group to organize socializing events",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Bakım ve güvenlik tam puan",
+      "body": "PropertyFinder'da bakım 5/5, güvenlik 5/5. Sakinler binanın çok iyi bakıldığını ve güvenliğin kibar/yardımsever olduğunu söylüyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+    },
+    {
+      "kind": "green",
+      "title": "Samimi az katlı komşuluk + 7/24 resepsiyon",
+      "body": "Sadece 172 daire, 16-17 kat. Sakinler asansörde selamlaşan, Facebook grubuyla sosyalleşen bir topluluktan bahsediyor. 7/24 resepsiyon ve kart geçişli güvenlik mevcut.",
+      "source_url": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+    },
+    {
+      "kind": "red",
+      "title": "Marina trafiği ve misafir otoparkı zayıf",
+      "body": "Sakinler 'Marina'ya girip çıkmak çok zor', 'trafik yoğun saatlerde sinir bozucu' diyor. Misafir otoparkı puanı 2.5/5 ile düşük.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-residence-marina-residence-a.html"
+    },
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası doğrulanamadı",
+      "body": "Hiçbir kaynakta bu binanın kedi/köpek izni hakkında net bilgi bulunamadı. 3 kedi için bina yönetimine mutlaka teyit ettirilmeli.",
+      "source_url": "https://www.bayut.com/buildings/marina-residence-dubai-marina/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.291,
+    "scores_mean": 4.2,
+    "pf_mean": 4.429,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 2,
+    "pf_review_count": 2,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.29 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓ | evidence=2 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

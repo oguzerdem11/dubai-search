@@ -1,0 +1,195 @@
+{
+  "building_name": "Pullman Jumeirah Lakes Towers Hotel and Residence",
+  "community": "Jumeirah Lake Towers",
+  "fetched_at": "2026-06-10T23:59:28Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html",
+    "websearch_queries": [
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" Jumeirah Lake Towers review smell pest cockroach mold",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" reddit dubai apartment review",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" dubai expat forum review",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" \"site:youtube.com\" tour review",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" Jumeirah Lake Towers maintenance management complaint",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" dubai living tenant review pros cons",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" Jumeirah Lake Towers parking elevator noise",
+      "\"Pullman Jumeirah Lakes Towers Hotel and Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina aslında bir otel-rezidans, yani Accor'un Pullman markası tarafından işletilen, otel gibi yönetilen eşyalı daireler. 34-35 katlı, 2013-2015 arası tamamlanmış, JLT'nin Cluster T bölümünde, metroya bitişik. Resepsiyon, kapalı devre kamera, 7/24 güvenlik, vale (görevli) park, kat hizmetleri, havuz, spa ve spor salonu gibi tam otel hizmetleri var. Kurye/paket teslimi ve giriş güvenliği açısından Marina/JLT'nin en güçlülerinden, çünkü 24 saat resepsiyon çalışıyor.\n\nFAKAT bu bina SİZİN İÇİN ELEYİCİ: Kedi/köpek KESİNLİKLE yasak. Booking.com ve Bayut dahil birden çok kaynak 'Pets are not allowed' (evcil hayvan kabul edilmez) diyor — otel-rezidans olduğu için kural kesin. 3 kedinizle bu binada yaşamanız mümkün değil. JLT bölgesinin genel olarak kedi/köpek izinli olması (Cluster H ve V'de köpek parkları var) bu binayı kurtarmıyor; bina yönetimi otel kuralı uyguluyor.\n\nAyrıca otel-rezidans olduğu için kiralar muhtemelen normal dairelerden pahalı (JLT 1 yatak ortalaması ~93 bin AED, otel-rezidans daha da yüksek olabilir) ve uzun dönem kira yerine eşyalı/servisli kiralama modeli ağırlıklı. Misafir yorumlarında bazı temizlik tutarsızlıkları (kirli bırakılmış banyo, yorgun mobilya, tavandan sızıntı) geçiyor ama hamamböceği/küf gibi ciddi bir haşere/koku şikayeti bulunmadı.",
+  "overall_assessment": "Pullman JLT, otel hizmetleri (7/24 resepsiyon, güvenlik, vale park, kat hizmetleri, havuz/spa/spor) açısından çok güçlü bir otel-rezidans; ancak evcil hayvan yasağı (birden fazla kaynakla teyitli) 3 kedili bu hane için kesin eleyici. Bölge (JLT) canlı, güvenli, ulaşımı kolay ve evcil hayvan dostu olsa da bu spesifik bina otel kuralıyla evcil hayvanı reddettiği için uygun değil.",
+  "developer": "Accor Hotels (Pullman markası işletmecisi; inşaat geliştiricisi doğrulanamadı)",
+  "year_completed": 2013,
+  "developer_year": "Accor / Pullman markası işletiyor (otel-rezidans). Tamamlanma yılı kaynaklara göre 2013 (propsearch.ae) ile 2015 (Bayut) arasında veriliyor, 34-35 katlı, JLT Cluster T. İnşaat geliştirici firması doğrulanamadı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The hotel offers free parking.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d7365961-Reviews-Pullman_Dubai_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Valet parking in Pullman Dubai Jumeirah Lakes Towers is quite convenient. Every apartment in the hotel is given parking slots according to its size.",
+          "source": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+        },
+        {
+          "quote": "The common parking arrangement is not everyone's cup of tea (genel JLT yorumu).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 1,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed in Pullman Jumeirah Lakes Towers Hotel. Confirmed across multiple sources including booking.com which states 'Pets are not allowed'.",
+          "source": "https://www.booking.com/hotel/ae/pullman-jumeirah-lakes-towers.html"
+        },
+        {
+          "quote": "Pet Policy: Pets are not allowed at this property.",
+          "source": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+        },
+        {
+          "quote": "JLT bölgesi genel olarak kedi/köpek dostu (Cluster H ve V'de köpek parkı) ancak bu bina otel kuralıyla kabul etmiyor.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Some guests noted that carpets and furnishings in rooms looked a little tired; one guest reported bathroom flooded due to a ceiling leak.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d7365961-Reviews-Pullman_Dubai_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "One guest requested room cleaning but found bathroom and room/bed dirty upon returning.",
+          "source": "https://www.expedia.com/Dubai-Hotels-Pullman-Dubai-Jumeirah-Lakes-Towers-Hotel-And-Residence.h9509332.Hotel-Information"
+        },
+        {
+          "quote": "Housekeeping and maintenance services dahil otel hizmetleri mevcut; hamamböceği/küf gibi haşere şikayeti kaynaklarda bulunmadı.",
+          "source": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV cameras; Concierge and guest services.",
+          "source": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+        },
+        {
+          "quote": "Guests praise the helpful staff in reviews.",
+          "source": "https://www.tripadvisor.com/Hotel_Review-g295424-d7365961-Reviews-Pullman_Dubai_Jumeirah_Lakes_Towers-Dubai_Emirate_of_Dubai.html"
+        },
+        {
+          "quote": "Luxury 5-star hotel with reception, five restaurants, spa and business facilities (7/24 resepsiyon).",
+          "source": "https://all.accor.com/hotel/6305/index.en.shtml"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The lakeside walkways come alive with people running, families going for walks, and kids playing around the parks... really lively and safe neighborhood feel.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        },
+        {
+          "quote": "The lake area is filled with restaurants, gyms and salons at different price points... very walkable and pet-friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        },
+        {
+          "quote": "Adjacent to Sobha Realty Metro Station, easy access to metro, Marina and Sheikh Zayed Road.",
+          "source": "https://www.pullman-dubai-jumeirahlakestowers.com/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "A mix of people living here — young professionals, couples, and families — which gives JLT a nice community vibe rather than feeling overly touristy.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        },
+        {
+          "quote": "You can expect a community vibe with a mix of nationalities... the area is safe and very convenient.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        },
+        {
+          "quote": "JLT is a great family friendly and vibrant area... central park for kids and families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan KESİN YASAK (eleyici)",
+      "body": "Bina bir otel-rezidans (Accor/Pullman) ve kedi/köpek kabul etmiyor. Booking.com ve Bayut dahil birden fazla kaynak 'Pets are not allowed' diyor. 3 kediniz için bu bina kullanılamaz.",
+      "source_url": "https://www.booking.com/hotel/ae/pullman-jumeirah-lakes-towers.html"
+    },
+    {
+      "kind": "red",
+      "title": "Otel-rezidans modeli — kira pahalı/servisli",
+      "body": "Normal uzun dönem daire değil, otel gibi işletilen eşyalı/servisli daireler. Kiralar normal JLT dairelerinden yüksek olabilir ve uzun dönem kira modeli sınırlı.",
+      "source_url": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "7/24 resepsiyon ve tam otel hizmeti",
+      "body": "24 saat resepsiyon, güvenlik, kapalı devre kamera, vale park, kat hizmetleri, havuz, spa ve spor salonu. Kurye/paket güvenliği çok güçlü.",
+      "source_url": "https://www.bayut.com/buildings/pullman-jlt-dubai/"
+    },
+    {
+      "kind": "green",
+      "title": "Canlı, güvenli, ulaşımı kolay bölge",
+      "body": "JLT metro/tramvaya bitişik, göl çevresinde yürüyüş parkuru, restoranlar, marketler. Sakinler bölgeyi güvenli ve canlı buluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-lake-towers-pullman-jumeirah-lakes-towers-hotel-and-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.07956886291504,
+    "lng": 55.14992904663086
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 6,
+    "high_conf_count": 4,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

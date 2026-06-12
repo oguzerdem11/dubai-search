@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dubai Kiralık Ev Karşılaştırma Paneli</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f6f3;
+  --bg-tertiary: #efede8;
+  --bg-info: #e6f1fb;
+  --bg-danger: #fcebeb;
+  --bg-success: #eaf3de;
+  --bg-warning: #faeeda;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b6b6b;
+  --text-tertiary: #999999;
+  --text-info: #0c447c;
+  --text-danger: #791f1f;
+  --text-success: #27500a;
+  --text-warning: #633806;
+  --border: rgba(0,0,0,0.12);
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --accent: #D85A30;
+  --accent-green: #1D9E75;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 2rem 1rem;
+  line-height: 1.6;
+}
+.container { max-width: 760px; margin: 0 auto; background: var(--bg-primary); border-radius: var(--radius-lg); padding: 1.5rem 1.75rem; border: 0.5px solid var(--border); }
+@keyframes chillerPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(29, 158, 117, 0.7); } 50% { box-shadow: 0 0 0 8px rgba(29, 158, 117, 0); } }
+.panel-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; padding-bottom: 12px; border-bottom: 0.5px solid var(--border); }
+.panel-title { font-size: 20px; font-weight: 500; margin: 0; }
+.panel-meta { font-size: 13px; color: var(--text-secondary); margin-top: 4px; }
+.must-have-banner { background: var(--bg-info); border-radius: var(--radius-md); padding: 10px 12px; margin-bottom: 1rem; font-size: 12px; color: var(--text-info); display: flex; gap: 8px; align-items: flex-start; line-height: 1.6; }
+.map-container { position: relative; height: 360px; border-radius: var(--radius-lg); overflow: hidden; border: 0.5px solid var(--border); margin-bottom: 1rem; }
+#map { width: 100%; height: 100%; }
+.map-legend { position: absolute; top: 10px; right: 10px; background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-md); padding: 6px 10px; font-size: 11px; z-index: 1000; line-height: 1.7; }
+.legend-item { display: flex; align-items: center; gap: 6px; }
+.legend-pin { width: 11px; height: 11px; border-radius: 50%; }
+.lp-work { background: var(--accent); }
+.lp-confirmed { background: var(--accent-green); }
+.building-card { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1rem 1.25rem; margin-bottom: 12px; }
+.card-top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.card-name { font-size: 16px; font-weight: 500; margin: 0 0 2px; }
+.card-loc { font-size: 13px; color: var(--text-secondary); margin: 0; }
+.tag-furnished { display: inline-flex; align-items: center; gap: 4px; font-size: 10px; font-weight: 500; padding: 2px 8px; border-radius: var(--radius-md); margin-left: 8px; background: #EEEDFE; color: #3C3489; }
+.price-block { margin-top: 8px; background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 10px; }
+.price-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; padding: 3px 0; }
+.price-row + .price-row { border-top: 0.5px solid var(--border); }
+.price-label { color: var(--text-secondary); display: flex; align-items: center; gap: 6px; font-size: 11px; }
+.price-aed { font-weight: 500; font-size: 13px; }
+.price-usd { color: var(--text-secondary); font-size: 11px; margin-left: 10px; }
+.score-badge { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 12px; text-align: center; min-width: 70px; height: fit-content; }
+.score-num { font-size: 22px; font-weight: 500; line-height: 1; }
+.score-total { font-size: 11px; color: var(--text-secondary); }
+.distance { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 10px; margin: 10px 0; }
+.distance-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 4px 0; }
+.distance-row + .distance-row { border-top: 0.5px solid var(--border); }
+.dist-label { color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+.dist-values { display: flex; gap: 10px; }
+.dist-val { display: flex; align-items: center; gap: 4px; font-weight: 500; }
+.crit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
+.crit-cell { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 8px 10px; }
+.crit-label { font-size: 11px; color: var(--text-secondary); margin-bottom: 4px; display: flex; align-items: center; gap: 4px; }
+.crit-value { font-size: 14px; font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
+.conf { font-size: 10px; padding: 2px 6px; border-radius: var(--radius-md); }
+.conf-high { background: var(--bg-success); color: var(--text-success); }
+.conf-med { background: var(--bg-warning); color: var(--text-warning); }
+.conf-low { background: var(--bg-danger); color: var(--text-danger); }
+.amenities { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px; margin-bottom: 10px; }
+.amenities-header { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font-size: 11px; padding: 4px 8px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 4px; font-weight: 500; }
+.chip-yes { background: var(--bg-success); color: var(--text-success); }
+.chip-no { background: var(--bg-danger); color: var(--text-danger); }
+.payment { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 6px 10px; background: var(--bg-secondary); border-radius: var(--radius-md); margin-bottom: 10px; }
+.flags { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.flag { font-size: 12px; padding: 6px 10px; border-radius: var(--radius-md); display: flex; gap: 6px; align-items: flex-start; line-height: 1.5; }
+.flag-red { background: var(--bg-danger); color: var(--text-danger); }
+.flag-green { background: var(--bg-success); color: var(--text-success); }
+.verdict { margin-top: 10px; padding-top: 10px; border-top: 0.5px solid var(--border); font-size: 13px; }
+.link { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: var(--text-info); margin-top: 8px; text-decoration: none; }
+.pin { width: 26px; height: 26px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 2px solid white; box-shadow: 0 1px 4px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; }
+.pin.confirmed { background: var(--accent-green); }
+.pin.work { background: var(--accent); }
+.pin span { transform: rotate(45deg); color: white; font-size: 11px; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="panel-header">
+    <div>
+      <p class="panel-title">Dubai kiralık ev karşılaştırma paneli</p>
+      <p class="panel-meta">1 bina · 0 chiller free · 1 eşyalı · Profil: 3 kedi, araba var</p>
+    </div>
+    <div style="font-size: 12px; color: var(--text-secondary);">v10.0</div>
+  </div>
+
+  <div class="must-have-banner">
+    <i class="ti ti-shield-check" style="font-size: 16px;"></i>
+    <span><strong>Eleyici kriterler:</strong> Min 70 m² · Min 2 banyo · Pet allowance (3 kedi)</span>
+  </div>
+
+  <div class="map-container">
+    <div id="map"></div>
+    <div class="map-legend">
+      <div class="legend-item"><span class="legend-pin lp-work"></span>İş yeri</div>
+      <div class="legend-item"><span class="legend-pin lp-confirmed"></span>Teyitli bina</div>
+    </div>
+  </div>
+
+  <div class="building-card">
+    <div class="card-top">
+      <div style="flex: 1;">
+        <p class="card-name">#1 · The Point Tower<span class="tag-furnished"><i class="ti ti-sofa"></i>Eşyalı</span></p>
+        <p class="card-loc">Dubai Marina · 74 m² · 2 banyo (1+powder)</p>
+        <div class="price-block">
+          <div class="price-row">
+            <span class="price-label"><i class="ti ti-calendar"></i>Yıllık</span>
+            <span><span class="price-aed">90,000 AED</span><span class="price-usd">$24,506</span></span>
+          </div>
+          <div class="price-row">
+            <span class="price-label"><i class="ti ti-calendar-month"></i>Aylık</span>
+            <span><span class="price-aed">7,500 AED</span><span class="price-usd">$2,042</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="score-badge"><div class="score-num">22</div><div class="score-total">/ 35</div></div>
+    </div>
+
+    <div class="distance">
+      <div class="distance-row">
+        <span class="dist-label"><i class="ti ti-briefcase"></i>Mazaya BB1 (iş)</span>
+        <span class="dist-values">
+          <span class="dist-val"><i class="ti ti-walk"></i>~50 dk</span>
+          <span class="dist-val"><i class="ti ti-car"></i>~15 dk</span>
+        </span>
+      </div>
+      <div class="distance-row">
+        <span class="dist-label"><i class="ti ti-anchor"></i>Dubai Marina</span>
+        <span class="dist-values">
+          <span class="dist-val"><i class="ti ti-walk"></i>içinde</span>
+          <span class="dist-val"><i class="ti ti-car"></i>0 dk</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="crit-grid">
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-parking"></i>Otopark</div><div class="crit-value"><span>4/5</span><span class="conf conf-high">Yüksek</span></div></div>
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-paw"></i>Pet</div><div class="crit-value"><span>4/5</span><span class="conf conf-high">Yüksek</span></div></div>
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-bug"></i>Koku/böcek</div><div class="crit-value"><span>2/5</span><span class="conf conf-high">Yüksek</span></div></div>
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-package"></i>Kurye</div><div class="crit-value"><span>3/5</span><span class="conf conf-low">Düşük</span></div></div>
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-walk"></i>Canlılık</div><div class="crit-value"><span>5/5</span><span class="conf conf-high">Yüksek</span></div></div>
+      <div class="crit-cell"><div class="crit-label"><i class="ti ti-users"></i>Demografi</div><div class="crit-value"><span>4/5</span><span class="conf conf-med">Orta</span></div></div>
+    </div>
+
+    <div class="amenities">
+      <div class="amenities-header"><span><i class="ti ti-sparkles"></i> Olanaklar</span><span style="font-weight: 500;">2/5</span></div>
+      <div class="chips">
+        <span class="chip chip-no"><i class="ti ti-x"></i>Chiller Free</span>
+        <span class="chip chip-yes"><i class="ti ti-pool"></i>Pool</span>
+        <span class="chip chip-yes"><i class="ti ti-barbell"></i>GYM</span>
+      </div>
+    </div>
+
+    <div class="payment">
+      <span class="dist-label"><i class="ti ti-credit-card"></i>Ödeme</span>
+      <span style="font-weight: 500;">Belirtilmemiş <span style="font-size: 10px; color: var(--text-secondary); font-weight: 400;">acente ile teyit et</span></span>
+    </div>
+
+    <div class="flags">
+      <div class="flag flag-red"><i class="ti ti-alert-triangle"></i><span><strong>Karınca + drenaj kokusu:</strong> Binada karınca sorunu ve drenajlardan koku yorumu var. 3 kedi için risk.</span></div>
+      <div class="flag flag-red"><i class="ti ti-alert-triangle"></i><span><strong>Güvenlik personeli sorunu:</strong> Yorumlarda güvenlik personeli kaba ve nezaketsiz. Kurye girişini etkileyebilir.</span></div>
+      <div class="flag flag-red"><i class="ti ti-alert-triangle"></i><span><strong>Marina gece gürültüsü:</strong> Korna ve trafik sesi yorumu.</span></div>
+      <div class="flag flag-green"><i class="ti ti-check"></i><span><strong>Lokasyon mükemmel:</strong> 2 dk Tram, 3 dk JBR Beach, 9 dk Metro, yürüme mesafesinde Marina Walk.</span></div>
+      <div class="flag flag-green"><i class="ti ti-check"></i><span><strong>Pet-friendly bina (teyitli):</strong> Bayut onaylıyor.</span></div>
+      <div class="flag flag-green"><i class="ti ti-check"></i><span><strong>Marina ortalamasından %21 ucuz:</strong> Marina ortalaması 114k AED, bu 90k.</span></div>
+      <div class="flag flag-green"><i class="ti ti-check"></i><span><strong>5 yıl yaşamış sakin yorumu:</strong> Süper temiz, sürekli yenileniyor, sessiz ortam.</span></div>
+    </div>
+
+    <div class="verdict">
+      <strong>Önerim:</strong> Gidip görmeye değer ama dikkatli. Lokasyon ve fiyat iyi (Marina ortalamasının %21 altında). Ama karınca + drenaj kokusu 3 kedi için ciddi risk. Gezi sırasında mutfak/banyo drenajlarını kokla, balkonda karınca izi ara, güvenlikle konuş. Chiller free <strong>değil</strong> — yazın aylık ~1.500 AED chiller faturası. Marina'dan BB1'e Salik ~260 AED/ay ek.
+      <a class="link" href="https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-the-point-89191997.html" target="_blank"><i class="ti ti-external-link"></i> İlanı PropertyFinder'da aç</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const WORK = { lat: 25.1860, lng: 55.2603 };
+  const POINT_TOWER = { lat: 25.0843, lng: 55.1429 };
+
+  const map = L.map('map', { zoomControl: true, attributionControl: false }).setView([25.135, 55.20], 11);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { maxZoom: 19 }).addTo(map);
+
+  const workIcon = L.divIcon({ html: '<div class="pin work"><span>İŞ</span></div>', className: '', iconSize: [26, 26], iconAnchor: [13, 26] });
+  L.marker([WORK.lat, WORK.lng], { icon: workIcon }).addTo(map).bindPopup('<strong>Mazaya BB1/BB2</strong><br>Business Bay');
+
+  const buildingIcon = L.divIcon({ html: '<div class="pin confirmed"><span>1</span></div>', className: '', iconSize: [26, 26], iconAnchor: [13, 26] });
+  L.marker([POINT_TOWER.lat, POINT_TOWER.lng], { icon: buildingIcon }).addTo(map).bindPopup('<strong>The Point Tower</strong><br>Dubai Marina<br>90,000 AED · 22/35');
+
+  setTimeout(() => map.fitBounds([[WORK.lat, WORK.lng], [POINT_TOWER.lat, POINT_TOWER.lng]], { padding: [40, 40] }), 200);
+</script>
+</body>
+</html>

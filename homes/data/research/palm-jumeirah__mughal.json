@@ -1,0 +1,188 @@
+{
+  "building_name": "Mughal",
+  "community": "Palm Jumeirah",
+  "fetched_at": "2026-06-12T11:50:52Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html",
+    "websearch_queries": [
+      "\"Mughal\" Palm Jumeirah review smell pest cockroach mold",
+      "\"Mughal\" reddit dubai apartment review",
+      "\"Mughal\" dubai expat forum review",
+      "\"Mughal\" \"site:youtube.com\" tour review",
+      "\"Mughal\" Palm Jumeirah maintenance management complaint",
+      "\"Mughal\" dubai living tenant review pros cons",
+      "\"Mughal\" Palm Jumeirah parking elevator noise",
+      "\"Mughal\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.9,
+    "count": 1
+  },
+  "pf_breakdown": {
+    "maintenance": 5.0,
+    "staff_security": 5.0,
+    "gym_pool": 4.0,
+    "child_friendly": 5.0,
+    "peace_and_quiet": 5.0,
+    "traffic_accessibility": 5.0,
+    "guest_parking": 5.0
+  },
+  "recommendation": "Mughal, Palm Jumeirah'daki Grandeur Residences projesinin iki bloğundan biri (diğeri Maurya). Taj otel grubunun hizmet verdiği, Hindistan saraylarından esinlenen ultra-lüks bir bina. Sakin yorumu çok az ama olan tek detaylı yorum çok olumlu: 'İki yıldır oturuyorum, havuz 7/24 açık, plaja özel giriş, spor salonu, sauna ve binanın içinde market var. Bakım olağanüstü, ekip en üst düzeyde hizmet veriyor. Yakındaki Zabeel Saray oteli bar ve restoran imkânı sunuyor, sahil yolu koşu ve yürüyüş için harika.' Palm Jumeirah'ın genel havası da prestijli, temiz plajlar, sakin ve premium olarak tarif ediliyor.\n\nEn büyük risk kedi/köpek konusu: kaynaklar çelişiyor. Bazı kaynaklar Grandeur Residences'ta (özellikle Maurya bloğunda) hayvan kabul edilmediğini söylüyor, bazı ilanlar ise hayvan dostu yazıyor. 3 kedi için bu durum mutlaka bina yönetimine yazılı olarak teyit ettirilmeli — net cevap alınmadan ilerlenmemeli.\n",
+  "overall_assessment": "Mughal (Grandeur Residences), ETA Star Property Developers tarafından geliştirilen, Taj otel grubunun hizmet verdiği ultra-lüks bir Palm Jumeirah binası.  Bakım, güvenlik ve aile dostuluğu puanları çok yüksek (PF tek yorumda 4. 9/5, bakım 5/5), bina içinde 7/24 havuz, özel plaj, sauna, spor salonu ve market var — koku/böcek şikâyetine dair hiçbir kayıt bulunamadı.",
+  "developer": "ETA Star Property Developers",
+  "year_completed": 2014,
+  "developer_year": "ETA Star Property Developers. Tamamlanma yılı kaynaklar arasında farklı: FazWaz 'Nisan 2014', fäm Properties 'Q3 2012' diyor (muhtemelen farklı fazlar/bloklar). Taj otel grubu hizmet veriyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Guest Parking: 5.0/5 (PF kategori dağılımı)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "For the Mughal block specifically... features include valet parking and one allocated parking.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/palm-jumeirah/grandeur-residences/the-grandeur-residences-mughal"
+        },
+        {
+          "quote": "Basement parking; those travelling on their own vehicles will readily find parking spaces.",
+          "source": "https://www.bayut.com/area-guides/the-grandeur-residences/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Multiple sources indicate that pets are not allowed at Grandeur Residences. However, some listings mention pet-friendly policies. Pets are not allowed in Maurya block.",
+          "source": "https://www.bayut.com/buildings/maurya/"
+        },
+        {
+          "quote": "Conflicting pet policy across sources — best to contact property directly to clarify.",
+          "source": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/palm-jumeirah/grandeur-residences/the-grandeur-residences-mughal"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The maintenance is exceptional and the services provided by the team are at the highest level.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "Maintenance: 5.0/5 (PF kategori dağılımı); koku/böcek/küf şikâyeti hiçbir kaynakta bulunamadı.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "The area is well maintained, the beaches are clean and peaceful.",
+          "source": "https://www.bayut.com/area-guides/the-grandeur-residences/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Staff/Security: 5.0/5; services provided by the team are at the highest level (Taj otel hizmetli bina).",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "Local grocery store inside the building.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "Serviced by Taj Hotels & Resorts; spa, fine-dining ve resepsiyon hizmetleri (Taj Exotica).",
+          "source": "https://www.bayut.com/area-guides/the-grandeur-residences/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It can feel a bit isolated compared to the more lively areas of the city... not for hustle, buzz or affordability.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "The promenade near by is a great place for jogging and walking; nearby Zabeel Saray hotel provides access to bars and restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "The Pointe mall nearby with over 70 shops, restaurants and leisure options within easy reach.",
+          "source": "https://famproperties.com/palm-jumeirah-dubai/taj-grandeur-residence/mughal"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Palm Jumeirah is a place you live if you only prefer premium living, the one percent.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "Well maintained, secure, and perfect for families as well as professionals.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+        },
+        {
+          "quote": "Luxury residential, freehold; starting price AED 4.3M (üst gelir profili).",
+          "source": "https://famproperties.com/palm-jumeirah-dubai/taj-grandeur-residence/mughal"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kedi/köpek politikası çelişkili — teyit şart",
+      "body": "Kaynaklar çelişiyor: bazıları Grandeur Residences'ta (özellikle Maurya bloğu) hayvan yasak diyor, bazı ilanlar hayvan dostu yazıyor. 3 kedi için kritik — bina yönetiminden yazılı teyit alınmadan ilerlenmemeli.",
+      "source_url": "https://www.fazwaz.ae/projects/united-arab-emirates/dubai/palm-jumeirah/grandeur-residences/the-grandeur-residences-mughal"
+    },
+    {
+      "kind": "red",
+      "title": "Ulaşım araba/taksiye bağımlı",
+      "body": "Metro yok, monoray ve özel araçla bağlantı; giriş noktalarında zirve saatlerde trafik. İş yeri JLT'ye (Mazaya BB1) günlük gidiş-gelişte dikkate alınmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+    },
+    {
+      "kind": "green",
+      "title": "Olağanüstü bakım + bina içi olanaklar",
+      "body": "Tek detaylı sakin yorumu: 7/24 havuz, özel plaj girişi, spor salonu, sauna, bina içi market, en üst düzey hizmet. Bakım ve güvenlik PF'de 5/5. Koku/böcek şikâyeti hiçbir kaynakta yok.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/palm-jumeirah-mughal.html"
+    },
+    {
+      "kind": "green",
+      "title": "Taj otel hizmetli, prestijli bina",
+      "body": "ETA Star geliştirmesi (~2012-2014), Taj Hotels & Resorts hizmet veriyor. Spa, fine-dining, sahil yolu promenadı, The Pointe (70+ mağaza) yakın.",
+      "source_url": "https://www.bayut.com/area-guides/the-grandeur-residences/"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.343,
+    "scores_mean": 4.0,
+    "pf_mean": 4.857,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 1,
+    "pf_review_count": 1,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.34 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓ | evidence=1 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

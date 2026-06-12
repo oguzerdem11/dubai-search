@@ -1,0 +1,167 @@
+{
+  "building_name": "Bluebell Residence",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:38:41Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html",
+    "websearch_queries": [
+      "\"Bluebell Residence\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Bluebell Residence\" reddit dubai apartment review",
+      "\"Bluebell Residence\" dubai expat forum review",
+      "\"Bluebell Residence\" \"site:youtube.com\" tour review",
+      "\"Bluebell Residence\" Jumeirah Village Circle maintenance management complaint",
+      "\"Bluebell Residence\" dubai living tenant review pros cons",
+      "\"Bluebell Residence\" Jumeirah Village Circle parking elevator noise",
+      "\"Bluebell Residence\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bluebell Residence, JVC District 11'de yer alan, Haziran 2023'te tamamlanmış 14 katlı yeni bir bina. Geliştiricisi The Family Group. Bina çok yeni olduğu için PropertyFinder yorum sayfasında binaya özel puan yok (6 yorum var ama hepsi bina değil bölge/JVC geneli hakkında). Yani sakinlerin bina içi deneyimine (asansör, bakım, böcek, koku) dair doğrulanmış birinci el yorum bulunamadı — bu binayı 'kanıtsız' kategoride bırakıyor.\n\nBölge (JVC) hakkında sakinler genel olarak olumlu: sakin, yeşil, yürünebilir, kedi/köpek dostu parklar, içinde Circle Mall ve bol market/kafe var, her şey elinizin altında. En sık şikayet ise giriş-çıkışlarda yoğun saatlerde trafik ve süregelen inşaat gürültüsü; bir sakin 'kiralar çok arttı, daireler kiraya göre çok küçük, taşınmayı düşünüyorum' diyor. Toplu taşıma zayıf, araba şart.\n\nBina iki bodrum katı otoparka sahip; havuz, spor salonu, sauna gibi olanaklar listeleniyor (çoğunlukla tatil-kiralama operatörlerinin tanıtımından). Pet (kedi/köpek) politikası daire sahibine göre değişiyor: bazı birimler izin vermiyor, bazıları ek ücretsiz izin veriyor — net bir bina kuralı doğrulanamadı, kiralamadan önce bina yönetimine teyit ettirilmeli. Yeni bina avantajı (henüz böcek/koku şikayeti yok) ile yorum yokluğu (riskleri öngöremiyoruz) birlikte değerlendirilmeli.",
+  "overall_assessment": "Yeni (2023) ve fiziksel olarak temiz olması beklenen bir bina, ama binaya özel doğrulanmış sakin yorumu yok — değerlendirme büyük ölçüde JVC bölge genel sinyaline ve geliştirici/yapı bilgisine dayanıyor. JVC sakin, yeşil ve hizmet açısından zengin; başlıca dezavantaj trafik, inşaat ve toplu taşıma eksikliği. Pet politikası birime göre değiştiği için mutlaka teyit gerekir. Gezi sırasında otopark/koku/asansör birinci elden kontrol edilmeli.",
+  "developer": "The Family Group Ltd",
+  "year_completed": 2023,
+  "developer_year": "The Family Group Ltd (2023, Haziran)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "two basement levels which are used for parking",
+          "source": "https://propsearch.ae/dubai/bluebell-residence"
+        },
+        {
+          "quote": "BlueBell Residence offers underground parking with dedicated parking spaces for residents and visitors. The substructure contains two basement levels which are used for parking.",
+          "source": "https://dubricks.com/project/bluebell-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Frank Porter - Bluebell Residence JVC does not allow pets. However, pets are allowed on request at other Bluebell Residences JVC properties with no extra charges.",
+          "source": "https://www.booking.com/hotel/ae/frank-porter-bluebell-residence-jvc.en-gb.html"
+        },
+        {
+          "quote": "loads of dog-friendly spots ... There’s a park almost every kilometre",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Completion: The project was completed by June 2023 (yeni bina, doğrulanmış böcek/koku şikayeti bulunamadı)",
+          "source": "https://propsearch.ae/dubai/bluebell-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There’s always something going on, but it never feels too busy ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+        },
+        {
+          "quote": "You’ll find a wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood ... some of which are calm and peaceful, making them ideal for families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni bina (2023)",
+      "body": "Haziran 2023'te tamamlandı; The Family Group tarafından yapıldı. Eski binalardaki yıpranma/böcek/koku sorunlarının henüz raporlanmadığı yeni bir yapı.",
+      "source_url": "https://propsearch.ae/dubai/bluebell-residence"
+    },
+    {
+      "kind": "green",
+      "title": "Kapalı otopark (2 bodrum kat)",
+      "body": "Bina iki bodrum katını otopark olarak kullanıyor; sakinler ve ziyaretçiler için ayrılmış park alanları var.",
+      "source_url": "https://dubricks.com/project/bluebell-residence"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel doğrulanmış yorum yok",
+      "body": "PropertyFinder'da 6 yorum var ama hepsi JVC bölgesi geneli hakkında — binanın içi (asansör, bakım, koku, böcek) hakkında birinci el sakin yorumu bulunamadı. Riskler öngörülemiyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+    },
+    {
+      "kind": "red",
+      "title": "Pet politikası birime göre değişiyor",
+      "body": "Bazı birimler kedi/köpek kabul etmiyor, bazıları ek ücretsiz izin veriyor. Net bina kuralı doğrulanamadı — kiralamadan önce bina yönetimine teyit ettirilmeli.",
+      "source_url": "https://www.booking.com/hotel/ae/frank-porter-bluebell-residence-jvc.en-gb.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC trafik ve toplu taşıma",
+      "body": "Sakinler yoğun saatlerde giriş-çıkış trafiğinden ve toplu taşıma eksikliğinden şikayetçi; araba şart. Süregelen inşaat gürültüsü de var.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-bluebell-residence.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.067861557006836,
+    "lng": 55.210147857666016
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/the-family-group-ltd\">The Family Group Ltd</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/bluebell-residence",
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 3.8,
+    "scores_mean": 3.8,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.80 → ORTA-IYI | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "building_name": "Al Majara 1",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:06:45Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html",
+    "websearch_queries": [
+      "\"Al Majara 1\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Majara 1\" reddit dubai apartment review",
+      "\"Al Majara 1\" dubai expat forum review",
+      "\"Al Majara 1\" \"site:youtube.com\" tour review",
+      "\"Al Majara 1\" Dubai Marina maintenance management complaint",
+      "\"Al Majara 1\" dubai living tenant review pros cons",
+      "\"Al Majara 1\" Dubai Marina parking elevator noise",
+      "\"Al Majara 1\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.3,
+    "count": 10
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Al Majara 1, Emaar'ın yaptığı, Dubai Marina'nın eski ama saygın binalarından biri (2005, 35 katlı, beş kuleli bir kompleksin parçası). Sakinler konumu ve yapı kalitesini çok övüyor: Marina yürüyüş yoluna ve metroya çok yakın, gym (spor salonu) bölgenin en iyilerinden, havuz ve güvenlik iyi. PropertyFinder yorum sitesinde 10 değerlendirmeyle 4.3/5, ayrı bir yorum sitesinde (FlatReviews) 7 değerlendirmeyle 3.9/5 puan almış.\n\nAncak iki ciddi uyarı var. Birincisi otopark: birden fazla sakin otoparkın kötü tasarlandığından şikayetçi. Daireye verilen iki park yeri arka arkaya (tandem) ve dar; biri tehlikeli bir kazan/vana yapısının yanına denk geliyor, büyük araçlar sığmıyor ve Emaar yer değişikliğine izin vermiyor. Misafir otoparkı da çoğu zaman dolu. İkincisi temizlik/nem: bir sakin 'çok tuhaf bir karınca sorunu' yaşadığını, başka biri çamaşır odası yakınında açıklanamayan nem (rutubet) olduğunu yazmış. Eski bina olduğu için dairelerde düzenli bakım (eski borular, sızıntı) beklenmeli.\n\nBina kedi/köpek izinli (Emaar kompleksi ekstra ücret almıyor, Dubai Belediyesi kuralları geçerli). Resepsiyon ve güvenlik personeli güler yüzlü diye övülüyor. 1 yatak odalı dairelerde tek banyo olması, aileler için zorlayıcı olabilir. Alt katlarda yakındaki Yat Kulübü'nden gece gürültüsü geliyor (gece yarısı kesiliyor), 20. kat üstü rahat.",
+  "overall_assessment": "Al Majara 1, mükemmel Marina konumu, sağlam Emaar yapı kalitesi ve iyi olanaklara (havuz, kaliteli spor salonu, sauna, jakuzi) sahip eski ama saygın bir bina; kedi/köpek izinli ve resepsiyon/güvenlik güler yüzlü. Buna karşılık kötü tasarlanmış dar/tandem otopark, alt katlarda Yat Kulübü gürültüsü, karınca ve nem şikayetleri ile binanın yaşına bağlı bakım ihtiyacı ciddi dezavantajlar; otopark ve böcek/nem konuları gezi sırasında mutlaka yerinde kontrol edilmeli.",
+  "developer": "Emaar Properties",
+  "year_completed": 2005,
+  "developer_year": "Emaar Properties (2005) — 2003'te başlatıldı, yaklaşık 3 yılda tamamlandı, 35 katlı, beş kuleli Al Majara kompleksinin parçası.",
+  "scores": {
+    "parking": {
+      "val": 2,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "No one expects such a poor parking space for both residents and guest from EMAAR apartment with this rental fee. The two parking spaces assigned for my family are very inconvenient and stressful because they're placed back and forth next to a dangerous boiler valve structure. It is obviously narrow rather than any other parking spaces. If your car is a big SUV, you have to change your car.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        },
+        {
+          "quote": "Tandem parking setup criticized: 2 parking slots for the 3 bedrooms are positioned one behind the other; Guest parking frequently full.",
+          "source": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+        },
+        {
+          "quote": "Most towers include one allocated space; visitor parking is paid and limited.",
+          "source": "https://www.lived.ae/property/al-majara-1"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed at Al Majara by EMAAR with no extra charges. Al Majara complex is a pet-friendly development, though residents should adhere to Dubai Municipality's regulations.",
+          "source": "https://www.bayut.com/buildings/al-majara-dubai-marina/"
+        },
+        {
+          "quote": "Al Majara by EMAAR is a pet-friendly development; pets allowed with no extra charges.",
+          "source": "https://www.booking.com/hotel/ae/guesta-al-majara-by-emaar-dubai-marina.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "One resident reported a very strange ant problem in their unit, requiring constant food management and use of central garbage chutes.",
+          "source": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+        },
+        {
+          "quote": "Damp issues reported: unexplained damp near the laundry room; one resident noted old pipes requiring tenant-arranged repairs; leaky bathroom roof documented in one unit.",
+          "source": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+        },
+        {
+          "quote": "Since it's one of the oldest buildings in Dubai Marina area, please expect regular maintenance in your apartment which is okay.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Concierge and guest services in high-end lobby; Security with 24-hour CCTV monitoring; multiple high-speed elevators plus service elevator.",
+          "source": "https://www.bayut.com/buildings/al-majara-1/"
+        },
+        {
+          "quote": "Very friendly concierge and security praised by residents; excellent security standards noted.",
+          "source": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+        },
+        {
+          "quote": "building management and security are very professional and friendly.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour. This community has great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        },
+        {
+          "quote": "Building is very close to Dubai Metro, Marina walk and Dubai Marina mall.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        },
+        {
+          "quote": "Direct access to Marina Walk, close to Metro and Marina Tram, within walking distance to The Beach and JBR.",
+          "source": "https://www.bayut.com/buildings/al-majara-dubai-marina/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe which adds to unique touch. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Kötü tasarlanmış otopark",
+      "body": "Daireye verilen iki park yeri arka arkaya (tandem) ve dar; biri tehlikeli bir kazan/vana yapısının yanında. Büyük araçlar (SUV) sığmıyor, Emaar yer değişikliğine izin vermiyor. Misafir otoparkı sık sık dolu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+    },
+    {
+      "kind": "red",
+      "title": "Karınca ve nem şikayeti",
+      "body": "Bir sakin 'çok tuhaf bir karınca sorunu' yaşadığını, başka biri çamaşır odası yakınında açıklanamayan nem (rutubet) ve banyoda sızıntı olduğunu yazmış. Eski borular bazı dairelerde değişim gerektiriyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Alt katlarda gece gürültüsü",
+      "body": "Yakındaki Yat Kulübü'nden alt katlara gece gürültüsü geliyor (en gürültülü Salı/Perşembe, gece yarısı kesiliyor). 20. kat üstünde rahatlıyor.",
+      "source_url": "https://flatreviews.com/dubai/reviews/1836/al-majara-towers-resident-reviews"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Emaar kompleksi kedi/köpek izinli, ekstra ücret almıyor. Dubai Belediyesi kuralları (mikroçip, aşı) geçerli.",
+      "source_url": "https://www.bayut.com/buildings/al-majara-dubai-marina/"
+    },
+    {
+      "kind": "green",
+      "title": "Sağlam Emaar yapı kalitesi ve iyi olanaklar",
+      "body": "Sakinler orijinal yapı kalitesini ve daire planlarını övüyor; spor salonu bölgenin en iyilerinden, havuz/sauna/jakuzi mevcut. Resepsiyon ve güvenlik güler yüzlü ve profesyonel.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-1.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.074167251586914,
+    "lng": 55.137779235839844
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.833,
+    "scores_mean": 3.833,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 16,
+    "pf_review_count": 10,
+    "high_conf_count": 3,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

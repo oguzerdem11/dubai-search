@@ -1,0 +1,213 @@
+{
+  "building_name": "MAG 218",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:12:56Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html",
+    "websearch_queries": [
+      "\"MAG 218\" Dubai Marina review smell pest cockroach mold",
+      "\"MAG 218\" reddit dubai apartment review",
+      "\"MAG 218\" dubai expat forum review",
+      "\"MAG 218\" \"site:youtube.com\" tour review",
+      "\"MAG 218\" Dubai Marina maintenance management complaint",
+      "\"MAG 218\" dubai living tenant review pros cons",
+      "\"MAG 218\" Dubai Marina parking elevator noise",
+      "\"MAG 218\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.1,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "MAG 218, 2010 yapımı 66 katlı bir kule olmasına rağmen sakinler 'yeni gibi, modern ve yenilenmiş' diyor. PropertyFinder yorum sitesinde 12 değerlendirmeyle 4.1/5 puan alıyor; son yorumlar bina yönetimini ve güvenlik/bakım ekibini çok övüyor ('efsane personel', 'hızlı yanıt', 'misafir otoparkında yardımcı oluyorlar'). Havuz bölgenin en büyüklerinden (25 metre), spor salonu geniş, mini sinema ve çocuk oyun odası gibi olanaklar var. Konum çok güçlü: tramvaya 2 dakika yürüme, Marina'nın trafiğine girmeden ana yola çıkış. Daireler Marina ortalamasına göre oldukça geniş.\n\nDikkat edilmesi gereken noktalar daha çok eski yorumlardan (2014-2016) geliyor: bir sakin taşındıktan sonra 'finiş, drenaj ve su basıncı' sorunları yaşadığını yazmış; başka yorumlar otopark temizliği, ikinci araçlar yüzünden misafir otoparkı sıkışıklığı ve çevredeki inşaat gürültüsünden (özellikle alçak katlarda) şikayet etmiş. Ayrıca eski bir yorum güvenlik personelinin Asyalı sakinlere karşı ayrımcı tavrından bahsetmiş — son yorumlarda bu tekrarlanmıyor.\n\nÖnemli bir çelişki kedi/köpek konusunda: bina genel olarak kedi/köpek izinli (yorumlarda 'genç çiftler, aileler ve evcil hayvanlar' karışımı deniyor) ama eski bir yorum 'çocuklar ve evcil hayvanlar havuz/spor salonu gibi ortak alanlara giremiyor' diyor. Bu kuralın hâlâ geçerli olup olmadığını gezide bina yönetimine teyit ettirmek şart. Aktif hamamböceği/küf/koku şikayeti yok; tek olumsuz sinyal eski drenaj yorumu.",
+  "overall_assessment": "MAG 218 Marina'nın bakımı iyi yapılmış, geniş daireli, olanakları güçlü ve konumu çok avantajlı (tramvaya 2 dk, Marina trafiğine girmeden çıkış) bir kulesi. Son sakin yorumları yönetimi ve personeli övüyor, havuz/spor salonu bölgenin en iyilerinden. Olumsuzluklar daha çok eski yorumlardan: bir kez bahsedilen drenaj/su basıncı finiş sorunu, eski inşaat gürültüsü ve ortak alan kullanımıyla ilgili kısıtlamalar. Kedi/köpek izni var ama ortak alan kullanım kuralı gezide teyit edilmeli. Aktif koku/böcek kanıtı yok — genel olarak güçlü aday.",
+  "developer": "MAG",
+  "year_completed": 2010,
+  "developer_year": "MAG",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The tower has seven parking levels with a total of 572 parking spaces, which is more than the number of residential units.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-mag-218"
+        },
+        {
+          "quote": "The staff are super helpful and even sort you out with guest parking when you're in a pinch.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "lack of guest parking and too many people having second cars",
+          "source": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pets are allowed in MAG 218.",
+          "source": "https://www.bayut.com/buildings/mag-218/"
+        },
+        {
+          "quote": "Great mix of residents—mostly young couples, families, and pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Children and pets are not allowed in any of the common areas of the building like the gym and the pool.",
+          "source": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Building is in a very good condition, freshly renovated. The maintenance is super.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Once you move in you start facing troubles with the finishing, drains, water pressure",
+          "source": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+        },
+        {
+          "quote": "Amazing building with great maintenance, facilities and location.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The staff (security/maintenance) are legends; they're super helpful.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Ground floor retail with pharmacy, salons, supermarket, restaurants; manned security/maintenance presence.",
+          "source": "https://propsearch.ae/dubai/mag-218-tower"
+        },
+        {
+          "quote": "The facilities are good and the on site team very efficient.",
+          "source": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "2-minute walk to the Tram (connects to Metro) and the bus stop is right there. Groceries, clinics, pharmacies, salons all a 1-2 minute walk away.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Dubai Marina is a lively and vibrant place to live... Marina Walk has plenty of places to eat, drink and spend time.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Right next to Dubai Tram with Marina Walk only a couple of minutes away; easy access to Sheikh Zayed Road.",
+          "source": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Great mix of residents—mostly young couples, families, and pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "Family building. Huge units.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+        },
+        {
+          "quote": "The community is very diverse with residents from all over the globe; highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-mag-218"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yenilenmiş, bakımı çok iyi",
+      "body": "2010 yapımı olmasına rağmen son sakinler binayı 'yeni gibi, taze yenilenmiş' diye tarif ediyor; yönetim ve bakım ekibi şikayetlere hızlı yanıt veriyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+    },
+    {
+      "kind": "green",
+      "title": "Bölgenin en iyi olanakları",
+      "body": "25 metrelik havuz (Marina'nın en büyüklerinden), geniş spor salonu, mini sinema, çocuk oyun odası, masa tenisi. Tramvaya 2 dakika yürüme.",
+      "source_url": "https://www.bayut.com/buildings/mag-218/"
+    },
+    {
+      "kind": "green",
+      "title": "Bol otopark",
+      "body": "7 otopark katında 572 araçlık yer — daire sayısından (555) fazla; personel misafir otoparkına yardımcı oluyor.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-mag-218"
+    },
+    {
+      "kind": "red",
+      "title": "Eski drenaj/su basıncı şikayeti",
+      "body": "2015 tarihli bir sakin yorumu taşındıktan sonra 'finiş, drenaj ve su basıncı' sorunları yaşadığını yazmış. Tekil ve eski; gezide su basıncı ve giderleri kontrol et.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "Ortak alan evcil hayvan kısıtlaması (teyit gerek)",
+      "body": "Bina kedi/köpek izinli ama eski bir yorum 'evcil hayvanlar havuz/spor salonu gibi ortak alanlara giremiyor' diyor. Kuralın güncelliğini bina yönetimine teyit ettir.",
+      "source_url": "https://flatreviews.com/dubai/reviews/3431/mag-218-tower-resident-reviews"
+    },
+    {
+      "kind": "red",
+      "title": "İnşaat gürültüsü (alçak katlar)",
+      "body": "Eski yorumlar çevredeki inşaat gürültüsünden bahsetmiş; özellikle alçak katlarda hissediliyor. Yüksek kat tercih et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-mag-218.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.087926864624023,
+    "lng": 55.14922332763672
+  },
+  "auto_segment": {
+    "segment": "ZAYIF",
+    "aggregate": 4.167,
+    "scores_mean": 4.167,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.17 → GUCLU | smell=4 + smell red flag → cap ORTA | 2 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "developer_evidence": ", the freehold project was developed by MAG Group. Residents enjoy quick access to",
+  "developer_source": "bayut_buildings_article",
+  "developer_source_url": "https://www.bayut.com/buildings/mag-218/",
+  "verified_dev_year": true,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.805227Z"
+}

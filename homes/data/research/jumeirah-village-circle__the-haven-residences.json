@@ -1,0 +1,148 @@
+{
+  "building_name": "The Haven Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:32:00Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html",
+    "websearch_queries": [
+      "\"The Haven Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"The Haven Residences\" reddit dubai apartment review",
+      "\"The Haven Residences\" dubai expat forum review",
+      "\"The Haven Residences\" \"site:youtube.com\" tour review",
+      "\"The Haven Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"The Haven Residences\" dubai living tenant review pros cons",
+      "\"The Haven Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"The Haven Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "The Haven Residences, Jumeirah Village Circle (JVC) bölgesinde Metrical Development tarafından yapılmış küçük ölçekli (6 katlı, yaklaşık 161 daireli) bir bina. Sakinler ve kiracılar binanın kendisinden genel olarak çok memnun: emlak sitelerindeki yorumlar 'kalite harika ve bina çok temiz', 'havuz alanı çok dinlendirici', 'spor salonunda ihtiyacın olan her şey var', 'sessiz ama merkezi konum' diyor. Yorum puanları çoğunlukla yüksek (5/5, 4.8/5, 4.4/5), sadece bir-iki düşük puan (2.8/5) var.\n\nBölge olarak JVC sakinleri çok olumlu: bol park, yeşil alan, yürünebilir sokaklar, kedi/köpek dostu ortam, Circle Mall ve bolca market/kafe içeride. En çok şikayet edilen konu giriş-çıkışlarda yoğun saatlerdeki trafik ve süregelen inşaat gürültüsü; bazı sakinler kiraların hızla pahalılaştığını söylüyor.\n\nKoku, böcek, küf, drenaj veya hamamböceği ile ilgili HİÇBİR olumsuz kayıt bulunamadı — tam tersine bina 'çok temiz' olarak anılıyor; yine de bu konuda az sayıda bağımsız kaynak olduğu için gezide bizzat kontrol şart. Bina küçük ve butik olduğu için resepsiyon/concierge ve otopark gibi konularda binaya özel doğrulanmış kanıt bulunamadı; bunları emlakçıya ve bina yönetimine teyit ettirin. İş yeri Mazaya BB1 (JLT) JVC'ye yakın değil — mesafeyi ayrıca hesaplatın.",
+  "overall_assessment": "JVC'deki The Haven Residences, kiracı yorumları temizlik, kalite ve sessizlik açısından olumlu olan butik bir bina; olumsuz koku/böcek sinyali yok ama binaya özel kanıt sayısı sınırlı, bölgenin tek belirgin dezavantajı giriş-çıkış trafiği ve inşaat yoğunluğu. Otopark, resepsiyon ve pet politikası binaya özel olarak gezi sırasında teyit edilmeli.",
+  "developer": "Metrical Development",
+  "year_completed": 2022,
+  "developer_year": "Metrical Development (yaklaşık 2022, emlak sitesi 'yaklaşık 4 yaşında' diyor; bazı kaynaklar 2017 yazıyor — çelişkili, gezide teyit edin)",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Lots of parks, supermarkets... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        },
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... the pet-friendly perks.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The quality of the building is amazing and very clean.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-the-haven-residences.html"
+        },
+        {
+          "quote": "Koku/böcek/küf/drenaj ile ilgili hiçbir olumsuz yorum bulunamadı (PF + Bayut + arama taraması).",
+          "source": "https://www.bayut.com/to-rent/property/dubai/jumeirah-village-circle-jvc/jvc-district-10/the-haven-residences/"
+        }
+      ]
+    },
+    "courier": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        },
+        {
+          "quote": "Self-contained... shops, cafés, and recreational facilities, all within the neighborhood.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        },
+        {
+          "quote": "Super quiet location and yet centrally located.",
+          "source": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-the-haven-residences.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        },
+        {
+          "quote": "Calm and peaceful... great place to live... ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Temiz ve kaliteli bina",
+      "body": "Kiracı yorumları binayı 'çok temiz', 'kalite harika', 'işçilik çok iyi' olarak tanımlıyor; emlak sitesi puanları çoğunlukla yüksek (5/5, 4.8/5).",
+      "source_url": "https://www.propertyfinder.ae/en/rent/dubai/apartments-for-rent-jumeirah-village-circle-the-haven-residences.html"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC bölgesi bol park, yürüyüş yolu ve köpek dostu alanlarıyla biliniyor; sakinler 'çok sayıda evcil hayvan' görüldüğünü söylüyor. Binaya özel pet politikası gezide teyit edilmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Giriş-çıkış trafiği ve inşaat",
+      "body": "Birçok JVC sakini yoğun saatlerde giriş-çıkış noktalarında ağır trafikten ve süregelen inşaat gürültüsünden şikayetçi; bir sakin bu yüzden taşınmayı planladığını yazıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-the-haven-residences.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

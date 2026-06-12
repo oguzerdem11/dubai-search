@@ -1,0 +1,181 @@
+{
+  "building_name": "Marina Gate 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T20:09:49Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html",
+    "websearch_queries": [
+      "\"Marina Gate 2\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Gate 2\" reddit dubai apartment review",
+      "\"Marina Gate 2\" dubai expat forum review",
+      "\"Marina Gate 2\" \"site:youtube.com\" tour review",
+      "\"Marina Gate 2\" Dubai Marina maintenance management complaint",
+      "\"Marina Gate 2\" dubai living tenant review pros cons",
+      "\"Marina Gate 2\" Dubai Marina parking elevator noise",
+      "\"Marina Gate 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Marina Gate 2, Select Group'un yaptığı 2019 tamamlanmış 64 katlı premium bir kule (535 daire). Marina Gate kompleksinin üç kulesinden biri ve Dubai Marina'nın en bakımlı, en yeni binalarından sayılıyor. PropertyFinder'da binaya özel 6 değerlendirme var ama yazılan yorumlar daha çok genel Dubai Marina bölgesi hakkında: sakinler bölgenin çok canlı, yürünebilir, deniz kenarı yaşamı sunduğunu, restoran/kafe bolluğunu övüyor; tek ortak şikayet trafik ve tatil sezonunda (Kasım-Şubat) aşırı kalabalık.\n\nKule bazında ciddi bir olumsuzluk bulunamadı. Koku, böcek, hamamböceği, küf veya drenaj şikayetine dair binaya özel hiçbir kayıt çıkmadı — bu yenilik (2019) ve premium yönetim için iyi işaret, ama 'kanıt yok' demek 'sorun yok' garantisi değil; Dubai Marina'da genel hamamböceği riski her binada vardır, gezide kontrol şart. Bina kedi/köpek izinli görünüyor (Bayut: 'Marina Gate 2 allows pets'), ancak başka bir kaynak komplekste pet kabulünün 'sıkı kurallara' tabi olduğunu söylüyor — 3 kedi için yönetime bizzat teyit ettirilmeli.\n\nGüçlü yanlar: kapalı otopark + 500'den fazla ziyaretçi yeri (valet ve elektrikli araç şarjı dahil), 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera, dokuz asansör + servis asansörü, çift katlı spor salonu (buhar/sauna), sonsuzluk havuzu, çocuk havuzu ve basketbol sahası. Demografi karışık ve seçkin (genç profesyoneller + aileler). Genel olarak güçlü bir aday — gezide pet kuralını ve mutfak/banyo drenajını kokla.",
+  "overall_assessment": "Marina Gate 2, Dubai Marina'nın yeni (2019) ve premium kulelerinden; Select Group yapımı, 64 kat, 535 daire. Binaya özel koku/böcek/küf şikayeti bulunmadı, otopark ve resepsiyon olanakları güçlü, demografi karışık ve canlı. Tek ciddi belirsizlik pet politikasının kompleks genelinde 'sıkı' olabilmesi — 3 kedi için yönetime teyit gerekir. Genel kalite yüksek, güçlü aday.",
+  "scores": {
+    "parking": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "covered parking plus over 500 spots for visitor parking",
+          "source": "https://www.bayut.com/buildings/marina-gate-2/"
+        },
+        {
+          "quote": "Parking in Marina Gate isn't a hassle for residents as there is an expansive ground which can accommodate around 500 vehicles... GreenParking facility... valet services as well as EV charging stations",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        },
+        {
+          "quote": "secure residential parking and ample guest parking",
+          "source": "https://www.select-group.ae/developments/the-residences-at-marina-gate-ii"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Dubai Marina Gate 2 allows pets.",
+          "source": "https://www.bayut.com/buildings/marina-gate-2/"
+        },
+        {
+          "quote": "Marina Gate has strict policies for allowing pets into the premise.",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "No building-specific smell, pest, cockroach or mold complaints found across PF reviews, Bayut and search; building completed 2019 with on-site maintenance.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html"
+        },
+        {
+          "quote": "24-hour security, CCTV surveillance and on-site maintenance",
+          "source": "https://www.bayut.com/buildings/marina-gate-2/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Round-the-clock concierge services are offered, along with 24-hour security, CCTV surveillance and on-site maintenance",
+          "source": "https://www.bayut.com/buildings/marina-gate-2/"
+        },
+        {
+          "quote": "24/7 concierge services and CCTV",
+          "source": "https://www.select-group.ae/developments/the-residences-at-marina-gate-ii"
+        },
+        {
+          "quote": "Residents are offered 24-hour concierge services in Marina Gate.",
+          "source": "https://www.bayut.com/buildings/marina-gate/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour. This community has great restaurants across all cuisines.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle. The buzz of the neighbourhood is great.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html"
+        },
+        {
+          "quote": "535 premium units... half-floor penthouses, waterfront podium villas, and 1 full-floor penthouse",
+          "source": "https://www.select-group.ae/developments/the-residences-at-marina-gate-ii"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve premium kule (2019, Select Group)",
+      "body": "Select Group yapımı, 2019'da tamamlanmış 64 katlı 535 daireli premium kule. On-site bakım, çift katlı spor salonu (buhar/sauna), sonsuzluk havuzu, çocuk havuzu, basketbol sahası, dokuz asansör + servis asansörü.",
+      "source_url": "https://www.bayut.com/buildings/marina-gate-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli",
+      "body": "Bayut'a göre Marina Gate 2 evcil hayvana izin veriyor. Ancak başka kaynak kompleks genelinde pet kabulünün 'sıkı kurallara' tabi olduğunu belirtiyor — 3 kedi için bina yönetimine bizzat teyit ettir.",
+      "source_url": "https://www.bayut.com/buildings/marina-gate-2/"
+    },
+    {
+      "kind": "green",
+      "title": "Otopark + resepsiyon güçlü",
+      "body": "Kapalı otopark, 500+ ziyaretçi yeri, valet ve elektrikli araç şarjı; 7/24 resepsiyon, 7/24 güvenlik ve kapalı devre kamera.",
+      "source_url": "https://www.bayut.com/buildings/marina-gate/"
+    },
+    {
+      "kind": "red",
+      "title": "Bölgesel trafik ve kalabalık",
+      "body": "Sakinler Dubai Marina'ya giriş-çıkışın zor olduğunu, tram nedeniyle çok trafik ışığı, Kasım-Şubat turist sezonunda aşırı kalabalık olduğunu söylüyor. Yoğun saatlerde 15-20 dk ekstra hesaba katın.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-gate-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.086376190185547,
+    "lng": 55.147361755371094
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.5,
+    "scores_mean": 4.5,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 12,
+    "pf_review_count": 6,
+    "high_conf_count": 3,
+    "reason": "aggregate=4.50 → EN-GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2019,
+  "year_evidence": "ential units. The project was completed in 2019 under the ownership of Select",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.816193Z"
+}

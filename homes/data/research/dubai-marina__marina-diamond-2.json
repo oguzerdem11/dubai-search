@@ -1,0 +1,195 @@
+{
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-10T23:50:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html",
+    "websearch_queries": [
+      "\"Marina Diamond 2\" Dubai Marina review smell pest cockroach mold",
+      "\"Marina Diamond 2\" reddit dubai apartment review",
+      "\"Marina Diamond 2\" dubai expat forum review",
+      "\"Marina Diamond 2\" \"site:youtube.com\" tour review",
+      "\"Marina Diamond 2\" Dubai Marina maintenance management complaint",
+      "\"Marina Diamond 2\" dubai living tenant review pros cons",
+      "\"Marina Diamond 2\" Dubai Marina parking elevator noise",
+      "\"Marina Diamond 2\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 3.4,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": 4.0,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": 3.2
+  },
+  "recommendation": "Marina Diamond 2, Dubai Marina'nın en eski ve alçak (15 katlı, 2006) binalarından biri. Konum sakinlerin ortak övgüsü: JBR plajına 10 dakika yürüme, metro/tramvaya 5-7 dakika, etrafı market ve restoran dolu, üstelik Sheikh Zayed Yolu'na (ana otoyol) doğrudan çıkış var. Personel güler yüzlü ve binada misafir otoparkı bulunması bölgede nadir bir artı.\n\nAncak ciddi uyarılar var. Birden fazla sakin binayı 'eski ve kötü bakımlı' diye tanımlıyor: yer karoları, tavandan su sızıntısı, mutfak lavabosu ve drenajda ciddi sorunlar bildiriliyor. Spor salonu aletleri çok eski ve kullanılamaz halde, havuz suyu temizliğinden şikayet ediliyor. En önemlisi, internet kaynaklı sakin yorumlarında banyolardan ve koridorlardan sürekli hamamböceği ve örümcek çıktığı, bazı dairelerin 'eski, kirli ve kokulu' olduğu belirtiliyor. 3 kedili bir hane için bu böcek/koku sinyali kırmızı çizgi.\n\nÖzet: Konumu mükemmel ve fiyatı Marina'nın en uygunlarından, ancak böcek + drenaj + bakım sorunları nedeniyle uzun dönem aile için riskli. Gezide drenaj kokusunu ve böcek izlerini bizzat kontrol etmeden karar verilmemeli.",
+  "overall_assessment": "Marina Diamond 2 konum açısından Marina'nın en avantajlı binalarından (plaj, metro, market, SZR çıkışı + nadir misafir otoparkı) ve fiyatı uygun; ancak 2006 yapımı eski bir bina olarak drenaj/tavan sızıntısı, eski spor salonu-havuz bakımı ve sakinlerin bildirdiği hamamböceği/koku sorunları onu 3 kedili bir hane için riskli kılıyor.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "It's one of the few buildings in Marina where guests parking is available!",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "Private parking in Marina Diamond 2 Dubai Marina is available for residents",
+          "source": "https://www.bayut.com/buildings/marina-diamond-2/"
+        },
+        {
+          "quote": "Perfect apartment, with private car parking and close to many any facilities.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Pet-friendly building",
+          "source": "https://www.bayut.com/buildings/marina-diamond-2/"
+        },
+        {
+          "quote": "child friendly, near metro station, well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 2,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Residents have reported cockroaches and spiders from bathrooms in Marina Diamond 2, and cockroaches are seen coming from corridors all the time. Some apartments are described as old, dirty and smelly, with cockroaches found everywhere.",
+          "source": "https://famproperties.com/reviews/diamond"
+        },
+        {
+          "quote": "floor tiles, ceiling leakage, kitchen sink and drainage having serious issues",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "i barely see the water to get changed at the pool and the gym equipment are soooooo old",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "24-hour concierge service with help desk and broadband internet",
+          "source": "https://www.bayut.com/buildings/marina-diamond-2/"
+        },
+        {
+          "quote": "24 hour security, child friendly, near metro station, well maintained",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "The staff in the building are super friendly and accommodating.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "The building is conveniently located, a 10 min straight walk to JBR and the beach, 5 to 7 min to the metro and tram station. It's surrounded by so many supermarkets and restaurants.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "restaurants, cafes, supermarkets all in just 5 min walk surrounding, also the metro station is walking distance",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe... Highly recommended for young professionals and new families",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        },
+        {
+          "quote": "It has people from all around the world, you could experience different culture.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Hamamböceği ve koku şikayetleri",
+      "body": "Sakin yorumlarında banyolardan ve koridorlardan sürekli hamamböceği/örümcek çıktığı, bazı dairelerin eski-kirli-kokulu olduğu bildiriliyor. 3 kedili hane için kritik risk.",
+      "source_url": "https://famproperties.com/reviews/diamond"
+    },
+    {
+      "kind": "red",
+      "title": "Drenaj ve su sızıntısı sorunları",
+      "body": "Tavandan su sızıntısı, mutfak lavabosu ve drenajda ciddi sorunlar, yer karolarında bozulma sakinlerce belirtiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+    },
+    {
+      "kind": "red",
+      "title": "Eski spor salonu ve havuz bakımı",
+      "body": "Spor salonu aletleri çok eski ve kullanılamaz halde, havuz suyu temizliğinden şikayet var. Bina 2006 yapımı, Marina'nın en eskilerinden.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Nadir bulunan misafir otoparkı + SZR çıkışı",
+      "body": "Marina'da nadir olarak misafir otoparkı mevcut, özel otopark var ve Sheikh Zayed Yolu'na doğrudan çıkış sağlıyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamond-2.html"
+    },
+    {
+      "kind": "green",
+      "title": "Mükemmel konum — plaj/metro yürüme mesafesi",
+      "body": "JBR plajına 10 dk, metro/tramvaya 5-7 dk yürüme; etrafı market ve restoran dolu. Personel güler yüzlü.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-marina-diamonds-marina-diamond-2.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.74,
+    "scores_mean": 3.833,
+    "pf_mean": 3.6,
+    "smell": 2,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 16,
+    "pf_review_count": 12,
+    "high_conf_count": 2,
+    "reason": "smell_pest=2 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2005,
+  "year_evidence": "metres tall. The building was launched in 2005 and completed in 2006. It is",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.809264Z"
+}

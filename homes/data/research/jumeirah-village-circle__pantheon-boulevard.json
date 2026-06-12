@@ -1,0 +1,180 @@
+{
+  "building_name": "Pantheon Boulevard",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:35:51Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html",
+    "websearch_queries": [
+      "\"Pantheon Boulevard\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Pantheon Boulevard\" reddit dubai apartment review",
+      "\"Pantheon Boulevard\" dubai expat forum review",
+      "\"Pantheon Boulevard\" \"site:youtube.com\" tour review",
+      "\"Pantheon Boulevard\" Jumeirah Village Circle maintenance management complaint",
+      "\"Pantheon Boulevard\" dubai living tenant review pros cons",
+      "\"Pantheon Boulevard\" Jumeirah Village Circle parking elevator noise",
+      "\"Pantheon Boulevard\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Pantheon Boulevard, Jumeirah Village Circle bölgesinde 5 katlı, 157 daireli küçük bir konut binası. Emlak sitelerinde bu binaya özel hiç sakin yorumu yok (PropertyFinder'da 0 bina değerlendirmesi) — elimizdeki tüm yorumlar bina değil, JVC bölgesi geneli hakkında. Bu yüzden bina içi temizlik, koku, böcek veya bakım kalitesi konusunda kanıtlı bilgimiz YOK. Gezide bu noktaları bizzat kontrol etmek şart.\n\nBölge geneli olumlu: sakinler JVC'yi 'sakin, güvenli, yürüyüşe uygun, parkı bol ve kedi/köpek dostu' diye anlatıyor; Circle Mall, marketler (Nesto) ve kafeler yakın. Ana şikayet sabah/akşam çıkış trafiği ve binaların kirasına göre küçük olması. Bina düzeyinde kapalı/bodrum otopark, çatı havuzu, spor salonu, kapalı devre kamera güvenliği ve lobi olduğu birden çok emlak sayfasında teyitli.\n\nDikkat: Bina kedi/köpek politikası net değil — bir kiralık ilanda 'evcil hayvan yasak' notu görüldü, ama bölge genel olarak hayvan dostu. 3 kedi için bina yönetimine kesin teyit ettirmek gerekir. Ayrıca iş yeri Mazaya BB1 (JLT) bu binaya uzakça; mesafe hesaplanmalı. Tamamlanma yılında kaynaklar çelişiyor (bazıları 2015, ama firma JVC projesinin temelini Ocak 2019'da atmış, Bayut 2021 diyor — 2021 daha tutarlı).",
+  "overall_assessment": "Pantheon Boulevard, JVC'de Pantheon Development tarafından yapılmış 5 katlı 157 daireli bir bina; bodrum otopark, çatı havuzu, spor salonu, kamera güvenliği ve lobi gibi temel olanaklara sahip. Binaya özel sakin yorumu bulunamadığı için koku/böcek/bakım kalitesi doğrulanamadı — bu kriterler kanıt yokluğundan boş bırakıldı. Bölge (JVC) sakin, yeşil ve hayvan dostu olarak biliniyor; ana dezavantaj çıkış trafiği ve binaların kiraya göre küçük olması. Evcil hayvan politikası belirsiz olduğundan 3 kedi için yönetime teyit şart.",
+  "developer": "Pantheon Development",
+  "year_completed": 2021,
+  "developer_year": "Pantheon Development (2021 — Bayut). Not: bazı kaynaklar 2015 diyor ama firma JVC projesinin temelini Ocak 2019'da attı, dolayısıyla 2021 daha tutarlı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Amenities for residents include a roof-top pool, gymnasium, spacious entrance lobby, basement parking",
+          "source": "https://www.propertystellar.com/buildings/dubai/pantheon-boulevard-jvc"
+        },
+        {
+          "quote": "Residents enjoy amenities including high-speed elevators, underground parking, and modern security systems with cameras on every floor",
+          "source": "https://thecapitaldubai.com/projects/pantheon-boulevard/"
+        },
+        {
+          "quote": "Parking: Underground parking available",
+          "source": "https://www.bayut.com/buildings/pantheon-boulevard/"
+        }
+      ]
+    },
+    "pets": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "loads of dog-friendly spots ... a park almost every kilometre (JVC bölge geneli)",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+        },
+        {
+          "quote": "One rental unit at Pantheon Boulevard 1 doesn't allow pets (tek ilan notu, bina geneli değil)",
+          "source": "https://www.trivago.in/en-IN/oar/entire-house-apartment-one-bedroom-apartment-in-pantheon-boulevard-1-jvc-by-deluxe-holiday-homes-dubai"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": null,
+      "conf": "low",
+      "evidence": []
+    },
+    "courier": {
+      "val": 3,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "spacious entrance lobby, basement parking and five retail outlets on the ground floor",
+          "source": "https://www.propertystellar.com/buildings/dubai/pantheon-boulevard-jvc"
+        },
+        {
+          "quote": "Security: CCTV cameras with dedicated security staff",
+          "source": "https://www.bayut.com/buildings/pantheon-boulevard/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you ... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+        },
+        {
+          "quote": "known for its family-friendly atmosphere and modern amenities, and is surrounded by lush green parks",
+          "source": "https://www.propertystellar.com/buildings/dubai/pantheon-boulevard-jvc"
+        },
+        {
+          "quote": "There's always something going on, but it never feels too busy or overwhelming",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-pantheon-boulevard"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JVC's renter base skews toward single professionals and small households who accept a compact living footprint in exchange for affordable rent",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-pantheon-boulevard"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+        },
+        {
+          "quote": "Good for those on a budget who drive",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Bölge hayvan/yürüyüş dostu",
+      "body": "JVC sakinleri her kilometrede park, kedi/köpek dostu alanlar ve yürünebilir sokaklardan bahsediyor. Bina değil bölge geneli kanıtı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+    },
+    {
+      "kind": "green",
+      "title": "Temel olanaklar teyitli",
+      "body": "Bodrum/kapalı otopark, çatı havuzu, spor salonu, kapalı devre kamera güvenliği ve lobi birden çok emlak sayfasında doğrulandı.",
+      "source_url": "https://www.bayut.com/buildings/pantheon-boulevard/"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder'da bu bina için 0 değerlendirme var; koku, böcek, küf, bakım kalitesi hakkında kanıt bulunamadı. Gezide bizzat kontrol şart.",
+      "source_url": "https://www.propertyfinder.ae/en/area-insights/dubai/jumeirah-village-circle-district-13-pantheon-boulevard"
+    },
+    {
+      "kind": "red",
+      "title": "Evcil hayvan politikası belirsiz",
+      "body": "Bir kiralık ilanda 'evcil hayvan yasak' notu görüldü; bina geneli politika net değil. 3 kedi için yönetime kesin teyit ettir.",
+      "source_url": "https://www.trivago.in/en-IN/oar/entire-house-apartment-one-bedroom-apartment-in-pantheon-boulevard-1-jvc-by-deluxe-holiday-homes-dubai"
+    },
+    {
+      "kind": "red",
+      "title": "Çıkış trafiği",
+      "body": "JVC sakinleri sabah/akşam tek dar çıkıştan kaynaklı yoğun trafikten ve toplu taşıma eksikliğinden şikayetçi. İş yerine (Mazaya BB1, JLT) mesafe ayrıca hesaplanmalı.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-pantheon-boulevard.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.050676345825195,
+    "lng": 55.21375274658203
+  },
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 3.5,
+    "scores_mean": 3.5,
+    "pf_mean": null,
+    "smell": null,
+    "smell_red": true,
+    "non_smell_red_count": 2,
+    "evidence": 6,
+    "pf_review_count": 6,
+    "high_conf_count": 0,
+    "reason": "aggregate=3.50 → ORTA-IYI | smell verisi yok → cap GÜÇLÜ (smell hassasiyeti — EN-GÜÇLÜ olamaz) | 2 non-smell red flag → tier ↓ | evidence=6 → cap GUCLU",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

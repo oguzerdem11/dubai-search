@@ -1,0 +1,169 @@
+{
+  "building_name": "Harrington House",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T10:36:34Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html",
+    "websearch_queries": [
+      "\"Harrington House\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Harrington House\" reddit dubai apartment review",
+      "\"Harrington House\" dubai expat forum review",
+      "\"Harrington House\" \"site:youtube.com\" tour review",
+      "\"Harrington House\" Jumeirah Village Circle maintenance management complaint",
+      "\"Harrington House\" dubai living tenant review pros cons",
+      "\"Harrington House\" Jumeirah Village Circle parking elevator noise",
+      "\"Harrington House\" dubai marina jbr review long term"
+    ],
+    "ellington_official": "https://ellingtonproperties.ae/en/property-for-sale/harrington-house-jumeirah-village-circle",
+    "fam_faq": "https://famproperties.com/faqs/harrington-house",
+    "propsearch": "https://propsearch.ae/dubai/harrington-house"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 0
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Harrington House, Ellington firmasının 2022 sonunda teslim ettiği yeni ve küçük bir bina (5 katlı, 92 daire). Bina öyle yeni ki PropertyFinder yorum sayfasında bu binaya ait HİÇ sakin değerlendirmesi yok (0 yorum) — yani bina içi koku, böcek, asansör, bakım gibi konularda gerçek bir kanıt henüz yok. Bu yüzden bina-içi puanlar düşük güvenle verildi; gerçek karar için yerinde gezi şart.\n\nBölge (Jumeirah Village Circle) hakkında sakinler genelde olumlu: sakin, güvenli, çok sayıda park ve yeşil alan, içinde Circle Mall ve bol market/kafe var, kedi-köpek dolaşmaya çok uygun (bir sakin 'her kilometrede bir park, bolca köpek dostu alan' diyor). Tek tekrar eden şikâyet: giriş-çıkışlardaki sabah/akşam trafiği ve süren inşaatlar; bazı sakinler 'kiralar çok pahalandı, evler kiraya göre küçük' diyor.\n\nBina donanımı emlak ve geliştirici sayfalarında teyitli: kapalı (bodrum) otopark, 7/24 yerinde güvenlik, resepsiyon hizmeti, lobi, yüzme havuzu, modern spor salonu, BBQ alanı, çocuk oyun alanları. Ellington tasarım odaklı, kaliteli bir geliştirici olarak biliniyor; ama bu binaya özel sakin deneyimi henüz olmadığı için 'kaliteli olmalı' beklentisi kanıt değildir.",
+  "overall_assessment": "Yeni (2022) ve küçük bir Ellington binası; bölge olarak JVC sakin, yeşil ve kedi-köpek dostu ama trafik ve süren inşaat eleştiriliyor. Binaya özel sakin yorumu bulunmadığı için bina-içi (koku/böcek, otopark kullanımı, bakım) yargıları zayıf güvenle; kesin karar için yerinde gezi ve mevcut kiracılarla konuşma gerekir.",
+  "developer": "Ellington Properties",
+  "year_completed": 2022,
+  "developer_year": "Ellington Properties (2022) — teslim/handover Kasım 2022",
+  "scores": {
+    "parking": {
+      "val": null,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "The substructure contains one basement level which is used for parking. (kapalı bodrum otoparkı var ama kullanım/yeterlilik hakkında sakin geri bildirimi yok)",
+          "source": "https://propsearch.ae/dubai/harrington-house"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots... it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        },
+        {
+          "quote": "Nice, peaceful and calm location... Can see a lot of pets.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Binaya özel koku/böcek/küf şikâyeti aramalarda çıkmadı; bina 2022 teslimi yeni bir Ellington binası ve PF'de 0 yorumu var — yani olumlu da olumsuz da sakin kanıtı yok, düşük güven.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Key Amenities... Concierge Service... The complex includes a lobby... guarded by 24/7 on-site security. (resepsiyon + lobi + 7/24 güvenlik var)",
+          "source": "https://propsearch.ae/dubai/harrington-house"
+        },
+        {
+          "quote": "Amenities: Lobby and lounge",
+          "source": "https://ellingtonproperties.ae/en/property-for-sale/harrington-house-jumeirah-village-circle"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's always something going on, but it never feels too busy... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        },
+        {
+          "quote": "wide range of amenities—shops, cafés, and recreational facilities, all within the neighborhood, so there's rarely a need to go elsewhere.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        },
+        {
+          "quote": "JVC has multiple districts, some of which are calm and peaceful, making them ideal for families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Yeni ve kaliteli geliştirici",
+      "body": "Ellington Properties tarafından yapıldı, Kasım 2022'de teslim edildi (5 katlı, 92 daire). Ellington tasarım odaklı premium bir geliştirici olarak biliniyor; bina yeni olduğu için yıpranma azdır.",
+      "source_url": "https://famproperties.com/faqs/harrington-house"
+    },
+    {
+      "kind": "green",
+      "title": "Bina olanakları teyitli",
+      "body": "Kapalı bodrum otoparkı, 7/24 yerinde güvenlik, resepsiyon hizmeti, lobi, yüzme havuzu, modern spor salonu, BBQ alanı ve çocuk oyun alanları var.",
+      "source_url": "https://propsearch.ae/dubai/harrington-house"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu bölge",
+      "body": "JVC sakinleri bölgenin çok sayıda park ve köpek dostu alana sahip olduğunu, evcil hayvanların yaygın olduğunu söylüyor. 3 kedi için bölge uygun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+    },
+    {
+      "kind": "red",
+      "title": "Binaya özel sakin yorumu YOK",
+      "body": "PropertyFinder'da bu binaya ait 0 değerlendirme var. Koku/böcek, bakım kalitesi, asansör, otopark kullanımı gibi bina-içi konularda gerçek kiracı kanıtı yok — gezide yerinde kontrol ve mevcut kiracılarla konuşma şart.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+    },
+    {
+      "kind": "red",
+      "title": "Bölge trafiği ve inşaat",
+      "body": "Birden çok JVC sakini giriş-çıkışlardaki yoğun trafiği ve süren inşaatları eleştiriyor; bir sakin 'çıkış çok dar, kiralar çok pahalandı, taşınmayı planlıyorum' diyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-harrington-house.html"
+    }
+  ],
+  "coordinates": null,
+  "auto_segment": {
+    "segment": "BILGI-YETERSIZ",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA | evidence=0 (<3) → BİLGİ YETERSİZ",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

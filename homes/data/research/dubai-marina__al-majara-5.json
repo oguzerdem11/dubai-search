@@ -1,0 +1,185 @@
+{
+  "building_name": "Al Majara 5",
+  "community": "Dubai Marina",
+  "fetched_at": "2026-06-11T04:03:19Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html",
+    "websearch_queries": [
+      "\"Al Majara 5\" Dubai Marina review smell pest cockroach mold",
+      "\"Al Majara 5\" reddit dubai apartment review",
+      "\"Al Majara 5\" dubai expat forum review",
+      "\"Al Majara 5\" \"site:youtube.com\" tour review",
+      "\"Al Majara 5\" Dubai Marina maintenance management complaint",
+      "\"Al Majara 5\" dubai living tenant review pros cons",
+      "\"Al Majara 5\" Dubai Marina parking elevator noise",
+      "\"Al Majara 5\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.6,
+    "count": 12
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Sakinler bu binayı Marina'nın en huzurlu ve bakımlı binalarından biri olarak anlatıyor. PropertyFinder yorum sitesinde 12 değerlendirme, ortalama 4.6/5 — Marina ortalamasının belirgin üzerinde. Bir sakin 3 yıl oturmuş ve 'bakımı, komşuları ve resepsiyondaki güvenliğin çok nazik ve yardımcı olmasını' övüyor, 'başka ülkeye iş için taşınmasaydık sonsuza kadar yaşardık' diyor. Bir başka kiracı 'COVID sonrası huzur ve sağlık her şey; burası yaşanacak bir cennet, çocuklarım rahatça ve güvenle dolaşıyor' demiş. Konum kalbi Marina'da, tramvay ve metro 5 dakika yürüme mesafesinde, manzara Marina'nın en iyilerinden sayılıyor.\n\nKoku, böcek, küf, hamamböceği veya drenaj ile ilgili hiçbir şikâyet bulunamadı; tam tersine 'daireler çok iyi bakımlı', 'yönetim ortak alanları temiz tutuyor ve bakım sorunları hızla çözülüyor' yönünde geri bildirimler var. Bina Emaar yapımı (2006) ve emlak siteleri kedi/köpek izinli (pet-friendly) olarak işaretliyor — 3 kediniz için olumlu bir sinyal.\n\nTek gerçek dezavantaj bölge geneli: Dubai Marina yoğun saatlerde ciddi trafik yaşıyor, tramvay ışıkları ve kış aylarında turist kalabalığı sürüş süresini uzatabiliyor. Bunun dışında bina küçük, sakin ve premium olarak tarif ediliyor. Gezide drenajı koklayıp resepsiyon hizmetini ve otopark durumunu yerinde teyit etmek yeterli olacaktır.",
+  "overall_assessment": "Al Majara 5, Emaar tarafından 2006'da tamamlanmış, 10 katlı, kalbi Marina'da konumlanan küçük ve sakin bir bina. PropertyFinder'da 4.6/5 (12 yorum) ile bölge ortalamasının üzerinde; sakinler bakım, güvenlik ve huzuru övüyor, koku/böcek şikâyeti yok. Kedi/köpek izinli, kapalı otopark (daire başına en az 1 yer), 7/24 resepsiyon ve kapalı devre kamera mevcut. Tek dezavantaj Marina genelindeki trafik. 3 kedili hane için güçlü bir aday.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There is covered parking in Al Majara 5. Each unit gets at least one vehicle parking space.",
+          "source": "https://www.bayut.com/buildings/al-majara-5/"
+        },
+        {
+          "quote": "covered parking available for residents",
+          "source": "https://arabmls.org/al-majara-5-dubai-marina/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The building welcomes pets. The guide notes it is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/al-majara-5/"
+        },
+        {
+          "quote": "the building being pet-friendly",
+          "source": "https://www.propertyfinder.ae/en/area-insights/dubai/dubai-marina-al-majara-towers-al-majara-5"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "liked the maintenance, neighbourhood, the security in reception is very kind and helpful always, the apartments are maintained very well",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        },
+        {
+          "quote": "well-maintained, communal areas are kept clean and maintenance issues are promptly addressed",
+          "source": "https://arabmls.org/al-majara-5-dubai-marina/"
+        },
+        {
+          "quote": "No resident reviews or complaints regarding pests, smell, maintenance, or elevator issues.",
+          "source": "https://www.bayut.com/buildings/al-majara-5/"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "a large lobby and a 24-hour front desk",
+          "source": "https://www.bayut.com/buildings/al-majara-5/"
+        },
+        {
+          "quote": "the security in reception is very kind and helpful always",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        },
+        {
+          "quote": "24-hour security and concierge services available",
+          "source": "https://arabmls.org/al-majara-5-dubai-marina/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Very lively and vibrant area! The Marina Walk/Promenade is the highlight of this community, with beautiful walking path along the marina harbour.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        },
+        {
+          "quote": "The building is situated in the heart of Marina with outstanding view and everything from supermarkets to pharmacies everything is so convenient. The train and tram is walkable 5mins.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        },
+        {
+          "quote": "Dubai Marina delivers on its promise of a vibrant, walkable lifestyle.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "The community is very diverse with residents (and tourists) from all over the globe. Highly recommended for young professionals and new families.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        },
+        {
+          "quote": "very good neighbours and a quiet and serene surrounding",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Emlak siteleri binayı kedi/köpek izinli (pet-friendly) olarak işaretliyor — 3 kediniz için olumlu.",
+      "source_url": "https://www.bayut.com/buildings/al-majara-5/"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek puan + bakım övgüsü",
+      "body": "PropertyFinder'da 4.6/5 (12 yorum). Sakinler 'daireler çok iyi bakımlı', 'resepsiyon güvenliği çok nazik ve yardımcı' diyor. Bir sakin 3 yıl oturmuş, 'sonsuza kadar yaşardık' demiş.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+    },
+    {
+      "kind": "green",
+      "title": "Emaar yapımı, 7/24 resepsiyon",
+      "body": "Emaar Properties (2006), 10 kat. Geniş lobi + 7/24 resepsiyon + kapalı devre kamera + kapalı otopark (daire başına 1 yer).",
+      "source_url": "https://www.bayut.com/buildings/al-majara-5/"
+    },
+    {
+      "kind": "red",
+      "title": "Marina geneli trafik",
+      "body": "Bölge yoğun saatlerde ciddi trafik yaşıyor; tramvay ışıkları ve kış turist kalabalığı sürüş süresini uzatabiliyor. Binaya özel değil, bölge sorunu.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/dubai-marina-al-majara-5.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.073850631713867,
+    "lng": 55.13690948486328
+  },
+  "auto_segment": {
+    "segment": "GUCLU",
+    "aggregate": 4.333,
+    "scores_mean": 4.333,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 1,
+    "evidence": 14,
+    "pf_review_count": 12,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.33 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  },
+  "year_completed": 2004,
+  "year_evidence": "Al Majara 1 to 5. The tower’s construction started in 2004 and was completed in 2006. On",
+  "verified_dev_year": false,
+  "extract_source": "server_extract_from_reviews_v1",
+  "extract_at": "2026-06-11T13:51:45.780065Z"
+}

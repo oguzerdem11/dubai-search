@@ -1,0 +1,197 @@
+{
+  "building_name": "Al Fattan Marine Towers",
+  "community": "Jumeirah Beach Residence",
+  "fetched_at": "2026-06-10T23:49:11Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers.html",
+    "websearch_queries": [
+      "\"Al Fattan Marine Towers\" Jumeirah Beach Residence review smell pest cockroach mold",
+      "\"Al Fattan Marine Towers\" reddit dubai apartment review",
+      "\"Al Fattan Marine Towers\" dubai expat forum review",
+      "\"Al Fattan Marine Towers\" \"site:youtube.com\" tour review",
+      "\"Al Fattan Marine Towers\" Jumeirah Beach Residence maintenance management complaint",
+      "\"Al Fattan Marine Towers\" dubai living tenant review pros cons",
+      "\"Al Fattan Marine Towers\" Jumeirah Beach Residence parking elevator noise",
+      "\"Al Fattan Marine Towers\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": 4.2,
+    "count": 5
+  },
+  "pf_breakdown": {
+    "maintenance": 4.6,
+    "staff_security": 4.8,
+    "gym_pool": 4.8,
+    "child_friendly": 4.0,
+    "peace_and_quiet": 4.0,
+    "traffic_accessibility": 3.2,
+    "guest_parking": 3.8
+  },
+  "recommendation": "Al Fattan Marine Towers, JBR'nin (Sheikh Zayed Yolu sahil hattı) en uzun iki kulesi; 2006'da Al Fattan Properties tarafından bitirilmiş, 51 katlı lüks bir bina. PropertyFinder yorum sitesinde 5 değerlendirme üzerinden 4.2/5 puan almış. Bakım (4.6), personel/güvenlik (4.8) ve havuz/spor salonu (4.8) puanları çok yüksek; sakinler 'bakım, temizlik ve güvenlik ekibi harika, olanaklar iyi, plajın tam karşısında' diyor. Hamamböceği, küf ya da koku şikayetine hiçbir kaynakta rastlanmadı — bu olumlu bir işaret.\n\nİki ciddi uyarı var. Birincisi GÜRÜLTÜ: birden fazla sakin 'durmayan bir uğultu sesi', 'sürekli tadilat ve matkap gürültüsü' ve yoğun trafik gürültüsünden şikayetçi. İkincisi EVCİL HAYVAN: aramalarda binanın kira ilanlarında 'evcil hayvan yasak' bilgisi çıkıyor — 3 kediniz için bu büyük bir risk, mutlaka bina yönetimine teyit ettirilmeli.\n",
+  "overall_assessment": "Kaliteli yapı, yüksek bakım ve güvenlik puanlarıyla JBR'nin saygın binalarından biri; koku/böcek sorunu yok.  Evcil hayvan politikası bina yönetimine teyit ettirilmeden ilerlenmemeli.",
+  "developer": "Al Fattan Properties LLC",
+  "year_completed": 2006,
+  "developer_year": "Al Fattan Properties LLC (2006, inşaat 2003-2004'te başladı). Norr Group Consultants tasarladı; JBR'nin en uzun binası, 51 kat, 245 m.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "30 surface and 700 basement parking spaces available",
+          "source": "https://propsearch.ae/dubai/al-fattan-marine-towers"
+        },
+        {
+          "quote": "Guest Parking: 3.8/5; sakinler bölgede otoparkın neredeyse her zaman ücretli ve pahalı olduğunu söylüyor",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "Ample parking space on-ground and basement level, covered parking",
+          "source": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 2,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "Pets are not allowed at Al Fattan Marine Towers. Multiple apartment listings consistently state that pets are not allowed.",
+          "source": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+        },
+        {
+          "quote": "Evcil hayvan politikası belgelerde açıkça belirtilmemiş (kira ilanlarında 'no pets' sinyali var, yönetime teyit gerek)",
+          "source": "https://metropolitan.realestate/jbr/al-fattan-marine-towers/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Maintenance: 4.6/5; hiçbir yorumda koku, hamamböceği, küf veya böcek sorunu belirtilmedi",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "Maintenance staff is available 24-hour along with optimal waste disposal and cleaning services",
+          "source": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+        },
+        {
+          "quote": "No information regarding pests, smell or mold concerns; bina iyi bakımlı görünüyor",
+          "source": "https://propsearch.ae/dubai/al-fattan-marine-towers"
+        }
+      ]
+    },
+    "courier": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "24-hour security with CCTV surveillance, 24-hour maintenance and concierge services, retail/commercial spaces on ground floor",
+          "source": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+        },
+        {
+          "quote": "24-hour security, concierge and lounge facilities, business centre",
+          "source": "https://propsearch.ae/dubai/al-fattan-marine-towers"
+        },
+        {
+          "quote": "Staff/Security: 4.8/5 — 'great staff, security'",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 5,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "JBR has one of the best vibes in Dubai... right on the water, you walk out of your building and you're on a wide sandy beach... The Boardwalk with cafés, restaurants, ice cream spots",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "Right opposite the beach with sunset views; great location for access to beach, hotels and shops",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "Located within Jumeirah Beach Residence, tram and metro stations nearby, walking distance to Dubai Marina and Bluewaters",
+          "source": "https://en.wikipedia.org/wiki/Al_Fattan_Marine_Towers"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "JBR is the family and singles spot for mix crowds, it has clubs and family restaurants",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "Vibrant, lifestyle-driven community suited to both singles and families; ideal for expats and tourists",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+        },
+        {
+          "quote": "One of the most luxurious residential areas of Dubai, hosts some of the tallest residential skyscrapers",
+          "source": "https://en.wikipedia.org/wiki/Al_Fattan_Marine_Towers"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "red",
+      "title": "Evcil hayvan yasağı sinyali",
+      "body": "Aramalarda binanın kira ilanlarında 'evcil hayvan yasak' bilgisi tekrar tekrar çıkıyor. 3 kedi için bu eleyici bir risk. Bina yönetimine MUTLAKA teyit ettirilmeli — yazılı izin alınmadan sözleşme imzalanmamalı.",
+      "source_url": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+    },
+    {
+      "kind": "red",
+      "title": "Sürekli uğultu ve tadilat gürültüsü",
+      "body": "Birden fazla sakin 'durmayan bir uğultu sesi', 'hiç bitmeyen tadilat ve matkap gürültüsü' ve yoğun trafik gürültüsünden şikayetçi. Gezi sırasında dairenin içinde bekleyip uğultu/gürültü dinlenmeli.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+    },
+    {
+      "kind": "red",
+      "title": "Pahalı ve ücretli misafir otoparkı, ağır trafik",
+      "body": "PF misafir otoparkı puanı 3.8, ulaşım/trafik puanı 3.2. JBR'de otopark neredeyse her zaman ücretli ve pahalı; bölge sürekli kalabalık ve trafik yoğun.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-beach-residence-al-fattan-marine-towers-al-fattan-marine-tower.html"
+    },
+    {
+      "kind": "green",
+      "title": "Yüksek bakım ve güvenlik kalitesi",
+      "body": "Bakım 4.6/5, personel/güvenlik 4.8/5, havuz/spor salonu 4.8/5. 7/24 kapalı devre kamera, resepsiyon ve bakım hizmeti. Koku/böcek/küf şikayeti hiçbir kaynakta yok.",
+      "source_url": "https://www.bayut.com/buildings/al-fattan-marine-towers/"
+    },
+    {
+      "kind": "green",
+      "title": "Plaj karşısı birinci sınıf konum",
+      "body": "JBR'nin en uzun binası, plajın tam karşısında, gün batımı manzaralı. Tramvay ve metro yürüme mesafesinde, restoran ve olanaklar bol.",
+      "source_url": "https://en.wikipedia.org/wiki/Al_Fattan_Marine_Towers"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.079496383666992,
+    "lng": 55.13636779785156
+  },
+  "auto_segment": {
+    "segment": "ORTA-IYI",
+    "aggregate": 4.069,
+    "scores_mean": 4.0,
+    "pf_mean": 4.171,
+    "smell": 4,
+    "smell_red": false,
+    "non_smell_red_count": 3,
+    "evidence": 9,
+    "pf_review_count": 5,
+    "high_conf_count": 2,
+    "reason": "aggregate=4.07 → GUCLU | smell=4 (sınır) → cap GÜÇLÜ (EN-GÜÇLÜ değil) | 3 non-smell red flag → tier ↓",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

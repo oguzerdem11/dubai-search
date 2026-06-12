@@ -1,0 +1,172 @@
+{
+  "building_name": "Al Manal La Rose",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-11T09:39:14Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html",
+    "websearch_queries": [
+      "\"Al Manal La Rose\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Al Manal La Rose\" reddit dubai apartment review",
+      "\"Al Manal La Rose\" dubai expat forum review",
+      "\"Al Manal La Rose\" \"site:youtube.com\" tour review",
+      "\"Al Manal La Rose\" Jumeirah Village Circle maintenance management complaint",
+      "\"Al Manal La Rose\" dubai living tenant review pros cons",
+      "\"Al Manal La Rose\" Jumeirah Village Circle parking elevator noise",
+      "\"Al Manal La Rose\" dubai marina jbr review long term"
+    ],
+    "propsearch": "https://propsearch.ae/dubai/al-manal-la-rose",
+    "developer_page": "https://manal.ae/al-manal-la-rose-jvc/"
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": 6
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bu bina hakkında doğrudan sakin yorumu neredeyse hiç yok. PropertyFinder yorum sayfasındaki 6 yorum bina özelinde değil, tüm Jumeirah Village Circle mahallesi hakkında. Yani 'binanın içinde koku/böcek/asansör nasıl' sorusunun cevabı internette doğrulanamıyor — bu önemli bir bilgi eksikliği, gezide yerinde kontrol şart.\n\nMahalle tarafında tablo olumlu: sakinler JVC'yi 'sakin, yeşil, yürünebilir, her ihtiyacın ayağına geldiği' bir yer olarak anlatıyor. Circle Mall, Nesto market, bolca kafe ve park var; köpek gezdirmeye uygun, kedi/köpek izinli bir bölge. En sık şikayet ise giriş-çıkıştaki trafik (dar çıkış, yoğun saatlerde sıkışma) ve süregelen inşaat gürültüsü. Bir sakin 'kiralar çok pahalandı, daireler kiraya göre küçük' diyerek taşınmayı düşündüğünü yazmış.\n\nBina kendisi 5 katlı, az katlı bir yapı (JVC District 12), geliştiricisi Al Manal Development. Geliştirici sayfasında kapalı otopark, resepsiyon, 7/24 güvenlik, 24 saat ücretsiz bakım, spor salonu + havuz ve elektrikli araç şarjı belirtiliyor. Olanaklar iyi görünüyor ama bunlar geliştiricinin kendi tanıtımı; bağımsız sakin teyidi yok. Tamamlanma yılını hiçbir kaynakta doğrulayamadım.",
+  "overall_assessment": "Al Manal La Rose, JVC District 12'de Al Manal Development tarafından yapılmış 5 katlı az-katlı bir bina. Geliştirici tanıtımında kapalı otopark, resepsiyon, 7/24 güvenlik, havuz-spor salonu ve 24 saat ücretsiz bakım var. Mahalle (JVC) genel olarak sakin, yeşil, yürünebilir ve kedi/köpek dostu olarak iyi puan alıyor; ana dezavantaj giriş-çıkış trafiği ve devam eden inşaat. Bina özelinde bağımsız sakin yorumu, koku/böcek/bakım kalitesi verisi YOK — değerlendirme büyük ölçüde mahalle sinyaline ve geliştirici beyanına dayanıyor, bu yüzden güven düşük ve gezide yerinde teyit kritik.",
+  "developer": "Al Manal Development",
+  "year_completed": "DenedimAmaYok",
+  "developer_year": "Al Manal Development (tamamlanma yılı doğrulanamadı)",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Covered Parking",
+          "source": "https://propsearch.ae/dubai/al-manal-la-rose"
+        },
+        {
+          "quote": "Covered Parking belirtilmiş (geliştirici sayfası)",
+          "source": "https://manal.ae/al-manal-la-rose-jvc/"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "There's a park almost every kilometre, loads of dog-friendly spots, and it just makes day-to-day life nicer.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+        },
+        {
+          "quote": "dog and cat ownership is allowed, but all dogs and cats must be registered with Dubai Municipality.",
+          "source": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 4,
+      "conf": "low",
+      "evidence": [
+        {
+          "quote": "24 Hrs Free maintenance (geliştirici beyanı; bina özelinde koku/böcek şikayeti bulunamadı)",
+          "source": "https://propsearch.ae/dubai/al-manal-la-rose"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Reception Concierge",
+          "source": "https://propsearch.ae/dubai/al-manal-la-rose"
+        },
+        {
+          "quote": "24 hours Security",
+          "source": "https://manal.ae/al-manal-la-rose-jvc/"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 4,
+      "conf": "high",
+      "evidence": [
+        {
+          "quote": "Everything you need is pretty much around you... Circle Mall is super convenient too. Nesto is great for groceries, and there are plenty of cafes.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+        },
+        {
+          "quote": "Warm, safe, and friendly neighborhood, I love it. Whatever you need is there, shopping, cafes, and all.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Some districts are calm and peaceful, making them ideal for families. The community has plenty of parks and greenery.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+        },
+        {
+          "quote": "We've been living in JVC for about 6 years now... it has this easy, comfortable vibe.",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kapalı otopark + resepsiyon + 7/24 güvenlik",
+      "body": "Geliştirici sayfasında kapalı otopark, resepsiyon, 7/24 güvenlik, 24 saat ücretsiz bakım, havuz ve spor salonu belirtiliyor. Kargo/paket teslimi için resepsiyon avantaj. (Bağımsız sakin teyidi yok, gezide doğrula.)",
+      "source_url": "https://manal.ae/al-manal-la-rose-jvc/"
+    },
+    {
+      "kind": "green",
+      "title": "Kedi/köpek dostu mahalle",
+      "body": "JVC sakinleri bölgenin köpek gezdirmeye uygun, parklarla dolu olduğunu söylüyor; kedi/köpek izinli (Dubai Belediyesi kaydı şartıyla).",
+      "source_url": "https://dubairealtytrends.com/2025/11/30/jvc-pet-rules-apartments-registration-dubai/"
+    },
+    {
+      "kind": "red",
+      "title": "Bina özelinde sakin yorumu YOK",
+      "body": "PropertyFinder'daki 6 yorum bina değil, tüm JVC mahallesi hakkında. Koku, böcek, asansör, bakım kalitesi internette doğrulanamıyor. Gezide drenajı kokla, asansörü dene, komşulara böcek/bakım sor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+    },
+    {
+      "kind": "red",
+      "title": "JVC giriş-çıkış trafiği ve inşaat",
+      "body": "Birden çok sakin yoğun saatlerde dar çıkıştan kaynaklı ağır trafikten ve süregelen inşaattan şikayetçi. Bir sakin pahalılık ve küçük daireler nedeniyle taşınmayı düşündüğünü yazmış.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-al-manal-la-rose.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.058551788330078,
+    "lng": 55.21866989135742
+  },
+  "verified_dev_year": true,
+  "developer_evidence": "ss=\"mb-8 \"> \t\t\t\t<div> \t\t\t\t\tThe project was a development by <a href=\"https://propsearch.ae/dubai-property-developers/al-manal-development\">Al Manal Development</a>.\t\t\t\t</div> \t\t\t\t\t\t\t</div> \t\t</div> \t</div> \t<div class=\"flex",
+  "developer_source_url": "https://propsearch.ae/dubai/al-manal-la-rose",
+  "auto_segment": {
+    "segment": "ORTA",
+    "aggregate": 4.0,
+    "scores_mean": 4.0,
+    "pf_mean": null,
+    "smell": 4,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 8,
+    "pf_review_count": 6,
+    "high_conf_count": 1,
+    "reason": "aggregate=4.00 → GUCLU | smell=4 + smell red flag → cap ORTA",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}

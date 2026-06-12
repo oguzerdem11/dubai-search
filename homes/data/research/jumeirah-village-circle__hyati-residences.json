@@ -1,0 +1,171 @@
+{
+  "building_name": "Hyati Residences",
+  "community": "Jumeirah Village Circle",
+  "fetched_at": "2026-06-12T05:30:30Z",
+  "sources": {
+    "pf_building_reviews": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-hyati-residences.html",
+    "websearch_queries": [
+      "\"Hyati Residences\" Jumeirah Village Circle review smell pest cockroach mold",
+      "\"Hyati Residences\" reddit dubai apartment review",
+      "\"Hyati Residences\" dubai expat forum review",
+      "\"Hyati Residences\" \"site:youtube.com\" tour review",
+      "\"Hyati Residences\" Jumeirah Village Circle maintenance management complaint",
+      "\"Hyati Residences\" dubai living tenant review pros cons",
+      "\"Hyati Residences\" Jumeirah Village Circle parking elevator noise",
+      "\"Hyati Residences\" dubai marina jbr review long term"
+    ]
+  },
+  "pf_overall_rating": {
+    "score": null,
+    "count": null
+  },
+  "pf_breakdown": {
+    "maintenance": null,
+    "staff_security": null,
+    "gym_pool": null,
+    "child_friendly": null,
+    "peace_and_quiet": null,
+    "traffic_accessibility": null,
+    "guest_parking": null
+  },
+  "recommendation": "Bina, JVC bölgesinde aile dostu, sakin ve bakımlı bir yer olarak biliniyor; sakinler konumu, ferah daireleri ve iyi işçiliği övüyor. Resepsiyon (ön büro) var, kapalı yer altı otoparkı her daireye en az bir park yeri veriyor ve bina kedi/köpek izinli — sizin 3 kediniz için olumlu bir nokta. Geliştiricisi Aurora Real Estate, Temmuz 2018'de tamamlanmış, sadece 5 katlı küçük ve yönetilebilir bir bina.\n\nAncak dikkat edilmesi gereken şikayetler de var: bazı sakinler binanın yıllar içinde bakımının düştüğünü, çevrede sürekli inşaat olduğunu ve bu inşaatın gün boyu gürültü ve binada rahatsız edici koku yarattığını söylüyor. Havuzun çoğu zaman çalışmadığı ve gece saatlerinde güvenliğin yetersiz olduğu yönünde de yorumlar mevcut. Hamamböceği/küf/drenaj gibi haşere kanıtı bulunamadı — koku yorumu inşaat kaynaklı görünüyor.\n\nGenel olarak konum, fiyat-performans ve kedi izni açısından değerlendirilebilir bir aday; fakat iş yerine (JLT) uzaklığı ve inşaat kaynaklı koku/gürültü riski gezide mutlaka yerinde kontrol edilmeli.",
+  "overall_assessment": "Aurora Real Estate tarafından Temmuz 2018'de tamamlanan, JVC District 14'te 5 katlı, 122 daireli aile dostu bir bina. Yer altı otoparkı, resepsiyon, kapalı devre kamera, havuz ve spor salonu mevcut; kedi/köpek izinli. Olumlu yönler konum, ferah daireler ve iyi işçilik; olumsuz yönler ise düşen bakım, çevredeki sürekli inşaattan kaynaklanan gürültü ve koku, sık sık çalışmayan havuz ve gece güvenliğinin zayıflığı.",
+  "developer": "Aurora Real Estate Development",
+  "year_completed": 2018,
+  "developer_year": "Aurora Real Estate Development (Al Rimal Development Ltd ortaklığı), Temmuz 2018'de tamamlandı.",
+  "scores": {
+    "parking": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "easy parking including outside guest spots and basement parking for residents",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+        },
+        {
+          "quote": "Underground parking included; minimum one slot per unit",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        },
+        {
+          "quote": "Underground parking; street parking available nearby",
+          "source": "https://propsearch.ae/dubai/hyati-residence"
+        }
+      ]
+    },
+    "pets": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "It is a pet-friendly building.",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        }
+      ]
+    },
+    "smell_pest": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "building is constantly under construction with heavy construction noise daily, creating disgusting smells in the building",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+        },
+        {
+          "quote": "Clean amenities, described as one of the best buildings in JVC with good maintenance and design",
+          "source": "https://famproperties.com/reviews/hyati-residence"
+        }
+      ]
+    },
+    "courier": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Concierge with front desk and waiting area; 24-hour CCTV surveillance",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        },
+        {
+          "quote": "security being absent during night hours",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+        }
+      ]
+    },
+    "liveliness": {
+      "val": 3,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "Condo project near City Center Me'aisem in Jumeirah Village Circle (JVC), suitable for those who prefer cozy and quiet living",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+        },
+        {
+          "quote": "nearest metro station is about 13 minutes away",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        }
+      ]
+    },
+    "demographics": {
+      "val": 4,
+      "conf": "med",
+      "evidence": [
+        {
+          "quote": "family-friendly with great location, perfect layout and clean amenities",
+          "source": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+        },
+        {
+          "quote": "highly maintained community that is well managed",
+          "source": "https://www.bayut.com/buildings/hyati-residence/"
+        }
+      ]
+    }
+  },
+  "flags": [
+    {
+      "kind": "green",
+      "title": "Kedi/köpek izinli bina",
+      "body": "Bina yönetimi evcil hayvan izinli; 3 kedi için uygun.",
+      "source_url": "https://www.bayut.com/buildings/hyati-residence/"
+    },
+    {
+      "kind": "green",
+      "title": "Her daireye otopark + resepsiyon",
+      "body": "Yer altı otoparkı her daireye en az bir yer veriyor; ön büro/resepsiyon ve 7/24 kapalı devre kamera mevcut.",
+      "source_url": "https://www.bayut.com/buildings/hyati-residence/"
+    },
+    {
+      "kind": "red",
+      "title": "İnşaat kaynaklı gürültü ve koku",
+      "body": "Sakinler çevredeki sürekli inşaatın gün boyu gürültü ve binada rahatsız edici koku yarattığını söylüyor. Gezide pencereleri açıp koku/gürültü durumunu kontrol et.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+    },
+    {
+      "kind": "red",
+      "title": "Havuz sık çalışmıyor + gece güvenliği zayıf",
+      "body": "Bazı yorumlarda havuzun çoğu zaman kapalı/çalışmaz olduğu ve gece saatlerinde güvenliğin yetersiz olduğu belirtiliyor.",
+      "source_url": "https://www.propertyfinder.ae/en/building-reviews/dubai/jumeirah-village-circle-district-14-hyati-residences.html"
+    }
+  ],
+  "coordinates": {
+    "lat": 25.06010627746582,
+    "lng": 55.20939254760742
+  },
+  "auto_segment": {
+    "segment": "ELENDI",
+    "aggregate": 3.667,
+    "scores_mean": 3.667,
+    "pf_mean": null,
+    "smell": 3,
+    "smell_red": true,
+    "non_smell_red_count": 1,
+    "evidence": 0,
+    "pf_review_count": 0,
+    "high_conf_count": 0,
+    "reason": "smell_pest=3 <= 3 (hard gate)",
+    "thresholds": {
+      "EN-GUCLU": 4.5,
+      "GUCLU": 4.0,
+      "ORTA-IYI": 3.5,
+      "ORTA": 3.0
+    }
+  }
+}
