@@ -1,0 +1,18 @@
+{
+  "lat": 25.22925,
+  "lng": 55.28608,
+  "building_name": "Duja Tower",
+  "community": "Sheikh Zayed Road",
+  "driving_km": 28.06,
+  "driving_min": 25.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 27.71,
+  "walking_min": 369,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.55,
+  "marina_driving_min": 20.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 26.51,
+  "marina_walking_min": 353,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

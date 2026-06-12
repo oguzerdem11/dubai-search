@@ -1,0 +1,18 @@
+{
+  "lat": 25.10709,
+  "lng": 55.14685,
+  "building_name": "Golden Mile 4",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.01,
+  "driving_min": 14.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.53,
+  "walking_min": 87,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.5,
+  "marina_driving_min": 9.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.32,
+  "marina_walking_min": 71,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

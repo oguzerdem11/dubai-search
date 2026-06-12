@@ -1,0 +1,88 @@
+{
+  "listing_id": "91377886",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-16-alef-noon-residence-91377886.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Alef Noon Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 16",
+  "address_full": "Alef Noon Residence, District 16, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.068845748901367,
+    "lng": 55.20882034301758
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1323,
+  "size_m2": 122.91,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nadeem Shahzad",
+    "agency": "LE NEST PROPERTIES L.L.C",
+    "phone": "+971581167399",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Presented by Le Nest Properties, we are delighted to showcase this beautifully designed and generously sized 1Bedrooms apartment situated in Jumeirah Village Circle, Dubai, UAE.\n\nProperty Features:\n- 1 Bedrooms\n- 1 Bathrooms\n- Size 1,323 SQ. FT.\n- Fitted Kitchen\n- Centralized Air Conditioning\n- Covered Parking\n\nBuilding Services & Amenities:\n- Swimming Pool\n- Fully Equipped Gym\n- 24/7 Security, CCTV Surveillance\n- Children's Play Areas\n\n-----\n\nAbout the Area:\nJumeirah Village Circle (JVC) is a vibrant residential community in Dubai known for its family-friendly environment and affordable luxury. Prominent locations include Circle Mall, JVC Park, and Al Khail Avenue. Popular towers in the area are Belgravia Heights, Bloom Towers, Oxford Residence, and Five Jumeirah Village. Residents enjoy convenient shopping at Spinneys, Choithrams, and All-Day Supermarket. Healthcare needs are served by Karama Medical Centre and Right Health JVC. Nearby landmarks include Dubai Sports City, Motor City, and Miracle Garden. With modern apartments, villas, and excellent amenities, JVC offers a balanced lifestyle ideal for both investors and families.\n------\nAbout Le Nest Properties\nLe Nest Properties is proudly partnered with:\nEMAAR | NAKHEEL | DP| MEERAS | DAMAC | SOBHA | SAMANA | DANUBE | BT | IMTIAZ |\nfor more details, visit our website www lenestproperties com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/0e3b2f44-2b37-42b1-87af-f11e14e33fa3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/5162c4e7-aa11-49cd-a8a4-76e89d03cdb9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/d39f653f-f02b-4470-83c6-7fa9f14332d8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/276c06d5-8d26-4c69-af8e-cf4cdde7b1fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/984c7162-fb7c-489e-a038-c1ffcdbe4dc4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/708092b2-4efb-4a8f-b7e4-9a2fb4d913d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2BKZJ0JTNWMEKWTTSKG4CR3XJR/ad52f803-5163-4d68-9790-30d16ca52a64/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LN-NS-R-0035",
+    "listed_days_ago": 23,
+    "broker_license": "45699",
+    "agency_license": "1499209",
+    "zone_name": "Alef Noon Residence",
+    "dld_permit": "71502653509",
+    "rera_authority": "LE NEST PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0d3mzwy6rz91x68bdxfc3yx4du849r9n8suykugkxxmtqbqar"
+  },
+  "market_data": {
+    "price_vs_average_pct": 66.02,
+    "size_vs_average_pct": 60.95,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

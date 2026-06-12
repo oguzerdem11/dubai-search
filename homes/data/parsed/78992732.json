@@ -1,0 +1,90 @@
+{
+  "listing_id": "78992732",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-y-lake-shore-tower-78992732.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Lake Shore Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Y",
+  "address_full": "Lake Shore Tower, JLT Cluster Y, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.078487396240234,
+    "lng": 55.15309143066406
+  },
+  "price_aed_yearly": 96000,
+  "price_aed_monthly": 8000,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 967,
+  "size_m2": 89.84,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Volha Nikalayeva",
+    "agency": "Luxury Stays Vacation Homes",
+    "phone": "+971564664877",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Available!\n\nFully furnished 1 Bdr apartment in Jumeirah Lake towers, Cluster Y, 24 th floor.  \n\nThe space\nApartment offers\n* 2 beds (king beds)\n* TV area (Tv, couch, coffee table)\n* Dining area - dining table \n* Open kitchen - electrical kettle, microwave, toaster, fridge, washing machine, cooking basics (pots and pans), dishes and silverware, bowls, plates, cups, wine glasses etc.\n* Bathroom - towels, shampoo, body locition, hand wash, conditioner, toilet paper\n* Balcony\n* 1 free parking spot (if you have more than 1 car, only payable parking available on the side for other cars)\nCrib (available upon request)\nHight chair (available upon request)\nHair dryer \nIron\nClothes drying rack\nSafe\n\nMonthly and Yearly rent available. \nWe are looking for someone who wants to book at list 6 month with monthly payment. \n\nGuests must pay a security deposit\nSecurity  deposit payments can be made in Cash or via Bank transfer. \nThe deposit will be refunded within 7 days in whole or in part after an inspection of the premises by Luxury Stays Vacation Homes Rentals L.L.C\nA Booking agreement must be signed by the client at the time of check in.\n\n* No parties allowed.\n* Price mentioned in ad is for current week only \n* For more details please feel free to contact us",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/51ab07a3-6d16-4b0e-95bb-4899f9dcd336/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/6fb9d6c3-ab91-45db-9d2f-2432ab7123c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/e252aa87-cea8-4e20-8568-e0600c83938a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/17fba151-9ba6-4332-9606-2be96fc6c55e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/195bf25b-9816-49b7-af1c-3327dbeb5130/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/b1f7830a-8cf3-4347-91c3-9c7faeef7a60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/3e783dfe-f70f-4bd5-bde2-c00f54ab2445/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/3bb4008d-4ad4-411f-befb-e0ab79926516/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/3ab4fe02-dbbc-49e5-886a-7da606724d43/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JZMKSAGHCC0133QHYNCMEHYK/ad4be6aa-0cd2-4262-adea-fa749e91b49e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "JLT2403",
+    "listed_days_ago": 239,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Lake Shore Tower",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -92.45,
+    "size_vs_average_pct": 12.31,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

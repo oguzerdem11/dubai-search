@@ -1,0 +1,91 @@
+{
+  "listing_id": "96957045",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-96957045.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 837,
+  "size_m2": 77.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kashif I Jillani",
+    "agency": "RHK PROPERTIES L.L.C",
+    "phone": "+971551019020",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "RHK Properties  excited to bring you this opportunity to be able to rent this 1 bedroom apartment that comes fully furnished for your comfort and panoramic views over the Marina. Located in an area which is great for relaxation and also location with only 5 minutes walk to DMCC metro station .\n\nProperty Details :\n\n* 1 Bedroom \n* 1 Bathroom\n* Fully Furnished\n* Size : 837 sq ft area\n* Full Marina View\n* 1 Covered Parking Space\n* Swimming Pool\n* 5 Minutes walk from the Marina\n* 5minutes walk from DMCC metro station\n* Available Monthly Price Including Bills *\n\nRHK Properties offers a comprehensive range of real estate services, including residential and commercial property sales and leasing, investment sales and acquisitions, project marketing and sales, property consultancy, and mortgage advisory solutions.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/b2b44db4-e024-48ec-bbab-cbda52b0b8f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/8c6336a5-fde9-4e2e-8a1e-319e9d98ddcd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/58e7745a-931a-4ba2-ac92-297e65b4f118/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/c8cb3b51-743a-485f-99fd-31b72ae4bf8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/48496f28-67bc-4ce6-bb06-2e4c61ca7b2e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/fa3c8c91-3926-468b-9acd-fc6ff63d5722/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/6861124b-fd78-4664-8ec4-2cfe79593c40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/8d6499b0-9674-4fae-b141-c488ed1fe1fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/2acfd121-f18c-475a-8ed4-6c18ff958922/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/ab0c827e-3872-43ee-a35a-254eb0586668/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161XN184BS0E5BX189FQDGHPTC/ff1def45-9ad4-40d7-8e08-b38841584e2c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1050601698500",
+    "listed_days_ago": 10,
+    "broker_license": "90260",
+    "agency_license": "1520260",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117661051",
+    "rera_authority": "RHK PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=kvsk5hoa4fvp9p53wpp4mtt6zxr6amhwmrcgcqfonfrqyeizc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.39,
+    "size_vs_average_pct": -2.67,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

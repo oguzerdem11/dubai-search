@@ -1,0 +1,18 @@
+{
+  "lat": 25.06859,
+  "lng": 55.1288,
+  "building_name": "Best Price | Furnished 1BR | Brand New Building",
+  "community": "Studio One Tower",
+  "driving_km": 4.87,
+  "driving_min": 8.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.52,
+  "walking_min": 34,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.3,
+  "marina_driving_min": 10.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.8,
+  "marina_walking_min": 24,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

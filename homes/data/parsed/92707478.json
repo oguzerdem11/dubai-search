@@ -1,0 +1,100 @@
+{
+  "listing_id": "92707478",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/hotel-apartment-for-rent-dubai-dubai-media-city-arjaan-by-rotana-92707478.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Arjaan by Rotana",
+  "community": "Dubai Media City",
+  "sub_area": "Dubai Media City",
+  "address_full": "Arjaan by Rotana, Dubai Media City, Dubai",
+  "coordinates": {
+    "lat": 25.09547996520996,
+    "lng": 55.153846740722656
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 323,
+  "size_m2": 30.01,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Damir Farmonovich",
+    "agency": "Arjaan Hotel Apartment - FZ",
+    "phone": "+971566862426",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Persian/Farsi",
+      "Other",
+      "Kyrgyz",
+      "Uzbek",
+      "Kazakh",
+      "Turkish",
+      "Ukrainian",
+      "Serbian",
+      "Belarusian",
+      "Kurdi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Move in today! Room for rent with zero deposit and zero commission.\n\nExperience comfort and convenience in our spacious City View Room, thoughtfully designed for both business and leisure travelers. Spanning approximately 30 sqm, the room features a contemporary layout with a choice of king or twin beds, offering a relaxing and functional space to unwind.\n\nEnjoy natural daylight and scenic views of Dubai’s vibrant cityscape, creating a bright and welcoming atmosphere. The room is equipped with modern amenities including a flat-screen TV with satellite channels, high-speed Wi-Fi, in-room safe, and tea & coffee making facilities.\n\nThe en-suite bathroom includes a bathtub and premium amenities, ensuring a comfortable stay. Ideal for short stays or solo travelers, the City View Room provides everything you need for a pleasant and restful experience in the heart of Dubai Media City.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/971c2c3d-cab4-4ebd-81f9-82573779a21d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/52ea64f5-1152-413d-9c7a-3048f1014868/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/8eceb957-0aa6-4de8-a73a-4ba93618c020/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/eb793b1a-edc6-46c0-a06e-f792138004a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/e6fa3047-5250-4213-b95a-006837edf38c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/aefcd8c5-4e3c-474f-bf01-b8735a6c285f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/3ecede61-07d1-46eb-b598-07f28baeb00c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/e76bdb3b-2113-4b9b-91a7-26c07e29ef7a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/b789502b-51b8-4e4f-b9e2-03524f71a3b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/69794FJPY0SH4DQ5XVF0GFH0FM/4176a187-d50f-4f1a-877f-9fbf23aee2fd/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "69794FJPY0SH4DQ5XVF0GFH0FM",
+    "listed_days_ago": 20,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Arjaan by Rotana",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": null,
+    "size_vs_average_pct": null,
+    "area_average_rent": null,
+    "area_average_size_sqft": null
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

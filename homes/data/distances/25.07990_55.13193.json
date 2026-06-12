@@ -1,0 +1,18 @@
+{
+  "lat": 25.0799,
+  "lng": 55.13193,
+  "building_name": "La Vie",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.61,
+  "driving_min": 8.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.66,
+  "walking_min": 36,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.34,
+  "marina_driving_min": 9.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.39,
+  "marina_walking_min": 18,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

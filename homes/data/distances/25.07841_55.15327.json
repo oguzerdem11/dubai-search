@@ -1,0 +1,18 @@
+{
+  "lat": 25.07841,
+  "lng": 55.15327,
+  "building_name": "HIGHER FLOOR I MEADOWS VIEW I 1 BEDROOM",
+  "community": "Lake Shore Tower",
+  "driving_km": 5.15,
+  "driving_min": 8.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.37,
+  "walking_min": 32,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.88,
+  "marina_driving_min": 8.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.49,
+  "marina_walking_min": 33,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

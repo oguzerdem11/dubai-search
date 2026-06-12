@@ -1,0 +1,18 @@
+{
+  "lat": 25.19063,
+  "lng": 55.29118,
+  "building_name": "Vacant | Community View | 2 Balconies",
+  "community": "The Bay",
+  "driving_km": 27.74,
+  "driving_min": 26.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.69,
+  "walking_min": 342,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.23,
+  "marina_driving_min": 22.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.49,
+  "marina_walking_min": 326,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

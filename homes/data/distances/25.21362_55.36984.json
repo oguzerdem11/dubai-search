@@ -1,0 +1,18 @@
+{
+  "lat": 25.21362,
+  "lng": 55.36984,
+  "building_name": "Al Badia Living",
+  "community": "Dubai Festival City",
+  "driving_km": 37.6,
+  "driving_min": 35.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 41.9,
+  "walking_min": 558,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 33.09,
+  "marina_driving_min": 30.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 40.69,
+  "marina_walking_min": 542,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "96933959",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-azizi-mina-96933959.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Azizi Mina",
+  "community": "Palm Jumeirah",
+  "sub_area": "The Crescent",
+  "address_full": "Azizi Mina, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.1269474029541,
+    "lng": 55.153533935546875
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 919,
+  "size_m2": 85.38,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Elise Lewis",
+    "agency": "Dacha Real Estate",
+    "phone": "+97144232006",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Dacha Real Estate is delighted to present this beautifully furnished one bedroom apartment in Azizi Mina, located on the prestigious Crescent of Palm Jumeirah. Offering stunning sea views towards Atlantis The Royal and Burj Al Arab, this contemporary residence combines luxury, comfort, and an exclusive waterfront lifestyle.\n\nProperty Features:\nFully Furnished\nSpacious Open-Plan Living & Dining Area\nSemi Closed Modern Kitchen\nMaster Bedroom with En-Suite Bathroom\nGuest Powder Room\nFloor-to-Ceiling Windows\nSea & Landmark Views\nPrivate Beach Access\nPremium Resident Amenities\n\nSituated on the Crescent of Palm Jumeirah, Azizi Mina offers residents direct beach access, resort-style facilities, and convenient access to Atlantis The Royal, Nakheel Mall, Dubai Marina, and some of Dubai’s finest dining and leisure destinations. \n\nDiscover Dubai’s finest homes with Dacha. \nVisit Dacha. ae or follow us on Instagram and Facebook for exclusive listings and luxury market updates.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/370b44f7-96fd-4755-8f68-bc088c795817/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/163b04eb-0d33-4ed7-8a23-72a8eeab3efb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/87003dab-f0aa-48b9-bc52-8db504c2b771/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/f96a8116-8e3e-4767-bf27-b2f8615799e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/3ce90f23-8aad-4cd5-81f2-ec000139d74b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/6812ca57-4f1d-4606-80ed-dbcda622c632/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/29f127d7-89d2-4e7e-b10e-e076e9cc2cbe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/a79aa2fa-7ddd-4040-b1bc-501e2204362a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/1d0bad55-2a7a-43bb-91d6-3b39ead2a65e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6T5JKM97KH53ZXBD9WXES2K0SG/e8d08fad-216e-4acd-8f61-646332ef9b6a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DREL-9370",
+    "listed_days_ago": 10,
+    "broker_license": "95376",
+    "agency_license": "560462",
+    "zone_name": "Azizi Mina",
+    "dld_permit": "7133051647",
+    "rera_authority": "DACHA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=72aof2oj0rmnjqlowg4y6jko8av97g7sxgrhlpenkklbqnemx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.75,
+    "size_vs_average_pct": -19.6,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

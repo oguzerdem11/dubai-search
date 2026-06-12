@@ -1,0 +1,89 @@
+{
+  "listing_id": "84886234",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-royal-amwaj-residences-royal-amwaj-residences-north-84886234.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Royal Amwaj Residences North",
+  "community": "Palm Jumeirah",
+  "sub_area": "Royal Amwaj Residences",
+  "address_full": "Royal Amwaj Residences North, Royal Amwaj Residences, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.130897521972656,
+    "lng": 55.15336990356445
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1158,
+  "size_m2": 107.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ward Wisdom Lockwood",
+    "agency": "fam Properties - Branch 4",
+    "phone": "+97143691700",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Wake up to uninterrupted sea views and iconic Dubai landmarks from this exceptional one bedroom apartment, ideally positioned at the tip of Palm Jumeirah. Spanning over 1,100 sq. ft. of thoughtfully designed living space, this residence offers a rare combination of size, style, and breathtaking scenery.\n\nThe apartment features a spacious open plan layout, seamlessly connecting the living and dining areas to maximize both comfort and natural light. Floor to ceiling windows frame panoramic views of the Arabian Gulf and the world renowned Burj Al Arab, creating a truly impressive backdrop from day to night.\n\nThe generously sized bedroom is complemented by built in wardrobes and a beautifully appointed en suite bathroom, while an additional guest bathroom adds convenience for visitors. Every detail has been carefully curated, and the property comes fully furnished with high quality pieces, allowing for an effortless move in experience.\n\nContact Ward from fam Properties today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/cac13f9b-a38d-4095-b7c9-75811af7744f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/6edf1d3a-50d5-40ac-8d33-63f1cb64ec18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/944cba13-3a0d-4535-af99-5cc9e84b2a7d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/0e80f645-8735-4a95-80ed-826a2dab037f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/9d5d7c3c-2a58-4e29-8644-8bbed917aabe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/8ae22931-b85d-4847-af5c-e2942588fec6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/6fc67d5f-cfdd-41e8-8d98-8e7f5bab41e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/7631eeff-3377-4e0c-ba08-f2e24e80db9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/2fde301b-894e-401b-938a-82195056f7ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W7BXCPX1X7CJEBS8QKP1TWESG0/9f89a42f-fad9-4908-afc2-ed3aeb30c725/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-May-Four-Twenty-Six-AR-167469",
+    "listed_days_ago": 38,
+    "broker_license": "92835",
+    "agency_license": "718828",
+    "zone_name": "Royal Amwaj Residences North",
+    "dld_permit": "7187844990",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=h5n4fjx522ct1fnhvom5hrdbgr444u7p75n6wirhuozdpnuvn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.6,
+    "size_vs_average_pct": 1.31,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

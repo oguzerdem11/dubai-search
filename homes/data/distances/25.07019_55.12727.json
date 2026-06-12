@@ -1,0 +1,18 @@
+{
+  "lat": 25.07019,
+  "lng": 55.12727,
+  "building_name": "1 Bhk available in Marina",
+  "community": "Marina First Tower",
+  "driving_km": 4.05,
+  "driving_min": 6.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.68,
+  "walking_min": 36,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.94,
+  "marina_driving_min": 9.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.91,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

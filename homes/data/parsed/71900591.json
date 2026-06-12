@@ -1,0 +1,90 @@
+{
+  "listing_id": "71900591",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-4-71900591.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Shams 4",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 4, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072790145874023,
+    "lng": 55.12982940673828
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1188,
+  "size_m2": 110.37,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Olena Bytsyna",
+    "agency": "Metropolitan Premium Properties",
+    "phone": "+971586488888",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Metropolitan Premium Properties is proud to present this spacious 2-bedroom apartment in Shams 4, Jumeirah Beach Residence. Designed for comfort and modern living, this home offers easy access to the beach and vibrant community amenities.\n\nProperty Details and Features:\n\n2 Bedrooms\n1 Parking Spaces\nDirect Beach Access\nOutdoor Kids Play Area\nHigh-Speed Elevators\n24/7 Security and CCTV\nPet-Friendly Building\nRetail and Dining Options on Podium Level\nClose to JBR Tram and Metro Station\n\nShams 4 is a vibrant beachfront community within JBR offering a dynamic lifestyle with direct access to The Walk and the beach. It is ideal for families and professionals, with top-tier amenities, restaurants, and leisure attractions all within walking distance.\n\nThe Metropolitan Group is the leading real estate agency in the UAE. We speak 44+ languages and offer our local and international clients exceptional service, expert advice, and comprehensive property sales, purchases, and rental support.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/f0e05d53-6851-4042-b2a9-8849a563ba4c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/e81c4a3f-a6a4-4f2d-8fe7-c3587397731b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/b7b2bbbc-faea-4589-9f00-4c7cde6843f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/84424cac-dde9-43dd-aab1-3548927023e1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/df38c8be-7925-4064-bf47-17421c2efaf4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/a77ddc58-452d-4109-8f6d-b046d425ecfb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/a391cbd3-00de-4857-86e0-c948666f86be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/d34c14f0-21f5-40fe-bd21-9f0b23055991/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/f26f23d5-ce8c-4cee-9266-0634bcf6f88d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XKRNYV045EJ8R0BS381G7S5G44/553a38ec-c536-40cf-9b35-1922fd9539bb/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MPRP-13372",
+    "listed_days_ago": 69,
+    "broker_license": "30324",
+    "agency_license": "679325",
+    "zone_name": "Shams 4",
+    "dld_permit": "7115990200",
+    "rera_authority": "METROPOLITAN PREMIUM PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wofi9fjn3zq9ynprrcd706lzuewnw4bixe7nrthkwexkawnky"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.56,
+    "size_vs_average_pct": -18.8,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

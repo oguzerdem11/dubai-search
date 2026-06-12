@@ -1,0 +1,89 @@
+{
+  "listing_id": "85314826",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-binghatti-rose-85314826.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Binghatti Rose",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Binghatti Rose, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.05760955810547,
+    "lng": 55.199180603027344
+  },
+  "price_aed_yearly": 71999,
+  "price_aed_monthly": 5999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 658,
+  "size_m2": 61.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Erum Qaisar",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "KDK Real Estate proudly presents this beautifully maintained 1-bedroom apartment in  Binghatti Rose, offering modern living designed for comfort, convenience, and a contemporary lifestyle.\n\nProperty Details:\n\n• 1 Spacious Bedroom\n• 2 Bathrooms\n• Open Kitchen with Appliances\n• Parking Space\n• Built-in Wardrobes\n• Private Balcony\n• Pool View\n• High Floor\n\nAmenities & Features:\n\n• Kids Play Area\n• Fully Equipped Gym / Health Club\n• Swimming Pool\n• Balcony / Terrace\n• Pets Friendly\n• Near to Exit and Entrance\n\n\n For more details or to arrange a viewing, contact Mr. Shahid Afridi  today!\n•\t\nWhy Choose KDK Real Estate?\n\nKDK Real Estate is a dynamic, RERA-certified brokerage based in Dubai, committed to delivering results with integrity and expertise. With a strong portfolio across residential and commercial properties, we provide:\n\n• Tailored property tours designed around your exact needs\n• Exclusive access to high-potential local & international investments\n• Complete transparency with a professional, client-first approach\n• In-depth market insights backed by expert guidance\n\nWith KDK Real Estate, you don’t just find a property, you secure the right opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/56bd2211-9674-4d59-a984-ebad2cd2ee35/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/4bf6c0e6-2f16-4e10-8bc6-61097c68ba7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/42218fc1-3265-4f24-adbf-cb6df2c86a47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/63862bb6-238c-4f94-a99a-a5969549010b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/3ad36dfb-240f-44d9-8753-940fedd83d5d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/d51bc9ac-2deb-468c-b289-7de40b32e1a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/623a525f-988e-4329-ab80-8befd05d73de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AMAKB4XS10N59M658MVKV4W4EC/4465f12d-3544-4da5-8a61-242e08d9ce5e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AMAKB4XS10N59M658MVKV4W4EC",
+    "listed_days_ago": 37,
+    "broker_license": "82724",
+    "agency_license": "1177702",
+    "zone_name": "Binghatti Rose",
+    "dld_permit": "71388199484",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=106fp6g4mzefhroxttvlfvlq5usmih0aklspwqzleicqknjax"
+  },
+  "market_data": {
+    "price_vs_average_pct": -8,
+    "size_vs_average_pct": -20.24,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

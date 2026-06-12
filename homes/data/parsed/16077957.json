@@ -1,0 +1,90 @@
+{
+  "listing_id": "16077957",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-jaddaf-binghatti-avenue-16077957.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Binghatti Avenue",
+  "community": "Al Jaddaf",
+  "sub_area": "Al Jaddaf",
+  "address_full": "Binghatti Avenue, Al Jaddaf, Dubai",
+  "coordinates": {
+    "lat": 25.212392807006836,
+    "lng": 55.316261291503906
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 706,
+  "size_m2": 65.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-01-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mustafa nazir Latikka",
+    "agency": "N A C REAL ESTATE",
+    "phone": "+971505121788",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "N A C real estate is pleased to offer this magnificent 1 Bedroom apartment in Jaddaf . The property is spread over 706 sq. ft. and has a modern outstanding finishing. \n\nPROPERTY FEATURES:\n\n■ 1 Bedroom\n■ 2 Bathroom\n■ Allocated Parking Spaces\n■ Concierge services\n■ Big Balcony\n■ Fitted Kitchen\n■ Built-in Wardrobes\n■ Parking Spaces\n■ Swimming Pool\n■ Gymnasium\n■ High Speed Elevators\n■ Central A/C\n■ Concierge service\n■ \n■ Fire and Fighting Alarm Systems\n\n■ PRICE DETAILS:\n■ Rental Price: AED 85,000/-\n■ Cheques: 1\n■ Security Deposit: AED 5000/-\n\n■ Vacant And Ready To Move In\n\n■ For further details or to arrange a viewing appointment please contact Mr. Mustafa Nazir\n\nN A C real estate is a place where you will find an extensive selection of properties available both for sale and for rent.\nN A C real estate also provides Holiday Homes, Property Management and Facility Management services too. \n\nBuyers, Sellers, and Tenants can reach us anytime. Thank you for Choosing N A C real estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/8447d2bb-acc1-4159-bb1e-62c20222ba77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/3b69d938-bfea-46e3-b08a-4e31cf33e331/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/280e39b7-dab8-4f83-ac8f-8d9366a47161/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/25fbf212-ce9f-4fa5-9057-adc45c77d450/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/63240233-b068-4ffb-b738-0cef116eeb69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/3e7815f3-8d39-47ab-9608-8ddc577a2e26/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/ff7a3392-a06b-4996-95c4-717b70bb4153/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8D6JJV4FCVFPP3AEZF3HAJH0Y0/d0863b8b-b909-4a11-8270-9127edf467ed/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1bedfurnished",
+    "listed_days_ago": 147,
+    "broker_license": "67207",
+    "agency_license": "1514008",
+    "zone_name": "Binghatti Avenue",
+    "dld_permit": "71292697519",
+    "rera_authority": "N A C REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3k17kon1c6p18m0yaiodo5hul9e12oftuuumfxzkjuxqzqlrb"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.73,
+    "size_vs_average_pct": -14.01,
+    "area_average_rent": 82740,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

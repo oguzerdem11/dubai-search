@@ -1,0 +1,18 @@
+{
+  "lat": 25.11649,
+  "lng": 55.1412,
+  "building_name": "BEACHFRONT LIVING | UNFURNISHED | PREMIUM UNIT",
+  "community": "Emerald",
+  "driving_km": 12.21,
+  "driving_min": 16.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.1,
+  "walking_min": 108,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.71,
+  "marina_driving_min": 11.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.89,
+  "marina_walking_min": 92,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,94 @@
+{
+  "listing_id": "76965544",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/hotel-apartment-for-rent-dubai-business-bay-damac-maison-the-vogue-76965544.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Damac Maison The Vogue",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Damac Maison The Vogue, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.1925048828125,
+    "lng": 55.288665771484375
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 882,
+  "size_m2": 81.94,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asif Qayyum Abdul Qayyum",
+    "agency": "New Age Real Estate",
+    "phone": "+97144327307",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience refined urban living in this stylish apartment located in DAMAC Maison The Vogue. Thoughtfully designed, the unit features an open-plan living and dining area, a comfortable bedroom with built-in wardrobes, an en-suite bathroom, and a fully equipped modern kitchen.\n\nEnjoy relaxing moments on your private balcony, along with access to premium amenities including a swimming pool, gym, spa, children’s play area, and 24/7 security. The building also offers a sophisticated lobby and is pet-friendly.\n\nSituated in the vibrant Business Bay district, the apartment provides easy access to the Dubai Canal, major landmarks, dining, and entertainment options.\n\nAnnual Rent: 95,000 AED\nListed by: Newage Real Estate\n\nA perfect choice for modern city living in a prime location.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/d5965651-ac18-4602-b46a-9c51c21b7db0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/81aac325-082a-4a10-80cc-54c3e0367d26/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/3006ff59-e989-4375-8686-dfaa8bf24fbe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/d046cfc6-532a-4822-9187-5ae89882ac1c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/ab327f31-3ba3-4125-9d2d-b2467fea1a08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/7dd33ced-bb9c-4ca4-8a96-411cced609d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/aa060e2a-a531-4498-9908-1d2612ba80c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/cb105258-7d8f-4a70-b258-297bc6ee4252/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/c2554122-06df-41b4-9f43-4d614f6e4498/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/c9d1dd74-2f9e-4b84-93a6-910f5b1be1ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/92e31778-96f3-4d63-ad10-4447e8d6f65b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YEMBGDZ5Z6NV194XHBA3Z2A414/3ecee1a2-d83a-470d-9d87-3124265ecea3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "YEMBGDZ5Z6NV194XHBA3Z2A414",
+    "listed_days_ago": 57,
+    "broker_license": "67641",
+    "agency_license": "571414",
+    "zone_name": "Damac Maison The Vogue",
+    "dld_permit": "7114824174",
+    "rera_authority": "NEW AGE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=db6satsp760o2yys21hnwul78uzzv95nd8dubxakkpoejcloj"
+  },
+  "market_data": {
+    "price_vs_average_pct": null,
+    "size_vs_average_pct": null,
+    "area_average_rent": null,
+    "area_average_size_sqft": null
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

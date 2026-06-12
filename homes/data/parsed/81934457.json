@@ -1,0 +1,88 @@
+{
+  "listing_id": "81934457",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-habtoor-city-amna-81934457.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Amna",
+  "community": "Business Bay",
+  "sub_area": "Al Habtoor City",
+  "address_full": "Amna, Al Habtoor City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.183345794677734,
+    "lng": 55.256229400634766
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1358,
+  "size_m2": 126.16,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sajad Nawrozzadeh",
+    "agency": "Nest Seekers International",
+    "phone": "+971567839566",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience refined canal-side living in this spacious residence at Al Habtoor City, offering a perfect blend of comfort, luxury, and modern design. Featuring bright interiors, floor-to-ceiling windows, and stunning views of the Dubai Canal and city skyline, this home delivers an elevated lifestyle just minutes from Downtown Dubai, with world-class amenities and vibrant city connectivity at your doorstep.\n\n\nProperty Features:\n2-bedroom apartment\nHigh-quality 2 bathrooms\nBUA: 1,358 sq. ft.\n1 parking space\n\n\nFeatures:\nCentral A/C\nBright living & dining area with large windows\nModern open / semi-closed kitchen with quality finishes\nBuilt-in wardrobes in all bedrooms\nCanal / city skyline views\nIdeal for families and professionals\nPremium location with strong rental demand\nReady to move in \nExcellent value for size and location\n\n\nAmenities:\nTemperature-controlled swimming pool\nFully equipped gymnasium\n24/7 security & concierge services\nHigh-speed elevators\nKids’ play area\nFine Dining Restaurants & Cafes\nLuxury Hotels & Entertainment Venues\nSupermarkets & Retail Stores\nInternational Schools & Nurseries\nHospitals & Healthcare Facilities\nFitness Centers & Wellness Clubs\nPublic Transport & Major Highways\n\n\nLocations:\n 5 Minutes to Business Bay \n10 Minutes to Downtown Dubai & Burj Khalifa \n10 Minutes to Dubai Mall \n10 Minutes to City Walk \n15 Minutes to DIFC\n15 Minutes to Jumeirah Beach  \n20 Minutes to Dubai International Airport \n20 Minutes to Mall of the Emirates",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/1269db71-1201-4f9b-acd2-7b7cf9f7b10a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/231d476a-d6e1-45fd-aded-5d81eb0b6ac7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/7a7fff9b-67c7-47aa-999c-17670c91ffd8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/ffd63a6b-3174-4e33-94ab-3887de35b8bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/ca0235eb-c198-4f07-9015-c1fe1386e5c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/d51e70fa-339d-442b-b92b-52ae21cc0630/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/efa74884-b102-4f28-8dc3-14f476c4a784/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TVCNPA37GGGNSK4G2W3G5E3FFR/b07b7b21-bdb9-46b9-94f8-f5eaae0acf1b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-APT-116",
+    "listed_days_ago": 45,
+    "broker_license": "58494",
+    "agency_license": "1241002",
+    "zone_name": "Amna",
+    "dld_permit": "71361377273",
+    "rera_authority": "NEST SEEKERS LUXURY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tku1do3st302xl0xntuibyhfh4ck8c1swtq0agelbhlilljss"
+  },
+  "market_data": {
+    "price_vs_average_pct": -8.34,
+    "size_vs_average_pct": -0.44,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

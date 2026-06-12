@@ -1,0 +1,18 @@
+{
+  "lat": 25.03044,
+  "lng": 55.23641,
+  "building_name": "Samana Golf Avenue",
+  "community": "Dubai Studio City",
+  "driving_km": 17.32,
+  "driving_min": 21.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 483.22,
+  "walking_min": 6642,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.36,
+  "marina_driving_min": 23.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 482.01,
+  "marina_walking_min": 6626,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "89639324",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-lucky-1-residence-89639324.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Lucky 1 Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Lucky 1 Residence, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.048095703125,
+    "lng": 55.20637130737305
+  },
+  "price_aed_yearly": 67999,
+  "price_aed_monthly": 5666.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 750,
+  "size_m2": 69.68,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Wasi Sajjad",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to present you with a Luxury Furnished 1-Bedroom Apartment for rent in Lucky 1 Residence. Lucky 1 Residence is a 14-storey residential building in JVC District 13, Jumeirah Village Circle, Dubai. Construction began in 2018 and was completed by August 2022.\n\nThe Property Highlights are:\n•\t1 Bedroom\n•\t2 Bathrooms \n•\t1 Parking Space \n•\tBalcony\n•\tCentral A/C\n•\tKitchen Appliances\n•\tFully Fitted Kitchen\n•\tFully Furnished \n•\tShared S/Pool\n•\tGymnasium\n•\tPets Allowed\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/47fd6f43-91ba-4e5e-9171-616662ebcc2d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/d887f76b-6ed0-46d5-b97f-17915800238e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/e047f95b-c540-4b55-81dc-e29dda1a7a17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/35ce6490-8372-4d20-8540-b52817d21216/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/4da35737-1215-4a46-ab63-8491a7967656/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/0017a772-e536-413c-be4d-9f4138bf2c1c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/64131e09-b039-42e5-a3a8-d946485209de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/215c30c2-d3e6-47b0-96e8-5603a2ba5962/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/158W10RZZJE4NND61MQNKX70MW/b3e74080-163c-4c4a-bab0-8446ec11c2e8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-158W10RZZJE4NND61MQNKX70MW",
+    "listed_days_ago": 27,
+    "broker_license": "92677",
+    "agency_license": "1386601",
+    "zone_name": "Lucky 1 Residence",
+    "dld_permit": "71290683310",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=362ecojqn0x9njiqiwmc8isy26eo2gng5m82dnrwvficdrxhd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.11,
+    "size_vs_average_pct": -9.09,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

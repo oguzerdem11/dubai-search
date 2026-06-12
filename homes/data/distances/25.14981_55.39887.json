@@ -1,0 +1,18 @@
+{
+  "lat": 25.14981,
+  "lng": 55.39887,
+  "building_name": "The Pearl",
+  "community": "Al Warsan",
+  "driving_km": 37.76,
+  "driving_min": 33.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 54.38,
+  "walking_min": 724,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 36.04,
+  "marina_driving_min": 35.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 53.17,
+  "marina_walking_min": 708,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

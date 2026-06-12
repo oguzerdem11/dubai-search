@@ -1,0 +1,86 @@
+{
+  "listing_id": "16195716",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-no-9-16195716.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "No.9",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "No.9, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.083330154418945,
+    "lng": 55.144752502441406
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 647,
+  "size_m2": 60.11,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Harris Sajed",
+    "agency": "Williams International Real Estate",
+    "phone": "+971501147166",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Skyline Haven | Modern 1-Bedroom | Marina Views\n\nWelcome to No.9 in the vibrant Dubai Marina, a refined residential jewel that perfectly blends luxury with lifestyle. This spacious 1-bedroom apartment offers a contemporary design, boasting stunning marina views from its generous living area.\n\nKey Highlights:\n- 1 bedroom and 1 bathroom\n- Built-up area: 647.66 sq. ft.\n- Fully furnished with elegant decor\n- Breathtaking marina views\n- Access to state-of-the-art amenities including a pool and gym\n- Reserved parking space\n\nNearby Facilities:\n- Nearest school: Dubai British School – 1.5 km\n- Nearest restaurant: The Scene – 0.5 km\n- Nearest airport: Dubai International Airport – 30 km\n\nThis apartment features an open-concept living space, enhanced by floor-to-ceiling windows that flood the interior with natural light. Enjoy immediate access to the vibrant marina lifestyle, filled with upscale dining, shopping, and leisure options that will appeal to both end-users and investors alike.\n\nDubai Marina is renowned for its vibrant lifestyle, offering a range of attractions from the beach to the buzzing nightlife. Experience the luxury and convenience of city living at No.9. \n\nFor further details and to schedule a private viewing, contact Williams International today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/d485b463-eca9-4257-8849-3690363d73f3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/0150c2d5-1060-4dee-90b0-c644e09641bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/2fb6208f-457e-4d1b-9e6a-539d57cb21b3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/8655190a-8f72-45c0-99a6-093d55e1a3c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/bf73995f-5174-4413-b696-d71534467c62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/7060554c-6c12-4969-922d-e35a09c84254/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WE8DK9FEV517W252983KK5CQQM/66927485-318f-4ee8-a259-faf0fc6cbe90/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP29297-1",
+    "listed_days_ago": 133,
+    "broker_license": "85899",
+    "agency_license": "951444",
+    "zone_name": "No.9",
+    "dld_permit": "7117763223",
+    "rera_authority": "MARC WILLIAMS INTERNATIONAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=z48u37hu6c4z88susm40siyie9doz89ofvluntwvpjajsuhxg"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": -24.77,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

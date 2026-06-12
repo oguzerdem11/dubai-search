@@ -1,0 +1,90 @@
+{
+  "listing_id": "96948028",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-sail-96948028.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Marina Sail",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Sail, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.071718215942383,
+    "lng": 55.1351432800293
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1707,
+  "size_m2": 158.59,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Miodrag Novovic",
+    "agency": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "phone": "+97145973460",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Croatian",
+      "Serbian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Spacious 2-bedroom plus maid’s apartment in Marina Sail, Dubai Marina. Vacant and ready for immediate occupancy. The layout is bright and comfortable, with built-in wardrobes and a dedicated covered parking space. Enjoy Marina and canal views that give the home a true waterfront feel—perfect for everyday living in one of Dubai’s most dynamic addresses.\n\nResidents of Marina Sail enjoy access to a wide range of amenities including a swimming pool, a well-equipped fitness gym, a spa and steam room, and a 24-hour concierge and security service. The building also includes a welcoming lobby and high-speed elevators for convenience.\n\nPerfectly positioned in the heart of Dubai Marina, this address offers direct access to Marina Walk, dining spots, and leisure attractions. The Walk JBR is just 9 minutes away, while Palm Jumeirah, Burj Al Arab, and Downtown Dubai are within easy reach.\n\nLive in the pulse of Dubai’s most sought-after waterfront district — where comfort meets city energy.\n\nInterested in this property?\nContact Miodrag Novovic today to learn more about the available rental options. He will be happy to assist you with all the details and help you find a perfect home that suits your lifestyle in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/fd113355-c8dd-4fd2-ac0b-60bff8020337/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/700cab2e-e951-4f33-aff4-d4e19d2c1cb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/63a487b9-3144-4be8-b965-005c076c0b8a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/b8aaa1d5-3757-4347-a368-aa61f2b35e5b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/7be734cf-060b-44d4-8dfa-d4b7203e5fd3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/6c97d035-5a1c-477f-890c-b26b17ca8341/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/ba2acfe7-2789-4f32-922c-70d5d73104de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/425KPA149A2BCMHV4Z7BTEZ404/553a1765-eb07-4931-ae6d-1f5d2952551d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MS-0106",
+    "listed_days_ago": 10,
+    "broker_license": "28159",
+    "agency_license": "939961",
+    "zone_name": "Marina Sail",
+    "dld_permit": "7116447800",
+    "rera_authority": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3l7ht0gl429knlxglqgr5m6tk9gmte2nvbf6nkxsopwdctxkt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.21,
+    "size_vs_average_pct": 22.89,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

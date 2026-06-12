@@ -1,0 +1,18 @@
+{
+  "lat": 25.06873,
+  "lng": 55.13982,
+  "building_name": "Goldcrest Executive",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 3.11,
+  "driving_min": 5.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.79,
+  "walking_min": 11,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.09,
+  "marina_driving_min": 11.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.47,
+  "marina_walking_min": 20,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

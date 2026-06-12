@@ -1,0 +1,18 @@
+{
+  "lat": 25.04667,
+  "lng": 55.24796,
+  "building_name": "Norton Court 3",
+  "community": "Motor City",
+  "driving_km": 17.1,
+  "driving_min": 19.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 487.17,
+  "walking_min": 6695,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 16.88,
+  "marina_driving_min": 21.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 485.97,
+  "marina_walking_min": 6679,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

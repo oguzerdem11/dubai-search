@@ -1,0 +1,88 @@
+{
+  "listing_id": "98258696",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-98258696.html",
+  "scraped_at": "2026-06-12T05:26:16Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 59490,
+  "price_aed_monthly": 4957.5,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 478,
+  "size_m2": 44.41,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-06-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "SYEDA MASHAL  ALI KAZMI",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover comfortable urban living in this fully furnished apartment in Dubai Gate 1, ideally located near Dubai Metro Red Line Sobha Realty Metro Station. Spanning 478 sqft, this well-maintained apartment offers a smart layout, modern furnishings, and a private balcony with a pleasant partial park view.\nDesigned for convenience and comfort, the apartment features a bright living area, stylish interiors, fitted kitchen, and ample storage space, making it an excellent choice for professionals and city residents seeking a prime JLT location.\nProperty Features:\n\n\nFully Furnished Apartment\n\n\nSize: 478 SqFt\n\n\nPrivate Balcony\n\n\nPartial Park View\n\n\nBright & Well-Maintained Unit\n\n\nModern Kitchen & Interiors\n\n\nNear Sobha Realty Metro Station\n\n\nPrime JLT Location\n\n\nRent: AED 59,490\n\n\nPayment: 4 Cheques\n\n\nResidents enjoy easy access to supermarkets, cafes, restaurants, retail outlets, and major road networks, ensuring a convenient and vibrant lifestyle in the heart of Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/1451706d-4c19-4079-a540-9c9fa4bc3f52/1312x894.jpg?v=5972bdb85172285ebeb95d9bce73619c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/e8bc2eb0-91a6-4ea0-891a-32d1d3887b6e/1312x894.jpg?v=c0bf7923c1319d3337eea7998f3f7173",
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/29c34d5c-b257-4c05-8394-6bdfeb231461/1312x894.jpg?v=a732c2ca5ac4c407f54ec03cb473f5ef",
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/738d483f-0fc5-458a-b1e4-3b138c1b7f2d/1312x894.jpg?v=b2cceee18ad3703310df95326c0734de",
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/3fdf9ab7-8777-4199-9531-ae20ba8f6a7b/1312x894.jpg?v=e44843e3056554f6a6e5b3e4d738a390",
+    "https://static.shared.propertyfinder.ae/media/images/listing/38BVF4VZ07GE6VTPEH17JXJ81C/690b6641-34a1-4094-a01c-3f0f197811e4/1312x894.jpg?v=b3919829bf7d5dbde543e059b0d14a18"
+  ],
+  "regulatory": {
+    "reference": "MSM-217",
+    "listed_days_ago": 7,
+    "broker_license": "95767",
+    "agency_license": "1085801",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7123972400",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2ziodt7mjea2gzgqitiuhtvuzeu0hllerszjancjdqgytrfbg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.88,
+    "size_vs_average_pct": -44.48,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

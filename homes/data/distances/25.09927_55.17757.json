@@ -1,0 +1,18 @@
+{
+  "lat": 25.09927,
+  "lng": 55.17757,
+  "building_name": "Art Heights",
+  "community": "Barsha Heights (Tecom)",
+  "driving_km": 10.04,
+  "driving_min": 14.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.06,
+  "walking_min": 81,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.72,
+  "marina_driving_min": 10.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.21,
+  "marina_walking_min": 83,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

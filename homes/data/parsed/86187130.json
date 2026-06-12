@@ -1,0 +1,89 @@
+{
+  "listing_id": "86187130",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-16-rise-residences-86187130.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Rise Residences",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 16",
+  "address_full": "Rise Residences, District 16, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.068574905395508,
+    "lng": 55.21311950683594
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 705,
+  "size_m2": 65.5,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ahsan Hameed Butt",
+    "agency": "ETHOS REAL ESTATE L.L.C",
+    "phone": "+971521000293",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for Rent – Rise Residences, Jumeirah Village Circle\n•\tType: 1-Bedroom Apartment\n•\tLiving Area: Spacious hall with ample space & floor-to-ceiling windows for natural light\n•\tKitchen: Fully fitted & equipped with all appliances\n•\tBedrooms: 1 spacious bedroom with attached bathroom\n•\tBathrooms: 1 guest bathroom + en-suite in master bedroom\n•\tBalcony: With community views\n•\tCondition: Brand new apartment in a newly handed-over building\n\nBuilding Amenities:\n•\t24/7 security\n•\tLarge swimming pool\n•\tFully equipped gym\n•\tLandscaped outdoor areas\n•\tKids’ play area\n•\tBeautiful BBQ area\n\nLocation Highlights – Jumeirah Village Circle:\n•\tFamily-friendly community\n•\tAccess to all daily life facilities (supermarkets, restaurants, schools, clinics)\n•\tEasy connectivity to major roads\nCall now for viewing\n\nWith a combined experience of over 10 years, Ethos Real Estate stands as a beacon of trust and reliability in the Dubai real estate landscape. Our journey began with a singular vision – to redefine the standards of service and integrity in the industry.\n\nDriven by a passion for excellence, our team specializes in a spectrum of real estate services, including residential leasing, commercial leasing, off-plan projects, residential sales, and commercial sales. Each member brings a unique set of skills and insights, contributing to our collective expertise and success.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/5f640baa-8cc5-47d0-a1dc-07655fe727b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/95208c05-369d-4fd1-84cc-bfd244496e37/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/b10ca609-30cc-48ca-ae7a-aa148a89e578/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/8c18e92c-0dd1-4350-84e5-5c987e0576db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/bff73ebf-5683-4d58-bc66-e36241cfab80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/785e19d5-5d07-43c7-b9b9-a7ce2fdf3953/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/563bf56e-f1ac-4895-9a8e-a6e2a1b4f617/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WNHX8J6XPG9H8XF0NJQ4W3920C/be30dab7-8722-48e2-a81f-4e540430f299/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "etho/Bett/20552",
+    "listed_days_ago": 35,
+    "broker_license": "74935",
+    "agency_license": "",
+    "zone_name": "Rise Residences",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -8.05,
+    "size_vs_average_pct": -14.23,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

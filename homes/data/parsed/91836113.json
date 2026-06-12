@@ -1,0 +1,90 @@
+{
+  "listing_id": "91836113",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-l-me-do-re-tower-91836113.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Me Do Re Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster L",
+  "address_full": "Me Do Re Tower, JLT Cluster L, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.064632415771484,
+    "lng": 55.139957427978516
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 861,
+  "size_m2": 79.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Angel Evangelista",
+    "agency": "A SQUARED REAL ESTATE L.L.C",
+    "phone": "+971527292400",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Tagalog"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover modern living in this 1-bedroom apartment in Me Do Re, JLT Cluster L. Located on a mid floor, the apartment features a bright layout, contemporary finishes, and beautiful lake and city views.\n\nProperty Features:\n\n1 Bedroom\nOpen-plan kitchen with built-in appliances\nModern bathroom and guest WC\nLake & city views\nLarge windows with natural light\nTiled flooring throughout\nMid-floor unit\nWell-maintained building\n\nCommunity Highlights:\n\nPrime location in Jumeirah Lake Towers\nClose to parks, lakeside walkways, cafés, and retail outlets\nEasy access to Sheikh Zayed Road\nNear public transport and metro stations\nConvenient access to supermarkets, clinics, and dining options\n\nA great choice for residents seeking a modern home in one of Dubai's most connected communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/37065005-b325-4ecc-b2ef-f3cd7378b265/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/36e9e11a-3c86-4e12-9641-e6bc3e085e53/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/e4235fad-ac74-467c-9ccb-61400bde5f1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/a0ccda00-b65b-4ab1-9aaa-e33acda103cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/a02b9bc9-f5b9-4229-b2b6-c9d785fa81a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/f6a27f01-9dd7-45b8-9c07-fca30223e88c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/64ce7176-eefb-4ec2-b891-8657bbe0b3a1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/e488d279-965f-4736-8c2e-5a1afe5e308a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/0dc2f336-479e-4d8f-9279-c2959d9d9862/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6SWR4J2PCFZNYA7WH44HGCEHK0/0676cd48-d7c9-4546-be49-2c2c7304cf08/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "105280-9TLpUw-da",
+    "listed_days_ago": 22,
+    "broker_license": "95887",
+    "agency_license": "1018564",
+    "zone_name": "Me Do Re Tower",
+    "dld_permit": "71485423291",
+    "rera_authority": "A SQUARED REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=a0qtkaveu4g7qnqkrs0b1auzifcu3yg30862ssnxfllsvjmid"
+  },
+  "market_data": {
+    "price_vs_average_pct": 32.08,
+    "size_vs_average_pct": 0,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

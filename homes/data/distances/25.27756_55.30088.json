@@ -1,0 +1,18 @@
+{
+  "lat": 25.27756,
+  "lng": 55.30088,
+  "building_name": "Sherina Plaza",
+  "community": "Deira",
+  "driving_km": 35.31,
+  "driving_min": 32.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 33.0,
+  "walking_min": 439,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 30.8,
+  "marina_driving_min": 27.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 31.79,
+  "marina_walking_min": 423,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

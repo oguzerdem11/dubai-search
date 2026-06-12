@@ -1,0 +1,89 @@
+{
+  "listing_id": "81928663",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-ascot-residences-81928663.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Ascot Residences",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "Ascot Residences, Town Square, Dubai",
+  "coordinates": {
+    "lat": 24.999414443969727,
+    "lng": 55.296104431152344
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 594,
+  "size_m2": 55.18,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Venus Eve Cajiles",
+    "agency": "Alcenza Properties",
+    "phone": "+971527264814",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Tagalog"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Alcenza Properties LLC is pleased to offer this 1 Bedroom apartment for rent in Ascot Residence. This vacant unit features a modern layout and is ideal for comfortable everyday living.\n\nProperty Details\n1 Bedroom\n2 Bathroom\nSize 594 Sq Ft\nModern Layout\nVacant\n\nAmenities\nCovered Parking\nShared Swimming Pool\nGymnasium\nChildren Play Area\n24 Hour Security\n\nAbout Location\nAscot Residence is located in a well connected and developing community offering a convenient and comfortable lifestyle. The area provides easy access to major roads allowing quick travel to key destinations across Dubai. Residents benefit from nearby shopping centers supermarkets schools and healthcare facilities along with a variety of dining and leisure options. The community is ideal for individuals and small families seeking a peaceful environment with modern amenities and good connectivity.\n\nFor further details or inquiries kindly contact Alcenza Properties today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/7ae234eb-cbb7-4d34-a11b-72e1a521efb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/c048de5d-888f-436b-bd49-ed66a3daafaa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/59572456-df2e-467a-bbff-23b4b14f1632/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/677a5372-7a1d-4667-9d28-caabcfcd8751/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/ed333d26-8000-4447-a97e-c2d611bd1523/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/c8eb882e-6e41-4959-8776-deb4d1b88bdd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/b91dee21-c0e1-43fb-9521-78666b2ad728/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/9fd0c975-baa1-477d-98e4-308f7075a646/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8ERH55R4TCKM169Q8Y0932NZK8/5378b603-6041-45b9-bbd2-1edd768645d4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "8ERH55R4TCKM169Q8Y0932NZK8",
+    "listed_days_ago": 45,
+    "broker_license": "72465",
+    "agency_license": "1418147",
+    "zone_name": "Ascot Residences",
+    "dld_permit": "71467813202",
+    "rera_authority": "ALCENZA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4jbenau2nj1qus3mqpqkorkegy9e2u51ix53yniumttzmfvsu"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.09,
+    "size_vs_average_pct": -8.19,
+    "area_average_rent": 67900,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

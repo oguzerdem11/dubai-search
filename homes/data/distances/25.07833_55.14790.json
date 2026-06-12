@@ -1,0 +1,18 @@
+{
+  "lat": 25.07833,
+  "lng": 55.1479,
+  "building_name": "Green Lakes Towers 1",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 6.45,
+  "driving_min": 9.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.94,
+  "walking_min": 26,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.19,
+  "marina_driving_min": 10.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.56,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

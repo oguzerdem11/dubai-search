@@ -1,0 +1,88 @@
+{
+  "listing_id": "83240815",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-1-83240815.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 1, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 855,
+  "size_m2": 79.43,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "George Hamoui",
+    "agency": "Morgans International Realty 2",
+    "phone": "+971554785034",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Morgan’s International Realty is proud to present this beautifully furnished 1-bedroom apartment in the luxurious Jumeirah Gate Tower 1 at The Address Jumeirah Resort and Spa.\n\nProperty Highlights:\n• 1 Bedrooms / 2bathroom\n• Fully Furnished\n• Balcony with marina view\n• Spacious living room\n• Modern Fitted Bathrooms\n• Fully fitted kitchen\n• 1 Automated Parking Space\n\nCommunity & Building Features:\n• 24/7 Security & Concierge Services\n• Premium Marble Flooring\n• Access to Private Beach & Resort-Style Amenities\n• Swimming Pools, Gym, and Spa Facilities\n• Close Proximity to Dining, Retail, and Entertainment\n\nMorgan’s International Realty is a luxury real estate brokerage and property investment consultancy firm. Established in Dubai at a tipping point of the industry, to create an impact in a market which was just evolving, empowered by a joint effort of the public and private sectors, aiming to change the perception of the market and market players.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/90c78e3b-c0b3-42fa-a01e-3ac62d580289/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/1bcfcc66-af26-4be3-be0f-2ccbb3a3770a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/d773f87c-7808-4003-96a5-3fd28f0eb8bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/ddf30b25-347d-4b21-ba45-b776ccc0d6ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/e2b6f6c7-5a4b-454f-b432-c751a1b7760f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/f89be0a5-5aaf-4e59-866f-770f6761c774/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/10261501-adc8-468b-87d5-1427368b933d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E925X09BSW3V3SVX49SEK1RWRW/1670727d-a5af-4faf-a632-0d6ffccb74e6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "mir-PM3228",
+    "listed_days_ago": 42,
+    "broker_license": "92788",
+    "agency_license": "806702",
+    "zone_name": "Jumeirah Gate Tower 1",
+    "dld_permit": "7135245002",
+    "rera_authority": "MORGAN S INTERNATIONAL REALTY",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=095v570pz3epyu4ucie3oi2jm418eyl9oo6kebzrkggudfwmw"
+  },
+  "market_data": {
+    "price_vs_average_pct": 11.27,
+    "size_vs_average_pct": -25.52,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

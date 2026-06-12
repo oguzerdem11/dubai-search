@@ -1,0 +1,89 @@
+{
+  "listing_id": "76170548",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-binghatti-gardenia-76170548.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Binghatti Gardenia",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Binghatti Gardenia, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.058855056762695,
+    "lng": 55.2129020690918
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1113,
+  "size_m2": 103.4,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Phoebe Kemigisha",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "White & Co are proud to present this spacious two bedroom, two bathroom apartment available for rent, set on a high floor with impressive skyline views that create a bright and open living environment throughout. The apartment is offered unfurnished, allowing tenants the freedom to design and furnish the space to suit their own personal style and preferences, making it easy to truly feel at home.\n\nBoth bedrooms are well proportioned and benefit from plenty of natural light, while the overall layout is practical and comfortable for modern living, with a well sized living and dining area perfect for relaxing or entertaining guests. The property is currently vacant and ready for immediate move in, making it an ideal choice for those looking for a seamless and hassle free relocation without delays.\n\nThis is a fantastic opportunity to secure a well located home with stunning views, available now and ready to welcome its next tenants, offering both comfort and convenience in a desirable setting.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/bbd6925f-50a2-46b7-898c-8de15e606901/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/20d068ec-dc5f-4ec5-964d-34c4e79b72a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/dbeacc9d-ccd6-46ce-87f9-0c630254fd67/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/fbb1feca-34fd-4e6a-b73f-f47117bd6c06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/e7f0b186-6d3f-48fa-9f50-32ef6f9675a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/28467b34-d95b-4225-a620-d6b00a333015/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/61b649e8-54a1-40c4-8eb3-a5ebe810d257/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/62411f47-4099-42aa-a321-5c60963964c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/2fecb0a8-7bc5-4e04-adae-f6436c81fd27/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7RV5JDBDNPFN5MQ8H0AB9FE0QG/50a4b78d-0c66-4aca-a19e-b356e90d2ee6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-196237",
+    "listed_days_ago": 59,
+    "broker_license": "94504",
+    "agency_license": "923264",
+    "zone_name": "Binghatti Gardenia",
+    "dld_permit": "71508467173",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8m3oe2td0dj0dg5sjkh7bhjm2fas07jl0jexzeoxumelhznbc"
+  },
+  "market_data": {
+    "price_vs_average_pct": 16.42,
+    "size_vs_average_pct": -17,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

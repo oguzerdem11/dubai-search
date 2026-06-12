@@ -1,0 +1,88 @@
+{
+  "listing_id": "67431629",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-vista-burj-vista-tower-1-67431629.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Burj Vista Tower 1",
+  "community": "Downtown Dubai",
+  "sub_area": "Burj Vista",
+  "address_full": "Burj Vista Tower 1, Burj Vista, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.198795318603516,
+    "lng": 55.27134323120117
+  },
+  "price_aed_yearly": 159999,
+  "price_aed_monthly": 13333.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1393,
+  "size_m2": 129.41,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muntaz Abdul Satar Ossumane Bacai",
+    "agency": "Mahel Real Estate",
+    "phone": "+971507189284",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Mahel Real Estate is proud to present this elegant and spacious 2-bedroom apartment for rent in Burj Vista 1, ideally located in the heart of Downtown Dubai, one of the city’s most prestigious and vibrant addresses.\n\nSpanning a generous 1,167 sq. ft., this beautifully designed residence offers a well-balanced layout that combines comfort, functionality, and refined urban living. The apartment features two spacious bedrooms, each thoughtfully designed with built-in storage, and three contemporary bathrooms, finished to a high standard to ensure convenience for both residents and guests.\n\nThe open-plan living and dining area is flooded with natural light, creating a bright and welcoming atmosphere ideal for everyday living as well as entertaining. Large windows enhance the sense of space while offering a calm retreat from the city’s dynamic surroundings. The modern kitchen seamlessly integrates with the living space, making it practical and stylish for daily use.\n\nResidents of Burj Vista enjoy access to a range of world-class amenities, including a temperature-controlled swimming pool, a fully equipped state-of-the-art gymnasium, landscaped park areas, and a dedicated barbeque area for social gatherings. Families will appreciate the children’s play area, while the residents’ lounge and on-site retail centre add further convenience and lifestyle appeal.\n\nBurj Vista is renowned for its prime Downtown location, offering effortless access to iconic landmarks such as Burj Khalifa, Dubai Mall, and Dubai Opera, along with an array of fine dining, cafés, and retail destinations. The tower also benefits from excellent connectivity to major road networks and public transport, making it ideal for professionals and families alike.\n\nThis apartment represents an exceptional opportunity to experience premium Downtown Dubai living in a well-established and highly sought-after community.\n\nFor further details or to arrange a private viewing, please contact Mahel Real Estate today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/bf9e71d4-0c89-434f-bbd0-a60cef4505cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/25448e54-5bb5-4c6f-8a22-b4974bdebc60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/0bc61950-a27c-4622-94e1-65d95e560776/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/90c629fb-3d03-4e7a-b961-6a56b58fec27/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/e3a0a4b3-79aa-4817-a284-9635b6e12c40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/46960a49-41f0-4674-8688-c363f67fd277/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/400421e7-5d1b-4de8-b1e7-e10f199e7d0b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TM35KAPECGKHNR90TM1R33F9PW/3a6eceee-858a-4309-b149-5524f31ac432/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MR-PF-ARY-BV-2",
+    "listed_days_ago": 80,
+    "broker_license": "26515",
+    "agency_license": "622032",
+    "zone_name": "Burj Vista Tower 1",
+    "dld_permit": "7117730745",
+    "rera_authority": "MAHEL REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=39zfkf5b97bkuhm99so0ow4n6dqcvzw2oag0gjpnhwoykbmcr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.96,
+    "size_vs_average_pct": -3.8,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

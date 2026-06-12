@@ -1,0 +1,87 @@
+{
+  "listing_id": "14548258",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-sheikh-zayed-road-mazaya-centre-14548258.html",
+  "scraped_at": "2026-06-12T05:25:47Z",
+  "building_name": "Mazaya Centre",
+  "community": "Sheikh Zayed Road",
+  "sub_area": "Sheikh Zayed Road",
+  "address_full": "Mazaya Centre, Sheikh Zayed Road, Dubai",
+  "coordinates": {
+    "lat": 25.199359893798828,
+    "lng": 55.26535415649414
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 700,
+  "size_m2": 65.03,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jesah Cueto",
+    "agency": "Leva Hotel LLC",
+    "phone": "+971586216417",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "*The rate is applicable for the current month*\n\nOur well-appointed Executive Suite are FULLY FURNISHED WITH KITCHENETTE, perfectly equipped for a comfortable and relaxing stay. The high-quality furnishings and décor have been carefully selected to meet the requirements of all types of travelers.\n\nEasy access to: \n•\tDubai Mall\n•\tDubai Mall/Burj Khalifa/Business Bay Metro Stations\n•\tDirectly Connected to Mazaya Centre & Family Supermarket\n•\tCoca-Cola Arena\n•\tCity Walk\n\nLong Stay Benefits: \n•\tComplimentary 1 Self Car parking slot\n•\tTwice (2) a week housekeeping services \n•\tWater and Electricity Bills included\n•\tFully equipped kitchenette \n•\tComplimentary usage of gym and swimming pool\n•\t24 hrs security\n\nRoom Amenities:\n•\tInternational standard linens\n•\tChild bed available on request\n•\tHand-picked art\n•\tComplimentary Wi-Fi\n•\t49” LED SMART TV screens with entertainment for everyone\n•\tiHome Docking station\n•\tElectronic door lock\n•\tIn-room safe \n•\tWork desk\n•\tDesk and bedside charging stations\n•\tAbundant drawers and closet space\n•\tTelephone with local, national and international direct dialing\n•\tIndividually controlled air-conditioning\n•\tIron and ironing board\n•\tHair dryer \n•\tLaundry on-site\n•\tMini bar (non-alcoholic)\n•\tCoffee / Tea facilities\n•\tRoom service\n•\tMicrowave\n•\tToaster\n•\tFridge",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/d3cacbb3-20ec-4eae-935a-b466386036c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/67331406-66e1-4fad-ae9c-30b4306bdf5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/e6e1d6d6-ebd1-49a2-9928-443d858eacf7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/5aa52a7b-d1a6-49e3-aba0-7d2ba0adf58d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/ea3616ab-9132-41a7-b7d0-ec6f301a0e56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/159a6f83-933f-4997-82d8-7b1568a66002/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/1a681bde-704b-4c59-b142-6f6fb207c7f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS9DRNKB2GWDNJWDEHK4FB6Y/04f01486-8499-4393-9e08-7aba2c017d73/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "EXECLV02",
+    "listed_days_ago": 730,
+    "broker_license": "-",
+    "agency_license": "",
+    "zone_name": "Mazaya Centre",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -93.89,
+    "size_vs_average_pct": -21.79,
+    "area_average_rent": 106364,
+    "area_average_size_sqft": 895
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

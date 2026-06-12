@@ -1,0 +1,88 @@
+{
+  "listing_id": "88734418",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-habtoor-city-meera-88734418.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Meera",
+  "community": "Business Bay",
+  "sub_area": "Al Habtoor City",
+  "address_full": "Meera, Al Habtoor City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.183704376220703,
+    "lng": 55.25554275512695
+  },
+  "price_aed_yearly": 149000,
+  "price_aed_monthly": 12416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1251,
+  "size_m2": 116.22,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anastasia El Hage",
+    "agency": "Nadia Real Estate Broker",
+    "phone": "+971555544288",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Nadia Real Estate Broker is delighted to present this opulent two-bedroom apartment now available for rent in Meera, Al Habtoor City, Business Bay Dubai.\n\nProperty Features:\n\n- Fully Equipped Kitchen\n- 2 Bedrooms\n- 3 Bathrooms\n- with Balcony\n- 1 Parking Space\n- Vacant\n\nFacilities and Amenities:\n\n-High-speed Elevators\n-Premium Facilities\n-State-of-the-art Gymnasium\n-Swimming Pool\n-Children’s Play Area\n-24-hour Security\n\nSet within the prestigious Al Habtoor City and overlooking the iconic Dubai skyline, three striking residential towers—Noura, Amna, and Meera redefine upscale urban living. Comprising two 74-storey towers and one 52-storey tower, the development offers a collection of elegantly designed apartments, including 12 exclusive penthouses, three of which are distinguished as ultra-luxury VIP residences.\n\nAt the heart of the development lies one of Dubai’s largest leisure decks, reserved exclusively for residents. This expansive outdoor sanctuary boasts stunning panoramic views of the city skyline and features a selection of resort-style amenities, including social and infinity pools, stylish sun loungers, and beautifully landscaped gardens. Designed as a tranquil retreat, the deck provides the perfect setting for relaxation, entertainment, and memorable family moments.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/6d6ed404-692e-483e-8f03-960d3b41e6ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/510ad08e-1639-478f-aa86-d6c039b96f2c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/1913d245-cc5c-4088-9691-dbb1d2a69892/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/41f98c4b-5259-497c-859a-e49bd7814380/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/499dd5db-65db-486a-92b7-5dbcece2feeb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/a80dbc06-db59-4d31-9d59-4d1a7e3393ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/73604d25-6fb7-4fcb-b169-b0f54bf3ecf3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/87442e06-5363-4e23-8fbf-d816676a9ee2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H1EWCR4VBQ38WYJF3RXY45D7H8/024fd76d-077d-4737-bf9f-4a8cffdbd477/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "H1EWCR4VBQ38WYJF3RXY45D7H8",
+    "listed_days_ago": 29,
+    "broker_license": "2762",
+    "agency_license": "578249",
+    "zone_name": "Meera",
+    "dld_permit": "71164504927",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.88,
+    "size_vs_average_pct": -8.28,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

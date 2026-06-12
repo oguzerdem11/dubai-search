@@ -1,0 +1,85 @@
+{
+  "listing_id": "97833514",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-97833514.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 61999,
+  "price_aed_monthly": 5166.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 621,
+  "size_m2": 57.69,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Priyanka Sharma",
+    "agency": "HABSTONE HOMES REAL ESTATE",
+    "phone": "+971582387999",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Well-maintained and fully furnished 1-bedroom apartment in New Dubai Gate 1, offering a practical layout, bright interiors, and access to a wide range of lifestyle amenities in the heart of Jumeirah Lake Towers.\n\nProperty Features:\n\n1 Bedroom\nFully furnished\nSpacious living and dining area\nLarge windows with abundant natural light\nPrivate balcony with community, lake, or skyline views\nBuilt-in wardrobes\nSemi-open or closed kitchen\nCentral air conditioning\n\nBuilding Amenities:\n\nFully equipped gymnasium\nTemperature-controlled swimming pool\nJacuzzi\nSauna and steam rooms\nIndoor children's play area\nLandscaped outdoor spaces\n24/7 concierge service\nHigh-speed elevators\nCovered parking\nCCTV security and 24-hour monitoring\nPet-friendly building\n\nLocation Highlights:\n\nLocated in Cluster Q, Jumeirah Lake Towers\nWalking distance to DMCC Metro Station\nEasy access to Sheikh Zayed Road\nClose to Dubai Marina, JBR, and Downtown Dubai\nSurrounded by supermarkets, retail outlets, cafés, restaurants, and lakeside walkways\nAccess to running tracks and community recreational areas\n\nExperience comfortable urban living in one of JLT's most sought-after residential communities, with excellent connectivity and a vibrant lifestyle right at your doorstep. Ideal for professionals and couples seeking a move-in-ready home in a vibrant community.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/52ccaa23-43ff-4b57-9995-137d4ef6480a/1312x894.jpg?v=4f554df03810cc390eb52f0e00d69726",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/7d4dc25d-f243-4457-9c5a-e2b7bc02d943/1312x894.jpg?v=2fe276c9982c189d14e1240441bd04ee",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/c2f3b62a-f4d0-4b92-9661-3f74ed422a18/1312x894.jpg?v=c80c6fe5d430a23b26e50a7d3d583b2e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/3e8b922a-d3c7-46e6-951b-c2f7c63339ef/1312x894.jpg?v=226ab67825e27f03430ca8f861a06ac4",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/8de2c131-a515-41c9-a9e6-90230b11f466/1312x894.jpg?v=e14a88f523b34bf9f9792a13941520e3",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6YJ5VR6VHF1H36YGVM060D07RC/35d381bf-c914-42d0-8d17-0b9f1664669a/1312x894.jpg?v=606583b7df4f91e659634ec56c6186f5"
+  ],
+  "regulatory": {
+    "reference": "NI-NEWDUBAI-01",
+    "listed_days_ago": 8,
+    "broker_license": "71883",
+    "agency_license": "1082159",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7124277000",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.51,
+    "size_vs_average_pct": -27.87,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

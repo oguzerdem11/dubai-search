@@ -1,0 +1,89 @@
+{
+  "listing_id": "93994043",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-the-lofts-the-lofts-central-93994043.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "The Lofts Central",
+  "community": "Downtown Dubai",
+  "sub_area": "The Lofts",
+  "address_full": "The Lofts Central, The Lofts, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.197189331054688,
+    "lng": 55.26969528198242
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 687,
+  "size_m2": 63.82,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sahar Karami",
+    "agency": "K A I REAL ESTATE LLC",
+    "phone": "+971504641172",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "KAI Real Estate is proud to present this bright and spacious one-bedroom apartment, ideally positioned with beautiful views overlooking Downtown Boulevard. Filled with natural sunlight and offering a well-designed layout, this residence is perfect for comfortable city living in one of Dubai’s most vibrant locations.\n\nThoughtfully designed for both comfort and practicality, the apartment features bright interiors, a private balcony, and spacious living areas, creating a welcoming atmosphere ideal for both end-users and investors.\n\nProperty Features:\nOne-bedroom apartment\nOne bathroom\nPrivate balcony\nBright unit with abundant natural sunlight\nDowntown Boulevard view\nChiller free\n1 covered parking space\n\nBuilding & Community Amenities:\nWell-maintained residential community\n24/7 security\nCovered parking\nEasy access to retail, dining, and lifestyle destinations\nConvenient connectivity to major roads and public transport\n\nPrime Location:\nLocated in a highly sought-after area with close proximity to Downtown Dubai, residents enjoy convenient access to shopping, restaurants, entertainment venues, and key business districts across the city.\n\nAbout the Community:\nThis residential community offers a balanced urban lifestyle with modern conveniences, spacious living environments, and excellent connectivity, making it an ideal option for residents seeking both comfort and accessibility in Dubai.\n\nContact KAI Real Estate today to arrange a viewing or to receive more information about this exceptional property.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/513b3f9b-81f5-483f-a8ef-b661bcf34e64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/7e5c69ce-32ed-43d9-911c-dd91ec179dea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/2aaacc41-c2f4-47e7-8732-15b645f31c85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/7056b708-d910-4817-ad58-7e1767941107/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/29c6e0a4-e437-4dc0-baa9-6017b18d9968/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/16950f9b-dd7c-43b3-a08c-719a832a52f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/8cf75ebd-4f03-412f-b81c-935b6e011640/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/44528c55-bea4-46e4-81ba-ad00f104ab6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J19FSVFW25DNE03BAJC3VZ62NM/db0b0eb6-dd8a-4c16-9e36-185fc7054261/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LFRNAI-PF-KAIRE",
+    "listed_days_ago": 17,
+    "broker_license": "86531",
+    "agency_license": "1527855",
+    "zone_name": "The Lofts Central",
+    "dld_permit": "7121904000",
+    "rera_authority": "K A I REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fdyocu8hwe6dz1lrc05jgzec0cg0fa4miie1zyhzitjzcspej"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.97,
+    "size_vs_average_pct": -23.33,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

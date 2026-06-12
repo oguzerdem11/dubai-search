@@ -1,0 +1,89 @@
+{
+  "listing_id": "88756689",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-5-88756689.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Marina Diamond 5",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 5, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.081192016601562,
+    "lng": 55.14643478393555
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1084,
+  "size_m2": 100.71,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate is pleased to offer you this amazing 2-bedroom apartment in Marina Diamond 5, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n2 Bedrooms Apartment\n3 Bathrooms\nFully-furnished\nSpacious Living Room\nHuge Balcony\nFitted Kitchen with Kitchen Appliances\nVacant\n\n\nFACILITIES AND AMENITIES:\n\nSwimming Pool\nFully Equipped Gymnasium\nChildren’s Play Area\nSauna and Steam Rooms\nJacuzzi\nBarbecue Area\nLandscaped Gardens\n24-Hour Security and Concierge Services\nPrivate Parking\nPet-Friendly Environment\nRetail Outlets on the Ground Floor\nHigh-Speed Elevators\nCommunity Lounge and Social Spaces\nWalking and Jogging Paths\n\n\nPROJECT HIGHLIGHTS:\n\nMarina Diamond provides quick access to the Marina Walk, JBR Beach, Metro and Tram Stations, shopping malls, restaurants, and cafes. The building is known for its easy accessibility, practical layouts, and vibrant surroundings—making it ideal for both professionals and small families.\nThis apartment is a great choice for anyone seeking comfort, convenience, and the unbeatable lifestyle that Dubai Marina offers.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/9a3fb1e2-1790-4a77-8a71-3efa02d8080d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/070aff6b-3432-4610-a0b2-0a4e769c8774/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/f2266424-011d-4322-b2f3-9b181bcdefbd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/cb581f18-f9b5-4ee9-9eee-6a9ef3a69be6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/d3bc2b3d-50a4-478c-880d-e872efe3735e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/5d17bbd8-91f2-4f49-86c1-91ce696092e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/869d3a2a-7bbf-40d4-8463-540d7a14dced/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7KFH0KQYRCQE1PSVKSYCW5AR8W/78065e17-e97e-4ee5-bf00-ce986399ba81/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7KFH0KQYRCQE1PSVKSYCW5AR8W",
+    "listed_days_ago": 29,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Diamond 5",
+    "dld_permit": "7118373000",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8azgyhqx1cruiju06hy6hq26e083kl4yp85bkcbsngnvprjhf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -47.23,
+    "size_vs_average_pct": -22.01,
+    "area_average_rent": 170539,
+    "area_average_size_sqft": 1390
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

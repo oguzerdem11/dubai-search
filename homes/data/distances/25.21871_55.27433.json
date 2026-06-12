@@ -1,0 +1,18 @@
+{
+  "lat": 25.21871,
+  "lng": 55.27433,
+  "building_name": "RBK Building",
+  "community": "Al Satwa",
+  "driving_km": 26.45,
+  "driving_min": 26.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.73,
+  "walking_min": 342,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.94,
+  "marina_driving_min": 21.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.52,
+  "marina_walking_min": 326,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

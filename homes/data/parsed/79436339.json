@@ -1,0 +1,87 @@
+{
+  "listing_id": "79436339",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-ocean-heights-79436339.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Ocean Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 892,
+  "size_m2": 82.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this Fully-furnished 1-bedroom apartment in Ocean Heights, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n2 Bathrooms\nFully-furnished\nUpgraded\nHigh Floor\nCovered Parking\nLarge Balcony\nChiller Free\n\n\nFACILITIES AND AMENITIES:\n\nSwimming Pool\nGymnasium and Fitness Center\nChildren’s Play Area\nBarbecue Area\nHigh-Speed Elevators\nSupermarket, Cafes and Pharmacy on Ground Floor\nPet-Friendly\n24-Hour Security and CCTV\nConcierge Service\n\n\nPROJECT HIGHLIGHTS:\n\nOcean Heights is a 83-storey residential building in Dubai Marina. The building combines convenience, quality, and a prime location, all within walking distance of Marina Walk, public transport, and countless lifestyle attractions. The master developer is Emaar Properties. Construction began in March 2006. The project was completed in October 2010.\n\n\nRoyal Manor Real Estate LLC is a company of dedicated real estate professionals with over 20 years of experience in the European and UAE market.\n\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/cd3e8347-39d6-45b5-b4b3-86b122bccb3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/8707ccec-d9aa-44d1-8b1c-73f137fd3cf2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/7a2be953-543b-4722-aa83-4466ac55e933/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/52aedf5c-3344-4759-b37a-a2608265374c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/6777af85-ac82-4576-8371-48b393051c5b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5DVSAWEWZ1YR0PNXACR4NG8GMC/c7093386-27a4-4e14-a902-6a6e2c1574ca/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5DVSAWEWZ1YR0PNXACR4NG8GMC",
+    "listed_days_ago": 51,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Ocean Heights",
+    "dld_permit": "7127433500",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gburkcqok7bbjb37zfdhtr65ttw4c14kbqjsydglmqwwqtvxe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": 4.21,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

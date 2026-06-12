@@ -1,0 +1,89 @@
+{
+  "listing_id": "87026069",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-87026069.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 469,
+  "size_m2": 43.57,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Viki Meghani",
+    "agency": "Expert Homes Real Estate",
+    "phone": "+971501513288",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience modern urban living in the heart of Business Bay with this stylish fully furnished 1 bedroom apartment in Zada Tower. Designed with contemporary interiors and a smart layout, this apartment offers comfort, convenience, and easy access to Downtown Dubai and major city attractions. \n\n\"Images are for reference only\"\n\nUnit Details:\nFully Furnished 1 Bedroom Apartment\nBright and Spacious Living Area\nModern Open Kitchen with Built-in Appliances\nWell-Maintained Bathroom\nBuilt-in Wardrobes\nBalcony with Community/City Views\nCentral Air Conditioning\nHigh-Quality Finishing\nAllocated Parking Space\nReady to Move In\n\nBuilding Amenities:\nSwimming Pool\nFully Equipped Gymnasium\n24/7 Security and CCTV\nHigh-Speed Elevators\nCovered Parking\nChildren’s Play Area\nElegant Lobby and Reception Area\nRetail and Dining Options Nearby\nEasy Access to Sheikh Zayed Road and Al Khail Road\nMinutes Away from Downtown Dubai and Dubai Mall\n\nEnjoy a comfortable and convenient lifestyle in a prime Business Bay location with everything you need just moments away.\n\nContact us today to arrange a viewing and make this beautiful apartment your next home.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/dd89c48e-1ebf-48c1-8632-909dec02e3f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/463d502e-cab6-4ea1-9519-ea3ffb656d9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/93aae332-5b35-4a97-be5d-35b8f15db2d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/411f336a-2008-4185-8f3a-0a218dfb86eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/e31b02e3-4e01-4eef-af7a-48adee39b443/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/6ce8ecdf-9ca3-4a24-b5aa-4c5545b128d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/ccfbe0d2-e3d6-489f-88df-4070cdcef746/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/447adf93-686e-4add-86d2-47859e7f1a46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8FH6RQQYA488P1HJW4JZMMZC8/4c426c7d-7294-4889-ad58-230a1b5496bc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "VM-SUS-ZDATWR",
+    "listed_days_ago": 33,
+    "broker_license": "64017",
+    "agency_license": "830444",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249161688",
+    "rera_authority": "EXPERT HOMES REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3b7a8nlrml8t9suhb5bb6mfd3fnoe56gribwjpbxbfjmlqcaw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -48.91,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

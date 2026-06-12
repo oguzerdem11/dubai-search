@@ -1,0 +1,18 @@
+{
+  "lat": 25.04148,
+  "lng": 55.1453,
+  "building_name": "Building 113",
+  "community": "Discovery Gardens",
+  "driving_km": 5.72,
+  "driving_min": 8.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 4.66,
+  "walking_min": 62,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.31,
+  "marina_driving_min": 13.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.88,
+  "marina_walking_min": 78,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

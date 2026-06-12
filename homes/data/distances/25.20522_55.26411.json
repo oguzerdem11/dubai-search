@@ -1,0 +1,18 @@
+{
+  "lat": 25.20522,
+  "lng": 55.26411,
+  "building_name": "City Walk Residential Building 3B",
+  "community": "City Walk",
+  "driving_km": 25.13,
+  "driving_min": 23.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.84,
+  "walking_min": 317,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.62,
+  "marina_driving_min": 19.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.64,
+  "marina_walking_min": 301,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

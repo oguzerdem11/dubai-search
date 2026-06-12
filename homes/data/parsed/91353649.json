@@ -1,0 +1,91 @@
+{
+  "listing_id": "91353649",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-91353649.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 148000,
+  "price_aed_monthly": 12333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1329,
+  "size_m2": 123.47,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2023-02-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Harriet Gouldson",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Harriet from White and Co is proud to present you this amazing 2 bedroom unit located in the heart of the Marina, Elite Residence. The apartment features a well-designed layout with a generous living and dining area, enhanced by contemporary furnishings and a modern finish throughout. The apartment has Large windows which invite plenty of natural light, while offering attractive open views that create a comfortable and relaxing atmosphere.\n\nProperty and Building Features:\n\n-  Spacious Balcony\n- Fully Furnished \n- Two Bedrooms\n- Kitchen Appliances\n- Prime Location\n- Built-in Wardrobes\n- Available for Viewing soon\n- Indoor pool / Outdoor pool\n- State of the Art Gym \n\nIf you do wish to make a viewing with please contact our Marina Specialist Harriet \n\nDMCC Metro Station or Sobha Realty\nMina Seyahi Tram Station\nWalking: 5–7 minutes\n\nJumeirah Beach Residence (JBR Beach / Walk)\nBy car: 5–7 minutes\nWalking: 15–20 minutes\n\nDubai Marina Mall\nBy car: 5–8 minutes\nWalking: 20–25 minutes",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/ca29fb3b-b3b1-4050-9490-7e18fb5ee155/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/37479952-baba-41aa-ab24-d46129f25db9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/12d74c3b-197c-4698-9ad2-1152f77ebf91/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/4772ed10-8d8c-4a49-84f9-1bbcd0daffcc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/6433305f-5fcb-4628-b13f-ac4ae092d106/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/bed9c5dc-a44c-4be8-8fe8-60c42f97648f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/75504ca7-3c1c-46ab-bf91-af354b8b6673/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/5b7bb567-bcd3-481b-8598-53e84ba4e729/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/f9dd7697-e0d9-4686-94b8-8b897889429e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/9aea1614-b880-410d-b6bc-3714963be0de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/c1096324-696d-4a56-bb3e-84900d6672b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3W5FDCQQDSBB018D04PS87TK9W/98a41294-f068-4ac2-a113-b17b21d6a747/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-47094",
+    "listed_days_ago": 23,
+    "broker_license": "89555",
+    "agency_license": "923264",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148066860",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ffztyz5l5g0x8odoerk0f3d8fphf4e4erfifkrwcarxpojmfi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.31,
+    "size_vs_average_pct": -4.32,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

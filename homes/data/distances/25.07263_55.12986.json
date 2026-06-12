@@ -1,0 +1,18 @@
+{
+  "lat": 25.07263,
+  "lng": 55.12986,
+  "building_name": "Livbnb - Spacious 2B in Shams with Marina View | Walk to Beach",
+  "community": "Shams",
+  "driving_km": 5.24,
+  "driving_min": 7.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.46,
+  "walking_min": 33,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.27,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.68,
+  "marina_walking_min": 22,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

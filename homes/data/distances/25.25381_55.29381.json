@@ -1,0 +1,18 @@
+{
+  "lat": 25.25381,
+  "lng": 55.29381,
+  "building_name": "Bin Hendi Tower",
+  "community": "Bur Dubai",
+  "driving_km": 31.08,
+  "driving_min": 29.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 30.46,
+  "walking_min": 405,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 26.57,
+  "marina_driving_min": 24.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 29.26,
+  "marina_walking_min": 389,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

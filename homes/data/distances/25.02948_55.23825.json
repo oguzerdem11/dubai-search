@@ -1,0 +1,18 @@
+{
+  "lat": 25.02948,
+  "lng": 55.23825,
+  "building_name": "Divine Residencia",
+  "community": "Dubai Studio City",
+  "driving_km": 17.1,
+  "driving_min": 20.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 483.31,
+  "walking_min": 6643,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.15,
+  "marina_driving_min": 22.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 482.11,
+  "marina_walking_min": 6627,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

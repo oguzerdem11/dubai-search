@@ -1,0 +1,18 @@
+{
+  "lat": 25.06945,
+  "lng": 55.13489,
+  "building_name": "Prime Location Ready to Move | Exclusive Premium Furnished Apartments | Multiple Options Available",
+  "community": "Marina Diamond 2",
+  "driving_km": 3.79,
+  "driving_min": 6.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.77,
+  "walking_min": 24,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.19,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.22,
+  "marina_walking_min": 16,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

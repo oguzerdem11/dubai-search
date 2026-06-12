@@ -1,0 +1,91 @@
+{
+  "listing_id": "90935553",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-amwaj-amwaj-4-90935553.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Amwaj 4",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Amwaj",
+  "address_full": "Amwaj 4, Amwaj, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.07314682006836,
+    "lng": 55.13153839111328
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1382,
+  "size_m2": 128.39,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Akhmed Idigov",
+    "agency": "Idigov Real Estate",
+    "phone": "+971552132277",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Welcome to Amwaj 4, a beautifully appointed apartment located in the prestigious Jumeirah Beach Residence community. This impressive 2-bedroom, 2-bathroom residence boasts a spacious built-up area of 1,382 sq.ft, offering both comfort and style with modern finishes throughout.\n\nKey Highlights:\n- 2 Bedrooms and 2 Bathrooms\n- Expansive 1,382 sq.ft built-up area\n- Contemporary furnishings\n- Captivating views of the beach and skyline\n- Access to premium amenities including swimming pools and fitness center\n- Dedicated parking space\n- Excellent investment potential \n\nNearby Facilities:\n- Nearest school: Raffles International School – 1 km\n- Nearest restaurant: The Walk at JBR – 500 m\n- Nearest airport: Dubai International Airport – 35 km\n\nStep into a harmonious living space featuring open-plan layouts and ample natural light. The apartment is designed to enhance your beachside lifestyle, perfect for both end-users seeking relaxation and investors looking for a lucrative opportunity. \n\nJumeirah Beach Residence offers an exceptional blend of luxury living with diverse dining, retail, and leisure options just steps from your door.\n\nFor more details or to schedule a viewing, kindly reach out to Idigov Real Estate LLC today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/e379d4a9-b75c-497c-a5ce-95c847eb93a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/9387f9d1-18e3-4ef4-b400-202c89d5828b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/1ca43b3e-d957-4075-8da1-2f4e6a3ce6cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/0398fb86-20de-4baf-8ddd-b2e58f18f716/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/64fdb556-b49e-4f25-9b39-964ae9aff7ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/62faf297-3a2a-4e1e-add1-6cd9b05f54b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/2888405c-d7c0-47f5-8b31-62779dd29077/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/93ab10bc-dc65-4dac-9729-7d7c12408ad1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2MVWYWXXMQHCQ4VKDHWP0AK7HG/821bbf52-ff70-4942-ad6d-4f59962714ae/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP14076",
+    "listed_days_ago": 24,
+    "broker_license": "46853",
+    "agency_license": "888994",
+    "zone_name": "Amwaj 4",
+    "dld_permit": "7115709500",
+    "rera_authority": "IDIGOV REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cpnkr96tqq6w338b9gaycuvieccu09twe77bqjmcydhflxnrq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.69,
+    "size_vs_average_pct": -5.54,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

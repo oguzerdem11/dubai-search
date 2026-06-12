@@ -1,0 +1,86 @@
+{
+  "listing_id": "92249264",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-jaddaf-binghatti-avenue-92249264.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Binghatti Avenue",
+  "community": "Al Jaddaf",
+  "sub_area": "Al Jaddaf",
+  "address_full": "Binghatti Avenue, Al Jaddaf, Dubai",
+  "coordinates": {
+    "lat": 25.212392807006836,
+    "lng": 55.316261291503906
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 760,
+  "size_m2": 70.61,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Abbas",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Step into comfort and convenience with this well-designed 1-bedroom apartment in Binghatti Avenue, offering a larger layout and modern interiors in a prime location.\nPROPERTY FEATURES:\n\n\n1 BEDROOM APARTMENT\n\n\n2 BATHROOMS\n\n\nSIZE: 760 SQFT\n\n\nFULLY FURNISHED WITH MODERN INTERIORS\n\n\nSPACIOUS LIVING & DINING AREA\n\n\nFULLY EQUIPPED KITCHEN\n\n\nBUILT-IN WARDROBES\n\n\nWELL-PLANNED LAYOUT\n\n\nADDITIONAL HIGHLIGHTS:\n\n\nVACANT & READY TO MOVE IN\n\n\nPAYMENT IN 1 CHEQUE\n\n\nBRIGHT AND WELL-MAINTAINED UNIT\n\n\nIDEAL FOR PROFESSIONALS OR COUPLES\n\n\nGREAT VALUE FOR SIZE & LOCATION\n\n\nBUILDING FACILITIES:\n\n\nFULLY EQUIPPED GYMNASIUM\n\n\nSWIMMING POOL\n\n\n24/7 SECURITY & CCTV\n\n\nCOVERED PARKING\n\n\nHIGH-SPEED ELEVATORS\n\n\nFAMILY-FRIENDLY ENVIRONMENT\n\n\nRENTAL PRICE: AED 70000 PER YEAR\nLOCATION BENEFITS:\nLocated in Binghatti Avenue, Al Jaddaf, offering quick access to Downtown Dubai, Business Bay, and major highways. Close to Dubai Creek and key destinations.\nNEARBY AMENITIES:\n\n\nHospitals: Latifa Hospital, Dubai Healthcare City\n\n\nSchools: Swiss International Scientific School, Universal American School\n\n\nMetro Station: Al Jaddaf Metro Station\n\n\nSupermarkets: West Zone Supermarket, Carrefour\n\n\nMalls: Dubai Festival City Mall, Wafi Mall\n\n\n Contact now to arrange a viewing and secure this spacious, ready-to-move-in apartment!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/7618cd93-a0a9-4025-82e1-6cfa6471681e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/f48930be-34b6-4f04-80ce-d926a67e427b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/d2290d7c-5216-4392-91c7-684db468f360/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/c99f7b0b-f494-4aeb-a4d7-484b2473bcfe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/380a2f4f-8108-4be1-bef2-661b8c9c9c3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3EG798SAS914H1DK4EFBW3X4C8/72891e53-2d25-4377-809a-dae602361235/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SUH-AVEN70",
+    "listed_days_ago": 21,
+    "broker_license": "87109",
+    "agency_license": "1085801",
+    "zone_name": "Binghatti Avenue",
+    "dld_permit": "71292714564",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xjo8euuac4b7rkb0cdosil11gkt6dcprt0sleblgpzhsmskvt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.56,
+    "size_vs_average_pct": -7.43,
+    "area_average_rent": 82898,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "listing_id": "89200460",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-quoz-al-khail-heights-89200460.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Al Khail Heights",
+  "community": "Al Quoz",
+  "sub_area": "Al Quoz",
+  "address_full": "Al Khail Heights, Al Quoz, Dubai",
+  "coordinates": {
+    "lat": 25.154983520507812,
+    "lng": 55.254241943359375
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 1000,
+  "size_m2": 92.9,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ms Kiran",
+    "agency": "My Room Holiday Homes Rental",
+    "phone": "+971563461818",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "1BR Fully Furnished Apartment | Gated Community | Al Khail Heights | Free Wifi | Free Gas and GYM\n\nSpacious and fully furnished 1-bedroom apartment in Al Khail Heights, Al Quoz, near buisness bay in Family Gated Community in Al Khail Heights, hassle-free living experience.\n\nFor inquiries, please call Ms Kiran +971542520743\n\nApartment Features:\n\n• 1 Bedroom\n• Spacious living & dining area\n• Fully equipped modern kitchen\n• Washer & dryer included\n• Bright layout with ample natural light\n• Community view\n\nFacilities & Inclusions:\n\n• Free shuttle service to metro\n• Covered parking\n• High-speed WiFi (BOTIM enabled)\n• Gym & swimming pool access\n• Gas connection\n• 24/7 maintenance & security\n\nPrime Location:\n\n• 5 minutes from metro station\n• Easy access to Sheikh Zayed Road & Downtown\n• Close to supermarkets, mosques & cafes\n\nRent: AED 7,500/month\nDEWA excluded\nImmediate move-in",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/4e936c35-4379-49f7-893e-247745c9f2bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/f664ad55-1bbe-4c20-915e-df06d2aab7c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/17a6aa8c-0385-4f7e-a7ce-5ff8cc57b4ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/d68be1b0-a46f-4fba-b33d-1d3a6ff906e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/98c82bae-4ae4-4e7a-83b4-e11fe86bc1cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/02564c83-d869-4b82-9362-43512fc2ad1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/9b98c91b-1f65-4b58-9ba2-53e488b054f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/b7fcbb6c-6f5b-40e8-aa30-03a1b434cb82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/bb814b92-302c-46ef-b942-d841ad87a3f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5NFSBZ3S42XZ4JY2XDND6453CR/a24bf42c-291b-4a7d-9150-99fdc5739b46/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MRHH-KIRAN-7500",
+    "listed_days_ago": 28,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Al Khail Heights",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -85.43,
+    "size_vs_average_pct": 29.2,
+    "area_average_rent": 51466,
+    "area_average_size_sqft": 774
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

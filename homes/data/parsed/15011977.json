@@ -1,0 +1,87 @@
+{
+  "listing_id": "15011977",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-14-harrington-house-15011977.html",
+  "scraped_at": "2026-06-12T05:25:47Z",
+  "building_name": "Harrington House",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 14",
+  "address_full": "Harrington House, District 14, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.051183700561523,
+    "lng": 55.201141357421875
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 705,
+  "size_m2": 65.5,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2025-08-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Chaimaa Ayadi",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this in 1 Bedroom Harrington House Apartment in Park View Tower ,JVC.  \n\nKey highlights of the apartment:\n\n1 Bedroom\n2 Bathrooms\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n4 Cheques\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren Play area\nMosque\nPublic Transport\nRestaurants\nShopping Mall\n\nCall Us - Mr. Sherry- View Contact Detail Property Consultant\n\nAL ARFEEN REAL ESTATE:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/722cd7b4-f8e7-4677-bc9f-65c80a0d1e79-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/15ed0e0a-e166-4f76-8753-9d37063dc72f-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/53194e06-9140-4432-8bd9-09198cb2d556-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/671d8151-d488-4e01-a709-f3c2ab175c2b-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/9da94b29-c041-4f8c-bb90-7013764ca2db-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/67a8298d-530e-4d34-859a-fa13966d35e7-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/addf0d4c-3dbc-40f1-9286-9387d74534b5-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K30WHHW81NGWQ63G2SKBPWWB/7b9abcba-2443-4797-ab82-4ef9b99866ed-watermarked/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01K30WHHW81NGWQ63G2SKBPWWB",
+    "listed_days_ago": 293,
+    "broker_license": "74194",
+    "agency_license": "1026605",
+    "zone_name": "Harrington House",
+    "dld_permit": "71372256469",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8i370xu9mobo82tgncvq0psza9uobfuemh7hotgzjkfylofvw"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.55,
+    "size_vs_average_pct": -14.23,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "94440672",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-discovery-gardens-mediterranean-cluster-med-90-94440672.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Med 90",
+  "community": "Discovery Gardens",
+  "sub_area": "Mediterranean Cluster",
+  "address_full": "Med 90, Mediterranean Cluster, Discovery Gardens, Dubai",
+  "coordinates": {
+    "lat": 25.044801712036133,
+    "lng": 55.139041900634766
+  },
+  "price_aed_yearly": 74000,
+  "price_aed_monthly": 6166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 958,
+  "size_m2": 89.0,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jeetesh Hardashani",
+    "agency": "HISTORIC CHARM REAL ESTATE L.L.C S.O.C",
+    "phone": "+971585284001",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Sindhi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Modern Luxury | Fully Furnished 1BR with Balcony and Pool View\n\nNear Metro Station For Rent\n\nKey FeaturesSize: 958 sqft of bright, open-plan living space.\n\nCondition: Fully renovated with high-end modern finishes.\n\nFurnishing: Complete premium furniture and appliance package.\n\nOutdoor Space: Private balcony boasting a serene pool view.\n\nStatus: Vacant and ready to move in today.\n\nPrice: AED 74,000/- per annum\n\nCall For Viewing \n\nStep into this stunning, fully renovated 1-bedroom apartment offering premium comfort and a modern lifestyle. Spanning a generous 958 sqft, this turnkey home comes completely furnished with stylish, contemporary decor and is ready for immediate move-in.\n\n\nThe apartment features a spacious living room that flows seamlessly onto a private balcony, perfect for relaxing while overlooking the pool. The kitchen is fully upgraded with sleek cabinetry and modern appliances. The master bedroom offers ample storage space, while the upgraded bathroom features pristine, contemporary fixtures.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/0ca25ef8-151a-4793-90c7-cf4487a899d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/c31f01b4-1332-4d8c-a7d4-7ae349c44c2c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/5b535325-ea24-4c36-82a6-f15843564e0e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/fb96da65-e824-46c3-af0b-7deb28a8e0a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/5d501eef-a1e5-4090-b7fa-67905ee0b649/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/dadb589f-4e98-48a9-adc9-ef33fe432376/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/2ece133f-62cd-4207-b3f5-bb662b5db2d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/5e1b42c8-3a96-4cb5-a922-a672633f562a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P871X4749W22P7R6W306DWS70/1e516b0c-56c5-4131-b200-c5b99dfae146/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "UPGRADED",
+    "listed_days_ago": 16,
+    "broker_license": "35102",
+    "agency_license": "1574223",
+    "zone_name": "Med 90",
+    "dld_permit": "7121029100",
+    "rera_authority": "HISTORIC CHARM REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=18tzsomxqcc93gzkosuoz4wh8p2vn04g4nq4rarkxxsdevdzc"
+  },
+  "market_data": {
+    "price_vs_average_pct": 6.77,
+    "size_vs_average_pct": 3.68,
+    "area_average_rent": 69308,
+    "area_average_size_sqft": 924
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

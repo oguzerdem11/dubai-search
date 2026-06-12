@@ -1,0 +1,91 @@
+{
+  "listing_id": "86190193",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vezul-residence-86190193.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Vezul Residence",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Vezul Residence, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17984962463379,
+    "lng": 55.27721405029297
+  },
+  "price_aed_yearly": 74998,
+  "price_aed_monthly": 6249.83,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 777,
+  "size_m2": 72.19,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asif Yaqoob",
+    "agency": "Royal Falcon Real Estate",
+    "phone": "+971543030379",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Falcon Real Estate is pleased to offer this spacious one-bedroom apartment\nlocated in Vezul Residence, Business Bay.\nProperty Details:\nCommunity: Vezul Residence, Business Bay\nBedroom: 1\nBuilt-up Area: 777.91 sq. ft.\nParking: 1 allocated space\nStatus: Vacant\n\nAmenities:\nVezul Residence provides modern facilities and quality finishes, including:\nSwimming pool\nFully equipped gym\nChildren’s play area\n24-hour security\n\nAbout Vezul Residence: Vezul Residence is a contemporary residential building\nsituated in Business Bay. The location offers convenient access to Downtown\nDubai, Sheikh Zayed Road, and key business and leisure hubs.\nRoyal Falcon Real Estate L.L.C is a registered real estate brokerage in Dubai,\nUAE, licensed by the Department of Economic Development. The company specializes\nin property sales, leasing, and acquisitions. For further information, please\ncontact: Surinder Sehmi Property Consultant Royal Falcon Real Estate L.L.C",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/025cb759-8bf5-4d6d-ab13-c32f1b2ca1d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/f12ef342-c6e9-4707-9511-7102cfe984f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/f73f8dcf-e2bb-4058-ba3a-2b880f3aec38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/6f6d07ee-087f-47e6-bc8e-f4f0d8ff66cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/05885fbe-d472-49bf-8968-40a5fb0413b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/432680a0-8982-423f-a324-dec7144eeddd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/b4dd4fc4-da92-461b-a774-9738df45c8b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/3e2a9684-eaa9-4f37-bf68-a36351a218ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/51ce3dac-225c-42db-85fc-6c430323f3ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0VR4249HKBQ898E4KVN8FPPJ0W/5b37ead6-f6ad-421c-8de4-19dd7733b957/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RO-9784-1778156949395",
+    "listed_days_ago": 35,
+    "broker_license": "53006",
+    "agency_license": "998072",
+    "zone_name": "Vezul Residence",
+    "dld_permit": "71248239380",
+    "rera_authority": "ROYAL FALCON REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=k3lcoebowbz7l5496qo78fcbsdgq7rzi7837oahiemrmcjfft"
+  },
+  "market_data": {
+    "price_vs_average_pct": -36.61,
+    "size_vs_average_pct": -15.36,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

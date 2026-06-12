@@ -1,0 +1,18 @@
+{
+  "lat": 25.18292,
+  "lng": 55.25545,
+  "building_name": "Stylish 1BR Living in Amna Tower, Al Habtoor City",
+  "community": "Amna",
+  "driving_km": 22.37,
+  "driving_min": 21.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 21.8,
+  "walking_min": 290,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.86,
+  "marina_driving_min": 17.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 20.6,
+  "marina_walking_min": 274,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

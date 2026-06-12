@@ -1,0 +1,18 @@
+{
+  "lat": 25.25528,
+  "lng": 55.32691,
+  "building_name": "Creekside Residence",
+  "community": "Deira",
+  "driving_km": 34.38,
+  "driving_min": 31.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 34.94,
+  "walking_min": 465,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 29.87,
+  "marina_driving_min": 27.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 33.73,
+  "marina_walking_min": 449,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

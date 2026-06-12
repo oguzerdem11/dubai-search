@@ -1,0 +1,88 @@
+{
+  "listing_id": "94012082",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-binghatti-nova-94012082.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Binghatti Nova",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "Binghatti Nova, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.052139282226562,
+    "lng": 55.219276428222656
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 832,
+  "size_m2": 77.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Siddharth Kamalakannan Kamalakannan Anjineyalu",
+    "agency": "METGALA PROPERTIES L.L.C",
+    "phone": "+971544779911",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Tamil",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for rent in Binghatti Nova, District 12\n\nApartment for Rent in Binghatti Nova – District 12, JVC\n\nExperience comfortable modern living in this spacious unfurnished 1-bedroom apartment in Binghatti Developers’s sought-after Binghatti Nova community. Overlooking a peaceful neighborhood park and playground, this home offers a bright layout and excellent amenities in the heart of JVC.\n\nProperty Details\n1 Bedroom\n1 Bathroom\nSize: 832 Sq. Ft.\nUnfurnished\nSpacious Living & Dining Area\nL-Shaped Corner Kitchen\nPrivate Balcony\nPark & Playground View\nAmenities\nSwimming Pool\nKids’ Pool\nFully Equipped Gymnasium\n24/7 Security\nCovered Parking\nFamily-Friendly Community\nAbout the Building\n\nBinghatti Nova is a contemporary 15-storey residential development in JVC by Binghatti Developers, featuring modern architecture and premium facilities. The project includes basement parking, podium parking levels, and convenient access to parks, retail, and major Dubai roads.\n\nVirtual viewing available upon request.\n\nFor more information or to arrange a viewing, contact:\nMetgala Properties LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/0953ade6-5444-42ff-bb58-7e321a9144c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/e5bf6e99-5b39-4a2c-8887-f31902874574/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/a6f1cc5f-f02e-45e6-9aa8-f30f9ff51531/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/71c9b892-6bd6-4dcb-b413-bc0cb1c84d3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/3738e926-1d2c-4150-84e4-3d3dc70d21cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/7188175c-46d2-4a5e-954b-681c1b126ffc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7FDCF3K341M6WH9TDVF10G9J58/5b33b379-a625-43c8-b003-67e01c95d083/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7FDCF3K341M6WH9TDVF10G9J58",
+    "listed_days_ago": 17,
+    "broker_license": "92001",
+    "agency_license": "1571615",
+    "zone_name": "Binghatti Nova",
+    "dld_permit": "71449658521",
+    "rera_authority": "METGALA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=59pcwe2z4qkn40ijivbyjx4l331unwgom25fgbfdmtpfhajid"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.94,
+    "size_vs_average_pct": 0.85,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

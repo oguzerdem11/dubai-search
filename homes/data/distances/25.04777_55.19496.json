@@ -1,0 +1,18 @@
+{
+  "lat": 25.04777,
+  "lng": 55.19496,
+  "building_name": "The Imperial Residence A",
+  "community": "Jumeirah Village Triangle",
+  "driving_km": 8.8,
+  "driving_min": 13.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.85,
+  "walking_min": 118,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 14.62,
+  "marina_driving_min": 19.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 10.52,
+  "marina_walking_min": 140,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

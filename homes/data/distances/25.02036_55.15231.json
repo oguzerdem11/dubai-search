@@ -1,0 +1,18 @@
+{
+  "lat": 25.02036,
+  "lng": 55.15231,
+  "building_name": "Millennium Talia Residences",
+  "community": "Al Furjan",
+  "driving_km": 9.28,
+  "driving_min": 13.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.02,
+  "walking_min": 107,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.08,
+  "marina_driving_min": 17.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.64,
+  "marina_walking_min": 129,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

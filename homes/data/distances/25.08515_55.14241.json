@@ -1,0 +1,18 @@
+{
+  "lat": 25.08515,
+  "lng": 55.14241,
+  "building_name": "Spectacular Sea View | High Floor | WFH++",
+  "community": "Botanica Tower",
+  "driving_km": 6.61,
+  "driving_min": 10.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.51,
+  "walking_min": 47,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.55,
+  "marina_driving_min": 8.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.55,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

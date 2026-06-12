@@ -1,0 +1,88 @@
+{
+  "listing_id": "14064775",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-k-mbl-residence-14064775.html",
+  "scraped_at": "2026-06-12T05:25:46Z",
+  "building_name": "MBL Residence",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster K",
+  "address_full": "MBL Residence, JLT Cluster K, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067018508911133,
+    "lng": 55.139827728271484
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 752,
+  "size_m2": 69.86,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-04-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anila Rehman",
+    "agency": "Reliable Home Properties",
+    "phone": "+971561883983",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Reliable Home Properties is pleased to introduce 1 Bedroom luxury Furnished MBL Residence Tower located at the heart of Dubai’s waterfront community - Jumeirah Lakes Towers, \n- High Floor\n- Fully Furnished\n- Brand New Furniture\n- 1 Bedrooms\n- 2 Bathrooms\n- Size: 751.64 Sqf\n- Built-in wardrobes\n- High-speed elevators\n- Prayer room\n- Fantastic GYM with 4500 SQFT\n- Jacuzzis\n- Barbecue area on the podium level\n- Central air conditioning\n- Allocated covered parking for each unit\n- Balcony\n- Near Metro station\n- Almas West Lake view apartments\n- Swimming pool with panoramic lake view\n- Professionally landscaped surroundings\n- Grand entrance, modern lobby, and luxury corridors\n\nFor more information and viewing please contact Our Senior Property Consultant.\nMiss. Anila Rehman \nBuyers, Sellers, and Tenants can reach Fazal Real Estate Broker anytime.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/f99b2595-b19a-4cff-a404-c6bd14e114fc-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/f5395dba-fca6-4d84-99f4-403b674ed8b6-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/1fc57d64-52af-42bf-8553-6c2e6aefd962-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/372e35c4-a277-4c3a-aff2-d496ee4b90dd-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/b9b7b7db-e3cd-4bca-97a6-c71990766735-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JSE93P3BDFMFGTQDPVJ54EWF/fe096937-50b2-4eb2-9f80-37a79ddbbc14-watermarked/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "freb030AR",
+    "listed_days_ago": 415,
+    "broker_license": "53887",
+    "agency_license": "978595",
+    "zone_name": "MBL Residence",
+    "dld_permit": "71172363079",
+    "rera_authority": "RELIABLE HOME PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=d9cya1ylo1wehq992q43lczbtq7vieey2wu1epkjiqqzuhlnf"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.49,
+    "size_vs_average_pct": -12.66,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

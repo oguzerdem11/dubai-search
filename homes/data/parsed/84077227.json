@@ -1,0 +1,89 @@
+{
+  "listing_id": "84077227",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-falcon-tower-84077227.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Falcon Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Falcon Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.19356346130371,
+    "lng": 55.26353454589844
+  },
+  "price_aed_yearly": 94800,
+  "price_aed_monthly": 7900,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 1000,
+  "size_m2": 92.9,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mr Ajhar",
+    "agency": "My Room Holiday Homes Rental",
+    "phone": "+971563461818",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Family Building | Monthly Rental | Include All* | Free Wifi | Free Parking | GYM Membership\n\nLimited Time Huge Discount OFFER!!! Rent A Brand-New Fully Furnished Luxury 1 Bedroom Apartment include FREE Wi-Fi, Gym Membership, Swimming Pool Membership, Gas, Parking & Maintenance in one of the Most Beautiful Family Building in Business Bay Dubai. \n\nUltra Luxury Beautiful 1 Bedroom Apartment Available on Monthly basis. \nPlease feel free to call Mr. Ajhar +971 54 435 7801\n\nUltra Luxury\nBrand New Furniture\nHuge Sized\nMonthly Rent AED 7,900\nFree Internet\nFree Parking\nFree Swimming Pool\nFree Gym\nFree Gas\nFully Equipped Huge kitchen\nDinning area\nBrand New Washer & Dryer\nLaundry Room\nDEWA not included\nHuge size Attached Washroom\n24 Hours Security\n\nPrice: AED 7,900 Include FREE (Wi-Fi, Gym, Gas, Swimming Pool, Parking & Maintenance etc )\n\nPlease feel free to call Mr. Ajhar +971 54 435 7801",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/1a9217c3-be60-4add-be04-b53886e173ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/a2785bc0-af26-42eb-adbf-2a51f2fe7d77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/23234fe7-a27e-46f6-b60a-41817dc9e71f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/d4e7617d-1328-48a0-ad0d-de52545fd42c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/3503a138-a241-4585-94dc-06fa8f3f28a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/249b3a47-ba1a-40fd-b08c-99c81a2aa433/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/ceccd880-d333-46e6-a918-b8aa7055528c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZPEEDS2WKAR403VDKCWCQK20G/69230cf3-b643-4669-a04c-a4546c1da566/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MRHH-AJHAR-7900",
+    "listed_days_ago": 40,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Falcon Tower",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -93.31,
+    "size_vs_average_pct": 9.41,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

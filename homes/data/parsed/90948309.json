@@ -1,0 +1,89 @@
+{
+  "listing_id": "90948309",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-merano-tower-90948309.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Merano Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Merano Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18488311767578,
+    "lng": 55.26056671142578
+  },
+  "price_aed_yearly": 74900,
+  "price_aed_monthly": 6241.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 662,
+  "size_m2": 61.5,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Future Empire Real Estate offers you this Luxury 1BHK Apartment in the heart of Business Bay, Dubai. This spacious, ready-to-move unit is ideal for professionals and couples looking for comfort, style, and convenience.\n\nProperty Features:\n\n1 Bedroom Apartment\n2 Modern Bathrooms\nOpen Kitchen with Cabinets\nPrivate Balcony\nUnfurnished\nSpacious Layout\nBright Interiors\n\nBuilding Amenities:\n\nFully Equipped Big Gym\nLarge Swimming Pool\nCovered Car Parking\n24/7 Security & CCTV\nFree Maintenance\n\nNearby Locations:\n\n5 minutes to Business Bay Metro Station\n7 minutes to The Dubai Mall & Burj Khalifa\n10 minutes to Hospital\n13 minutes to Jumeirah Beach\n15 minutes to Dubai International Airport\n7 minutes to Zabeel Park\n\nRental Details:\n\nRent: AED 74,900\nSecurity Deposit: 5%\nCommission: 5%\n\nFor Inquiries and Viewing:\n\nIrfan Abbasi\n\nFuture Empire Real Estate\n\nOffice 2701, Prime Tower, Business Bay, Dubai, UAE\nORN: 24140 | DED License: 885805",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/12fad852-5380-4e62-8c20-d9cd3b92c210/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/656591bd-acfa-4f87-b981-51c839f600fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/4a5dc831-4ec4-4aa1-bb80-3b09f5d48be6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/2d39f5bb-bcde-405e-bd6d-c5d384f981df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/4dd4216b-c443-44bc-afad-4042aa8bcf75/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/e65c9a7a-7cc9-41b9-aef4-ab6c9e340b68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/92909341-4c4c-4b78-a199-a91e2e750c69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V0K4N937AJ1H3HDS99X45SXTSM/94b295ce-93c7-4723-8771-dbf492afe4a9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Irfan-DMerano",
+    "listed_days_ago": 24,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Merano Tower",
+    "dld_permit": "7125282085",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7by17s8j1texuwnl942m0jt6sxnyfa8d2n1hjheebxhjlhnnv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -36.7,
+    "size_vs_average_pct": -27.89,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

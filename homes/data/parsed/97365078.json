@@ -1,0 +1,88 @@
+{
+  "listing_id": "97365078",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-opal-tower-marina-97365078.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Opal Tower Marina",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Opal Tower Marina, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06812286376953,
+    "lng": 55.132625579833984
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1889,
+  "size_m2": 175.49,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 4.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abeer Alnajjar",
+    "agency": "QASR AL RAYAN REAL ESTATE",
+    "phone": "+971555919682",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Qasr Real Estate proudly presents this spacious and well-designed 2-bedroom plus maid’s room apartment in Opal Tower, offering an exceptional combination of indoor comfort, outdoor living, and prime city convenience. Situated on a desirable low floor, this residence stands out with its rare and expansive 400 sq. ft. private balcony, creating a unique lifestyle opportunity for residents seeking extra space for relaxation, entertaining, or family living.\n\nThe apartment features a practical and generous layout designed to maximize functionality and comfort. Upon entering, you are welcomed into a bright living and dining area with ample space for both everyday living and hosting guests. Large windows invite natural light into the home, creating a warm and airy atmosphere throughout the day. The spacious proportions of the main living area make it easy to personalize the apartment according to your style and needs, whether you prefer a formal entertaining setup, a cozy family lounge, or a modern open-plan arrangement.\n\nOne of the most attractive highlights of this property is the oversized 400 sq. ft. balcony, a rare feature that significantly enhances the living experience. This outdoor extension offers excellent potential for multiple uses, including outdoor dining, children’s play space, lounging furniture, a private garden setup, fitness area, or entertaining zone. In a city where outdoor private space is highly valued, this balcony adds tremendous lifestyle appeal and practical value to the apartment.\n\nThe closed kitchen is thoughtfully designed with generous cabinetry, quality finishes, and ample countertop space to ensure convenience for daily cooking and storage. Whether for quick meals or more elaborate family dinners, the kitchen provides a functional workspace that complements the apartment’s family-friendly layout. Its enclosed design also helps maintain privacy and separation from the main living areas.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/511ec84c-ddea-4115-af1c-e3d0259a5cb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/01f02fe6-f84c-431c-937f-0640a77feb3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/65cce87b-f3c2-4f0f-aa8b-64e25408cc6b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/f0def636-84e0-4bb8-8ae8-9741f84cfcc4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/eea3d79b-a47d-445b-b550-50ab9b264c25/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/55645bb4-e5b1-451f-bb39-c2a7f6b8cad8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/c9671703-9253-41ac-b13e-884ec6a80fc2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2GR9VG3SN4W4TB5NQ0ZJD47JHG/f91e26b9-7524-4168-a5c5-fa7dcce82c78/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "2GR9VG3SN4W4TB5NQ0ZJD47JHG",
+    "listed_days_ago": 9,
+    "broker_license": "90440",
+    "agency_license": "1179193",
+    "zone_name": "Opal Tower Marina",
+    "dld_permit": "7124672800",
+    "rera_authority": "QASR AL RAYAN REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=flwaa8uajeutll81bbb8zfzj2p57bfam4a8gtwocfxomqgozs"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.78,
+    "size_vs_average_pct": 36,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

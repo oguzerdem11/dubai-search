@@ -1,0 +1,88 @@
+{
+  "listing_id": "96110345",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-n-lake-point-tower-96110345.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Lake Point Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster N",
+  "address_full": "Lake Point Tower, JLT Cluster N, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06330108642578,
+    "lng": 55.13772964477539
+  },
+  "price_aed_yearly": 79900,
+  "price_aed_monthly": 6658.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 901,
+  "size_m2": 83.71,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Ashraf",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis properties to present furnished 1 BEDROOM apartment in LAKEPOINT   in JLT Cluster N for Rent.\nProperty Details:\n-Vacant Ready to move\n- 1 BEDROOM\n- 2 Bathroom\n- Bright Living and Dining area\n- CLOSED Kitchen\n- Built in wardrobes\n- 1 Car Parking space\n- Size 901 Square feet\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, \nWith each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\nNexxis Real Estate, Al Barsha, Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/1f30a5c0-5867-4a57-9ed4-f5171f485944/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/3a13fd26-b8eb-475f-99a6-b70e5cd7c2b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/490e88cb-b9d7-4082-bb59-42b9ae692cd6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/6d08d5ad-6089-4af1-bff0-8bf9afa85928/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/6360ca20-c7ae-4f35-a4c8-7db6365fdc40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/048d230c-0535-4e0d-8f97-58b89de639e1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q6TFC4P3P6YD1KS303Q00KT5RG/25cb697f-cede-470e-854a-205adae9e90c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AHM-LPT-1BR-F-R1",
+    "listed_days_ago": 12,
+    "broker_license": "81049",
+    "agency_license": "1376976",
+    "zone_name": "Lake Point Tower",
+    "dld_permit": "7123807200",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fb01aya3ophj995lwef277m2om3oeae9dlnyflupninvkeoxj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.54,
+    "size_vs_average_pct": 4.65,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

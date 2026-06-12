@@ -1,0 +1,88 @@
+{
+  "listing_id": "16195734",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-studio-one-16195734.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Studio One",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Studio One, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.068933486938477,
+    "lng": 55.128814697265625
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 835,
+  "size_m2": 77.57,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Harris Sajed",
+    "agency": "Williams International Real Estate",
+    "phone": "+971501147166",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Skyline Elegance | Prime Location | Spacious Living \n\nWelcome to Studio One, an exquisite 2-bedroom apartment located in the vibrant Dubai Marina. This stylish residence spans 835 sq.ft and is designed to elevate your living experience, boasting breathtaking views and modern amenities that cater to luxury and comfort.\n\nKey Highlights:\n- Spacious layout with 2 bedrooms and 2 bathrooms\n- Expansive built-up area of 835 sq.ft\n- Contemporary furnishings and finishes\n- Stunning skyline views\n- Access to a range of high-end amenities\n- Dedicated parking space\n\nNearby Facilities:\nNearest school: Dubai British School – 1.5 km  \nNearest restaurant: Pier 7 – 500 m  \nNearest airport: Dubai International Airport – 30 km  \n\nThis apartment features an open-concept living and dining area seamlessly leading to a modern kitchen, perfect for entertaining guests. The bedrooms offer tranquility and privacy, making it an ideal choice for professionals and families alike.\n\nStudio One is perfectly situated in Dubai Marina, renowned for its waterfront lifestyle, with fine dining, retail options, and scenic walkways just steps away. \n\nContact Williams International to schedule your private viewing and discover the perfect blend of luxury and convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/8ddc6ebb-17b1-4cd1-a362-a5dc91a553cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/17be3817-9b8a-4f52-9560-274b91204608/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/2d5de2b7-78f3-45a4-ba1f-97b1fb9f6144/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/ba51e860-73ac-4ea5-a50b-f27331ffa544/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/af992d8c-e892-4d5c-8957-376971ac97f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/1eaf520f-d7ac-4e59-8ffb-0e460c436586/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/3dc59192-fa21-4c13-91ab-ecaad15abb7a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/3ddce8a0-7b4b-48e9-8729-aff3dda0c311/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90949N76NDGJFCFJZ8EH570KS0/2dd72153-d092-4d62-b7aa-fc003c039ae9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP28336-1",
+    "listed_days_ago": 133,
+    "broker_license": "85899",
+    "agency_license": "951444",
+    "zone_name": "Studio One",
+    "dld_permit": "7135747836",
+    "rera_authority": "MARC WILLIAMS INTERNATIONAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ax4qisj9he0wwn7t9rzqzica4fokp7by8c6abdoxvhpekbymi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.28,
+    "size_vs_average_pct": -39.88,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

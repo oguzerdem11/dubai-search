@@ -1,0 +1,90 @@
+{
+  "listing_id": "77400426",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-77400426.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 469,
+  "size_m2": 43.57,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anas Amin",
+    "agency": "TTF Real Estate LLC",
+    "phone": "+971504086868",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "TTF Real Estate presents you elegantly furnished 1-bedroom apartment for Sale in the prestigious Zada Tower, located in the heart of Business Bay. With its strategic location and close proximity to Sheikh Zayed Road, this property offers seamless connectivity to all parts of Dubai, making it ideal for both residents and investors. \n\nProperty Details: Elegant 1 Bedroom, 1 Bathroom \nSize: 468.66 sq. ft. \nReady to Move In \nHigh-Quality Furniture & Finishes \nBreathtaking Burj Khalifa & Canal Views \nWalking Distance to Metro Station \nPrime Business Bay Location \n1 Covered Parking Space \nSituated in a Premium Residential Community \nClose to All Public Transportation\n\nBuilding Amenities: \n* Temperature-controlled swimming pool \n* State-of-the-art Gym \n* Steam rooms and Saunas \n* Spacious Lobby \n* Outdoor Courtyard \n* Landscaped Gardens \n* 24 Hrs Security and CCTV \n* Concierge Service \n* Children’s pool, Shared Pool \n* Shared SPA \n* Leisure areas \n* Dining outlets\n\nExperience luxury living in one of Dubai’s most sought-after locations — perfect for comfortable city living or as a high-return investment opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/ada35b85-7c75-40d7-a447-eef39586a6bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/e3dd2e97-91da-4af9-b6a6-aaeebb212f48/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/d6a4b25a-f925-46db-b37f-0a93bdf46b8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/0a2e8051-be20-4dda-938b-2ac025a9a2a1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/210582c0-c91e-4d9d-ace6-1edd7dd831db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/e789742c-af67-495d-b0db-19a4dd5a6c17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/59d90651-1a04-4150-8577-8be5a33e705e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/159cced2-fa92-4f03-af7f-3b259690f235/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HZ462MV4DN2T7XCD1AZHK75B9C/460c9d97-d158-4030-b715-530755c6956f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ANA-ZAD-R-2305",
+    "listed_days_ago": 56,
+    "broker_license": "73537",
+    "agency_license": "1486319",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249173815",
+    "rera_authority": "T T F REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zg1hfix1s14imtveh1ph4ci8fxk9na9tle8dcbstwwvsweiea"
+  },
+  "market_data": {
+    "price_vs_average_pct": -36.61,
+    "size_vs_average_pct": -48.91,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

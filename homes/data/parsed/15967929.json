@@ -1,0 +1,91 @@
+{
+  "listing_id": "15967929",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dream-towers-dream-tower-1-15967929.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Dream Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "Dream Towers",
+  "address_full": "Dream Tower 1, Dream Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.070425033569336,
+    "lng": 55.13576889038086
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 678,
+  "size_m2": 62.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Yawar Mehmood",
+    "agency": "Aeon & Trisl Real Estate Brokers",
+    "phone": "+97142977444",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Aeon and trisl is proud to present this one-bedroom apartment for rent in Dream Tower  Dubai Marina\n\npartial marina and sheikh road view \n\nRent 75000/ \n\nProperty feature:-\n\n- 1 Bedroom \n- with 2 bathroom \n- huge balcony with beautiful view \n- Fully furnished \n- mid floor \n- bright apartment \n-size 678 square feet \n\nBuilding facility:-\n\n- Swimming pool \n- Gym \n- one reserve parking \n- Almaya super market on the ground floor \n\nArea Facility:-\n\n- Very close to DMCC metro station \n- easy access to sheikh zayid road towards Sharjah and Abu Dhabi \n- 15 minutes walk to JBR walk\n- walking distance to marina walk \n- tram station \n\ncall for more details and viewing \n\nDubai Marina is a waterfront city, the emerald-green waters framed by some of the tallest – not to mention some of the most architecturally impressive – residential towers in the world.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/7f08c763-db6e-45ad-bc8d-d83cf07ddb6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/977e08dd-308c-4e67-85b4-21ee930a5d09/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/d09f4416-9356-4fa5-9021-6aaa4ac869d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/229347a9-33e6-4359-b573-5a36ee89ed8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/a04e7b01-cfec-498a-bd72-407588723f32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/988a4355-0b72-4dfd-99d7-be6d5cc8f069/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/3e1fa733-9edb-44a5-b26e-5a59b330b587/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/30bf919d-4c8b-4edd-8a0b-d2a5842c930d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/114a66eb-9791-48fd-a229-305613fe9aa9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J31XCX5VVFW1BBSR4Z11RJ2J5C/674995d4-f8d1-4300-9fe2-853d11dd206d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Portal-AT-401022",
+    "listed_days_ago": 134,
+    "broker_license": "40421",
+    "agency_license": "606477",
+    "zone_name": "Dream Tower 1",
+    "dld_permit": "7125857100",
+    "rera_authority": "AEON & TRISL REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=v18jt9erewd170d8hvneujxonqzxt5g9cvdphzeesmwukdbqj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.49,
+    "size_vs_average_pct": -20.79,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

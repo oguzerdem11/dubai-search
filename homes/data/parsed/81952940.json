@@ -1,0 +1,87 @@
+{
+  "listing_id": "81952940",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-la-riviera-estate-la-riviera-estate-a-81952940.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "La Riviera Estate A",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "La Riviera Estate",
+  "address_full": "La Riviera Estate A, La Riviera Estate, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06283950805664,
+    "lng": 55.20271682739258
+  },
+  "price_aed_yearly": 64000,
+  "price_aed_monthly": 5333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 684,
+  "size_m2": 63.55,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "RAFIL MANSOOR CHOTTANI",
+    "agency": "PRIME AND LUXE REAL ESTATE L.L.C",
+    "phone": "+971589029173",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "ABOUT LA RIVIERA ESTATE A:\n\nLa Riviera Estate is a residential development in Jumeirah Village Circle (JVC), Dubai, offering contemporary living with a touch of elegance. This stylish mid-rise building features modern architecture, high-quality finishes, and a sophisticated design that caters to residents seeking comfort and convenience.\n\nLocated along Al Khail Road, La Riviera Estates is a residential sub-community in District 10 of Jumeirah Village Circle (JVC), Dubai. The project was launched in 2008 by B&M FZCO and delivered in 2014. La Riviera Estates features townhouses, villas and two low-rise apartment buildings.\n\nPROPERTY DETAILS:\n\n- Exquisite 1 Bed \n- 1 Bathroom\n- Unique Layout \n- Balcony \n- High-End Finishing \n- Top-Notch Quality \n- 1 Covered Parking \n- Size: 684 Sq. ft.\n\nAMENITIES:\n\n- Community & Amenities:\n- Swimming Pool\n- Fully Equipped Gym\n- Landscaped Gardens\n- Kids’ Play Area\n- Near Circle Mall, Restaurants & Retail Outlets\n- Easy Access to Al Khail Road & Major Landmarks\n\n\nFOR MORE INFORMATION KINDLY CONTACT MR. RAFIL MANSOOR.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/2df84f93-c248-4a2b-8df7-2b838a0d4d3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/5e088c2e-1a24-4510-aebb-100addafce4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/b28e800d-7488-423c-8f2a-e925488a4dd4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/b4ca55ca-e0a5-4017-b7c6-9d2060340f5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/b513fe1c-a823-4e62-8988-917d003509a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/42166fbc-e5b4-41ac-947d-b7066029d37d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SNG2KG0MEKXNY2VK198Y5W2C4/64c730f8-5834-423a-bfde-1eed741dd71e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-RAF-LARIVIERA1BR",
+    "listed_days_ago": 45,
+    "broker_license": "37780",
+    "agency_license": "1268216",
+    "zone_name": "La Riviera Estate A",
+    "dld_permit": "7114959392",
+    "rera_authority": "PRIME AND LUXE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ccqc1n8eshv8cetojq25j6oolb19vm30a7eynymtawwxajrab"
+  },
+  "market_data": {
+    "price_vs_average_pct": -18.27,
+    "size_vs_average_pct": -16.79,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

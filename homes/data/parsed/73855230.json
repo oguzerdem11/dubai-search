@@ -1,0 +1,88 @@
+{
+  "listing_id": "73855230",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-royal-bay-by-azizi-73855230.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Royal Bay by Azizi",
+  "community": "Palm Jumeirah",
+  "sub_area": "The Crescent",
+  "address_full": "Royal Bay by Azizi, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.126033782958984,
+    "lng": 55.15370559692383
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 862,
+  "size_m2": 80.08,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Fayza Kartit",
+    "agency": "KARTIT INTERNATIONAL REALTY L.L.C",
+    "phone": "+971524106761",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "We are pleased to offer for rent this 1-bedroom apartment located at Royal Bay in Palm Jumeirah.\n\nProperty Details:\n\n• 1 Bedroom\n• 2 Bathroom\n• area: 861 sqft\n• 1 Parking\n• Balcony\n\nAmenities:\n\n• Private Beach Access\n• Infinity Swimming Pool\n• Fully Equipped Gym\n• Landscaped Gardens\n• Kids Play Area\n• Sauna And Steam\n• 24/7 Security\n• Concierge Services\n• Valet Parking\n• Residents Lounge\n• Covered Parking\n• High Speed Elevators\n\nRoyal Bay represents an exclusive waterfront address on the iconic Palm, designed with contemporary architecture and panoramic sea views. This elegant residence blends privacy, tranquility, and resort-inspired living, offering a prestigious coastal lifestyle surrounded by Dubai’s most renowned destinations.\n\nContact Fayza for a viewing today or further information.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/9ee04abd-5b31-4e17-9e90-d381903fc16a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/99dfa0b0-6a09-4d56-bb00-5422d228c8fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/3000f424-3b17-4c38-9e1d-8050b9b63298/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/f757431c-aa38-4c68-8fbe-1e699828a13b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/74fafa5b-40e2-4e43-8b14-23092deca555/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/a7e45012-4777-4a45-9574-58db5169d0d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/2eecf0ae-4433-4c5c-8e0d-11157ce2eec3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5WNTB418E4M40FX4Y3VBWXG2EG/df86ffe4-6adc-46e6-a672-e013afc22c0d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5WNTB418E4M40FX4Y3VBWXG2EG",
+    "listed_days_ago": 65,
+    "broker_license": "67458",
+    "agency_license": "1436458",
+    "zone_name": "Royal Bay by Azizi",
+    "dld_permit": "7128043483",
+    "rera_authority": "KARTIT INTERNATIONAL REALTY L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=d7d10orr3yfen3axse279ta7afnltcpjgrcuirvilmuxqbjkq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.69,
+    "size_vs_average_pct": -24.58,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

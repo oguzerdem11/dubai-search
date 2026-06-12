@@ -1,0 +1,93 @@
+{
+  "listing_id": "71524385",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-71524385.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 73500,
+  "price_aed_monthly": 6125.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 471,
+  "size_m2": 43.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Junaid Tahir",
+    "agency": "NEXT SPACE PROPERTIES L.L.C",
+    "phone": "+971523705871",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience contemporary urban living in the heart of Business Bay with this elegant 1-bedroom apartment in Zada Tower. this thoughtfully designed unit offers a comfortable and functional layout, including a spacious bedroom, modern bathroom, and a well-planned living area ideal for both relaxing and entertaining. The apartment features large windows that allow natural light to fill the space, creating a bright and welcoming atmosphere.\nResidents of Zada Tower enjoy a range of premium amenities, including a fully equipped fitness center, swimming pool, children’s play area, and 24-hour security, ensuring both convenience and peace of mind. The building’s prime location provides easy access to Sheikh Zayed Road, Dubai Mall, Downtown Dubai, and other key business and leisure hubs, making it perfect for professionals, couples, or small families.\nWith its modern interiors, strategic location, and access to world-class facilities, this apartment presents an exceptional opportunity to experience the vibrant lifestyle of Business Bay while enjoying comfort, style, and convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/fd24d73b-85af-4960-a69b-723f5759f60f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/6956f4e5-b05c-4358-83fd-9f3773e48b6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/26fdd1d7-986e-4894-85ac-94cb227ab53e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/66217fea-20aa-40ba-9b70-550050051ed7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/210001fe-85c5-4263-99a6-024e1d4dba5c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/ed322192-db92-4f36-a7f9-d03323ea75af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/75859786-cf39-4dfe-acff-d22eb0028b1d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/60bf5c83-487e-4d4d-a3d6-c05d7688dc9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/b674462b-4890-48d3-bd06-bb0946970824/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/f5d7aba0-4589-472d-a578-0c44783ee127/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A1HS1QKA93N144Q51EQCTXHJ4G/f85396e4-c632-4660-acd2-88787e3add52/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "JT-NSP-ZADA123",
+    "listed_days_ago": 70,
+    "broker_license": "37782",
+    "agency_license": "1531626",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249167329",
+    "rera_authority": "NEXT SPACE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=qhfcx77ww9qrzyfzu9dm58hts56p640bh661rweehbnfbucpv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.88,
+    "size_vs_average_pct": -48.69,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

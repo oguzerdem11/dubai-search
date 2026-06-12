@@ -1,0 +1,91 @@
+{
+  "listing_id": "68288067",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-damac-hills-golf-vita-golf-vita-a-68288067.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Golf Vita A",
+  "community": "Damac Hills",
+  "sub_area": "Golf Vita",
+  "address_full": "Golf Vita A, Golf Vita, Damac Hills, Dubai",
+  "coordinates": {
+    "lat": 25.023029327392578,
+    "lng": 55.24272537231445
+  },
+  "price_aed_yearly": 62900,
+  "price_aed_monthly": 5241.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 434,
+  "size_m2": 40.32,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abuzar Khan",
+    "agency": "NAHY REAL ESTATE L.L.C",
+    "phone": "+971503212113",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience modern living in this beautifully upgraded 1-bedroom apartment located in Golf Vita Tower A. Spanning 434.11 sq. ft., this thoughtfully designed home offers a perfect blend of comfort, style, and functionality—ideal for both end-users and investors.\nThe apartment is fully furnished with high-quality, contemporary pieces and has been fully upgraded to enhance both aesthetics and practicality. The living space is bright and well-laid-out, complemented by a sleek kitchen and a cozy bedroom with ample storage. The modern bathroom is finished to a high standard, reflecting the overall attention to detail throughout the property.\nSituated in a vibrant community, residents enjoy access to excellent amenities and convenient connectivity to key areas.\nProperty Features:\n1 Bedroom\n1 Bathroom\nSize: 434.11 sq. ft.\nFully upgraded\nFully furnished\nModern interiors\nIdeal for investment or end-use\nDon’t miss this opportunity to own a turnkey property in one of Dubai’s sought-after locations.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/d8e5e51f-3cd5-4286-a725-eed4a874565d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/da57e9fb-12a4-4e1f-b815-d7d42049ea49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/1dd7a6f4-1ad6-4663-a323-eedc3e00a163/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/5f27fdf9-fce0-4c38-b5f8-554de97b67ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/c0418c5a-8b34-401a-9704-ac9a7bd56a9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/40af9e6e-fc46-499e-8856-eabc321adff2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/dcc078dd-13d4-485b-a4ea-049a0f5442d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/5612303b-273b-4758-a03f-27d52b528973/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/a5360bf4-e3e4-461a-8e81-c2d7a7c5c61b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CNGV0RZY92QPW3YE510RBNNEHG/117f1415-93fd-4d0f-a91a-44f365c21693/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "golfvita",
+    "listed_days_ago": 78,
+    "broker_license": "64230",
+    "agency_license": "1477558",
+    "zone_name": "Golf Vita A",
+    "dld_permit": "71103601838",
+    "rera_authority": "NAHY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ibakfq0dqveg65gkfxs4g3hvssh7a7ath1imuxqzekmejbjlt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.41,
+    "size_vs_average_pct": -47.14,
+    "area_average_rent": 82129,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

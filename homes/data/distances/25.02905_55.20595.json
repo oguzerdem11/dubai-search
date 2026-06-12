@@ -1,0 +1,18 @@
+{
+  "lat": 25.02905,
+  "lng": 55.20595,
+  "building_name": "Al Andalus tower H",
+  "community": "Jumeirah Golf Estates",
+  "driving_km": 12.58,
+  "driving_min": 15.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 487.49,
+  "walking_min": 6699,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 16.88,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 486.29,
+  "marina_walking_min": 6683,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.08024,
+  "lng": 55.15125,
+  "building_name": "Tamweel Tower",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 6.01,
+  "driving_min": 8.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.3,
+  "walking_min": 31,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.75,
+  "marina_driving_min": 9.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.75,
+  "marina_walking_min": 23,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

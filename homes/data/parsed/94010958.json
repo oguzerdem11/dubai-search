@@ -1,0 +1,89 @@
+{
+  "listing_id": "94010958",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-saba-tower-3-94010958.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Saba Tower 3",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "Saba Tower 3, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.077028274536133,
+    "lng": 55.146026611328125
+  },
+  "price_aed_yearly": 124993,
+  "price_aed_monthly": 10416.08,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1229,
+  "size_m2": 114.18,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Khan",
+    "agency": "Eloquent Properties LLC",
+    "phone": "+971567644120",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Eloquent Properties is proud to present you Saba Tower 3 are the same high rise towers being developed in the Jumeirah Lake Towers development, which is located between the interchange 5 on Sheikh Zayed Road, opposite to the Dubai Marina and next to the Jumeirah Islands. They are being built in plots Q1 and Q3, which will be next to the New Dubai Gate (Q2) tower.\n\nThe towers are both 36 storey residential towers with over 700 freehold apartments from studios to 5 bedroom penthouses. Studio, Studio Grande, 1 and 2 bedroom apartments are fully furnished. There are also some unfurnished 3 bedroom, 4 bedroom, 4 bedroom penthouse duplex, and 5 bedroom penthouse apartments.\n\nThe amenities and facilities include the modern health club, a roof top cafe terrace, temperature controlled swimming pool, pool for kids, high speed elevators, covered parking, leisure areas, 24 hour security, and optional nursery, nanny and daycare services. \n\nFeatures & Amenities:\n-Allocated Parking Slots\n-Swimming Pool & Steam Room & Jacuzzi\n-Basement Parking\n-24/7 Security\n-Kids Play Ground\n-Gym or Health Club\n-Security Staff\n-CCTV Security",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/99d108a7-ea4b-4ae5-afa4-9c149b00b9b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/4b69c1db-36ec-43ac-8d26-5e7335a31c5e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/7d9d447f-27c2-4169-af90-cea31512be84/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/abdfd322-1e24-4d01-8d94-ca9b6f71524e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/57bf467f-d53d-4bff-86e6-84128740f334/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/8895fe17-c5b9-44b3-b577-4d97394deef1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/0ef17db8-4f36-4c61-9924-8f3dd4df38b0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/fb15f5f7-229b-40ea-a3eb-17481444d450/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/a7969fe1-328e-45fa-9081-5e79e3cfd950/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JTWK6ERCRRSTRWKT7ME313AC0/cd6de66d-8242-4482-9527-166d416ba861/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MKR 2SB 78",
+    "listed_days_ago": 17,
+    "broker_license": "95742",
+    "agency_license": "1198823",
+    "zone_name": "Saba Tower 3",
+    "dld_permit": "7119447000",
+    "rera_authority": "ELOQUENT PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2bwz9z0ukpw8q8dxp5ume1snmox72ltc1d4zgfmspemsdpzvo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.85,
+    "size_vs_average_pct": -10.42,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

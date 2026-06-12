@@ -1,0 +1,87 @@
+{
+  "listing_id": "82821822",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-masaar-residence-82821822.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Masaar Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Masaar Residence, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.0553035736084,
+    "lng": 55.19846725463867
+  },
+  "price_aed_yearly": 58999,
+  "price_aed_monthly": 4916.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 787,
+  "size_m2": 73.11,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-04-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Shaikhani",
+    "agency": "Huts Real Estate",
+    "phone": "+971585784871",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "HUTS REAL ESTATE LLC brings for you a JUST LIKE NEW | FULLY FURNISHED 1BR IN MASAAR RESIDENCES | READY TO MOVE IN. Step into modern comfort with this brand-new, fully furnished 1-bedroom apartment in Masaar Residences. Thoughtfully designed with stylish interiors and quality finishes, this apartment is perfect for tenants seeking a hassle-free, ready-to-move-in home.\nPROPERTY FEATURES:\n1 Spacious Bedroom\nFully Furnished with Contemporary Furniture\nBright & Airy Living and Dining Area\nModern Kitchen with Quality Appliances\nElegant Bathroom with Premium Fittings\nWell-Planned Layout Maximizing Space\nBrand New | First Tenant Opportunity\nKEY HIGHLIGHTS:\nMove-In Ready – Just Bring Your Essentials\nIdeal for Professionals & Couples\nStylish Interiors with Comfortable Living Space\nWell-Maintained & Fresh Unit\nBUILDING AMENITIES:\n24/7 Security & CCTV Surveillance\nHigh-Speed Elevators\nCovered Parking\nGym & Lifestyle Facilities\nFamily-Friendly Environment\nLOCATION BENEFITS:\nEasy Access to Major Roads\nClose to Supermarkets, Cafés & Daily Essentials\nWell-Connected & Convenient Community\nRENTAL DETAILS:\nRent: AED 58,999/- per year\nPayment Plan: 4 Cheques\nA perfect blend of style, comfort, and convenience in a brand-new development.\nContact us today to schedule a viewing and secure this beautiful home!\nContact our Sales Executve for more Details:\nMr. Uzair Shaikhani",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/a0981d90-8d12-4c25-84c3-24c9bf3cce4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/78952efa-53bf-44e5-b6bf-a18bda16df8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/6ee78cf6-e8e7-42da-9836-c646828a825e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/b55a4aa1-5730-4651-b510-beb81ae40128/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/5abb9559-1812-4037-9077-abb805d1149f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F2HSCP9X227YWZ77R106T37G9M/86f3e9b0-1f25-442a-9625-4857a5605143/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RENT-MASAAR-1BED-01",
+    "listed_days_ago": 43,
+    "broker_license": "59166",
+    "agency_license": "1121186",
+    "zone_name": "Masaar Residence",
+    "dld_permit": "7116518335",
+    "rera_authority": "HUTS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jpry9bg17ob0piy6ixor7qs9apdx1vcz157boiftarzhpvsew"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.65,
+    "size_vs_average_pct": -4.26,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "96948571",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-2-96948571.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 2, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 647,
+  "size_m2": 60.11,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sanjay Bulchandani",
+    "agency": "Banke International Properties",
+    "phone": "+97143380088",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Banke International Properties LLC is very pleased to offer this Pleasing and Compact 1 bedroom  apartment ideally located in Dubai Marina.\nA unit designed perfectly for your comfort and relaxation. A place that you can call home.\n\nProperty Details:\n\n* Marina Diamond 2\n* Chiller Free\n* 1 Bedroom Unfurnished \n* 647.02 square feet \n* Open Kitchen\n* Mid Floor \n* SZR Road View \n* Vacant \n* Viewing Possible by Prior Appointment only.\n* 1 parking \n* Rent AED 70,000/-   up to 4 cheques can be considered subject to acceptance.\n* Security Deposit : AED 4500\n* Agency Fees + VAT will be applicable. (AGENTS PLEASE EXCUSE YOURSELVES)\n* Utilities are on the Tenant's account.\n\n* Pictures are for illustrative purpose only \n. Apartment will be rented out as UNFURNISHED \n\nCompany name: Banke International Properties LLC\nRERA ORN: 12108 \nAddress: 415 Emarat Atrium Building, Sheikh Zayed Road, Dubai, UAE \nPrimary email: enquiries@banke.ae\nWebsite: \nCompany Profile: A real estate firm specializing in investment sales and leasing of both commercial and residential properties. We also offer property management services across Dubai...",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/30787d79-aec6-461f-9df1-eb98395daefb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/9e6a4d45-2e18-4641-80b5-5e1d34afc859/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/e27df704-a4de-4e25-831a-36d0557870fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/25526a16-726a-465b-ad1f-b0ce4233ae11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/25070293-8e2f-4d6f-9b8c-9b272f5f0b13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/009bf328-fb10-4867-a2da-66512047ab4c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/dd271b9b-92f3-417a-9d97-d14bb1fda14a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MM7EZKRBHP4AEY61782S5GBSER/7a8f6b8d-955c-4116-a2fb-2708b20fa0a8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BI-R-20-21689",
+    "listed_days_ago": 10,
+    "broker_license": "35019",
+    "agency_license": "1029301",
+    "zone_name": "Marina Diamond 2",
+    "dld_permit": "7116344000",
+    "rera_authority": "BANKE INTERNATIONAL PROPERTIES L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1hvz41e70myqjtwsph1ivfzubsgzcl5s07boreqcqzveupxql"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.09,
+    "size_vs_average_pct": -24.77,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

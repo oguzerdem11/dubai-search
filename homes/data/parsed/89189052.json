@@ -1,0 +1,87 @@
+{
+  "listing_id": "89189052",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-89189052.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jahangir Khalid ",
+    "agency": "HOUSE & HEDGES REAL ESTATE",
+    "phone": "+971557172810",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "House & Hedges Real Estate is pleased to offer this 1 Bedroom Apartment in Elite Residence located  in Dubai Marina, Dubai.\n\nElite Residence is a 91-storey residential building in Dubai Marina, Dubai. Of the 91 floors 76 are for apartments and the other 15 include amenities such as swimming pools, spas, reception areas, health clubs, a business centre and a gymnasium.\n\nPROPERTY DETAILS:  \n\n- 1 Bedroom\n- 2 Bathrooms\n- Area 736sqft\n- Built-in Wardrobe\n- Furnished\n- Covered Parking\n- Shared Gym\n- Shared Pool\n- Covered Parking\n\nRENTING PRICE:\nAED 90,000/-\n\nHouse and Hedges Real Estate, where your dream home journey begins. Our dedicated team is committed to turning your real estate aspirations into reality. Experience personalized service, unmatched expertise, and a seamless path to finding the perfect place to call home.  \n\nFor more details or to schedule a viewing, please contact our dedicated team member Mr. Jahangir Khalid.\n\nWe're eager to assist you on your journey to finding your dream home. Thank you for choosing House & Hedges Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/0110206f-2a7e-47bb-9fb7-6d29accd08af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/a1677ae1-9267-45e3-83e6-0bb94e9ce802/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/35f16c40-da96-478f-9992-114578237867/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/ef4454ab-7454-4fc8-b767-09ad5268bf5d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/39c0d7bd-22f5-4507-8536-9a13cc65c097/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/7f927066-1f2f-44ee-b898-ec46c48ea05e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/15F4888A5Q3MHNCZ3AX89DT2F4/8a312fe8-e528-437b-a43e-2a1d33c6bb9f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "15F4888A5Q3MHNCZ3AX89DT2F4",
+    "listed_days_ago": 28,
+    "broker_license": "69890",
+    "agency_license": "1121209",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148064010",
+    "rera_authority": "HOUSE AND HEDGES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ufm1erilhx9pqm3klxxyktfinakl3tv99tw2jhwixdagwnctq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -13.9,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

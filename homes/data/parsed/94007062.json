@@ -1,0 +1,91 @@
+{
+  "listing_id": "94007062",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-the-pad-94007062.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "The Pad",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "The Pad, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.184904098510742,
+    "lng": 55.2821044921875
+  },
+  "price_aed_yearly": 79995,
+  "price_aed_monthly": 6666.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 653,
+  "size_m2": 60.67,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Haseeb Ahmed Noor Ahmed Khan",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in The Pad, Business Bay.\n\nKey highlights of the apartment:\n\n1 Bedroom\n1 Bathroom\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Haseeb- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/f90e0de9-6744-46cb-87a2-4d67794e14d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/92922038-922f-4b46-a22b-36579ed254b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/56581797-62c3-473d-809d-756ae023531e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/c2a4cd07-6cbf-4e69-ba52-6d5fcaa893a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/424d93ae-e43a-4c4b-81d3-05700661c4e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/83ae730b-6c4f-4618-95b6-e9c00a9781c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/78084f52-d71e-4be7-a654-ca4ecb844de7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/86e0a262-ed30-4068-9d10-b394dd72b241/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/506a5606-fb75-48ab-9b27-7453714dca01/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2CWF73VW7Z8BGFSWR1EJ081D38/2efa4d0a-fe30-4561-8b87-f59a8e753e08/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "2CWF73VW7Z8BGFSWR1EJ081D38",
+    "listed_days_ago": 17,
+    "broker_license": "53273",
+    "agency_license": "1026605",
+    "zone_name": "The Pad",
+    "dld_permit": "7117947272",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=13whnlyo9357pdgil4ewyipcqpdleld2wdxifqnrqqwnrorrc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -28.87,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

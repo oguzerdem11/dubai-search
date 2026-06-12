@@ -1,0 +1,18 @@
+{
+  "lat": 25.23373,
+  "lng": 55.29497,
+  "building_name": "Park Gate Residence 2",
+  "community": "Bur Dubai",
+  "driving_km": 28.82,
+  "driving_min": 27.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 29.07,
+  "walking_min": 387,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 24.31,
+  "marina_driving_min": 22.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 27.87,
+  "marina_walking_min": 371,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

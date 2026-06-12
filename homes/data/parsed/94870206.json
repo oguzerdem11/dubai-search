@@ -1,0 +1,89 @@
+{
+  "listing_id": "94870206",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-2-94870206.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 2, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 572,
+  "size_m2": 53.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this Ready to Move, 1 Bedroom apartment in Marina Diamond 2, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathroom\nFully-Furnished\nWith Balcony\nSheikh Zayed Road Open View\nChiller Free\nWell Kept and Excellent Condition Apartment\n\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nRooftop Swimming Pool\nGymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\n\nOne of the earliest real estate ventures in Dubai Marina, which is a significant landmark and an integral part of the city's history, is Marina Diamond. It has six buildings and 1300 completed flats, including studios, one- and two-bedroom homes that have been turned over to their respective owners. One of those residences is Marina Diamond 2.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/3b0b4a7d-7da6-4f0b-b16c-ed9049b0c7c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/e0e1bd40-cc10-4be4-9244-0ee13206c187/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/d6185f96-b908-49db-9188-8df79c7a0bdf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/73e26f81-7b3b-40c8-b3e1-11843069a3e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/f8bfbb02-3f89-4297-a974-b22ebc680aa7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/cd793a85-749e-45a8-94a7-9ae007690d3d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/9708c0db-3098-4e23-8a56-d2f052e2a597/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FWHAESSMV59XCZQXNY1KJYPX6R/8d9e48c9-cfa8-4a66-87ec-978ccc624096/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "FWHAESSMV59XCZQXNY1KJYPX6R",
+    "listed_days_ago": 15,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Diamond 2",
+    "dld_permit": "7116360800",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fzmcd58uxus1ej2dlv0b43chhrxld2k1sufsmeolwxrsbwwvi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -47.6,
+    "size_vs_average_pct": -33.18,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

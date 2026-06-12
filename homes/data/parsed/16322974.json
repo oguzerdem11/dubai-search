@@ -1,0 +1,89 @@
+{
+  "listing_id": "16322974",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-forte-forte-2-16322974.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Forte 2",
+  "community": "Downtown Dubai",
+  "sub_area": "Forte",
+  "address_full": "Forte 2, Forte, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.195541381835938,
+    "lng": 55.26884078979492
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 847,
+  "size_m2": 78.69,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Riley Cole Speed",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Riley from White and Co Real Estate is delighted to present this modern, spacious 1 bedroom apartment in Forte, Tower 1, Downtown. \n\nThis low-floor apartment has a large layout of 847.55 square feet, with views of the boulevard. The apartment has been furnished with luxurious high-end furnishings and gives a homely yet luxurious feel. \n\nProperty details: \n\n- 1 bedroom \n- 847.55 sq ft layout (largest 1 bedroom layout) \n- Chiller free \n- Large balcony \n- Open plan kitchen with spacious dining area\n- Kitchen appliances included \n\nBuilding amenities: \n\n- 24/7 Security\n- Fully Equipped Gym\n- Kids Playground\n- Shared Swimming Pool\n- Residents Lounge\n- Theatre/ cinema room \n- squash courts \n- Close to Burj Khalifa and Dubai Mall \n\nForte is situated in the vibrant new cultural district in the heart of downtown, opposite the Dubai Opera adjacent to the iconic Burj Khalifa and fountains. the Dubai Mall is 10 10-minute walk away, this apartment offers unrivaled convenience.\n\nTo arrange a viewing of this apartment today, please contact Myles.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/13160baa-698d-41b7-9237-053181e70cc2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/1930aec5-0017-4189-a35a-17a1685cf061/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/21e90932-06bf-449d-86ab-a6b702d500b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/46e80f4a-3ee6-4c91-90bb-58d7da128732/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/300b75a1-be78-4d38-9a58-f17529bcc437/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/b55d8279-2a30-4571-a3c9-c872bc6b7943/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/099a6f37-65dd-4a7f-8c56-0a911cd44089/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/13bacd9e-bc1f-4d2b-a7d3-96665471e5c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/38b6d999-66e1-4d86-ae1d-e3c46ec99597/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZSW4R3QRZ7HGAS2V2FZGAVAWGR/efb6cf96-ce45-410d-a04b-9640a0c729be/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-86576",
+    "listed_days_ago": 118,
+    "broker_license": "95025",
+    "agency_license": "923264",
+    "zone_name": "Forte 2",
+    "dld_permit": "71185258872",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2f2u4qh34440sjtor7qyz1rm83fh4mt5kn1avurxsvrrdooqj"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -5.47,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

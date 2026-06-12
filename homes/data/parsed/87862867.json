@@ -1,0 +1,90 @@
+{
+  "listing_id": "87862867",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-meydan-meydan-one-azizi-riviera-azizi-riviera-13-87862867.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Azizi Riviera 13",
+  "community": "Meydan",
+  "sub_area": "Azizi Riviera",
+  "address_full": "Azizi Riviera 13, Azizi Riviera, Meydan One, Meydan, Dubai",
+  "coordinates": {
+    "lat": 25.172651290893555,
+    "lng": 55.30793762207031
+  },
+  "price_aed_yearly": 74990,
+  "price_aed_monthly": 6249.17,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 597,
+  "size_m2": 55.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hassan Subhani",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer a Lavish 1 Bedroom Apartment in Azizi Riviera 13. Azizi Riviera 13 is an eight-storey residential building under development in Azizi Riviera, Meydan, Dubai. Azizi Riviera 13 will comprise a mix of studios, one-, two- and three-bedroom apartments. The development will contain an estimated 220 units. The project was completed by April 2022.\n\nThe Property Highlights are: \n1 Bedroom \n1 Bathroom\n1 Parking Space \nBalcony\nBuilt in Wardrobes\nCentral A/C\nFully Fitted Kitchen\nKitchen Appliances \nGymnasium\nShared S/Pool\nLobby in Building\nChildren’s Play Area\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/03f28304-2304-43af-851e-8095101ad16e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/71d47c95-3f9e-4c44-9be1-6dd556e7a91f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/0a04624c-027d-46d6-a827-6e471627f542/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/e8e87804-485f-4baf-89bd-91a27b7d9a1b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/ad69e85e-1d6f-4233-ab08-4d4d9d176b4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/b8cbda22-be28-4981-95dc-5dfce894ad51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/c7e0b5c7-b163-4ebd-a352-ddb345ae26f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/be1f075d-e599-4aa7-815a-22c96175c89f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VZC1TRWZ77DMCT48EWN3V8YE4W/766e691c-e421-4873-8b7f-332d3b725fcc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-VZC1TRWZ77DMCT48EWN3V8YE4W",
+    "listed_days_ago": 31,
+    "broker_license": "62075",
+    "agency_license": "1386601",
+    "zone_name": "Azizi Riviera 13",
+    "dld_permit": "71141733274",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wml3m6tpol5w4qbtqx1gb2bmkxxo7a9dxnmlatbmdbonzqgeg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.84,
+    "size_vs_average_pct": -13.6,
+    "area_average_rent": 87031,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

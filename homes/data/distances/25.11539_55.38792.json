@@ -1,0 +1,18 @@
+{
+  "lat": 25.11539,
+  "lng": 55.38792,
+  "building_name": "Silicon Avenue",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 33.6,
+  "driving_min": 30.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.82,
+  "walking_min": 784,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 33.96,
+  "marina_driving_min": 33.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 57.62,
+  "marina_walking_min": 768,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

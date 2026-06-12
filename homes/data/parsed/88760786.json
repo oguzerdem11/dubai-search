@@ -1,0 +1,91 @@
+{
+  "listing_id": "88760786",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-hadley-heights-88760786.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Hadley Heights",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Hadley Heights, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.058263778686523,
+    "lng": 55.211055755615234
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 876,
+  "size_m2": 81.38,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammad Danish",
+    "agency": "Elio Properties",
+    "phone": "+971527559877",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Bengali"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover contemporary lifestyle living at Hadley Heights, a modern residential development located in the heart of Jumeirah Village Circle. Designed with elegant architecture and smart layouts, the project offers spacious apartments, premium finishes, and bright interiors that enhance everyday comfort.\nResidents benefit from a full range of lifestyle amenities including a swimming pool, fully equipped gym, landscaped leisure areas, kids’ play zones, and dedicated community spaces. Floor-to-ceiling windows and open-plan designs create a light-filled, airy living experience ideal for modern urban living.\nStrategically positioned in JVC, Hadley Heights offers seamless access to major highways, schools, retail centers, and key destinations across Dubai. With strong rental demand and attractive ROI potential, it stands out as an excellent opportunity for investors and end-users seeking long-term value in one of Dubai’s most popular residential communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/525223ae-fc42-409c-8cd9-0a748bbfa08c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/a83d0131-0765-4f3b-9ad0-eead4cfb24d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/794603fd-34ae-4423-9778-f0320b8b98f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/35a10f4b-0ce9-46e3-a26e-688768a04d17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/a5029e0b-b381-4efd-9676-c939e944c9ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/189540c3-5402-4f45-91ee-5e6761eee349/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/a679737f-16f7-4c18-8fd6-a2bf54d6ccdb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/4f0746f0-e986-46b5-a14f-1c302bd9b66d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/931CBBC8DWRYFCPV4ZMAM65EPW/31abef86-9ef4-4236-b9c7-178f0215e0c1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "931CBBC8DWRYFCPV4ZMAM65EPW",
+    "listed_days_ago": 29,
+    "broker_license": "66447",
+    "agency_license": "989034",
+    "zone_name": "Hadley Heights",
+    "dld_permit": "71482356273",
+    "rera_authority": "ELIO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0fid8u52a5c1qojdyopofic6oza5c09avkqiuudkuklizyuqy"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.17,
+    "size_vs_average_pct": 6.57,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

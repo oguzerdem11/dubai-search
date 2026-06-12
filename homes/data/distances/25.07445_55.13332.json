@@ -1,0 +1,18 @@
+{
+  "lat": 25.07445,
+  "lng": 55.13332,
+  "building_name": "Exclusive | High Floor | Amazing Views",
+  "community": "Aurora",
+  "driving_km": 5.6,
+  "driving_min": 8.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.52,
+  "walking_min": 34,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.27,
+  "marina_driving_min": 8.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.17,
+  "marina_walking_min": 16,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

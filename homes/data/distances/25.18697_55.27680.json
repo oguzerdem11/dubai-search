@@ -1,0 +1,18 @@
+{
+  "lat": 25.18697,
+  "lng": 55.2768,
+  "building_name": "Spacious | Tranquil Community | Near Park",
+  "community": "South Ridge 1",
+  "driving_km": 26.45,
+  "driving_min": 27.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.63,
+  "walking_min": 328,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.94,
+  "marina_driving_min": 22.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.43,
+  "marina_walking_min": 312,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07894,
+  "lng": 55.14854,
+  "building_name": "High Floor Designer 1BR – Furnished | Smart Home",
+  "community": "Green Lakes 3",
+  "driving_km": 6.37,
+  "driving_min": 9.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.98,
+  "walking_min": 26,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.11,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.58,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

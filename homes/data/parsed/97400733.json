@@ -1,0 +1,86 @@
+{
+  "listing_id": "97400733",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-merano-tower-97400733.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Merano Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Merano Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18488311767578,
+    "lng": 55.26056671142578
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 644,
+  "size_m2": 59.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": 2,
+  "payment_negotiable": false,
+  "available_from": "2026-06-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hamza Shahid",
+    "agency": "Sapphire Real Estate Brokers",
+    "phone": "+97144539614",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Living in Business Bay means residing at the crossroads of Dubai’s professional pulse and vibrant lifestyle—a place where sleek skyscrapers frame your everyday existence. The Merano Tower rises elegantly across the Dubai Canal, offering a compact yet complete retreat that balances modern convenience with serene views. This first-floor apartment unfolds into 644 sqft of serene living space, perfectly suited for those who value both connectivity and calm. Step inside to discover a thoughtfully designed studio that flows seamlessly from the living area to the sleeping zone. Floor-to-ceiling windows invite abundant natural light, enhancing the bright and airy feel of the semi-furnished space. Built-in wardrobes line one wall, offering smart storage solutions, while the kitchen, equipped with modern appliances, stands ready for culinary creativity. Central A/C ensures year-round comfort, making each room a peaceful haven regardless of the season outside. Beyond the private sanctuary of your apartment lies a wealth of shared amenities designed for holistic living. Unwind by the resort-style pool or recharge in the state-of-the-art gym—both just a short walk away. The children’s play area and dedicated pool cater to families, while the building’s lobby provides a sophisticated entrance to your day. Security and concierge services offer round-the-clock peace of mind, allowing you to focus on what matters most. Positioned in one of Dubai’s most iconic neighborhoods, you’re minutes from Downtown Dubai, Burj Khalifa, and the bustling Dubai Mall. The Business Bay Metro Station is nearby, linking you effortlessly to the city’s key hubs. Enjoy dining at waterfront restaurants, explore the Dubai Canal’s scenic promenade, or experience world-class entertainment just steps from your door. This location combines convenience with an unparalleled urban lifestyle. Available for 70,000 AED yearly, paid in two cheques, this apartment represents a rare blend of accessibility and luxury. It’s more than a place to stay—it’s a gateway to experiencing Dubai at its finest. Reach out today to secure this exceptional opportunity before it’s claimed.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/90VT22SHA1G65ECHEDC52MG0ZW/fa2bcd36-37f1-4c57-8ed5-ff88bab11dfc/1312x894.jpg?v=8fbcd6a4351f2fa64779bce37a4908c7",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90VT22SHA1G65ECHEDC52MG0ZW/f59c9144-2ff8-4152-bc54-6355f6552290/1312x894.jpg?v=141784a11a723c0b83b68e1467989994",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90VT22SHA1G65ECHEDC52MG0ZW/be2a885e-7862-4416-a14c-bf6129efab6b/1312x894.jpg?v=f94e55e3cc3ddba85f5030355a2d080e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/90VT22SHA1G65ECHEDC52MG0ZW/080fdde2-f4eb-476b-9cf3-e98f29a6bc11/1312x894.jpg?v=aab6eb96a00ed48753c5e7a493f9911d"
+  ],
+  "regulatory": {
+    "reference": "HAMZA|BBMER1BR|",
+    "listed_days_ago": 9,
+    "broker_license": "54278",
+    "agency_license": "562560",
+    "zone_name": "Merano Tower",
+    "dld_permit": "7125282601",
+    "rera_authority": "SAPPHIRE REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zf4t8uzvvdtjk97vny5gqxmdycdz52ovgaz4yahugnjnvntdw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.74,
+    "size_vs_average_pct": -29.54,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

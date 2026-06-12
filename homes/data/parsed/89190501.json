@@ -1,0 +1,89 @@
+{
+  "listing_id": "89190501",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-azizi-mina-89190501.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Azizi Mina",
+  "community": "Palm Jumeirah",
+  "sub_area": "The Crescent",
+  "address_full": "Azizi Mina, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.1269474029541,
+    "lng": 55.153533935546875
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 856,
+  "size_m2": 79.52,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Amy Johnston",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Amy at White & Co. is proud to present this beautiful 1-bedroom apartment at Azizi Mina, located on the Crescent of Palm Jumeirah. This elegant residence offers a luxurious coastal lifestyle with breathtaking sea and Burj Al Arab views.\n\nThe apartment features a spacious open-plan layout with floor-to-ceiling windows, allowing plenty of natural light and seamless connection to a large private balcony overlooking the Arabian Gulf. The bedroom is generously sized with built-in wardrobes. The semi-closed kitchen opens to a bright living and dining area, perfect for entertaining or relaxing in style.\n\nResidents of Azizi Mina enjoy direct private beach access, an infinity pool, a fully equipped gym, spa facilities, a 24-hour concierge, and secure parking. The building’s prime location combines resort-style tranquility.\n\nKey Features:\n• 1 Bedrooms, 1 Bathrooms\n• Sea & Burj Al Arab views\n• Spacious balcony\n• Floor-to-ceiling windows\n• Direct beach access\n• Infinity pool & gym\n• 24/7 security & concierge\n• Unfurnished",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/14432ccc-434a-4c18-8471-1049cecc848a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/eb928f64-b963-4515-a5f2-64b114b9c3cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/e3a996c7-1bc9-46d2-a336-66662c42c751/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/5228d97c-dd5b-4f15-98eb-e51a6bb54d14/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/3817fb64-98c2-4e1e-947e-b0499ee931ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/06a16646-1c7a-46b6-a300-3913f28db883/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/3ce546ee-dcd4-411c-ba10-4ecfc22344c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/6ada9bc8-aed0-44ce-9d5d-1d3450c73c1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/458e23ce-ed3c-4d53-ade5-af69328c84b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V8ZBTC9E95Q0Y1VS91KCPX2DGC/18286c82-b8a0-4892-8ddc-73eda3d2ff13/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-189433",
+    "listed_days_ago": 28,
+    "broker_license": "95583",
+    "agency_license": "923264",
+    "zone_name": "Azizi Mina",
+    "dld_permit": "7133040947",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4205fi3q6jw35qhr7buvpvwmzz94jo3pochdwhfxoxsyyanzi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -44.26,
+    "size_vs_average_pct": -25.11,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

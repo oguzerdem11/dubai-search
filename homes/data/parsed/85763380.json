@@ -1,0 +1,88 @@
+{
+  "listing_id": "85763380",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-85763380.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 703,
+  "size_m2": 65.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sana Sheikh ",
+    "agency": "Maxwell Real Estate",
+    "phone": "+971522537750",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "MAXWELL REAL ESTATE PROUDLY PRESENT 1 BED FURNISHD/ UNFURNISHED APARTMENT IN ESCANE TOWER DUBAI MARINA.\n\nThe apartment includes a bright open-plan living and dining area, a modern kitchen, and a large balcony offering stunning Marina and city views. The bedroom comes with built-in wardrobes, and the unit features one bathroom, ensuring added practicality for everyday living.\n\nProperty Details :\n-1 Bedroom\n-1 Bathroom\n-BUA: 703 Sq. Ft.\n-Fully furnished/Un furnished(multiple options available)\n-Open-plan kitchen & living area\n-Built-in wardrobes\n-Spacious balcony with Marina & city view\n-1 Covered parking\n\nBuilding Amenities:\n\nTemperature-controlled swimming pool\nFully equipped gymnasium\nHigh-speed elevators\n24/7 security and CCTV\nConcierge and reception area\nWell-maintained common areas\n\nLocated in Dubai Marina, the property offers excellent connectivity and is just minutes away from Dubai Marina Mall, JBR, and the metro and tram stations, providing easy access to key destinations across Dubai.\nFor viewing please contact.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/317fa788-5230-4e1e-b162-252d5c91f472/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/07bb71bb-728b-4879-be1a-7b78fbc21bb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/891ec266-0ffd-441c-9cb2-73e33b7ee84e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/646b45ae-4ee2-4853-b22b-e9a9e9337c85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/1edb73c3-9a56-4c11-a2eb-62b564c44785/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/80753c78-7ebb-4678-8b24-347a07bb6595/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1B7HDHP62N482D7VVJQGSWM7G/1f8de15c-a57e-484b-974a-93c3c28b0b09/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "B1B7HDHP62N482D7VVJQGSWM7G",
+    "listed_days_ago": 36,
+    "broker_license": "63980",
+    "agency_license": "960362",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117660886",
+    "rera_authority": "MAXWELL REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3qomz478kvqzwtetpma64vb9co8edc0jy5cucykzkdbziaswx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.12,
+    "size_vs_average_pct": -17.87,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

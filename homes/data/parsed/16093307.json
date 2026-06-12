@@ -1,0 +1,91 @@
+{
+  "listing_id": "16093307",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-royale-16093307.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Burj Royale",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Burj Royale, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.19164276123047,
+    "lng": 55.28019332885742
+  },
+  "price_aed_yearly": 180000,
+  "price_aed_monthly": 15000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1088,
+  "size_m2": 101.08,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Highend Holiday Homes",
+    "agency": "Highend Holiday Homes",
+    "phone": "+971505069469",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Burj Royale – 2 Bedroom Apartment | Downtown Dubai\n\nThis furnished 2-bedroom, 2-bathroom apartment is located in Burj Royale, Downtown Dubai, developed by Emaar Properties. The unit includes a balcony with views of Burj Khalifa and the Dubai Fountain.\n\nThe apartment features built-in wardrobes, central air conditioning, and a fully equipped kitchen. Residents have access to a shared swimming pool, gym, 24/7 concierge, and covered parking.\n\nLocated in Downtown Dubai, the property is within walking distance of Dubai Mall, along with restaurants, supermarkets, and other daily conveniences.\nPricing:\n\n\nAED 25,000/month (including WiFi, electricity, and water)\nAED 240,000/year (excluding WiFi, electricity, and water)",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/e8d208c4-4125-496d-a989-cdc70e508d31/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/97699459-c267-482d-a6ad-fe8b09f8be8a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/2b547792-cb4e-438e-9555-526aec44043e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/b1479c29-2fb6-4615-b239-ce4dfa799c83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/0a89d899-7f2c-42ef-ba0c-20a07042c25b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/1aef5934-1d24-4b54-b1ae-c18185b980c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/93876b5f-3e9e-42c7-941f-10d87d56f048/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/4b2c3f6a-16e6-47cb-8bfc-1c2bff082a6b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/35f4b397-2ef0-4a30-b2ed-4b677e4c73b3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/0a2be1e9-a5d3-4a7b-9ea2-4bc1c916ac46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/4d073c7e-13e7-4115-a019-c821a6ddb2f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EVNDDHSB6714XBC71QMAREB320/5f6741ad-7995-4b4f-8c66-007ebf593b0e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "EVNDDHSB6714XBC71QMAREB320",
+    "listed_days_ago": 145,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Burj Royale",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -22.33,
+    "size_vs_average_pct": -24.86,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": false,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "listing_id": "80682849",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-kempinski-blvd-80682849.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Kempinski BLVD",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Kempinski BLVD, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.200878143310547,
+    "lng": 55.27633285522461
+  },
+  "price_aed_yearly": 156999,
+  "price_aed_monthly": 13083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 768,
+  "size_m2": 71.35,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-04-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdulla Mohammed",
+    "agency": "STRATFORD PROPERTIES L.L.C",
+    "phone": "+971585546654",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Urdu",
+      "Spanish",
+      "Other",
+      "Portuguese",
+      "Memon",
+      "Gujarati",
+      "Punjabi",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "StrStratford Properties\n\nPresents a stylish 1-bedroom apartment in Kempinski Central Boulevard, offering modern luxury living in one of Downtown Dubai’s most prestigious addresses.\n\nProperty Details:\n\nType: 1 Bedroom Apartment\nSize: 768 sqft\nFully Furnished\nSpacious Bedroom\nModern Bathroom\nFully Equipped Kitchen\nBright Living Area with Large Windows\n\nRental Options:\n\nYearly Rent: AED 156,999\nDaily Rent: AED 420 per night\n\nProperty Description:\nThis beautifully furnished 1-bedroom apartment is designed for comfort and practicality, featuring a well-planned layout that maximizes space and natural light. The unit offers a cozy yet elegant living environment, complete with quality furnishings and modern finishes. Ideal for both short-term and long-term stays, residents enjoy a refined lifestyle with access to premium amenities and a highly central location in Downtown Dubai.\n\nCommunity Overview:\nKempinski Central Boulevard is located in the heart of Downtown Dubai, offering a luxury lifestyle surrounded by iconic landmarks. With close proximity to Burj Khalifa, Dubai Mall, and the vibrant Boulevard, residents enjoy world-class dining, shopping, and entertainment options. The community is known for its upscale atmosphere, excellent connectivity, and vibrant city energy, making it one of the most sought-after residential destinations in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NP89NBJPWWZ8CXZSQCFS3HP9Z0/0ab7bbc6-d297-4625-8179-85d92e4714fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NP89NBJPWWZ8CXZSQCFS3HP9Z0/ad532ce0-9a64-4330-92f1-7f178a824252/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NP89NBJPWWZ8CXZSQCFS3HP9Z0/0468288b-6893-42c4-ac8a-f1e16a777ef8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NP89NBJPWWZ8CXZSQCFS3HP9Z0/9fb44bdb-9283-4083-af6f-d593c070bbbe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NP89NBJPWWZ8CXZSQCFS3HP9Z0/ff21a6cd-1f8a-4e98-94a0-5f93778ab9ee/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AISH-111-IMRAN",
+    "listed_days_ago": 48,
+    "broker_license": "91257",
+    "agency_license": "1254118",
+    "zone_name": "Kempinski BLVD",
+    "dld_permit": "7142745440",
+    "rera_authority": "STRATFORD PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vm3c4l5g89ztp1yhpgnwu101ct3eh7jatu1xykmlfogdykotq"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.75,
+    "size_vs_average_pct": -14.29,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

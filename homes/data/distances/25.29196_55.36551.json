@@ -1,0 +1,18 @@
+{
+  "lat": 25.29196,
+  "lng": 55.36551,
+  "building_name": "Sheikha Alya Building",
+  "community": "Al Nahda",
+  "driving_km": 40.15,
+  "driving_min": 38.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 41.51,
+  "walking_min": 553,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 35.64,
+  "marina_driving_min": 33.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 40.31,
+  "marina_walking_min": 537,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

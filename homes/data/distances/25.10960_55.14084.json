@@ -1,0 +1,18 @@
+{
+  "lat": 25.1096,
+  "lng": 55.14084,
+  "building_name": "The Fairmont Palm Hotel & Resort",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.03,
+  "driving_min": 14.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.3,
+  "walking_min": 97,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.52,
+  "marina_driving_min": 9.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.1,
+  "marina_walking_min": 81,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

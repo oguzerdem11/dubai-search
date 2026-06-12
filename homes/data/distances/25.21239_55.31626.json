@@ -1,0 +1,18 @@
+{
+  "lat": 25.21239,
+  "lng": 55.31626,
+  "building_name": "Binghatti Avenue",
+  "community": "Al Jaddaf",
+  "driving_km": 31.62,
+  "driving_min": 29.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 38.18,
+  "walking_min": 508,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 27.11,
+  "marina_driving_min": 25.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 36.98,
+  "marina_walking_min": 492,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

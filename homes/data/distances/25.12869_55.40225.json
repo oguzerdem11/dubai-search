@@ -1,0 +1,18 @@
+{
+  "lat": 25.12869,
+  "lng": 55.40225,
+  "building_name": "Ayat Oasis",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 35.76,
+  "driving_min": 32.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 57.59,
+  "walking_min": 767,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 36.12,
+  "marina_driving_min": 35.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 56.39,
+  "marina_walking_min": 751,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "86183236",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-majan-aras-residence-86183236.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "ARAS Residence",
+  "community": "Majan",
+  "sub_area": "Majan",
+  "address_full": "ARAS Residence, Majan, Dubai",
+  "coordinates": {
+    "lat": 25.093997955322266,
+    "lng": 55.31557846069336
+  },
+  "price_aed_yearly": 62000,
+  "price_aed_monthly": 5166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 818,
+  "size_m2": 75.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": true,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mahmoud Tallis",
+    "agency": "Dream Design Real Estate L.L.C.",
+    "phone": "+971567923103",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Semi Furnished 1 Bedroom | Spacious Layout | Balcony | Flexible Payments\n\nDiscover comfortable and modern living in this semi-furnished 1-bedroom apartment in Aras Residence, located in the growing community of Majan.\n\nSpanning 818 sqft, this well-maintained apartment offers a bright and spacious layout, ideal for individuals or couples seeking a comfortable lifestyle in a convenient location. The unit features a private balcony and comes equipped with essential furnishings and appliances, making it ready for immediate move-in.\n\nThe apartment includes kitchen appliances, TV, and other essential fittings, providing both practicality and comfort.\n\nProperty Details:\n\n1 Bedroom Apartment\nSize: 818 Sqft\nSemi Furnished\nPrivate Balcony\nKitchen Appliances Included\nTV Included\nBright & Spacious Layout\n\nRental Price:\n\nAED 62,000 per year\nFlexible Payment Options Available\n\nLocated in a peaceful and well-connected neighborhood, Aras Residence offers easy access to major roads, supermarkets, schools, and daily conveniences—making it an ideal choice for modern urban living.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/2b1d4ffe-d045-4193-85dc-c958bc2ec9ae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/3a3eeb13-4a23-43f8-8da2-9ba5f858f7d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/a2dabc45-5c55-4c69-88e0-f857a6205a06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/de4082cd-ac37-491b-90ff-4a359a363f34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/24268462-a376-4e2d-9aaa-debede6988b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/34191367-9c48-4fc8-97d7-2fc845ba0f5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/87e75b5b-19ef-48f9-bee1-93654db58580/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/de726272-b449-423b-8ee7-152822ea04f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/4ff18d38-235c-4fe7-b6a0-e2551d96f978/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F1VFJ6TM153TP9JEJXQ28XPVC/ce667533-45be-43df-9ce5-19a0e36dadc6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3F1VFJ6TM153TP9JEJXQ28XPVC",
+    "listed_days_ago": 35,
+    "broker_license": "57375",
+    "agency_license": "791650",
+    "zone_name": "ARAS Residence",
+    "dld_permit": "71356910706",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.15,
+    "size_vs_average_pct": -0.85,
+    "area_average_rent": 69778,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

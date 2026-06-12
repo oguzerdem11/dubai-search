@@ -1,0 +1,18 @@
+{
+  "lat": 25.24004,
+  "lng": 55.27831,
+  "building_name": "Al Hudaiba",
+  "community": "Bur Dubai",
+  "driving_km": 29.73,
+  "driving_min": 28.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 27.78,
+  "walking_min": 370,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 25.22,
+  "marina_driving_min": 23.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 26.58,
+  "marina_walking_min": 354,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

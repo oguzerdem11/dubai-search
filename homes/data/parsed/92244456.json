@@ -1,0 +1,88 @@
+{
+  "listing_id": "92244456",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-la-fontana-92244456.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "La Fontana",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "La Fontana, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.0633544921875,
+    "lng": 55.23604202270508
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 909,
+  "size_m2": 84.45,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Isra Khan",
+    "agency": "ASSET HOMEZ INTERNATIONAL PROPERTIES L.L.C",
+    "phone": "+971524563366",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Asset Homez international Properties LLC is pleased to offer this one bedroom Apartment in La Fontana Di Trevi, Arjan, Dubai for Rent.\n\nProperty Details:\n\n- Annual Rent AED 70,000\n- Unfurnished\n- 1 bedroom\n- 2 bathrooms\n- BUA: 909 sq ft\n- Spacious balcony\n- Allocated parking\n- Community View\n\nLa Fontana is a seven-storey residential building in Arjan, Al Barsha South 3, Al Barsha South, Dubai. With a wide range of luxurious lifestyle amenities, La Fontana Arjan Dubai is an ideal family-friendly community to live. It is a project by Triveni Builders & Promoters Ltd.\n\nIt is well-connected to major highways of Dubai; Umm Suqeim Road and Sheikh Mohammed Bin Zayed Road. Its proximity to these roads offers residents ease to access Dubai Motor City in South and Al Barsha South to its north side.\n\nAbout ASSET HOMEZ INTERNATIONAL PROPERTIES L.L.C\nWe at Asset Homez International Properties LLC are realty experts offering an array of exemplary services that will be of great advantage to the homebuyers who are on the lookout for the right project that matches their expectations in every way possible. By offering free consultancy services, Asset Homez makes itself accessible to a large section of people who require expert guidance. The dedicated relationship manager at the helm of affairs will constantly attend to the various queries posed by the customers. Their priorities will continue to be the organization’s biggest goal.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/050939fc-bd67-4d29-8484-f21ece88f26c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/e258a3f7-2660-45d1-9275-02fd25fb89f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/ae286c16-83a8-43b6-b458-701011de48ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/9d326eb6-d3f9-42e7-8783-b537ab06adbf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/63d93ecb-1888-4dc8-9ec3-092e1e5dd9b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/0dae05e4-7e44-4be1-b6d8-d388178972c3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AFQDSJ416NJ0EGCJ9X78HPHVA8/a9dbd61a-d8cd-4ce8-8c0e-18f8b4353d2a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AH-SAJID-LAFONTANA-345",
+    "listed_days_ago": 21,
+    "broker_license": "89376",
+    "agency_license": "923532",
+    "zone_name": "La Fontana",
+    "dld_permit": "7131804300",
+    "rera_authority": "ASSET HOMEZ INTERNATIONAL PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=52h1ctkj9n68xt9w6jegse87z2lmwcr5r042hbavdxgrnvphc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.65,
+    "size_vs_average_pct": 12.36,
+    "area_average_rent": 79234,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.10864,
+  "lng": 55.14667,
+  "building_name": "Al Shahla",
+  "community": "Palm Jumeirah",
+  "driving_km": 10.38,
+  "driving_min": 13.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.1,
+  "walking_min": 95,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.87,
+  "marina_driving_min": 8.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.9,
+  "marina_walking_min": 79,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,87 @@
+{
+  "listing_id": "77801167",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-77801167.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Business Bay",
+  "community": "Business Bay",
+  "sub_area": null,
+  "address_full": "Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.187389373779297,
+    "lng": 55.26382827758789
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 850,
+  "size_m2": 78.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bilal Fayaz",
+    "agency": "Living Vacation Homes Rentals",
+    "phone": "+971561474342",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for rent in Palm Jumeirah\n\nI'D LIKE TO BE INFORMED THAT PICTURES ARE USED FOR ILLUSTRATION PURPOSES ONLY THE ACTUAL VIEW WILL BE SHOWN UPON VIEWING.\n\nIn Business Bay, close to Dubai Mall, Apartment has an indoor pool and a washing machine. This fully furnished accommodation has direct access Beach, guests have covered parking available with free Wi-Fi and basic amenities.\n\n- Free Wi-Fi/TV Cable/Television\n- Free Covered Secured Parking\n- Free Housekeeping Services Once a week\n- Free towels, Shampoo, Soap, and Conditioner\n- Free Gymnasium, Pool, Steam, Sauna and Lockers\n- Dubai electricity & water bills Included\n\nFully Furnished apartment with living room, a flat-screen TV, an equipped kitchen with an oven and a microwave, and 2 bathrooms, Towels and bed linen are provided in the apartment.\n\nAt the apartment your guests are more than welcome to have homely experience.\nEnjoy direct access to Sheikh Zayed Road, connecting you seamlessly to the pulse of the city.\n\nFOR FURTHER DETAILS AND VIEWING PLEASE CALL WHATSAPP ANY TIME ON +971564605105",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/6f91a757-f137-49c5-9f39-5688fa60d485/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/1a6ae2ca-760d-4af7-bad0-6af15d494f46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/19e9b3ed-6bcc-4e9c-abd5-38ba74e83941/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/2258dfe9-70b8-4d00-82b0-e8a60d08b83a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/ad334f27-cfa7-48a7-8da9-0d32fee44b14/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/5a3e8f44-00b5-4947-9f64-89980099a061/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/0a97ae84-7d08-476a-9337-268ab8668549/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/49cc701e-5626-45f7-bf97-4bab6da65a9d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/0590de42-344d-4bd9-a3e0-b355614ad951/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BEW05YCN698N6Z117GFCGMCXYR/2738a81e-e067-432b-8a92-6d8b0a0dd974/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BBay-1BHK",
+    "listed_days_ago": 55,
+    "broker_license": "821309",
+    "agency_license": "",
+    "zone_name": "Business Bay",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.34,
+    "size_vs_average_pct": -7,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

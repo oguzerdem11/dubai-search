@@ -1,0 +1,87 @@
+{
+  "listing_id": "73112576",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-damac-towers-by-paramount-tower-a-73112576.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Tower A",
+  "community": "Business Bay",
+  "sub_area": "Damac Towers by Paramount",
+  "address_full": "Tower A, Damac Towers by Paramount, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186037063598633,
+    "lng": 55.291751861572266
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1516,
+  "size_m2": 140.84,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": " Gad Tawfik",
+    "agency": "KYG PRESTIGE PROPERTIES L.L.C",
+    "phone": "+971563135292",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "KYG Prestige is proud to offer this 2-bedroom apartment for rent in Tower A, DAMAC Towers by Paramount Hotels and Resorts, Business Bay, offers a practical layout with multiple living zones and city views. The home is furnished/partially furnished across key rooms and features open-plan living, modern bathrooms, and several balconies providing Meydan and downtown views. \n\nProperty Details:\n• 2 bedrooms with built-in wardrobes and padded headboards\n• Multiple bathrooms with walk-in shower and bathtub options\n• Area Size: 1,516.84 sq ft\n• Kitchen Appliances\n• Open-plan living and dining area with sectional sofa and TV setup\n• Modern kitchens with peninsula counter, cooktop and extractor hood\n• Balcony access from living room and bedrooms\n• Large windows for natural light and city outlooks\n• Balcony or terrace with glass railing\n• Swimming pool access within the development\n• Barbeque area in the complex\n• 24/7 security and reception-style lobby (typical building feature)\n• Proximity to public transport and key road networks\n\nLocated in Business Bay, the tower sits close to major roads connecting to Downtown Dubai, DIFC and Sheikh Zayed Road. The area offers nearby retail, dining outlets and hotel facilities within and around the complex. Meydan and canal-side routes are a short drive away, while Dubai Mall and Burj Khalifa can be reached within a brief commute depending on traffic.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/10c16bbb-fa54-4d47-a692-d057091db4d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/9674b750-7224-423b-8230-73f5ec36144f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/a77891ea-f21c-4a1c-926c-55167e1f7420/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/e0fa5c0b-1d47-4fa9-ba99-6cdab0ff6b55/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/949680e7-1519-41fd-aa79-2e6a7825dfaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/8e9a273f-5f13-4f0d-b400-3969c8f5cad1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GXQK3JZJAPVQV393XB2BMGKXNR/17e2eca3-e32d-4829-a83d-a7b87aed5271/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "KYG-R-499",
+    "listed_days_ago": 66,
+    "broker_license": "92836",
+    "agency_license": "1237295",
+    "zone_name": "Tower A",
+    "dld_permit": "7117446252",
+    "rera_authority": "KYG PRESTIGE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=nfzmmo3wpexvlk3fahdaxgysaag7q7i4cb55rtjgzabvmmdoi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": 11.14,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

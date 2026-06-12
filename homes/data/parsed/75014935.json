@@ -1,0 +1,87 @@
+{
+  "listing_id": "75014935",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-safi-safi-1-safi-1a-75014935.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Safi 1A",
+  "community": "Town Square",
+  "sub_area": "Safi 1",
+  "address_full": "Safi 1A, Safi 1, Safi, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.01144790649414,
+    "lng": 55.28881072998047
+  },
+  "price_aed_yearly": 59000,
+  "price_aed_monthly": 4916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 572,
+  "size_m2": 53.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-04-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Fadi Ahmad",
+    "agency": "Ana Real Estate",
+    "phone": "+97142200443",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Ana Real Estate is proud to offer this 1 bedroom apartment located in Town Square Safi 1.\n\nFeatures:\n\n- Multi-building complex                                                         \n-  Unfurnished\n- 1 Bedroom\n- 1 Bath\n- Laundry room\n- Open Kitchen                \n- Built In Wardrobes.\n                                                                             \n                                                         \nAmenities:                                                   \n\n- Swimming Pool\n- Gym\n- Evant Room\n- covered Parking\n- Security\n\nSafi 1 Apartments is a multi-building complex in Town Square, DubaiLand, Dubai.From Safi 1 Apartments it takes roughly 31 minutes to drive to Dubai Mall, 28 minutes to Palm Jumeirah, 27 minutes to Burj Al Arab and 33 minutes to The Walk JBR.\nAirport proximity\nDubai International Airport (DXB) is roughly 34 minutes' drive and the new Al Maktoum International Airport is roughly 35 minutes' drive.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/822edc44-bd52-43f1-94ea-b0d1f154962c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/15e44060-d0e8-49e4-8df3-2d7f3f81b95a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/7a95e175-3c52-4ed7-9d29-d4b37b55a2e6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/a7a9ee11-c368-492d-a9b2-1156ba33a42e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/cfa6b8ef-bc29-4eb8-b53a-dfa6399ac292/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/489de8e1-1edb-4afe-b4cd-6a7d5c78b0b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9H0MDVT4GTYCAYTB9Q45EVMG0/60c84797-d6ef-49b6-b652-2fb8ffb55781/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ana-640",
+    "listed_days_ago": 62,
+    "broker_license": "70816",
+    "agency_license": "825935",
+    "zone_name": "Safi 1A",
+    "dld_permit": "7123000034",
+    "rera_authority": "ANA REALESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1jon4o6xxjsy27wmhjj9pykf32xrfwgb0zvypelarugyhrtat"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.11,
+    "size_vs_average_pct": -11.59,
+    "area_average_rent": 67900,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

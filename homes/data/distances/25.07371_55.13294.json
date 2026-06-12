@@ -1,0 +1,18 @@
+{
+  "lat": 25.07371,
+  "lng": 55.13294,
+  "building_name": "Available Mid June | Chiller Free | Pool View",
+  "community": "Delphine",
+  "driving_km": 5.78,
+  "driving_min": 8.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.38,
+  "walking_min": 32,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.45,
+  "marina_driving_min": 9.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.3,
+  "marina_walking_min": 17,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

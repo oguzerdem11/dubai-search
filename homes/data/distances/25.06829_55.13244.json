@@ -1,0 +1,18 @@
+{
+  "lat": 25.06829,
+  "lng": 55.13244,
+  "building_name": "Fully Furnished | Spacious Layout | Prime Location",
+  "community": "Marina Opal Tower",
+  "driving_km": 4.17,
+  "driving_min": 7.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.11,
+  "walking_min": 28,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.9,
+  "marina_driving_min": 10.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.55,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

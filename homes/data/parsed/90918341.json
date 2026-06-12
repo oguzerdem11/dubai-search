@@ -1,0 +1,91 @@
+{
+  "listing_id": "90918341",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-residency-90918341.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Mayfair Residency",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Residency, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181949615478516,
+    "lng": 55.27723693847656
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 614,
+  "size_m2": 57.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saqib Saleem Khan",
+    "agency": "Fairy Homes Real Estate",
+    "phone": "+971523705872",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "This 1-bedroom apartment in Mayfair Residency is available for rent in Business Bay, Dubai. The home offers an open-plan living and kitchen area, one bathroom, and a private balcony with urban and canal-facing views. The interior is unfurnished with wood-effect flooring and neutral finishes, providing a practical base for personal setup.\nKey Features & Amenities:\nOne bedroom\nOne bathroom\nOpen-plan living area\nBuilt-in wardrobe\nWood-effect flooring\nBalcony\nCanal and city views\nDowntown city view\nMarina view potential\nUnfurnished layout\nAdditional Property Highlights:\nCompact modern kitchenette\nGranite kitchen countertops\nBuilt-in microwave\nStainless steel refrigerator\nFloor-to-ceiling windows\nTrack and ceiling lighting\nTiled bathroom with bathtub\nWall-mounted towel rack\nUtility space with washer\nHigh-rise residential tower\nParking in podium levels\nLandscaped surroundings nearby\nThis apartment in Business Bay benefits from canal-side city living with quick access to nearby bus stops and metro stations within a short drive. The location offers convenient connectivity via Sheikh Zayed Road and Al Khail Road, placing Downtown Dubai, Burj Khalifa, and The Dubai Mall within easy reach. Residents can access a range of dining, retail, and everyday services in and around the community.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/5a5614a1-7e47-45a5-90c3-13f883e3cc0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/4d083c56-247a-4a8d-96b0-1ac4c8c85214/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/ccde8af0-5b99-4170-afb2-3234c95f7e62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/56f6af78-8c9c-4806-963d-9ec5aa954a4a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/05480856-7572-4237-9161-437290492ce1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/9c1e2be1-d36a-46de-b18d-0c52df92eb01/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/41f5bc1b-7912-45df-945b-19c6a7d959cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/0b76fa62-55e1-4d06-8b3d-95c2816cd8cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7Q6DE8RHCRGHEZ84MEMDPAT1G8/5a38f231-9822-46aa-b89c-40d9f7cde651/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SH-FH-RENT-MFR",
+    "listed_days_ago": 24,
+    "broker_license": "53226",
+    "agency_license": "1001158",
+    "zone_name": "Mayfair Residency",
+    "dld_permit": "7129262700",
+    "rera_authority": "FAIRY HOMES REALESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2xunlto4u4doprhyrseqv1c4jefy2nozvxpcxeckkpsqxexsq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.06,
+    "size_vs_average_pct": -33.12,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

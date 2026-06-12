@@ -1,0 +1,18 @@
+{
+  "lat": 25.18495,
+  "lng": 55.28962,
+  "building_name": "New 2 bhk apartment in Nobles tower Business Bay",
+  "community": "Nobles Tower",
+  "driving_km": 30.51,
+  "driving_min": 30.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 26.2,
+  "walking_min": 348,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 26.0,
+  "marina_driving_min": 25.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 25.0,
+  "marina_walking_min": 332,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

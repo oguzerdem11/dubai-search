@@ -1,0 +1,91 @@
+{
+  "listing_id": "79394584",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-ag-tower-79394584.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "AG Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "AG Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.179725646972656,
+    "lng": 55.2691764831543
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 896,
+  "size_m2": 83.24,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Nawaz",
+    "agency": "Fairy Homes Real Estate",
+    "phone": "+971523705872",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This 1-bedroom apartment in AG Tower Business Bay is available for rent and offers a practical layout with an open-plan living and dining area. The unit comes furnished in the main spaces and features a private balcony with city and skyline views, along with a modern kitchen and bathroom.\nKey Features:\n1 Bedroom\n1 Bathroom\nFurnished living area\nPartly furnished bedroom\nOpen-plan living/dining\nBalcony with city view\nModern closed kitchen\nContemporary bathroom\nBuilt-in wardrobe\nGlossy tiled flooring\nAmenities:\nSwimming pool\nKids play area\nEquipped gym\nLeisure deck\n24/7 CCTV security\nLobby and reception\nConcierge service\nCovered parking\nVisitor parking\nRetail and dining nearby\nBusiness Bay canal access\nPet-friendly policy (where applicable)\nLocated in Business Bay, this apartment benefits from a balcony overlooking the surrounding city and Dubai skyline. AG Tower offers a pool deck with downtown city views, landscaped areas, and shared leisure spaces, creating a comfortable residential environment for professionals and small households.\nBusiness Bay provides convenient access to Marasi Drive, Sheikh Zayed Road and Al Khail Road, allowing straightforward connectivity across Dubai. Downtown Dubai, including Burj Khalifa and The Dubai Mall, can be reached within a short drive, while DIFC, Al Safa and Jumeirah are also accessible in similar driving times.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/de115ab4-ceeb-49f9-8274-74e3a644a290/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/48b6dcd5-5f21-464e-a90f-042c935204fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/f9e5858b-9df7-4598-86d4-61348f7aa0f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/1de14cdf-f028-42c8-baf9-740cb02d6369/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/941d76eb-2756-403a-a43c-d22fd9e93dfe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/547ea33c-265a-4a07-b23a-06a55e5911b7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/8de4de05-b807-49d0-b005-811613693cf0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/577fb08a-409b-4495-8358-2be5d476feb6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B9WNY4JQBPT63A67F7P99W7MW4/7e628680-0235-44c9-af78-5765b49f8f41/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "M.N.A.G.1BHK",
+    "listed_days_ago": 51,
+    "broker_license": "69933",
+    "agency_license": "1001158",
+    "zone_name": "AG Tower",
+    "dld_permit": "7132723583",
+    "rera_authority": "FAIRY HOMES REALESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9y20xyjci9rnwkypv8yvgmgt0pjdkmd25ca8txxqjaltixhrw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -36.61,
+    "size_vs_average_pct": -2.4,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

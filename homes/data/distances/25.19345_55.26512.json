@@ -1,0 +1,18 @@
+{
+  "lat": 25.19345,
+  "lng": 55.26512,
+  "building_name": "Paramount Tower Hotel & Residences",
+  "community": "Business Bay",
+  "driving_km": 24.48,
+  "driving_min": 24.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.01,
+  "walking_min": 306,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.97,
+  "marina_driving_min": 19.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.81,
+  "marina_walking_min": 290,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

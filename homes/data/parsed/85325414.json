@@ -1,0 +1,89 @@
+{
+  "listing_id": "85325414",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/villa-for-rent-dubai-dubai-land-rukan-rukan-3-85325414.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Rukan 3",
+  "community": "Dubai Land",
+  "sub_area": "Rukan",
+  "address_full": "Rukan 3, Rukan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.047107696533203,
+    "lng": 55.28630828857422
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 581,
+  "size_m2": 53.98,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "DIVINAGRACIA BALCE",
+    "agency": "Regen Real  Estate Brokers",
+    "phone": "+97148840841",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Step into modern comfort with this stylish 1-bedroom corner villa in the sought-after Rukan community. Perfectly positioned, this unit offers enhanced privacy, extra natural light, and a more spacious outdoor feel compared to standard layouts.\n\nThe villa features a bright open-plan living and dining area, a well-designed contemporary kitchen, and a generously sized bedroom with built-in storage. Large windows throughout the home create an airy atmosphere, while the corner positioning ensures added openness and separation from neighboring units.\n\nLocated in a peaceful, family-friendly community, residents enjoy landscaped surroundings, walking paths, and easy access to key destinations in Dubailand. The property is vacant and ready for immediate move-in, making it ideal for end-users or investors seeking a high-demand rental option.\n\nKey Features:\n\n1 Bedroom | Corner Unit\nVacant & Ready to Move In\nBright Open Layout\nModern Finishes\nPrivate Outdoor Space Feel\nFamily-Friendly Community\nExcellent Investment Potential",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/5f74f7f6-d8d7-4b6a-a54f-7ec2477197e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/ce8ed8bf-bf03-40ce-a30f-1831fc816146/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/4791de72-514d-4b3e-97f4-c7137d73161d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/2f5b2f53-b5a9-49ef-b133-80167e1851d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/1ec82bef-0993-47d9-940c-9e016d49fd07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/25346367-1951-47d8-af01-e4c899094aa4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/04340f17-bf24-4fb9-afde-4b60d2001706/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/5f503050-5651-446a-8b72-8f1c2df8b3e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/e07eb6db-651a-4fad-8a4e-6a672df3c23d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V2MQQFE3GXKAJQ2QRD5VMNJ834/98af8303-677d-4083-a855-04e206a3c73b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RREB-DIV-0000121",
+    "listed_days_ago": 37,
+    "broker_license": "52015",
+    "agency_license": "680902",
+    "zone_name": "Rukan 3",
+    "dld_permit": "65381282782",
+    "rera_authority": "REGEN REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=76ezvkdbdxv1dnwlewhrtdwawjr54nhcgfnfhdbhnwzgwljso"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.97,
+    "size_vs_average_pct": -20.84,
+    "area_average_rent": 82328,
+    "area_average_size_sqft": 734
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

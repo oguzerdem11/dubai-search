@@ -1,0 +1,89 @@
+{
+  "listing_id": "86191204",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-2-86191204.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Shams 2",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 2, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072290420532227,
+    "lng": 55.130279541015625
+  },
+  "price_aed_yearly": 119999,
+  "price_aed_monthly": 9999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1323,
+  "size_m2": 122.91,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-08T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Danyal Khan",
+    "agency": "Royal Home Real Estate",
+    "phone": "+971564043138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover your new home in the heart of Shams 2, Jumeirah Beach Residence (JBR). This exceptional 2-bedroom apartment, boasting a generous 1,323 square feet of sophisticated living space, exudes modern elegance and contemporary comfort. The spacious open-plan layout is designed for both relaxation and entertainment, ensuring that you enjoy every moment spent at home. Each of the three luxurious bathrooms features high-end fixtures and finishes, creating a spa-like atmosphere for your daily routines.\n\nProperty Features:\n* Large living room with panoramic views\n* Fully-equipped kitchen with premium appliances\n* Immaculate ceramic tiles and hardwood flooring\n* Generous built-in wardrobes in each bedroom\n* Exclusive access to the building's state-of-the-art gym\n* Refreshing swimming pool with sun deck area\n\nSituated in the sought-after community of JBR, you are within walking distance of pristine beaches, high-end dining, and renowned retail outlets. The neighborhood’s vibrant atmosphere, complete with scenic waterfront promenades, creates an idyllic setting for both relaxation and a lively social life.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/6cfccd09-3f55-4372-8be2-8955639b6017/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/1cc4a43f-b415-4703-81aa-f033695d4dcc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/85b376ae-2274-44f6-8c46-ae0a46a5cc71/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/21e894dc-8c57-48a9-bbea-777084693d1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/58bbede5-82fb-4c1a-ab36-de74cf958202/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/36789440-fb45-46a3-b77d-43a62441d9c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/7e323b4e-c74a-4a31-b7ed-cf8d8133f7c3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/33f8d1d9-e3d4-4dee-b111-db6137d3aef1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCY57Y47EC109ZH725D53CDXX4/5fec836c-7569-444d-b388-9d6e950c2d73/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-42400026",
+    "listed_days_ago": 35,
+    "broker_license": "76250",
+    "agency_license": "644917",
+    "zone_name": "Shams 2",
+    "dld_permit": "7116625100",
+    "rera_authority": "ROYAL HOME REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=polmlln42fifojjtyqmiwe2y24fr96q8zcj2dcovsgowuepky"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.52,
+    "size_vs_average_pct": -9.57,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

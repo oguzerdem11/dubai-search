@@ -1,0 +1,18 @@
+{
+  "lat": 25.22576,
+  "lng": 55.27816,
+  "building_name": "Al Habbai 4 Building",
+  "community": "Al Satwa",
+  "driving_km": 27.11,
+  "driving_min": 27.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 26.46,
+  "walking_min": 352,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.6,
+  "marina_driving_min": 22.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 25.26,
+  "marina_walking_min": 336,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

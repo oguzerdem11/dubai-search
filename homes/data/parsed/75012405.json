@@ -1,0 +1,90 @@
+{
+  "listing_id": "75012405",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-habtoor-city-meera-75012405.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Meera",
+  "community": "Business Bay",
+  "sub_area": "Al Habtoor City",
+  "address_full": "Meera, Al Habtoor City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.183704376220703,
+    "lng": 55.25554275512695
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1372,
+  "size_m2": 127.46,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Khalil ",
+    "agency": "fam Properties - Branch 2",
+    "phone": "+97143691700",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Presented by fam Properties, the largest and most trusted real estate agency in Dubai, this spacious 2 bedroom apartment is located in the prestigious Meera Tower, Business Bay. \n\nDeveloped by the renowned Al Habtoor Group, this property offers an exceptional living experience with a total area of 1,372 sqft.\n\nKey Features:\n\n  Bedrooms: 2\n  Bathrooms: 3\n  Unfurnished\n  High Floor with Stunning Community View\n\nAmenities:\n\n  Built in Wardrobes\n  Modern Kitchen Appliances\n  Open Kitchen Design\n  Laundry Room\n  Balcony with Scenic Views\n  Central Air Conditioning\n  Covered Parking\n  Concierge Services\n  Shared Gym and Pool Facilities\n  Shared Spa\n  Children s Play Area and Pool\n  Close Proximity to Metro Station\n\nThis apartment combines comfort, convenience, and luxury in one of Dubai s most vibrant communities. Ideal for professionals and families seeking a sophisticated lifestyle in Business Bay.\n\nRental Price: AED 145,000\n\nFor further details and to arrange a viewing, please contact fam Properties Dubai s leading real estate agency with over 700 expert agents operating across 24 locations. Join our 9,200+ satisfied clients who have rated us 4.9 out of 5 stars. \n\nfam Properties\nYour trusted partner in Dubai real estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/81ac5e24-8838-4172-830b-17209e164918/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/3509a6ce-408b-4dc9-b96c-f41414652e1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/0a4c2913-2f3d-4dde-9fb0-1aa54a5f302d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/3be424d6-674a-40b6-821e-bdd566f970a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/7df80795-2ad8-40c4-9128-d6d7ddabd6be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/e33befc1-5932-4a45-947a-5f00d63cdbb1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/44b5293c-6031-4926-8adb-7778b0927c76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/3699d0c5-69d6-4a6f-bbfb-348e60c238a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/8cc64511-200b-41c0-9506-3e22760bcaa6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XJ3FQJ3M01RNMAEW12TTG3T43R/52410db9-247b-4e2e-9d1f-f9e51fa7537f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-Apr-Nine-Twenty-Six-AR-162859",
+    "listed_days_ago": 62,
+    "broker_license": "69319",
+    "agency_license": "718828",
+    "zone_name": "Meera",
+    "dld_permit": "71164505293",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0u2qq7g69f89805mzhbcw538z9uz5zwgal20jlehbcavewtnb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.25,
+    "size_vs_average_pct": 0.59,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

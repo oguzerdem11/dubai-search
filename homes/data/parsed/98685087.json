@@ -1,0 +1,88 @@
+{
+  "listing_id": "98685087",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-mon-reve-98685087.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "Mon Reve",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Mon Reve, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.194047927856445,
+    "lng": 55.282920837402344
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1198,
+  "size_m2": 111.3,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "VRINDA SAWLANI",
+    "agency": "CITY HARBOR REAL ESTATE BROKERS",
+    "phone": "+971527257820",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati",
+      "Sindhi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "**2 Bedroom Apartment | Mon Rêve, Downtown Dubai**\n\nExperience refined urban living in the heart of Downtown Dubai with this spacious 2-bedroom apartment in Mon Rêve. This boutique luxury residence offers an exclusive lifestyle just moments from Dubai Mall, Burj Khalifa, and the vibrant Downtown Boulevard.\n\nThe apartment features generously sized living and dining areas, floor-to-ceiling windows that fill the interiors with natural light, and a contemporary kitchen finished to a high standard. Both bedrooms offer en-suite bathrooms and built-in wardrobes, while the well-designed layout ensures maximum comfort and functionality.\n\nResidents enjoy a range of premium amenities including a temperature-controlled swimming pool, fully equipped gymnasium, children's play area, landscaped leisure spaces, covered parking, and 24-hour security.\n\nIdeally located in one of Dubai’s most sought-after communities, Mon Rêve provides seamless access to major landmarks, world-class dining, luxury retail, and excellent transport links. Combining elegance, convenience, and modern city living, this 2-bedroom apartment is an exceptional choice for homeowners and investors alike.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/e72904a3-a3c5-458f-9683-f510f2cfbf0d/1312x894.jpg?v=4bddc9e02498984ac7bf85a23e883af0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/c97afc32-abe9-446d-ab55-8e0476c6b5d8/1312x894.jpg?v=e619ee1ec12b94b54d9557c59ca71c50",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/94926b97-29e4-435e-9220-8ca9a6266b49/1312x894.jpg?v=ef87198f435740951e07483bfa51cf5a",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/9968b878-6476-4964-a75a-f3e56f168f43/1312x894.jpg?v=756bd53fe61bd73fa804b1d8ebea0421",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/4f717e01-b785-4f4d-9623-033f1e489c55/1312x894.jpg?v=085e9dacfe8bb362755bf76ceea9a416",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TG30AQKWJ7X66Z4JFRZQ30XJX0/ca54fb62-b9f9-4684-b2be-1551041cb6e2/1312x894.jpg?v=f84bf3c4980758ef896abce8e1487cd3"
+  ],
+  "regulatory": {
+    "reference": "TG30AQKWJ7X66Z4JFRZQ30XJX0",
+    "listed_days_ago": 6,
+    "broker_license": "95640",
+    "agency_license": "1608271",
+    "zone_name": "Mon Reve",
+    "dld_permit": "7116794796",
+    "rera_authority": "CITY HARBOR REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7s3l5ybmjwzusqo0yod07d2zq55wbmsi8m6wpekvcyfjrwbas"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.96,
+    "size_vs_average_pct": -17.27,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

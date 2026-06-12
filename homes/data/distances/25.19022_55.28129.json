@@ -1,0 +1,18 @@
+{
+  "lat": 25.19022,
+  "lng": 55.28129,
+  "building_name": "Community View | Spacious Layout | Unfurnished",
+  "community": "Burj Views B",
+  "driving_km": 27.12,
+  "driving_min": 26.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.01,
+  "walking_min": 333,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.62,
+  "marina_driving_min": 21.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.81,
+  "marina_walking_min": 317,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

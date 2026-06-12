@@ -1,0 +1,18 @@
+{
+  "lat": 25.07856,
+  "lng": 55.13778,
+  "building_name": "Spacious Unit | All Bills Included | Monthly Stays",
+  "community": "Bay Central",
+  "driving_km": 6.2,
+  "driving_min": 9.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.59,
+  "walking_min": 35,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.57,
+  "marina_driving_min": 7.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.24,
+  "marina_walking_min": 17,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

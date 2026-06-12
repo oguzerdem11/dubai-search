@@ -1,0 +1,92 @@
+{
+  "listing_id": "89654886",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-aayah-residences-89654886.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Aayah Residences",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "Aayah Residences, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.055309295654297,
+    "lng": 55.22073745727539
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 974,
+  "size_m2": 90.49,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Hammad Humanyon Sheikh",
+    "agency": "MUHAMMAD HUMANYON REAL ESTATE BROKER",
+    "phone": "+971501234567",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover the epitome of spacious living with our stunning two bedrooms apartment which offers an oasis of comfort and style, perfect for families seeking ample space.\n\nFlat Highlights: \n\n2 Bedrooms\nKitchen closed\nBathroom\nCabinet \n\n1 Allocated Car Parking\nPark View\n\nAmenities:\n\nGym\nSwimming pool\nSauna Bath\n\nAgency Description:\n\nMHREB (Muhammad Humanyon Real Estate Brokers) is a market's leading real estate brokerage, expert in Residential and Commercial properties. MHREB is founded by some of the most passionate and creative individuals in the real estate business, catering the international and local clients who are interested in buying, selling, leasing or investing in both Residential and Commercial properties. Our expert team understands the business of the Residential and Commercial real estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/4a1fe3ac-58e3-42ed-a2b0-95a12c495688/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/826264c1-107b-40a1-bda7-3f73ec34937e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/31fb9158-7e58-4c61-8a4d-3d8f09960363/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/ab1a5a0b-e7c5-4943-bec9-b00ebc908e0d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/cb708571-8bd9-4d99-aad8-dccc8f0b641d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/97cfbcb1-d7f7-4ae7-856b-57d6688f7450/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/5a849042-b525-4107-b76c-a4df30b19226/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/a5f2b48e-fbb0-42ce-9250-75202cc16115/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/bbf06424-2439-42ec-93f3-17c4db0e20b3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5B5YK3VJ33RCJMWYRPWZCKSXC8/e4e0b8fa-945d-4c8f-a725-22e8a5066c17/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "JVT",
+    "listed_days_ago": 27,
+    "broker_license": "53409",
+    "agency_license": "1055700",
+    "zone_name": "Aayah Residences",
+    "dld_permit": "71388414403",
+    "rera_authority": "MUHAMMAD HUMANYON REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4pthxo6icoxvg2kh9dtt08h07ruj9k5040l7pvkwlxvydlodq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -22.26,
+    "size_vs_average_pct": -27.04,
+    "area_average_rent": 115776,
+    "area_average_size_sqft": 1335
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "16280219",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-ubora-towers-16280219.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Ubora Tower 1",
+  "community": "Business Bay",
+  "sub_area": "Ubora Towers",
+  "address_full": "Ubora Tower 1, Ubora Towers, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18086814880371,
+    "lng": 55.27101516723633
+  },
+  "price_aed_yearly": 159999,
+  "price_aed_monthly": 13333.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1564,
+  "size_m2": 145.3,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 4.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sanjay Kumar Ojha ",
+    "agency": "SKD Real Estate Brokerage L.L.C",
+    "phone": "+971555068757",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "SKD Real Estate Brokerage LLC proudly presents this fully equipped 3-bedroom apartment in the heart of Business Bay, offering a perfect blend of comfort, convenience, and modern living. This apartment is Vastu compliant and thoughtfully designed for harmonious living.\n\nPROPERTY DETAILS:\n\n• 2 Bedrooms + Maid Room + Study Room converted to (3BR + Maid Room)\n• 4 Bathrooms\n• Balcony with city/community view\n• Mid-floor unit\n• Walk-in closet\n• Built-in wardrobes\n• Marble flooring\n• Central air conditioning\n• Kitchen with appliances\n• Basement parking\n• Pets allowed\n\nAMENITIES & FEATURES:\n\n• Shared swimming pool\n• Children’s pool\n• Kids play area\n• Shared gym\n• Barbecue area\n• Lobby in building\n• 24/7 security\n• Family-friendly community\n\nCOMMUNITY & LOCATION:\n\n• Located in the vibrant Business Bay\n• Close to Downtown Dubai, Dubai Mall, and Burj Khalifa\n• Easy access to Sheikh Zayed Road and Business Bay Metro Station\n• Surrounded by restaurants, schools, hospitals, and shopping\n• Ideal for families and professionals seeking a modern lifestyle\n\nThis apartment is perfect for those looking for a ready-to-move-in, Vastu-compliant home with premium amenities in a central Dubai location.\n\nContact SKD Real Estate Brokerage LLC for more details or to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/c3bff635-96d0-46b2-83fa-6db564dd5e3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/76410c2d-21df-46e4-aa36-a1752621fee6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/0826d52c-4779-4d66-b7bc-ad9b164097d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/a36120c6-2d28-492e-a69d-a335c8df831c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/ba48c442-68b5-484d-ae6b-9a45c8b8b644/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/77874fc5-4b30-46a1-93c5-d54207847dd3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/e05d8c86-dfae-4221-afa5-822020b54628/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/2a33986b-b469-4823-b9e8-8366ae926019/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JTZQ6BMZWH1MTN26GRGVDPZY50/ee7a61f3-02ea-4a61-aec9-c6256457598a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RO-8815-1770645592617",
+    "listed_days_ago": 122,
+    "broker_license": "49866",
+    "agency_license": "1421518",
+    "zone_name": "Ubora Tower 1",
+    "dld_permit": "7129625300",
+    "rera_authority": "SKD REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8dj42bxa4ng82lvammo13yeu38jpo1gzepx4zrgooisidmccx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": 14.66,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

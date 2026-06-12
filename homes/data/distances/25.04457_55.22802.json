@@ -1,0 +1,18 @@
+{
+  "lat": 25.04457,
+  "lng": 55.22802,
+  "building_name": "Rabdan Building",
+  "community": "Motor City",
+  "driving_km": 14.91,
+  "driving_min": 17.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.09,
+  "walking_min": 6667,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 14.95,
+  "marina_driving_min": 19.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.89,
+  "marina_walking_min": 6651,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

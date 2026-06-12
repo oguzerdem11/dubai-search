@@ -1,0 +1,18 @@
+{
+  "lat": 25.1122,
+  "lng": 55.13863,
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.24,
+  "driving_min": 14.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.75,
+  "walking_min": 103,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.73,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.54,
+  "marina_walking_min": 87,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

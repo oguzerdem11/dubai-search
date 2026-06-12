@@ -1,0 +1,88 @@
+{
+  "listing_id": "91798571",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-91798571.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 83000,
+  "price_aed_monthly": 6916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 801,
+  "size_m2": 74.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Thomas Perumittom",
+    "agency": "STEVE & CO PROPERTIES L.L.C",
+    "phone": "+971585943779",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "This property is offered for rent exclusively through Steve & Co Properties only.\n\nCall anytime to arrange a viewing and experience this beautiful property for yourself!\n\nProperty Features:\n- Panoramic Sea View\n- 1 bedroom en-suite\n- Near the Tramp Station\n- Fully fitted kitchen\n- Kitchen Equipped\n- 2 bathrooms\n- High floor\n- Bright open-plan living\n- Prime Dubai Marina location\n- steps from dining, retail, and leisure options\n\nAmenities:\n- Swimming pool\n- Fully equipped gym\n- 24/7 security and CCTV\n- Concierge service\n- Covered parking\n- Tennis courts\n- Children's play area\n- Easy access to the tram station\n\nElite Residence is a unique and luxurious twin-tower development consisting of one tower with 89 floors, which will be the world's tallest residential tower upon completion. Located in Dubai Marina, jogging paths surround it, and the ground floor features an outdoor swimming pool, spa, and children's playroom. A resident barbeque pit, a parking garage with valet service, an elegant ballroom for large events, and a gymnasium are just some of the amenities that Elite Residence has to offer.\n\nAbout Steve & Co Properties:\n\nWe are an exclusive brokerage supporting the full life cycle of our clients' real estate needs. Backed by more than 40 years of collective experience, we provide comprehensive advisory that goes beyond the deal, including acquisition and exit strategy. Our work is guided by discretion, integrity, and enduring client relationships.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/c04778c5-16f8-4461-b2da-12b5da1abd8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/cb47c67b-925f-4cec-b002-733fc509e395/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/4dcaf6a6-c405-4e20-b707-246129834897/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/831610e1-79f0-43af-8754-90a634db1940/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/e3ede1c0-3ab3-48f1-b57e-22067bd47dd7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/3f39cb43-7444-4b1a-b398-8189210e87e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/3b8e2da0-fbdf-49c4-a46b-da78a273dc32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/047337d7-a9db-4437-8198-a7dcb84e013e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/40ATSX3W46GV02022W1QQXBSK4/44b9d2be-22e2-436d-8d83-85fbf76ac2a5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "012026-1464ED-Kimberly",
+    "listed_days_ago": 22,
+    "broker_license": "75261",
+    "agency_license": "1550983",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148107580",
+    "rera_authority": "STEVE & CO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xlh6qpuq2ql8v4mn1a6jq2npgzozjxlexbekblzxlqudwkzbi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -27.51,
+    "size_vs_average_pct": -6.43,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

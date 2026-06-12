@@ -1,0 +1,92 @@
+{
+  "listing_id": "76163888",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-76163888.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 138000,
+  "price_aed_monthly": 11500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1188,
+  "size_m2": 110.37,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Sadiq Imam Rizvi Syed Kamran Imam Rizvi",
+    "agency": "EVH Real Estate",
+    "phone": "+971551280285",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "EVH REAL estate is pleased to offer you this furnished 2-bedroom apartment for rent in Princess Tower, Dubai Marina, offers a practical layout with bright living spaces, multiple bedrooms and well-maintained bathrooms. The home features a comfortable living room opening to a balcony with open marina and city views.\n\nKey Features:\n• 2 bedrooms, built-in wardrobes\n• Furnished living and dining area\n• Fitted kitchen with appliances and storage\n• Bathrooms with bathtub and walk-in shower\n• Balcony with sea, marina and downtown city views\n• 1 allocated parking space\n• Access to gym and swimming pool\n• Kids play area and landscaped garden\n• Barbeque area for residents\n• 24/7 security, CCTV and lobby with reception\n\nLocation & Connectivity:\nPrincess Tower is located in Dubai Marina with convenient access to the marina promenade and nearby public transport. Residents are a short drive from Marina Mall, JBR and key arterial roads connecting to the rest of Dubai. The area offers supermarkets, cafes and everyday services within close reach.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/2f893208-42b1-4916-b21f-8b542dc24b91/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/90253bb4-1d6f-4b6e-87d2-dc07c68ff4f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/62ec13ca-82d0-474f-a090-d213a6b7dd8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/83a9f74f-67b4-4789-80ee-17a87069c7c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/fd650da6-043a-4189-8d3b-e398ecb4d8eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/a8263020-32b1-4be6-bdb5-4fa51acfa153/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/13de080e-05cc-445a-86d2-2aa5cbd1aa75/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/23b1ddaa-81bd-4a61-aafe-987a8a2f5095/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/606ef8c2-7e53-40a5-9629-9c2d087dfaee/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/082077d2-1dfb-4c75-9f55-8da03acef034/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AYTXW4AJPC4C8Z6S5T29XHC4FR/5b87b284-25c5-4abe-991c-b753b159c0b1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "2BHKRENTPRINCESS",
+    "listed_days_ago": 59,
+    "broker_license": "61403",
+    "agency_license": "1125271",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7146015550",
+    "rera_authority": "E V H REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3zux63zdxbpdgb2l3a8ake5vl3z3280t567ynzzjkxjcshmki"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.17,
+    "size_vs_average_pct": -14.47,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "85736501",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-damac-hills-artesia-artesia-d-85736501.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Artesia D",
+  "community": "Damac Hills",
+  "sub_area": "Artesia",
+  "address_full": "Artesia D, Artesia, Damac Hills, Dubai",
+  "coordinates": {
+    "lat": 25.020437240600586,
+    "lng": 55.244956970214844
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 648,
+  "size_m2": 60.2,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 6,
+  "payment_negotiable": true,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "ARSAL Mukhtar",
+    "agency": "REVO REALTY REAL ESTATE BROKERS L.L.C",
+    "phone": "+97148183183",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Revo Realty Real Estate Brokers LLC is pleased to offer this fully furnished 1-bedroom apartment in Artesia Tower D, DAMAC Hills, featuring a beautiful golf course view and flexible payment options up to 6 cheques.\n\nThis well-maintained residence offers a spacious layout, contemporary furnishings, and access to world-class lifestyle amenities, making it an excellent choice for both end-users and investors in one of Dubai’s most prestigious golf communities.\n\nKey Features:\n\n• Fully furnished & ready to move in\n• Stunning golf course view\n• Bright living space with floor-to-ceiling windows\n• Modern open-plan living & dining area\n• Fully equipped kitchen with appliances\n• Built-in wardrobes\n• Premium finishes throughout\n• Central A/C\n\nAmenities:\n\n• Swimming pool\n• Fully equipped gymnasium\n• Landscaped gardens & walking paths\n• Covered parking\n• High-speed elevators\n• 24/7 security & concierge service\n• Retail outlets, cafés & restaurants within the community\n• Direct access to Trump International Golf Club\n• Family-friendly environment with parks & leisure areas\n\nDon’t miss the opportunity to live or invest in Artesia Tower D at DAMAC Hills, where comfort meets golf-side living.\n\n For viewings, contact Arsal Mukhtar: arsal@revorealty.ae\n\nOWNERS, LIST YOUR PROPERTIES WITH REVO REALTY",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/f4af4e7b-4873-4d0f-99a7-73bd20c67730/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/06720c25-5188-4a93-977b-23b710cba6ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/9920cba1-d965-4f0e-ad90-dd277d499b54/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/2a62102e-4994-496d-af8c-357c75066cdc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/442524dc-95e5-40f2-b153-0949fb873c7b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/6d3d106b-d8bd-437a-9668-a6f07f4d8c2d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7H9HM45XJ3BBMVX63VDN4ZFY8G/8d46b2ca-4052-42cc-b31b-dcd0a93261e1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7H9HM45XJ3BBMVX63VDN4ZFY8G",
+    "listed_days_ago": 36,
+    "broker_license": "56823",
+    "agency_license": "968076",
+    "zone_name": "Artesia D",
+    "dld_permit": "7117810067",
+    "rera_authority": "REVO REALTY REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mbe0lqj4mvggmfk6tc2r31sz8pp5853mpmweuhyunxxkvyauf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.54,
+    "size_vs_average_pct": -21.64,
+    "area_average_rent": 80788,
+    "area_average_size_sqft": 827
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

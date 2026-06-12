@@ -1,0 +1,18 @@
+{
+  "lat": 25.06649,
+  "lng": 55.13814,
+  "building_name": "Make Your Offer - 2BR Hall (3Baths) 100% Lake Facing",
+  "community": "Lakeside Residence",
+  "driving_km": 3.85,
+  "driving_min": 6.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.49,
+  "walking_min": 20,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.43,
+  "marina_driving_min": 11.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.92,
+  "marina_walking_min": 26,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

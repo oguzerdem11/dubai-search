@@ -1,0 +1,91 @@
+{
+  "listing_id": "90929491",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-liva-90929491.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Liva",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "Liva, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.004287719726562,
+    "lng": 55.285213470458984
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 480,
+  "size_m2": 44.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mahyar Maleki",
+    "agency": "ELITE WAYSTAR PROPERTIES L.L.C",
+    "phone": "+971555506083",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Mahyar Maleki is pleased to offer this 1-bedroom Liva Apartment at Town Square Dubai, which is a new residential development presented by Nshama. The one-of-a-kind construction of these apartments offers residents a lifestyle that is both comfortable and convenient, and the project satisfies all the needs and requirements.\n\nUnit Highlights:\n• 1 Bedroom apartment\n• fully furnished and fitted BOSCH kitchen and Washing Machine\n• Vacant\n\n\nModern amenities and facilities\n• Dining Outlets & Restaurants\n• Kids Play Area , Parks and Leisure Areas\n• Swimming Pool\n• Tennis Courts\n\nWell connected location to key destinations:\n• EXPO 2020 -20 Minutes\n• Burj Al Arab- 24 Minutes\n• Dubai Marina- 27 Minutes\n• Al Maktoum International Airport- 29 Minutes\n\nFor more details and to show your interest, contact me",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/6580cd45-f9dc-44ed-a4ae-5ef79b40d386/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/c8a1c820-a2dc-443c-b0f6-18a38983f4df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/84f323c4-272d-4701-baa4-51107a29baa8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/921d7e11-0c22-4d91-a03f-8634b9b9abc8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/d851b77a-802e-4828-beba-dc012974641a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/a4a4ad68-f087-418b-8498-e3c9f0189004/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/3425a0e3-6d4e-475c-9bfa-38825b46a046/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/b134113e-8a08-4163-9329-f1b202f4fd08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/cce4ac95-82ba-4d3f-9898-b0df1ceae95d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/d8bac669-0f4d-412e-9927-6e58f3c84359/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGZX4QNB52VHBDB05C7ES7Y7E0/93e48a98-18fa-4d3a-8fa3-666a3509f75b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AGZX4QNB52VHBDB05C7ES7Y7E0",
+    "listed_days_ago": 24,
+    "broker_license": "52222",
+    "agency_license": "1201848",
+    "zone_name": "Liva",
+    "dld_permit": "71447791701",
+    "rera_authority": "ELITE WAYSTAR PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8pwel1yi27ql9etiz8tpe10mupmqbt03tjv3wqopjitggzhrt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.36,
+    "size_vs_average_pct": -25.81,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

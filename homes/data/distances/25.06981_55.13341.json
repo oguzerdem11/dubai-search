@@ -1,0 +1,18 @@
+{
+  "lat": 25.06981,
+  "lng": 55.13341,
+  "building_name": "Near to Metro | Spacious 1BR with Balcony | Marina View | Ready to Move",
+  "community": "Westside Marina",
+  "driving_km": 4.08,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.0,
+  "walking_min": 27,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.81,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.39,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

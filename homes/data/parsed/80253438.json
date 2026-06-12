@@ -1,0 +1,90 @@
+{
+  "listing_id": "80253438",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-80253438.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 923,
+  "size_m2": 85.75,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ehab Elsayed",
+    "agency": "GOLDEN KEY PRIME REAL ESTATE L.L.C",
+    "phone": "+971506117309",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Luxury Furnished One-Bedroom Apartment for Rent at Princess Tower, Dubai Marina \n\nThis is your chance to live in one of Dubai's most prestigious addresses, offering breathtaking views and exceptional facilities.\n\nKey Features:\n•\tLocation: Princess Tower, Dubai Marina—world-renowned for its elegance and convenience.\n•\tViews: Full, unobstructed panoramic view of the sea, Atlantis and Palm Jumeirah,\n•\tSpace: A spacious one-bedroom layout, perfect for comfortable living.\n•\tFurnishings: Fully furnished with tasteful, high-quality furniture and modern appliances\n\nFacilities in the Building:\n•\t24/7 concierge and security services.\n•\tStunning swimming pool with breath taking views.\n•\tState-of-the-art gym and fitness center.\n•\tDedicated children’s play area.\n•\tElegant communal lounge for residents.\n•\tCovered parking space.\n•\tHigh-speed elevators for swift access.\n\nLive in luxury and style at the heart of Dubai Marina, with dining, shopping, and leisure just steps away! Don’t miss out on this exceptional rental opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/aa11e01f-70ea-4a3e-a8ed-07b770551c3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/639cec7d-be6d-4fcf-95b5-aa81b811c660/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/56a77600-ae47-4e18-886c-cb81256fdae0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/6beac034-75dd-4005-8af5-10179fb378d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/45e8575c-0d06-4f73-b321-216d390cffc6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/2e4d3c76-0889-44bb-9904-5f76a4b4ea4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/73369d05-dcd3-4e29-a9d2-034f33152864/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/918a943b-ea52-46c9-9885-00a64316d82e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JV7Q0601GMSPNMVNKS0YHRWZ/c4218766-3328-4ec4-acf1-7da8e09de072/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "golden-key-prime--13245345",
+    "listed_days_ago": 49,
+    "broker_license": "74048",
+    "agency_license": "1403954",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7147376200",
+    "rera_authority": "GOLDEN KEY PRIME REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fty2vzlzies5s3ne9gwa11lb5hxfu68xoq3abeqmgsghtnlog"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": 7.83,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

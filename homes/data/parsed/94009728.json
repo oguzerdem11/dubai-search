@@ -1,0 +1,89 @@
+{
+  "listing_id": "94009728",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-mohammed-bin-rashid-city-sobha-hartland-sobha-creek-vistas-reserve-sobha-creek-vistas-reserve-tower-a-94009728.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Sobha Creek Vistas Reserve Tower A",
+  "community": "Mohammed Bin Rashid City",
+  "sub_area": "Sobha Creek Vistas Reserve",
+  "address_full": "Sobha Creek Vistas Reserve Tower A, Sobha Creek Vistas Reserve, Sobha Hartland, Mohammed Bin Rashid City, Dubai",
+  "coordinates": {
+    "lat": 25.17962074279785,
+    "lng": 55.30409622192383
+  },
+  "price_aed_yearly": 67000,
+  "price_aed_monthly": 5583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 544,
+  "size_m2": 50.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sahabzada Zabee Ullah",
+    "agency": "SHARK REAL ESTATE L.L.C",
+    "phone": "+971581565975",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "SHARK REAL ESTATE L.L.C is proud to present this comfortable and stylish living in this well-designed 1-bedroom apartment located in the sought-after Sobha Creek Vistas Reserve, Mohammed Bin Rashid City. Perfect for professionals and small families, this unit offers a bright layout and a peaceful community environment.\n\nProperty Details:\n\nType: 1 Bedroom Apartment\nBuilding: Sobha Creek Vistas Reserve\nCommunity: Sobha Hartland, MBR City\n\nFeatures:\n\nSpacious and well-lit living area\nModern kitchen with quality fittings\nFloor-to-ceiling windows\nBuilt-in wardrobes\nPremium building with excellent amenities\n24/7 security\nPrime location with easy access to Downtown Dubai, Business Bay, and Meydan\n\nCommunity Amenities:\n\nFully equipped gym\nSwimming pool\nKids’ play area\nCovered parking\n\nHigh-end lobby and reception\n\nThis apartment offers both comfort and convenience in a highly desirable neighborhood. Ideal for residents looking for upscale living with quick access to the city.\n\nContact Shark Real Estate For Multiple Options.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/e267d0f0-bd89-4be5-8242-047bc4c11326/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/d73c6160-25d3-4451-b6cf-a995303a9207/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/e2d29834-3479-460c-8c9d-aa583f33f42b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/f8d6721b-ada7-492d-9a56-886642a7a0c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/3674fffd-c3cc-4992-bdf3-7c77cd54ad99/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/a2d8b6ab-cdb6-4215-9257-94330b565c30/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/2a2db5cf-8521-4455-be18-664b80639d0b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/490R8D3G0EN44VH1TF9B0G0GXR/6685ead9-64b0-45a5-b7ff-0edc4a2f1f94/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "490R8D3G0EN44VH1TF9B0G0GXR",
+    "listed_days_ago": 17,
+    "broker_license": "49667",
+    "agency_license": "1195620",
+    "zone_name": "Sobha Creek Vistas Reserve Tower A",
+    "dld_permit": "71279492571",
+    "rera_authority": "SHARK REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6u7944ijic1773grcbh4dag2iq0rj8xiel2acpjkuurwstfwv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.68,
+    "size_vs_average_pct": -27.66,
+    "area_average_rent": 107512,
+    "area_average_size_sqft": 752
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.21705,
+  "lng": 55.27341,
+  "building_name": "JAR",
+  "community": "Al Satwa",
+  "driving_km": 27.22,
+  "driving_min": 26.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.58,
+  "walking_min": 340,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.71,
+  "marina_driving_min": 21.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.37,
+  "marina_walking_min": 324,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

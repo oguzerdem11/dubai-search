@@ -1,0 +1,18 @@
+{
+  "lat": 25.0668,
+  "lng": 55.14145,
+  "building_name": "High Floor | Near Metro | Fully Equipped",
+  "community": "Goldcrest Views 2",
+  "driving_km": 2.77,
+  "driving_min": 5.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.58,
+  "walking_min": 8,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.74,
+  "marina_driving_min": 11.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.07,
+  "marina_walking_min": 28,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

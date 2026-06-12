@@ -1,0 +1,89 @@
+{
+  "listing_id": "76973447",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/townhouse-for-rent-dubai-jumeirah-village-circle-district-12u-76973447.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "District 12U",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Jumeirah Village Circle",
+  "address_full": "District 12U, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.056434631347656,
+    "lng": 55.2148323059082
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1937,
+  "size_m2": 179.95,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mark Baker",
+    "agency": "Dacha Real Estate",
+    "phone": "+97144232006",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Dacha Real Estate is delighted to offer this amazing 2-bedroom townhouse in JVC District 12.   \n\nThis bright and spacious home enjoys a peaceful garden-facing location, offering a quiet retreat in the heart of the city. The property is well-maintained and ready to move in.  \n\nProperty Features: \n• 2 Bedrooms + 2 Bathrooms \n• Bright and airy interiors \n• Garden view in a serene setting \n• Semi-open kitchen on the ground floor \n• Living and dining area with direct garden access \n• Master bedroom with en-suite bathroom \n• Second bedroom with large terrace \n• Garage for one car  \n\nLocation Highlights: \n• 15 mins to Palm Jumeirah, JBR, and Dubai Marina \n• 20 mins to Dubai Mall & Burj Khalifa \n• 25 mins to Dubai International Airport \n• 35 mins to Al Maktoum International Airport   \n\nFor further information or to arrange a viewing appointment please contact me or alternatively visit www.dacha.ae where you will find an extensive selection of properties available for sale and for rent.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/31321999-faa8-40a9-b4cf-bb537b35c684/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/4b48dc8d-540e-4710-9abb-aafa39452bfa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/05b9b1c4-c36d-44ef-9715-f53869b1ef68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/e0d21fa0-a773-42d0-9e34-48f122f8d29d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/8949013a-f0de-48d7-9d2b-c55863a5a485/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/cbf9d767-2889-4c91-8cb8-83c60c446e4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/288ff42c-8598-4d28-9e08-cb206c174f18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/f33d5590-87af-4885-a452-a98b0d498505/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/13a144f0-f658-49d0-99e0-3ef60f4de7fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/329406BDWHFKYQ2VX9WNZQKN98/7641f4f5-9ac1-43cd-b9ab-4e343da3dfc9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DREL-7386",
+    "listed_days_ago": 57,
+    "broker_license": "69383",
+    "agency_license": "560462",
+    "zone_name": "District 12U",
+    "dld_permit": "6912232573",
+    "rera_authority": "DACHA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wc3hroim6u1smhnb6y7x786u73e1zlakuwynqqqdpbqytzcqe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.01,
+    "size_vs_average_pct": -54.58,
+    "area_average_rent": 160507,
+    "area_average_size_sqft": 4265
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

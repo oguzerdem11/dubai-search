@@ -1,0 +1,90 @@
+{
+  "listing_id": "76569264",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-eaton-place-76569264.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Eaton Place",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Eaton Place, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.060583114624023,
+    "lng": 55.200218200683594
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 790,
+  "size_m2": 73.39,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Matthew Smith",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Matt from White and Co is pleased to present this Bright and Spacious 1 bedroom in Eaton Place, JVC. The apartment is  features an open kitchen with built-in appliances, full balcony and a large sized bedroom with luxury furniture. \n\nProperty Details:\n- 1 bedroom furnished\n- Fully equipped kitchen including dishwasher\n- 1 bathroom\n- Built in Wardrobes\n- Full sized Balcony\n\nBuilding Facilities and Amenities:\n- Swimming Pool\n- Gymnasium\n- Covered Parking Space\n- 24 / 7 Security\n\n\nContact our JVC specialist Matt today for more information\n \nWhite and Co are the Brightest and Fastest growing Real Estate Brokerage Firm in Dubai.\n\nWe pride ourselves on being the most experienced new player in the market with over 80 years of experience between the team and a definite emphasis on our ability to adapt, learn and grow.\n\nOur mandate is to deliver outstanding levels of customer service above and beyond the industry benchmarks whilst adhering to the regulatory framework governing the market place.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/80e78f83-f8b7-4c57-984e-1d358c980882/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/b73b7e40-1066-4c5e-a7aa-ce2feced3800/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/610320c8-627d-4bb9-94ff-de75a6fa76eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/b755acc4-5498-4cb9-89b8-bdc56a4feda9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/daeced31-bb3c-410c-9020-137292dd0e12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/b85965a6-a706-42f1-9c15-5ce82700d720/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/d114c01a-23f2-4c59-89d1-cb80ce5d859e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/5c9c9476-b66f-41a2-bea5-98a67a50c9e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/c6e95106-85c3-4903-9fbc-54e7f5772743/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/25548638-f913-41bb-9401-fa1767cdcfbc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S8WFJNWD11HPMJGHG9YQFAAVQR/554468c8-8210-4df5-9734-5a22134956c2/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-38188",
+    "listed_days_ago": 58,
+    "broker_license": "85366",
+    "agency_license": "923264",
+    "zone_name": "Eaton Place",
+    "dld_permit": "7197540476",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ljitmw5nvvgbsdma5mm7ioym2ydn9ar432kfiggjsxeeweyul"
+  },
+  "market_data": {
+    "price_vs_average_pct": -0.39,
+    "size_vs_average_pct": -3.89,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

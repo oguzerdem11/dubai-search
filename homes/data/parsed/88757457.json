@@ -1,0 +1,89 @@
+{
+  "listing_id": "88757457",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-discovery-gardens-mediterranean-cluster-building-58-88757457.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Building 58",
+  "community": "Discovery Gardens",
+  "sub_area": "Mediterranean Cluster",
+  "address_full": "Building 58, Mediterranean Cluster, Discovery Gardens, Dubai",
+  "coordinates": {
+    "lat": 25.04291343688965,
+    "lng": 55.1386833190918
+  },
+  "price_aed_yearly": 63000,
+  "price_aed_monthly": 5250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 958,
+  "size_m2": 89.0,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "SYEDA MASHAL  ALI KAZMI",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Situated in the vibrant and well-established community of Discovery Gardens, this spacious 958 square foot apartment in Building 58 of the Mediterranean Cluster offers a harmonious blend of comfort, practicality, and serene community living. Known for its charming European-inspired architecture and lush landscaped surroundings, the Mediterranean Cluster is one of the most desirable sections of Discovery Gardens, providing residents with a peaceful yet well-connected lifestyle in the heart of Dubai.\n\nThis thoughtfully designed residence spans approximately 958 square feet, providing a generous layout that maximizes both living and functional space. Upon entering the apartment, residents are welcomed by a bright and airy atmosphere created by large windows that allow natural light to flow throughout the home. The open and inviting living area offers ample room for relaxation, entertainment, and everyday living. Whether hosting guests or enjoying a quiet evening at home, the living space is perfectly suited for a comfortable lifestyle.\n\nThe interior layout is carefully planned to provide both privacy and convenience. The living and dining areas are seamlessly connected, creating a natural flow that enhances the overall sense of openness. The neutral tones of the interior walls complement various design styles, allowing residents to easily personalize the space according to their taste and preferences.\n\nThe kitchen is designed to be both functional and practical, offering sufficient counter space and cabinetry for storage and meal preparation. Its efficient layout ensures easy movement while cooking and provides a comfortable environment for daily use. The kitchen area is ideal for residents who enjoy preparing meals at home while still being connected to the main living space.\n\nOne of the key highlights of this apartment is its spacious bedroom area, designed to provide a peaceful retreat after a long day. The bedroom offers ample space for a king-size bed, wardrobes,",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/e6a250c2-9d41-455d-8a90-fc5e20539d05/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/2d7e9e56-2f0a-48c8-a0b1-2bfe3fb2de2f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/e769dd33-4d7d-42f1-b072-6e3e2eb28bdd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/f2b53b9e-a827-4eb1-b6cb-a150f59f22e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/5eddfbab-bdf1-435b-854e-27500ab391b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/40de66cf-8be6-4049-850d-da9a7f28b6c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C12FQ826YKGEDFCRQW2TQCF8FR/0ae09e05-444a-4d9c-a248-20bbf8e45dab/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "KSM-R-326",
+    "listed_days_ago": 29,
+    "broker_license": "95767",
+    "agency_license": "1085801",
+    "zone_name": "Building 58",
+    "dld_permit": "7120757800",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1rqovqapyf8u763gjvosmlq1cu9n3ynng6z8xvswdurblkzwg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.76,
+    "size_vs_average_pct": 3.23,
+    "area_average_rent": 69816,
+    "area_average_size_sqft": 928
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "listing_id": "79428740",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-the-paragon-by-igo-79428740.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "The Paragon by IGO",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "The Paragon by IGO, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.180246353149414,
+    "lng": 55.27382278442383
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 770,
+  "size_m2": 71.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anas Andathode Hamza",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil",
+      "Malayalam"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Place Real Estate presents you a fully furnished 1 bed apartment for rent in Paragon building by IGO in Business Bay. Experience elevated urban living in this stylish 1-bedroom apartment in Paragon Building — where modern design meets exceptional convenience.\n\nThe generously sized bedroom offers a peaceful retreat, complete with built-in wardrobes and refined interiors, while the elegant bathroom is finished with modern fittings and a clean, sophisticated design.\n\nParagon Building handed over in 2025 is a new building designed to offer residents a complete lifestyle experience, with a wide range of premium amenities that cater to both relaxation and wellness.\n\nBuilding Amenities:\n\n* Resort-style swimming pool\n* Fully equipped state-of-the-art gymnasium with Burj View\n* Sauna and steam rooms\n* Landscaped leisure and relaxation areas\n* Children’s play area\n* Multi-purpose community room\n* Outdoor seating and social spaces\n* Jogging and walking tracks\n* High-speed elevators\n* Building Theatre and Library\n* 24/7 security with CCTV surveillance\n* Dedicated covered parking\n* Concierge and lobby services \n\nStrategically located, the building provides seamless access to major highways, key business districts, retail centers, cafes, and dining destinations, making it an ideal choice for professionals and investors alike.\n\nProperty Highlights:\n\n* 1 Bedroom | 1 Bathroom\n* 770 sq ft \n* Modern fitted kitchen\n* Fully Furnished \n* 5 Minutes to Burj Khalifa & Dubai Mall\n* 5 Minutes to DIFC\n* Built-in wardrobes\n* Premium-quality finishes\n\nDon’t miss this opportunity to secure a sophisticated home in one of the city’s most desirable developments. Contact us today to arrange your private viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKW3Q74G8A41CJGRQCPK4RSMNC/a1e3c9f6-34b5-425b-b698-dcd52b3deb4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKW3Q74G8A41CJGRQCPK4RSMNC/8c463359-aec2-4d75-ad76-340735a9ea1e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKW3Q74G8A41CJGRQCPK4RSMNC/e33230cd-c53b-43a1-ae9c-c54b63601ef0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKW3Q74G8A41CJGRQCPK4RSMNC/8a86a5ec-b477-49fc-a16d-2947736fda80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKW3Q74G8A41CJGRQCPK4RSMNC/9ab6a3bc-a73f-4c61-beb5-407e01acee22/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SAN-P-01",
+    "listed_days_ago": 51,
+    "broker_license": "84981",
+    "agency_license": "1085801",
+    "zone_name": "The Paragon by IGO",
+    "dld_permit": "71429928534",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wl23k8z4dwwni8rie38dfs4btp1hob2mxxjkvfldqgiluqkrf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -16.12,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

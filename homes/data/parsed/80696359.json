@@ -1,0 +1,90 @@
+{
+  "listing_id": "80696359",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-old-town-the-old-town-island-tajer-residences-80696359.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Tajer Residences",
+  "community": "Downtown Dubai",
+  "sub_area": "The Old Town Island",
+  "address_full": "Tajer Residences, The Old Town Island, Old Town, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.19354248046875,
+    "lng": 55.277061462402344
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1115,
+  "size_m2": 103.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Yagut  Aghayeva",
+    "agency": "THRIVESTATE SQUARE REAL ESTATE",
+    "phone": "+971566646669",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Azerbaijani",
+      "Turkish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This furnished 1-bedroom apartment for rent in Tajer Residence on The Old Town Island, Downtown Dubai, offers a practical layout with quality finishes. The home features an open-plan living and dining area, an en-suite primary bedroom, an additional bathroom, and a balcony with a clear downtown city skyline view. Neutral interiors and modern fixtures create a comfortable and well-planned living space.\n\nKey Features:\n1 Bedroom\n2 Bathrooms\nFurnished apartment\nOpen-plan living and dining\nPrimary en-suite bedroom\nModern bathrooms\nBalcony with overlooking Palace Downtown hotel\nBuilt-in lighting\nTiled flooring\nMid-floor level\nAmenities:\nSwimming pool\nEquipped gym\nBalcony or terrace\nDowntown city view\nBurj Khalifa area views\nCommunity courtyard areas\n24/7 security\nCCTV surveillance\nHigh-speed broadband ready\nClose to public transport\nPet-friendly community\nNearby covered parking\nLocated in Downtown Dubai’s Old Town Island, this apartment benefits from a community with classic Arabian architecture and modern facilities. Residents are within easy reach of The Dubai Mall, Burj Khalifa, and Dubai Opera for shopping, dining, and leisure. Public transport, taxis, and access to Sheikh Zayed Road support convenient commuting across the city. Parks, promenades, and nearby gyms add to the area’s practical, city-centre lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/8d94c583-e95b-4c2c-a11d-95af599f8390/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/87710d3f-f3cf-482f-ae8c-c6e0d060aff6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/f4aabf24-b3a1-4cfa-a956-c996cd15478a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/985bb779-5fa7-423b-8c31-7f616fb57eef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/9920156c-2e9e-4c97-8e32-dd3f8a9dd458/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/b643642e-d737-4ddc-abee-803ef18c1dd8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/c8a4d812-0688-4efc-8596-d0718ca24ab4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QNDVNEZN95EZASAPTT55SW1VG/d879d313-f157-4a92-accf-be8f8f024c8e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "TS-YA-16",
+    "listed_days_ago": 48,
+    "broker_license": "62314",
+    "agency_license": "1096500",
+    "zone_name": "Tajer Residences",
+    "dld_permit": "7118806200",
+    "rera_authority": "THRIVESTATE SQUARE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=t5dw6dnj8o9ima5cl7766iskdfyxlcajuhw0gcfeqzjnyrtiz"
+  },
+  "market_data": {
+    "price_vs_average_pct": 10.83,
+    "size_vs_average_pct": 24.44,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

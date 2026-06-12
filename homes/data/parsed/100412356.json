@@ -1,0 +1,88 @@
+{
+  "listing_id": "100412356",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-shoreline-apartments-al-hallawi-100412356.html",
+  "scraped_at": "2026-06-12T05:25:44Z",
+  "building_name": "Al Hallawi",
+  "community": "Palm Jumeirah",
+  "sub_area": "Shoreline Apartments",
+  "address_full": "Al Hallawi, Shoreline Apartments, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.111087799072266,
+    "lng": 55.14341354370117
+  },
+  "price_aed_yearly": 105000,
+  "price_aed_monthly": 8750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1145,
+  "size_m2": 106.37,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sumeet Gulabani",
+    "agency": "J M S Real Estate L.L.C",
+    "phone": "+971507596222",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "JMS Real Estate have the following Apartment in Palm Jumeirah Dubai Available for Rent;\n\n\n*Shoreline Apartments\n*Spacious unit.\n*1Br maids\n*Unfurnished\n* Park View/\n*Gym\n*Pool\n*Beach\n*Available for viewings soon\n\nShoreline\n\nThe Palm Jumeirah is the most exciting residential project on earth.\n\nOffering the magnificent view of either the sea or canal, there are 6 different styles of the Shoreline Apartments ranging from 1, 2 & 3 bedroom and 4 bedroom penthouses.\n\nThe facilities like restaurants, health clubs, swimming pools and children's activities are within the building complex.\n\nAbout Us\n\nHeadquartered at Dubai, Aksee Real Estate has its prominence and repute spread across UAE and Mumbai, India. Being one of the early entities at the dawn of real estate boom in India and UAE, we have sustained through all times; witnessing and conceptualizing smarter real estate solutions for many a patron.\n\nCall us to avail the best deals in the development.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/825a5350-2a76-4561-811e-68b69373626c/1312x894.jpg?v=8efd4350debe9a301c51a4f6edcd6365",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/8dfa0f10-1c27-46de-b546-2574ba552847/1312x894.jpg?v=315b0b7bd69a98ee8dc6b2ed225b213c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/e0871476-b3ff-41ee-9541-53de87f4a82e/1312x894.jpg?v=6e8ce97774e0ecb3d70d5486fda7feeb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/ec3a1fda-dcfc-484b-a16a-be36f2535a90/1312x894.jpg?v=adc2b3cbfd8f44ec333e2fc6e03d8be3",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/48fbed51-8e18-463b-ab61-f595b80a48ba/1312x894.jpg?v=405bb09f7ddbd60d21f3f89673aec0f9",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/79210012-524a-459f-b3e1-7196b7796ade/1312x894.jpg?v=b382aeb2b9dfa7df906ec7f86770b952",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/c2602865-6100-4925-be1b-851d77008d7c/1312x894.jpg?v=4712a619dbc1e1e0936c96d55dc41777",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/c0d5f286-0d73-4861-b467-fd8241dc6b69/1312x894.jpg?v=ad162f01cdf212e4de58c6611703b282",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6PCX11GE72SACTMAEH44K8S9AM/6bdd947b-768f-4d65-bb91-ccc463a9af47/1312x894.jpg?v=2b8d4bff914a31354790bb38fd7b2354"
+  ],
+  "regulatory": {
+    "reference": "6PCX1",
+    "listed_days_ago": 2,
+    "broker_license": "9352",
+    "agency_license": "947606",
+    "zone_name": "Al Hallawi",
+    "dld_permit": "7119382800",
+    "rera_authority": "J M S REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jngw2x6pd7u78xoze75lqvvaebumkizrm8jkpxpilygfavjyn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.47,
+    "size_vs_average_pct": 0.17,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

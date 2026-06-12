@@ -1,0 +1,92 @@
+{
+  "listing_id": "88316162",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-cascades-tower-88316162.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Cascades Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Cascades Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.072832107543945,
+    "lng": 55.13800811767578
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1811,
+  "size_m2": 168.25,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saru Kumari",
+    "agency": "LEADERS FORT REAL ESTATE BROKERS L.L.C",
+    "phone": "+971564047388",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Other"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Leaders Fort Real Estate Presenting this stunning 2-bedroom apartment for rent\nin The Cascade, Dubai Marina.\n\n * Property type: 2BR Apartment\n * Bathrooms: 3\n * Built-up area: 1,811 Sq. Ft.\n * Status: Ready to Move In\n * Parking: 1 space\n\n\n\nKey Highlights:\n• Bright and spacious living areas\n• Ready to move in\n• 3 bathrooms for added convenience\n• Prime location in Dubai Marina\n• Easy access to community amenities\n• 1 dedicated parking space\n\n\nDubai Marina is one of Dubai's most sought-after neighbourhoods, offering a\nvibrant atmosphere that combines luxury living with coastal charm. This\ncommunity is perfect for those who appreciate a dynamic lifestyle, with its\npicturesque waterfront, beautiful promenades, and a variety of entertainment\noptions. Residents enjoy excellent connectivity, making it easy to explore all\nthat Dubai has to offer.\n\n\nThis is a premium opportunity in a community where top units move fast. Don't\nmiss your chance to secure this exceptional apartment in a desirable location.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/06443a47-fc6f-4b00-a669-eb342417d94c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/d1a76142-f006-43e8-bdab-565334410c28/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/235c5df2-0090-4aaa-bbe0-c9d4e1bb516d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/c1752707-f49e-49d8-b342-3ddd68871446/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/4f86a479-9eda-403d-95f2-3966d2bc1b05/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/9099a57f-f474-4cbb-a7dc-c812d43f6490/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/5ead7234-d2b5-46e9-a45c-d1d4dfc9ec11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/a1b4d247-d017-4b60-9d87-8533bef8e7ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/b5550bb5-cacb-47c5-93b3-5e9685d27364/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CTMYZ3455SSA3NGZ8XGJCD9GTR/8f33a566-bd96-4754-bf86-fda650367f23/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SARUKUMARI-1043",
+    "listed_days_ago": 30,
+    "broker_license": "89568",
+    "agency_license": "653018",
+    "zone_name": "Cascades Tower",
+    "dld_permit": "7122254900",
+    "rera_authority": "LEADERS FORT REAL ESTATE BROKERS L.LC",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=g80iv59tonomva54i34xsq27l7lqq95ma2gxadhwxjqierznu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.14,
+    "size_vs_average_pct": 30.38,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

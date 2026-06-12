@@ -1,0 +1,89 @@
+{
+  "listing_id": "76978712",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-uniestate-prime-tower-76978712.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "UniEstate Prime Tower",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "UniEstate Prime Tower, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06515884399414,
+    "lng": 55.208858489990234
+  },
+  "price_aed_yearly": 54999,
+  "price_aed_monthly": 4583.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 777,
+  "size_m2": 72.19,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sayyed Ali Haider Naqvi",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Uniestate Prime Tower, JVC.\n\nKey highlights of the apartment:\n\n1 Bedroom\n2 Bathrooms\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Ali Naqvi - Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/4bde39d6-ff1a-4a9b-90d5-d3304e6a5529/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/1453ef92-677f-4b2b-b619-ee35495f15b0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/15ae30a0-84c0-404c-9afa-ba4795926715/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/110520f2-655e-453f-a276-5bb182242d6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/92d45a17-42bd-4869-a0bc-8db537a23e68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/a221fc36-ed64-4655-887f-0dd27359cef9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/c3f176c4-387b-487d-a55b-96bc676b81b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B632DXESSWMM2VZDKQD09SWKJ4/3da2dd8f-ca5d-424c-b3d0-bad6fdbe0caf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "B632DXESSWMM2VZDKQD09SWKJ4",
+    "listed_days_ago": 57,
+    "broker_license": "71841",
+    "agency_license": "1026605",
+    "zone_name": "UniEstate Prime Tower",
+    "dld_permit": "7117633663",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ak32iwo73wadw34wc2743zuml5x5hs6zxb8pjemyzerrbxnha"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.72,
+    "size_vs_average_pct": -5.82,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

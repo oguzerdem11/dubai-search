@@ -1,0 +1,89 @@
+{
+  "listing_id": "90921405",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-majan-celia-heights-90921405.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Celia Heights",
+  "community": "Majan",
+  "sub_area": "Majan",
+  "address_full": "Celia Heights, Majan, Dubai",
+  "coordinates": {
+    "lat": 25.093673706054688,
+    "lng": 55.3203125
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 747,
+  "size_m2": 69.4,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Zakeer",
+    "agency": "D L X Properties",
+    "phone": "+971545996911",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Tamil",
+      "Malayalam",
+      "Kannada"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience modern living in this elegant fully furnished 1-bedroom apartment in Celia Heights by Abou Eid Development, located in the heart of Dubailand. Designed with smart home technology and high-end finishesD, this apartment offers comfort, style, and convenience.\n\nProperty Details\n1 Bedroom Apartment\nSize: 747 Sq. Ft.\nSpacious Balcony\nClosed Kitchen\nFully Furnished\nSmart Home System\nFloor-to-Ceiling Windows\nBuilding Features & Amenities\nInfinity Swimming Pool\nKids Pool\nIndoor & Outdoor Gym\nOpen-Air Cinema\nJacuzzi, Sauna & Spa\nBBQ Area\nLandscaped Courtyard\nChildren’s Play Area\nPrime Location\n5 Minutes to IMG Worlds of Adventure\n5 Minutes to Global Village\n12 Minutes to Mall of the Emirates\n17 Minutes to Dubai International Airport\n22 Minutes to Downtown Dubai & Burj Khalifa",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2W741MCNGTT3M06MDJXDFG491R/ed7372a9-e735-4043-99d8-b87ab659be10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2W741MCNGTT3M06MDJXDFG491R/e7cd6df0-6c6e-4124-ba10-fca121ca0964/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2W741MCNGTT3M06MDJXDFG491R/548abb2b-c907-42cc-81e9-9576aa814632/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2W741MCNGTT3M06MDJXDFG491R/d0cacbef-4bb9-4e02-8152-bc1370d05bad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2W741MCNGTT3M06MDJXDFG491R/414582b4-090a-479d-a54a-3b608d739ec5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "2W741MCNGTT3M06MDJXDFG491R",
+    "listed_days_ago": 24,
+    "broker_license": "84654",
+    "agency_license": "1307563",
+    "zone_name": "Celia Heights",
+    "dld_permit": "71578838353",
+    "rera_authority": "D L X PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rj00tl95693ych3p9puxufgqrrc03dl15l6bhsthznrpkokrv"
+  },
+  "market_data": {
+    "price_vs_average_pct": 0.32,
+    "size_vs_average_pct": -9.45,
+    "area_average_rent": 69778,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

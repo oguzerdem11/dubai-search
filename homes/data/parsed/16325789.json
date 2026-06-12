@@ -1,0 +1,90 @@
+{
+  "listing_id": "16325789",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-2-16325789.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 2, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 572,
+  "size_m2": 53.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this Ready to Move, 1 Bedroom apartment in Marina Diamond 2, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathrooms\nVacant\nFully Furnished\nWith Balcony\nSheikh Zayed Road Open View\nChiller Free\nWell Kept and Excellent Condition Apartment\n\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nRooftop Swimming Pool\nGymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\nOne of the earliest real estate ventures in Dubai Marina, which is a significant landmark and an integral part of the city's history, is Marina Diamond. It has six buildings and 1300 completed flats, including studios, one- and two-bedroom homes that have been turned over to their respective owners. One of those residences is Marina Diamond 2.\n\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/f44abb87-1a2e-40fc-add4-c87c01fbf432/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/be1de5dd-efa3-4662-b1c2-c4a37ceef469/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/c8733fcc-50ba-4154-9988-651a04f95c20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/b3dbbaf8-f290-44c9-a4b9-72df43d6c686/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/78a51441-2613-4aac-8832-6aa564e8d432/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/184f49ae-61e3-4bfe-9897-bfbb9d61f5cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/db8e4e38-a1c3-4b5a-a4e1-6d7506a953c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/b14e3e26-df02-468f-a49d-a29de3513249/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G6M8CKDYN5MBDBG26G4CQ8PG6R/7df8a9d1-0d7c-4468-b30d-9c5bc61ef5e5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "G6M8CKDYN5MBDBG26G4CQ8PG6R",
+    "listed_days_ago": 118,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Diamond 2",
+    "dld_permit": "7116334800",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=390pp8kudi8one6ib5zcbzjsn2yegimd5cd6masvadqcxcqkx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -33.18,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "89179533",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-triangle-district-8-park-one-89179533.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Park One",
+  "community": "Jumeirah Village Triangle",
+  "sub_area": "District 8",
+  "address_full": "Park One, District 8, Jumeirah Village Triangle, Dubai",
+  "coordinates": {
+    "lat": 25.033519744873047,
+    "lng": 55.173072814941406
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1068,
+  "size_m2": 99.22,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Manav Khatwani",
+    "agency": "Reliance PMG Real Estate",
+    "phone": "+971522000447",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Reliance PMG Real estate is delighted to offer this 1BR unit for rent in Park tower, Jumeirah Village Triangle.\n\nKey Features and Amenities \nSize 1,068 sq ft\n1 Bedroom\n2 washroom\nModern layout\nSemi furnished\nCorner unit\nBuilt in wardrobes\n1 Allocated parking space\nSwimming pool\nSauna\nFully equipped gym\nWith parks and walking tracks nearby\nNear school\n Easy access to Sheikh Mohammed Bin Zayed Road\n\n\nPark One Tower in JVT is a modern residential building designed for comfortable, everyday living in Jumeirah Village Triangle, offering a secure and family-friendly environment with facilities that support residents’ convenience and lifestyle, such as fitness and shared amenities.\n\nThis tower is an excellent choice for working professionals or small families who want a comfortable, stylish place to call home in one of Dubai’s most sought-after neighborhoods. With its clean, modern design and practical, smart features, the space is thoughtfully built to support everyday living with ease.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/8538d258-f390-4e50-b82f-d42daeada98f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/d21e994f-fb1f-4396-9992-b1833ae624f3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/b64ff8b4-4966-4936-9aff-beacc3213821/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/b3db10e0-c40b-4da7-8458-96d49a1c1834/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/37853709-6233-41c5-b933-5625c9306c89/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/ab19b8a3-bea9-4e91-9824-85501738c1f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/bea390fb-01d7-453a-9567-bb19f33dba0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/70a58d4d-c4da-49fd-acba-57e44e55941d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/07YHYZKFAS0SZ0SBV6RS7E6XPC/f8329148-c875-4c44-b32d-83a28b9d078f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "reliancepmg-2510320po6156",
+    "listed_days_ago": 28,
+    "broker_license": "66599",
+    "agency_license": "1047859",
+    "zone_name": "Park One",
+    "dld_permit": "7126763771",
+    "rera_authority": "RELIANCE P M G REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wbpbticmuwg6k9nwbwjkyantbd1ecpj9xamfexcrncvzgxnre"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.47,
+    "size_vs_average_pct": 35.19,
+    "area_average_rent": 83398,
+    "area_average_size_sqft": 790
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

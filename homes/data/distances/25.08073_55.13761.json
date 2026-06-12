@@ -1,0 +1,18 @@
+{
+  "lat": 25.08073,
+  "lng": 55.13761,
+  "building_name": "Winter Rates | 2BHK with Kitchen | Near Metro Station",
+  "community": "Sadaf",
+  "driving_km": 5.85,
+  "driving_min": 8.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.7,
+  "walking_min": 36,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.58,
+  "marina_driving_min": 9.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.03,
+  "marina_walking_min": 14,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "87881640",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-belgravia-heights-belgravia-heights-2-87881640.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Belgravia Heights 2",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Belgravia Heights",
+  "address_full": "Belgravia Heights 2, Belgravia Heights, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.053083419799805,
+    "lng": 55.21986389160156
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1206,
+  "size_m2": 112.04,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anmar Alymani",
+    "agency": "Provident Real Estate",
+    "phone": "+97143233609",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Provident Real Estate is ecstatic to be offering you this flat with its majestic, elevated view, that is the ideal match for your needs.\n \n Property Details :\n  .\n Sparklingly new condition\n 1205.88 sq. ft.\n 2 Bedroom\n Two-bathroom\n Kitchen (with built-in appliances)\n Balcony\n \n Amenities:\n \n Steam room\n Swimming pool\n Indoor and outdoor Gym\n Children's play area\n Electric Vehicle Charging Stations\n BBQ Area\n Games Lounge\n \n Belgravia Heights by Ellington Properties showcases the innovative design and high quality that are characteristic of their developments. It represents a unique Living experience with significant demand anticipated from tenants.\n \n \n Contact us today to arrange a private viewing or for more information. \n \n Company Details: Provident Real Estate\n RERA ORN: 1933",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/968210c6-6af4-4483-87e3-5411796a3d51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/c720f79c-7970-4d2a-b76e-3493fa9b1e11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/66629561-e93b-4b27-8ea2-0e8fa72aea55/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/1fc20af4-8f86-4ee7-a869-18e441117ada/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/5ede850e-5113-47f0-a913-3146f63d36fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/aaab8376-86f5-41ca-978f-3c6f15d048b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/a7f8bf78-cc4d-4e71-a3ca-b869e868a83e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/bd158c86-47d3-4821-8a6b-c9f7a81bce7a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2FYQXV7S7DF9BBZP57EVDGGE6C/7ea42c7f-0e42-4b36-8ec6-8d16bd30e902/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PR-11052634",
+    "listed_days_ago": 31,
+    "broker_license": "73264",
+    "agency_license": "615478",
+    "zone_name": "Belgravia Heights 2",
+    "dld_permit": "71195647204",
+    "rera_authority": "PROVIDENT REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=u0zo6wkshqyv50tuny6ebwzlugjvnqrhkkl6iyfqmoimujzxo"
+  },
+  "market_data": {
+    "price_vs_average_pct": 7.8,
+    "size_vs_average_pct": -10.07,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

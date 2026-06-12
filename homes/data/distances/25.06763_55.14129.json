@@ -1,0 +1,18 @@
+{
+  "lat": 25.06763,
+  "lng": 55.14129,
+  "building_name": "Mohammed Ibrahim Tower (J2 Tower)",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 2.83,
+  "driving_min": 5.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.61,
+  "walking_min": 8,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.8,
+  "marina_driving_min": 11.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.1,
+  "marina_walking_min": 28,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

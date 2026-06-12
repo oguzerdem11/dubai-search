@@ -1,0 +1,90 @@
+{
+  "listing_id": "73843365",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-peninsula-peninsula-one-73843365.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Peninsula One",
+  "community": "Business Bay",
+  "sub_area": "Peninsula",
+  "address_full": "Peninsula One, Peninsula, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.184694290161133,
+    "lng": 55.26614761352539
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1036,
+  "size_m2": 96.25,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Wilson Davidson",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Courtny Murphy from White and Co Real estate is proud to present this amazing furnished 1 bedroom for rent in the famous Peninsula One - WATERFRONT in Business Bay.\n\nPeninsula Five is a residential building under development in Business Bay, Dubai. The project is being developed by Select Group.\n\nProperty Details:\n\n- 1 Bedroom\n- 1 Bathroom\n- Furnished\n- Pool\n- Prime Location\n- Children's pool\n- Infinity pool\n- Rooftop terrace\n- Indoor and Outdoor gym\n\nFrom Peninsula One, it takes roughly 10 minutes to drive to Dubai Mall, 21 minutes to Palm Jumeirah, 20 minutes to Burj Al Arab, and 25 minutes to The Walk JBR. Dubai International Airport is roughly 21 minutes away, and Al Maktoum International Airport is roughly 42 minutes away. It really is situated in the most prime area\n\nOn the doorstep of Downtown Dubai and the Dubai Design District, this development is perfect for young professionals looking for a waterfront residence to call their own.\n\nContact Courtny today on the displayed number to arrange your exclusive viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/0d4ffd1b-0b13-46ca-a6f4-3af24143bfdf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/84b4af42-f17e-48d9-bb97-c40614ed8d03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/31ad26db-49e7-4bfc-8ea0-c09e73e514b3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/38659694-15ff-4b93-bbd5-dd9bd23c486e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/d1b42dda-305d-4d34-9072-9447323f244e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/600b9bc5-6ae4-483f-a9ce-f5156e92b0ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/0c77b270-2484-42fd-9a4e-836fa223eba1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/7d0ce2c9-82e6-4692-8e80-52b427d8e377/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/9799df80-e4cb-4801-aa16-02760e24970b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/bdd5a893-b76d-44cf-84b4-04c93635db05/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PGZ25RNZPFXTT7XWPVNRRTJM04/a2b3ac90-d568-4212-a85c-910ecbddd0b0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-183112",
+    "listed_days_ago": 65,
+    "broker_license": "94247",
+    "agency_license": "923264",
+    "zone_name": "Peninsula One",
+    "dld_permit": "71377808086",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pcp8kui0xv5prb95bwxmxydn4ruhwjiu2hifpuxkotffuftau"
+  },
+  "market_data": {
+    "price_vs_average_pct": 35.46,
+    "size_vs_average_pct": 13.35,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

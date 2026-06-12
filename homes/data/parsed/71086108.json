@@ -1,0 +1,86 @@
+{
+  "listing_id": "71086108",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-18-ghalia-tower-71086108.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Ghalia Tower",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 18",
+  "address_full": "Ghalia Tower, District 18, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.05271339416504,
+    "lng": 55.19936752319336
+  },
+  "price_aed_yearly": 62000,
+  "price_aed_monthly": 5166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asif Mahmood ",
+    "agency": "Maxwell Real Estate",
+    "phone": "+971522537750",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Ghalia Tower is an exclusive 39-story residential complex in the heart of Dubai, developed by the renowned DAMAC Properties. Offering hotel-type apartments, it embodies uniqueness and sophistication. Its modern architecture and adherence to strict international standards of finishing create a perfect blend of style and comfort.\nThe hallmark of Ghalia Tower is its unique concept of space organization, adhering to Sharia principles. This makes it an ideal choice for those who value the observance of traditions in a modern setting. Apartments with 1, 2, and 3 bedrooms offer a suitable option for every resident, providing exclusive male or female accommodations.\n\nProperty Details:\n\tVacant Now\n\t1 Bedroom\n\t2 Bathrooms\n\t1 Covered Parking\n\tCommunity View \n\tOPEN Kitchen\n\tLarge Balcony\n\tCentral Air Conditioning\n\tun Furnished \nFeatures and Amenities:\n\tfully-equipped gymnasium, swimming pools and health club\n\tThe retail Centre, Billiard Table, Business Centre, Health Club, Lounge\n\tcluster feature restaurants, park and leisure areas\n\tSalons, supermarket, pharmacy and nursery, indoor games, fitness Centre, infinity pool, jogging track\n\tConvenient Public Transport Access, cycling trail, health care center and housekeeping\n\tChildren will find a dedicated play area.\nFor more info and viewing please, contact Mahmoud",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/29a1c650-4689-44ca-9687-0b7501f3a80b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/13382044-73a9-49db-a7cd-0f5b484bfe9b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/471d36df-dfa4-4863-914c-f83acb47a6d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/539750a7-4ad5-4020-a83e-baadc7bf242a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/8a7db78e-c687-4dc8-a652-48a448a6aee2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6A4MW38YAF30M0W5NM4S0DWK5C/5047fb61-11d2-45cb-aaca-1f76c71d2952/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "REF-r-30150",
+    "listed_days_ago": 71,
+    "broker_license": "70700",
+    "agency_license": "960362",
+    "zone_name": "Ghalia Tower",
+    "dld_permit": "7117805693",
+    "rera_authority": "MAXWELL REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=22em61f5llryv951whl680fvztz0h89dnkkbcxgzvtbblekqx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.82,
+    "size_vs_average_pct": -10.34,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

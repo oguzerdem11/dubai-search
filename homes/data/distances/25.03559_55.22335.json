@@ -1,0 +1,18 @@
+{
+  "lat": 25.03559,
+  "lng": 55.22335,
+  "building_name": "Arabian",
+  "community": "Dubai Sports City",
+  "driving_km": 15.59,
+  "driving_min": 17.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.08,
+  "walking_min": 6667,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.64,
+  "marina_driving_min": 19.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.88,
+  "marina_walking_min": 6651,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

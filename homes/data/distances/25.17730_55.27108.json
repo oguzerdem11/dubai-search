@@ -1,0 +1,18 @@
+{
+  "lat": 25.1773,
+  "lng": 55.27108,
+  "building_name": "Safeer Tower 2",
+  "community": "Business Bay",
+  "driving_km": 25.05,
+  "driving_min": 24.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.43,
+  "walking_min": 325,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.54,
+  "marina_driving_min": 19.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.22,
+  "marina_walking_min": 309,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

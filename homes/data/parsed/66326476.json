@@ -1,0 +1,88 @@
+{
+  "listing_id": "66326476",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/hotel-apartment-for-rent-dubai-deira-hor-al-anz-66326476.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Hor Al Anz",
+  "community": "Deira",
+  "sub_area": "Deira",
+  "address_full": "Hor Al Anz, Deira, Dubai",
+  "coordinates": {
+    "lat": 25.27699851989746,
+    "lng": 55.33370590209961
+  },
+  "price_aed_yearly": 47976,
+  "price_aed_monthly": 3998,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 420,
+  "size_m2": 39.02,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-03-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Suba Anandh",
+    "agency": "AL MANAR GRAND HOTEL APARTMENT",
+    "phone": "+971505647879",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Studio Room Apartment Near Al Qiyadah Metro Station\n\n- Abu hail Deira with all the facilities\n\nWalking Distance to Al Qiyadah Metro Station.\n\n* 1 bathroom\n* Closed Kitchen / Open Kitchen with all kitchen appliances\n* Centralize AC\n\n\nBUILDING FEATURES\n\n- Dewa And Wifi Free\n- Beautiful Finishing\n- 24hrs Security\n- CCTV Cameras Surveillance\n- Free Maintenance\n- Close to the Bus Stop\n- Close to West Zone Supermarket\n- Close to Aster Clinic\n- Close to the Masjid\n-05-Mints Drive to Dubai Intl Airport\n-04- Mints Drive to Al Mazar Beach\n\nFirst Month TDF AED 300 & Vat 5% Applicable , \nParking Cost AED 350 Per Month.\n\nWith Regards \nAl Manar Management .",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/c89a3dad-a9fb-4516-bb20-4e663ee46dd5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/33014e20-c918-4558-b762-f053da73dfa1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/88761b52-e683-44ce-9166-c8d4297c2adc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/1ab4d1fb-cabc-4664-b5fa-9fc12777a38a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/9a1be8af-b409-4d4b-9dbe-0f1d28061720/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/12bfdac2-46c1-47dd-9dc4-c54bbc8f6436/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/43a5a324-edca-4e06-8874-545de51dd459/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/88bbf6f1-b6ed-4f47-abbb-39329fbf87d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BST91KZW46MR6JT48N04J9PKQR/50e62520-7aed-42b2-8399-706f8778e876/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BST91KZW46MR6JT48N04J9PKQR",
+    "listed_days_ago": 83,
+    "broker_license": "745876",
+    "agency_license": "",
+    "zone_name": "Hor Al Anz",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": null,
+    "size_vs_average_pct": null,
+    "area_average_rent": null,
+    "area_average_size_sqft": null
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

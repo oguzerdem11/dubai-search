@@ -1,0 +1,88 @@
+{
+  "listing_id": "87889975",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-reva-residences-87889975.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Reva Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18700408935547,
+    "lng": 55.283016204833984
+  },
+  "price_aed_yearly": 64999,
+  "price_aed_monthly": 5416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 466,
+  "size_m2": 43.29,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aqsa Rani",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Place Real Estate proudly presents this amazing 1 Bedroom Apartment in Reva Residences, Business Bay, Dubai.\n\nUnit Details:\n\n- Ready to Move In\n- Open and Fully Fitted Kitchen\n- Bathrooms: 1\n- Size: 466 Sqft\n- furnished\n\nAmenities and Facilities:\n\n- Landscaped Gardens\n- State-of-the-art gymnasium\n- Steam Rooms\n- Sauna\n- Children’s Play Area\n- Swimming Pool\n- Outdoor Courtyard\n- Wellness Area\n- Covered Parking.\n- Elegant Lobby with 24-hour Reception\n- Concierge Desk\n- Kids Club\n- Iconic Landmarks View (Burj Khalifa & Canal)\n- 9 minutes to The Dubai Mall / Burj Khalifa\n- 9 Minutes To Jumeirah Beach\n\nRěva Heights is a collection of premium luxury apartments on the highest floors of the Rěva Residences project. With spectacular high-rise views and exceptional interiors, Rěva Heights is the ideal vantage point to enjoy a sophisticated lifestyle in a lively neighborhood. A host of world-class amenities within the project add to its allure.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/dd45be35-d8ca-49ba-a85d-61c07931f16f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/c91d6802-8760-4076-b28e-ff3523948358/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/7b457e44-2962-4ef7-aaf7-dfe25e7026a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/36cc172d-8742-4fde-b5ec-a6fa5577f7be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/d1e7e90c-e713-4b29-b16b-ea767570a84a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/f3497649-5dda-41c7-894c-c4057a93c04b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/67e04025-5d34-40b0-a225-1dc264f824af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VCYQ9HXRCZ7DRZ1DPBFE1KR34G/9adaef3c-f16f-4c29-b400-c46a93295b47/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AR-03-REVA",
+    "listed_days_ago": 31,
+    "broker_license": "86055",
+    "agency_license": "1085801",
+    "zone_name": "Reva Residences",
+    "dld_permit": "71157118190",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=py2dbl66hetl10tlgkenkt3y8tm9wi914z3gkrgyptdgwbgke"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.07,
+    "size_vs_average_pct": -49.24,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07322,
+  "lng": 55.13277,
+  "building_name": "Marina living | Modern interiors | Prime Dubai Marina location",
+  "community": "The Point",
+  "driving_km": 5.82,
+  "driving_min": 8.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.32,
+  "walking_min": 31,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.49,
+  "marina_driving_min": 9.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.47,
+  "marina_walking_min": 20,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

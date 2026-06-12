@@ -1,0 +1,18 @@
+{
+  "lat": 25.15668,
+  "lng": 55.40236,
+  "building_name": "Golf Views B",
+  "community": "Dubai South (Dubai World Central)",
+  "driving_km": 37.65,
+  "driving_min": 33.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 52.66,
+  "walking_min": 701,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 35.93,
+  "marina_driving_min": 36.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 51.46,
+  "marina_walking_min": 685,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

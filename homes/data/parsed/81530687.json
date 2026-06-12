@@ -1,0 +1,88 @@
+{
+  "listing_id": "81530687",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-residency-81530687.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Mayfair Residency",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Residency, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181949615478516,
+    "lng": 55.27723693847656
+  },
+  "price_aed_yearly": 68999,
+  "price_aed_monthly": 5749.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 619,
+  "size_m2": 57.51,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate  is proud to offer you this one bedroom apartment for rent in Mayfair Residency, Business Bay.\n\nPROPERTY SNAPSHOT:\n\nOne Bedroom Apartment\n1 Bathroom\nWith Balcony\nWell Kept and Excellent Condition Apartment\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nGymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\n\nMayfair Residency is a distinguished residential development in Business Bay, contributing to Dubai’s evolving urban skyline. Designed to complement a modern city lifestyle, the tower offers a well-planned selection of residential units supported by quality amenities. The residences have been successfully delivered to their owners, reflecting contemporary design, comfortable living, and lasting value.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/dccfb616-8e01-4673-959e-f2f8611f5bdf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/b2cbb18b-0fef-4850-879a-24dd4e2c030a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/bd1d348c-f5e0-4680-8369-b711db9ed7cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/105d5c8d-0327-422c-b349-4d646dd7fc0f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/673c8c73-60b4-4d76-b05a-579569452532/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/daf8611d-9b34-49cd-b5f3-1c6fc7738a24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HYPP3Y18VKN97GHP9ACF5NX54M/37feaa99-2804-4f72-bb5f-99609887e5d6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HYPP3Y18VKN97GHP9ACF5NX54M",
+    "listed_days_ago": 46,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Mayfair Residency",
+    "dld_permit": "7129256700",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=74naufjygxinfd9nqa3ygk7qjyw5stzomma7bypflievxlucj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.68,
+    "size_vs_average_pct": -32.57,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

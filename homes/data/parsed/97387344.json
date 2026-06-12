@@ -1,0 +1,90 @@
+{
+  "listing_id": "97387344",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-v-goldcrest-views-1-97387344.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Goldcrest Views 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster V",
+  "address_full": "Goldcrest Views 1, JLT Cluster V, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.078174591064453,
+    "lng": 55.151119232177734
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1223,
+  "size_m2": 113.62,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Baqi Ghulam Hussain",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis Real Estate presents this well maintained 2 bedroom apartment  in Goldcrest view 1, Jumairah Lake Towers\n\n\nProperty Details:\n- 2 Bedrooms\n- 3 Bathrooms\n- Lake View\n- Upgraded\n- Bright Living and Dining area\n- Close Kitchen\n- Built in wardrobes\n- 2 Car Parking space\n\n\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\n\n\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, \nwith each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\n\n\nNexxis Real Estate: \nProperty brokerage in Al Barsha, Dubai  \nOffering a large selection of residential properties for sale and lease  \nKnown for professional realtors and certified specialist consultants",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/85cca923-b119-4fa5-a3dc-14382bf5ce1b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/d80ea6a2-4a1e-4f45-9ea3-f5f652bbc321/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/4f3079d4-45b7-460d-89c0-de0863c0361d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/5308534a-4d1f-4e4f-91bf-550642ca379c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/d9f48a70-a51c-441a-8a14-159ba3b0068d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/12b9f4cb-53a6-441c-88c2-56577fe73151/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/1a56e4fc-0001-4f0a-b352-8abfef9b4fa5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SGZ4SKGBXC3SC5T1Z5XM30P53R/59c9cdab-cd0f-4ab9-aa4b-c5562f2e7a41/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ARS-JLT-GLDCRST2B",
+    "listed_days_ago": 9,
+    "broker_license": "53511",
+    "agency_license": "1376976",
+    "zone_name": "Goldcrest Views 1",
+    "dld_permit": "7126826800",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5tf7hhzotlz7fvywa2vhcy8roha6qk1gxx1mnlrqbotdmkyln"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.46,
+    "size_vs_average_pct": -10.86,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "listing_id": "16177381",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-16177381.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Safi 1B",
+  "community": "Town Square",
+  "sub_area": "Safi 1",
+  "address_full": "Safi 1B, Safi 1, Safi, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.011056900024414,
+    "lng": 55.28921127319336
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 629,
+  "size_m2": 58.44,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Faisal",
+    "agency": "Eqarat.com LLC",
+    "phone": "+97143242224",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Kannada"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Town Square Dubai is a master planned residential development located along Al Qudra Road (D63). Developed by Nshama Group, the community spans 154,000 sq. m., housing 16 gardens and an extensive network of cycling, walking and jogging trails.\n\nWith a range of properties on offer and affordable asking rents, Nshama Town Square is one of the best areas in Dubai to rent townhouses. Over the years, the townhouse complex has evolved into a highly sought-after residential address. Moreover, this close-knit community has various apartment buildings beside a series of townhouses.\n\nIn a Nutshell\n* A family-friendly, gated and secure neighbourhood\n* Features affordable to mid-tier townhouses and apartments\n* Offers grand green spaces and outdoor recreation facilities\n* Well-connected via a network of main roads\n* Popular for renting properties in Dubai",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/62a11b36-3ad5-4bc2-9f6c-99eb987ea4bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/8a418fcd-96a8-41cb-a71a-88504db2146c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/ba560267-fbba-4e7d-8fbb-0f792108381e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/9d06720e-4b1b-48af-902b-636427331b04/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/fe7941ae-ea79-43cd-bd8a-b6fee0358321/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/fba1a986-107f-48e4-96c0-9cf6ee06a4ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/7f52d818-13b7-4f4a-98aa-63c59e87df85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/0621954d-b64e-4419-8795-474a954e0b76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/3529e34e-7c74-400e-9ac6-a763c14e1b88/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/79e3ec40-2d18-4bb6-a3f5-1241315733f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56JEH3X3PPF4N7PQRDAEKK10CC/7168c920-06c1-4ab3-8a69-1aae9f428e39/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "56JEH3X3PPF4N7PQRDAEKK10CC",
+    "listed_days_ago": 134,
+    "broker_license": "51777",
+    "agency_license": "522412",
+    "zone_name": "Safi 1B",
+    "dld_permit": "7123001130",
+    "rera_authority": "EQARAT.COM L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=qumf5bzdo1hchnj5867dw7tjx0mg8q0f78d3isokmsokhhzww"
+  },
+  "market_data": {
+    "price_vs_average_pct": 15.23,
+    "size_vs_average_pct": -2.78,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

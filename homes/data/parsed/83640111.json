@@ -1,0 +1,89 @@
+{
+  "listing_id": "83640111",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-2-83640111.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Jumeirah Gate Tower 2",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 2, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072528839111328,
+    "lng": 55.12737274169922
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Oliver Banks",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Betterhomes proudly presents this luxurious 1-bedroom apartment in Address Beach Residences, Jumeirah Beach Residence—ideal for premium beachfront living.\n\nEnjoy breathtaking panoramic views of the Arabian Gulf, Dubai Marina, and Bluewaters Island from this fully furnished residence, perfect for those seeking comfort, convenience, and a vibrant waterfront lifestyle.\n\nDesigned for immediate move-in, the home combines elegant interiors with world-class facilities, making it an exceptional choice for professionals, couples, or corporate tenants.\n\nKey Features & Amenities:\n• Fully furnished\n• Infinity pool with stunning sea views\n• Direct private beach access\n• Fully equipped gym\n• Spa and wellness facilities\n• 24/7 concierge and security\n• Valet parking\n• Covered parking\n• Walking distance to restaurants, retail, and entertainment\n\nExperience one of Dubai’s most sought-after beachfront addresses, offering a true resort-style lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/d18295cf-17bd-4fd1-8724-ee151121c1ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/3ece4121-6794-4d2d-82c6-63c3bdb27a86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/b3f96eb7-e0de-40bf-ab21-0a49ad32676f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/a2d7d962-d763-44a7-8de9-c8e5f927536b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/2bd8ae2d-89a5-463d-8729-29c0b4941e6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/c35a8772-8e68-4c46-bfda-664ba4d8af97/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/b4e7614f-dc2b-40bd-b1b3-2b57c877aa0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/3095976f-0077-49f9-8137-4b1fbf02a5cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/cadf6a3a-4136-4fff-9c8d-87e28902ec03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XQRPEVJDS9R6DAZA933YZMFE8/2e0e0d81-1705-4b3d-91e9-c4f87058f9ce/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BH-R-222683",
+    "listed_days_ago": 42,
+    "broker_license": "72847",
+    "agency_license": "223306",
+    "zone_name": "Jumeirah Gate Tower 2",
+    "dld_permit": "7135312182",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ik4qmhvz6sn9i4h9nreikcyqtcjwdwej1up6uhfowqwljczew"
+  },
+  "market_data": {
+    "price_vs_average_pct": 11.27,
+    "size_vs_average_pct": -35.8,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

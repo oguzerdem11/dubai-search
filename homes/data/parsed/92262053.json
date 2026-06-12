@@ -1,0 +1,92 @@
+{
+  "listing_id": "92262053",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-merano-tower-92262053.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Merano Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Merano Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18488311767578,
+    "lng": 55.26056671142578
+  },
+  "price_aed_yearly": 69900,
+  "price_aed_monthly": 5825.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 669,
+  "size_m2": 62.15,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Farrukh Rahimov",
+    "agency": "TOJ REAL ESTATE L.L.C",
+    "phone": "+971521169759",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Persian/Farsi",
+      "Turkish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Elegant 1-Bedroom Apartment in Merano Tower, located in the vibrant Business Bay district. Designed for urban professionals, this residence offers a modern lifestyle surrounded by the city’s best amenities and stunning canal views.\n\nProperty Details:\n\n- 1 Bedroom Apartment\n- 2 Bathroom\n- Built-in Wardrobes\n- Size: 669 sq. ft\n- Rent Price: AED 69,900/-\n- Vacant \n\nStep into this well-designed apartment that features bright living spaces, a contemporary kitchen layout, and floor to ceiling windows that allow plenty of natural light. The open plan design ensures a perfect balance of comfort and functionality, ideal for both living and entertaining.\n\nFeatured Amenities:\n\n- Swimming Pool with City Views\n- Fully Equipped Gymnasium\n- 24/7 Security & CCTV Surveillance\n- Covered Parking\n- High-Speed Elevators\n- Close to Metro, Restaurants, and Supermarkets\n- Easy Access to Sheikh Zayed Road & Downtown Dubai\n\nMerano Tower by DAMAC offers residents the perfect combination of luxury, location, and lifestyle in the heart of Business Bay.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/08bb8285-88b9-46cc-a3e9-b17e0c69c3be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/4b98d0b3-695d-446a-8a70-5b3008cd6360/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/b05f5fc1-3ede-42c9-a2ed-213b347d1380/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/23a09e93-a36c-4ca8-a283-db5a42322086/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/87dff52e-f4a1-4003-aa48-1b92eaf6cc6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/360cdee7-1244-4eca-bbc5-91b166207a77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/e55dc91f-e7fa-426e-9a88-306db5062361/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/5b37f055-3c9a-4282-a327-04ed98b2f619/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/ff75c53b-7816-496a-8404-06e739c08c6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KHY29R6R5WV8DHKMVWPC5NYZAW/3553c617-3be0-47af-ab74-47361e7fa84d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "meranorent",
+    "listed_days_ago": 21,
+    "broker_license": "64884",
+    "agency_license": "1577319",
+    "zone_name": "Merano Tower",
+    "dld_permit": "7125282245",
+    "rera_authority": "TOJ REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oxjjb67kdltstoleafn3zcttkst537fruk9joludrsyxybxit"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.92,
+    "size_vs_average_pct": -27.12,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

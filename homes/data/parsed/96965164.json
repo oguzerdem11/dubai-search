@@ -1,0 +1,88 @@
+{
+  "listing_id": "96965164",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-land-liwan-queue-point-mazaya-8-96965164.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Mazaya 8",
+  "community": "Dubai Land",
+  "sub_area": "Queue Point",
+  "address_full": "Mazaya 8, Queue Point, Liwan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.113819122314453,
+    "lng": 55.3656005859375
+  },
+  "price_aed_yearly": 57000,
+  "price_aed_monthly": 4750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 827,
+  "size_m2": 76.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Umair",
+    "agency": "LUMINARY REAL ESTATE L.L.C",
+    "phone": "+971528646699",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience comfortable community living in this bright and well-maintained 1-bedroom apartment located in Mazaya 8, Queue Point, Liwan. Offering a spacious layout, this apartment features a generously sized bedroom with built-in wardrobes, a modern bathroom, a closed kitchen, and a welcoming living and dining area designed for everyday comfort. The apartment also benefits from large windows that provide ample natural light and pleasant community views.\n\nProperty Features:\n1 Bedroom\n2 Bathrooms\nSpacious Living & Dining Area\nBuilt-in Wardrobes\nClosed Kitchen\nLarge Windows with Natural Light\nDedicated Parking Space\nWell-Maintained Building\nReady to Move In\n\nBuilding & Community Amenities:\n24/7 Security & CCTV\nHigh-Speed Elevators\nGym Facilities\nCovered Parking\nFamily-Friendly Community\nNearby Supermarkets, Restaurants & Cafés\nEasy Access to Al Ain Road & Sheikh Mohammed Bin Zayed Road\nClose to Dubai Silicon Oasis, Global Village & Dubai Outlet Mall\n\nPerfect for professionals, couples, and small families seeking a peaceful residential environment with convenient access to key destinations across Dubai. Mazaya 8 is part of the popular Queue Point community in Liwan, known for its spacious apartments and excellent connectivity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/6d024066-f9db-4efc-bebc-3d665c267f93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/4ece6b32-2d9c-4a32-9157-cd6b99b8a6ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/0a5e048e-3192-422b-b3a8-b75e56da23eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/30ca1f88-a5a6-460a-88cb-875c5a472b3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/8f8fa0c3-1ac0-4756-ad89-20bbae803862/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/02c62355-43db-4a22-ac8b-64c456a69033/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/e13d778d-a6ef-4058-bc48-547d5fff09f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6C70AHC4M00HY50A1TQ47P6KBC/ceee767a-1141-42a3-a361-03708c498a2a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6C70AHC4M00HY50A1TQ47P6KBC",
+    "listed_days_ago": 10,
+    "broker_license": "93140",
+    "agency_license": "1292103",
+    "zone_name": "Mazaya 8",
+    "dld_permit": "7117546975",
+    "rera_authority": "LUMINARY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0tzcrsr3evgpcu2z01x0lr81z8ibldcvloiouyozvfrkacskz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.34,
+    "size_vs_average_pct": 9.1,
+    "area_average_rent": 59584,
+    "area_average_size_sqft": 758
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

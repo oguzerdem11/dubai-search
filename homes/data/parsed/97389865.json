@@ -1,0 +1,88 @@
+{
+  "listing_id": "97389865",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-curve-by-sentro-97389865.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Curve by Sentro",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Curve by Sentro, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.067550659179688,
+    "lng": 55.23872375488281
+  },
+  "price_aed_yearly": 84990,
+  "price_aed_monthly": 7082.5,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 926,
+  "size_m2": 86.03,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Zaheer Abbas",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "KDK Real Estate is pleased to offer this well-maintained apartment with modern amenities and a prime location.\n\nProperty Details:\n\n• Type: 1 bedroom\n• Bathroom: 2\n• Built-in Wardrobes\n• Balcony\n• Dedicated Parking Space\n \nAmenities:\n\n• Kids Play Area\n• Gym / Health Club\n• Swimming Pool\n• Balcony or Terrace\n• Service Elevators\n• Reception / Waiting Room\n• 24/7 Security Staff\n• CCTV Surveillance\n• 24-Hour Concierge\n• Double Glazed Windows\n• Central Air Conditioning\n• Central Heating\n• On-site Maintenance Staff\n\nContact us --- Ms. Malisa (Property Consultant)\n\nWhy Choose KDK Real Estate?\n\nKDK Real Estate is a privately-owned, RERA-certified real estate company based in Dubai. With a diverse portfolio of both residential and commercial properties, we offer:\n·        Personalized service tours\n·        Local and international investment opportunities\n·        Transparent and professional service\n·        Expert market knowledge and guidance",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/5ae6984f-4379-4454-b496-2eb47976f18d/1312x894.jpg?v=bdf2121a4864e7e4026a639962d2cd11",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/0a3cce4e-6851-4998-8ffc-1a3cedcb2373/1312x894.jpg?v=b79715e59a04e9a0df59bc19a3e961b2",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/83c300a1-f24c-446f-ab6e-1b5c11833246/1312x894.jpg?v=7580c8f3f017556864efd37fb01aa2de",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/7b74a8bd-1e7c-4b76-824d-6c8ec5fdf99b/1312x894.jpg?v=7d45801dd60594ec46a4de74194ad2fa",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/d73e59b8-0826-4888-a5c6-4b1f87e397b0/1312x894.jpg?v=e7240ec8ce545d3bd07398b55a87a397",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/66183470-5474-4cef-8f5a-82ac9d1f93ff/1312x894.jpg?v=222e064216c82e2540595674d9334f1f",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/a227f7bd-73b0-46fc-9243-903ecc009b5e/1312x894.jpg?v=952bf3fcbe7ac0021157bdaffc1efe00",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BDKMAASSV69NTYDE8A7RFVNRMW/70a88fb9-ed9e-43f4-91a7-49d14aa15638/1312x894.jpg?v=0bfb93d559213abd00af0b1d6b04c7d4"
+  ],
+  "regulatory": {
+    "reference": "BDKMAASSV69NTYDE8A7RFVNRMW",
+    "listed_days_ago": 9,
+    "broker_license": "75544",
+    "agency_license": "1177702",
+    "zone_name": "Curve by Sentro",
+    "dld_permit": "71610220347",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7iokj67abqpz5jkb6iaag82u7gjr98fn814zaagjqsbtmaere"
+  },
+  "market_data": {
+    "price_vs_average_pct": 6.94,
+    "size_vs_average_pct": 14.46,
+    "area_average_rent": 79471,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

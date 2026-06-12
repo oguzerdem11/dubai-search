@@ -1,0 +1,89 @@
+{
+  "listing_id": "97816630",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-k-mbl-royal-97816630.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "MBL Royal",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster K",
+  "address_full": "MBL Royal, JLT Cluster K, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06648063659668,
+    "lng": 55.13993453979492
+  },
+  "price_aed_yearly": 109000,
+  "price_aed_monthly": 9083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 818,
+  "size_m2": 75.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Daniela Motta",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy and Saif are delighted to present you with this 1 bedroom apartment in MBL Royal, Jumeirah Lake Towers. \n\nApartment Specs:\n\n- Well-designed open plan layout\n- Stunning views of the lakes and city skyline\n- Spacious living area with natural light\n- Modern finishes throughout \n\nStep into this elegant apartment that embodies the essence of contemporary living. The welcoming living space seamlessly connects to the dining area, ensuring an ideal environment for entertaining guests or unwinding after a long day. With ample natural light flooding through large windows, this unit creates a warm and inviting atmosphere. \n\nMBL Royal offers a host of exceptional amenities, including a state-of-the-art gym, swimming pool, and landscaped gardens, enhancing your living experience. Located in the vibrant JLT community, enjoy close proximity to dining, shopping, and leisure options. \n\nThis apartment is perfect for those seeking a luxurious urban lifestyle. Contact Saif Ul Islam today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/eb73401b-142c-4932-be84-42a3185dace3/1312x894.jpg?v=97a6c51314c7901fb6654ba7e9951937",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/f4adbc12-dfd1-4a54-b83a-6f42f0d2d535/1312x894.jpg?v=5f1f53d6550c440d5fc1e816ca63e87b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/9a4b43fe-a72c-496d-b2f4-2e676eaffddd/1312x894.jpg?v=65bb9a85d450c350e537905c9e89587d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/851f22c9-b4fc-4b25-b1f2-05004040be5b/1312x894.jpg?v=7bd659ab3161639c5169cca04bf25f05",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/bb4fc4ce-2504-4de9-bcaf-5c567659565e/1312x894.jpg?v=c58d3d3084bf6c92789bfceb1f9a321b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/fdb83c26-b1fa-47ed-9348-a41d0bc0432b/1312x894.jpg?v=8aa9c4b29031f942597e2a58a32109c9",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/c5a9a00d-c9bf-4280-80de-df10245dbbc6/1312x894.jpg?v=3f46837c025b8fc1b637656e524b4818",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/a0195420-9d96-41a7-86b1-608902e51222/1312x894.jpg?v=3c5c26eaef5a26e44478551f1a2d4c23",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41BR09XE52Z5ACDGF8EQDSPJ7R/b2a7d35a-2396-4d35-a1fd-8cc4a7b1b99a/1312x894.jpg?v=7c6cec18a5979788e83220a62a48845b"
+  ],
+  "regulatory": {
+    "reference": "Huspy-41BR09XE52Z5ACDGF8EQDSPJ7R",
+    "listed_days_ago": 8,
+    "broker_license": "49814",
+    "agency_license": "584276",
+    "zone_name": "MBL Royal",
+    "dld_permit": "71427690036",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mx0ew7fmazvr3x8cum66ima1lxdsxkayhldjedwiuahxdocuo"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.83,
+    "size_vs_average_pct": -4.99,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

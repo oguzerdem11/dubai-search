@@ -1,0 +1,87 @@
+{
+  "listing_id": "65559683",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-binghatti-gardenia-65559683.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Binghatti Gardenia",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Binghatti Gardenia, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.058855056762695,
+    "lng": 55.2129020690918
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 526,
+  "size_m2": 48.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Chaimaa Ayadi",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Binghatti Gardenia, JVC.\n\nKey highlights of the apartment:\n\n1 Bedroom\n1 Bathroom\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Sherry- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/aa309ba2-71d6-439a-9e37-6692ccf52fa9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/0b7af136-838f-49a2-afa4-20669950e0a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/a068dded-3d5c-4c36-b88e-31dc0619facf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/b02062fb-93f1-4226-8413-6dab32f79b6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/67ef698d-d3d6-47d8-8cb3-db513d9a9288/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/78eab8a3-0a03-4583-a3f0-2a19402a4413/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/ac788715-4c82-4d70-b46c-2e1e8ad5cbbe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C6WHSXM96EP4TQ1QJ0ZNC74C8/3d0ce045-850f-499a-8f34-a42430c6559d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7C6WHSXM96EP4TQ1QJ0ZNC74C8",
+    "listed_days_ago": 85,
+    "broker_license": "74194",
+    "agency_license": "1026605",
+    "zone_name": "Binghatti Gardenia",
+    "dld_permit": "71508453008",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vji0kc0xfdtxbyc7ubktkw09xu1n8iys7q1jimqwyammofxeo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.16,
+    "size_vs_average_pct": -36.24,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

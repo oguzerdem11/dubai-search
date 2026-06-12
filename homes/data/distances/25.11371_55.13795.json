@@ -1,0 +1,18 @@
+{
+  "lat": 25.11371,
+  "lng": 55.13795,
+  "building_name": "2BDR apartment with the balcony I Palm Jumeirah",
+  "community": "Golden Mile 10",
+  "driving_km": 11.82,
+  "driving_min": 15.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.67,
+  "walking_min": 102,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.32,
+  "marina_driving_min": 10.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.47,
+  "marina_walking_min": 86,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

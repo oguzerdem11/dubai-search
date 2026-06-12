@@ -1,0 +1,18 @@
+{
+  "lat": 25.11109,
+  "lng": 55.14341,
+  "building_name": "Al Hallawi",
+  "community": "Palm Jumeirah",
+  "driving_km": 10.8,
+  "driving_min": 13.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.29,
+  "walking_min": 97,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.29,
+  "marina_driving_min": 9.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.09,
+  "marina_walking_min": 81,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

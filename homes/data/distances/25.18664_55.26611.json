@@ -1,0 +1,18 @@
+{
+  "lat": 25.18664,
+  "lng": 55.26611,
+  "building_name": "Burj View | Luxury Corner Unit | Prime Location",
+  "community": "Ahad Residences",
+  "driving_km": 25.06,
+  "driving_min": 25.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 22.95,
+  "walking_min": 305,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.55,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.74,
+  "marina_walking_min": 289,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

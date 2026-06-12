@@ -1,0 +1,89 @@
+{
+  "listing_id": "88732826",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-furjan-pg-one-88732826.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "PG One",
+  "community": "Al Furjan",
+  "sub_area": "Al Furjan",
+  "address_full": "PG One, Al Furjan, Dubai",
+  "coordinates": {
+    "lat": 25.034671783447266,
+    "lng": 55.14276123046875
+  },
+  "price_aed_yearly": 81000,
+  "price_aed_monthly": 6750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 770,
+  "size_m2": 71.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Karan Singh Bhadauria",
+    "agency": "EVANTIS REALTY PROPERTIES L.L.C",
+    "phone": "+971585583736",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Evantis Realty presents this comfortable and modern living in this spacious 1-bedroom for rent apartment located in PG One, within the well-established community of Al Furjan.\n\nThis well-designed 770 sqft unit offers:\n\nUnfurnished\nBright and spacious living & dining area\n1 large bedroom with built-in wardrobes\n2 modern bathrooms with quality finishes\nPrivate balcony with relaxing community views\nFully fitted kitchen with sleek cabinetry\n1 allocated parking space\n\nThe apartment features a functional layout that maximizes space and comfort, making it ideal for singles or couples.\n\nBuilding Amenities:\nSwimming pool\nFully equipped gym\n24/7 security and maintenance\nClose to supermarkets, cafes, and retail outlets\n\nStrategically located with easy access to major roads and close to Al Furjan Metro Station, ensuring convenient connectivity across Dubai.\n\nPerfect for tenants seeking a peaceful lifestyle in a growing residential community.\n\nFor more info pls contact Mr. Karan Singh",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/ff7df95c-3b13-4d06-b948-0aec1a601605/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/d000068b-50b8-4308-a574-f2aefa5c9fda/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/eb46aac8-e305-4924-b2b2-c0bb7cd93cda/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/a8dd1a51-4aa5-46de-8ce1-2ea30ad29556/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/b6ef11fe-7fd4-487c-a416-a7407e0301d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/acd64311-2f08-461c-a400-f862c0df0860/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/3e1603ea-534c-44a9-a52c-2db33ab9e4d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RE87N3HBXEXE24REBKVB4Y5EHM/9aadd0b5-4a50-47f7-947a-07e46ee33dd1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RE87N3HBXEXE24REBKVB4Y5EHM",
+    "listed_days_ago": 30,
+    "broker_license": "95500",
+    "agency_license": "1268641",
+    "zone_name": "PG One",
+    "dld_permit": "71563922012",
+    "rera_authority": "EVANTIS REALTY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wv4ije9jcjku19uaijvk35m6ltv51si44sztkeyratguzyqmn"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.17,
+    "size_vs_average_pct": -5.29,
+    "area_average_rent": 78511,
+    "area_average_size_sqft": 813
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

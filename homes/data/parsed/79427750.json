@@ -1,0 +1,90 @@
+{
+  "listing_id": "79427750",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-shoreline-apartments-al-sarrood-79427750.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Al Sarrood",
+  "community": "Palm Jumeirah",
+  "sub_area": "Shoreline Apartments",
+  "address_full": "Al Sarrood, Shoreline Apartments, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11168098449707,
+    "lng": 55.142547607421875
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1145,
+  "size_m2": 106.37,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Cihan Cetin",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Turkish"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy is delighted to present you with this 1 bedroom apartment in Al Sarrood, located in the prestigious Palm Jumeirah community.  \n\nApartment Specs:  \n- Fully furnished  \n- Spacious living area with modern upgrades  \n- Allocated parking space\n\nStep inside this elegantly furnished apartment and be greeted by an open-plan layout that maximizes space and light. The living area flows seamlessly into the dining space, perfect for entertaining or unwinding. The contemporary kitchen is fitted with high-quality appliances and ample storage, making it a joy to prepare meals. The bedroom offers relaxation with its stylish décor, and the well-appointed bathrooms provide added convenience.  \n\nLiving in Shoreline Apartments means enjoying access to a vibrant beachfront lifestyle, with nearby restaurants, cafés, and recreational facilities at your doorstep. Don’t miss this opportunity to embrace luxury living in one of Dubai's most sought-after locations. Contact us today to schedule a viewing..",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/ff8e816a-12d8-4188-a4d2-20a912560797/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/1a30ac3a-3d76-48d0-9d0e-f71cab75d358/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/80b5a805-bee1-4599-9662-ab2af1daae50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/29ea3d11-7519-4c56-8e12-2c19f32f4d39/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/bb0a9b38-a308-454e-9ed1-69dda5dd7945/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/f746f9fd-851d-4fc9-a445-56d4b8f8feca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/948f005e-414e-48e6-8d46-7d472d4cc288/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/9a473a81-1d0a-4e34-8755-6bb071a16cae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/75120f30-8977-4419-b474-5499f74cba49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T39QA6XWN1KW57TW198V3GG9AC/3b88d4fd-308f-4f9d-b943-2b80379c7d69/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-T39QA6XWN1KW57TW198V3GG9AC",
+    "listed_days_ago": 51,
+    "broker_license": "94066",
+    "agency_license": "584276",
+    "zone_name": "Al Sarrood",
+    "dld_permit": "7119354000",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hm7ld2havu2k2bhk8pyx6p9sotfz55hs6v3mkttkpqdnzgcdl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.82,
+    "size_vs_average_pct": 0.17,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

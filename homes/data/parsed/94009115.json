@@ -1,0 +1,87 @@
+{
+  "listing_id": "94009115",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-bur-dubai-al-ghubaiba-area-94009115.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Al Ghubaiba Area",
+  "community": "Bur Dubai",
+  "sub_area": "Bur Dubai",
+  "address_full": "Al Ghubaiba Area, Bur Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.262121200561523,
+    "lng": 55.28624725341797
+  },
+  "price_aed_yearly": 52000,
+  "price_aed_monthly": 4333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 516,
+  "size_m2": 47.94,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hasnain Gul",
+    "agency": "BAIT AL SAHER PROPERTIES",
+    "phone": "+971525960659",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Bur Dubai breathes heritage where narrow lanes whisper stories of old Dubai. This unfurnished 1-bedroom, 2-bathroom apartment makes space for your vision in a building that honors tradition while staying firmly planted in modern convenience. At 516 square feet, it’s a compact retreat designed for those who appreciate history without sacrificing accessibility. The layout balances intelligent design with openness—a living area that flows effortlessly into a sleeping zone, two full bathrooms for shared convenience, and ample storage built into every corner. Though unfurnished, the walls await your personal touch, whether you prefer minimalist lines or eclectic accents. Natural light filters through strategically placed windows, making each morning feel like a fresh canvas. Pet-friendly policies mean your companion is welcome, and building amenities include a secure lobby and dedicated maid service. Vastu-compliant design principles weave harmony into daily life, while 24/7 security provides peace of mind. This is living where culture and comfort intersect. Located in Al Ghubaiba, you’re steps from metro connectivity and a short walk to Bur Dubai’s vibrant squares. The area brims with life: Al Fahidi’s winding alleys invite exploration, textile souks burst with color, and Zabeel Park offers green respites. Nearby schools and hospitals ensure essential services are never far, and the Al Ghubaiba metro station makes commuting seamless. Rented at 52,000 AED yearly, paid in four cheques, this apartment offers rare value in a neighborhood steeped in legacy. It’s not just a residence—it’s a gateway to Dubai’s soul. Act swiftly; properties this well-located and thoughtfully designed rarely stay available long.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/f7b9052a-dd3c-4b12-ac37-6b41b195c500/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/ffe3feb5-6d62-4d37-9708-fa0ac2a6bdfb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/3c7de774-ba1a-4bcc-9ff5-40c56417bb34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/7c37e015-fa6f-4b19-a544-b75d946894a1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/23c5e3c5-36d6-4a28-bfa8-6a749bd208b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5JRD5T15MJYG0DRS6FPB3SFGYR/72c397ed-3a08-4b32-8854-5cda240a1144/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RAFAJADEED-108-52K",
+    "listed_days_ago": 17,
+    "broker_license": "86488",
+    "agency_license": "1200186",
+    "zone_name": "Al Ghubaiba Area",
+    "dld_permit": "72230752436",
+    "rera_authority": "BAIT AL SAHER PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9jq4nib5rc8q489a3fhwf0nqw9c85fpue6i1ihidzuawygjfj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.6,
+    "size_vs_average_pct": -38.79,
+    "area_average_rent": 74924,
+    "area_average_size_sqft": 843
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

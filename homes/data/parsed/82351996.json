@@ -1,0 +1,91 @@
+{
+  "listing_id": "82351996",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-14-hyati-residences-82351996.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Hyati Residences",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 14",
+  "address_full": "Hyati Residences, District 14, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06010627746582,
+    "lng": 55.20939254760742
+  },
+  "price_aed_yearly": 149000,
+  "price_aed_monthly": 12416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1023,
+  "size_m2": 95.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anas bin Malik",
+    "agency": "A B M Properties",
+    "phone": "+971585918103",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Live in comfort and style in this spacious 1 Bedroom + Large Study Room apartment, offering an impressive 1,023 sqft of beautifully designed living space. Fully furnished with high-end luxury furniture, this elegant home is set within a premium building that delivers upscale living and a refined lifestyle.\n\nThe apartment features a bright and spacious layout, modern interiors, a stylish living area, generous bedroom, and a large study room perfect for a home office, guest room, or extra storage space. Every detail has been thoughtfully arranged for immediate move-in convenience.\n\nThe Biggest Advantage – All Bills Included\n\nEnjoy complete peace of mind with AED 149,000 yearly rent payable in 12 cheques, with ALL utilities included for the full year:\n Electricity\n Water\n Gas\nHigh-Speed WiFi\n\nNo surprise bills, no extra monthly costs — just one simple payment plan covering everything.\n\nResidents also enjoy premium building facilities, security, and a prestigious address ideal for professionals or couples seeking hassle-free luxury living.\n\nAnnual Rent: AED 149,000\n12 Cheques Accepted\nAll Utilities Included\n\nA rare opportunity for fully serviced luxury living. Contact now to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/80d4fdce-3bcf-42d9-8d7f-cedc17577bcf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/1099a984-52d1-44f8-a8d9-ef4a51097935/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/b06cca3c-3778-4610-92cd-ea301cde56e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/0ffed146-1819-4b83-b8e0-4491ebf64650/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/46d40d51-d6fc-479c-9202-7fb2808a8132/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/81395fe1-8e9c-4875-ab93-4abd044189dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/022d2c14-aafe-4f7b-b650-d32df29ba6a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/fb65b5da-9a34-422a-a0c0-c0fc3b3586aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6ENBWXMRT0SEGWBQTVSSP2SZNG/317cb31a-7493-4238-84bc-2b24a59b18bd/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "hyatirg16",
+    "listed_days_ago": 44,
+    "broker_license": "77058",
+    "agency_license": "1440133",
+    "zone_name": "Hyati Residences",
+    "dld_permit": "7126286767",
+    "rera_authority": "A B M PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gxpe7d1bz7l36mhdc70i8g1z7ud7nnwn25g2nvdmnuvihceck"
+  },
+  "market_data": {
+    "price_vs_average_pct": 90.28,
+    "size_vs_average_pct": 24.45,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

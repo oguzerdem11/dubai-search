@@ -1,0 +1,87 @@
+{
+  "listing_id": "90908511",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-6-90908511.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Bahar 6",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 6, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.078510284423828,
+    "lng": 55.13628387451172
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 780,
+  "size_m2": 72.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anna Uralova",
+    "agency": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "phone": "+97145973460",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Furnished 1-bedroom apartment for rent in Bahar 6, Jumeirah Beach Residence, Dubai. This residential unit is set on a mid-level floor and offers a practical layout with an open-plan living and dining area, a well-proportioned primary bedroom, and large windows that make the space bright. Multiple seating zones and a defined dining corner create a comfortable setup for everyday living.\n\nBahar 6 is part of the Bahar cluster within Jumeirah Beach Residence, a popular waterfront community in Dubai Marina. The area offers direct beach access, a range of retail and dining outlets, and easy access to nearby leisure destinations. Residents benefit from a city-style environment with high-rise living, pedestrian-friendly promenades and convenient connections to the wider Dubai road network and public transport options.\n\nInterested in this property?\nContract Anna Uralova today to learn more about the available rental options. She will be happy to assist you with all the details and help you find a perfect home that suits your lifestyle in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/036234c7-52e4-4042-b68e-1727667d8a3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/51458143-4b4a-4c4c-9c10-abc6ec1566b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/0d154873-e771-474a-a339-86402846f41c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/d8d39728-72ce-4b26-a027-e6a88a48a134/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/1254ab3a-9bb0-41bf-b883-ada22fc53779/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/26b09ed4-9fe6-442f-a214-6f6c3b02b78a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P0XD6QZ9Z880TA4W7TFA3CH8D4/da82825b-25a4-4347-8c73-1fdcd3ecb0e3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "B6-1805",
+    "listed_days_ago": 24,
+    "broker_license": "53803",
+    "agency_license": "939961",
+    "zone_name": "Bahar 6",
+    "dld_permit": "7116123900",
+    "rera_authority": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=n8yc7s6fbk7jhiwen3t14z8liwf4umvbdv2djhdxyujqykfur"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.46,
+    "size_vs_average_pct": -32.06,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

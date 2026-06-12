@@ -1,0 +1,18 @@
+{
+  "lat": 25.12277,
+  "lng": 55.39968,
+  "building_name": "Topaz Residence 3",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 35.5,
+  "driving_min": 31.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.57,
+  "walking_min": 780,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 35.86,
+  "marina_driving_min": 34.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 57.37,
+  "marina_walking_min": 764,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

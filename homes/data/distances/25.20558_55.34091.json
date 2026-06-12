@@ -1,0 +1,18 @@
+{
+  "lat": 25.20558,
+  "lng": 55.34091,
+  "building_name": "The Dubai Creek Residences South Podium",
+  "community": "Dubai Creek Harbour (The Lagoons)",
+  "driving_km": 35.35,
+  "driving_min": 35.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 42.68,
+  "walking_min": 568,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 30.84,
+  "marina_driving_min": 31.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 41.48,
+  "marina_walking_min": 552,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

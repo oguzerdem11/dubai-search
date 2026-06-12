@@ -1,0 +1,18 @@
+{
+  "lat": 25.19269,
+  "lng": 55.27173,
+  "building_name": "Luxury Fully Furnished -Partial Fountain & Downtown View",
+  "community": "Act Two",
+  "driving_km": 25.5,
+  "driving_min": 26.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.97,
+  "walking_min": 319,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.99,
+  "marina_driving_min": 22.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.77,
+  "marina_walking_min": 303,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "82387197",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-furjan-azizi-liatris-82387197.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Azizi Liatris",
+  "community": "Al Furjan",
+  "sub_area": "Al Furjan",
+  "address_full": "Azizi Liatris, Al Furjan, Dubai",
+  "coordinates": {
+    "lat": 25.02777671813965,
+    "lng": 55.154762268066406
+  },
+  "price_aed_yearly": 73999,
+  "price_aed_monthly": 6166.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 879,
+  "size_m2": 81.66,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Baqi",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for Rent in AZIZI LIATRIS\n\nExperience modern living in this spacious  1BHK apartment located in Azizi liatris , Al Furjan The unit offers 879sq ft of well-designed living space featuring a bright living area, open kitchen, elegant finishing, and a private balcony with a pleasant community view \n\nResidents can enjoy a range of amenities including a swimming pool, gym, covered parking, and 24 hour security. Ideally located near Ibn Battuta Mall Dubai Metro, and major highways the property ensures both comfort and convenience.\n\nProperty Details\n\nfurnished\n\n1bhk apartment\n1 bedroom\n2 Bathroom\n\nSize 879sqft\n\nBalcony\n\nModern Finishing\n\nResidents of  enjoy a range of premium amenities, including a swimming pool, fully equipped gym, landscaped outdoor spaces, and 24-hour security. Conveniently located in Al Furjan, the community offers easy access to Sheikh Zayed Road, Ibn Battuta Mall and the Dubai Metro, ensuring effortless connectivity across the city.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/aaf6a28b-9a48-49db-9dbd-305b21c41e57/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/1fc4c087-4ead-44de-9ef0-0877fd69ee12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/ed857f87-c292-4e8a-8998-062aca011ded/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/b721ddd4-5159-45d0-98c9-23576fbda03c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/4a6426e2-4127-4c42-bf82-1ba2c760b832/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/9e74795a-106f-4283-879d-0b1a427ff435/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/03591307-aa18-4401-910d-4916e2ee04fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/ddeff991-4f2a-4a38-a44b-7b1c0943b17e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/e57aa9a8-55ff-41f1-a934-d02ec6e13f74/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AMM6XWE4945THS4Y8QE0MX2Q8/6e8e3803-bf7d-4b82-8409-d1f02f620c0f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BB-AZLTR-1BR-R",
+    "listed_days_ago": 44,
+    "broker_license": "53511",
+    "agency_license": "1376976",
+    "zone_name": "Azizi Liatris",
+    "dld_permit": "7117539454",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q483esw1rzusmo99d3stfikb5uyjr61c1u5dpjrbghfwwcyac"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.78,
+    "size_vs_average_pct": 7.85,
+    "area_average_rent": 78538,
+    "area_average_size_sqft": 815
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

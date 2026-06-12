@@ -1,0 +1,18 @@
+{
+  "lat": 25.1837,
+  "lng": 55.25554,
+  "building_name": "Meera",
+  "community": "Business Bay",
+  "driving_km": 22.57,
+  "driving_min": 22.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 21.71,
+  "walking_min": 289,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 18.06,
+  "marina_driving_min": 17.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 20.51,
+  "marina_walking_min": 273,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

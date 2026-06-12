@@ -1,0 +1,18 @@
+{
+  "lat": 25.1126,
+  "lng": 55.14335,
+  "building_name": "Al Nabat",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.96,
+  "driving_min": 15.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.46,
+  "walking_min": 99,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.45,
+  "marina_driving_min": 11.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.25,
+  "marina_walking_min": 83,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

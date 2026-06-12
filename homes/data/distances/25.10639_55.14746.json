@@ -1,0 +1,18 @@
+{
+  "lat": 25.10639,
+  "lng": 55.14746,
+  "building_name": "Apartment with Palm Jumeirah view I Golden Mile",
+  "community": "Golden Mile 3",
+  "driving_km": 11.11,
+  "driving_min": 14.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.43,
+  "walking_min": 86,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.6,
+  "marina_driving_min": 9.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.23,
+  "marina_walking_min": 70,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

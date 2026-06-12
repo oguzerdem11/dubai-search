@@ -1,0 +1,89 @@
+{
+  "listing_id": "91802998",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vera-residences-91802998.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Vera Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Vera Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186681747436523,
+    "lng": 55.282569885253906
+  },
+  "price_aed_yearly": 59980,
+  "price_aed_monthly": 4998.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 477,
+  "size_m2": 44.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 2,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "JABER  ISHAQ",
+    "agency": "M R ONE PROPERTIES L.L.C",
+    "phone": "+971581298525",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Live in the heart of Business Bay with this well-laid-out 1-bedroom apartment in Vera Tower. Offering a functional layout and modern finishing, this unfurnished unit is ideal for professionals seeking a comfortable home in a prime location with easy access to Downtown Dubai and major road networks.\n\nProperty Details:\n\n- Bedrooms: 1\n- Bathrooms: 1\n- Size: 477.27 sq. ft\n- Parking: 1\n- Furnishing: Unfurnished\n- Status: Vacant & Ready to Move\n- Cheques: 2\n- Annual Rent: AED 59,980/-\n\nKey Highlights:\n\n- Efficient and practical layout maximizing usable space\n- Bright living area with ample natural light\n- Well-maintained tower with modern amenities\n- deal for end-users looking for a centrally located home\n- Easy access to Downtown, Dubai Mall, and Al Khail Road\n\nIdeal For:\nProfessionals or couples looking for a compact, well located 1 bedroom apartment in Business Bay at a competitive price.\n\nFor more information or to arrange a viewing, contact us today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/73156cda-b88a-4e2f-a7a8-69b0e759405c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/fb74839b-7eac-498d-92f9-0c9027843ee0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/fe0cb9aa-1f11-4b2d-9725-03ddf51768eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/f272883f-209a-453a-a8c8-8ddf8c1fc888/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/a9ea8b74-db2e-4a36-8dbd-beb2078638a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/b72b3099-e2eb-453d-936f-7354e9054444/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/cf9f5799-6c9f-4747-b257-77af0ea8102e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/8ae469f8-6386-4ca4-b66b-e828df502601/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJDT9DH03XQT39Q06G5V9MWZ3M/49b36752-443e-4e00-8606-3eca8246a97e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MR1-R-VERA-0054-JBR",
+    "listed_days_ago": 22,
+    "broker_license": "75084",
+    "agency_license": "1212537",
+    "zone_name": "Vera Residences",
+    "dld_permit": "7134223723",
+    "rera_authority": "M R ONE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oqhdpdhd2gj3h68svva9apqaya4jve51e5i8iapucpoxiqfay"
+  },
+  "market_data": {
+    "price_vs_average_pct": -49.31,
+    "size_vs_average_pct": -48.04,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

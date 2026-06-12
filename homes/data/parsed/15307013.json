@@ -1,0 +1,91 @@
+{
+  "listing_id": "15307013",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-1-15307013.html",
+  "scraped_at": "2026-06-12T05:25:47Z",
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 1, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "price_aed_yearly": 107000,
+  "price_aed_monthly": 8916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1155,
+  "size_m2": 107.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-10-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Umer Khan Alizai",
+    "agency": "UNLOCK PROPERTIES L.L.C",
+    "phone": "+971554730007",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Unlock properties LLC is pleased to offer this exquisite, 1-bedroom apartment in Bahar 1, JBR. \n\nExperience the pinnacle of luxury living in this apartment with premium amenities, and unparalleled attention to detail, this residence offers a lifestyle of sophistication and comfort that is truly unmatched. Embrace the opportunity to make this prestigious address your new home. \n\nEnjoy easy access to world-class dining, shopping, and entertainment destinations, as well as close proximity to major business districts, making it the perfect address for both work and play. \n\nKey Features:\n- 1 bedroom\n    -  furnished\n    -  1155sq. ft\n- Balcony\n-      Partial Sea view\n- Swimming Pool & Gym access\n- Underground parking\n- Security & CCTV 24/7\n\nFor more details call me.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/d6ab102f-df0d-49bb-bb5e-d6c2e233caeb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/028acffb-62ea-4ef1-9c77-e9c093f9e881/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/e74e786d-2295-4709-921f-5dd3efca2c07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/309b1562-ca30-4b52-958b-ada413e9512d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/4b1a3d87-6db4-418d-8a7d-d5843a1ad731/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/210890d9-df8e-4e23-ab0b-dbdaf7ae922a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/6fa3ad4c-0f5f-446a-99dc-a5554bb373d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/cf93dc3b-670f-4db3-88dc-627c2263c372/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/0cb2cd3b-155f-4dfb-a6c9-582038e2644f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K6Q4TSVBF3CWZ8FFKDY5X8X8/431a00e8-f04d-4219-afd1-9ffe5aed1ff2/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01K6Q4TSVBF3CWZ8FFKDY5X8X8",
+    "listed_days_ago": 250,
+    "broker_license": "46738",
+    "agency_license": "1377462",
+    "zone_name": "Bahar 1",
+    "dld_permit": "7115678800",
+    "rera_authority": "UNLOCK PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=39jxofha510wbgl7170sswcnniq0xoeqpfnwytdeblmraoxfg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.59,
+    "size_vs_average_pct": 0.61,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

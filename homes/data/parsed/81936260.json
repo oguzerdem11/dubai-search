@@ -1,0 +1,94 @@
+{
+  "listing_id": "81936260",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-damac-heights-81936260.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Damac Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Damac Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.087251663208008,
+    "lng": 55.145572662353516
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 802,
+  "size_m2": 74.51,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Imaduddin Ahmed Abdul Hameed ",
+    "agency": "ALHARAM ALZAHABI REAL ESTATE",
+    "phone": "+971509872515",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu",
+      "Kannada"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience upscale living in this beautifully furnished 1-bedroom apartment located in the iconic Damac Heights, Dubai Marina. Offering a well-designed layout and stunning Palm Jumeirah views, this apartment is perfect for those seeking comfort and luxury in a prime waterfront location.\n\nProperty Details:\n\n1 Bedroom  Fully Furnished\nBUA: 802sqft\nPalm View\nBright living and dining area\nModern open kitchen\nFloor-to-ceiling windows\nBuilt-in wardrobes\nHigh-quality furnishings\n\nBuilding Amenities:\n\nInfinity swimming pool\nFully equipped gymnasium\nSpa, sauna and steam rooms\nCinema room\nKids’ play area\n24/7 security and concierge\nDirect access to Marina Walk\n\nLocated in one of Dubai Marina’s most prestigious towers, this apartment offers a vibrant lifestyle with world-class facilities and breathtaking views.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/98ef3998-3a6c-484d-a897-43e93b16673b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/c626d9f0-ad20-41a6-9f32-709bfce8b78f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/3a5f0f60-b883-4a63-add9-d5be2caf5744/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/6cb41fe2-f250-406c-9366-305453b506cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/86602772-48fa-4f92-8210-151807bf7425/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/d9b1a488-23ce-45bb-a647-c72794a2b0a1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/88c7425e-6b80-4680-880c-827fc269fba6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/9f53be5f-a11b-4ec9-bfc5-caa111d9efaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/978fca06-59f5-4f3a-b5cb-32100d736708/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/d2d97f5c-ed7d-4021-b6f0-412ebd35f220/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J25B3MZSTZEYTHW40WSAW2NP34/54b8ca79-6607-4573-85c2-3818b379dbde/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "J25B3MZSTZEYTHW40WSAW2NP34",
+    "listed_days_ago": 45,
+    "broker_license": "86924",
+    "agency_license": "",
+    "zone_name": "Damac Heights",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 13.12,
+    "size_vs_average_pct": -6.74,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

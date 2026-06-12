@@ -1,0 +1,18 @@
+{
+  "lat": 25.18619,
+  "lng": 55.28132,
+  "building_name": "Bay Square Building 13",
+  "community": "Business Bay",
+  "driving_km": 26.36,
+  "driving_min": 26.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.88,
+  "walking_min": 344,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.85,
+  "marina_driving_min": 22.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.68,
+  "marina_walking_min": 328,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

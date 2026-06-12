@@ -1,0 +1,87 @@
+{
+  "listing_id": "93995138",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-the-address-residences-dubai-opera-the-address-residences-dubai-opera-tower-1-93995138.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "The Address Residences Dubai Opera Tower 1",
+  "community": "Downtown Dubai",
+  "sub_area": "The Address Residences Dubai Opera",
+  "address_full": "The Address Residences Dubai Opera Tower 1, The Address Residences Dubai Opera, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.197656631469727,
+    "lng": 55.271209716796875
+  },
+  "price_aed_yearly": 147000,
+  "price_aed_monthly": 12250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 799,
+  "size_m2": 74.23,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kristina  Starovoitova ",
+    "agency": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "phone": "+97145973460",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Elegant 1-bedroom apartment in Address Residences Opera, set in the heart of Downtown Dubai. The residence features a bright open-plan living and dining area, floor-to-ceiling windows, and a private balcony with open city views. Bedroom is well proportioned and fitted with built-in wardrobes, while the kitchen is fully fitted with modern premium finishes designed for both comfort and functionality. Stylish bathrooms and a dedicated parking space complete the home, creating a polished and practical layout for tenants seeking a branded address in one of Dubai’s most desirable districts.\n\nAddress Residences Opera is a branded residential development that combines contemporary design with the signature hospitality of Address Hotels and Resorts. Positioned in the prestigious Opera District, the tower offers a refined lifestyle experience shaped by elegant interiors, premium services, and a strong connection to Downtown’s cultural and luxury scene.\n\nResidents enjoy access to a resort-style swimming pool, fully equipped fitness center, luxury spa and wellness facilities, concierge and valet services, 24/7 security, and a curated selection of dining options within the community. Located in the Opera District, the residence is moments from Burj Khalifa, Dubai Mall, and Dubai Opera, placing world-class entertainment, retail, and fine dining at your doorstep.\n\nInterested in this property?\nContact Kristina Starovoitova today to learn more about the available rental options. She will be happy to assist you with all the details and help you find a perfect home that suits your lifestyle in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/35dbc698-3768-4e69-af4b-010478033576/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/08ce4a5f-d1f7-46f3-a106-b5de9134330e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/c65be5b5-42e8-41f7-ac1b-da2378e05e62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/baf94075-22ef-416e-b5aa-e6b8aee35742/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/88aac01e-0a67-4f1d-877e-08366a3263fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/de381e48-7327-4b9d-a57b-7f2c4b9c42f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41M55S7VTB8VJHQZSC9XW4KR88/bb1e2245-e654-4cd3-a9f2-0240fafe203f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AO-2505",
+    "listed_days_ago": 17,
+    "broker_license": "86282",
+    "agency_license": "939961",
+    "zone_name": "The Address Residences Dubai Opera Tower 1",
+    "dld_permit": "7131139246",
+    "rera_authority": "WHITEWILL REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7dv6o4jwc5ypn0a3an1nahm9kq3mhk3n35k9vxdabgkckjoqs"
+  },
+  "market_data": {
+    "price_vs_average_pct": 1.83,
+    "size_vs_average_pct": -10.83,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

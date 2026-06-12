@@ -1,0 +1,89 @@
+{
+  "listing_id": "91380185",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-amwaj-amwaj-4-91380185.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Amwaj 4",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Amwaj",
+  "address_full": "Amwaj 4, Amwaj, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.07314682006836,
+    "lng": 55.13153839111328
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1277,
+  "size_m2": 118.64,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ahmed Tahir Khan",
+    "agency": "SKYFIELD PREMIUM PROPERTIES L.L.C",
+    "phone": "+971585725009",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Delighted to introduce this beautifully renovated and fully furnished 2-bedroom apartment in Amwaj, Jumeirah Beach Residence. Offering direct beach access and breathtaking sea views, this premium home is the perfect blend of luxury and comfort.\n\nProperty Details:\n* 2 Bedrooms\n* 3 Bathrooms\n* Fully Furnished\n* Large Balcony\n* 1 Parking space\n\nAmenities and Features:\n* Infinity Swimming Pool\n* Fully Equipped Gym\n* Kids Pool and Play Area\n* Adjacent to the neighborhood park (community park)\n* 5 min walking distance from the beach\n* Supermarket\n\nNearby Attractions:\n- JBR Walk and Beach\n- Dubai Marina and Marina Mall\n- Bluewaters Island and Palm Jumeirah\n- Tram Station within Walking Distance\n- Easy Access to Sheikh Zayed Road",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/56a84b8f-848d-4cb6-874d-4717ea16017e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/35a367dc-a56b-48f7-8244-438edc8f2010/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/71909a94-7489-4b5e-b2b7-685c91e9d139/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/762fc8d7-2b60-4d56-9ea2-225752e6303d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/0df01c00-bae1-443d-9142-bfea3b077851/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/5bce9a9d-77f0-41e8-8244-227edee4d4ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3WQWCMF9RMZGSCZNJ2ER205RKW/ed630fd5-ce87-4ee4-992c-25084531f024/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3WQWCMF9RMZGSCZNJ2ER205RKW",
+    "listed_days_ago": 23,
+    "broker_license": "94680",
+    "agency_license": "1523153",
+    "zone_name": "Amwaj 4",
+    "dld_permit": "7115711100",
+    "rera_authority": "SKYFIELD PREMIUM PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mjmn7lq9fis6pmgbeyypfef3sbqmfyyazkcwiknmvyzztwput"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.48,
+    "size_vs_average_pct": -12.71,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

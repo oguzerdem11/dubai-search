@@ -1,0 +1,87 @@
+{
+  "listing_id": "97819696",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-warqaa-al-warqaa-1-solaire-5-97819696.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "Solaire 5",
+  "community": "Al Warqa'a",
+  "sub_area": "Al Warqa'a 1",
+  "address_full": "Solaire 5, Al Warqa'a 1, Al Warqa'a, Dubai",
+  "coordinates": {
+    "lat": 25.18500518798828,
+    "lng": 55.40841293334961
+  },
+  "price_aed_yearly": 52000,
+  "price_aed_monthly": 4333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 970,
+  "size_m2": 90.12,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "mubashir khalid",
+    "agency": "Falcon Heights Properties FZC",
+    "phone": "+971585799466",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover comfortable and affordable living in Solair 6, Al Warqaa 1. This well-designed 1-bedroom apartment offers a spacious layout with bright interiors, making it an ideal home for individuals, couples, or small families.\n\nProperty Features:\n\nSpacious 1 Bedroom\n\nWell-sized Living & Dining Area\n\nModern Kitchen\n\nNeat and Clean Bathroom\n\nBuilt-in Wardrobes\n\nCentral Air Conditioning\n\nCovered Parking\n\nFamily-Friendly Building\n\n24/7 Security & Maintenance\n\nLocation Highlights:\n\nPrime location in Al Warqaa 1\n\nEasy access to Sheikh Mohammed Bin Zayed Road\n\nClose to supermarkets, schools, mosques, and parks\n\nShort drive to Mirdif City Centre and Dubai Safari Park\n\nAnnual Rent: AED 52,000\n\nOffering excellent value in one of Dubai's most convenient residential communities, this apartment is perfect for tenants seeking comfort, accessibility, and a peaceful lifestyle. Similar 1-bedroom apartments in Al Warqaa 1 are currently advertised around the AED 52,000–54,000 range.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/494e343d-4f6e-42bd-9606-8406113d8569/1312x894.jpg?v=2687aa1eded74bfbbc4710363f86c307",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/6db64efa-e8d4-4f7a-9b26-46382870ee0f/1312x894.jpg?v=6881795148b41e82e63e1bf3ec162b9d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/3cb1476f-e77f-4f32-8a25-ced18c1af018/1312x894.jpg?v=54b1c1d4484a5c3a26528168e2419966",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/5e7e05ef-d9da-4b88-91c4-190cbee17cfe/1312x894.jpg?v=f675cdb1e43b77a33fc27eb436e584a1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/dc7506f8-b302-4c9c-95f4-57330243ccca/1312x894.jpg?v=116fd0aa286c8a3ea6f1c1830997dd0d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/7e7304b4-fe68-4639-aaa9-a7672138532e/1312x894.jpg?v=7b78753db85a6e3938aba3a4c5950825",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/8672b38e-f961-4f3a-b14f-b58e05ee9dd0/1312x894.jpg?v=02001a46f89745259d29181c7c951b60",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1RNCDYB73Q6NXBJ80VK6GSS4NC/971c40c7-a7c6-4dfd-98a6-60d0649b45ea/1312x894.jpg?v=4ae5cf97ac2f2c89fe8542b5d83403cd"
+  ],
+  "regulatory": {
+    "reference": "AK-S6-52K",
+    "listed_days_ago": 8,
+    "broker_license": "57085",
+    "agency_license": "",
+    "zone_name": "Solaire 5",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.09,
+    "size_vs_average_pct": 17.29,
+    "area_average_rent": 50937,
+    "area_average_size_sqft": 827
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

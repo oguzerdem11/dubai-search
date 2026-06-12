@@ -1,0 +1,18 @@
+{
+  "lat": 25.01839,
+  "lng": 55.14167,
+  "building_name": "Rose Residences 2",
+  "community": "Al Furjan",
+  "driving_km": 8.36,
+  "driving_min": 12.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.62,
+  "walking_min": 102,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 12.67,
+  "marina_driving_min": 17.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 8.83,
+  "marina_walking_min": 118,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

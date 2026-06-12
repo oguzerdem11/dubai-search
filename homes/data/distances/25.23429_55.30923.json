@@ -1,0 +1,18 @@
+{
+  "lat": 25.23429,
+  "lng": 55.30923,
+  "building_name": "Lamcy Residence",
+  "community": "Bur Dubai",
+  "driving_km": 30.66,
+  "driving_min": 27.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 31.87,
+  "walking_min": 424,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 26.15,
+  "marina_driving_min": 23.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 30.67,
+  "marina_walking_min": 408,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

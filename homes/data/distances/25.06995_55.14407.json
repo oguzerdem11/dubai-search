@@ -1,0 +1,18 @@
+{
+  "lat": 25.06995,
+  "lng": 55.14407,
+  "building_name": "Chic 4-Sleeper near JBR Beach & Dubai Marina Mall | Furnished | Flexible term",
+  "community": "Concorde Tower",
+  "driving_km": 3.2,
+  "driving_min": 5.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.79,
+  "walking_min": 10,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.18,
+  "marina_driving_min": 12.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.85,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

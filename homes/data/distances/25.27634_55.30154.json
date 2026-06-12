@@ -1,0 +1,18 @@
+{
+  "lat": 25.27634,
+  "lng": 55.30154,
+  "building_name": "One Deira 1",
+  "community": "Deira",
+  "driving_km": 35.21,
+  "driving_min": 32.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 33.02,
+  "walking_min": 440,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 30.7,
+  "marina_driving_min": 27.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 31.82,
+  "marina_walking_min": 424,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

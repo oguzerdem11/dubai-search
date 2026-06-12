@@ -1,0 +1,90 @@
+{
+  "listing_id": "16044418",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-al-bateen-residences-16044418.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Al Bateen Residences",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Jumeirah Beach Residence",
+  "address_full": "Al Bateen Residences, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072954177856445,
+    "lng": 55.128089904785156
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1090,
+  "size_m2": 101.26,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Isobel Maria Donovan",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Betterhomes are proud to present this luxury one bedroom apartment in the desired building of Al Bateen Residence.\n\nThis stunning apartment is vacant and ready for tenants to move in. From the entrance you can expect lots of natural light onto the spacious living area, which leads to the semi-closed kitchen. Through the hallway you have access to the bedroom which has an en-suite with a separate washroom for guests.\n\n- Private Beach\n- Well maintained\n- Vacant\n- High end facilities\n- Unfurnished\n\nAl Bateen residence is located in the beach side community of JBR. You can immerse yourself into the vibrant lifestyle, with many bars and restaurants. This fully establish community is great for young professionals and families alike.\n\nTo arrange your viewing contact Aaron our area specialist today",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/b950e257-9b1f-44d9-a15e-72a841d533e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/fde97d57-30c8-4274-93d8-a526936f603a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/de05443b-c0bc-45ae-b7c3-969ec80c06ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/901e9d60-3bb1-4836-ab4a-c5f8b20abf84/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/a8a9a9f4-3fef-4b08-8913-33db2708cd8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/94739d5a-6cdc-4b60-9c8a-5034c5dde4d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/09923138-61cb-4aa6-b766-cf9b9c82c1fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/628c6637-c6e6-44dd-9528-fe1d44768871/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/e9465675-13df-463e-933c-71b6272cd866/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/781c704a-15b1-49de-9c67-43873c105cac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SHRE1AETFY7PFP523ZVK5VAT9M/efb490ef-6121-4216-8d50-9a301bcb0350/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BH-R-214878",
+    "listed_days_ago": 150,
+    "broker_license": "92634",
+    "agency_license": "223306",
+    "zone_name": "Al Bateen Residences",
+    "dld_permit": "7177861760",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ocfml62pi1awe0todbddkbdflvi39337yqsnxhjmlrodxjjae"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.55,
+    "size_vs_average_pct": -5.05,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

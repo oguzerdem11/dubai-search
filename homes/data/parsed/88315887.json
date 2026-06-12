@@ -1,0 +1,89 @@
+{
+  "listing_id": "88315887",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-the-lofts-the-lofts-west-88315887.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "The Lofts West",
+  "community": "Downtown Dubai",
+  "sub_area": "The Lofts",
+  "address_full": "The Lofts West, The Lofts, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.196592330932617,
+    "lng": 55.269630432128906
+  },
+  "price_aed_yearly": 152000,
+  "price_aed_monthly": 12666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1433,
+  "size_m2": 133.13,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sam Curry",
+    "agency": "Allsopp & Allsopp - Residential Lettings",
+    "phone": "+97144294444",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "- 2 Bedrooms\n- Unfurnished\n- Fountain Views\n- High Floor\n- 1,433 Sq. Ft.\n- Built-in Wardrobes\n- En-Suite Bathroom\n- Guest Bathroom\n- Open-Plan Living\n- Covered Parking\n\nAllsopp & Allsopp Real Estate are pleased to present this unfurnished two-bedroom apartment available in The Lofts West, Downtown Dubai. Positioned on a high floor, the property benefits from fountain views and excellent natural light throughout.\n\nThe apartment comprises a spacious open-plan living and dining area, separate kitchen, two well-sized bedrooms with built-in wardrobes, including a master with en-suite, as well as an additional guest bathroom.\n\nThe Lofts West offers residents access to a range of amenities including a swimming pool, gym, and 24-hour security, all within walking distance of Dubai Mall, Burj Khalifa, and the Boulevard.\n\nPlease note all measurements and information are given to the best of our knowledge. Allsopp & Allsopp accept no liability for any incorrect details.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/1b6abf91-318f-44e2-8354-0dc5e2551ade/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/f1082b0d-35af-4a5c-866a-5a74c451b0a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/587c01cb-3669-430f-a2bb-d09c07faf6fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/38935427-3970-4328-9ba3-4946aa047262/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/d539e4f1-600a-42b9-bf64-6c10ed1d9155/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/4adf7760-c9c8-42ca-8630-ff81e2edab38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/8b449fef-b2f9-4f07-ba8f-2473104f9ea6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/378dbecd-96be-4c92-8718-38a89472c8fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/abeaca2f-eb39-493c-9b50-7f8f3da79796/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FFFT0J3TNBGWXE8RZR2YCZE5Q8/2d6972f3-e84b-4bc5-86e9-2cfaf9491fa6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DUB205362",
+    "listed_days_ago": 30,
+    "broker_license": "94568",
+    "agency_license": "613873",
+    "zone_name": "The Lofts West",
+    "dld_permit": "7122327200",
+    "rera_authority": "ALLSOPP & ALLSOPP REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8vakldjic29gq6tn5361kqlrtulxqgfb3mzocvhtienstummm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.42,
+    "size_vs_average_pct": -1.04,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

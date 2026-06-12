@@ -1,0 +1,89 @@
+{
+  "listing_id": "15924735",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-deira-al-muraqqabat-al-rigga-building-15924735.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Al Rigga Building",
+  "community": "Deira",
+  "sub_area": "Al Muraqqabat",
+  "address_full": "Al Rigga Building, Al Muraqqabat, Deira, Dubai",
+  "coordinates": {
+    "lat": 25.261520385742188,
+    "lng": 55.32665252685547
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1150,
+  "size_m2": 106.84,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ashfaq Hussain Anjum  Malik Din ",
+    "agency": "ROYAL SIGMA REAL ESTATE L.L.C",
+    "phone": "+971559446020",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Nestle yourself in the heart of Dubai’s historic charm with this inviting 1-bedroom apartment in the Al Rigga Building. This unfurnished gem offers a cozy retreat in a prime location, perfect for those who appreciate affordability and a touch of heritage. Spanning 825 square feet, this apartment is designed with your comfort in mind, featuring essential amenities like central air conditioning, a walk-in closet, and stunning views of a nearby landmark. Step into a lifestyle enriched with convenience. Al Rigga Building is a residential haven that ensures your safety with 24/7 security and offers a barbecue area for those memorable gatherings with family and friends. Located in the vibrant district of Deira, you’ll find yourself surrounded by an array of nearby facilities. From the bustling eateries of Al Riqqa Restaurant and The Boil to the convenience of AZHAR AL MADINA HYPERMARKET, everything you need is just a stone's throw away. Living here means enjoying the best of both worlds: the tranquility of a residential building with the buzz of a lively community. Explore the rich history of Deira, with its traditional markets and historical landmarks, or unwind at the Dubai Creek Golf & Yacht Club. With schools like GEMS Legacy School and hospitals such as Dr. Wadah Falhout Dental Clinic nearby, your family's well-being is also well taken care of. This apartment, priced at 70000 AED per year, is the perfect starting point for your Dubai adventure. Don't miss out on this opportunity to live in a community that offers both affordability and a slice of Dubai’s storied past. Secure your spot today and experience the charm of Al Rigga.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/7830ead9-154d-49d8-a239-b39ec9953373/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/de28b7d0-9503-43e7-8895-0ea3b40c109b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/f1364718-7c96-44fa-9744-c6fd06eccd4a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/c0bda5e8-4dab-4929-a224-6e08f255cc7b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/c485da8d-aa7b-48cd-9427-c5b4830ee9ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/f5db7755-3d78-41c4-b3ba-570a30d7902e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/c6e07b67-145a-41e9-9df3-4bdec18c8e34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAJY5YZFVEDHXZGFY1F5YNN/713a4efd-c88e-4a5b-8f1b-096045460af3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SK01KDAJY5YZFVEDHXZGFY1F5YNN",
+    "listed_days_ago": 168,
+    "broker_license": "84309",
+    "agency_license": "1343575",
+    "zone_name": "Al Rigga Building",
+    "dld_permit": "7231885000",
+    "rera_authority": "ROYAL SIGMA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mcqmgid74wn0gvozhu5aqnamzk1zzgvdaabhobraaewvfichw"
+  },
+  "market_data": {
+    "price_vs_average_pct": 1.51,
+    "size_vs_average_pct": 40.07,
+    "area_average_rent": 68957,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

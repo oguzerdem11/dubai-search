@@ -1,0 +1,90 @@
+{
+  "listing_id": "79844806",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-old-town-reehan-reehan-6-79844806.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Reehan 6",
+  "community": "Downtown Dubai",
+  "sub_area": "Reehan",
+  "address_full": "Reehan 6, Reehan, Old Town, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.189083099365234,
+    "lng": 55.277381896972656
+  },
+  "price_aed_yearly": 149000,
+  "price_aed_monthly": 12416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1462,
+  "size_m2": 135.82,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Modou Lamin",
+    "agency": "Luxbridge International Realty",
+    "phone": "+97144547817",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Luxbridge International Realty is presenting Reehan 6, an exquisite apartment nestled in the heart of Old Town, Dubai. This stunning 1-bedroom, 2-bathroom apartment spans a generous 1462.06 sq.ft, offering a perfect blend of comfort and style with captivating views of the vibrant surroundings.\n\nKey Highlights:\n- Spacious layout with 1 bedroom and 2 bathrooms\n- Built-up area of 1462.06 sq.ft\n- Dedicated parking space\n- Ideal for end-users or investment potential\n\nNearby Facilities:\nNearest school: International School of Arts and Sciences – 1.2 km  \nNearest restaurant: Karam Beirut – 600 m  \nNearest airport: Dubai International Airport – 11 km  \n\nStep into a lifestyle of luxury with premium finishes and expansive living spaces that cater to both comfort and elegance. This property not only serves as a beautiful home but also as an excellent investment opportunity in a sought-after location. \n\nReehan 6 is surrounded by boutique shops, cafes, and cultural attractions, enriching your day-to-day living experience. \n\nFor further details or to schedule a viewing, please contact Luxbridge International Realty today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/27308880-73f4-46e2-8d10-953919a4f76e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/a461d023-536c-4528-ae16-2234c911bc38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/46284aa8-e83b-4986-a990-33b708cc93fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/7e405962-666b-457a-9579-599e57e26812/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/c3665bc2-7c70-457c-96d5-05ce6b288657/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/03669b5a-11b4-4fda-ae89-ceef44e7b315/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/8da84edd-4061-46f7-bbaa-966f8403bf15/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/cda15df5-dee5-4735-9991-94b3d0e886b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/a0631895-d445-4b96-9a7a-87c4cf303010/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8YBTT065EYFJVZWEVZYEQMHV8C/0d5884c0-7e73-40ca-9ec7-a62be7d552df/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP12382",
+    "listed_days_ago": 50,
+    "broker_license": "47197",
+    "agency_license": "1046911",
+    "zone_name": "Reehan 6",
+    "dld_permit": "7118834600",
+    "rera_authority": "LUXBRIDGE INTERNATIONAL REALTY L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jzdz556va5fbx31m5crl4xd8btvxcl8hl0z2tqkzbacrezfsx"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.21,
+    "size_vs_average_pct": 63.17,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

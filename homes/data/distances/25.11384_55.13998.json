@@ -1,0 +1,18 @@
+{
+  "lat": 25.11384,
+  "lng": 55.13998,
+  "building_name": "1BR | Panoramic Sea & Skyline View | Palm Tower",
+  "community": "The Palm Tower",
+  "driving_km": 11.25,
+  "driving_min": 14.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.69,
+  "walking_min": 103,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.74,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.49,
+  "marina_walking_min": 87,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07785,
+  "lng": 55.15566,
+  "building_name": "Banyan Tree Residences Hillside Dubai",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 5.2,
+  "driving_min": 8.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.86,
+  "walking_min": 25,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.94,
+  "marina_driving_min": 8.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.58,
+  "marina_walking_min": 34,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

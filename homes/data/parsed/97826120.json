@@ -1,0 +1,87 @@
+{
+  "listing_id": "97826120",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-97826120.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 55000,
+  "price_aed_monthly": 4583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 445,
+  "size_m2": 41.34,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Bilal Shah",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "PROPERTY FEATURES:-\n\nLocation :DUBAI GATE 1 JLT\nProperty Type: 1BEDROOM\nStatus: FURNISHED\nArea  445 sft\nBalcony NO\nPrice: 55000\n\nFACILITIES AND AMENITIES:-\n\nCovered car parking\nChildren playing area\nPets Allowed\nSecurity 24\\7\nShared Pool\nCentral A/C\nShared Gym\n\nJLT offers a premium living experience with top-notch amenities and a peaceful environment. If you an investor and looking for a cozy home, this apartment is the perfect choice.\n\nNexxis Real Estate is a Property Brokerage in Al Barsha, Emirate of Dubai and offers one of the largest selection of residential properties for sale and lease in the region. Nexxis is today one of the most reputed and professional realtors in Dubai. As a leading real estate company, Nexxis is backed by a team of certified and specialist consultants who stand ready to serve your property needs.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/af08177a-7563-4047-9aaa-0ed356431039/1312x894.jpg?v=41b516cdc07ce1ddb0535becd3df3da1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/9f154fa1-2755-44ea-9dae-1264bfd450cd/1312x894.jpg?v=cd6deca889e9ef46d46f292bc90b7200",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/c45c5c1a-260e-485b-a58f-925aa4936640/1312x894.jpg?v=25e57a2613c14bd0673dbf009d00bf26",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/6d6cb9e2-9b50-4217-88ee-97fd3e96a22b/1312x894.jpg?v=49aa63cefb65959de5fd038b18cff4a6",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/edccaf70-ce96-4cf6-8de3-f5ab01d7c8f2/1312x894.jpg?v=f5610f41e3cde1c00c1ef9132fcffa63",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KMWFG29TDT577756M1AR83NC3M/10e16e52-c847-448b-b159-f32113312781/1312x894.jpg?v=ba1fbb43dc1c910db4075440c6916af1"
+  ],
+  "regulatory": {
+    "reference": "MAQ-DG1-STD-55K.",
+    "listed_days_ago": 8,
+    "broker_license": "50581",
+    "agency_license": "1376976",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7123968600",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -48.11,
+    "size_vs_average_pct": -48.32,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

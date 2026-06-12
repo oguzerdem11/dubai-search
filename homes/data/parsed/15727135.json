@@ -1,0 +1,88 @@
+{
+  "listing_id": "15727135",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-binghatti-aurora-15727135.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Binghatti Aurora",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "Binghatti Aurora, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.057161331176758,
+    "lng": 55.21945571899414
+  },
+  "price_aed_yearly": 159999,
+  "price_aed_monthly": 13333.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 995,
+  "size_m2": 92.44,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Junaid Alam",
+    "agency": "POSH PROPERTIES L.L.C",
+    "phone": "+971551256730",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Posh Properties LLC is excited to introduce a luxury apartment in Binghatti Aurora, offering modern finishes, elegant design, and a prime location in Jumeirah Village Circle. This beautifully crafted unit provides a spacious layout, high-quality interiors, and access to premium amenities, making it the ideal choice for comfortable and upscale living. Surrounded by retail, dining, and key community facilities, Binghatti Aurora ensures convenience and a vibrant lifestyle for its residents. The Property Highlights are:\n•\t2 Bedrooms\n•\t2 Bathrooms\n•\t1 Covered Parking\n•\tBalcony\n•\tBuilt in Wardrobes\n•\tCentral A/C\n•\tPets Allowed\n•\tShared Pool\n•\tEntertaining area \n•\tGymnasium \n•\tMarble Floors \n•\tSauna\n•\tSteam Room \n•\tChildren’s Play Area \n\nPosh Properties LLC is a leading real estate company based in Dubai, committed to delivering exceptional property services with professionalism, transparency, and market expertise. Specializing in residential, commercial, and off-plan properties, we assist clients in buying, selling, renting, and investing across Dubai’s most sought-after communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/abcdc4a9-fb5e-4c2c-88a7-df8eb4ad2d39/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/48bd3da3-97ca-409c-bcd3-3984e1fab292/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/471f9f59-1f6c-40f4-860d-31c4aebf177c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/f07c864a-fcdb-4ebc-94e5-04e523460366/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/759651ae-9af4-4363-9520-b50d00876bf4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/ede3177b-71e9-4424-b2cb-0c2c91ae522e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KB36ET0AKWGZHFP1BYW1TSZC/d75f4b3d-a0e1-44c3-b626-51ba85383e40/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01KB36ET0AKWGZHFP1BYW1TSZC",
+    "listed_days_ago": 196,
+    "broker_license": "57845",
+    "agency_license": "1328123",
+    "zone_name": "Binghatti Aurora",
+    "dld_permit": "71674331191",
+    "rera_authority": "POSH PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4ra7su2u9irpiej6m3piqjyeb1o0xdpl06w8dafcnjgurtpww"
+  },
+  "market_data": {
+    "price_vs_average_pct": 37.98,
+    "size_vs_average_pct": -25.8,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

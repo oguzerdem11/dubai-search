@@ -1,0 +1,88 @@
+{
+  "listing_id": "95699328",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-taj-grandeur-residences-maurya-95699328.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Maurya",
+  "community": "Palm Jumeirah",
+  "sub_area": "Taj Grandeur Residences",
+  "address_full": "Maurya, Taj Grandeur Residences, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.098745346069336,
+    "lng": 55.12104034423828
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1120,
+  "size_m2": 104.05,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bermet Sagymbekova",
+    "agency": "City Star Real Estate Broker",
+    "phone": "+97144323465",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience resort-style living in this spacious apartment located in the prestigious Grandeur Residences – Maurya, Palm Jumeirah. Offering generous living spaces, premium amenities, and an exclusive beachfront lifestyle, this property is perfect for those seeking comfort and luxury in one of Dubai’s most iconic destinations.\n\nProperty Features:\n\n* Built-up Area: 1120 sgft\n* Spacious layout with bright interiors\n* Large private balcony\n* Dedicated parking space\n* Well-maintained residence\n* Access to private beach\n* Swimming pool and fully equipped gym\n* 24/7 security and concierge services\n* Family-friendly community\n\nLocation Highlights:\n\n* Prime location on Palm Jumeirah\n* Easy access to Nakheel Mall, restaurants, beach clubs, and luxury hotels\n* Short drive to Dubai Marina and Sheikh Zayed Road\n\nEnjoy the perfect blend of privacy, comfort, and waterfront living in one of Dubai’s most sought-after communities.\n\nContact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/cdcba6c3-1190-406b-a9f1-f6d35f6ae1cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/433eb6a6-d27f-4b2e-9801-022f10feb96d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/09409a65-919c-4414-9986-fc5bd653eeec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/ab2e7f0b-9362-4dec-8660-4800e8eb2b62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/c887b1c9-9af6-4c88-8c3d-47936aad9c16/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/7fe0fee9-4ef1-4034-b0e0-b0e742a303d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/260f1eb6-8d71-48d9-9b24-dd845842bc2c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y0DPV4DBMB37TV01TWFPA94GA8/5758bb57-86de-44d2-ba45-19395186b083/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Y0DPV4DBMB37TV01TWFPA94GA8",
+    "listed_days_ago": 13,
+    "broker_license": "47354",
+    "agency_license": "682085",
+    "zone_name": "Maurya",
+    "dld_permit": "7182698190",
+    "rera_authority": "CITY STAR REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vub3esdzbybm9uoogz13stw7vgkuluek8rjkrrenrpdxxhkng"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.11,
+    "size_vs_average_pct": -2.01,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

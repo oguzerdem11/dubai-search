@@ -1,0 +1,18 @@
+{
+  "lat": 25.07222,
+  "lng": 55.12641,
+  "building_name": "Luxury 2BR | JBR Beach | Sea View",
+  "community": "Jumeirah Gate Tower 1",
+  "driving_km": 5.17,
+  "driving_min": 7.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.83,
+  "walking_min": 38,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.2,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.09,
+  "marina_walking_min": 28,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

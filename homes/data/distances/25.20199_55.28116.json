@@ -1,0 +1,18 @@
+{
+  "lat": 25.20199,
+  "lng": 55.28116,
+  "building_name": "Downtown Views II Tower 3",
+  "community": "Zabeel",
+  "driving_km": 27.42,
+  "driving_min": 28.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.85,
+  "walking_min": 344,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.91,
+  "marina_driving_min": 23.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.64,
+  "marina_walking_min": 328,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

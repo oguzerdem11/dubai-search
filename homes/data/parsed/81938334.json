@@ -1,0 +1,93 @@
+{
+  "listing_id": "81938334",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-damac-heights-81938334.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Damac Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Damac Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.087251663208008,
+    "lng": 55.145572662353516
+  },
+  "price_aed_yearly": 175000,
+  "price_aed_monthly": 14583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1352,
+  "size_m2": 125.6,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Imaduddin Ahmed Abdul Hameed ",
+    "agency": "ALHARAM ALZAHABI REAL ESTATE",
+    "phone": "+971509872515",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu",
+      "Kannada"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover upscale waterfront living in this beautifully designed 2-bedroom apartment located in the iconic Damac Heights, Dubai Marina. Offering a spacious layout and breathtaking Palm Jumeirah views, this residence combines elegance, comfort, and prime location.\n\nProperty Details:\n\n2 Bedrooms\nBUA: 1,352 sqft\nCommon Area: 80 sqft\nStunning Palm View\nBright living and dining area\nModern open kitchen\nFloor-to-ceiling windows\nHigh-quality finishing\nBuilt-in wardrobes\n\nBuilding Amenities:\n\nInfinity swimming pool\nFully equipped gymnasium\nSpa, sauna & steam rooms\nCinema room\nKids’ play area\n24/7 security and concierge\nDirect access to Marina Walk\n\nLocated in one of Dubai Marina’s most prestigious towers, this apartment offers luxury living with unparalleled views and world-class facilities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/2478eb4c-b8a7-4435-98af-5f852e89dc14/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/76f8fb54-9f37-45e8-b194-febc4b4054d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/188b14b1-15d8-4066-949b-f5360d01167a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/ce2a4186-e89d-4101-a218-dfbbddd1e5ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/2a145871-ec16-4d2c-a9f9-5d4f61c9f9b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/89cbba5b-e42f-4175-b5ce-59ed9a19e843/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/d9d25d4b-379e-4864-8541-a74a56f28cf5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/2a1074bf-166e-44e9-a1ca-83906056f066/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/f0c61389-204e-4a61-83da-9ebeb8f6a6c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DQF63WAFBMB251TMEPG0K9Q6GG/143d2d79-5e6d-460f-b5b0-5d93913b1b60/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DQF63WAFBMB251TMEPG0K9Q6GG",
+    "listed_days_ago": 45,
+    "broker_license": "86924",
+    "agency_license": "",
+    "zone_name": "Damac Heights",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.5,
+    "size_vs_average_pct": -2.66,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": false,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

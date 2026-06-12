@@ -1,0 +1,89 @@
+{
+  "listing_id": "83658322",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-soho-palm-jumeirah-83658322.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Soho Palm Jumeirah",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Soho Palm Jumeirah, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.10846710205078,
+    "lng": 55.14360427856445
+  },
+  "price_aed_yearly": 149999,
+  "price_aed_monthly": 12499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 957,
+  "size_m2": 88.91,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2024-11-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mitch Ashdown",
+    "agency": "Luxfolio Real Estate Brokers LLC",
+    "phone": "+971555038475",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Mitch from Luxfolio presents this stylish, contemporary Soho apartment . Available fully furnished, it combines modern luxury with comfort and convenience in one of Dubai’s most prestigious locations.\n\nProperty highlights:\n- 1 Bedrooms\n- 2 Bathrooms\n- Open plan living and dining area\n- Sleek modern kitchen with integrated high-end appliances\n- Private balcony with panoramic views of the Palm Jumeirah and Dubai skyline\n- Pet-friendly\n\nResidents enjoy resort-style amenities including:\n- Exclusive rooftop swimming pool with city and sea views\n- Fully equipped gym\n- Steam room and relaxation areas\n- Direct access to West Beach for sun, sand, and water sports\n\nThis apartment is ideal for those seeking a sophisticated beachfront lifestyle with easy access to dining, leisure, and entertainment on the Palm. This property offers a rare opportunity to live in one of Dubai’s most sought after addresses.\n\nContact Mitch to arrange a viewing, priced to rent so will not be around long",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/71666500-5c5d-48ef-9651-ee6886a21702/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/ca272632-63dd-4cdc-9df9-48e898c5c441/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/6c1661f7-178b-422e-b378-572e70906724/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/8f0c96aa-edbb-461d-b972-e42f6c3b4b82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/9f16258e-421c-444f-b65a-dc01ba46744e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/83b58028-23fd-4e8c-9446-5eeb0d4d4b8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/74c74722-ded6-4f54-8e01-9f30e8016f6d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/888f913e-4553-4fac-811f-2cc77c18890b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/e0f4dda6-6914-47c6-8820-fac8d2dcb5c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HC051DNWA039W8DY8E770NJPM/237c8d8a-34fd-47d5-8bff-5765ea74d2c6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LXF-R-173048",
+    "listed_days_ago": 41,
+    "broker_license": "63163",
+    "agency_license": "854418",
+    "zone_name": "Soho Palm Jumeirah",
+    "dld_permit": "71732055261",
+    "rera_authority": "LUXFOLIO REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=i2s705r9ipkplnka7tv3g28mri6jw5sd80uujkljawmbmxxrn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.39,
+    "size_vs_average_pct": -16.27,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

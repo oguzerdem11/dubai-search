@@ -1,0 +1,18 @@
+{
+  "lat": 25.19716,
+  "lng": 55.27449,
+  "building_name": "Burj Khalifa",
+  "community": "Downtown Dubai",
+  "driving_km": 26.23,
+  "driving_min": 25.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.74,
+  "walking_min": 329,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.73,
+  "marina_driving_min": 20.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.53,
+  "marina_walking_min": 313,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

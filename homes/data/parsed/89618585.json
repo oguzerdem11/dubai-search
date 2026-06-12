@@ -1,0 +1,89 @@
+{
+  "listing_id": "89618585",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-ocean-heights-89618585.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Ocean Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1192,
+  "size_m2": 110.74,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed  Saqib",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover comfortable urban living in this well-appointed 1-bedroom apartment in Ocean Heights, Dubai Marina, proudly presented by Royal Place Real Estate.\n\nThe apartment is thoughtfully maintained and features a clean, contemporary layout along with a private balcony offering partial marina and community views.\n\nOcean Heights is a prestigious residential tower in the heart of Dubai Marina, offering residents premium amenities and a vibrant lifestyle. Conveniently located near the tram, beaches, restaurants, cafes, and retail outlets, this property is ideal for those seeking modern marina living.\n\nProperty Features:\n• 1 Bedroom\n• 2 Bathrooms\n• 1192 Sq Ft\n• Bright living and dining area\n• Open-plan kitchen\n• Built-in wardrobes\n• Balcony\n• Well-maintained unit\n\nBuilding Amenities:\n• Swimming pool\n• Fully equipped gymnasium\n• Sauna & steam room\n• 24/7 security\n• Covered parking\n\nIdeal for professionals or couples looking to enjoy a connected and lively community in Dubai Marina.\n\n\n\n\nFor more information or to arrange a viewing, please contact Royal Place Real Estate today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/fc569b42-3449-433e-8603-384d78d8ae3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/6526f980-0292-434e-8998-42067b3ee301/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/abcf5ed6-0980-40c2-90ad-0d863c55c844/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/d9d70ffd-5596-49ec-be96-794f99b2ccf9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/cc9b316d-eacc-4f0b-8114-9d58b4c1b6b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/e135c537-ddca-4602-82b0-d3b01d9d1c92/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/c70da76b-2b9c-4785-8b62-6a05b59345e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/639e5dc1-4b4d-44e0-94e5-29914abc9c17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1HCQJF0KCZMA7VTJXZJGCD8R9R/1b4b0916-e24a-4a40-b698-cef9495abe94/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NAV-R-OCEANH-109",
+    "listed_days_ago": 27,
+    "broker_license": "57466",
+    "agency_license": "1085801",
+    "zone_name": "Ocean Heights",
+    "dld_permit": "7127419900",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5u6wd6d2iv4hh86pnt7vqxdm7iavt4wnub0hzrxeclnoljmpp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": 39.25,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

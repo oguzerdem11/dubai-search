@@ -1,0 +1,89 @@
+{
+  "listing_id": "80694859",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-h-concorde-tower-80694859.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Concorde Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster H",
+  "address_full": "Concorde Tower, JLT Cluster H, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.069778442382812,
+    "lng": 55.144168853759766
+  },
+  "price_aed_yearly": 69995,
+  "price_aed_monthly": 5832.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 675,
+  "size_m2": 62.71,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nikita Matveev",
+    "agency": "DLVB REAL ESTATE BROKERAGE L.L.C",
+    "phone": "+971559077010",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "DLVB Real Estate is delighted to present this spacious and well-maintained 1-bedroom apartment in Concorde Tower, located in the heart of Jumeirah Lake Towers.\nPositioned on a mid-floor, this residence offers a perfect balance of comfort, privacy, and scenic waterfront and community views, making it an excellent choice for both investors and end-users.\nProperty Highlights:\nGenerous layout spanning 675.44 sq. ft.\nBright and airy living space with a semi-closed kitchen\nSpacious bedroom with built-in wardrobes\n2 modern bathrooms\nPrivate balcony overlooking serene lake and community views\n1 allocated parking space\nVastu-compliant design promoting harmony and balance\nMid-floor unit offering enhanced privacy and open views\nUnfurnished – ideal for customization\nVacant and ready to move in\nBuilding & Community Amenities:\n24/7 security in a secure gated environment\nHigh-speed elevators for convenience\nSwimming pool, shared pool, steam room, and sauna\nFully equipped gymnasium and fitness facilities\nNearby equestrian and recreational facilities\nCentral air conditioning throughout\nWalking distance to metro station for seamless connectivity\nPrime Location:\nSituated in JLT, Concorde Tower offers easy access to major retail and lifestyle destinations such as Mall of the Emirates and Ibn Battuta Mall, both just a short drive away. The community’s strategic location ensures excellent connectivity across Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/6144ed9a-d38b-4b7e-b894-68f056ee8d25/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/7d2c3ec5-ec43-4e46-b6dd-d8ffb085223b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/ff3dccf2-f752-49b6-a83a-e82feac15180/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/70882cda-4f59-4e0f-997f-29a2cfd2f3a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/1c76ca91-a109-4785-8feb-a4d36fb322b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/a697f423-1830-4917-8090-74704173c507/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AKZ5JPK916DGPVH235EF1YAD58/c937c08f-0f17-4c6b-956c-59fc183fb7ea/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AKZ5JPK916DGPVH235EF1YAD58",
+    "listed_days_ago": 48,
+    "broker_license": "56563",
+    "agency_license": "1144062",
+    "zone_name": "Concorde Tower",
+    "dld_permit": "7126657400",
+    "rera_authority": "DLVB REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7ppf0ee0ls53hwvutzy9vo82wim89tss4xgzjdcpnxvfvxfiy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.89,
+    "size_vs_average_pct": -21.6,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

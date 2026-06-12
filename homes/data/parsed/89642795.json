@@ -1,0 +1,88 @@
+{
+  "listing_id": "89642795",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-89642795.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 864,
+  "size_m2": 80.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Piyush Tathe",
+    "agency": "AVANTI LUXURY REAL ESTATE L.L.C S.O.C",
+    "phone": "+971528888247",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience Elevated Living in the World-Renowned Princess Tower, Dubai Marina\n\nAvanti Luxury is proud to present this bright and exceptionally spacious 1-bedroom apartment in the iconic Princess Tower. Perched on a high floor, this residence offers breathtaking, unobstructed views of the lush green Emirates Golf Club and the glittering Dubai skyline—a view that never gets old.\n\nUnit Highlights:\nSize: A generous 864 sq. ft. (larger than average 1BR).\nFloor: High floor, ensuring peace, privacy, and the best views.\nLayout: Large living area with floor-to-ceiling windows, semi-open kitchen, and a well-sized balcony.\nCondition: Clean, well-maintained, and ready for move-in.\n\nWhy Princess Tower?\nPrincess Tower is famous not just for its height but for its world-class amenities and prime location in the heart of Dubai Marina.\n\nBuilding Amenities:\nIndoor and Outdoor Swimming Pools.\nState-of-the-art Gymnasium.\nSauna, Steam Room, and Jacuzzi.\nBillions & Table Tennis rooms.\n97th Floor Resident Lounge with 360-degree views of the Palm and Marina.\nHigh-speed elevators and 24-hour security.\n\nThe Location:\nTransport: The Dubai Tram station is right at your doorstep, connecting you to the Metro.\nConvenience: Carrefour Market is located in the building.\nLifestyle: A short walk to Marina Walk, Barasti Beach, and hundreds of world-class restaurants.\nAccessibility: Easy access to Sheikh Zayed Road.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/395406a4-37f8-489d-96d2-2cfca686da1e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/7de747cf-acc5-4fa3-9eb0-a102cb158ebf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/80681350-75ec-480f-850a-bbee0660c10b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/ade80708-cfe1-4c7c-94ef-f9949a98dd34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/3618944d-d9c4-4cb8-850c-c1ad1e32774f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/6e948823-7717-48b8-9466-7b7556087a60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/27f6e1d0-cc96-47a5-a9c9-cb6167bc249e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9WJHMQFG6Y02HKZ9RC4DEAWX40/1f9ef0e4-32bb-4439-80cd-befde7fba3da/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "9WJHMQFG6Y02HKZ9RC4DEAWX40",
+    "listed_days_ago": 27,
+    "broker_license": "74761",
+    "agency_license": "721910",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7147377940",
+    "rera_authority": "AVANTI LUXURY REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6or1tm3kmtk4uet3h4k9cw4wl4hpzwqsyf37zcoflcofezoaf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": 0.93,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

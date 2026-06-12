@@ -1,0 +1,18 @@
+{
+  "lat": 25.11121,
+  "lng": 55.2036,
+  "building_name": "Al Waleed Palace Hotel Apartment Al Barsha",
+  "community": "Al Barsha",
+  "driving_km": 15.56,
+  "driving_min": 18.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 10.14,
+  "walking_min": 135,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 11.05,
+  "marina_driving_min": 13.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 10.18,
+  "marina_walking_min": 136,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

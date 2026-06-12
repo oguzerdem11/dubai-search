@@ -1,0 +1,18 @@
+{
+  "lat": 25.07053,
+  "lng": 55.13305,
+  "building_name": "Stylish 2BR in Dubai Marina | Fully Furnished | City Views",
+  "community": "Orra Marina",
+  "driving_km": 4.04,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.01,
+  "walking_min": 27,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.77,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.39,
+  "marina_walking_min": 18,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

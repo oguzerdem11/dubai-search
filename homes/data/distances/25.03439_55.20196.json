@@ -1,0 +1,18 @@
+{
+  "lat": 25.03439,
+  "lng": 55.20196,
+  "building_name": "Lago Vista B",
+  "community": "Dubai Production City (IMPZ)",
+  "driving_km": 13.69,
+  "driving_min": 19.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 488.27,
+  "walking_min": 6709,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.99,
+  "marina_driving_min": 23.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 487.07,
+  "marina_walking_min": 6693,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

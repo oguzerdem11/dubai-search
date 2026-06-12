@@ -1,0 +1,18 @@
+{
+  "lat": 25.07963,
+  "lng": 55.13922,
+  "building_name": "Marina View- Infront of Tram- 0 Commission- All Bills Inclusive",
+  "community": "Continental Tower",
+  "driving_km": 5.98,
+  "driving_min": 8.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.79,
+  "walking_min": 37,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.35,
+  "marina_driving_min": 7.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.96,
+  "marina_walking_min": 13,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.03683,
+  "lng": 55.22238,
+  "building_name": "Mediterranean",
+  "community": "Dubai Sports City",
+  "driving_km": 15.42,
+  "driving_min": 17.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.23,
+  "walking_min": 6669,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.47,
+  "marina_driving_min": 19.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.03,
+  "marina_walking_min": 6653,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

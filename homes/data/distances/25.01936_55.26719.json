@@ -1,0 +1,18 @@
+{
+  "lat": 25.01936,
+  "lng": 55.26719,
+  "building_name": "Mudon Views 4",
+  "community": "Mudon",
+  "driving_km": 20.93,
+  "driving_min": 22.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 481.75,
+  "walking_min": 6622,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.98,
+  "marina_driving_min": 24.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 480.54,
+  "marina_walking_min": 6606,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

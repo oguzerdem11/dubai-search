@@ -1,0 +1,88 @@
+{
+  "listing_id": "80676834",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-royal-amwaj-residences-royal-amwaj-residences-south-80676834.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Royal Amwaj Residences South",
+  "community": "Palm Jumeirah",
+  "sub_area": "Royal Amwaj Residences",
+  "address_full": "Royal Amwaj Residences South, Royal Amwaj Residences, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.127588272094727,
+    "lng": 55.153953552246094
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1158,
+  "size_m2": 107.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "DIVINAGRACIA BALCE",
+    "agency": "Regen Real  Estate Brokers",
+    "phone": "+97148840841",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience beachfront living at its finest in this spacious 1-bedroom apartment in Royal Amwaj Residences, located on the iconic Palm Jumeirah.\n\nSpanning an impressive 1,157 sqft, this beautifully designed unit offers a bright and airy layout complemented by a breathtaking full sea view that can be enjoyed from both the living area and bedroom. Floor-to-ceiling windows invite natural light throughout, creating a serene and luxurious ambiance.\n\nThe apartment features a generously sized bedroom with built-in wardrobes, a modern open-plan kitchen, and a spacious living and dining area—perfect for both relaxation and entertaining. Step out onto your private balcony and take in uninterrupted views of the Arabian Gulf.\n\nResidents of Royal Amwaj enjoy premium resort-style amenities, including:\nPrivate beach access\nSwimming pools\nFully equipped gym\n 24/7 security and concierge services\nCovered parking\n\nOffered for rent at AED 160,000 per year, this is an ideal home for those seeking luxury, comfort, and a true waterfront lifestyle in one of Dubai’s most prestigious destinations",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/eccd4dfd-e7a9-441d-b9a4-e641815237e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/87497922-868f-40b2-ab8a-2d418cd19471/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/a540a9c1-d138-45f7-9608-57d902cb9931/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/081cbd43-c369-4746-ab56-5287c366ee3b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/3aa87d1e-8529-4651-bce1-f3318bc31fb9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/bc4eea85-6146-4297-a779-aef91923c8ee/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/7300c3d9-72d8-4638-9ab8-504910705d7c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/baf83f51-a61c-4cd3-9fbd-b747908fe2a1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZYDRHNB01G9DB2E2DBGTZ40SNR/3d318a58-549e-4da1-9ab1-67232e93c174/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RREB-DIV-0000116",
+    "listed_days_ago": 48,
+    "broker_license": "52015",
+    "agency_license": "680902",
+    "zone_name": "Royal Amwaj Residences South",
+    "dld_permit": "7188218620",
+    "rera_authority": "REGEN REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=yo77ktn0t4sczs5gbxdutd1mf2xaegfnjugfqrzfwbewzcwjh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.82,
+    "size_vs_average_pct": 1.31,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

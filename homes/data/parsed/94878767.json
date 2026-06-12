@@ -1,0 +1,88 @@
+{
+  "listing_id": "94878767",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-west-five-business-bay-residences-94878767.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "West Five Business Bay Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "West Five Business Bay Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17854118347168,
+    "lng": 55.27231216430664
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 638,
+  "size_m2": 59.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Yana Kior",
+    "agency": "Domstar Real Estate Brokerage",
+    "phone": "+971585279041",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Domstar Real Estate Brokerage is proud to present this brand-new 1-bedroom apartment for rent in Marriott Residences Business Bay (West Five) - a premium hotel-branded residence offering exceptional quality, comfort, and service in the heart of Dubai.\n\nLocated in the vibrant Business Bay district, this newly delivered development combines modern living with Marriott’s signature hospitality standards.\n\nRental Option:\n• Flexible rent available from 6 months\n\nReady to move in!\n\nProperty Details:\n• 1 Bedroom\n• 1 Bathroom\n• Size: 638 sq ft\n• Floor: 5\n• Unfurnished\n• Burj Khalifa & city skyline view\n• Built-in wardrobes\n• Open-plan kitchen with branded appliances\n\nLocation Highlights:\n• Prime location in Business Bay\n• Just 3 minutes’ walk to the canal promenade\n• Easy access to Downtown Dubai and major highways\n\nBuilding Amenities & Features:\n• Rooftop infinity pool\n• Fully equipped gym, spa & sauna\n• Concierge & valet services\n• 24/7 security\n• Business lounge & meeting rooms\n\nThis residence is ideal for those seeking a modern lifestyle with the convenience of hotel-style services in one of Dubai’s most sought-after locations.\n\nContact Domstar Real Estate Brokerage today to arrange a viewing and experience elevated living at Marriott Residences Business Bay.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/9f030c27-62b8-40ec-8cbc-4ce8bde2324a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/ffd1e39c-6eda-4557-bc87-131c77b78a64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/de20549c-9007-448d-b702-7824f2648963/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/a9e05806-dab6-4628-b53a-0142c30bd312/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/849c1ed7-9c9d-4ffd-9dcb-a7d41badba86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/c4cf05ca-f978-42ea-be23-193c3d016eb7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/H9KHZV1C9QYXHS0RQX9NZTACS4/cddbe6c3-c0e9-4a58-a351-5d44361a8f05/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "H9KHZV1C9QYXHS0RQX9NZTACS4",
+    "listed_days_ago": 15,
+    "broker_license": "60096",
+    "agency_license": "",
+    "zone_name": "West Five Business Bay Residences",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -93.65,
+    "size_vs_average_pct": -30.2,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

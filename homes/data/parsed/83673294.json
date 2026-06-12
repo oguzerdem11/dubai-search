@@ -1,0 +1,90 @@
+{
+  "listing_id": "83673294",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-golden-mile-golden-mile-9-83673294.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Golden Mile 9",
+  "community": "Palm Jumeirah",
+  "sub_area": "Golden Mile",
+  "address_full": "Golden Mile 9, Golden Mile, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.111461639404297,
+    "lng": 55.141056060791016
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1305,
+  "size_m2": 121.24,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ameena Lakhani-",
+    "agency": "NEST AND TALE REAL ESTATE L.L.C",
+    "phone": "+971509742995",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Other"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Nest & Tale Real Estate is delighted to present this exceptional, fully upgraded and elegantly furnished one-bedroom residence in Golden Mile 9, Palm Jumeirah.\n\nThis beautifully curated home offers a spacious open-plan layout, where the living, dining, and kitchen areas flow effortlessly together—creating a sophisticated yet inviting atmosphere. The contemporary kitchen is thoughtfully designed with premium appliances and refined finishes, perfectly balancing style and practicality.\n\nOriginally upgraded for owner-occupation rather than investment, the apartment has been finished to an outstanding standard with meticulous attention to detail throughout. Further enhancing comfort and tranquility, the living room and bedroom windows are scheduled to be upgraded to high-performance triple glazing by Oryx, significantly reducing external noise and elevating the overall living experience.\n\nProperty Features:\n\nOne Bedroom\nFully Upgraded to a High Specification\nTastefully Furnished Throughout\n1,304.59 sq. ft.\nWalk-In Wardrobe\nPrivate Balcony\nFully Serviced A/C & Ventilation System\n24/7 Security & CCTV\n\nFor further information or to arrange a private viewing, please get in touch.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/a6453bb7-d1ea-4167-bace-d2af41f86816/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/d38c2021-87e3-4830-9a22-00da3b0cad5e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/028666a5-2ca2-43d9-be45-d50bb319871c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/599b7031-ee8f-41f8-97cd-5f9c59abdb2b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/57078f76-9616-422d-a4a8-91f46cabc06d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/4c097449-2862-4faf-94e5-d296cdb9eb77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/b7363266-0176-479f-8dcf-28f8e6c02ad3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/8c729e56-1b20-47a4-ae34-50930963c922/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5P1NPNKEATJD2K5R5X71N8Q088/b50c0e2a-e784-48d2-8dd7-9837670f4fa4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5P1NPNKEATJD2K5R5X71N8Q088",
+    "listed_days_ago": 41,
+    "broker_license": "78861",
+    "agency_license": "1521640",
+    "zone_name": "Golden Mile 9",
+    "dld_permit": "72153339400",
+    "rera_authority": "NEST AND TALE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=olxixy0bz1s7dgi896mi25c2j6mnlv368yiyrioponsqezqkb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.82,
+    "size_vs_average_pct": 14.17,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

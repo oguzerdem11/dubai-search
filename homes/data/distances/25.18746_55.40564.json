@@ -1,0 +1,18 @@
+{
+  "lat": 25.18746,
+  "lng": 55.40564,
+  "building_name": "Al Warqa'a 1",
+  "community": "Al Warqa'a",
+  "driving_km": 40.3,
+  "driving_min": 35.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 51.66,
+  "walking_min": 688,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 35.26,
+  "marina_driving_min": 33.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 50.45,
+  "marina_walking_min": 672,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

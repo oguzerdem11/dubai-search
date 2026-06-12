@@ -1,0 +1,18 @@
+{
+  "lat": 25.10873,
+  "lng": 55.14238,
+  "building_name": "The Fairmont Palm Residence South",
+  "community": "Palm Jumeirah",
+  "driving_km": 10.69,
+  "driving_min": 14.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.16,
+  "walking_min": 95,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.18,
+  "marina_driving_min": 9.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.96,
+  "marina_walking_min": 79,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

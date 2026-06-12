@@ -1,0 +1,90 @@
+{
+  "listing_id": "86196908",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-hameni-tower-86196908.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Hameni Tower",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Hameni Tower, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.056570053100586,
+    "lng": 55.20493698120117
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 942,
+  "size_m2": 87.51,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Albab Khan",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer a Modern 1 Bedroom Apartment for rent in Hameni Tower. Hameni Tower is a 33-storey residential building in JVC District 15, Jumeirah Village Circle, Dubai. Construction began in 2014. Hameni Tower comprises a mix of studios, one-, two-, three- and four-bedroom apartments as well as penthouses and villas. Facilities include a podium pool, gymnasium, kids club, outdoor and indoor play areas, a screening and gaming room, outdoor movie theatre, residents sky lounge, outdoor barbecue area, underground parking and central lobby with concierge. \n\nThe Property Highlights are:\n\n1 Bedroom\n2 Bathrooms\n1 Parking Space\nBuilt in Wardrobes \nBalcony\nCentral A/C\nFully Fitted Kitchen\nKitchen Appliances\nShared Pool \n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/664c04bf-2094-43a8-b28e-ccce36e2745c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/c887d423-d708-4bb5-ae22-0b5bbd02fb0f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/593fec92-957f-433a-8396-1e56343cc537/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/59a64dce-78d1-436c-a0d0-f128a025c35e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/1e648a0f-f6b0-408d-bbfa-3e090ee260cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/b6ca11f3-631a-4cad-b44f-42a72d1a4c11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/5e682882-bf5c-44e5-b1ec-0d3379bfc7a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/975e74a1-c61a-49a8-80db-e6f4ebe6d678/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B62QDHMP4XF51R1CV1JGE3JQJ0/cc8e5cd9-5980-4d97-822a-e04c5dd21d50/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-B62QDHMP4XF51R1CV1JGE3JQJ0",
+    "listed_days_ago": 35,
+    "broker_license": "96112",
+    "agency_license": "1386601",
+    "zone_name": "Hameni Tower",
+    "dld_permit": "7148574523",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=s6n2nopnahojeljvp5wmvjeyukog60ehjmoooanlxuwddwuyz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.16,
+    "size_vs_average_pct": 14.18,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

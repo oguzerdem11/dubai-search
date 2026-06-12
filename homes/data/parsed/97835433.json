@@ -1,0 +1,88 @@
+{
+  "listing_id": "97835433",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-saba-tower-2-97835433.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "Saba Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "Saba Tower 2, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.0762996673584,
+    "lng": 55.14533615112305
+  },
+  "price_aed_yearly": 68000,
+  "price_aed_monthly": 5666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 706,
+  "size_m2": 65.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Makhzuna Abdurahmanova",
+    "agency": "PropertyShoma Real Estate",
+    "phone": "+971555528892",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Propertyshoma is proud to present for Rent this spacious 1-bed apartment in Saba Tower 2, Jumeirah Lake Towers.\n\nUNIT DETAILS:\n\n- 1. Bedroom \n- 2 Bathroom \n- Semi Closed Kitchen\n- Spacious Master Bedroom\n- Breathtaking Views\n- High ROI Potential\n- Great Condition\n- High Floor\n\n\nTower Amenities:\n\n- Outdoor Swimming Pool\n- Well Maintained\n- Gymnasium\n- Close To Metro\n\nSaba Tower 2 is situated in the lively JLT conveniently placed within close proximity of key landmarks in Dubai such as Dubai Marina, The Palm and JBR Beach. JLT offers a range of benefits to residents such as a wide range of restaurants, transport links and directly off Sheikh Zayed Road.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/74bc9206-d368-4f8f-adfc-42edb6f4f404/1312x894.jpg?v=bdba04bb204b860381bace76a2a0599d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/e947916e-7f0d-4d7a-9c36-37b4dbd8cf49/1312x894.jpg?v=8e643ba852d9bec7bbb4ee52a886b782",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/e2ffd861-820b-4f99-a675-e0d5d5fa0f6f/1312x894.jpg?v=9d48bc7a7bb326084eb71e66a3585faf",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/351d9d3f-9c2d-448e-9392-3b914bb0f5d7/1312x894.jpg?v=5761cc8c9a6477abdd1f2ab62942233b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/8f412a75-12eb-4d60-9249-83d92b8e1226/1312x894.jpg?v=d1fd9aea26315e033a21533b59ae66f9",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/c7adb04d-a55d-43cd-bf20-4e4b85a87ff2/1312x894.jpg?v=5d9ba6b8b47efc9e3402c950f2eb8a04",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/6bbe0852-7ae7-4777-a84d-643079818c14/1312x894.jpg?v=4bc48e3e6110a299655115745ae47752",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/0c3ad22f-67bf-42e1-b873-b561c33aa485/1312x894.jpg?v=3165cf5746469205a8ac8aea3da6f80c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AN9QQ6MYM5KJMSJ8D7PS7YAS6C/a5a56001-2eeb-4621-8a02-f096885a6904/1312x894.jpg?v=e16dda267db57c13ee9ee0766de89afe"
+  ],
+  "regulatory": {
+    "reference": "AN9QQ6MYM5KJMSJ8D7PS7YAS6C",
+    "listed_days_ago": 8,
+    "broker_license": "23026",
+    "agency_license": "943502",
+    "zone_name": "Saba Tower 2",
+    "dld_permit": "7119671800",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.85,
+    "size_vs_average_pct": -18,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.19236,
+  "lng": 55.2701,
+  "building_name": "High Floor 1BR | Massive Balcony | Downtown Views",
+  "community": "BLVD Heights Tower 2",
+  "driving_km": 25.68,
+  "driving_min": 26.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.79,
+  "walking_min": 316,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.17,
+  "marina_driving_min": 21.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.59,
+  "marina_walking_min": 300,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

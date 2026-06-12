@@ -1,0 +1,89 @@
+{
+  "listing_id": "91389494",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-al-serh-residences-11-91389494.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Al Serh Residences 11",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Al Serh Residences 11, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.068574905395508,
+    "lng": 55.2073860168457
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 839,
+  "size_m2": 77.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Iqra",
+    "agency": "HORTON PROPERTIES L.L.C",
+    "phone": "+97162541818",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Horton Properties is proud to offer this Stunning 1 Bedroom  Apartment for rent located in Al Serh  Residence  11 at JUMEIRAH VILLAGE CIRCLE, DUBAI\n\nNote:\n \n84,999/ AED\n\n\nPROPERTY DETAILS:\n\n- 1 Bedroom + maids room\n- 2 Bathrooms\n\n- Fully Fitted Kitchen\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nHorton Properties:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/a3c3501b-26b4-4eab-8f16-48f9efe7ef74/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/6e2a3767-0f53-4202-8e71-392d70c3f63d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/a77263d7-d53d-4e31-be82-60d6974e322a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/02408865-c7cc-4a8e-8257-dacdb2efd3ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/7d41e6b3-f238-44d3-9048-78f9a22d4274/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/383fd8e0-1018-48cc-9f44-9baa21321ad7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ3WAWNB2XSAFPXNP26TGSWWPG/84289f99-49d5-411e-9dc7-012a3731dae7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BJ3WAWNB2XSAFPXNP26TGSWWPG",
+    "listed_days_ago": 23,
+    "broker_license": "68779",
+    "agency_license": "1215353",
+    "zone_name": "Al Serh Residences 11",
+    "dld_permit": "71666740512",
+    "rera_authority": "HORTON PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=r4wjr2ju4z43vsp8g26ub9855tthblu6bvwwtkpepbwnmhhdw"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.55,
+    "size_vs_average_pct": 2.07,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

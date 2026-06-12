@@ -1,0 +1,18 @@
+{
+  "lat": 25.19087,
+  "lng": 55.28167,
+  "building_name": "Burj Views C",
+  "community": "Downtown Dubai",
+  "driving_km": 27.2,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.08,
+  "walking_min": 334,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.69,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.88,
+  "marina_walking_min": 318,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "86603437",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-j-bonnington-tower-86603437.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Bonnington Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster J",
+  "address_full": "Bonnington Tower, JLT Cluster J, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067426681518555,
+    "lng": 55.142086029052734
+  },
+  "price_aed_yearly": 89988,
+  "price_aed_monthly": 7499,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 700,
+  "size_m2": 65.03,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rosewell Sangco",
+    "agency": "Fox River Holiday Homes",
+    "phone": "+971554249282",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Fox River offers a lovely one bedroom apartment in a nice building.\n\nApartment Features: \n\n• Bedroom: One Bedroom\n• Bathroom: 1 & Guests toilet\n• Parking: 1\n• Balcony: No\n• Utilities Bills: Included. \n• Furniture: Included. \n• Television and internet: Included. \n• Maintenance service: Included. \n• Minimum stay: 30 nights\n\nLandmarks: \n\n• Near DMCC metro station, just 13 min walking\n• Near Almas Tower, just 8 min walking and 6 min driving\n• Marina mall - Dubai Marina just 6 min driving \n• Mall of the emirates just 16 min driving \n• Grocery shop available in the same cluster\n\nTo get availability and know more about this property please get in touch with us. \n\n* Please note that the monthly price you see on this listing is applicable for check-ins for this current month only. The pricing of short term rentals is not fixed and it varies according to seasonality. T&C applies, please visit our website.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/c8ecc44f-d82f-4934-9245-de2bb709a4e6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/602e6c93-85bc-47cd-a81f-f98587fbdba0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/0e79f8e2-e823-47ef-ba65-dc969e5ac6e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/cb9299e7-4b09-408d-912b-ce02a8466f94/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/8de5222d-e1b4-43c0-a089-39e769f2b5ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/e571074d-e48d-4d20-8f6f-f19fc75d492f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/45607646-0a92-45ea-ac8d-367f3dce6dfd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/0bc0a190-4ff6-40ff-83b6-43168b4e2df0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/d5583686-5e0c-43d6-b625-751f46657e6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQBT9WFH8KFAXYEMBJX2Y42CWW/21e64f21-623e-448e-ba5a-7e1d760b0e07/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "QQBT9WFH8KFAXYEMBJX2Y42CWW",
+    "listed_days_ago": 34,
+    "broker_license": "N/A",
+    "agency_license": "",
+    "zone_name": "Bonnington Tower",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -92.93,
+    "size_vs_average_pct": -18.7,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.0772,
+  "lng": 55.13566,
+  "building_name": "Newly furnished 2 BHK Apartment in JBR - Bahaar 1",
+  "community": "Bahar 1",
+  "driving_km": 5.28,
+  "driving_min": 7.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.26,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.0,
+  "marina_driving_min": 8.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.97,
+  "marina_walking_min": 13,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

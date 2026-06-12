@@ -1,0 +1,18 @@
+{
+  "lat": 25.09696,
+  "lng": 55.13969,
+  "building_name": "Sunrise Bay Tower 1",
+  "community": "Dubai Harbour",
+  "driving_km": 9.68,
+  "driving_min": 14.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 4.72,
+  "walking_min": 63,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.17,
+  "marina_driving_min": 10.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 3.52,
+  "marina_walking_min": 47,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

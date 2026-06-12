@@ -1,0 +1,18 @@
+{
+  "lat": 25.10854,
+  "lng": 55.14357,
+  "building_name": "One Bedroom | Fully Furnished | Vacant",
+  "community": "Soho Palm",
+  "driving_km": 10.68,
+  "driving_min": 14.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.86,
+  "walking_min": 91,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.17,
+  "marina_driving_min": 9.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.66,
+  "marina_walking_min": 75,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

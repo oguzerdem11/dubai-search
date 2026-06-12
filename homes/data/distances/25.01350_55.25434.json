@@ -1,0 +1,18 @@
+{
+  "lat": 25.0135,
+  "lng": 55.25434,
+  "building_name": "Orchid A",
+  "community": "Damac Hills",
+  "driving_km": 19.02,
+  "driving_min": 20.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 484.61,
+  "walking_min": 6661,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.06,
+  "marina_driving_min": 21.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.41,
+  "marina_walking_min": 6645,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

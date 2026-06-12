@@ -1,0 +1,89 @@
+{
+  "listing_id": "95697554",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-seasons-community-autumn-autumn-1-95697554.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Autumn 1",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Autumn",
+  "address_full": "Autumn 1, Autumn, Seasons Community, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.058961868286133,
+    "lng": 55.20272445678711
+  },
+  "price_aed_yearly": 66000,
+  "price_aed_monthly": 5500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 606,
+  "size_m2": 56.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": true,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Oliver Leedham",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Oliver at White and Co Real Estate is pleased to present this fully furnished one-bedroom apartment for rent in Autumn Seasons 1, JVC. Ideally located within the community, this well-maintained apartment offers a practical and comfortable layout with modern furnishings throughout. The property features a bright open-plan living and dining area with large windows allowing for plenty of natural light, creating a warm and inviting atmosphere. With all bills included and flexible cheque options available, this home is ideal for tenants seeking convenience and hassle-free living in a central location.\n\nProperty features:\n\nOne bedroom\nTwo bathrooms\nFully furnished\nOpen-plan living and dining area\nWell maintained\nAll bills included\nFlexible cheque options\n\nAmenities include:\n\nSwimming pool\nFully equipped gym\nLandscaped communal areas\nCovered parking\n24/7 security\n\nWhite and Co Real Estate are the brightest and fastest growing real estate brokerage in Dubai, specialising in both sales and leasing across prime communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/951a7de5-1ede-4945-8f9a-1b95619b1311/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/ce2c432d-6fe8-4173-b2e0-34dca2317edc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/1145cd6f-e82a-4a7e-93f8-58e7c1e74f66/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/a2a4b3f9-7731-4889-bc39-e76fb88e8d38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/aac52973-6c7d-4c48-ae8c-456828f449ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/99c0c4f9-bb0b-4d26-a8ef-42145d8ab365/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/8c1f5870-0a40-4960-ada8-62c0622ddb5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/255824be-0133-48a5-80a0-00ae173a751c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/3a84da0b-2c10-4acb-ac7d-c90f117cb27d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7EFFZ6TYABF94AZH763MNVCVTC/a0e9876d-98be-469b-b5e5-2922c6bf2499/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-220787",
+    "listed_days_ago": 13,
+    "broker_license": "77998",
+    "agency_license": "923264",
+    "zone_name": "Autumn 1",
+    "dld_permit": "7111005363",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6jp8rfd3tnxs255je1oaxhls7781hh9sis75qecnbklisytwu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.71,
+    "size_vs_average_pct": -26.28,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

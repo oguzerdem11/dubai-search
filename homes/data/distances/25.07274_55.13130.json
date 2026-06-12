@@ -1,0 +1,18 @@
+{
+  "lat": 25.07274,
+  "lng": 55.1313,
+  "building_name": "Bills Included !Serviced 2 BR Nice Marina View JBR",
+  "community": "Shams 1",
+  "driving_km": 4.55,
+  "driving_min": 6.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.25,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.6,
+  "marina_driving_min": 9.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.51,
+  "marina_walking_min": 20,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

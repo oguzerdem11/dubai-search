@@ -1,0 +1,18 @@
+{
+  "lat": 25.2656,
+  "lng": 55.27011,
+  "building_name": "Riva Residence",
+  "community": "Maritime City",
+  "driving_km": 34.23,
+  "driving_min": 33.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 30.31,
+  "walking_min": 403,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 29.72,
+  "marina_driving_min": 28.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 29.11,
+  "marina_walking_min": 387,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

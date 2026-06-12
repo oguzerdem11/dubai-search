@@ -1,0 +1,89 @@
+{
+  "listing_id": "71086942",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-production-city-impz-midtown-the-dania-district-2-71086942.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "The Dania District 2",
+  "community": "Dubai Production City (IMPZ)",
+  "sub_area": "Midtown",
+  "address_full": "The Dania District 2, Midtown, Dubai Production City (IMPZ), Dubai",
+  "coordinates": {
+    "lat": 25.02438735961914,
+    "lng": 55.183349609375
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 645,
+  "size_m2": 59.92,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Naseer  Ud Din",
+    "agency": "ELITE VENTURE PROPERTIES L.L.C",
+    "phone": "+971543452231",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Elite Venture Properties is pleased to present this 1-bedroom apartment in Dania, Dubai Production City. The property offers a practical layout, natural light, and a comfortable living space close to key amenities. \n\nKey Features:\n\n• Size: 644.97 Sq. Ft\n• Furnished\n• Open Kitchen\n• Balcony\n• 1 Parking Space\n\nAmenities:\n\n• 24/7 Security & CCTV\n• Swimming Pool\n• Gym\n• Kids' Play Area\n• Close to Hospitals / Schools / Supermarkets\n\nProduction City is well known as Dubai’s dedicated hub for media, creative, and technology industries, combining a vibrant industrial and business environment with a modern residential community. It offers comfortable, functional apartments for professionals and families. With peaceful surroundings, green spaces, and excellent access to major highways, Production City provides a unique balance of urban convenience and relaxed living in one of Dubai’s fastest-growing innovative districts. \n\nAt Elite Venture Properties, we focus on delivering a smooth and personalized real estate experience. \n\nContact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/c942e405-f6eb-4fbb-8cc5-8a66c165404f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/03129187-0160-4b91-8acc-05a12c95524c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/da0954bb-be2d-4030-9cf4-0d1de826c08e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/2f45762a-ad07-44f5-b8ce-0ff172d8e5d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/d83a3457-053b-45c8-83bd-ef3a7c96ebcf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/4d09c127-4960-40ec-bae7-0b8a80e3ec0f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/1e22b700-8a74-4808-88a3-ff80e67212df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/cc96e354-4172-44d6-8d61-bdf934169909/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/10472d30-7918-48fc-bad7-ac484d014d3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5QQEARYD64Q990G99PF2ECYAXW/ee645106-aacf-44e5-bd4d-44617a3564bc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BB_DANIA-1bhk-",
+    "listed_days_ago": 71,
+    "broker_license": "90973",
+    "agency_license": "1428248",
+    "zone_name": "The Dania District 2",
+    "dld_permit": "7128604656",
+    "rera_authority": "ELITE VENTURE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xij10ox5s7uq1682356tn9onrwersm98hodxnyuigrfetuijf"
+  },
+  "market_data": {
+    "price_vs_average_pct": 23.54,
+    "size_vs_average_pct": -13.42,
+    "area_average_rent": 68803,
+    "area_average_size_sqft": 745
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.06463,
+  "lng": 55.13996,
+  "building_name": "Me Do Re Tower",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 2.99,
+  "driving_min": 6.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.82,
+  "walking_min": 11,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.96,
+  "marina_driving_min": 13.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.26,
+  "marina_walking_min": 30,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

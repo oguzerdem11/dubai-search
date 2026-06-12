@@ -1,0 +1,91 @@
+{
+  "listing_id": "98679999",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-orra-the-embankment-orra-the-embankment-tower-1-98679999.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "Orra The Embankment Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "Orra The Embankment",
+  "address_full": "Orra The Embankment Tower 1, Orra The Embankment, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06492042541504,
+    "lng": 55.141788482666016
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 860,
+  "size_m2": 79.9,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Venketaswara Rowlo",
+    "agency": "V A M REALTY L.L.C",
+    "phone": "+971585204004",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Telugu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "VAM Realty proudly presents this beautifully furnished 1-bedroom apartment in Orra The Embankment, located in Jumeirah Lake Towers.\n\nThe apartment includes a generous living and dining area, creating an inviting atmosphere for relaxation or entertaining guests. The interior is fully furnished with modern décor and high-quality furniture, offering a stylish and move-in-ready home.\n\nThe open-plan kitchen is fully equipped with modern appliances and ample cabinet space, making it both functional and elegant.\n\nProperty Details\n- 1 Bedroom\n- 2 Bathrooms\n- Fully Furnished\n- Size: 860 Sq. Ft.\n- Spacious living and dining area\n- Large windows with abundant natural light\n- Built-in wardrobes\n- Fully equipped open kitchen with modern appliances\n\nBuilding Features\n- Swimming pool\n- Fully equipped gymnasium\n- Wellness and relaxation facilities\n- 24/7 security and concierge service\n- Covered parking\n\nLocated in a prime area of JLT, Orra The Embankment offers convenient access to DMCC Metro Station, Sheikh Zayed Road, and nearby lifestyle destinations including Dubai Marina.\n\nThe layout shown in this listing is for reference only and may differ from the actual unit. All information and measurements are provided to the best of our knowledge.\n\nFor more information or to arrange a viewing, please contact VAM Realty.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/2b4ade34-454e-4689-b509-13d67f77a3dd/1312x894.jpg?v=5c20eeb43b2626a23b60c1cd12bd3995",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/1df285b1-d50b-4c10-9e3a-8980abafe355/1312x894.jpg?v=ea1b42082c53517ebc68db47c3d72d59",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/8a527bb1-03a4-406e-ae9d-1b01a5ffe67b/1312x894.jpg?v=b84fe8f6df1ed47d9cff342ed7078001",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/98429c24-b772-4179-ae72-f2f238aaad4c/1312x894.jpg?v=a1a7244d5896791857b4cd88f0fdbf39",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/beea5402-5989-4b81-9fff-4443277e64a4/1312x894.jpg?v=d7db9c5f1bb3ce75cf22e5da63bfeea0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/c7c0f501-ad93-4fa1-a46e-04a4a69b4460/1312x894.jpg?v=befa6cabaaa66610587e68df199d286e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/384c96fa-20b3-4a19-89f4-6bdf9fbf2e00/1312x894.jpg?v=0305aa509a3efbea380a54be2a5f3205",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/9b664e23-f12d-4c18-8b45-e5a9e91833c1/1312x894.jpg?v=50be8ee07d171b1fae5f07ff963a3dc8",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QQQ39GGPYZY3A9MH2WSG3J08BW/bf28aaef-4a8c-4509-8104-87c3fe04364c/1312x894.jpg?v=bdd92cd3716113a9b94d83aad745b093"
+  ],
+  "regulatory": {
+    "reference": "K-Orra-JLT-1Bed-Re-125-4",
+    "listed_days_ago": 6,
+    "broker_license": "42081",
+    "agency_license": "1463909",
+    "zone_name": "Orra The Embankment Tower 1",
+    "dld_permit": "7116779739",
+    "rera_authority": "V A M REALTY L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mithl9dgqz06beztp0k3ph4wlibnafxpkxvvqhqsvvyvdtwmi"
+  },
+  "market_data": {
+    "price_vs_average_pct": 17.92,
+    "size_vs_average_pct": -0.12,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

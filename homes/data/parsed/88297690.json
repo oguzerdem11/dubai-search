@@ -1,0 +1,89 @@
+{
+  "listing_id": "88297690",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-safeer-towers-safeer-tower-2-88297690.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Safeer Tower 2",
+  "community": "Business Bay",
+  "sub_area": "Safeer Towers",
+  "address_full": "Safeer Tower 2, Safeer Towers, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17730140686035,
+    "lng": 55.27107620239258
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 928,
+  "size_m2": 86.21,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Minjie",
+    "agency": "City Square Properties",
+    "phone": "+971502246413",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "City Square Properties is pleased to offer this exquisite fully furnished 1-bedroom apartment for rent in Safeer Tower 2, Business Bay. \n\nProperty Details:\n\n- Spacious 1-bed apartment\n- 2 bathrooms\n- Semi-closed kitchen\n- Built-in wooden storage cabinets\n- Balcony\n\n\nAmenities:\n\n- 24-hour security\n- High-speed elevators\n- Retail outlets\n- Landscaped swimming pool\n- Gymnasium \n- Sauna & steam room\n\n\nSafeer Tower 2 sits within Business Bay, offering direct access to key routes across Dubai. The building is positioned a short drive from Downtown Dubai and major commercial areas. Public transport, retail outlets and dining options are available within the wider Business Bay community, with popular leisure destinations and malls reachable within a reasonable drive time.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/221bd8d0-002f-4cb4-bb7b-b84e98272aeb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/7f85c8d1-d8c0-4c1d-8213-40b9e10ffc28/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/09de1939-161f-4887-9e84-76ea1ac0e845/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/82179091-82e2-41ff-bedb-599c6cc28bd5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/f34eceae-2b38-450c-bf06-a72b940fed69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/10088bbb-a702-43fe-93ab-a497f2162476/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/ef6630e1-0a94-477d-942a-a99827078301/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/4ae7cdec-184f-426b-bf8f-6954cbfdacd1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/8e7c8cef-ed35-4fc3-8358-f185bc9b7a0c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J9NQVWKVQQXPHKGWNBA0PHZVSG/35edbe10-bf31-4b18-9f09-e49a60357022/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-safeer-lyn1",
+    "listed_days_ago": 30,
+    "broker_license": "69297",
+    "agency_license": "1106954",
+    "zone_name": "Safeer Tower 2",
+    "dld_permit": "7117754473",
+    "rera_authority": "CITY SQUARE PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4yw62e8jbwnvu2u0mhbozpj89v72w3750hdehrkjezxnfolgg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": 1.09,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

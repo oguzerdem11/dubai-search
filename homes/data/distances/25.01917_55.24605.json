@@ -1,0 +1,18 @@
+{
+  "lat": 25.01917,
+  "lng": 55.24605,
+  "building_name": "Artesia B",
+  "community": "Damac Hills",
+  "driving_km": 17.68,
+  "driving_min": 18.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.55,
+  "walking_min": 6673,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.72,
+  "marina_driving_min": 20.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.34,
+  "marina_walking_min": 6657,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

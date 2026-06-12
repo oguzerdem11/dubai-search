@@ -1,0 +1,89 @@
+{
+  "listing_id": "16147055",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-hills-estate-socio-at-dubai-hills-estate-socio-at-dubai-hills-estate-tower-1-16147055.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Socio at Dubai Hills Estate Tower 1",
+  "community": "Dubai Hills Estate",
+  "sub_area": "Socio at Dubai Hills Estate",
+  "address_full": "Socio at Dubai Hills Estate Tower 1, Socio at Dubai Hills Estate, Dubai Hills Estate, Dubai",
+  "coordinates": {
+    "lat": 25.113506317138672,
+    "lng": 55.24839401245117
+  },
+  "price_aed_yearly": 122799,
+  "price_aed_monthly": 10233.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 718,
+  "size_m2": 66.7,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Artem Babinov",
+    "agency": "Colife Vacation Homes LLC",
+    "phone": "+971509257735",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "718 sq ft, 13 floor\nSpacious layout | Modern interiors | Prime Dubai Hills location\n\nAll included!\n• DEWA, chiller, Wi-Fi\n• Maintenance\n• Tenant support\n*bills included if rented for less then a year\n\nApartment is fully-furnished!\n• 2 bedrooms\n• Living & dining area\n• Kitchen\n• Bathroom\n• Balcony\n\nBuilding Amenities:\n• Swimming pool\n• Fully equipped gym\n• Landscaped community areas\n• Children’s play area\n• 24/7 security & concierge service\n• Covered parking\n• High-speed elevators\n• Pet-friendly\n\nCommunity & Nearby (Dubai Hills):\n• Dubai Hills Park – 5 min walk\n• Dubai Hills Mall – 5–7 min drive\n• Dubai Hills Golf Club – 7–10 min drive\n• Downtown Dubai – 15 min drive\n• Business Bay – 15 min drive\n• Sheikh Zayed Road – 7–10 min drive\n\nAirports:\n• Dubai International Airport (DXB) – 20–25 min\n• Al Maktoum International Airport (DWC) – 35–40 min",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/3658067f-6b13-4d71-bf97-e09713f9fac4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/bc2bf7ce-f2ce-4bc1-a10d-70de7cfc0a9a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/902520e5-b0b8-4a0a-b745-39ae8991bd24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/970380ac-e2ed-4f68-801a-d9e490c08613/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/705dd854-c06c-4b6c-90e1-edc36119fb9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/4501e61c-208c-4059-b1d0-f94bbae394d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/f1846ad8-a9b1-4740-aad5-d68e4cbdf29a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/b5bb6c55-fe21-4194-9ef1-870108345bde/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CMGDG6V0SG9MW68XEE02T0R4PW/35544f39-a6ac-470a-a6cf-1aac1794b5eb/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "810.1",
+    "listed_days_ago": 139,
+    "broker_license": "1044321",
+    "agency_license": "",
+    "zone_name": "Socio at Dubai Hills Estate Tower 1",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -31.32,
+    "size_vs_average_pct": -34.25,
+    "area_average_rent": 178808,
+    "area_average_size_sqft": 1092
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

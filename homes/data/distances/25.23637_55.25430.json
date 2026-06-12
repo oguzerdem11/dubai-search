@@ -1,0 +1,18 @@
+{
+  "lat": 25.23637,
+  "lng": 55.2543,
+  "building_name": "La Sirene Building 2",
+  "community": "Jumeirah",
+  "driving_km": 29.81,
+  "driving_min": 30.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 26.66,
+  "walking_min": 355,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 25.3,
+  "marina_driving_min": 25.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 25.45,
+  "marina_walking_min": 339,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07315,
+  "lng": 55.13154,
+  "building_name": "Amwaj 4",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 4.61,
+  "driving_min": 6.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.56,
+  "walking_min": 34,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.65,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.5,
+  "marina_walking_min": 20,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

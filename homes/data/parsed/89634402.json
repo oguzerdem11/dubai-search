@@ -1,0 +1,91 @@
+{
+  "listing_id": "89634402",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-zabeel-zabeel-2-downtown-views-ii-downtown-views-ii-tower-2-89634402.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Downtown Views II Tower 2",
+  "community": "Zabeel",
+  "sub_area": "Downtown Views II",
+  "address_full": "Downtown Views II Tower 2, Downtown Views II, Zabeel 2, Zabeel, Dubai",
+  "coordinates": {
+    "lat": 25.202396392822266,
+    "lng": 55.280094146728516
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 752,
+  "size_m2": 69.86,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mansi Dhakka",
+    "agency": "Linda's Real Estate",
+    "phone": "+971566805624",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Linda's Real Estate proudly presents in Downtown Views this furnished apartment offering a stress free lifestyle experience, in a prime location in the vibrant heart of  Downtown, Dubai.\nDowntown Views promises urban living within walking distance of the  awe-inspiring  Burj Khalifa, The Dubai Fountain and the Dubai Mall. \n\n- Spacious open plan kitchen/dining/living. \n-  Bedroom/ built in wardrobes\n- Temperature controlled outdoor pool with a barbecue area.\n- Children's play area and pool.\n- Sports court, state-of-the-art gym.\n- Lounge, multi-purpose common room, a games room and a media room.\n- Convenient access and connectivity.\n\nExperience stylish living Ideally situated amidst shopping, dining and  open spaces. \n\nFor more details, please contact Sharen Wilson.\n\nCompany name: Linda's Real Estate\nRERA ORN: 24402 \nAddress: Control Tower, 33rd Floor, Motor City, Dubai \nOffice phone no: 800LINDAS\nPrimary email: hello@lindas.ae\nWebsite: www.lindas.ae",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/02e6cf3f-2dfc-4bdf-b694-2cd0dd2555ef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/06ca4972-4ba7-4b05-89bd-ccc0894db8d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/ce648176-705f-43d3-b76a-20d23b612c5f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/4b52e387-5f65-4aef-a03f-3d4deb82c3c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/10591b3b-18e6-4b36-b846-b40b60d473a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/31b5f0f6-10b2-47b9-ac79-5254a5cac257/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/f70bd5a9-1cfb-4041-8b4e-a421cb61f646/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/b2e395a7-9070-4613-969d-cf4d12ad9680/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/4e6a3728-d92c-4a11-93e3-835f80b964bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/06NH57EP9FVAZ1WY0ZTYS05Z54/fddb5484-f4ab-44cf-9498-70e9a9818bdf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LRE-R-228371",
+    "listed_days_ago": 27,
+    "broker_license": "70594",
+    "agency_license": "898387",
+    "zone_name": "Downtown Views II Tower 2",
+    "dld_permit": "71262353509",
+    "rera_authority": "LINDAS REALESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cr0vyo5hfkl5ft64rz558fh2q5onawnjldkhimbuyyyrhuycj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -44.9,
+    "size_vs_average_pct": -11.32,
+    "area_average_rent": 217774,
+    "area_average_size_sqft": 848
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

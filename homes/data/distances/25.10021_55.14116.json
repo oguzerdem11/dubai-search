@@ -1,0 +1,18 @@
+{
+  "lat": 25.10021,
+  "lng": 55.14116,
+  "building_name": "Grand Bleu Tower 2",
+  "community": "Dubai Harbour",
+  "driving_km": 9.49,
+  "driving_min": 14.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 5.42,
+  "walking_min": 72,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.98,
+  "marina_driving_min": 9.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 4.21,
+  "marina_walking_min": 56,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,86 @@
+{
+  "listing_id": "87884851",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-manchester-tower-87884851.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Manchester Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Manchester Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06791877746582,
+    "lng": 55.13212966918945
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 575,
+  "size_m2": 53.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is pleased to offer this amazing and spacious 1-bedroom apartment in Manchester Tower, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathroom\nDedicated Parking\nWell Kept Unit\nFitted Closed Kitchen\nBright and Clean Unit\nMid Floor Unit\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nRooftop Swimming Pool\nFully Equipment Gymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\nDirect Access to Marina Walk\n\n\nPROJECT HIGHLIGHTS:\n\nManchester Tower is well-equipped residential building which is ideally located on the waterfront of Dubai Marina development. It overlooks the marine frontage as well as it is just a few meters away from Jumeirah Beach. This building offers hundreds of apartments ranging from studio, one, two, and three-bedroom units which are fitted with high quality fixtures and fitting.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/4RJKDB8WF31QGRXP05DHDKXAD8/79f85347-c31a-4556-8c82-24c237a2d327/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4RJKDB8WF31QGRXP05DHDKXAD8/9639ff29-eafe-479a-bbd4-2818ff84f11d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4RJKDB8WF31QGRXP05DHDKXAD8/6b989ed3-0149-48da-8c1b-3563165d9b76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4RJKDB8WF31QGRXP05DHDKXAD8/c0be0253-f8ca-4a3e-8515-675062dcbbf2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4RJKDB8WF31QGRXP05DHDKXAD8/85a15408-5325-4f9c-8070-0f1fe47619c8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "4RJKDB8WF31QGRXP05DHDKXAD8",
+    "listed_days_ago": 31,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Manchester Tower",
+    "dld_permit": "7118471700",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=kcyo1qqdv0wvob1h8k979wgfpay6c2cp6rukxzuueymvlcskm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -47.6,
+    "size_vs_average_pct": -32.83,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

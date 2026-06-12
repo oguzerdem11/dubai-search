@@ -1,0 +1,18 @@
+{
+  "lat": 25.07144,
+  "lng": 55.1418,
+  "building_name": "READY TO MOVE IN | FULLY FURNISHED | NEAR METRO",
+  "community": "Al Shera Tower",
+  "driving_km": 4.12,
+  "driving_min": 6.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.94,
+  "walking_min": 13,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.73,
+  "marina_driving_min": 9.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.54,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "16254177",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-habtoor-city-amna-16254177.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Amna",
+  "community": "Business Bay",
+  "sub_area": "Al Habtoor City",
+  "address_full": "Amna, Al Habtoor City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.183345794677734,
+    "lng": 55.256229400634766
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 810,
+  "size_m2": 75.25,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shabnam Sayyed",
+    "agency": "7v Properties",
+    "phone": "+971523728952",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "7v Properties is delighted to present you with this luxurious 1-bedroom apartment in Amna Tower - Al Habtoor City\n\nProperty details :\n\n* BUA: 810 Sq Ft\n* 1 Bedrooms\n* 2 Bathrooms\n* Canal view\n* Furnished\n* 1 Parking\n* Great Location\n* Available \n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nMaintenance Staff\n\nGracing Al Habtoor City and the famed Dubai skyline are three luxurious residential towers – Noora, Amna and Meera. Multiple options await housed within two 73-storey towers and one 52-storey tower. The new neighbourhood, right on the banks of the Dubai Water Canal, represents exceptional living elevated to the highest level of luxury in an all-inclusive setting, and boasting stunning skyline views of Dubai.\n\nStylish one, two, three and four-bedroom open-plan apartments measuring from 85 to 362 sqm are generously appointed and feature designer finishes throughout. The floor-to-ceiling windows and private balconies offer unrivalled views of Dubai.\n\nFor more details, contact\nShabnam sayyed",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/41c431ce-6215-416e-a9ce-5e7781bebdf7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/f684ae09-0ce3-43f4-bf9a-7d52e3b8bf4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/f920ec16-2229-4100-9edd-21073a480529/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/9ad63685-2dd3-4f88-8a24-bef6f1550b1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/444172c2-8136-48d5-9117-0a43ad9040d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/1a8d2347-5acf-4ce8-9249-6a42022c5e97/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/86632c9f-6e88-4f48-98c2-fdeab8603107/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/64050c9d-1a91-4249-afad-5398a7909bc9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/e2093aea-70ce-41db-853c-ff239f46e960/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/05KG5FHC8H9443YZ2E86C5ES1C/f984a458-2751-41c4-916d-31e9f7394edd/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "05KG5FHC8H9443YZ2E86C5ES1C",
+    "listed_days_ago": 125,
+    "broker_license": "60164",
+    "agency_license": "1256170",
+    "zone_name": "Amna",
+    "dld_permit": "71361379458",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 10.06,
+    "size_vs_average_pct": -11.38,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "listing_id": "90914040",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-1-90914040.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 1, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 625,
+  "size_m2": 58.06,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ghassani Sabrina",
+    "agency": "TOP HOUSE REAL ESTATE L.L.C",
+    "phone": "+971505077415",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Top House Real Estate is delighted to present this exceptional and beautifully 1bd unit in Address JBR. appointed residence, seamlessly blending comfort, style, and convenience. Whether you are a first-time buyer, a discerning investor, or seeking to elevate your lifestyle, this property stands out with its prime waterfront setting, refined design, and high-quality finishes.\n For further information or to arrange a private viewing.\n \n Property Description:\n -1 Bedroom\n -1 Bathroom\n -Marina and sea views overlooking Dubai Marina\n -Indoor parking space\n -Fully furnished\n -Mid-floor position\n -Close kitchen\n -Elegant, modern interiors\n -Floor-to-ceiling windows\n -Fully fitted\n \n Features & Amenities:\n -Private beach access\n -Swimming pool\n -State-of-the-art gymnasium\n -24-hour security\n -Concierge service\n -Cover-ed parking\n -Children’s playground\n -Retail outlets\n -Cafés and restaurants\n \n This residence offers a refined coastal lifestyle within one of Dubai’s most vibrant waterfront communities, combining scenic views, direct beach access, and effortless connectivity to the city’s premier destinations.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/f0aa5ddb-4f83-4b85-b3ae-0b79dab981e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/1a2179c8-155a-4648-bd43-2c7c6e6398aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/df98a919-1931-48d9-af4a-01ef86a7ec82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/9be384f1-9d9c-4bcb-9fda-dc0fa2e8b291/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/8f95e6f6-e15f-4371-ac24-df3a23b71d6d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/11a2b3a9-0c2f-4a17-b438-cad89b50734d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ZRKV3AJSBV1GW1SFDF1T8ZYMYM/20052e0b-2e15-4b4a-b404-b6f08c45f3ed/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ZRKV3AJSBV1GW1SFDF1T8ZYMYM",
+    "listed_days_ago": 24,
+    "broker_license": "94591",
+    "agency_license": "1170028",
+    "zone_name": "Jumeirah Gate Tower 1",
+    "dld_permit": "7135253368",
+    "rera_authority": "TOP HOUSE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q1oeg0kquqs2bfoj2ijgug60lmyu03xao9ixasawmezobwybk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.55,
+    "size_vs_average_pct": -45.56,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

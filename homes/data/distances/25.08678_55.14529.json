@@ -1,0 +1,18 @@
+{
+  "lat": 25.08678,
+  "lng": 55.14529,
+  "building_name": "Livbnb-Spacious 2 BR in Dubai Marina with Balcony",
+  "community": "Cayan Tower",
+  "driving_km": 7.78,
+  "driving_min": 10.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.31,
+  "walking_min": 44,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 3.27,
+  "marina_driving_min": 6.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.11,
+  "marina_walking_min": 28,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

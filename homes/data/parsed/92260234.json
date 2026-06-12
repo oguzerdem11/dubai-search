@@ -1,0 +1,87 @@
+{
+  "listing_id": "92260234",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-p-armada-tower-1-92260234.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Armada Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster P",
+  "address_full": "Armada Tower 1, JLT Cluster P, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.07489013671875,
+    "lng": 55.14475631713867
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1314,
+  "size_m2": 122.07,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Himmat Lal Menariya",
+    "agency": "Coldwell Banker - Swap",
+    "phone": "+971556730401",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Coldwell Banker Swap Real Estate presents this 2 bedroom + Study converted and fully furnished apartment in Armada 1 Tower, Cluster P, located in Jumeirah Lake Towers. Positioned on a high floor, the residence offers open views toward JLT Park and Marina View\n\nFully furnished and ready to move in, the property is suitable for end users seeking a central location or unit in an established community.\n\nUnit Details:\n2 Bedroom + Study\n2 Bathrooms\nBUA: 1314.6 Sq. Ft\nFully Furnished\nHigh Floor\nBalcony\nFitted Kitchen\nBuilt in Wardrobe\nSheikh Zayed Road, and Marina view\nClose to Metro\nReady to Move In\n\nCommunity and Lifestyle:\nLiving in Jumeirah Lake Towers offers a well-balanced urban lifestyle with lakeside promenades, cafés, restaurants, and everyday retail within walking distance. The community is designed for convenience, with pedestrian-friendly clusters and easy access to public transport. \n\nNearby Locations:\n5 minutes – Dubai Marina\n7 minutes – Dubai Marina Mall\n10 minutes – Palm Jumeirah\n15 minutes – Mall of the Emirates\n25 minutes – Dubai International Airport\n\nAbout Coldwell Banker Swap:\nColdwell Banker Swap Branch is one of the UAE franchises of the renowned American real estate brand Coldwell Banker. We offer a range of professional services, including property sales, leasing, management, and developer marketing solutions. With over 3,600 offices and 126,000 Sales Associates worldwide, Coldwell Banker stands as one of the world’s largest and most trusted real estate organizations. At Swap Real Estate, we are guided by Coldwell Banker’s legacy of professionalism, trust, and exceptional customer service.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/add7e508-4d58-44cf-b122-c5c6061bd13c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/a2657559-1b23-4211-be0c-b8adb7cec8c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/7e542ada-64e9-4609-bf18-58902b3b3233/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/8ed99f04-ed28-42fb-8d96-4b67f896298d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/e00d49a6-4852-40ae-a58e-cd72314fd632/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HKZZ1WCTDAZY58Z0B2BZX74Q8W/fe1b7b1f-b460-4576-8174-dac45e0d188a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CB-R-07520",
+    "listed_days_ago": 21,
+    "broker_license": "50169",
+    "agency_license": "909585",
+    "zone_name": "Armada Tower 1",
+    "dld_permit": "7123299600",
+    "rera_authority": "SWAP REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9kj91szcf4kfo39j9et2vhsvy7fu9gm6jo1wxkrdctdsjhfpx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -0.61,
+    "size_vs_average_pct": -4.23,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

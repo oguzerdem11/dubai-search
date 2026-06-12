@@ -1,0 +1,90 @@
+{
+  "listing_id": "77380217",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-n-lake-point-tower-77380217.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Lake Point Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster N",
+  "address_full": "Lake Point Tower, JLT Cluster N, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06330108642578,
+    "lng": 55.13772964477539
+  },
+  "price_aed_yearly": 77000,
+  "price_aed_monthly": 6416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 973,
+  "size_m2": 90.39,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rabiya  Sadiq Ali Zain",
+    "agency": "Al Riyady Properties",
+    "phone": "+971505127254",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Riyady Properties proudly presents this spacious and fully furnished 1-bedroom apartment in Lakepoint N2, Jumeirah Lake Towers.\n\nThe unit offers a large and practical layout with a bright open-plan living and dining area, enhanced by large windows that bring in natural light. It features a private balcony with community and lake views, along with a fully equipped kitchen, making it ideal for both end-users and investors.\n\nKey Features\nFully furnished\nLarge 1BR layout (927 sq. ft.)\nBright living and dining area\nBalcony with lake/community view\nFully equipped kitchen\nBuilt-in wardrobes\nAmenities\nSwimming pool\nGymnasium\n24/7 security\nCovered parking\nRetail outlets and cafés\nLocation Highlights\nEasy access to Sheikh Zayed Road\nWalking distance to metro\nClose to Dubai Marina\nSurrounded by restaurants and retail\nWhy Invest\nReady to move in\nHigh rental demand in JLT\nPrime location near metro\nIdeal for investment or end-use\nContact\n\nFor more details or to arrange a viewing, please contact Al Riyady Properties today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/6606bb66-5f58-4c14-9fd5-f5ca062de7d8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/2d974951-5ed8-482a-a4e8-813522a25f55/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/2b7cf5ba-5826-4177-af52-ec7466a9fee3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/a0e1cf97-e03c-4822-812d-c110937f9c4b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/d8b7a331-9171-4ff8-af99-0f7a14d809d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/edb41375-11c5-4274-88a5-b99b7b72aa36/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/2944aaf5-890b-4758-beb6-3ff709909a19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3PDQYCSRV2H6GW20ZPEAJB9SY0/4e8bed0b-6e60-43c7-bb7b-2fae17c6fbb1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3PDQYCSRV2H6GW20ZPEAJB9SY0",
+    "listed_days_ago": 56,
+    "broker_license": "94253",
+    "agency_license": "1367230",
+    "zone_name": "Lake Point Tower",
+    "dld_permit": "7123717100",
+    "rera_authority": "AL RIYADY PROPERTIES - DUBAI BRANCH",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=h1tozi83qpmmtwqvd9aqz6ffy9gyvpufxueonsipnqkjvtagw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -27.27,
+    "size_vs_average_pct": 13.01,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

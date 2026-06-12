@@ -1,0 +1,90 @@
+{
+  "listing_id": "94025552",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-1-94025552.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Shams 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 1, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072572708129883,
+    "lng": 55.13100814819336
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1375,
+  "size_m2": 127.74,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anusha Almeda",
+    "agency": "Sky View Real Estate - Hessa St",
+    "phone": "+97143452253",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam",
+      "Kannada"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Sky View Real Estate Broker LLC is pleased to offer you this 2 Bedroom Apartment in Shams 1, Jumeirah Beach Residence.\n\nPROPERTY DETAILS : \n \n- 2 bedrooms Apartment \n- 2 Bathrooms \n-1375.73 Sqft \n- High Floor \n- Ain Dubai & Sea View \n\n\nShams 1 offers residents a premium beachfront lifestyle in the heart of Jumeirah Beach Residence, with direct access to The Walk and JBR Beach. The building features a fully equipped gym, swimming pool, children’s play area, 24-hour security, covered parking, high-speed elevators, and landscaped communal spaces. Residents also enjoy easy access to restaurants, cafés, retail outlets, supermarkets, and public transport, making it an ideal choice for comfortable waterfront living.\n\nCONTACT FOR VIEWING OR MORE INFORMATION!!!\n\nSky View Real Estate Brokers\n1108, Clover Bay, Business Bay, Dubai(Main Office)\nSky View Sales Center, Office 1,\nHessa Street, Al Barsha Third.(Branch)",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/e25849e3-c0fa-422b-8459-fcac63b0a49a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/ef70b730-85b4-40fa-83ed-4efb251940eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/e96b10f7-b9c1-40af-85d4-d3fb8ae55a8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/42a23013-4cf3-4acc-a449-35dad49a3327/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/899394ad-e9f3-44e3-995c-7b8eb1809faf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/cb3463ba-cabd-433f-88d2-bf2b817a027f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/c25078d4-1004-4449-81ea-a2917c6f0a66/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SM8TEYW1F6DNNFZ5059CZYEVT0/e6054d1d-0cfa-4c8b-8c81-3c5ae2a1472f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SkyView-33063",
+    "listed_days_ago": 17,
+    "broker_license": "94482",
+    "agency_license": "1036162",
+    "zone_name": "Shams 1",
+    "dld_permit": "7116094900",
+    "rera_authority": "SKY VIEW REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5m7jhxycyx01u52b9du1izgskrw8rtooc0pqgerjoqsqrjtnq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.61,
+    "size_vs_average_pct": -6.02,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.19794,
+  "lng": 55.26728,
+  "building_name": "Jam Tower",
+  "community": "Downtown Dubai",
+  "driving_km": 25.03,
+  "driving_min": 25.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.74,
+  "walking_min": 316,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.52,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.54,
+  "marina_walking_min": 300,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

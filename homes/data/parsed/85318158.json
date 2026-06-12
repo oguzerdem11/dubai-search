@@ -1,0 +1,87 @@
+{
+  "listing_id": "85318158",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-nahda-al-nahda-2-al-nahda-2-tower-85318158.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Al Nahda 2 Tower",
+  "community": "Al Nahda",
+  "sub_area": "Al Nahda 2",
+  "address_full": "Al Nahda 2 Tower, Al Nahda 2, Al Nahda, Dubai",
+  "coordinates": {
+    "lat": 25.288930892944336,
+    "lng": 55.37091064453125
+  },
+  "price_aed_yearly": 54000,
+  "price_aed_monthly": 4500,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 701,
+  "size_m2": 65.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shah Zain Ishfaq",
+    "agency": "BAHR AL ASHWAG REAL ESTATE",
+    "phone": "+971582706056",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Description,\n\nMonthly Rent 4500\nSecurity Deposit 1000\nAgency Fee 1000\n\nNote:\nThis Flat Is Without Internet And Parking\n\n\nThe rhythm of everyday life pulses through Al Nahda, and this apartment captures its essence perfectly. Tucked within Al Nahda 2 Tower, this compact yet efficient space offers a serene retreat after a day navigating the vibrant streets of Deira. Though unfurnished, it stands ready for you to imprint your personal style, making each corner a reflection of your tastes and needs. Spanning 701 square feet, the apartment is thoughtfully laid out to maximize comfort and functionality. The single bedroom and matching bathroom create a streamlined living environment ideal for individuals or small households. Central air conditioning ensures a pleasant climate year-round, while built-in wardrobes in the bedroom offer smart storage solutions. The kitchen, though awaiting your finishing touches, is primed for efficiency with space for essential appliances, ready to become the heart of your daily routines. Al Nahda 2 Tower elevates everyday living with essential amenities designed for convenience and security. A modern gymnasium allows for easy maintenance of wellness routines, while the pristine outdoor pool offers a tranquil spot to unwind on warm evenings. The building’s vigilant security team provides peace of mind, ensuring safety is always a given.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/573d50c4-d422-4930-bcf5-ea6e517fdf23/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/2f5d3825-c8e7-4361-9339-c2311253ad8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/e6449e89-69a7-483b-bd62-dbefe8cd8724/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/4987c25e-ecce-4b35-a1b9-dd25660e5677/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/f366b37f-b4a4-4b67-aa96-6d460526ae80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BMCWPJH50M8SHVWAPDYCCB39CG/0504f08a-62fa-44e8-a374-7279c262cb20/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BMCWPJH50M8SHVWAPDYCCB39CG",
+    "listed_days_ago": 37,
+    "broker_license": "57331",
+    "agency_license": "",
+    "zone_name": "Al Nahda 2 Tower",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -90.99,
+    "size_vs_average_pct": -17.43,
+    "area_average_rent": 49925,
+    "area_average_size_sqft": 849
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

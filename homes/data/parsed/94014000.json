@@ -1,0 +1,92 @@
+{
+  "listing_id": "94014000",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-lolena-residence-94014000.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Lolena residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "Lolena residence, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.057252883911133,
+    "lng": 55.21430206298828
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 778,
+  "size_m2": 72.28,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Azam Shahid",
+    "agency": "HORTON PROPERTIES L.L.C",
+    "phone": "+97162541818",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Brought to you by Horton Properties this,1-bedroom apartment  upgraded into 2 bedrooms in Lolena Residence, offering modern living in a prime location. Designed for comfort and convenience.\n\nProperty Details:\n\n• 1bedroom upgraded into 2 bedroom\n• 2 Bathrooms\n• Kitchen with Appliances\n• Parking Space\n• Built-in Wardrobes\n• Private Balcony\n• Furnished\n\nAmenities & Features:\n\n• Kids Play Area\n• Fully Equipped Gym / Health Club\n• Swimming Pool\n• Balcony / Terrace\n• Pets Friendly\n• Near to Exit and Entrance\n\nAbout Horton Properties:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/47adc7c0-d774-498f-908c-79504ee46d1d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/0e491433-59b4-47d8-a0d9-9a785cbbbe83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/58ced360-ad8b-4836-bc9b-30f4e3e008e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/a449fa1c-16cb-40f2-bced-a0e9579e23fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/e902c030-788f-4290-8898-c27d6b4bc994/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/0240a5cc-175c-4405-98ee-58b247779453/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/b21725a2-8796-4817-8a15-ed11d7db822b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/ae2d614f-8524-4aae-aaae-e160f351a339/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/20f531ec-9cad-4622-9583-90d67dc674ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/03de7cb3-bdf4-49f7-aace-1608270cf917/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGR0YDD5Y63D9BACE18XC1KDZ0/17ae60ac-8d5b-41f1-97f8-3d15da4cf722/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ahsan-lolena-upg2",
+    "listed_days_ago": 17,
+    "broker_license": "62526",
+    "agency_license": "1215353",
+    "zone_name": "Lolena residence",
+    "dld_permit": "7117765550",
+    "rera_authority": "HORTON PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1ra53iteaewq1iug9kfc9r1d4zy6xpqmprfnlmsesxqpudrbn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.38,
+    "size_vs_average_pct": -5.35,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

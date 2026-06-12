@@ -1,0 +1,18 @@
+{
+  "lat": 25.28796,
+  "lng": 55.33303,
+  "building_name": "Abu Hail Road",
+  "community": "Deira",
+  "driving_km": 37.15,
+  "driving_min": 33.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 36.92,
+  "walking_min": 491,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 32.64,
+  "marina_driving_min": 29.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 35.72,
+  "marina_walking_min": 475,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

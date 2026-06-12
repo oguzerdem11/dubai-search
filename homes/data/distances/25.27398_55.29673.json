@@ -1,0 +1,18 @@
+{
+  "lat": 25.27398,
+  "lng": 55.29673,
+  "building_name": "Moza Plaza",
+  "community": "Deira",
+  "driving_km": 36.36,
+  "driving_min": 34.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 32.43,
+  "walking_min": 432,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 31.85,
+  "marina_driving_min": 29.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 31.22,
+  "marina_walking_min": 416,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

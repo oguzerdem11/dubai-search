@@ -1,0 +1,18 @@
+{
+  "lat": 25.06745,
+  "lng": 55.14209,
+  "building_name": "Furnished | High Floor | End of June",
+  "community": "Bonnington Tower",
+  "driving_km": 2.86,
+  "driving_min": 5.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.55,
+  "walking_min": 7,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.83,
+  "marina_driving_min": 11.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.04,
+  "marina_walking_min": 27,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

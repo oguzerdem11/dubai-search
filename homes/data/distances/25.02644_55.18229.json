@@ -1,0 +1,18 @@
+{
+  "lat": 25.02644,
+  "lng": 55.18229,
+  "building_name": "Jannat",
+  "community": "Dubai Production City (IMPZ)",
+  "driving_km": 14.99,
+  "driving_min": 19.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 490.54,
+  "walking_min": 6740,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.29,
+  "marina_driving_min": 24.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 489.34,
+  "marina_walking_min": 6724,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

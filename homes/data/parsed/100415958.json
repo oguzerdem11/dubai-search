@@ -1,0 +1,90 @@
+{
+  "listing_id": "100415958",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-1-100415958.html",
+  "scraped_at": "2026-06-12T05:25:44Z",
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 1, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 724,
+  "size_m2": 67.26,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "MOHAMMAD ALI SANEI",
+    "agency": "GR8 REAL ESTATE L.L.C S.O.C",
+    "phone": "+971589776538",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Russian",
+      "Hindi",
+      "Spanish",
+      "Persian/Farsi",
+      "Dutch",
+      "Swedish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience world-class beachfront living in this elegant 1-bedroom apartment located in the iconic Jumeirah Gate Tower 1 – Address Beach Resort, JBR. Offering breathtaking sea views, premium finishes, and direct beach access, this residence delivers the perfect combination of luxury, comfort, and lifestyle in one of Dubai’s most prestigious waterfront destinations.\n\nDesigned with modern sophistication, the apartment features a bright open-plan layout, floor-to-ceiling windows, a fully fitted contemporary kitchen, and a spacious bedroom with built-in wardrobes and a luxurious en-suite bathroom. The private balcony provides stunning panoramic views of the Arabian Gulf and Dubai Marina skyline.\n\nResidents enjoy access to exceptional five-star amenities including infinity swimming pools, a state-of-the-art gym, private beach access, concierge services, fine dining restaurants, and 24/7 security.\n\nLocated in the heart of JBR, the property is surrounded by vibrant retail, entertainment, cafes, and direct connectivity to Dubai Marina and Sheikh Zayed Road.\n\nAn exceptional opportunity to enjoy luxury beachfront living in one of Dubai’s most sought-after addresses.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZD8ZAZFAS11KX4Z3AJ75Z9QMM/7d849530-abe4-409d-b6fa-a7fa4b4da6dd/1312x894.jpg?v=64ffa7cac56e85b03e71acc32de05b0e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZD8ZAZFAS11KX4Z3AJ75Z9QMM/ff9ee690-5f07-4f80-a594-2f84ac9f72d5/1312x894.jpg?v=a3f2038f703f2e4c779b38fc392fd5fa",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZD8ZAZFAS11KX4Z3AJ75Z9QMM/6668ad8b-dd83-4fcd-bbd8-db4a9215d3cb/1312x894.jpg?v=7e1bcb26d5e65be15ea2be1df735067e"
+  ],
+  "regulatory": {
+    "reference": "Annets-JumeirahGateT1-Rent",
+    "listed_days_ago": 2,
+    "broker_license": "96697",
+    "agency_license": "1550144",
+    "zone_name": "Jumeirah Gate Tower 1",
+    "dld_permit": "7135248950",
+    "rera_authority": "GR8 REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=13j3r51bnjzo2184ijwpn5jwlikfsqixf4e9jcadvkemzxgeo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.55,
+    "size_vs_average_pct": -36.93,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

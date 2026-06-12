@@ -1,0 +1,88 @@
+{
+  "listing_id": "81941275",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-binghatti-galaxy-binghatti-galaxy-tower-b-81941275.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Binghatti Galaxy Tower B",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Binghatti Galaxy",
+  "address_full": "Binghatti Galaxy Tower B, Binghatti Galaxy, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.061464309692383,
+    "lng": 55.215667724609375
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 816,
+  "size_m2": 75.81,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Haider Nadeem",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al ARfeen Real Estate pleasure to offer this 1 Bedroom Apartment in Binghatti Galaxy, JVC.\n\nBinghatti Galaxy Tower B offers contemporary living with a unique architectural design, blending comfort and style. The development features premium facilities and is strategically located in Jumeirah Village Circle, providing easy access to major city landmarks. \n\nPROPERTY DETAILS:\n\n- 1 Bedroom\n- 2 Bathroom\n- Built in Wardrobe\n- Balcony\n- Shared Gym\n- Shared Pool\n\nContact Us: Mr. Haider- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/a58ccb86-534d-4291-b647-fd79af7dc01c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/9d8799fe-41ba-482a-8b41-66ca9c148f58/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/15aa0aba-c0c7-43d3-97f5-26b8124ae754/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/269efa0f-dc7c-459d-b7dd-6151aef373e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/0fb70647-adab-4cae-a961-fd35d091b894/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/3bfc3eb2-550e-4a2f-bceb-9f7749b67668/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/d6f5b57e-bca9-49cd-b50a-db52dd350ce8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00DSKQ4V7BNG0EG2XT6HFXV7XW/5a76f114-2308-443f-9de8-2dadf2b5197e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "00DSKQ4V7BNG0EG2XT6HFXV7XW",
+    "listed_days_ago": 45,
+    "broker_license": "95800",
+    "agency_license": "1026605",
+    "zone_name": "Binghatti Galaxy Tower B",
+    "dld_permit": "71582676519",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=s0u5i6mdfnr1pwwu28w9wsp9hdjdoau0uxbzztjvvrxveezud"
+  },
+  "market_data": {
+    "price_vs_average_pct": -0.39,
+    "size_vs_average_pct": -0.73,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

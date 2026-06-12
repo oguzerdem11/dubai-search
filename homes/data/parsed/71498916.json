@@ -1,0 +1,90 @@
+{
+  "listing_id": "71498916",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-al-serh-residences-11-71498916.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Al Serh Residences 11",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Al Serh Residences 11, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.068574905395508,
+    "lng": 55.2073860168457
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 849,
+  "size_m2": 78.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shah Nam",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is proud to present a Lavish 1 Bedroom Apartment in Al Serh Residences 11 for rent. Al Serh Residences 11 is a six-storey residential building under development in JVC District 10, Jumeirah Village Circle, Dubai. The project is a development by Asak Real Estate Development.\n\nProperty Details & Features: \n•\t1 Bedroom\n•\t2 Bathrooms \n•\t1 Parking Area \n•\tBalcony \n•\tBuilt in Wardrobes\n•\tCentral A/C\n•\tFully Fitted Kitchen\n•\tKitchen Appliances\n•\tGymnasium\n•\tShared S/Pool\n\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/abed8663-2ac5-4721-afe1-bcac909422d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/51804f98-6073-4897-85f1-56257ef0f870/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/3656c09c-7971-4808-af91-0671180a9ab1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/1faaea2c-940e-439a-8b19-2b5ad5f75822/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/d011f0f3-0114-4009-8015-aee9b86ccffc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/710f5ff9-06b5-4800-986d-25133c1ef1a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/a21d2e25-e17d-485b-b8ec-2c243de8a18a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/670621d7-2e11-4ffb-a849-119339b17ac8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/c074f206-054f-42b8-8552-b75a58a2cd2b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/b25c46b0-3255-439c-a14e-acab16f9f24f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/19YEJHMQX9VRK625519X052BXM/510dd3be-508b-4690-8a1d-ee7b2c6dc67d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-19YEJHMQX9VRK625519X052BXM",
+    "listed_days_ago": 70,
+    "broker_license": "96501",
+    "agency_license": "1076721",
+    "zone_name": "Al Serh Residences 11",
+    "dld_permit": "71666743296",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7joah7ka436jgswtpkw74sowwit8naa8zanbeazcobiydwneg"
+  },
+  "market_data": {
+    "price_vs_average_pct": 15,
+    "size_vs_average_pct": 2.91,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

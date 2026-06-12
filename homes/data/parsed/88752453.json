@@ -1,0 +1,90 @@
+{
+  "listing_id": "88752453",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-1-88752453.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 1, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1375,
+  "size_m2": 127.74,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abu Ahmed Kamal Alhag Kamal Ahmed",
+    "agency": "Water Edge Real Estate Broker",
+    "phone": "+97143388471",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Wateredge Real Estate Brokerage LLC is pleased to present this spacious 2-bedroom apartment in Bahar 1, located in the vibrant waterfront community of **Jumeirah Beach Residence>.\n\nThis well-maintained apartment features two generously sized bedrooms and three bathrooms, offering a practical and comfortable layout ideal for families or professionals. The apartment includes a bright living and dining area with large windows, allowing natural light to flow throughout the space.\n\nThe unit also features a modern kitchen with ample storage, built-in wardrobes, and a balcony, creating a comfortable living environment in one of Dubai’s most popular beachfront communities.\n\nProperty Details\n\n• 2 Bedrooms\n• 3 Bathrooms\n• Spacious Living & Dining Area\n• Modern Kitchen\n• Built-In Wardrobes\n• Balcony\n• Covered Parking\n\nBuilding & Community Features\n\n• Swimming Pool\n• Fully Equipped Gym\n• 24/7 Security\n• Direct Access to The Walk\n• Beach Access Nearby\n• Covered Parking\n\nLocated in Jumeirah Beach Residence, residents enjoy immediate access to restaurants, cafes, retail outlets, and the beachfront lifestyle, while being minutes away from Dubai Marina and Bluewaters Island.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/77493e14-4ef1-4942-a6ce-f26c2d4c804e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/201b3a89-e0b0-4990-b494-04c1941c0082/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/9561a91a-272d-4830-9def-6067a5972d18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/e47353f8-a040-4f38-9678-7eb561155341/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/5c679618-22c7-4c07-8dda-98924eedf784/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/68d1514b-ea52-407b-8322-dff36f7d5370/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/8b7f22ba-021e-481d-94dd-e2ff30ef585b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/9ae84d7d-9f89-4ccf-90a5-6f0dd6c7844d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SS41ZB39W7AB6AG3BNT99ME8V0/42983434-3eb2-4849-b072-83c22401d67f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "WE-R-MIRZA.42",
+    "listed_days_ago": 29,
+    "broker_license": "2760",
+    "agency_license": "591012",
+    "zone_name": "Bahar 1",
+    "dld_permit": "7115609700",
+    "rera_authority": "WATEREDGE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6m3vz8h3w8k6sxv83kup2mj83i3p6ztvb65orghffsjgtvjyz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43,
+    "size_vs_average_pct": -6.02,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

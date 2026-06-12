@@ -1,0 +1,18 @@
+{
+  "lat": 25.19521,
+  "lng": 55.28386,
+  "building_name": "Hotel Facilities | Close to Dubai Mall | Deluxe",
+  "community": "DAMAC Maison Mall Street (The Signature)",
+  "driving_km": 27.38,
+  "driving_min": 26.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.49,
+  "walking_min": 339,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.87,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.29,
+  "marina_walking_min": 323,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

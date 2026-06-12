@@ -1,0 +1,91 @@
+{
+  "listing_id": "80686140",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-1-80686140.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 1, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1300,
+  "size_m2": 120.77,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Olga  Saraeva",
+    "agency": "ELIXIR HOMES REAL ESTATE L.L.C",
+    "phone": "+971568915621",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Spanish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience vibrant waterfront living in this spacious and well-maintained 2-bedroom apartment, ideally located in the heart of JBR. Just a 2-minute walk to the beach, the property offers immediate access to a wide selection of restaurants, cafés, and retail outlets along The Walk.\n\nThe apartment features a bright and airy living and dining area, enhanced by large windows that allow for plenty of natural light. The layout is thoughtfully designed, offering comfortable living spaces and a functional flow throughout. Both bedrooms are generously sized, with built-in wardrobes and ample storage.\n\nResidents enjoy a lively community atmosphere with everything at their doorstep, making it an excellent choice for both end-users and investors seeking strong rental demand.\n\nKey Features:\n• 2 Bedrooms\n• Spacious Living and Dining Area\n• Prime JBR Location\n• 2 Minutes to the Beach\n• Close to Restaurants, Shops, and Cafés\n• Bright Unit with Natural Light\n\nContact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/b086db38-bf4a-4114-a205-d445e69df7c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/d9664fa8-def9-4c72-9dee-1c5184faff5e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/005803fc-8ab4-46a6-a68b-747fd60ae965/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/e06921fe-f04d-4c46-bd2a-589e113ebd26/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/287fb2bc-ec32-4c7d-a662-46b6dd1e46da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/4e070ebd-c689-43e9-bd28-f7fcdf60e8f8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/5ac95550-aa66-4ac4-b905-7954f142b30a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/b82252c4-ee92-4389-b389-ab9b00a5da53/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/e1b1b5e3-6606-4ef0-92d1-bc84d1516b4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RJRP39RF0M7HW81VYMC7WX334M/4d15ba61-60db-4ff1-9220-3aef3b72062d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1027801658269",
+    "listed_days_ago": 48,
+    "broker_license": "93752",
+    "agency_license": "1229429",
+    "zone_name": "Bahar 1",
+    "dld_permit": "7115640600",
+    "rera_authority": "ELIXIR HOMES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5h299cg539l6a49bxr38so5ibd5wnkbe4tj0jzntymlrgklrx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.08,
+    "size_vs_average_pct": -11.14,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

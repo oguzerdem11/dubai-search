@@ -1,0 +1,18 @@
+{
+  "lat": 25.20539,
+  "lng": 55.34794,
+  "building_name": "Palace Residence North",
+  "community": "Dubai Creek Harbour (The Lagoons)",
+  "driving_km": 36.13,
+  "driving_min": 39.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 41.66,
+  "walking_min": 555,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 31.62,
+  "marina_driving_min": 34.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 40.46,
+  "marina_walking_min": 539,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

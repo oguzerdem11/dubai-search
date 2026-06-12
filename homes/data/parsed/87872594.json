@@ -1,0 +1,83 @@
+{
+  "listing_id": "87872594",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-bellevue-towers-bellevue-tower-1-87872594.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Bellevue Tower 1",
+  "community": "Downtown Dubai",
+  "sub_area": "Bellevue Towers",
+  "address_full": "Bellevue Tower 1, Bellevue Towers, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.18722915649414,
+    "lng": 55.27570724487305
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1283,
+  "size_m2": 119.19,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 4.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Thomas Perumittom",
+    "agency": "STEVE & CO PROPERTIES L.L.C",
+    "phone": "+971585943779",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "This property is offered for rent exclusively through Steve & Co Properties only.\n\nMust see! Call anytime to arrange a viewing.\n\nProperty Details:\n- Full Burj Khalifa View\n- Partial Upgraded\n- Maid's Room\n- 2 bedrooms\n- 4 Bathrooms\n- Unfurnished\n- Vacant\n- Balcony\n\nBuilding Amenities:\n- Good facilities for residents\n- Family-friendly environment\n- Community swimming pool\n- Fully equipped gym\n- 24/7 Security\n- Jogging, cycling & walking tracks\n\nBellevue Tower 1 offers residents access to a gym, swimming pool, 24-hour security, and covered parking, all within walking distance to Dubai Mall, Burj Khalifa, and the Boulevard.\n\nAbout Steve & Co Properties:\n\nWe are an exclusive brokerage supporting the full life cycle of our clients' real estate needs. Backed by more than 40 years of collective experience, we provide comprehensive advisory that goes beyond the deal, including acquisition and exit strategy. Our work is guided by discretion, integrity, and enduring client relationships.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/4KA1J3VB4ZH68T2NSXPE95P41C/24975197-8bc1-43c6-b560-3f5e4c25be0a/1312x894.jpg?v=31a8a2eff1597356ee7546a43195f693",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4KA1J3VB4ZH68T2NSXPE95P41C/f002b6f1-34f8-471a-93e5-fe61d460686f/1312x894.jpg?v=deb5bf5b230f8e6ed548dfe2fa386e29",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4KA1J3VB4ZH68T2NSXPE95P41C/d6ad3f50-2b1d-4391-bf92-71c5fa898523/1312x894.jpg?v=1c396dd39d6e493953eabbe0f98e59a1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4KA1J3VB4ZH68T2NSXPE95P41C/b50479c2-6438-4e85-8382-3be0d20f59be/1312x894.jpg?v=02a8296b0c92868562cd2e8e48d86b12"
+  ],
+  "regulatory": {
+    "reference": "012026-1464ON-Thomas",
+    "listed_days_ago": 31,
+    "broker_license": "75261",
+    "agency_license": "1550983",
+    "zone_name": "Bellevue Tower 1",
+    "dld_permit": "71156357242",
+    "rera_authority": "STEVE & CO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=beeyf74gsxq4c5nkax8b2lfbd1flytz1fez9wznneucmsctom"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.44,
+    "size_vs_average_pct": -11.4,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

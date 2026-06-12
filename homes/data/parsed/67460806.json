@@ -1,0 +1,89 @@
+{
+  "listing_id": "67460806",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-67460806.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 469,
+  "size_m2": 43.57,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Baraka Suleman",
+    "agency": "H2O Al Osool Reat Estate LLC",
+    "phone": "+971565067598",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Apartment for rent in Zada Tower, Business Bay\n\nH20 Real Estate is proud to present this fully furnished 1-bedroom apartment in Zada Tower, located in the vibrant community of Business Bay.\n\nProperty Details:\n- 1 Bedroom \n- Size: 469.41 sq. ft\n- Fully Furnished | Fitted Kitchen\n- Canal View\n- Built-in Wardrobes\n- 1 Allocated Parking Space\n- Vacant & Ready to Move In\n\n\nAmenities:\n- Temperature-Controlled Swimming Pool\n- Fully Equipped Gym\n- Landscaped Gardens\n- Children's Play Area\n- Outdoor Cinema\n- Covered Parking\n- 24/7 Security and Concierge Services\n\nZada Tower is a modern residential development by DAMAC Properties located in Business Bay. The tower features stylish one-bedroom apartments designed with contemporary interiors, smart layouts, and large windows that offer plenty of natural light and city views. Residents enjoy a range of lifestyle amenities including a swimming pool, fully equipped gym, landscaped areas, and 24-hour security. Its prime location provides easy access to major destinations such as Downtown Dubai, Burj Khalifa, and Dubai Mall, making it an ideal choice for both residents and investors seeking a vibrant urban lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/467d3e46-2cb9-4753-971c-0f64f17ca757/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/f0c5e330-b733-47d1-b963-918b00b49aaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/c7d5cce4-9b10-428f-91a0-00a61140e9d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/bc25b378-d815-4e3c-b529-805e6d2f95e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/782567ca-8eb2-48cd-a4e9-de90fb740aa9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/f25b87bd-b6bc-45a3-866b-3fef187b0d9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/4b41eeee-a075-4cbd-81cb-84adfe5a6bf2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/edbcb550-8f3d-4381-998a-a3738becbb12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/76b3e49a-d7e5-4d2b-a930-b2c3059e85cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YC87Y2KKB5RCACDHG509E5HJD8/5213c44b-fd4f-41c0-9503-e01295d1aa8c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "h2o-real-estat-73742",
+    "listed_days_ago": 80,
+    "broker_license": "97083",
+    "agency_license": "1216994",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249155954",
+    "rera_authority": "H2O AL OSOOL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5qded8pvebvfiuu1tstr9ayyqeuk9gymqhxutpzmmagmlklxq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -48.91,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

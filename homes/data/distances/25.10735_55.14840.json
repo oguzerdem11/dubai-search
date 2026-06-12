@@ -1,0 +1,18 @@
+{
+  "lat": 25.10735,
+  "lng": 55.1484,
+  "building_name": "Jash Hamad",
+  "community": "Palm Jumeirah",
+  "driving_km": 10.15,
+  "driving_min": 12.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.85,
+  "walking_min": 91,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.64,
+  "marina_driving_min": 8.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.65,
+  "marina_walking_min": 75,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

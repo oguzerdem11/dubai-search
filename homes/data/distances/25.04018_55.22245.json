@@ -1,0 +1,18 @@
+{
+  "lat": 25.04018,
+  "lng": 55.22245,
+  "building_name": "Hera Tower",
+  "community": "Dubai Sports City",
+  "driving_km": 15.38,
+  "driving_min": 17.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.24,
+  "walking_min": 6669,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.43,
+  "marina_driving_min": 18.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.03,
+  "marina_walking_min": 6653,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

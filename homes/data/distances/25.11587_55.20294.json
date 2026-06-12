@@ -1,0 +1,18 @@
+{
+  "lat": 25.11587,
+  "lng": 55.20294,
+  "building_name": "Saleh Bin Lahej Building 361",
+  "community": "Al Barsha",
+  "driving_km": 15.27,
+  "driving_min": 18.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 11.49,
+  "walking_min": 153,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.76,
+  "marina_driving_min": 13.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 10.28,
+  "marina_walking_min": 137,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

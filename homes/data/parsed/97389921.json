@@ -1,0 +1,86 @@
+{
+  "listing_id": "97389921",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-binghatti-onyx-97389921.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Binghatti Onyx",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Binghatti Onyx, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.061687469482422,
+    "lng": 55.198795318603516
+  },
+  "price_aed_yearly": 63500,
+  "price_aed_monthly": 5291.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 713,
+  "size_m2": 66.24,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hammad Butt",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "KDK Real Estate pleasure to offer this 1 Bedroom Apartment Binghatti Onyx, JVC.\n\nBinghatti Onyx at JVC, Dubai is a premium class new development with brilliant apartments, featuring one-of-a-kind lifestyles that present exclusive access to top-rated shopping and dining destinations. These stylishly designed apartments ensure a peak of perfection in lifestyle, where your loved ones will enjoy the most enhanced standard of life. \n\nPROPERTY DETAILS:\n\n- 1 Bedroom\n- 2 Bathrooms\n- Built in Wardrobe\n- Balcony\n- Shared Pool\n- Shared Gym\n- Covered Parking\n\nContact Us: Mr. Hammad- Property Consultant\n\nKDK Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/88a794e6-2ba4-4d7e-a6b6-4b21764277fa/1312x894.jpg?v=04b67bd4e6552c16320ef63b521688fb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/cb997f6f-6604-45fa-a5cb-53ffc19d3a20/1312x894.jpg?v=d5cc08b9e8d90e1e2368035c3818bab7",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/8879b8dd-a340-47c8-904d-62d03e20fbab/1312x894.jpg?v=c0f2f5b0e9ac1641cb9d312f780878d0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/9be6336c-546e-4a2d-8a43-19de96caf5e5/1312x894.jpg?v=c8e4adf80e44ae7757058a59f24255eb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/00cf300e-5b21-403e-9a81-7f71a528f57c/1312x894.jpg?v=7e36aede4a75f668483b650d6841d110",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7HG464738WCFWZ725VNBYR6F74/1a66b046-6868-4f66-8fcc-295f18cbce94/1312x894.jpg?v=2f53282c8c2d6fc5ad48a356a53c9136"
+  ],
+  "regulatory": {
+    "reference": "7HG464738WCFWZ725VNBYR6F74",
+    "listed_days_ago": 9,
+    "broker_license": "70951",
+    "agency_license": "1177702",
+    "zone_name": "Binghatti Onyx",
+    "dld_permit": "71495812195",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0tmmsns3qxhiqpiif5777b4lfv091iq389k1otjoyhtfluoql"
+  },
+  "market_data": {
+    "price_vs_average_pct": -18.91,
+    "size_vs_average_pct": -13.26,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

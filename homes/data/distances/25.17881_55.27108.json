@@ -1,0 +1,18 @@
+{
+  "lat": 25.17881,
+  "lng": 55.27108,
+  "building_name": "Furnished 2BR | Park Central | Downtown & Park View",
+  "community": "Park Central",
+  "driving_km": 23.96,
+  "driving_min": 23.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.47,
+  "walking_min": 312,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.45,
+  "marina_driving_min": 19.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.27,
+  "marina_walking_min": 296,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

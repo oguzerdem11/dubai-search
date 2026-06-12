@@ -1,0 +1,18 @@
+{
+  "lat": 25.18777,
+  "lng": 55.2675,
+  "building_name": "Ready To Move | Canal View | Furnished | Balcony",
+  "community": "The Cosmopolitan (Damac Maison)",
+  "driving_km": 24.86,
+  "driving_min": 24.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.15,
+  "walking_min": 308,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.36,
+  "marina_driving_min": 20.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.94,
+  "marina_walking_min": 292,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

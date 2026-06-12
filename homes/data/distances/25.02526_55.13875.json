@@ -1,0 +1,18 @@
+{
+  "lat": 25.02526,
+  "lng": 55.13875,
+  "building_name": "Azizi Star",
+  "community": "Al Furjan",
+  "driving_km": 7.22,
+  "driving_min": 10.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.69,
+  "walking_min": 89,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 11.53,
+  "marina_driving_min": 15.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.91,
+  "marina_walking_min": 105,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

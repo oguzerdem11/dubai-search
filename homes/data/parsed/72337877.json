@@ -1,0 +1,91 @@
+{
+  "listing_id": "72337877",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-p-armada-tower-1-72337877.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Armada Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster P",
+  "address_full": "Armada Tower 1, JLT Cluster P, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.07489013671875,
+    "lng": 55.14475631713867
+  },
+  "price_aed_yearly": 114997,
+  "price_aed_monthly": 9583.08,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1314,
+  "size_m2": 122.07,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "ILLIA BILYK (S)",
+    "agency": "Sumy Real Estate",
+    "phone": "+971563061039",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This modern apartment provides comfort and convenience in an ideal location. This furnished 2-bedroom + additional room apartment in Armada Tower 1, JLT (Al Thanyah Fifth), Cluster P, offers a blend of modern elegance and practicality. With three spacious bedrooms and two well-designed washrooms, the apartment ensures comfort and convenience. Enjoy spectacular views of Sheikh Zayed Road from the expansive windows, and benefit from the convenience of two dedicated parking spaces. The contemporary furnishings and thoughtfully planned layout make this unit a perfect choice for those seeking a stylish and functional living space.\n\nSumy Real Estate specializing in many Locations and different kind of Dubai Real Estate business.\nWith Experience of 8 years we Always have several options as per your needs, cooperating with different companies and individuals.\nWorking 24/7 for You\nWill find the Best Property for within fastest period of time.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/593be7ca-6581-4635-b4fd-57b24be5bc82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/e37336a7-efa8-4bdf-8d41-07e95d806fab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/8c7c4901-b75f-44bb-b179-8f5ebc58eb38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/52f1aaf0-f22b-43c0-baef-e0a786e12d98/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/efd4bf05-d148-492a-bf89-4012cd1c758c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/11784a04-0c9d-4ca0-94de-6bad0ad7168a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/c21b8d0b-ce6b-4baa-ad56-c728121b013b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/32cd7e19-da97-43fb-824f-5ecfdbb77732/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/b12036f1-c248-4c3d-8d10-eee7227f7a3f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AM9C9JQH1GJQXVQWVJ7FSXBMNW/a88b5f30-890e-4dbd-9150-bb63cc2707b4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AM9C9JQH1GJQXVQWVJ7FSXBMNW",
+    "listed_days_ago": 68,
+    "broker_license": "35036",
+    "agency_license": "1095125",
+    "zone_name": "Armada Tower 1",
+    "dld_permit": "7123304000",
+    "rera_authority": "SUMY REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=b692kpcoxzl8egnjpm0p7a6ckz11shg3m62cogmyicxlgbywt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.26,
+    "size_vs_average_pct": -4.23,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "85335669",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-al-amir-residence-85335669.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Al Amir Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Al Amir Residence, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06048583984375,
+    "lng": 55.21343994140625
+  },
+  "price_aed_yearly": 59990,
+  "price_aed_monthly": 4999.17,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 740,
+  "size_m2": 68.75,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asim Mehmood Sajid Mehmood",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Al Amir Residence, JVC.\n\nKey highlights of the apartment:\n\n1 Bedroom\n2 Bathrooms\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Asim- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/efbc2496-2c64-444b-95cc-04655370f56d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/abf475b2-47d4-4909-9670-833839553b21/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/7c6af80b-fd38-424b-96b4-cec62d204efe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/ecf47d15-b0f3-44d2-b1c7-641367b66de1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/fb8a0cc9-ad61-4732-9b08-fbd353829b77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/d1818e5b-a99a-4556-bdaa-bb3b177dc034/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/b3a0c55d-4358-4cb9-ac76-a734207a5974/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/b6f5fd44-73de-49f5-ad16-081008601a37/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6Y309M1795Z4MRKXR3FR1SQC4C/2daec45c-5909-48e6-9851-010ce78d2a01/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6Y309M1795Z4MRKXR3FR1SQC4C",
+    "listed_days_ago": 37,
+    "broker_license": "45928",
+    "agency_license": "1026605",
+    "zone_name": "Al Amir Residence",
+    "dld_permit": "71220487834",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mdz814vb6r7adxuov8n3dybuzl1s7ss74ncnmvhdclqmdtrhm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.39,
+    "size_vs_average_pct": -9.98,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

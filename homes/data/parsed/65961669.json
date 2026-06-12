@@ -1,0 +1,88 @@
+{
+  "listing_id": "65961669",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-heights-65961669.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Marina Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.0870418548584,
+    "lng": 55.14838409423828
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 743,
+  "size_m2": 69.03,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vanessa Nduati",
+    "agency": "RENDEZVOUS REAL ESTATE BROKER L.L.C",
+    "phone": "+971557668895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Rendezvous Real Estate are delighted to present this beautifully positioned 1-bedroom apartment in Marina Heights Tower, located in the heart of Dubai Marina. Offering uninterrupted golf course views and a prime Marina address, this residence is ideal for those seeking comfort, convenience, and an elevated urban lifestyle.\n\nPerfectly suited for professionals or couples, the apartment combines spacious interiors with serene outlooks, all within one of Dubai’s most vibrant waterfront communities.\n\nProperty Details:\n- 1 Bedroom\n- 2 Bathrooms\n- Semi Furnished\n- BUA 743 Sqft\n- Fully Equipped Kitchen\n- Balcony\n- Built-in Wardrobes\n- Amazing Location\n- Call Isabella for a Viewing\n\nDeposit- 10%\nAgency Fee- 5,000 AED+VAT\n\nMarina Heights Tower enjoys a prime position within Dubai Marina, offering seamless access to world-class dining, retail, and entertainment destinations. Residents benefit from a dynamic city lifestyle while enjoying relaxing views of the golf course and surrounding skyline.\n\nWith its central location and thoughtfully designed layout, this apartment presents an exceptional rental opportunity in one of Dubai’s most sought-after districts.\n\nCall Isabella today for more information.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/545b0c50-f081-430e-a4d8-918503ee6d1e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/c7386e8d-14b0-4365-ae4d-b666cd52b0ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/eb442dc0-f51f-49e4-a611-9f363c8ce4be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/98ab5bfe-2e34-4812-88ec-f20d1ec6e965/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/3c9a5ea4-2b50-4ad4-a524-8fd2b2e808e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/7ba3bbcb-4f9b-4029-a300-f12b8729e8f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/71a3d70b-80ac-41f4-907c-a6eecd2709eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29KDTVC5TTQWYJ03P3FJ7HHNHC/96c4f620-4504-4960-b469-43f7c5970a8f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "29KDTVC5TTQWYJ03P3FJ7HHNHC",
+    "listed_days_ago": 84,
+    "broker_license": "93896",
+    "agency_license": "1373469",
+    "zone_name": "Marina Heights",
+    "dld_permit": "7115124700",
+    "rera_authority": "RENDEZVOUS REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=irwt31rcn8229kgamk30hc36pccuajgngmn3gkmmhfcrzpaoe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -13.2,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

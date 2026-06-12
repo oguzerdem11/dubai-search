@@ -1,0 +1,88 @@
+{
+  "listing_id": "91363055",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-the-hamilton-91363055.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "The Hamilton",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "The Hamilton, Town Square, Dubai",
+  "coordinates": {
+    "lat": 24.999597549438477,
+    "lng": 55.29811096191406
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 722,
+  "size_m2": 67.08,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sachin Ayani",
+    "agency": "DYNASTY REAL ESTATE BROKER L.L.C BRANCH",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Apartment for Rent in The Hamilton, Town Square Dubai\n\nPresented by Dynasty Real Estate\n\nBe the first resident of this brand-new 1-bedroom apartment in The Hamilton, Town Square — offering modern living in one of Dubai’s most vibrant and family-friendly communities.\n\nWhy settle for older apartments when you can enjoy a completely fresh home? From the kitchen to the bathrooms, everything is brand new and unused.\n\n-Property Features:\n-1 Spacious Bedroom    \n-Bright living and dining area\n-Large balcony with community views\n-1 Covered parking space\n-Prime Location\n\nConveniently located just a 2-minute walk from Central Park, Spinneys, cafes, restaurants, and retail outlets, giving residents easy access to daily essentials and entertainment.\n\nCommunity Amenities:\n\nLiving in Town Square Dubai means access to:\n-Wave Pool\n-Skate Park\n-13 km Jogging & Cycling Tracks\n-Pet-friendly environment\n-Parks and green spaces\n-Children’s play areas\n\nConnectivity:\n\nLocated along Al Qudra Road (D63), offering excellent connectivity:\n\n-15–20 minutes to Expo City Dubai\n-25 minutes to Al Maktoum International Airport\n-30 minutes to Downtown Dubai\n-30 minutes to Dubai Marina\n\nDynasty Real Estate also offers multiple rental options in Town Square, from studios to larger apartments, all available for immediate occupancy.\n\nFor more information or to schedule a viewing, contact Dynasty Real Estate today via call or WhatsApp — available anytime.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/b4b4f495-adfe-482c-a26b-2b8998456557/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/8f1e9167-baed-49d6-8ab7-8f420057ff08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/e9b4d7e2-82b4-4d02-bd99-d5d0bb33cff9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/be2b6c35-c804-4941-ab0f-9420aae7e100/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/90143db9-9e94-4a99-abd1-5feb5f5537a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/cfa28be7-a122-4a72-9538-6ae348d1470e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/c51f3887-d352-4d17-bb35-5634d28a491f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AW1HZ9J1SB7GJCWHQH5C7EPS3R/483cae3b-94e2-4357-8067-59cbb0efe966/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SNEHA-HAMILTON-APT",
+    "listed_days_ago": 23,
+    "broker_license": "47096",
+    "agency_license": "1208691",
+    "zone_name": "The Hamilton",
+    "dld_permit": "71518885542",
+    "rera_authority": "DYNASTY REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vxm5a2scs5ci1xw1cb7ri1lh3t5idzcvw0fiznnkhhfzafgjl"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.41,
+    "size_vs_average_pct": 11.59,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

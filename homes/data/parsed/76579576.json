@@ -1,0 +1,91 @@
+{
+  "listing_id": "76579576",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-2-76579576.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Jumeirah Gate Tower 2",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 2, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072528839111328,
+    "lng": 55.12737274169922
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 740,
+  "size_m2": 68.75,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nesrine Belaid",
+    "agency": "Dacha Real Estate",
+    "phone": "+97144232006",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "1.\t1 bedroom \n2.\tMarina View \n3.\tServiced Apartment \n4.\tFurnished \n5.\tPrivate Beach \n6.\tAccess to Hotel Gym\n\nDacha Real Estate is pleased to offer this 1 bedroom apartment in Address JBR Tower 2.\n\nThe apartment features 1 bedroom with en-suite bathroom, modern kitchen, powder room,  living area attached to a balcony that offers marina view.  This amazing unit has special interior and it is located on a high floor. Perfect option for investment and to be among the high net worth investors who invested in this project. \nAddress Beach Resort is not just a building it’s a lifestyle, it’s a community, it’s a special environment…\nLiving there gives you access to amazing facilities which include private beach, 3 pools, a fully equipped gym…  \n\nFor further information or to arrange a viewing appointment please contact our head office or alternatively visit www.dacha-re.com where you will find an extensive selection of properties available for sale and for rent.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/f3f23f34-48ee-4564-83ed-ab0c88f54edb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/af0245b6-99ed-48b9-acc2-3b614d0c1ecf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/d4314315-466d-48fe-a26b-113178de0f44/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/21b18a1d-d05b-4b38-b142-a73fcac9f252/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/37ac5851-c801-489a-beec-48a2144b867f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/74f43d39-1458-4072-b23d-7748545a70eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/76e24040-bed8-4119-9caa-8db8cfce64fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/c2620f38-1190-4499-9ca7-569caf48b228/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/227bfabc-b392-45cc-9316-da50fd2ab3a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7D6GM203DZZY23019C43BAEV5G/7cf17ef9-2803-42c5-8c35-ee70b350e454/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DREL-7321",
+    "listed_days_ago": 58,
+    "broker_license": "46464",
+    "agency_license": "560462",
+    "zone_name": "Jumeirah Gate Tower 2",
+    "dld_permit": "7135289622",
+    "rera_authority": "DACHA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=f9p85cacc6oylugitdq1s3yfvzaul6fhjz1npuoyccmjcaitm"
+  },
+  "market_data": {
+    "price_vs_average_pct": 4.31,
+    "size_vs_average_pct": -35.54,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

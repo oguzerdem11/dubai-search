@@ -1,0 +1,88 @@
+{
+  "listing_id": "82388074",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-binghatti-house-82388074.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Binghatti House",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Binghatti House, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.062667846679688,
+    "lng": 55.20090866088867
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1111,
+  "size_m2": 103.22,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Salman Munir",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Presenting to you for rent is a Fully Furnished 2 Bedrooms Apartment in Binghatti House, offered by XSITE Real Estate Brokers. Binghatti House JVC is a 27-storey residential building under development in JVC District 10, Jumeirah Village Circle, Dubai. The project is being developed by Binghatti Developers. \n\n\nThe Property Highlights are:\n•\t2 Bedrooms\n•\t2 Bathrooms\n•\t1 Parking Space \n•\tBalcony\n•\tCentral A/C\n•\tBuilt-in Wardrobes\n•\tKitchen Appliances\n•\tShared S/Pool\n•\tPets Allowed\n\n\n\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/f32896d6-b95b-4416-8f64-aa7dcf620c4b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/ca2b79c7-5900-434f-8e28-a2d713093441/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/473f040a-54af-46b7-850b-6b1e27a28603/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/97f1971e-70c7-471d-86d5-a11eff3eb675/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/f1e3c1f0-7583-4c26-9b7f-56ff1e9f7e13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/379cf80d-2715-4f28-9a68-8ca70a77a2b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/ed653834-d394-42df-bc3c-52a78eb3a89e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9XFEM7JAG8QY9VS8ZD76PPSY6W/3f69e57a-68d2-42d8-bc3a-c924f9fce99c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-9XFEM7JAG8QY9VS8ZD76PPSY6W",
+    "listed_days_ago": 44,
+    "broker_license": "86238",
+    "agency_license": "1386601",
+    "zone_name": "Binghatti House",
+    "dld_permit": "71511124314",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rc2ulmelyjk185uiy6thtu3ym3qlx95co3s5eriivloqvysda"
+  },
+  "market_data": {
+    "price_vs_average_pct": 16.42,
+    "size_vs_average_pct": -17.15,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

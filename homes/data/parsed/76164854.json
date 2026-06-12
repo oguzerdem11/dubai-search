@@ -1,0 +1,89 @@
+{
+  "listing_id": "76164854",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-ocean-heights-76164854.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Ocean Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 884,
+  "size_m2": 82.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shane Carter",
+    "agency": "Savills Dubai",
+    "phone": "+97143657700",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Introducing this stunning one-bedroom apartment in Ocean Heights, located in the vibrant Dubai Marina community. This residence offers a perfect blend of convenience and value, featuring community views and an array of amenities.\n\nProperty Features\n\n- 1 Bedroom\n- 2 Bathrooms \n- Built-up Area 884 sq ft \n- Shared swimming pool, gym, sauna, BBQ area, basketball court, and more \n- Dedicated basement parking \n\nThis apartment offers a lifestyle of luxury, with elegant living spaces and modern conveniences. Residents can enjoy not only the endless amenities within Ocean Heights but also nearby recreational facilities and public transport. \n\nDon't miss out on this exquisite opportunity! Contact Savills Middle East today to schedule a viewing.\n\nReference Number AP44756",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/55f1cf5f-ff1c-4ace-b058-c18034ac4e0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/76ccf7da-7613-4d27-8c21-4f0eaa0d34b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/2be73ecb-db10-48ce-af07-f3876ac2fa88/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/2862d037-7d00-445b-a9d4-db6e6eb07219/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/4a12087c-719d-4487-80d3-b74db5f20f40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/c8957a5a-dfd2-4046-9db4-c51baf8de6e1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/b7b0aa4d-ed82-418f-8716-b723ef80d9f8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/6c777a21-a556-4643-a314-266cd4ac3843/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/ba9a698a-3583-49c3-8308-b07f2115d1d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XD8PVP46733V15MMAFPBMBKSZR/541b4708-c3b5-48f8-9c9c-5fa24d52ca33/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP44756",
+    "listed_days_ago": 59,
+    "broker_license": "71831",
+    "agency_license": "106589",
+    "zone_name": "Ocean Heights",
+    "dld_permit": "7127439900",
+    "rera_authority": "SAVILLS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=b02rqia36etqx56xmiwgdhjwkpvja15qiys8vqitiysxbasqw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": 3.27,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

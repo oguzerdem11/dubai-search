@@ -1,0 +1,18 @@
+{
+  "lat": 25.12311,
+  "lng": 55.39864,
+  "building_name": "Arabian Gate",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 34.27,
+  "driving_min": 32.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.5,
+  "walking_min": 779,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 34.63,
+  "marina_driving_min": 34.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 57.29,
+  "marina_walking_min": 763,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

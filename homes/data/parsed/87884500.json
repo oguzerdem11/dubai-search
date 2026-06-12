@@ -1,0 +1,89 @@
+{
+  "listing_id": "87884500",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vera-residences-87884500.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Vera Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Vera Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186681747436523,
+    "lng": 55.282569885253906
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 482,
+  "size_m2": 44.78,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Dorra  Ben Amor",
+    "agency": "MAVRIX LUXURY PROPERTIES L.L.C",
+    "phone": "+971505652441",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Mavrix Luxury Properties is delighted to offer you this 1 bedroom in Vera Residence in Business Bay. Designed with a modern and practical layout, this residence offers a bright living space complemented by contemporary finishes. \n\nProperty Features:\n1-bedroom apartment \nHigh Floor\nCanal views\nModern kitchen with quality fittings\nComfortable bedroom with built-in wardrobes\nWell-appointed bathroom with modern finishes\nDedicated parking space\nAccess to pool, gym, and shared amenities\n\n\nVera Residences is located in Business Bay, one of Dubais most dynamic districts. Residents enjoy close proximity to Downtown Dubai, Burj Khalifa, and The Dubai Mall, along with a wide range of dining, retail, and leisure options. \n\nWith easy access to major roads and public transport, this location offers convenience and connectivity in the centre of the city.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/35f82bd1-20b5-44c5-bb04-94114cc1b1ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/4bfe1d9b-8cc5-4025-9b62-edf15fd341fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/a7ec2d71-8b7d-40c0-bf2c-d786e751d95e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/f824ffe1-0f9f-4850-8695-c5764c4f07d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/ddf41a96-52c4-4490-a513-21390518e74f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/1197522c-8987-4276-ba4e-3c78945176e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/aee04dbd-c212-488b-85b1-5d7af802a1db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/68b400b1-a7c7-49a2-8f25-c78d73b02eb4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VFBZ18W3G1JQ2HTX7ZDSHK36G4/9315c0e8-b6b5-468d-9c1d-de144d5a6048/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MVR-000427",
+    "listed_days_ago": 31,
+    "broker_license": "77737",
+    "agency_license": "1526090",
+    "zone_name": "Vera Residences",
+    "dld_permit": "7134242805",
+    "rera_authority": "MAVRIX LUXURY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=kwcpl9d8bmv9cczsnl2kfkzqn3zsop5rv0jhasucxiymrejtc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -47.49,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

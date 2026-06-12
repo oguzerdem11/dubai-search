@@ -1,0 +1,89 @@
+{
+  "listing_id": "85316918",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-mileo-the-palm-85316918.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Mileo the Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Mileo the Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.107421875,
+    "lng": 55.14453887939453
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 626,
+  "size_m2": 58.16,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bailey Lennon",
+    "agency": "XO",
+    "phone": "+971557657544",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Bailey Lennon of XO Property presents this brand new, sea view in Mileo the Palm to the market.\n\n- Vacant Now\n- Multiple Options\n- Spa and Infinity Pool\n- Options of Sea or Palm View\n- All Bills Included (Rates Vary)\n- Brand New\n- Fully furnished\n- Covered parking\n\nMileo the Palm offers modern, design-driven apartments with premium finishes, fully equipped kitchens, and serene views. Blending beachside luxury with home-like comfort, it’s the perfect retreat for both short and extended stays. The building includes access to a Spa, Infinity Pool and multiple discounted restaurant's. \n\nMileo the Palm is a great and desirable development due to the ease of access on and off of the Palm Jumeirah and also because of the close proximity to Nakheel Mall, West Beach, Atlanis' and many other destinations on the Palm Jumeirah which makes the development hugely popular for both end users and investors.\n\nIf you are interested in viewing this apartment within Mileo the Palm, please contact Bailey directly",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/95d61904-75cd-4c26-a22d-40ab3229ab03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/25ccaf43-e6bc-4a2a-8d17-3eb31a31a886/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/3b454e6d-f652-40be-9874-e680d11efa29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/db39dbd7-de13-46f7-8874-19b11d81f89c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/266fa064-0742-4e23-976c-bd686ea3b470/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/6873b9fa-122f-4f56-a840-59cd14d73306/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/4a0c71d1-742c-40f3-b610-792b7e81a904/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/e7c8f4e8-34be-4107-a157-4e01271735f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/37deb39d-7660-42a2-8cb5-2425054d889e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1J1Z6X323E8CT0FXTD7H5WF27M/6c2efc93-e960-4000-8411-397b16db812e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XO-23181",
+    "listed_days_ago": 37,
+    "broker_license": "60675",
+    "agency_license": "1044703",
+    "zone_name": "Mileo the Palm",
+    "dld_permit": "71702817075",
+    "rera_authority": "X O X O REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fid2mpc60x8tlesqaj74cjp3dcwhm0olxv74jwpqwbuucxyys"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.11,
+    "size_vs_average_pct": -45.23,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

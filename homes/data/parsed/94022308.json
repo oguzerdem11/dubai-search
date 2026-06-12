@@ -1,0 +1,86 @@
+{
+  "listing_id": "94022308",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-al-seef-tower-94022308.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Al Seef Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Al Seef Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090213775634766,
+    "lng": 55.14986801147461
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 2075,
+  "size_m2": 192.77,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Suman Rajpal",
+    "agency": "MIDAS REAL ESTATE BROKERS",
+    "phone": "+971507863716",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Midas Real Estate offers you this spacious 2 Bedroom for rent in Al Seef Tower . \n\nProperty Features:\n\n- 2 Bedroom Apartment\n- Maids room\n- Close to tram, shops, restaurants\n- Prime Location\n\nAl Seef Tower Also known as The Great Indoors for its spacious apartments that are more representative of large residential apartments. Its a unique living environment where supreme quality and total design beauty are combined to produce a lifestyle only attainable for the stylish and chic that rises above the rest with majesty and grandeur.\n\nMidas Real Estate Brokers Established in 2011 is managed by Senior Real estate professionals who have more than 20 years of total experience in dealing in real estate in Dubai. It has grown to become one of the leading sales, letting and management agent in the high end areas of Dubai with a reputation for excellence and carrying out service with reasonable care and skill.\n\nFor more info and viewing please contact:",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/dfe1bdf0-91d6-42ba-934b-071eb52e0eb0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/cbb97174-08f3-4d07-8acd-1dfee6a383e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/b9b9e7c6-246c-4b9a-ac9e-a5b4175a53e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/c59afa81-588c-4af9-82cd-d7052fbff423/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/4c5f8364-4f1e-40a5-84ba-3479196d8408/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RFJ3XA4TFP311XQ7PTC592WGM0/1416de6a-5bbb-4914-86c7-ee71b422b1b5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RFJ3XA4TFP311XQ7PTC592WGM0",
+    "listed_days_ago": 17,
+    "broker_license": "23714",
+    "agency_license": "657657",
+    "zone_name": "Al Seef Tower",
+    "dld_permit": "7123301400",
+    "rera_authority": "MIDAS REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5qa5jfeybawq6xoq50677jrsuas3q9rszcjxihurftvdhhczb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.14,
+    "size_vs_average_pct": 49.39,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

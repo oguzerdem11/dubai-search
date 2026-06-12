@@ -1,0 +1,88 @@
+{
+  "listing_id": "94014241",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-golf-estates-al-andalus-al-andalus-tower-a-94014241.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Al Andalus Tower A",
+  "community": "Jumeirah Golf Estates",
+  "sub_area": "Al Andalus",
+  "address_full": "Al Andalus Tower A, Al Andalus, Jumeirah Golf Estates, Dubai",
+  "coordinates": {
+    "lat": 25.030019760131836,
+    "lng": 55.20431137084961
+  },
+  "price_aed_yearly": 128000,
+  "price_aed_monthly": 10666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1370,
+  "size_m2": 127.28,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Imran Shah",
+    "agency": "L D V Real Estate L.L.C",
+    "phone": "+971585867122",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Imran and the Luxury Dubai team are delighted to offer this exceptional 2 Bedroom furnished apartment in the prestigious Al Andalus Community.\n\nPROPERTY FEATURES:\n- 2 Bedroom\n- 3 Bathroom\n- Unfurnished\n- Vacant\n- Built in Wardrobes\n- 1 Covered Parking Spaces\n- BUA: 1,370 Sq ft\n- Huge Balcony\n\nAbout Jumeirah Golf:\nJumeirah Golf Estates is a luxury residential golf community surrounded offering luxury homes amidst two state of the art courses designed by Greg Norman including the DP World Tour Championship Earth Course – inspired by the great parklands of Europe and North America – and the Fire Course, a challenging yet harmonious course designed with the natural landscape and suited for players of all abilities.\n\nWhy Luxury Dubai?\nLuxury Dubai offers a comprehensive range of real estate services, from investment advice to property management. Whether you’re buying, selling, or renting, they provide support in all aspects, including conveyancing and facilities management. With a focus on both modern and traditional marketing methods, they aim to connect clients with potential buyers or renters quickly and efficiently. Luxury Dubai is committed to assisting clients in every step of their property journey, ensuring personalized service and expert guidance throughout. For more information or inquiries, clients are encouraged to reach out directly.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/703450af-2d03-4b3d-8423-71ecbf114ca1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/794c150d-321f-4488-9fc5-e6270f732f59/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/92b32021-b092-40c2-be78-190d17671abf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/5ccf9a8a-3849-430d-9a84-3593a0a6c1cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/448e4760-2204-4b49-93cf-21e6143b9c00/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/3b9958fa-2a04-4aca-9998-b090eefab63a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z5Y9SS8YX2Q7KZZ07BXJ1VA94/2e283a89-29f2-463a-98fc-31b3ce7e2915/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1Z5Y9SS8YX2Q7KZZ07BXJ1VA94",
+    "listed_days_ago": 17,
+    "broker_license": "62343",
+    "agency_license": "1399419",
+    "zone_name": "Al Andalus Tower A",
+    "dld_permit": "7126446083",
+    "rera_authority": "L D V REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cfr71yvdq0jub395kywbiu1zbi9le2wlrvj5zzvopwlykumdp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.84,
+    "size_vs_average_pct": -2.14,
+    "area_average_rent": 146850,
+    "area_average_size_sqft": 1400
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

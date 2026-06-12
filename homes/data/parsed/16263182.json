@@ -1,0 +1,89 @@
+{
+  "listing_id": "16263182",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-lucky-1-residence-16263182.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Lucky 1 Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Lucky 1 Residence, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.048095703125,
+    "lng": 55.20637130737305
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 823,
+  "size_m2": 76.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sabeeh Mirza",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Lucky Residence, JVC.  \n\nKey highlights of the apartment:\n\n1 Bedroom\n2 Bathrooms\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Ali Atique- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/23f94d31-8672-4d24-89dd-896baeb27725/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/568b1d32-2ae1-4f11-9efd-f65ea9569b13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/48b609a9-e77f-4722-8e3c-ebfa3fddd533/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/67f1eaec-84aa-4915-80a8-010b065119fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/d331e6e6-e54b-4080-a636-e1b23fcc4a83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/401e6025-e7de-4011-be40-6c49c85fe61a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/a3ec1f5a-d322-4b59-9d9f-db9350e2424f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/d87feb28-39b4-4edb-a918-856de676369a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSSX1GVA8BDFB14Q42GGRV1J4M/d595bc0e-27b7-4578-84b6-1147ba62ea84/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RSSX1GVA8BDFB14Q42GGRV1J4M",
+    "listed_days_ago": 124,
+    "broker_license": "70091",
+    "agency_license": "1026605",
+    "zone_name": "Lucky 1 Residence",
+    "dld_permit": "71290679870",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=x3txrgdm2dzh64ms4o53lsysviq49tmlc0tkzwhljzuohdndk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.22,
+    "size_vs_average_pct": 0.12,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

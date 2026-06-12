@@ -1,0 +1,18 @@
+{
+  "lat": 25.11848,
+  "lng": 55.39235,
+  "building_name": "La Vista Residence 1",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 33.39,
+  "driving_min": 30.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.73,
+  "walking_min": 782,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 33.75,
+  "marina_driving_min": 33.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 57.53,
+  "marina_walking_min": 766,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

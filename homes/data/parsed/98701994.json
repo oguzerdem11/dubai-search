@@ -1,0 +1,88 @@
+{
+  "listing_id": "98701994",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-o-o2-residence-98701994.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "O2 Residence",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster O",
+  "address_full": "O2 Residence, JLT Cluster O, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.073850631713867,
+    "lng": 55.14417266845703
+  },
+  "price_aed_yearly": 74999,
+  "price_aed_monthly": 6249.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 866,
+  "size_m2": 80.45,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Hammad Humanyon Sheikh",
+    "agency": "MUHAMMAD HUMANYON REAL ESTATE BROKER",
+    "phone": "+971501234567",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover the epitome of spacious living with our stunning one bedroom apartment which offers an oasis of comfort and style, perfect for families seeking ample space.\n\nFlat Highlights: \n\nOne bedroom \nKitchen \nBalcony\nLiving room\nBathrooms \nCabinet \n\n1 Allocated Car Parking\nPark View\n\nAmenities:\n\nGym\nSwimming pool\nSauna Bath\n\nAgency Description:\n\nMHREB (Muhammad Humanyon Real Estate Brokers) is a market's leading real estate brokerage, expert in Residential and Commercial properties. MHREB is founded by some of the most passionate and creative individuals in the real estate business, catering the international and local clients who are interested in buying, selling, leasing or investing in both Residential and Commercial properties. Our expert team understands the business of the Residential and Commercial real estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/7d038a80-28fa-4580-87b8-2bbc963f820e/1312x894.jpg?v=92b413ac58b7f66fa82f61cc8426851e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/d2a3f9f5-5c80-40d1-8a57-10bd7feb7477/1312x894.jpg?v=2ba98eea87c7d71db087a1c1eb60831a",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/a6fd8ac8-4482-4578-907a-72e71076b9c7/1312x894.jpg?v=d34eed93f173359ee8f8801b5b689a85",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/76a209f1-38f8-4204-b7dc-0d03981f9d23/1312x894.jpg?v=fe5901dd801e847f2fee84122bb49821",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/524de309-6f6d-4cc7-9280-6b616328608f/1312x894.jpg?v=e32c28218e241de245e79866284a670f",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9NF17CXV66TQNW1F0XJG255F1C/fdcc4b77-c537-49ef-b0da-19dfc6cfd595/1312x894.jpg?v=0842e7e4e7e4e834e42cde947612fc87"
+  ],
+  "regulatory": {
+    "reference": "9NF17CXV66TQNW1F0XJG255F1C",
+    "listed_days_ago": 6,
+    "broker_license": "53409",
+    "agency_license": "1055700",
+    "zone_name": "O2 Residence",
+    "dld_permit": "7153286060",
+    "rera_authority": "MUHAMMAD HUMANYON REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=48gy4wwct8s70l2jqq1v9cpcd9c9uj4uw5p9ufbjiejzlpekm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.25,
+    "size_vs_average_pct": 0.58,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

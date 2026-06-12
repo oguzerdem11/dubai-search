@@ -1,0 +1,18 @@
+{
+  "lat": 25.0795,
+  "lng": 55.13637,
+  "building_name": "Al Fattan Marine Towers",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.75,
+  "driving_min": 8.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.63,
+  "walking_min": 35,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.48,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.34,
+  "marina_walking_min": 18,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

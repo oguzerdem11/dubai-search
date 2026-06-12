@@ -1,0 +1,18 @@
+{
+  "lat": 25.06184,
+  "lng": 55.13996,
+  "building_name": "Sea & City View | 1BR Apartment | Uptown Tower JLT | High-End Amenities",
+  "community": "Uptown Tower",
+  "driving_km": 2.55,
+  "driving_min": 5.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.43,
+  "walking_min": 19,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.52,
+  "marina_driving_min": 11.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.87,
+  "marina_walking_min": 38,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.04013,
+  "lng": 55.13712,
+  "building_name": "Zazen Gardens",
+  "community": "Al Furjan",
+  "driving_km": 5.64,
+  "driving_min": 8.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 4.78,
+  "walking_min": 64,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 9.95,
+  "marina_driving_min": 13.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.0,
+  "marina_walking_min": 80,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

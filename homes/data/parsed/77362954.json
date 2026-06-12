@@ -1,0 +1,89 @@
+{
+  "listing_id": "77362954",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-nh-collection-dubai-the-palm-77362954.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "NH Collection Dubai The Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "NH Collection Dubai The Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11150550842285,
+    "lng": 55.13856887817383
+  },
+  "price_aed_yearly": 139500,
+  "price_aed_monthly": 11625.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 680,
+  "size_m2": 63.17,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Amanda Pereira",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy is delighted to present you with this stunning 1 bedroom apartment in NH Collection Dubai The Palm, offering five-star hotel living in the heart of Palm Jumeirah. \n\nApartment Specs:\n- All bills included\n- Fully furnished\n- Spacious layout\n- High-end finishes\n- Access to impressive amenities\n\nStep inside this meticulously designed apartment where luxury meets comfort. The open-plan living and dining area is flooded with natural light, creating an inviting space perfect for relaxation and entertaining. Enjoy your mornings on the charming balcony, taking in the breathtaking views of the iconic Palm Jumeirah.\n\nExperience resort-style living with exceptional amenities, including an infinity pool, modern fitness center, and on-site dining options. Residents also benefit from 24-hour concierge services and exquisite communal spaces, making it an ideal home for those seeking an elevated lifestyle.\n\nThis property is not just a home; it is a lifestyle choice. Enjoy easy access to the vibrant beachfront, upscale restaurants, and shopping in one of Dubai's most sought-after communities. \n\nDon’t miss out on this chance to embrace opulence. Contact Amanda Pereira today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/4d392a0b-cb0e-4f29-96fa-cfdc3d7a169a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/eb19c230-d765-4f0f-a461-f1c776447005/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/938ee5a8-4a59-4161-89d9-48c607faf546/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/b0c3f804-6f9f-4c3a-ba9f-c227bfa23967/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/5c2e2e87-9bab-486f-bedc-69b2e2dbd7d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/42c111f5-e19e-4662-aafa-d2e2243cc01d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/16b49e30-ef57-4289-87b4-4d808df12e45/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T5AYNDSH9AE4NXRA9Z6WV747FG/a991c9a1-1590-4cee-809d-7bedaeedf2fa/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-T5AYNDSH9AE4NXRA9Z6WV747FG",
+    "listed_days_ago": 56,
+    "broker_license": "89858",
+    "agency_license": "584276",
+    "zone_name": "NH Collection Dubai The Palm",
+    "dld_permit": "71156721969",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2wnw18krfshimpf67jjxw8g3iytfwbiptqv9xgnlebmauzebg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -22.24,
+    "size_vs_average_pct": -40.51,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

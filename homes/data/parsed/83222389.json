@@ -1,0 +1,92 @@
+{
+  "listing_id": "83222389",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-peninsula-peninsula-one-83222389.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Peninsula One",
+  "community": "Business Bay",
+  "sub_area": "Peninsula",
+  "address_full": "Peninsula One, Peninsula, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.184694290161133,
+    "lng": 55.26614761352539
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 915,
+  "size_m2": 85.01,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-07-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Marcus Andersson",
+    "agency": "Metropolitan Premium Properties",
+    "phone": "+971586488888",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Swedish",
+      "Danish",
+      "Norwegian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Metropolitan Premium Properties is proud to present this high-floor 2-bedroom apartment in Peninsula One, Business Bay.\n\nProperty Details and Features:\n\nVacant from July 20, 2026\n\n2 Bedrooms\nSize: 915 Sq. Ft.\nSpectacular Skyline and Canal Views\nHigh Floor Unit\nUnfurnished\nOpen Kitchen Layout\nBright Living and Dining Area\nFloor-to-Ceiling Windows\nBuilt-In Wardrobes\nBalcony\nCentral Air Conditioning\n1 Covered Parking Space\nModern Interior Finishes\nExcellent Connectivity to Downtown Dubai\n\nIndoor and outdoor swimming pools\nFully equipped fitness centre\nSauna and steam rooms\nKids pool and family leisure areas\nBBQ deck on podium level\nSecure locker room facilities\nStylish residents lounge\n24/7 security and concierge services\nBasement parking access\nGrand lobby and reception area\n\nPeninsula One is a premium waterfront development in Business Bay offering a vibrant urban lifestyle surrounded by canals, retail destinations, and leisure attractions. \nThe Metropolitan Group is the leading real estate agency in the UAE. We speak 44+ languages and offer our local and international clients exceptional service, expert advice, and comprehensive property sales, purchases, and rental support.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/f519e1fe-d3c4-42dd-9bc6-221298d441de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/18925392-5012-496a-812d-16cb36f633ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/596c5612-33f8-4591-a955-48729f500e5e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/ef7a6d8a-a662-4926-adc8-011986598c92/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/f555a560-da8f-4831-9947-c9302758f0ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/23c99001-070c-40c4-85a8-23524c5c10e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/134367db-ed54-4605-aa4c-a6b567470d49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/6da5cb10-8d0c-4900-a62f-336f0e244044/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/f0a79242-6452-4e4b-a3d2-2607f2a636cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VDX4BP1SYDY7NX0EQE2XXRA4DM/a7311c6a-8618-4769-8732-36b0cd983d74/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MPR-9773",
+    "listed_days_ago": 42,
+    "broker_license": "6619",
+    "agency_license": "00000",
+    "zone_name": "Peninsula One",
+    "dld_permit": "71377798286",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": -32.92,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

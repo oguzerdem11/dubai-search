@@ -1,0 +1,87 @@
+{
+  "listing_id": "66694656",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-rimal-rimal-4-66694656.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Rimal 4",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Rimal",
+  "address_full": "Rimal 4, Rimal, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.076318740844727,
+    "lng": 55.133628845214844
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1058,
+  "size_m2": 98.29,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Louis Perrin",
+    "agency": "haus & haus",
+    "phone": "+97143025800",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Unfurnished\n1 Bedroom\nUnobstructed Beach Views  \nEasy Access To JBR\nShared Gym\nShared Pool\nSupermarkets 0.1km\nPharmacy 0.1km\nCall now for more details\nThis spacious and bright 1-bedroom apartment in Rimal 4, JBR, offers an exceptional living experience in one of Dubai’s most vibrant beachfront communities. The apartment boasts a well-designed layout with an open-plan living and dining area, maximizing space and comfort. One of its standout features is the private balcony, which provides breathtaking, unobstructed views of JBR Beach, allowing residents to enjoy stunning sunrises, mesmerizing sunsets, and the soothing sound of the waves.\n\nWith immense daylight exposure streaming through its large windows, the apartment feels airy and inviting throughout the day, creating a refreshing atmosphere. \n\nBrokers fee 5% + VAT\nSecurity deposit 5%\n\nPlease call for more information, to arrange a viewing or to make an offer.\n\nFor further details, please drop into our flagship office at the Gold & Diamond Park – or browse the incredible selection of properties we maintain at the haus & haus website.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/80f5d8e3-3baf-406f-95b5-0c1e3e55032c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/349095ad-a268-4289-8e99-5b75cdc57057/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/7c5e85ed-d97d-4c88-ae51-e53905e04da9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/2aef26c8-f39e-46a5-8e99-d6a0864afcb1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/2d8f81f4-dc0d-4d56-a1a1-bedc9b68fc7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/bbd8ce29-8229-4156-bf4c-8c3ce19f66f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/14bfa5bd-4fdc-416e-b07d-e9b3002aa407/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WMMV7Z75JNX10CX342Z6QHK2CM/d8aac0d4-841c-4aa9-a1c2-75096d7d7a63/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LOF250362",
+    "listed_days_ago": 82,
+    "broker_license": "97474",
+    "agency_license": "691087",
+    "zone_name": "Rimal 4",
+    "dld_permit": "7115443400",
+    "rera_authority": "HAUS & HAUS REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mavtn11xr5upivpykn75vyrdq8le687ss5dnsfdwscduacrpx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.03,
+    "size_vs_average_pct": -7.84,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

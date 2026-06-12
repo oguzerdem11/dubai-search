@@ -1,0 +1,18 @@
+{
+  "lat": 25.07843,
+  "lng": 55.14311,
+  "building_name": "Flash Sales| Hotel Apartment | Two bedrooms Marina View | Bills Included / No Commission",
+  "community": "Dubai",
+  "driving_km": 6.27,
+  "driving_min": 9.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.35,
+  "walking_min": 31,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.15,
+  "marina_driving_min": 7.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.54,
+  "marina_walking_min": 7,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

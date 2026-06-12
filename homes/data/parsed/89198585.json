@@ -1,0 +1,89 @@
+{
+  "listing_id": "89198585",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-murjan-murjan-1-89198585.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Murjan 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Murjan",
+  "address_full": "Murjan 1, Murjan, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.08126449584961,
+    "lng": 55.139801025390625
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1317,
+  "size_m2": 122.35,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Reggie Skinner",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Seize this incredible opportunity to own this stunning 2-bedroom apartment in the prestigious Murjan 1, Jumeirah Beach Residence,  This beautifully presented unfurnished residence offers a generous and thoughtfully designed layout, featuring spacious living and dining areas, two well-appointed bedrooms, a modern fully fitted kitchen, and an inviting private balcony showcasing breathtaking views of the Arabian Gulf and the iconic JBR beachfront.\nMurjan 1 is one of JBR's most desirable and well-maintained residential towers, perfectly positioned within this world-famous beachside community and offering residents direct access to one of Dubai's finest outdoor lifestyles.\nEnjoy outstanding building amenities including a temperature-controlled swimming pool, fully equipped gymnasium, dedicated covered parking, children's play area, and 24-hour security with concierge services. Just steps from The Walk JBR, The Beach outdoor mall, Bluewaters Island, and Dubai Marina, with exceptional dining, retail, and entertainment right at your doorstep.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/ac6bb974-c1ba-4eab-a0e9-237fd8c652f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/1ca3a48a-0700-4309-bbc0-fa89af756169/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/a1811027-66b7-400a-835c-3a533a009552/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/2e79c725-ffdf-4a05-9609-ea8b1e3f59c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/a436fea1-05e7-410e-a198-504b0c7aab3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/34b91569-98c9-4e98-8eb7-e6a09501c28c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/bd93ff94-c0ad-4f54-88c0-1ca0e14d735a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/cfbbd3d6-d26a-495f-8e67-323f93050ff7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/245ae9d5-9ca6-428e-8f64-88b70345d734/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A8MH872EAF23B3ADST3P6F6MWG/96df4bc2-3a91-49b8-93cb-00cdf4d74f1b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-216704",
+    "listed_days_ago": 28,
+    "broker_license": "96966",
+    "agency_license": "923264",
+    "zone_name": "Murjan 1",
+    "dld_permit": "7115410700",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hh091clt03twurjc82iau68t385ngeya57bxauwhigykthvur"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.56,
+    "size_vs_average_pct": -9.98,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

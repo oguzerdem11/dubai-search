@@ -1,0 +1,18 @@
+{
+  "lat": 25.1846,
+  "lng": 55.28113,
+  "building_name": "1 Bedroom Apartment | Business Bay | No commission",
+  "community": "Majestic Tower",
+  "driving_km": 27.96,
+  "driving_min": 27.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.8,
+  "walking_min": 330,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.46,
+  "marina_driving_min": 22.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.6,
+  "marina_walking_min": 314,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

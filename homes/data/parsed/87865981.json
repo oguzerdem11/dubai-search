@@ -1,0 +1,89 @@
+{
+  "listing_id": "87865981",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-rimal-rimal-1-87865981.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Rimal 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Rimal",
+  "address_full": "Rimal 1, Rimal, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.07662010192871,
+    "lng": 55.135005950927734
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1405,
+  "size_m2": 130.53,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rohan Durrani",
+    "agency": "NEWPORT HOMES",
+    "phone": "+971521932438",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Newport Homes Real Estate proudly presents this exceptional  2-bedroom apartment located in Rimal 1, Jumeirah Beach Residence,  Dubai\n\nProperty Details:\n- 2 Bedrooms\n- 3 Bathrooms\n- Size: 1405 sq. ft\n- Marina View\n- Closed kitchen with Built-in Cabinets\n- Balcony\n- Laundry room\n- 1 Parking Space\n- Walking Distance to JBR Beach and The Walk\n\nKey Highlights:\n- Swimming Pool\n- Gymnasium\n- Sauna / Health Club\n- Children's Play Area\n- 24/7 Security with CCTV\n- Concierge Services\n- Retail Shops and Restaurants\n- Pet-Friendly Building\n- Multiple Children's Play Areas\n\nThe Rimal Cluster offers conveniences such as a recording studio, internet cafes, beauty salons, a pet clinic, and a Carrefour Supermarket. It is located in a prime location on JBR Walk, within minutes' walking distance to the public beach and various entertainment venues, including a cinema, cafes, restaurants, supermarkets, pharmacies, retail outlets, and more. There is easy access to Sheikh Zayed Road, typically with minimal traffic.\n\nAt Newport Homes Real Estate, we are committed to delivering exceptional service and expert guidance. Whether you are purchasing a home or making a strategic investment, our experienced team is here to support you every step of the way. \n\nContact us today for more information or to arrange a private viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/8727bed7-3ace-49a5-a7a3-eed4447feb8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/c96b1b74-dbe5-4593-a8b6-2721b6d4bf79/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/bbffd53e-4eb3-4f7f-83cc-afb53ec02502/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/82380b57-1ae1-4133-a7ae-bb107ca21a58/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/f6dc63e9-b967-4550-8d58-7c1548f7085e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/d0647f53-7994-406e-97ba-eb015284796d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/6c4b6239-32b7-4ed8-bd3a-58b78d4fdc9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/J6C3ABAQVFEZGKYZ0TV2FZYGB4/64deb567-5ef0-43a6-b18e-cb9a5ae0274f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NPH-RHN-RIMAL1115274-2BR",
+    "listed_days_ago": 31,
+    "broker_license": "86675",
+    "agency_license": "730009",
+    "zone_name": "Rimal 1",
+    "dld_permit": "7115566200",
+    "rera_authority": "NEWPORT HOMES REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=y35c8utbxygiryvdx3z8rszt0gc5wev1ydvjamgziioybfgbp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.52,
+    "size_vs_average_pct": -3.96,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

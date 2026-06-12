@@ -1,0 +1,90 @@
+{
+  "listing_id": "99986368",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-hills-estate-park-field-park-field-tower-2-99986368.html",
+  "scraped_at": "2026-06-12T05:26:19Z",
+  "building_name": "Park Field Tower 2",
+  "community": "Dubai Hills Estate",
+  "sub_area": "Park Field",
+  "address_full": "Park Field Tower 2, Park Field, Dubai Hills Estate, Dubai",
+  "coordinates": {
+    "lat": 25.10663414001465,
+    "lng": 55.246063232421875
+  },
+  "price_aed_yearly": 112000,
+  "price_aed_monthly": 9333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 645,
+  "size_m2": 59.92,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nazneen Quayum Khan",
+    "agency": "Square Stone Properties L.L.C",
+    "phone": "+971502931261",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Gujarati"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "We are delighted to showcase this elegant one-bedroom apartment in Park Field Tower 2, ideally situated within the vibrant Dubai Hills Estate. Crafted for modern urban living, the home combines style and comfort with sleek finishes, contemporary design, and a bright open-plan layout that welcomes abundant natural light.\n\nProperty Features:\n- Generous living and dining area\n- Spacious private balcony\n- Open-concept kitchen\n- Built-in wardrobe storage\n\nCommunity Amenities:\n- Infinity and leisure swimming pools\n- Outdoor fitness facilities\n- Variety of retail and dining outlets\n\nResidents benefit from exclusive access to top-tier facilities such as a swimming pool, fully equipped gym, beautifully landscaped spaces, and seamless entry to Dubai Hills Park. Surrounded by cafes, shops, and major road links, this residence is perfect for professionals or couples seeking a stylish home in a serene, master-planned environment.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/60b5e079-10d3-41da-bba1-80fa40e2fb38/1312x894.jpg?v=29d9d8037a88b0586e2b28ec9e8d021d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/7066870b-85e3-406e-8535-6effe4e81580/1312x894.jpg?v=a724f9892ecb7cbf6c85af45088eeab8",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/03f171c7-3cd2-48bd-8135-c444a935aeed/1312x894.jpg?v=5be1a3527b6ed359319c8bee2a903235",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/da572edb-dc5d-47b5-a54a-c7bd59278e62/1312x894.jpg?v=5a4f688f64b68cad51f4d7e3f9ba691d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/198d5f0d-2508-49ce-bd2f-abd55c665df8/1312x894.jpg?v=4ed8b74b3449bb1c0c6622f49963637a",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/fd712bae-348e-459d-a4f3-90183788915d/1312x894.jpg?v=015751d954318e2ea6d80e48af11b943",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/13147d33-f983-4d79-9336-d9bf2788f1e8/1312x894.jpg?v=3f1c67aa9b581e1ddf086cadbc833c24",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2H1BVXDZ8ZQ1VPPXZJ2ANPWN50/0ecbf373-6ff6-44a9-aea0-c9b19b246538/1312x894.jpg?v=0e344971b16af5cf6987fa0433a48787"
+  ],
+  "regulatory": {
+    "reference": "SSP-NK-01-2",
+    "listed_days_ago": 3,
+    "broker_license": "90132",
+    "agency_license": "1261659",
+    "zone_name": "Park Field Tower 2",
+    "dld_permit": "71419503625",
+    "rera_authority": "SQUARE STONE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rbdr86eiovg7v3kcp1r2c01xiiauvsfo2sfkopahqowoaiecz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.27,
+    "size_vs_average_pct": -4.87,
+    "area_average_rent": 115781,
+    "area_average_size_sqft": 678
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

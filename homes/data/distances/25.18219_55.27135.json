@@ -1,0 +1,18 @@
+{
+  "lat": 25.18219,
+  "lng": 55.27135,
+  "building_name": "Millennium Binghatti Residences",
+  "community": "Business Bay",
+  "driving_km": 25.29,
+  "driving_min": 26.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.32,
+  "walking_min": 310,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.78,
+  "marina_driving_min": 21.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.12,
+  "marina_walking_min": 294,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

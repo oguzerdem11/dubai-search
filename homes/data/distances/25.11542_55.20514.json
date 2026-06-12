@@ -1,0 +1,18 @@
+{
+  "lat": 25.11542,
+  "lng": 55.20514,
+  "building_name": "SBO Tower",
+  "community": "Al Barsha",
+  "driving_km": 15.35,
+  "driving_min": 17.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 11.71,
+  "walking_min": 156,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.84,
+  "marina_driving_min": 13.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 10.51,
+  "marina_walking_min": 140,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.19635,
+  "lng": 55.28369,
+  "building_name": "Premium 2BR | Burj Khalifa View – Vida Dubai Mall",
+  "community": "Dubai",
+  "driving_km": 27.53,
+  "driving_min": 26.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.63,
+  "walking_min": 341,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.02,
+  "marina_driving_min": 22.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.43,
+  "marina_walking_min": 325,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "94000909",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-mohammed-bin-rashid-city-sobha-hartland-sobha-hartland-waves-94000909.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Sobha Hartland Waves",
+  "community": "Mohammed Bin Rashid City",
+  "sub_area": "Sobha Hartland",
+  "address_full": "Sobha Hartland Waves, Sobha Hartland, Mohammed Bin Rashid City, Dubai",
+  "coordinates": {
+    "lat": 25.17559051513672,
+    "lng": 55.30958557128906
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 626,
+  "size_m2": 58.16,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kawther Medjdoub",
+    "agency": "Golden Gateway Real Estate Brokers LLC",
+    "phone": "+97144218687",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "- 1 Bed + study\n- Semi-furnished\n- Bright open-plan living\n- Floor-to-ceiling windows\n- Burj Khalifa views\n- 626 Sq. Ft. \n\nOne-bedroom plus study apartment in Sobha Hartland Waves, offering a modern and functional layout. The apartment features a bright open-plan living and dining area, enhanced by floor-to-ceiling windows that bring in natural light and frame impressive Burj Khalifa views. \n\nThe kitchen is fitted with sleek cabinetry complementing the contemporary design. The bedroom is well sized, while the additional study provides a versatile space ideal for a home office or guest area. Offered furnished, the apartment is ready to move in. \n\nSobha Hartland is a prestigious waterfront community offering luxury residences surrounded by greenery, excellent amenities and peaceful surroundings, with easy access to Downtown, DXB Airport and Dubai Creek Harbour within 15 minutes.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/be1861d4-a1a3-4354-84d9-87b18a24fa09/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/288c6559-0669-40bf-9485-be684b6964dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/a2109b17-deb0-4d97-b3c0-a4f4e2974872/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/14367610-766e-49ff-a559-7bb28c3be12d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/9c28e868-3deb-4592-8a1c-2871ffa6f6e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/509406ee-e330-4d1e-a889-05c313a65f46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/6108c5da-7a11-4ca2-8590-da065e2c2732/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AWNQYESHZWG89K718FYVXZHGNC/6880d913-4f6e-45bf-9911-c959fc127fc7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AWsobha1br",
+    "listed_days_ago": 17,
+    "broker_license": "77792",
+    "agency_license": "608204",
+    "zone_name": "Sobha Hartland Waves",
+    "dld_permit": "71359167812",
+    "rera_authority": "GOLDEN GATEWAY REAL ESTATE BROKERS (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=can161zecodrd6knlqill00mr6kq9no2ms1ofoyfyzvypnfyq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.94,
+    "size_vs_average_pct": -16.76,
+    "area_average_rent": 107512,
+    "area_average_size_sqft": 752
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

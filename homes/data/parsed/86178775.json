@@ -1,0 +1,88 @@
+{
+  "listing_id": "86178775",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-rimal-rimal-3-86178775.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Rimal 3",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Rimal",
+  "address_full": "Rimal 3, Rimal, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.0766544342041,
+    "lng": 55.13409423828125
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1157,
+  "size_m2": 107.49,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Isobel Maria Donovan",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Betterhomes is proud to present this one (1) bedroom apartment in the popular beachfront community of Rimal, Jumeirah Beach Residence.\n\nThis low floor apartment is the larger layout spread over 1157.55 sq ft. which includes a huge open plan living/dining area that steps out on to the balcony, complete with outdoor seating. The adjoining kitchen is sizable with everything from appliances to dishware and cutlery - perfect for those who want a stress free move-in! \n\n- Marina View\n- Large Layout\n- Fully Furnished\n- Shared Gym & Pools\n- Covered Parking Space \n- Fully equipped kitchen \n\nJBR offers some of the best amenities anywhere in Dubai, as a resident of Rimal you will not only gain access to residents only communal areas, gyms and pools but you can step directly down on to JBR Walk. \n\nBetterhomes\nAddress: Marina Plaza, 19th Floor, Dubai Marina\nEmail: customercare@bhomes.com\nWebsite: www.bhomes.com.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/ed80d74c-1f9f-4012-a985-86ab0dc7fb73/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/973163a4-46e9-4e96-9833-e55a1656f35d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/08b627e2-027c-44d3-bcde-5f380d3a869c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/4aeb2d95-7bdb-4384-b215-aaf5d05ba493/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/4a0bc937-fee7-4cf9-9119-9a7b66685476/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/e0e99fc1-48a5-467d-bed2-5bc5ca099d24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/81f4df22-d0a2-4739-90c6-5ad3ebcbd60a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/dd7bac97-fbc0-4b98-8c03-39a4281693a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7QB4YVVMR6AQRZ0C0TYTPH4WWG/5ad01ed3-ef5b-4071-bd62-0a29c09a5f7a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP725377",
+    "listed_days_ago": 35,
+    "broker_license": "92634",
+    "agency_license": "223306",
+    "zone_name": "Rimal 3",
+    "dld_permit": "7123269400",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=a1o405akyrq7ak7wpq3yyowv8rry4fo5vszwhjydntxauamug"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.5,
+    "size_vs_average_pct": 0.78,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

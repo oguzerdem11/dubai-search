@@ -1,0 +1,90 @@
+{
+  "listing_id": "91797568",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-4-91797568.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Marina Diamond 4",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 4, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.080137252807617,
+    "lng": 55.145240783691406
+  },
+  "price_aed_yearly": 62000,
+  "price_aed_monthly": 5166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 674,
+  "size_m2": 62.62,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Patrick Abou diwan",
+    "agency": "UNLOCK PROPERTIES L.L.C",
+    "phone": "+971554730007",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Unlock properties LLC is proud to present the immaculate 1br in the heart of Dubai Marina:\n\nAmazing 1BR\nExcellent condition\nPerfect location\nFully equipped kitchen\n50 Meters from Metro and Tram stations\nAll facilities available \nBalcony available\nParking available\nReady to move in\nWalking distance to Marina Mall\nCommunity view\nVacant",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/53b2e0de-d28b-4eee-b5d9-807155b0ea35/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/b2f4e052-6418-4b6d-bfd8-ca790a68b41c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/d6946728-e11c-4591-9bf5-faa6a64eb3b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/9ac06923-a295-404e-823b-39385a82eba0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/c0301c41-6604-4202-8e11-2cfb90dafebf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/251e2a56-95d9-410e-80a6-cfc73596b8ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/9335c3e3-c361-4ce7-9f6e-dcb4215d7316/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/ca3e2420-5e25-448a-8626-f1d7f99052bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E3M3SGKQG6P6Q15YNQ9NRGY0RC/1508ef50-ed43-4bb0-a4a7-9825badd1b9a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "E3M3SGKQG6P6Q15YNQ9NRGY0RC",
+    "listed_days_ago": 23,
+    "broker_license": "72091",
+    "agency_license": "1377462",
+    "zone_name": "Marina Diamond 4",
+    "dld_permit": "7118232100",
+    "rera_authority": "UNLOCK PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=k9w7rumun477pk0qyreyul6yet2ozvve78b7sqlleerusszlu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.85,
+    "size_vs_average_pct": -21.26,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

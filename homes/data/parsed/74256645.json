@@ -1,0 +1,90 @@
+{
+  "listing_id": "74256645",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-sports-city-olympic-park-towers-olympic-park-3-74256645.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Olympic Park 3",
+  "community": "Dubai Sports City",
+  "sub_area": "Olympic Park Towers",
+  "address_full": "Olympic Park 3, Olympic Park Towers, Dubai Sports City, Dubai",
+  "coordinates": {
+    "lat": 25.043012619018555,
+    "lng": 55.21501922607422
+  },
+  "price_aed_yearly": 64999,
+  "price_aed_monthly": 5416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 988,
+  "size_m2": 91.79,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this spacious 1 Bedroom apartment in OLYMPIC PARK, Dubai\n\nPROPERTY SNAPSHOT:\n1 Bedroom Apartment\n2 Bathroom\nUnfurnished\nDedicated Parking\nWell Kept Unit\nBright and Clean Unit\nVacant and Ready to Move-in\n\n\nFACILITIES AND AMENITIES:\n24 Hour Security and Concierge\nSwimming Pool\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\nClose to Schools and Hospitals\nNear Entertainment & Leisure Destinations\nEasy Access to Major Roads (Al Ain Road, Emirates Road, Outer Ring Road)\n\n\nPROJECT HIGHLIGHTS:\n\nOlympic Park is a 15-storey residential building in Sports City, DubaiLand, offering residents comfort, convenience, and easy connectivity across Dubai. Construction began in September 2007 and was completed by October 2013.\n\nContact Us\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/6fe77fac-acc3-4fe7-9589-c78b4b6d3f85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/8ac4b592-2d32-4637-8639-8832e6a43aa5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/b31e67fb-d590-4e1a-9640-2695ce0258c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/becbc2d7-f094-4f03-b460-9b1592927c28/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/40ede5f3-e0ec-4abb-9c53-79d4be8c0abe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/adb75737-5b75-4a36-a1f9-d5ac35a20b64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/a33deec6-af74-4ddd-9a87-192f9a18c792/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/9c5c7c1d-9e2f-4630-a469-e7f9d8662e1b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5TTTP76Z61E5AVWMR0MTSKZVTG/83eb20b2-19f1-4807-90f8-11a3fb148ab9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5TTTP76Z61E5AVWMR0MTSKZVTG",
+    "listed_days_ago": 64,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Olympic Park 3",
+    "dld_permit": "7183746580",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=uc8mx39i3l1s4gmpgkej7csyt0cqu18x4k87dtmisdzzuxtbe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.01,
+    "size_vs_average_pct": 19.04,
+    "area_average_rent": 69153,
+    "area_average_size_sqft": 830
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

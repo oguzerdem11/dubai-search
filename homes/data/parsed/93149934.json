@@ -1,0 +1,89 @@
+{
+  "listing_id": "93149934",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-culture-village-riah-towers-93149934.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Riah Towers",
+  "community": "Culture Village",
+  "sub_area": "Culture Village",
+  "address_full": "Riah Towers, Culture Village, Dubai",
+  "coordinates": {
+    "lat": 25.224294662475586,
+    "lng": 55.340171813964844
+  },
+  "price_aed_yearly": 74999,
+  "price_aed_monthly": 6249.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 867,
+  "size_m2": 80.55,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Abbas",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Living in this Riah Towers apartment feels like stepping into a thoughtfully designed urban sanctuary. The open layout immediately welcomes you, where natural light floods through large windows, highlighting the clean lines and contemporary feel of the space. With a bedroom and two bathrooms, it’s perfectly sized for someone seeking both functionality and comfort in a compact, well-planned environment. The interior is unfurnished, offering a pristine canvas to fill with your personal style. A spacious walk-in closet provides ample storage, while built-in wardrobes in the bedroom maximize every inch of space. Central air conditioning ensures comfort year-round, and the covered parking slot eliminates the hassle of urban driving. The balcony is your private retreat—a spot to unwind, sip your morning coffee, or simply enjoy the fresh air after a long day. This property includes a suite of amenities designed for a balanced lifestyle. Take a refreshing dip in the shared pool, unwind in the children's pool, or stay active in the shared gym. The lobby in the building sets a tone of modern elegance, while security ensures peace of mind around the clock. Children can explore safely in the children's play area, and pets are welcome, making this a truly family-friendly and pet-friendly space. Located in a vibrant community, the apartment is surrounded by everyday conveniences and attractions. Nearby, you’ll find a variety of dining options from HOT & TASTE CAFE & RESTAURANT to Enigma, ensuring endless culinary adventures. Grocery stores like One Day Mini Mart and W Mart Super Market are just a short walk away.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/5f53be87-d4c4-4126-b732-8251d6f1d778/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/7d8e24d8-ebbd-46ff-b441-80d5ee288ab6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/20670ffb-0bc7-4867-8f35-3596c46ce028/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/9117b1ae-a160-4795-9ac7-27924927c73b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/cb02f70b-84d4-493d-b100-5685c701d297/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/95dc1358-896d-476e-a7b3-73e8b533ce71/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/ee57384c-40ce-447e-829a-b3f3ba71b2eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/30becf8c-6a40-45f7-b33a-a74fdeb28639/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S4XZ2R48FXX1F94D535EP1HSYR/e60aadb4-b120-4eb1-975a-0ef4118f006e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ALI-027R",
+    "listed_days_ago": 19,
+    "broker_license": "87109",
+    "agency_license": "1085801",
+    "zone_name": "Riah Towers",
+    "dld_permit": "7124257698",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=t5q56jw1pbj7ekentw71s1d9pizxbfj23zqbvtlssrmvyfeiw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -27.98,
+    "size_vs_average_pct": -8.06,
+    "area_average_rent": 104139,
+    "area_average_size_sqft": 943
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

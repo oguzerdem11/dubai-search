@@ -1,0 +1,89 @@
+{
+  "listing_id": "92276793",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vyb-92276793.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "VYB",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "VYB, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17771339416504,
+    "lng": 55.27357864379883
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 918,
+  "size_m2": 85.28,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Tejas Dalal",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy is delighted to present you with this 2 bedroom apartment in the vibrant Business Bay, located in the contemporary VYB building. \n\nApartment Specs: \n\n- Just Handed Over\n- 2 Bedrooms\n- 2 Bathrooms \n- Unfurnished\n- Best Amenities \n- Floor-to-ceiling windows\n- 10 Minutes From Burj Khalifa and Dubai Mall \n- 15 Minutes From Horizon English School\n- 5 Minutes From the Canal\n\nThis stylish apartment boasts a generous open-plan living area with floor-to-ceiling windows that bathe the space in natural light, offering a warm and inviting atmosphere. Featuring two well-appointed bedrooms, complete with ample storage, and two modern bathrooms, this home is perfect for professionals or small families seeking both comfort and convenience. Enjoy the fantastic amenities that VYB offers, including access to a state-of-the-art fitness center, relaxing pool area, and landscaped common spaces that foster a sense of community. With its prime location in Business Bay, you are just minutes away from Dubai's bustling business district, fine dining options, and premier shopping destinations. This apartment truly embodies the essence of urban living. \n\nContact Tejas Dalal today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/a6a28c60-a7dc-4f85-b5be-7d391a95759a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/df334cfc-305f-4c11-ae5d-7c290de1d766/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/9c57caec-0892-471e-bef0-e41d14468d41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/918fc612-9169-4751-af3c-6994847db8e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/dcfc8a18-d16f-45d3-b102-4e52ee7fada9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/5bb90aba-9e76-4fd5-8c59-fb4855165077/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/73aa4ba1-8c06-4986-94e8-4060b92ad7d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/ce85f844-4d0e-4526-9ead-a9412e3ba37f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XBW2VMYB0FG42A2DXDWF8ASYM8/6841b615-fc31-46a3-93a7-ea9935fdeb23/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-XBW2VMYB0FG42A2DXDWF8ASYM8",
+    "listed_days_ago": 21,
+    "broker_license": "97434",
+    "agency_license": "584276",
+    "zone_name": "VYB",
+    "dld_permit": "71524295339",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q9jpy534w2nr8batovxeph41ho5jmnh67j9kdyxttsgcnhuhz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.25,
+    "size_vs_average_pct": -32.7,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

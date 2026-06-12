@@ -1,0 +1,90 @@
+{
+  "listing_id": "16225023",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-skyz-by-danube-16225023.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Skyz by Danube",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Skyz by Danube, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.056167602539062,
+    "lng": 55.24085998535156
+  },
+  "price_aed_yearly": 69000,
+  "price_aed_monthly": 5750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 562,
+  "size_m2": 52.21,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-02-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saira Shahbaz Ali",
+    "agency": "HIGHLINE REAL ESTATE",
+    "phone": "+971581968684",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "HIGHLINE REAL ESTATE is proud to present this 1 bedroom apartment - Higher Floor - Brand New - Ready To Move In, in Skyz by Danube, located in Arjan. \n\n\nPayment Terms:\n69K Yearly Rent \n5% Deposit\n280 AED EJARI FEE\nAll utilities to be connected and paid by tenant\n\nProperty details:\n1 bedroom\n1 bathroom\nBuilt in wardrobes\nCovered parking\nBrand New\nUnfurnished\nSize: 562 sq ft. \n\nAmenities:\nSwimming pool\nGymnasium\nSauna\nKid’s playing area\n24/7 security\nHealth club\nWater bodies\nBBQ area\nJacuzzi lounge\nGazebo\nSky jogging track\nBusiness center\nLily pool with water beds\nParty hall\nBilliards room\n\n\nSKYZ BY DANUBE: This high-floor 1BHK is the perfect choice for residents looking for a clean, modern, and well-connected home in one of Arjan’s most popular new buildings. Discover comfortable living in this bright and modern 1-bedroom apartment located in the sought-after Skyz by Danube, Arjan. Positioned on a high floor, the apartment offers excellent natural light, an open layout, and a peaceful atmosphere perfect for anyone seeking privacy and convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/a4b68453-e60d-40a2-ad1c-0851a50bfd63/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/a102ce4c-34af-457c-97c9-b228287d45bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/3e9c52ea-5ee1-4294-8960-f380302c1786/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/9bb083c6-cf65-4bfc-88fb-1249d107db35/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/04bb52ed-5bfd-4429-a6d9-0048272cc149/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/a66cd10d-d5f8-4951-882d-534d6bb08612/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/e205a94a-c8d3-4dae-8145-c593c00b8967/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/db1c2b7d-b72c-46f4-9436-d366180fe56f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7CVASR335VPWNAWXRDT7KN0VM0/85faed5c-918f-448d-84cf-66e11aed4804/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7CVASR335VPWNAWXRDT7KN0VM0",
+    "listed_days_ago": 128,
+    "broker_license": "80365",
+    "agency_license": "963362",
+    "zone_name": "Skyz by Danube",
+    "dld_permit": "71382320524",
+    "rera_authority": "HIGHLINE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9936gg14pqd27b3be0wvxxxqvle7wsofazisbqqogyzhixrzf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.92,
+    "size_vs_average_pct": -30.53,
+    "area_average_rent": 79234,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "80685477",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-old-town-miska-miska-3-80685477.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Miska 3",
+  "community": "Downtown Dubai",
+  "sub_area": "Miska",
+  "address_full": "Miska 3, Miska, Old Town, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.188262939453125,
+    "lng": 55.275821685791016
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1796,
+  "size_m2": 166.85,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Zak Karim",
+    "agency": "Luxfolio Real Estate Brokers LLC",
+    "phone": "+971555038475",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Proudly presented by Luxfolio Real Estate, this vacant ground floor apartment in Miska 3 offers a rare blend of privacy and convenience in the heart of Old Town. Featuring an open-plan layout filled with natural light, the living and dining areas flow seamlessly onto a private garden, creating a unique indoor-outdoor lifestyle perfect for relaxing or entertaining.\n\nThe well-designed interior maximizes space and functionality, while the garden adds a villa-style feel within a secure community setting. Residents enjoy access to pools, gyms, and landscaped courtyards, all just moments from Downtown’s vibrant attractions. Ready for immediate move-in, this is a standout opportunity for end users and investors alike....",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/3ada7adb-9361-4fb6-8fd1-1ce31a062f2a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/843e1eef-8e4b-4883-beb8-368767a5225c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/f7f0c759-b6f3-41cf-901b-196dad6ce61a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/1add4dbc-72e8-4ca6-a38d-501c1a258e18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/ff4da0c6-d4b2-45ec-b55b-e793f807e728/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/5a97f9cc-9471-4ef7-9c8c-c8fc02efba86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/e27ffadd-cf6b-445a-9559-b7c9ed48e074/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/d92f564c-5383-4f93-83f2-c80706a9ba38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/a0acaab2-f860-48b9-bd86-1eb70f9bd7fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DCN7CPRSB1Q2J4KKWP4TAXN3R/a78b16c7-688d-42bc-a14a-0b05ef00fb81/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LXF-R-172355",
+    "listed_days_ago": 48,
+    "broker_license": "97456",
+    "agency_license": "854418",
+    "zone_name": "Miska 3",
+    "dld_permit": "7122244300",
+    "rera_authority": "LUXFOLIO REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1lkf1ns3ct6dxlq545uf8q4ju986f6zpx5mqbzepkasjkowbn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.49,
+    "size_vs_average_pct": 100.45,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

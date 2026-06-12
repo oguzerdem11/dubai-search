@@ -1,0 +1,18 @@
+{
+  "lat": 25.03772,
+  "lng": 55.22614,
+  "building_name": "Emirates Sports Hotel Apartments",
+  "community": "Dubai Sports City",
+  "driving_km": 15.49,
+  "driving_min": 17.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 484.89,
+  "walking_min": 6664,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.53,
+  "marina_driving_min": 19.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.68,
+  "marina_walking_min": 6648,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

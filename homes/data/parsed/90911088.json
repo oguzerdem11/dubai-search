@@ -1,0 +1,88 @@
+{
+  "listing_id": "90911088",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-silicon-oasis-mirage-residence-90911088.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Mirage Residence",
+  "community": "Dubai Silicon Oasis",
+  "sub_area": "Dubai Silicon Oasis",
+  "address_full": "Mirage Residence, Dubai Silicon Oasis, Dubai",
+  "coordinates": {
+    "lat": 25.12665557861328,
+    "lng": 55.402435302734375
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 815,
+  "size_m2": 75.72,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shahzaib Israr",
+    "agency": "Dream Oshan Properties",
+    "phone": "+971529588539",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Life in this elegant one-bedroom, two-bathroom apartment unfolds with a rhythm all its own. Tucked within Dubai Silicon Oasis, it presents an uncommon blend of contemporary living and everyday convenience. The thoughtful layout maximizes every inch of its 815 square feet, creating an environment where comfort and style converge effortlessly. The apartment’s design balances open spaces with intimate retreats. A luminous living area flows seamlessly into a well-appointed kitchen adorned with modern appliances, ideal for both daily meals and entertaining guests. The bedroom features built-in wardrobes and a generous walk-in closet, offering ample organization, while the en-suite bathrooms provide both luxury and practicality. Central air conditioning ensures year-round comfort, and large windows invite natural light to brighten each corner. Beyond the walls, the building’s amenities enrich everyday life. Step onto your private balcony for quiet moments overlooking the community, or gather with neighbors at the shared pool and barbecue area. A modern lobby welcomes residents, and covered parking provides secure storage for vehicles. The building’s dedicated security team maintains a peaceful atmosphere, allowing you to focus on what matters most. Dubai Silicon Oasis itself is a vibrant, thriving microcosm. Known for its affordability and family-friendly atmosphere, the community provides easy access to supermarkets, schools, and healthcare facilities. Renowned institutions such as GEMS Wellington Academy and Vernus International Primary School are just minutes away, making it ideal for families. The area’s strategic location offers swift connections to Dubai International Airport, academic hubs, and major roads, ensuring the entire city remains readily accessible. At 65,000 AED yearly, this furnished gem offers exceptional value in one of Dubai’s most dynamic neighborhoods. It’s more than a residence—it’s a gateway to a balanced, inspired",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/dfd901d3-737f-4260-8641-73e12c6f52ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/6ca1fe0f-e8a5-4c35-9d85-d59461a4d3e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/a07f7740-9112-4add-8c66-35973b46f6ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/b15e6442-5df9-4a78-ab7f-d1b2d2303105/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/fdf976b6-4b48-4fb6-b21f-27e2ed9e2bd0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CVY3G8P6JJNJ690FC8GBSXDF0/054b56bc-c6cc-4447-a1a0-2e6bc4e8aec8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6CVY3G8P6JJNJ690FC8GBSXDF0",
+    "listed_days_ago": 24,
+    "broker_license": "74408",
+    "agency_license": "1088362",
+    "zone_name": "Mirage Residence",
+    "dld_permit": "7155453390",
+    "rera_authority": "DREAM OSHAN PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dkdd6j3hc40lu076oadzqe4dgssqt4klydu8pmivcmzywjiby"
+  },
+  "market_data": {
+    "price_vs_average_pct": -2.72,
+    "size_vs_average_pct": -0.24,
+    "area_average_rent": 66817,
+    "area_average_size_sqft": 817
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

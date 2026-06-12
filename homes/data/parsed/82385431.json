@@ -1,0 +1,91 @@
+{
+  "listing_id": "82385431",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-al-majara-towers-al-majara-1-82385431.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Al Majara 1",
+  "community": "Dubai Marina",
+  "sub_area": "Al Majara Towers",
+  "address_full": "Al Majara 1, Al Majara Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.074167251586914,
+    "lng": 55.137779235839844
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 800,
+  "size_m2": 74.32,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bashir Barkat Ali",
+    "agency": "Scope Real Estate Broker",
+    "phone": "+97143467011",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Life in this 800  first-floor Dubai Marina apartment unfolds effortlessly and beautifully. From the moment you enter, you'll discover how thoughtfully every element is arranged—the uncluttered flow from the living space through the single bedroom and bathroom reveals a design that respects both form and function. This isn't just a place to stay; it's where your daily rhythm naturally embraces the rhythm of the city. Every inch of this unfurnished unit has been shaped for versatility, presenting a perfect canvas waiting for your signature style. Imagine mornings beginning with soft light spilling across the built-in wardrobes, leading you through the expansive balcony space where the neighborhood stirs to life. The open kitchen invites culinary creativity, while the central AC ensures comfort year-round. This space adapts to your life, whether it's quiet evenings in or sharing stories with friends. Though minimalist in furnishing, the property overflows with thoughtful amenities that elevate everyday living. The walk-in closet maximizes storage without sacrificing style, and the covered parking slot eases your daily transitions.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/d85d88d3-327b-4ddb-93c8-e266c4cc9174/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/7a70f01a-9f05-403c-b112-e7fd9dabce8e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/520ed16f-46c2-4d4a-aa92-571dc7d87d56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/bb8785b2-7533-412b-bdfb-36dcf4360688/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/73ae0002-dd39-4456-932f-7d2b60dd627d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/f5e15cf2-b1dc-4c01-b6f1-cc58374a97fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/5c2dd043-9fe8-4f06-b285-a50037ed91fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/80e36c06-369c-4b73-962c-2307489d2ef7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/64ec652c-1b7a-4b14-8b37-a68ed2490de4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/QWFY4SDDXMZ8JEMM7YG13RWS78/da7ed147-42bb-4d8c-b50f-300a0b48505e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BB-R-MAJAR",
+    "listed_days_ago": 44,
+    "broker_license": "69025",
+    "agency_license": "614662",
+    "zone_name": "Al Majara 1",
+    "dld_permit": "7116043100",
+    "rera_authority": "SCOPE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ehcn9km5wdluptle6puqj5xfturki0ji0fo9syvhwrcoveiyh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -6.54,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

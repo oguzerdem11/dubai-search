@@ -1,0 +1,89 @@
+{
+  "listing_id": "71503056",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-71503056.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 79900,
+  "price_aed_monthly": 6658.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 960,
+  "size_m2": 89.19,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is pleased to offer this spacious 1-bedroom apartment in Elite Residence, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n1 Bedroom Apartment\n2 Bathrooms\nFully-Furnished\nDedicated Parking\nFitted Open Kitchen\nBright and Clean Apartment\nHigh Floor Unit\nWith Balcony\nVacant\n\n\nFACILITIES AND AMENITIES:\n24 Hour Security and Concierge\nRooftop Swimming Pool\nFully Equipment Gymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\n\nElite Residence in Dubai Marina is a 91-storey residential tower completed in 2012 by Tameer Holding. One of the tallest residential buildings in Dubai, it offers over 690 units including 1- to 4-bedroom apartments and penthouses, many with sea, Marina, or Palm Jumeirah views. Located on King Salman Bin Abdulaziz Al Saud Street, it provides easy access to the beach, Marina Walk, and Sheikh Zayed Road.\n\n\nFor more information\nContact Royal Manor Real Estate",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/0f653ec9-d4f8-4dac-b642-59227a8f374d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/df76f1a2-51d3-4e9e-baa2-66074e21a0d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/7bbe1c07-05c4-46e3-8840-4cbaaa6e1e6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/d47de384-9aa3-4703-959d-495f1f011a9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/23486487-891c-42ff-be66-08d21b7aedfc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/3e01a58e-b12d-4582-b2b7-f7949b0a49c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/b96eb172-10b3-4af9-b8c8-140491c674db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/408SKXMFBX3J18D76SY95Q3P3G/fa5d78ec-37fc-4bad-8db9-6f5156813707/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "408SKXMFBX3J18D76SY95Q3P3G",
+    "listed_days_ago": 70,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148107130",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=p0xiztn5u4ogbiyvvievxo8wf96ox1d448fekxbdktrjazxrt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.22,
+    "size_vs_average_pct": 12.15,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

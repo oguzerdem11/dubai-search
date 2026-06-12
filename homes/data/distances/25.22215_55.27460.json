@@ -1,0 +1,18 @@
+{
+  "lat": 25.22215,
+  "lng": 55.2746,
+  "building_name": "Al Awadhi Res 2",
+  "community": "Al Satwa",
+  "driving_km": 28.21,
+  "driving_min": 27.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.91,
+  "walking_min": 345,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.7,
+  "marina_driving_min": 23.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.71,
+  "marina_walking_min": 329,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

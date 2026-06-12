@@ -1,0 +1,89 @@
+{
+  "listing_id": "89618735",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-c-the-palladium-89618735.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "The Palladium",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster C",
+  "address_full": "The Palladium, JLT Cluster C, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06928825378418,
+    "lng": 55.13939666748047
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1187,
+  "size_m2": 110.28,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Tamila Kiria",
+    "agency": "Vanguard Real Estate Brokers LLC",
+    "phone": "+971506554382",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "THE PALLADIUM, JLT\n2 BEDROOM\n2 BATHROOM\nWITH BALCONY\nNEAR THE METRO\n1 COVERED PARKING\nVACANT ON MAY 1\nAREA: 1187 SQ. FT.\n\n\nRENT ASKING PRICE: AED 115,000/- YEARLY\n\n\nLocated in the vibrant community of Jumeirah Lake Towers, The Palladium offers a perfect blend of comfort and convenience. This well-maintained residential tower features spacious apartments with modern layouts, large windows, and scenic community views. Residents enjoy access to premium amenities including a fully equipped gym, swimming pool, 24-hour security, and covered parking.\n\n\nRERA PERMIT No. 7127149200\nCompany name: Vanguard Real Estate Brokers LLC\nRERA Permit No. 165979\nRERA ORN: 756 \nAddress: Suite #804 The Metropolis Tower, Business Bay, Dubai \n\n\nCompany Profile: Vanguard Real Estate Brokers is a well-experienced and well-respected name in the field of real estate brokerage established on 02 January 2007. Vanguard had stood the test of the recent global economic downturn and had now emerged to be one of the leading real estate brokers in the UAE. From the time of establishment, we have adhered to the principles of credibility and have abide by the RERA laws and standards. We are competent to address all queries and professionally assist clients with a wide range of support to cooperates, business and Individuals real estate services. We are committed always to move forward and expand activities to meet the requirements of our valued clients.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/b46d9d4c-9c17-4603-a7ed-9f8af4677fb0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/7272efdd-3680-4856-9613-64d9d8cae240/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/028c0520-6f44-411e-a915-f684a6d969f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/e78dd20c-a905-4957-9a06-df89a1f69501/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/8ee89c9d-840b-44e5-8e48-7577d332f12c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/1f5952d7-cc69-427f-a405-69412e43de87/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/92090f5c-c4a2-4f16-bcf2-72e6e053af68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/54ZT0GTQ29HJJGRH2T65N9268M/d4d47dd6-59c2-4638-ba05-d8d62c67213d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "vanguard_2026202",
+    "listed_days_ago": 27,
+    "broker_license": "67846",
+    "agency_license": "589848",
+    "zone_name": "The Palladium",
+    "dld_permit": "7127149200",
+    "rera_authority": "VANGUARD REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gmrbz0oj0m0mrqkeyt6y4129h4zrlt8bwncczjteosjgsqcgg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.26,
+    "size_vs_average_pct": -13.48,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

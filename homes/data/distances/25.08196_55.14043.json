@@ -1,0 +1,18 @@
+{
+  "lat": 25.08196,
+  "lng": 55.14043,
+  "building_name": "Furnished | Lower Marina Views | Vacant Now",
+  "community": "Murjan 6",
+  "driving_km": 5.99,
+  "driving_min": 8.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.88,
+  "walking_min": 38,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.42,
+  "marina_driving_min": 8.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.92,
+  "marina_walking_min": 12,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

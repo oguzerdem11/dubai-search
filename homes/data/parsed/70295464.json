@@ -1,0 +1,87 @@
+{
+  "listing_id": "70295464",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-time-place-tower-70295464.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Time Place Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Time Place Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.0804443359375,
+    "lng": 55.144317626953125
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 850,
+  "size_m2": 78.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal manor Real Estate LLC proudly presents this luxurious and 1- Bedroom apartment in Time Place Tower, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathroom\nMid Floor\nFully-furnished\nBalcony\nVacant and Ready to Move In\n\n\nFACILITIES AND AMENITIES:\n\nRooftop Infinity Pool and Multiple Swimming Pools\nFully Equipped Gymnasium\nSauna and Jacuzzi (Separate for Men & Women)\nChildren’s Play Areas (Indoor, Outdoor & Splash Park)\nGames and Leisure Area\n24-Hour Security and CCTV Monitoring\nConcierge and Valet Services\nHigh-Speed Elevators\nCovered Parking and Visitor Parking\nGround-Floor Retail and Dining Outlets\n\n\nPROJECT HIGHLIGHTS:\n\nTime Place is a 35-storey residential building in Dubai Marina, Dubai. Construction began in 2004 and was completed by February 2018. The development contains a total of 289 units. Time Place comprises a mix of one- , two- and three-bedroom apartments as well as four penthouses and six villas.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/eedfd5dd-6a9d-4ac0-bef3-7539e9413f01/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/f071936a-4f54-4b75-97f7-6fc74ae5861c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/89cd3e62-a911-4fdc-af9f-aed438e96af5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/7de93913-750f-4fbd-ba15-049a5c6a7299/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/0fa9c2ba-28c2-4a43-97ca-579c7f2efa0c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3QN2A3AP0AVW98HR90BJHFYJR8/c283d35b-1862-4b4a-b4f3-017964b62d29/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3QN2A3AP0AVW98HR90BJHFYJR8",
+    "listed_days_ago": 73,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Time Place Tower",
+    "dld_permit": "7123765400",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=f8bpifzbbkf0k3tcuarzrgjqlcsghw3ja52pqbplwermkvqfb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -0.7,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

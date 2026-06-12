@@ -1,0 +1,90 @@
+{
+  "listing_id": "96115915",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-motor-city-claverton-house-claverton-house-2-96115915.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Claverton House 2",
+  "community": "Motor City",
+  "sub_area": "Claverton House",
+  "address_full": "Claverton House 2, Claverton House, Motor City, Dubai",
+  "coordinates": {
+    "lat": 25.043678283691406,
+    "lng": 55.24502944946289
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1053,
+  "size_m2": 97.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aman Mohammed",
+    "agency": "Pleasant Real Estate Brokers",
+    "phone": "+971558006373",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Spacious 1 bedroom fully maintained apartment on GROUND floor with community view in claverton house.\n\nAmenities:\n- Schools and Nurseries\n- Community Parks\n- Cycling and Jogging Tracks\n- Shared Swimming Pools\n- Shared Gymnasiums\n- Children's Play Areas\n- Cafes and restaurants\n- Pharmacies and hospitals\n- Retail Outlets including Supermarkets.\n\nClaverton House is one of the hottest communities that offering a unique lifestyle to its residents. Located in Motor city master community which featuring Business Park, Green Community Motor City, Dubai Auto-drome and F1-X Themed Park, Motor city is a place where it's all happening.\n\nInspired by the classic architectural style of an English spa town, Motor City is set in landscaped parks with beautifully constructed crescent shaped streets, walkways, and central piazzas. Uptown Motor city has everything you require for a complete life, and much more.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/d41147fe-82cc-4fb9-850e-26f8108d51eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/e45a026b-6bba-43ad-b3e8-d57805028a98/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/2d6fadac-580d-4cb2-b7e1-72094517fe50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/a52d8eda-5e7d-47fd-9b9f-9f8e11c1fdde/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/1adf0fe2-8a79-4c8a-8b6f-1626090e8f7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/0c5abdbd-6631-4de2-a51c-90d029f653b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/83105ed1-9065-4df3-bd27-3e72b72790e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/3f38b55c-d65c-4433-8a5b-1105f2d05c6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/d970eb1c-dddd-4396-8c49-dd24e913ac2e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WWCS6XVTKAT9PK53B9AEEBB0PR/6799b03e-290d-451f-8e6b-a45a72722580/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PRB-R-9676",
+    "listed_days_ago": 12,
+    "broker_license": "48479",
+    "agency_license": "665185",
+    "zone_name": "Claverton House 2",
+    "dld_permit": "7122826700",
+    "rera_authority": "PLEASANT REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=aath1b7art4253f0s6o7etfjlwk0tfx4y3r9zsfjaszsrbnce"
+  },
+  "market_data": {
+    "price_vs_average_pct": -7.44,
+    "size_vs_average_pct": -4.96,
+    "area_average_rent": 81031,
+    "area_average_size_sqft": 1108
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

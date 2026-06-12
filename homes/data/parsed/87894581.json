@@ -1,0 +1,89 @@
+{
+  "listing_id": "87894581",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-international-city-england-cluster-building-y18-87894581.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Building Y18",
+  "community": "International City",
+  "sub_area": "England Cluster",
+  "address_full": "Building Y18, England Cluster, International City, Dubai",
+  "coordinates": {
+    "lat": 25.172237396240234,
+    "lng": 55.401512145996094
+  },
+  "price_aed_yearly": 50000,
+  "price_aed_monthly": 4166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1033,
+  "size_m2": 95.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Umair Ahmed",
+    "agency": "BLACK ARROW REALESTAT BROKERS",
+    "phone": "+97143623775",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Black Arrow Real Estate is pleased to present this fully furnished 1-bedroom apartment located in England Cluster, International City.\n\nProperty Details\nSpacious 1 Bedroom\nBathroom\n1,033.34 Sq. Ft.\nReady to Move In\nBright living and dining area\nFunctional and practical layout\nBuilding & Location Benefits\nEasy access to main roads and public transportation\nClose to Dragon Mart\nNear supermarkets, restaurants, and daily essentials\nFamily-friendly and well-connected community\nPet Friendly\n\n\nCommunity Details: International City is renowned for its diverse community, lush green spaces, and family-friendly environment. Access world-class facilities, parks, and retail options at your doorstep, making it a prime choice for residents.\n\nDon’t miss out on this fantastic opportunity! Contact Black Arrow Real Estate today to arrange your private viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/2cdc984b-94a1-4405-8ed6-6b7d6d911051/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/7efd7adf-4bc5-4e08-aad5-69c3e5a62ff5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/09093f93-79a7-46c2-ad64-8e95016e209a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/d6a70b85-9a49-4182-9aa6-b2e2c6da010e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/8d2243a1-ad02-41ef-8380-cee87cdc0ab6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/d568c21e-0bfc-4080-adfd-53a78bbaab1d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/3ff87153-c4e2-4d82-bbc1-3fe408f79e1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9BVHC3XQAYJF662C3J6DGYCYER/a42010b2-e5e7-43db-99fa-e642d05521d3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "UA-1BR-ENGLANDCLUSTER",
+    "listed_days_ago": 31,
+    "broker_license": "65792",
+    "agency_license": "578607",
+    "zone_name": "Building Y18",
+    "dld_permit": "7116248900",
+    "rera_authority": "BLACK ARROW REALESTAT BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0271v3knp14zy5xmwyuvuhlyveqich2r48hfvwjgxnewfbwqb"
+  },
+  "market_data": {
+    "price_vs_average_pct": 0.48,
+    "size_vs_average_pct": 38.66,
+    "area_average_rent": 49761,
+    "area_average_size_sqft": 745
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

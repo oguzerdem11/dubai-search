@@ -1,0 +1,90 @@
+{
+  "listing_id": "67835768",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-1-67835768.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Shams 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 1, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072572708129883,
+    "lng": 55.13100814819336
+  },
+  "price_aed_yearly": 138000,
+  "price_aed_monthly": 11500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1375,
+  "size_m2": 127.74,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-01-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Olena Bytsyna",
+    "agency": "Metropolitan Premium Properties",
+    "phone": "+971586488888",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Metropolitan Premium Properties is proud to present this stunning 2-bedroom apartment in Shams 1, Jumeirah Beach Residence (JBR).\n\nFeatures:\nBedrooms: 2\nSize: 1,375 Sqft\nAmenities:\nSpacious living and dining areas\nModern open-plan kitchen\nBuilt-in wardrobes\nEn-suite bathrooms\nBalcony access\nCentral air-conditioning\nCovered parking\n24-hour security and concierge service\n\nBuilding Amenities:\nLarge outdoor swimming pool\nFully equipped fitness center\nChildren's play area\n\nShams 1 is one of the sought-after residential towers in the vibrant Jumeirah Beach Residence (JBR) community. The tower offers residents easy access to a variety of leisure, dining, and retail facilities, all within a short stroll to the beachfront.\n\nThe Metropolitan Group is the leading real estate agency in the UAE. We speak 44+ languages and offer our local and international clients exceptional service, expert advice, and comprehensive property sales, purchases, and rental support.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/45b5727c-c043-46c0-a859-845397ffed6b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/327efb14-e4b9-44ae-ab4e-3c4503a570c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/dc87548c-4087-43d0-90f4-80817e7ac42c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/60172f12-dbdc-4f15-af09-e2481730e8b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/5ad51928-efc5-49b1-959e-fb9150a14631/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/0cbcb173-544a-4785-a32a-fe938190b07a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/fcbd2d19-a69f-4014-a56f-d0f798cee852/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/c2b9f947-7638-47a5-b9f8-ecd553fae554/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/27426347-5f95-42bd-9828-a1152ce8f3b7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ANB92Y8CZTS6TQ41DCZPHXDWJC/b072cad8-88a1-4496-a8ee-88ed2fbb3e3c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MPRP-13297",
+    "listed_days_ago": 79,
+    "broker_license": "30324",
+    "agency_license": "679325",
+    "zone_name": "Shams 1",
+    "dld_permit": "7116168900",
+    "rera_authority": "METROPOLITAN PREMIUM PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rda43vf7q4z0nxmb48yzidci4gev97354h2brkhivxzcrvgrb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -31.6,
+    "size_vs_average_pct": -6.02,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

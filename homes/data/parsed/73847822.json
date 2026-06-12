@@ -1,0 +1,86 @@
+{
+  "listing_id": "73847822",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-the-residence-by-prestige-one-73847822.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "The Residence By Prestige One",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "The Residence By Prestige One, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.052438735961914,
+    "lng": 55.216835021972656
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1319,
+  "size_m2": 122.54,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 4.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sohad Sallam",
+    "agency": "EMI WORLDWIDE REAL ESTATE",
+    "phone": "+971504425665",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "EMI Worldwide Real Estate is pleased to present this brand-new 2-bedroom apartment with maid’s room for rent in The Residence by Prestige One, JVC.\n\nProperty Details:\n\n2 Bedrooms + Maid’s Room\n\nUnfurnished\n\nBrand new\n\nSpacious layout\n\nPowder room\n\nPrivate balcony\n\nDedicated parking space\n\nPrime location\n\nReady to move in\n\n\nAbout The Residence by Prestige One:\nThe Residence is a modern residential development offering contemporary design, high-quality finishes, and well-planned layouts. Residents enjoy premium amenities including a swimming pool, fully equipped gym, landscaped areas, children’s play zones, and 24/7 security.\n\nLocation – Jumeirah Village Circle (JVC):\nJVC is a vibrant and family-friendly community known for its parks, schools, and retail options. The area offers easy access to major roads and is surrounded by supermarkets, cafés, and everyday conveniences, making it ideal for families and professionals.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/dcc9e525-135b-4168-a740-b27fa9ab7f6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/280364a6-c4b0-4f05-b1ca-ecceb43f96d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/9cc97938-a3aa-4643-b382-c9dd3b2b0663/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/74e4099d-311d-418f-9e2e-f084178eca9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/aba42290-6b18-4405-a11e-063ad37ea48e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5V3ZCMQPP3Y3P3BA66BDY8DVGC/6b896330-e963-4f97-8ec9-f391ae69e391/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SOHAD-TRBP-R-2BR",
+    "listed_days_ago": 65,
+    "broker_license": "76399",
+    "agency_license": "1235690",
+    "zone_name": "The Residence By Prestige One",
+    "dld_permit": "71520129951",
+    "rera_authority": "EMI WORLDWIDE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=r7rquobh7pgfb89rr0qiugyw2h9t9x9wxvb8epgqoolvprexm"
+  },
+  "market_data": {
+    "price_vs_average_pct": 37.98,
+    "size_vs_average_pct": -1.64,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

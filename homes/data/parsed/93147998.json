@@ -1,0 +1,92 @@
+{
+  "listing_id": "93147998",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-south-dubai-world-central-residential-district-celestia-93147998.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Celestia",
+  "community": "Dubai South (Dubai World Central)",
+  "sub_area": "Residential District",
+  "address_full": "Celestia, Residential District, Dubai South (Dubai World Central), Dubai",
+  "coordinates": {
+    "lat": 24.947872161865234,
+    "lng": 55.203250885009766
+  },
+  "price_aed_yearly": 79999,
+  "price_aed_monthly": 6666.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1111,
+  "size_m2": 103.22,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abu Nidal",
+    "agency": "H&S Real Estate",
+    "phone": "+97143639980",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "The Apartment for Rent Features:\n* 2 Bedrooms\n* Fully Furnished Apartment\n* Spacious Living Room\n* Built up 1,111.48 sq ft\n* Built in Wardrobes\n* Pet friendly Building\n* Covered Parking\n\nAmenities and Facilities:\n- Large, shared swimming pool\n- Shaded kids play area\n- Kids pool\n- Fully fitted gym with the latest equipment\n- Dedicated retail facilities\n-24 Hour Pharmacy and supermarket in the community\n\nLocation Details:\n- 35 mins to Dubai Mall\n- 35 mins to Business Bay\n- 15 mins to EXPO\n- 25 mins to Mall of the Emirates\n- 15 mins to AL Maktoum Airport\n- Surrounded by multiple retail, food and entertainment facil",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/b5df9d04-46d3-4b96-a61f-434a91d993e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/b0bb06bb-63a4-4bb6-bc22-5ea2e8f6165b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/496c9644-d670-4225-b4df-aaa1fd573d8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/3d9fd29d-18d1-4989-a9aa-1e5c7bb637fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/d02afeef-6da3-4562-965d-3a1aa0295a57/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/c8722b88-33a4-4330-b843-3f74bb8fa8be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/bfc43592-2bbc-4748-b260-880568d62115/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/d24be058-4ef8-4435-b7c8-6669ffe09ecc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/94fc7c61-4622-4c27-a583-6afc3bdb4f24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W8P03M2X5DWD6SAK8SMNHC2C0/7507e8c8-975e-4c34-86db-1421c516a84b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "nidalr1",
+    "listed_days_ago": 19,
+    "broker_license": "97091",
+    "agency_license": "680301",
+    "zone_name": "Celestia",
+    "dld_permit": "7117635385",
+    "rera_authority": "H&S REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cw6wr590qbgquyfnn13keyt3rv2jcemhkdb2kojqwhwloozsi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.49,
+    "size_vs_average_pct": 1,
+    "area_average_rent": 82888,
+    "area_average_size_sqft": 1100
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "88777634",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-crown-88777634.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Marina Crown",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Crown, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090208053588867,
+    "lng": 55.148292541503906
+  },
+  "price_aed_yearly": 117000,
+  "price_aed_monthly": 9750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1347,
+  "size_m2": 125.14,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Hammad Humanyon Sheikh",
+    "agency": "MUHAMMAD HUMANYON REAL ESTATE BROKER",
+    "phone": "+971501234567",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover the epitome of spacious living with our stunning studio apartment which offers an oasis of comfort and style, perfect for families seeking ample space.\n\nFlat Highlights: \n\n2Bedrooms \nBath\nLIving room\nKitchen \nBathroom\nCabinet \n\n1 Allocated Car Parking\nPark View\n\nAmenities:\n\nGym\nSwimming pool\nSauna Bath\n\nAgency Description:\n\nMHREB (Muhammad Humanyon Real Estate Brokers) is a market's leading real estate brokerage, expert in Residential and Commercial properties. MHREB is founded by some of the most passionate and creative individuals in the real estate business, catering the international and local clients who are interested in buying, selling, leasing or investing in both Residential and Commercial properties. Our expert team understands the business of the Residential and Commercial real estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/b05b0d79-0272-494b-b287-f58016ffe4f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/1e5df8a5-18ef-411d-a5e3-e90236f67a4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/8776fede-c550-4765-9b7f-b26be7014b53/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/e9ecbe0e-6bba-42f2-9af7-092f08aad791/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/adbc37d2-d3db-4e1e-93cc-4be85f1835c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8DP3RDXAA0T0BRDAM9KSR4W200/8127b21e-945e-497e-8276-30a44465a628/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MH-1V",
+    "listed_days_ago": 29,
+    "broker_license": "53409",
+    "agency_license": "1055700",
+    "zone_name": "Marina Crown",
+    "dld_permit": "7115533900",
+    "rera_authority": "MUHAMMAD HUMANYON REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8oem2p2bh9ufkl6ve1hy6zmh870ww1zz2b1ipseyqflkpwykj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -31.47,
+    "size_vs_average_pct": -3.02,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

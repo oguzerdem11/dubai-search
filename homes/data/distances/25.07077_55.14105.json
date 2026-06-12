@@ -1,0 +1,18 @@
+{
+  "lat": 25.07077,
+  "lng": 55.14105,
+  "building_name": "Huge Balcony | Fully Upgraded Furnished | Opposite To DMCC Metro Station",
+  "community": "Lake City Tower",
+  "driving_km": 4.28,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.91,
+  "walking_min": 12,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.89,
+  "marina_driving_min": 10.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.42,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "86191759",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-6-86191759.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Bahar 6",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 6, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.078510284423828,
+    "lng": 55.13628387451172
+  },
+  "price_aed_yearly": 75998,
+  "price_aed_monthly": 6333.17,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 780,
+  "size_m2": 72.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Danyal Khan",
+    "agency": "Royal Home Real Estate",
+    "phone": "+971564043138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover an exceptional opportunity to acquire a remarkable one-bedroom apartment in the prestigious Bahar 6 of Jumeirah Beach Residence (JBR). This modern apartment spans an impressive 780 square feet, offering a canvas for a luxurious coastal lifestyle. Unfurnished, it presents the perfect blank slate for those desiring to curate their own elegant living space at one of Dubai's most sought-after addresses.\n\nProperty Features:\n* Bright, spacious layout with natural light\n* Modern kitchen with premium cabinetry\n* Two well-appointed bathrooms\n* Stunning views of the iconic JBR skyline\n* Access to exclusive resident amenities, including a swimming pool and state-of-the-art gym\n* 24-hour concierge and security services\n\nLocation Benefits:\nThe apartment is ideally situated in JBR, providing effortless access to exquisite dining, shopping, and beachfront leisure activities. This neighborhood epitomizes vibrant urban living while offering a tranquil escape just steps from the shore. Proximity to the Dubai Tram and major roadways ensures seamless connectivity to the rest of the city.\n\nInvestment-Focused Benefits:\nWith high rental demand in the area and a firm occupancy rate, this property promises strong financial returns. JBR is recognized for its location with remarkable potential for capital appreciation and market growth. Ideal for both investors looking for income generation opportunities and end-users seeking a stylish home, this apartment truly represents a wise addition to any portfolio. Take advantage of this vacant property on transfer, providing immediate ROI potential without delay.\n\nAct now to secure this prime investment opportunity in the heart of Dubai's premium real estate market!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/412bf0bb-9552-4cb6-b6b9-56b182b46861/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/6eb7ee6e-dd49-44d0-acb7-a8427c124adc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/ba54f27d-6fac-4a95-aeb1-e8fce801390d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/7204e9ad-7d5d-4bf7-87d3-f7c92b77c620/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/5f137f45-997f-4baa-9734-a1f7faee6019/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/46ee3a9a-eeb7-4326-a5c8-393531bc3b3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/6f5b6da1-4d54-413e-9d72-338819a74ea8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E8TES7CNMKB3XFW0HW4D09Q67W/50733d1a-9172-49a7-9cf9-8fc9b2d90b37/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-63459005",
+    "listed_days_ago": 35,
+    "broker_license": "76250",
+    "agency_license": "644917",
+    "zone_name": "Bahar 6",
+    "dld_permit": "7116121800",
+    "rera_authority": "ROYAL HOME REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zjl3h451l6n0lv3tc7spzkjcmayp55gbyy5yjuyewystbwdov"
+  },
+  "market_data": {
+    "price_vs_average_pct": -46.61,
+    "size_vs_average_pct": -31.58,
+    "area_average_rent": 142346,
+    "area_average_size_sqft": 1140
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "listing_id": "94015361",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-the-torch-94015361.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "The Torch",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "The Torch, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.087751388549805,
+    "lng": 55.14762878417969
+  },
+  "price_aed_yearly": 81999,
+  "price_aed_monthly": 6833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 978,
+  "size_m2": 90.86,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": true,
+  "available_from": "2026-02-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Saqib",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "High Floor 1 Bedroom Apartment | Ready to Move | Prime Dubai Marina\n\nRoyal Place Real Estate proudly presents this spacious and well-maintained 1-bedroom apartment in the iconic Torch Tower, located in the heart of Dubai Marina.\n\nProperty Details:\n1 Bedroom\n2 Bathrooms\nSize: 978 sq. ft.\nChiller Free\nHigh Floor\nKitchen Appliances Included\nBalcony with City/Partial Marina Views\nUnfurnished\n1 Covered Parking\nBuilding Amenities:\nFully Equipped Gym\nTemperature-Controlled Swimming Pool\n24/7 Security and Concierge\nHigh-Speed Elevators\nLocation Highlights:\nWalking distance to Marina Walk\nVery close to the Tram Station\nEasy access to Sheikh Zayed Road\nSurrounded by restaurants, cafes, and supermarkets\n\nFlexible Payment Options (Multiple Cheques Possible)\n\nThis apartment is ideal for individuals or couples seeking comfort, space, and convenience in one of Dubai Marina’s most well-connected towers.\n\nRoyal Place Real Estate is committed to delivering exceptional service and helping you find the perfect home.\n\nFor more information or to arrange a viewing, contact us today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/195c186f-4be9-4a69-bb18-24226b2850ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/422fedc6-f04f-42f5-a069-da3ebbc2a65e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/c414d44f-ce77-4f78-af67-92ecf11e7526/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/8591ed3f-3196-4c21-ba8c-40d3e11eee33/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/f2ad4781-4f5f-400f-86fc-3feb9d4cdcf8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/fac02bf6-e708-4bf9-b77e-a0b6e23d248b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/d724d194-6eb0-49c1-9e35-974ec125ec9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/d92de5cb-8e13-4596-8221-c2d91ffcd225/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/10D5120DR787GJPNBGQ69WR1EG/6f30abeb-0e87-4ae9-83a5-5b2d49e9fdb0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SA-R-Torch-1281",
+    "listed_days_ago": 17,
+    "broker_license": "57466",
+    "agency_license": "1085801",
+    "zone_name": "The Torch",
+    "dld_permit": "7130326200",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=n7zqj68h5owalomvhv3m7i4b4m1cdt1ymp7pnqlgghvwocasn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.38,
+    "size_vs_average_pct": 14.25,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

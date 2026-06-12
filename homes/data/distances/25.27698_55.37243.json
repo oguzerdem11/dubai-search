@@ -1,0 +1,18 @@
+{
+  "lat": 25.27698,
+  "lng": 55.37243,
+  "building_name": "Al Qusais 1",
+  "community": "Al Qusais",
+  "driving_km": 39.3,
+  "driving_min": 36.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 41.27,
+  "walking_min": 550,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 34.79,
+  "marina_driving_min": 32.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 40.07,
+  "marina_walking_min": 534,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

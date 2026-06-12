@@ -1,0 +1,18 @@
+{
+  "lat": 25.20753,
+  "lng": 55.27798,
+  "building_name": "Index Tower",
+  "community": "DIFC",
+  "driving_km": 26.24,
+  "driving_min": 25.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.89,
+  "walking_min": 344,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.73,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.69,
+  "marina_walking_min": 328,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

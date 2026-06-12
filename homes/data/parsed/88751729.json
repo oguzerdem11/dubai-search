@@ -1,0 +1,88 @@
+{
+  "listing_id": "88751729",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-studio-one-88751729.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Studio One",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Studio One, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.068933486938477,
+    "lng": 55.128814697265625
+  },
+  "price_aed_yearly": 77999,
+  "price_aed_monthly": 6499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 592,
+  "size_m2": 55.0,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jitesh Kumar",
+    "agency": "Emerald Estates Properties L.L.C",
+    "phone": "+971559566033",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Situated on a high floor, this bright and well-maintained home features a modern layout with a closed kitchen, generous living space, and a private balcony. The apartment is vacant and ready to move in, making it an excellent choice for those seeking comfort and convenience in a prime waterfront location.\n\nRent - AED 79K/ 1 Cheque\nProperty Snapshot\n\nOne Bedroom Apartment\nFully Furnished\nDedicated Parking\nFitted Closed Kitchen\nBright and Well-Maintained\nHigh Floor Unit\nPrivate Balcony\nVacant and Ready to Move In\n\nFacilities and Amenities\n\n24-Hour Security and Concierge\nRooftop Swimming Pool\nFully Equipped Gymnasium\nHigh-Speed Elevators\nRetail Outlets\nRestaurants within the Building\nDirect Access to Marina Walk\n\nCommunity Highlights\n\nDubai Marina offers a vibrant waterfront lifestyle, with easy access to scenic promenades, world-class dining, and premium retail destinations. Known for its iconic skyline and dynamic atmosphere, the area is also conveniently located near Jumeirah Beach Residence and Dubai Media City.\n\nThis apartment is ideal for individuals or couples looking to enjoy a well-connected and lively community in one of Dubai’s most sought-after neighborhoods.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/5bd85e14-d9a7-48fa-b4ca-24f0a4a4f58b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/8ae73c9d-995b-40d2-8d0a-b81aa8354d00/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/3aa34a50-82af-43b6-a83e-f8da85bc43bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/de0104bc-adc7-4237-8fb3-c05f75083a55/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/7cc16962-2038-495f-9917-a647f85c2feb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/f1044be8-eb8e-4d4b-a36f-b1bab937ea80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/4c549022-0343-4305-aaa0-0c01d70ca15e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/08TS3S3R4CVCE4NWHSKXA8S3K8/85ce3071-8a39-4635-be6c-969889724f17/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Emerald-StudioOne-Divine-R0001",
+    "listed_days_ago": 29,
+    "broker_license": "62861",
+    "agency_license": "1232762",
+    "zone_name": "Studio One",
+    "dld_permit": "7135731762",
+    "rera_authority": "EMERALD ESTATES PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ylvi813933lz31g09zxw00wsblqy4cxtrlfzozbxkdvbatxcb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -31.88,
+    "size_vs_average_pct": -30.84,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

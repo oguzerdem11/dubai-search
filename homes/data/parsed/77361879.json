@@ -1,0 +1,89 @@
+{
+  "listing_id": "77361879",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-damac-towers-by-paramount-tower-b-77361879.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Tower B",
+  "community": "Business Bay",
+  "sub_area": "Damac Towers by Paramount",
+  "address_full": "Tower B, Damac Towers by Paramount, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186023712158203,
+    "lng": 55.291717529296875
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1514,
+  "size_m2": 140.66,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Afroditi Drakou",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Afroditi from White & Co proudly presents this bright and spacious fully furnished 2-bedroom apartment in Paramount Tower B, offering a perfect blend of luxury and comfort in the heart of Business Bay.\n\nThe apartment features a stylish open-plan living and dining area with floor-to-ceiling windows, filling the space with natural light. Both bedrooms are generously sized, including a walk-in closet, and are complemented by three very well-maintained modern bathrooms with spacious baths.\n\nThe property also offers a sleek fully equipped kitchen, elegant furnishings, and a large private balcony with truly amazing panoramic views, perfect for relaxing or entertaining guests in style.\n\nResidents enjoy access to premium amenities including a  gym, swimming pool, luxury spa, and 24/7 concierge service, creating a true five-star living experience in a prime central location.\n\nContact Afroditi today to arrange your private viewing and secure this exceptional home.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/74189fed-0ab2-4984-9bf2-58fbc5b4c4d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/c5819a1d-004e-422d-bf0d-d775d9643876/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/d964630e-8297-48f6-b820-1ea54e7cea24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/6da4966c-f3b1-48f4-b886-0c983f26381e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/2f082cf2-d6c9-4379-8fed-facf178054c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/ce346ee1-3988-4732-9f4c-1ac638df9766/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/965872c8-9c3a-4f82-93f8-a2057209b083/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/9ecdba68-c7d8-44fb-8831-234ded90865c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/9f207b8c-7cd6-4355-95bd-8289bd21a8ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RYJ3M1SXWBH79MGEFV3SHHKHZG/20695470-6159-4b60-ac42-b382b4fcc928/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-210645",
+    "listed_days_ago": 57,
+    "broker_license": "95738",
+    "agency_license": "923264",
+    "zone_name": "Tower B",
+    "dld_permit": "7117445109",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=u4kv9kr090j2bmaaweytszkw65x8h052w0mynyfuethcbnjjf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": 11,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

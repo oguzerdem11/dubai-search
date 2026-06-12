@@ -1,0 +1,89 @@
+{
+  "listing_id": "90910012",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-bur-dubai-umm-hurair-umm-hurair-1-90910012.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Umm Hurair 1",
+  "community": "Bur Dubai",
+  "sub_area": "Umm Hurair",
+  "address_full": "Umm Hurair 1, Umm Hurair, Bur Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.255756378173828,
+    "lng": 55.307437896728516
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 753,
+  "size_m2": 69.96,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hasnain Gul",
+    "agency": "BAIT AL SAHER PROPERTIES",
+    "phone": "+971525960659",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Bur Dubai’s timeless atmosphere wraps around this inviting 1-bedroom apartment, offering a peaceful retreat from the city’s modern pulse. The space unfolds across 753 sqft, designed for comfort with built-in wardrobes and central air conditioning that keeps the air refreshingly cool year-round. Wide doorways flow seamlessly between rooms, creating an open layout where natural light bathes the walls throughout the day. The kitchen and living areas share a contemporary design that balances functionality and style, ready for you to shape into your own personal sanctuary. Two bathrooms provide convenience for both residents and guests, while the apartment’s Unfurnished nature presents the perfect canvas to infuse your unique style and favorite furnishings. Floor-to-ceiling windows frame views of the building’s tranquil lobby and add an airy feel to everyday living. Residents benefit from a full suite of modern conveniences including a secure covered parking space and 24/7 concierge service. Medical needs are met by facilities including Toothsmiths Dental Centre and Flamingo Skin General Dental Clinic. This area blends heritage charm with contemporary living – where every day feels like a journey through Dubai’s layered past and dynamic present. The annual rent of 78,000 AED offers exceptional value in one of the emirate’s most character-rich neighborhoods, presented across four easy cheques. This apartment awaits someone ready to make their mark on a space steeped in tradition yet poised for modern living.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/b1932b13-784d-4041-8302-20bbecfec799/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/b383f28a-27b0-4494-ac6b-d7b41f13a91a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/130f822c-fe94-4c10-b742-b441bf7e4059/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/7a9dd007-6408-40ca-a613-51d3ffcfdcf3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/6d7257d1-4232-4b90-a5a9-88ee67ad5810/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/de6cd072-3566-45e1-81b0-693fe79042d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/cf06b84e-c439-4e8a-8f03-58ee49f1793d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D5SYQ4Q1JWPASCDJ978RZX3PSM/601a53d2-7756-4b56-8319-0f86489bbe4d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "D5cornicheX3PSM",
+    "listed_days_ago": 24,
+    "broker_license": "86488",
+    "agency_license": "1200186",
+    "zone_name": "Umm Hurair 1",
+    "dld_permit": "72342158856",
+    "rera_authority": "BAIT AL SAHER PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rjs8cdsvv5kvc38hl1petqj3wwpc1pk9w5y6gyvpazvzeywmr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.74,
+    "size_vs_average_pct": -12.75,
+    "area_average_rent": 81030,
+    "area_average_size_sqft": 863
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

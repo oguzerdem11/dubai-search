@@ -1,0 +1,90 @@
+{
+  "listing_id": "16240104",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-elite-business-bay-residence-16240104.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Elite Business Bay Residence",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Elite Business Bay Residence, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.179868698120117,
+    "lng": 55.265445709228516
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1342,
+  "size_m2": 124.68,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jing Guo",
+    "agency": "J N C REAL ESTATE",
+    "phone": "+971522605297",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Mandarin"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "JNC Real Estate proudly presents this elegant 2-Bedroom apartment for rent in Elite Business Bay.\n\nDesigned for comfort and modern living, this fully furnished residence offers generous space, premium finishes, and stunning city views—perfect for professionals and families alike.\n\nProperty Details:\n\n*2 spacious bedrooms with ensuite bathrooms\n*2 modern bathrooms\n*Fully furnished with high-quality finishes\n*Total area: 1,342.80 sq. ft.\n*Bright and spacious living and dining area\n*Large private balcony with panoramic city views\n*Modern kitchen equipped with premium appliances\n*2 allocated parking spaces\n*Ready for immediate move-in\n\nWorld-Class Amenities\n- Resort-style shared swimming pool\n- State-of-the-art gym for fitness enthusiasts\n- Relaxing shared spa & wellness facilities\n- Children’s play area for safe family living\n- Covered parking spaces\n- 24/7 security & concierge services for peace of mind\n\nElite Business Bay Residence redefines modern urban living, offering meticulously designed apartments with premium finishes and functional layouts. The building provides a dynamic yet comfortable environment, perfect for professionals and families seeking luxury city living.\n\nFOR MORE INFO PLEASE CONTACT MS. JING",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/eff0b9a0-d168-4c87-b8c2-ba691af94211/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/df1ddfd1-bfac-4565-977a-f6865342ba8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/8bdcce15-0ee5-402d-8995-e8a36ff1935b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/d9bbb195-803f-4a33-a8ae-9f9cafb81847/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/10a6ed95-41b4-444d-855b-9c32469e1683/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/63cd8c43-2709-4b99-8b92-ee60cb65b038/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/b9880c07-69e9-4353-9b10-b1adb5518406/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/f6785d0b-1e51-46dc-b3d8-283c1925c9a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/0b089ee1-c1ac-4bc1-9191-daa5fb49440b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XH50SFGMH1PSVGS48KVV1W277G/ed19feb9-33d8-4cec-8be5-9825a729cd33/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "JNC-026",
+    "listed_days_ago": 127,
+    "broker_license": "46358",
+    "agency_license": "1182680",
+    "zone_name": "Elite Business Bay Residence",
+    "dld_permit": "7153242337",
+    "rera_authority": "J N C REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=agxmtd30tbwt4zccnrw5auhx6m2b8voyh2dxffegrirwjrtwg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.25,
+    "size_vs_average_pct": -1.61,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

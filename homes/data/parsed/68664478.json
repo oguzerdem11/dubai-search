@@ -1,0 +1,85 @@
+{
+  "listing_id": "68664478",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-murjan-murjan-5-68664478.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Murjan 5",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Murjan",
+  "address_full": "Murjan 5, Murjan, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.0823974609375,
+    "lng": 55.14065933227539
+  },
+  "price_aed_yearly": 149999,
+  "price_aed_monthly": 12499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1396,
+  "size_m2": 129.69,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hera Mae Magdalene Cabadunga Sanoy",
+    "agency": "Distinct Real Estate",
+    "phone": "+97142460234",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Tagalog"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Step into this spacious Cozy 1-Bedroom apartment with partial Marina view near the Close to the Beach, Bright 2-Bed Apt, Vacant\n\nDesigned for comfortable family living, the apartment features a generous living and dining area filled with natural light, well-sized bedroom with built-in wardrobe, and a functional kitchen with ample storage space.\n\nFeatures:\n\n* Murjan\n* JBR\n* 2BHK\n* Vacant and Ready to Move-in\n* 1396 sqft\n* Beautifully presented and flooded with natural light\n* This exceptional 2-bedroom home offers the ultimate convenience provides the resident with a lifestyle to be envied.\n* Ducted air conditioning, security intercom\n• Light-soaked interiors have been designed to enjoy the view\n• Living and dining room providing outstanding comfort and space\n• Bathroom with full bath\n• Ducted a/c, an abundance of storage cupboards, internal laundry\n• Security entry, lift access to secure car space\n\nCall us now for more info and to schedule a viewing!\n\nABOUT US\n\nDistinct Real Estate is an established real estate brokerage company registered with Dubai Real Estate Regulatory Agency (Reg.no. 11989) that specializes in off-plan and ready-for-occupancy (RFO) residential and commercial properties in Dubai, UAE. Providing a reliable service and a go-to brokerage firm for locals and expatriates alike.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GPRFJMQ43TXS27GPNQ91Z9HCKG/d5cc1442-6d5b-4383-b908-236f6bc47000/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GPRFJMQ43TXS27GPNQ91Z9HCKG/a2d05f40-625b-4821-91d3-4c314d0d3609/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GPRFJMQ43TXS27GPNQ91Z9HCKG/2b3c5624-8bb2-4adb-94a4-7ddfab28c801/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GPRFJMQ43TXS27GPNQ91Z9HCKG/9d554570-88a3-4cd0-bab3-e081660ccf40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GPRFJMQ43TXS27GPNQ91Z9HCKG/8287c8cb-cbe4-45ae-8a58-a2b9ad79fa9d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "GPRFJMQ43TXS27GPNQ91Z9HCKG",
+    "listed_days_ago": 77,
+    "broker_license": "37685",
+    "agency_license": "683522",
+    "zone_name": "Murjan 5",
+    "dld_permit": "7115396000",
+    "rera_authority": "DISTINCT REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q2h0pnenlhqf3ber3bvxx6pmju9a7hkumfckicapqrdyfkdqe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.65,
+    "size_vs_average_pct": -4.58,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

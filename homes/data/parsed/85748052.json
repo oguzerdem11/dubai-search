@@ -1,0 +1,93 @@
+{
+  "listing_id": "85748052",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-ontario-tower-85748052.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Ontario Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Ontario Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186038970947266,
+    "lng": 55.26225662231445
+  },
+  "price_aed_yearly": 69998,
+  "price_aed_monthly": 5833.17,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 791,
+  "size_m2": 73.49,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hassane Berkaoui",
+    "agency": "Royal Falcon Real Estate",
+    "phone": "+971543030379",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Spanish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Falcon Real Estate is presenting this 1BHK unfurnished apartment in\nONTARIO TOWER. ONTARIO TOWER is a mixed-use development project located within\nthe new commercial hub of Dubai.\nThis is surrounded by beautiful lagoons of Dubai Historical Creek which is known\nto be an active point of the Emirate and the secret of it\\'s success in the\nfuture.\nPROPERTY FEATURES AND FACILITIES\nSwimming Pool\nGymnasium\n1 allocated covered parking\n24/7 Security\nspacious Lobby\nRetail outlets within the building (Grocery, Coffee shop, Salon, and more).\n\nRoyal Falcon Real Estate takes pride in the fact that we maintain a professional\nwork team made up of competent professionals who are always willing to give the\nbest services that they can provide. Consistency, quality, and reliability\ncharacterize our actions.\nFeel Free to contact our area specialist for the further details. Hassane\nBerkaoui Property consultant",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/222dcb76-b0a7-400a-9fda-dece0344cbb8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/2667a347-0496-4ec4-8c13-0aa2e06a5129/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/34321ae0-db82-4473-8ae3-7b98908994c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/9be9a320-a555-4d2c-8fed-2263c5723b78/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/b162af8d-9b80-4cec-b050-d3bed68bd1ef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/7b26d9ec-ace1-44aa-b0a5-9d7f1cdaa14c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/3934d973-cfe2-4a19-a058-fbee55701152/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/a74f1a31-9aaf-48f7-be40-829cc97d81ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/313c882a-286a-484c-b1dd-a9267835a6bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/210ee20e-11f8-492c-b393-afeebbdec24e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D8144R81VN1RDQGEMJNV9SB1NW/6df545eb-6325-4234-b8d4-059d4a2e7047/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RO-9234-1778061366269",
+    "listed_days_ago": 36,
+    "broker_license": "68723",
+    "agency_license": "998072",
+    "zone_name": "Ontario Tower",
+    "dld_permit": "7128757000",
+    "rera_authority": "ROYAL FALCON REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4ioovr7mxan4lwgdftviyejo383pqk3c73i9usomokxrvtgks"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -13.83,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

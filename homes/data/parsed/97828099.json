@@ -1,0 +1,87 @@
+{
+  "listing_id": "97828099",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-1-97828099.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 1, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "price_aed_yearly": 129000,
+  "price_aed_monthly": 10750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 807,
+  "size_m2": 74.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Talal Khan",
+    "agency": "Royal Home Real Estate",
+    "phone": "+971564043138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Step into an extraordinary lifestyle within this stunning 1-bedroom apartment located in the prestigious Jumeirah Gate Tower 1, part of The Address Jumeirah Resort and Spa. This splendid residence boasts high-end finishes paired with breathtaking views of the Arabian Gulf, providing an unparalleled living experience. Designed for comfort and elegance, the spacious 807 sq. ft. layout features tasteful furnishings and sophisticated decor that enhance every moment spent at home. The apartment includes a generous living area, a modern kitchen equipped with premium appliances, and two well-appointed bathrooms.\n\nEnjoy a wealth of world-class amenities at your doorstep, such as an exclusive infinity pool, fully-equipped fitness center, and dedicated concierge services, ensuring every need is met with exceptional care. The luxurious facilities foster a lifestyle of leisure and relaxation, reinforcing the exclusivity of your residence.\n\nSituated along the renowned Jumeirah Beach Residence (JBR), you are minutes away from pristine sandy beaches and vibrant beachfront dining and shopping experiences. This coveted location affords effortless access to major transport links, including the Dubai Metro and key arterial roads, making commuting a breeze.\n\nIdeal for discerning investors, this property offers substantial rental yield potential and capital appreciation in one of Dubai's most sought-after areas. The high rental demand ensures steady income generation, while the strategic location guarantees long-term value for your portfolio. Experience effortless property management with strong tenant appeal, ensuring a sound investment.\n\nSecure your entry into this elite lifestyle—schedule a viewing and embrace the upscale living experience that awaits you in Jumeirah Beach Residence.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/b6850bc8-115f-4559-ba36-aa60326478cf/1312x894.jpg?v=5be36a30ae3cf25e0f96db59f7260513",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/f55bb6cd-ef48-403e-9baf-d66e8ca909fe/1312x894.jpg?v=4069481a48cb6cb73884a1fabda9ba40",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/4b17fa06-f7fe-4f77-81aa-33d9243b41ba/1312x894.jpg?v=d807ac346bd81e8af42ebf3d35702b8c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/9304dc9d-9871-4b6f-8fc8-545a4e65411c/1312x894.jpg?v=216e79c633b34c7cc3d1e1dae0926afd",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/c1ec84d0-59ec-4e24-b924-c7b15cfc92ff/1312x894.jpg?v=2c60197e6d893922940c865138e308be",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/ba2fd873-6951-434e-bb7e-0a111fef4245/1312x894.jpg?v=a6cd1d13a21285277fd0d594d9a346c6",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JEBVKNH7MWCRGWYQM5DSPY2J7W/f1b6df7b-c98f-4a23-9054-f7bfb6d233b6/1312x894.jpg?v=636663fdc9c7c0ee96074752322529d0"
+  ],
+  "regulatory": {
+    "reference": "PL-79689003",
+    "listed_days_ago": 8,
+    "broker_license": "59175",
+    "agency_license": "644917",
+    "zone_name": "Jumeirah Gate Tower 1",
+    "dld_permit": "7135249702",
+    "rera_authority": "ROYAL HOME REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=044kwmitq1fpk77nvkacnirdgxrwdhvcfdj7uiaukntyxtdej"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.29,
+    "size_vs_average_pct": -29.7,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

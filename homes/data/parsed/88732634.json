@@ -1,0 +1,88 @@
+{
+  "listing_id": "88732634",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-c-the-palladium-88732634.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "The Palladium",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster C",
+  "address_full": "The Palladium, JLT Cluster C, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06928825378418,
+    "lng": 55.13939666748047
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1153,
+  "size_m2": 107.12,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Laura Almoukov",
+    "agency": "Dacha Real Estate",
+    "phone": "+97144232006",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Laura from Dacha Real Estate presents you this spacious 2 bedroom apartment for rent in JLT , 5mins away from the metro.\n\n2 bedrooms\n2 bathrooms\nSpacious Layout\nUnfurnished\nHigh Floor\nClose to metro \n\nBuilding Amenities:\nSwimming pool\nFully equipped gym\n24 hour security\n\nFeatures of Building:\nFamily Building\nFew Minutes' Walk to Metro\nAmazing View from all Apartments\nRestaurants Nearby\nUnderground Parking's\nSecurity and CCTV\nGym and Pool\n\nJumeirah Lake Towers is a business centre district that tastefully combines both function and aesthetic appeal. Consists of 80 towers being constructed along the edges of three artificial lakes as well as the JLT Embankment of 8 tower facing Jumeirah Islands.\n\nLocation Highlights:\n\n- 1 minute walk to DMCC Metro Station\n- 10 minutes to Palm Jumeirah\n- 13 minutes to JBR and The Walk\n- 18 minutes to Dubai Mall\n\nNearby Attractions:\n\n- Marina Walk and JLT Park\n- Marina Beach\n- Dubai Marina Mall\n- Restaurants, cafes and supermarkets\nFor viewing and further information, please contact Laura -",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/b8284293-67b8-4be9-a8b8-bad9adbd43b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/ea60c535-d4d8-486c-987e-97c9e8e4b045/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/d37aa176-1782-4126-82ff-fb4fd8ed2fc6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/7120f7e2-acaf-48b1-b60d-305c5a9bda8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/22461069-52c3-4381-8484-6201d00dce8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/bf61eadd-aea1-4b55-986a-b3fb47b3a7e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/84bc3502-4646-4205-b936-50ddd5eac809/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/c2b8fd02-2c66-4e6e-910e-ff8f57425e12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TCGXDFPD95A1WP2WBGRQ9FEKPW/77683575-a867-4a9e-9fb8-c67a6c51e7c7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DREL-8755",
+    "listed_days_ago": 30,
+    "broker_license": "85340",
+    "agency_license": "560462",
+    "zone_name": "The Palladium",
+    "dld_permit": "7127165000",
+    "rera_authority": "DACHA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=w1vjlvq4zbh7abzvlp5u5llvguuy0thsok7vdmuqvsbwdlcyy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.26,
+    "size_vs_average_pct": -15.96,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "82362760",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-south-ridge-south-ridge-4-82362760.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "South Ridge 4",
+  "community": "Downtown Dubai",
+  "sub_area": "South Ridge",
+  "address_full": "South Ridge 4, South Ridge, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.1871280670166,
+    "lng": 55.27839279174805
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1742,
+  "size_m2": 161.84,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sumeet Gulabani",
+    "agency": "J M S Real Estate L.L.C",
+    "phone": "+971507596222",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Life in this downtown setting pulses with energy that’s hard to match. Just steps away lie iconic attractions like Burj Khalifa and Dubai Mall, creating a backdrop that blends urban excitement with everyday comfort. The apartment’s position offers more than just proximity—it places you at the heart of a community where culture, luxury, and convenience intersect seamlessly. Spacious and designed for modern living, this unfurnished two-bedroom, three-bathroom apartment spans 1,742 sqft. Floor-to-ceiling windows fill the space with natural light, while built-in wardrobes and a walk-in closet provide organized storage solutions. Central AC ensures year-round comfort, and the layout encourages both daily functionality and occasional entertaining, making each room feel purposeful yet relaxed. Downtown Dubai doesn’t just promise views—it delivers a lifestyle enriched by world-class amenities. Savor mornings on your private balcony, afternoons in the children’s play area, and evenings grilled at the barbecue area. The building’s lobby sets a tone of sophistication, while the children’s pool and vastu-compliant design add layers of thoughtful living. A covered parking slot keeps your vehicle secure, and the state-of-the-art gym is perfect for maintaining your wellness routine. This location is a crossroads of culture and convenience. Within walking distance, you’ll find a constellation of dining options from Karak House to Via Veneto Osteria e Cucina, grocery hubs like Spinneys and Carrefour, and essential services ranging from Bay Square Ladies Massage And Relaxation Center to Iranian Towheed Boys School.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/7043c8c0-c791-4d82-9e54-0d61a50f4d86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/42cb612e-11ba-4355-8566-a300fcf80ee8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/be5b2645-a904-40af-b4b6-334fa547476e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/5402d7a2-226f-4796-a484-3b98f74f9094/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/33cacbef-f54a-4505-9be7-79b0b2556b54/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/4813458a-5943-46ce-8a0a-f9b0489e4748/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/d8d0e9cf-8c3b-439b-a634-d00ee6e85b3f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/8035d207-93f7-49a8-b4e9-a2724029ad3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9KDHDB80F12NTCZGA04GGK9HXR/09fd24ce-46aa-419e-815b-2b7ba7fff186/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "9KDHD",
+    "listed_days_ago": 44,
+    "broker_license": "9352",
+    "agency_license": "947606",
+    "zone_name": "South Ridge 4",
+    "dld_permit": "7120507600",
+    "rera_authority": "J M S REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dp8r7lvx44fud0ryfrotn782j1nu1egiyxzsovlnwrmdchfze"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.12,
+    "size_vs_average_pct": 20.3,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

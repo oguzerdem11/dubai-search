@@ -1,0 +1,86 @@
+{
+  "listing_id": "91375123",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-skyz-by-danube-91375123.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Skyz by Danube",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Skyz by Danube, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.056167602539062,
+    "lng": 55.24085998535156
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 551,
+  "size_m2": 51.19,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Jahanger",
+    "agency": "Stone Bridge Real Estate",
+    "phone": "+97144272294",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Bright 1BR | High Floor | Nice Location\nApartment for rent in Skyz by Danube, Arjan\nStone Bridge Real Estate is happy to introduce this property in Arjan.\n\n\nHighlights and Special Features: Bright 1BR | High Floor | Nice Location\n\nCommunity: Skyz by Danube\n\n\nBedrooms: 1\nView: Community\nSize: 546.07 sqft\nKitchen: Open Plan\nLiving / Dining: Joined\nNumber of Bathrooms: 1\nParking: 1\nStatus: Vacant\nRent Price: AED 65,000 /- for 1 cheque\n\n\nAmenities will include a Jacuzzi, a barbecue area, a business centre, a children's play area, a children's pool, an elevated pedestrian loop, a games room, gazebos, a health club, an infinity pool, an observation deck, an outdoor gymnasium, a party hall, a retail area, shaded seating areas, a terrace garden and a waterfall. The building is located in Arjan, overlooking Miracle Garden, Arabian Ranches and Motor City communities and with easy access to Mohammed Bin Zayed highway.\n\n\nThe concept was to create a new residential destination that celebrates Mediterranean living by maximising usable outdoor space through balconies, terraces, gardens, parks and plazas. The tower is designed to provide maximum views and allow light into the scheme and creates a series of ‘external gardens’ distributed around the building linked by an informal route with an outdoor pool and recreation area at various levels.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/6ee60027-a655-4bf9-ae67-115c75892c75/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/f7ff06cb-bcbe-44cd-b163-36eb8b2385bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/7fc35658-4553-4160-b8eb-df0c22038b32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/07602bc6-b81a-4504-be00-2471d9a8fbcd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/6c63d37b-69bc-49bf-b6fc-da3c44df0c51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/97JRH8ZSEWFJ7MD4DTHW8W6XE8/48fd75f9-d5b3-4736-9f51-eb6763c48089/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "STB-R-4164",
+    "listed_days_ago": 23,
+    "broker_license": "91653",
+    "agency_license": "808890",
+    "zone_name": "Skyz by Danube",
+    "dld_permit": "71382349557",
+    "rera_authority": "STONE BRIDGE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=bu3vo9e541lb8hnbjz5i6fueiw58e6vgsr9pibdykwvbojzxk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -17.96,
+    "size_vs_average_pct": -31.89,
+    "area_average_rent": 79234,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

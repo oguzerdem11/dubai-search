@@ -1,0 +1,18 @@
+{
+  "lat": 25.07138,
+  "lng": 55.125,
+  "building_name": "Majestic Full Sea View | Elegant 2BR | No Commission",
+  "community": "5242 Tower 1",
+  "driving_km": 4.27,
+  "driving_min": 6.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.97,
+  "walking_min": 40,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.16,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.26,
+  "marina_walking_min": 30,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

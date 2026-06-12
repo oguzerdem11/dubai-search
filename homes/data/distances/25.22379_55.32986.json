@@ -1,0 +1,18 @@
+{
+  "lat": 25.22379,
+  "lng": 55.32986,
+  "building_name": "Saleh Building",
+  "community": "Al Jaddaf",
+  "driving_km": 32.64,
+  "driving_min": 30.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 36.89,
+  "walking_min": 491,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 28.13,
+  "marina_driving_min": 26.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 35.69,
+  "marina_walking_min": 475,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.076,
+  "lng": 55.13585,
+  "building_name": "LOW FLOOR | VACANT | FURNISHED | CHILLER FREE",
+  "community": "Marina Quays East",
+  "driving_km": 4.79,
+  "driving_min": 8.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.05,
+  "walking_min": 27,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.09,
+  "marina_driving_min": 8.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.79,
+  "marina_walking_min": 11,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.06511,
+  "lng": 55.13766,
+  "building_name": "Dubai Star",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 3.96,
+  "driving_min": 7.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.13,
+  "walking_min": 15,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.54,
+  "marina_driving_min": 11.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.16,
+  "marina_walking_min": 29,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

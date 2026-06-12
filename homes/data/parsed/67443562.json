@@ -1,0 +1,89 @@
+{
+  "listing_id": "67443562",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-6-67443562.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Bahar 6",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 6, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.078510284423828,
+    "lng": 55.13628387451172
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 780,
+  "size_m2": 72.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Morgan Owen",
+    "agency": "Anarock Middle East",
+    "phone": "+971504248463",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Reference No. ARE-R6977\n\nProperty Details:\n- 1 bedroom\n- 2 bathrooms\n- 779 sq. ft.\n- Fully furnished\n- Modern design with quality finishes\n- Built-in wardrobes\n- Sea view\n- 1 designated parking space\n\nFeatures and Amenities:\n\n- Covered parking\n- High-speed elevators\n- 24-hour security and maintenance services\n- Central air-conditioning\n- Fully equipped gym\n- Swimming pool\n- BBQ area\n- Kids’ play area\n- Concierge services\n- Pet-friendly building\n\nLocated in Bahar 6, within the vibrant Jumeirah Beach Residence, the development by Dubai Properties Group offers a lively beachfront lifestyle. Residents enjoy direct access to The Walk, a wide selection of dining and retail outlets, and seamless connectivity to major roads including Sheikh Zayed Road, making it a highly convenient and dynamic place to live.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/cb77c54f-a6ca-43c3-94df-e97ece34d0df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/bbde12db-dad7-4d91-a5c2-975a33ad2e50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/bb36ccd8-3956-40a0-ac9d-abfd34922a11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/ded372a1-64c6-4380-8ad8-b8d94071736b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/07d2f1b5-cfad-4361-a0c1-c5e842dd1f70/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/f517bb56-51e8-49ed-be98-f5be857e23e7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/a800e428-d677-4bb1-8b72-120c67ee7c82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/35a2b7b9-8a87-42be-8f00-370f99750d8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/72571402-5830-45b8-8d94-8c67081aa853/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/R79QHS2KKJCG1Z55P6W73MW13C/a1cf41e0-13c4-48a9-9893-a74ba2aa0504/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ARE-R6977",
+    "listed_days_ago": 80,
+    "broker_license": "40559",
+    "agency_license": "1017286",
+    "zone_name": "Bahar 6",
+    "dld_permit": "7116123900",
+    "rera_authority": "ANAROCK PROPERTY CONSULTANTS PRIVATE LIMITED - DUBAI BRANCH",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dplcz4d71p8tyamshx8180uujcjh7gcrww91xizaqoghqunfy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.55,
+    "size_vs_average_pct": -32.06,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

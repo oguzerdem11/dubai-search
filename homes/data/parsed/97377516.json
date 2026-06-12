@@ -1,0 +1,90 @@
+{
+  "listing_id": "97377516",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-belgravia-heights-belgravia-heights-2-97377516.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Belgravia Heights 2",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Belgravia Heights",
+  "address_full": "Belgravia Heights 2, Belgravia Heights, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.053083419799805,
+    "lng": 55.21986389160156
+  },
+  "price_aed_yearly": 79990,
+  "price_aed_monthly": 6665.83,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 782,
+  "size_m2": 72.65,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Lalit Kumar",
+    "agency": "EVANTIS REALTY PROPERTIES L.L.C",
+    "phone": "+971585583736",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Evantis Realty presents this Spacious and fully furnished 1-bedroom apartment available for rent in Belgravia Heights 2, covering 782 sqft. This unit features 1 bathroom, 1 parking space, and a comfortable living area, perfect for professionals or couples seeking a ready-to-move-in home.\n\nThe apartment comes with modern furnishings, a well-equipped kitchen, and a cozy bedroom, ensuring convenience and comfort from day one.\n\nKey Features:\nAvailable on June \n1 bedroom and 1 bathroom\nFully furnished for immediate move-in\n1 designated parking space\nBright living area with natural light\nFunctional kitchen and dining space\n\nCommunity & Location Highlights:\n\nSecure and well-maintained building\nEasy access to retail outlets, cafes, and restaurants\nClose to public transportation and main roads\nIdeal for professionals, couples, or small families\n\nEnjoy a comfortable lifestyle in a vibrant and convenient community. Contact us today to schedule a viewing!\n\nFor more info pls contact Mr. Lalit Kumar",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/e5a35a75-3b11-4f19-991e-4817c2c4f73b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/ce88e5d1-c484-4825-a897-dfebe132c604/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/50372a36-b9e0-43df-8939-a9961a187492/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/27e2ff8d-f024-4fdc-bb08-2879650d3b9d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/15addace-97a7-4e8d-9780-82c336427233/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/74a79d39-b39d-423e-ac95-0cf5b1d78070/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/75d4d79b-d9ca-47e5-a493-1fb398f21b77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/65628caa-acc0-4c7f-80cf-d6b0f6851d0f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1MGPPEGF62GMF9VFQB4QXBB550/7d41caf9-d579-48fd-b803-50601088ff83/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1MGPPEGF62GMF9VFQB4QXBB550",
+    "listed_days_ago": 9,
+    "broker_license": "66055",
+    "agency_license": "1268641",
+    "zone_name": "Belgravia Heights 2",
+    "dld_permit": "71183724137",
+    "rera_authority": "EVANTIS REALTY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=z6rj6t6hf596eyeecdaxwmanewbcz6502g9gdkdeyeonxmiyq"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.15,
+    "size_vs_average_pct": -4.87,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

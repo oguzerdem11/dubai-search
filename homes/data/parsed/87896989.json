@@ -1,0 +1,85 @@
+{
+  "listing_id": "87896989",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-sls-dubai-hotel-residences-87896989.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "SLS Dubai Hotel & Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "SLS Dubai Hotel & Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448257446289,
+    "lng": 55.29234313964844
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1082,
+  "size_m2": 100.52,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Talha Tahir",
+    "agency": "Barika Real Estate",
+    "phone": "+971527427901",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Barika Real Estate Broker LLC proudly presents an iconic luxury residence in the heart of Dubai — SLS Dubai Hotel & Residences, located in the prestigious Business Bay district along Marasi Drive. \nDesigned by award-winning architects, SLS Dubai stands as one of the tallest and most iconic towers in the region. It delivers an elevated lifestyle with exceptional comfort, privacy, and convenience, making it a top choice for both investors and end-users seeking premium real estate in Dubai’s most dynamic district.\n\nProperty Details\n\n1 Bedroom Apartment\nSize: 1,082 Sq. Ft.\nRent Price: 150,000/-AED \nFully Furnished Branded Residence\nSpacious Open Layout Design\nFloor-to-Ceiling Glass Windows\nLuxury High-End Finishes\nBuilt-in Wardrobes\nFully Fitted Modern Kitchen\nBalcony with Skyline / Burj Khalifa Views\nSmart Home Features (Selected Units)\nPremium Hotel-Style Interiors\n\nBuilding Features & Amenities\n\n75-Storey Iconic Luxury Tower\nTwo Infinity Rooftop Swimming Pools\nFully Equipped State-of-the-Art Gym\nLuxury Spa, Sauna & Steam Rooms\nFine Dining Restaurants & Lounge Bars\n24/7 Concierge & Security Services\nValet Parking & Grand Lobby Experience\nHigh-Speed Elevators\nRetail & Lifestyle Outlets\nFive-Star Hotel Services\n\nPrime Location & Nearby Destinations (Minutes)\n\n3–5 Minutes to Burj Khalifa & The Dubai Mall\n5 Minutes to Downtown Dubai\n7 Minutes to Dubai International Financial Centre (DIFC)\n10 Minutes to Dubai Design District\n10–15 Minutes to Dubai International Airport\n15 Minutes to Jumeirah Beach\nEasy Access to Sheikh Zayed Road (E11) & Al Khail Road (E44)\nClose to Dubai Water Canal Walk\n\nAbout Us:\n\nBarika Real Estate, where your dream home journey begins. Our dedicated team is committed to turning your real estate aspirations into reality. Experience personalized service, unmatched expertise, and a seamless path to finding the perfect place to call home.\n\nContact us today:\n\nBarika Real Estate Broker LLC:\nEmail: info@barikaestate.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/6edcb357-2bfc-4c6c-a984-22656703ef4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/2a7590df-6cef-4beb-9d04-59f0af5141d8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/86a74eb2-287a-4930-89ed-3249ff5381a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/900a9d92-65fc-461e-a5f8-9690b058ab98/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/51a8d4a2-7856-415c-8ea8-655dd64fcebc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NB2YNJWCGXGNQK3562PA8VG3Q4/30a684dd-7aac-4cca-baae-4f4d5a0af61c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1034301689178",
+    "listed_days_ago": 31,
+    "broker_license": "87646",
+    "agency_license": "808449",
+    "zone_name": "SLS Dubai Hotel & Residences",
+    "dld_permit": "71241449492",
+    "rera_authority": "BARIKA REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=s0k9n9h3df70btnx1h390fodb28dad9hix1nnjvzcfegpqmqn"
+  },
+  "market_data": {
+    "price_vs_average_pct": 26.99,
+    "size_vs_average_pct": 18.38,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "96949726",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-abraj-street-majestic-tower-96949726.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Majestic Tower",
+  "community": "Business Bay",
+  "sub_area": "Al Abraj street",
+  "address_full": "Majestic Tower, Al Abraj street, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.184415817260742,
+    "lng": 55.28116226196289
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 717,
+  "size_m2": 66.61,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "PROPERTY DETAILS:\nMajestic Tower is an impressive 19-storey building that comprises 182 residential units (1BR, 2BR, and 3BR) and 11 retail shops. Located at the heart of Dubai's Major Business Center in Business Bay, it offers an urban and sophisticated yet affordable living experience near the iconic Burj Khalifa. Business Bay is renowned as Dubai's central business, commercial, and residential area.\n\nExperience a beautiful, stylish, sophisticated, and modernized building at Majestic Tower, where you can enjoy the urban lifestyle you deserve. This residential and commercial building uplifts comfort and provides each resident with a sophisticated and unique living experience.\n\nAMENITIES:\n\n• Swimming Pool\n• Steam Bath & Sauna\n• Children's Play Area\n• Fitness Center / Gym\n• Basement Parking\n• Podium Parking\n• 24/7 Security & CCTV Camera\n\nEASY ACCESS TO:\n• Business Bay Metro Station: 3 minutes\n• Dubai Mall: 5 minutes\n• Burj Khalifa: 5 minutes\n• Jumeirah Beach Park: 15 minutes",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/64d980d2-ba46-4b1c-9379-b97fc1c62d52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/a03e609f-0151-4ae5-b6ce-bc905e06c11d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/4b7b82c4-e450-4aad-bc3a-94689cada835/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/c1b47b3d-cd04-4e0f-b444-cb54ce561a27/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/10c7f8ed-1329-40b1-a50e-853d4ca4ae81/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/e88b5346-0d14-407b-82d9-daa9afd56cf8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/8d73b648-b4bd-45d0-b4fe-fca1e91dcbd1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T88A838DWX8VDE0D3RK2NTAQGC/bc71c0f3-1b9b-4af2-9c98-57c8efccf4cc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-qas74329",
+    "listed_days_ago": 10,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Majestic Tower",
+    "dld_permit": "7140534288",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8ufijz05clnbad3k7n7hgsnereukjqb2553gleamyckjxdjao"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.04,
+    "size_vs_average_pct": -21.55,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

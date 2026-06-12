@@ -1,0 +1,89 @@
+{
+  "listing_id": "76162487",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-14-hyati-avenue-76162487.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Hyati Avenue",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 14",
+  "address_full": "Hyati Avenue, District 14, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.046403884887695,
+    "lng": 55.201812744140625
+  },
+  "price_aed_yearly": 139000,
+  "price_aed_monthly": 11583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1311,
+  "size_m2": 121.8,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Cameron Tyrell",
+    "agency": "VIVID LIVING REAL ESTATE L.L.C",
+    "phone": "+971552465182",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Vivid Living  is proud to present to the market this 2 bedroom apartment in the highly sought after Hyati Avenue  that is available now for rent.\n\nHyati Avenue in JVC blends modern architectural quality with thoughtful design, offering stylish, well-finished apartments and townhouses, lush landscaped communal spaces, premium amenities, and a refined yet functional living experience.\n\nApartment amenities:\n- ⁠2 Bedrooms \n- 2 Bathrooms \n- Over 1300 sqft. \n- ⁠Furnished\n- Maids Room \n\n\nBuilding amenities:\n-  ⁠Fully equipped gymnasium \n-  ⁠Resort-style swimming pool \n-  ⁠Covered parking \n-  ⁠Children's swimming pool \n-  ⁠Children's play area\n-  ⁠Conveniently located nearby to JVC's entrance/exit \n\nJumeirah Village Circle (JVC) is a highly desirable residential community in Dubai, known for its prime location, superb connectivity, and amazing facilities. The community boasts a wide array of amenities, including schools, health clubs, and retail outlets, creating a self-sufficient environment that meets all the needs of its residents.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/a9cea6f3-0859-4a2f-afcd-0fe12e06b69b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/f250c384-61e6-41ca-9e68-09bcc7ddd7d8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/a006e6a9-4bca-4502-9688-e2afb771852f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/5bf64782-dc10-47fa-a7e4-0ab302104890/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/d18ca33c-2cc9-40f7-981b-98f04f757a43/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/5a6a20f6-aff2-48a7-b1fb-dc098d54aa01/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/75ad603c-1604-47b8-b0cb-06185d53a2ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/7aba8f21-899c-49e1-9bbf-90e43a581a47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/421128f8-01b7-4029-a058-9fb8111387e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KYAA684V11334XZBGMAC4YGKZR/6d0fda66-b73d-4163-8ce3-82059a272f43/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "L-1850",
+    "listed_days_ago": 59,
+    "broker_license": "86297",
+    "agency_license": "1439657",
+    "zone_name": "Hyati Avenue",
+    "dld_permit": "71239513528",
+    "rera_authority": "VIVID LIVING REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=m8kpcw4f2ju0ifjad4x6lhgv3mn3c9dsnw42arsbwqenzqkep"
+  },
+  "market_data": {
+    "price_vs_average_pct": 19.87,
+    "size_vs_average_pct": -2.24,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

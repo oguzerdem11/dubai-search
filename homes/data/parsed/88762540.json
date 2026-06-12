@@ -1,0 +1,89 @@
+{
+  "listing_id": "88762540",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-hills-estate-park-field-park-field-tower-2-88762540.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Park Field Tower 2",
+  "community": "Dubai Hills Estate",
+  "sub_area": "Park Field",
+  "address_full": "Park Field Tower 2, Park Field, Dubai Hills Estate, Dubai",
+  "coordinates": {
+    "lat": 25.10663414001465,
+    "lng": 55.246063232421875
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 726,
+  "size_m2": 67.45,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 3,
+  "payment_negotiable": true,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Oday Alghussein",
+    "agency": "Provident Real Estate",
+    "phone": "+97143233609",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Provident Estate is pleased to present this beautifully finished 1-bedroom apartment in Park Field Tower 2, Dubai Hills Estate, a newly handed-over development offering modern living in one of Dubai’s most sought-after communities.\n \n Positioned on a high floor, this residence offers a bright and peaceful atmosphere, ideal for individuals or couples seeking comfort and convenience.\n \n Property Details:\n \n 1 Spacious Bedroom\n 1 Modern Bathroom\n 1 Allocated Parking Space\n Open-plan fully fitted kitchen\n Built-in wardrobes\n Private balcony\n Abundant natural light\n Available\n Flexible payment: 3 cheques\n Building Amenities\n Resort-style swimming pool\n Fully equipped gym\n Stylish residents’ lounge\n Landscaped gardens and park surroundings\n Onsite retail and dining options\n \n Prime Location:\n \n Minutes from Dubai Hills Mall\n Walking distance to Dubai Hills Park\n Close to King’s College Hospital\n Easy access to Al Barsha, Arjan, JVC, and Mall of the Emirates\n \n Community Overview:\n \n Park Field, developed by Emaar, is a contemporary residential project within Dubai Hills Estate, offering a balanced lifestyle surrounded by greenery, retail, and leisure destinations. The community is well-known for its accessibility, family-friendly environment, and high-quality living standards.\n \n Company Name: Provident Estate\n RERA ORN: 1933",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/134340a6-5b67-46ad-8ecc-a3a352da66b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/7d0f82e1-e932-48bb-a176-d8d8b86ff441/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/1adc845b-47fd-4a8c-8c04-bebea7acde4b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/272b0b6b-677e-46c0-b8a6-0ee7fae4876b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/a9e43944-fe63-43ab-a8de-94780dfdff79/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/d101f309-add5-42a7-8c72-efd07b470c35/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/e016f8c1-0d7c-486c-9aaa-758642ddfb8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/edd1b9e3-6829-46dc-b968-7592fe13efc7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BGXKPN3N52S7W176NN3H4BX5DG/dead31bf-4ffb-4f8e-bddd-4bcedcf6aeb6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PR-13052628",
+    "listed_days_ago": 29,
+    "broker_license": "84570",
+    "agency_license": "1392312",
+    "zone_name": "Park Field Tower 2",
+    "dld_permit": "71419499065",
+    "rera_authority": "PROVIDENT REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=o3hu4nshr5k54gy7wocdc87r7tnn15l33d2hjbwvmeetbeocg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -22.27,
+    "size_vs_average_pct": 7.08,
+    "area_average_rent": 115781,
+    "area_average_size_sqft": 678
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

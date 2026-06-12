@@ -1,0 +1,90 @@
+{
+  "listing_id": "88330259",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-mohammed-bin-rashid-city-sobha-hartland-the-crest-the-crest-tower-b-88330259.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "The Crest Tower B",
+  "community": "Mohammed Bin Rashid City",
+  "sub_area": "The Crest",
+  "address_full": "The Crest Tower B, The Crest, Sobha Hartland, Mohammed Bin Rashid City, Dubai",
+  "coordinates": {
+    "lat": 25.177288055419922,
+    "lng": 55.31407165527344
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 808,
+  "size_m2": 75.07,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Azaan Majeed",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Huspy is delighted to present you with this 2 bedroom apartment in The Crest, located in the prestigious Mohammed Bin Rashid City, Sobha Hartland. \n\nApartment Specs:\n- Spacious layout with an open-plan design\n- High-quality finishes\n- Expansive windows providing abundant natural light\n- Modern kitchen with integrated appliances\n- Scenic community views\n\nStep into a contemporary living space that embraces comfort and style. The apartment features a well-designed layout that optimizes space, with a stylish living area perfect for relaxation or entertaining. The two bedrooms come with fitted wardrobes, ensuring ample storage. With easy access to the lush green parks and a range of community amenities, you can enjoy an active lifestyle right at your doorstep. Residents at The Crest can take advantage of convenient access to shops, dining, and leisure options, making this location both practical and desirable. \n\nDon’t miss out on the chance to experience urban living at its finest. Contact Azaan Majeed today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/8fa2b2ea-3f84-47aa-bb74-88a280385e58/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/15a170e6-0f44-43c2-b0f4-132d59c6a383/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/7504cae0-b211-40f5-8b0d-4c9335abf336/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/6068b006-e526-4421-86f3-21f84c9793f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/92de81bf-8b14-4837-be8a-58e405ad1598/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/0bb2b1d6-19b4-4ccf-8979-1c2199caa10f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/0163b5f1-5b7f-449c-be23-f0cb5011c4b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/48b698c0-f1fb-47ec-8852-5ecdf85e5944/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/95a03c66-4bd7-4e04-ad53-2e338b2dcc58/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18M16SAQ129BM609NR4VHESCV4/079a20bd-4ba3-4daf-8fba-6e46f086c8f5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-18M16SAQ129BM609NR4VHESCV4",
+    "listed_days_ago": 30,
+    "broker_license": "95946",
+    "agency_license": "584276",
+    "zone_name": "The Crest Tower B",
+    "dld_permit": "71436857485",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=14vh70okhtcgoqj7gzi2uw0gzlzeyznd27x8eaduriklfbfsi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -44.2,
+    "size_vs_average_pct": -34.04,
+    "area_average_rent": 179217,
+    "area_average_size_sqft": 1225
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

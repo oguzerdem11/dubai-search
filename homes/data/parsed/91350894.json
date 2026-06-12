@@ -1,0 +1,91 @@
+{
+  "listing_id": "91350894",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-royale-91350894.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Burj Royale",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Burj Royale, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.19164276123047,
+    "lng": 55.28019332885742
+  },
+  "price_aed_yearly": 144000,
+  "price_aed_monthly": 12000,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 1100,
+  "size_m2": 102.19,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Milica Quiroz Zindovic",
+    "agency": "DAAM VACATION HOMES RENTAL L.L.C S.O.C",
+    "phone": "+971562077385",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Serbian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Hi all, this beautiful property with stunning Burj Khalifa view is available for monthly and yearly rental. \n- Monthly price is AED12,000 including all bills. (Discount available for multiple months booked in advance) \n- Property is available for yearly contract as well AED175000 \n\nPlease reach out for more details! \nThanks \nMillie",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/4c4b8954-0982-40f5-bcde-ab3a9b4c7fa8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/84b8bff0-225c-4770-a05a-249fbf32ddc9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/7fc11f55-97f8-4c10-88e6-95e3daaff4e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/dcc79d3e-1a8a-4752-a9f6-7a40a170ba4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/14b3ee37-3fef-4c82-b899-2ef5cb35c80e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/fa2ca3df-a56e-42a3-a57e-e1d9e81acc48/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/aaa1db10-e35f-4ea9-aea2-117d63e8d92f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/34d880a6-bdff-452e-be11-b260ef55bac2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/668d0af6-2add-4680-b3a1-d672aa5762ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/14a5f714-2c0b-4aed-8e27-1bf995dd751c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C6MARV31RAWN12XQZ636XH9S08/34332437-9324-4334-9552-561132a58dfc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "C6MARV31RAWN12XQZ636XH9S08",
+    "listed_days_ago": 24,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "Burj Royale",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -94.82,
+    "size_vs_average_pct": -24.03,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

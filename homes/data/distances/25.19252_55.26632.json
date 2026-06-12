@@ -1,0 +1,18 @@
+{
+  "lat": 25.19252,
+  "lng": 55.26632,
+  "building_name": "Executive Tower B",
+  "community": "Business Bay",
+  "driving_km": 24.82,
+  "driving_min": 25.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.07,
+  "walking_min": 307,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.31,
+  "marina_driving_min": 20.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.86,
+  "marina_walking_min": 291,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.18029,
+  "lng": 55.27625,
+  "building_name": "Newly Furnished | Spacious 1 Bedroom | All Bills Included",
+  "community": "Safeer Tower 2",
+  "driving_km": 24.63,
+  "driving_min": 25.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.94,
+  "walking_min": 318,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.12,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.74,
+  "marina_walking_min": 302,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

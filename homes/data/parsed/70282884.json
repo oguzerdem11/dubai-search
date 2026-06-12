@@ -1,0 +1,85 @@
+{
+  "listing_id": "70282884",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-furjan-pg-one-70282884.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "PG One",
+  "community": "Al Furjan",
+  "sub_area": "Al Furjan",
+  "address_full": "PG One, Al Furjan, Dubai",
+  "coordinates": {
+    "lat": 25.034671783447266,
+    "lng": 55.14276123046875
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 770,
+  "size_m2": 71.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hedi Lamiri",
+    "agency": "SKYRISE REAL ESTATE BROKERSEST.",
+    "phone": "+971554914916",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Looking for the perfect blend of comfort, convenience, and style? \n\nSkyrise Real Estate is delighted to offer you this spacious 1-bedroom apartment in PG One at Al Furjan (Jebel Ali First, JVC area).\n\nThis unit offers an ideal living space for professionals and couples alike.\n\nProperty Highlights:\n- 1 Spacious Bedroom with ample natural light\n- 2 Modern Bathrooms for added convenience\n- Built-Up Area: 770 Sq. Ft. – smartly designed layout\n- Fully Fitted Kitchen with quality finishes\n- Walking Distance to Metro – effortless daily commute\n\nWhy You'll Love It:\nEnjoy a contemporary lifestyle in a well-connected community. Whether you're heading to work or exploring the city, having the metro just steps away makes all the difference. The apartment’s functional layout and modern interiors create a comfortable and stylish home.\n\nPrime Location:\nSituated in Al Furjan, with easy access to major roads, retail outlets, and lifestyle amenities.\n\nIdeal for End-Users & Investors – A great opportunity in a sought-after area!\n\nContact now to schedule a viewing and make this your next home!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/80MQ4YA4XP11DVRB7FWPM5FNFR/c874bdb3-42eb-42a2-98a2-e4873c87db2c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80MQ4YA4XP11DVRB7FWPM5FNFR/1adcb746-e85c-4a8d-ad26-4236f190fb80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80MQ4YA4XP11DVRB7FWPM5FNFR/7053623e-fe22-4623-a256-ffbed99f7421/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80MQ4YA4XP11DVRB7FWPM5FNFR/92bd9863-eadd-46c4-8162-f1fdcc54f28c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80MQ4YA4XP11DVRB7FWPM5FNFR/5fdab2c3-3042-4fd3-baec-410a7d916adf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SR0273",
+    "listed_days_ago": 73,
+    "broker_license": "79989",
+    "agency_license": "678665",
+    "zone_name": "PG One",
+    "dld_permit": "71563922012",
+    "rera_authority": "SKYRISE REAL ESTATE BROKERS EST.",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=eulpxdv4l7ckxur3qu8iv5a6829ec64xtsanqogfrerkeuvcs"
+  },
+  "market_data": {
+    "price_vs_average_pct": 14.63,
+    "size_vs_average_pct": -5.29,
+    "area_average_rent": 78511,
+    "area_average_size_sqft": 813
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "16297816",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-capital-bay-capital-bay-tower-a-16297816.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Capital Bay Tower A",
+  "community": "Business Bay",
+  "sub_area": "Capital Bay",
+  "address_full": "Capital Bay Tower A, Capital Bay, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.176727294921875,
+    "lng": 55.2715950012207
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 999,
+  "size_m2": 92.81,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Humaid Ali Hasan Aljawi Alzaabi",
+    "agency": "ALHARAM ALZAHABI REAL ESTATE",
+    "phone": "+971509872515",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Enjoy comfortable and hassle-free living in this furnished 1-bedroom apartment in Capital Bay Tower A, offering generous interiors and a spacious balcony in a well-connected location.\n\nProperty Details:\n\nBuilding: Capital Bay Tower A\nType: 1-Bedroom Apartment\nBuilt-Up Area: 999 sq ft\nStatus: Fully furnished\nMinimum contract: 6 months\nAll bills included\nHoliday Homes rental\n\nApartment Features:\n\nBright living and dining area with access to the balcony\nLarge balcony ideal for relaxing or entertaining\nFully equipped kitchen with ample storage\nSpacious bedroom with built-in wardrobes\nModern bathroom with quality finishes\n\nBuilding Amenities:\n\nSwimming pool\nFully equipped gym\n24/7 security\nCovered parking\n\nManaged and presented by Blue Ocean Holiday Homes, ensuring a smooth and professionally handled stay.\nContact Blue Ocean Holiday Homes today for more details or to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/792a769c-ba49-4d50-9936-cbd21efe17a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/2fe0eaaa-3254-4c70-91e3-400a26c7cc82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/e67e31d4-0e3d-42c4-831f-2cd617cc91b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/f9340ffe-e90f-43e3-a148-0985c51b6241/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/d75f7bac-401a-4645-ae4c-3967d7fcb4a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/7169724a-ad03-4198-9d8b-8ff7d9679da9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/be32bdd6-7536-407f-a1d8-f6d80207818d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/264b3010-ab0e-4b4b-b566-a30af15c63bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HCM4QQ9CNYDEVV2XPD60ZESJV0/68482e09-f0d8-4ac7-bc6d-b51fd6ecf453/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HCM4QQ9CNYDEVV2XPD60ZESJV0",
+    "listed_days_ago": 120,
+    "broker_license": "33485",
+    "agency_license": "",
+    "zone_name": "Capital Bay Tower A",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.8,
+    "size_vs_average_pct": 9.3,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

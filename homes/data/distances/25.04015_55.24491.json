@@ -1,0 +1,18 @@
+{
+  "lat": 25.04015,
+  "lng": 55.24491,
+  "building_name": "Glitz 3A",
+  "community": "Dubai Studio City",
+  "driving_km": 17.49,
+  "driving_min": 20.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 481.92,
+  "walking_min": 6625,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.08,
+  "marina_driving_min": 21.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 480.72,
+  "marina_walking_min": 6609,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

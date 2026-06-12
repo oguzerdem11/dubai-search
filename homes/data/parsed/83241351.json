@@ -1,0 +1,90 @@
+{
+  "listing_id": "83241351",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-sulafa-tower-83241351.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Sulafa Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Sulafa Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089462280273438,
+    "lng": 55.148929595947266
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 727,
+  "size_m2": 67.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Karan Devnani",
+    "agency": "MNR Real Estate LLC",
+    "phone": "+971526376668",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Sindhi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "M N R Real Estate LLC is pleased to offer this well-maintained and spacious 1-bedroom apartment for rent in the prestigious Sulafa Tower, ideally located in the heart of Dubai Marina. This apartment boasts a generous layout, modern interiors, and access to excellent building amenities, offering a comfortable and stylish lifestyle in a prime waterfront community.\n\nProperty Details:\n\n-1 Bedroom\n-2 Bathrooms\n-Balcony\n-Open-plan Kitchen\n-Bright Living Area with Large Windows\n-Built-in Wardrobes\n\nBuilding Facilities:\n\n-24/7 Security & Concierge Service\n-Swimming Pool\n-Fully Equipped Gym\n-Covered Parking\n-High-Speed Elevators\n-Walking Distance to Marina Walk, Tram & Metro\n\nArea Features:\nWalking Distance to Marina Walk\nClose to Tram & Metro\nEasy Access to Sheikh Zayed Road\nSurrounded by Shops, Cafés & Restaurants\nShort Distance to JBR Beach\n\nAbout Dubai Marina:\nDubai Marina is one of Dubai s most sought after waterfront communities, known for its luxury towers, vibrant promenade, and lifestyle convenience. Residents enjoy a blend of beach access, fine dining, retail, and excellent connectivity via metro and tram making it a perfect choice for end users and investors alike.\n\nThis is a fantastic opportunity to live in one of Dubai Marina’s most sought-after towers. Ideal for professionals, couples, or small families seeking a dynamic urban lifestyle close to the water.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/4501afda-2186-40de-bdd5-33c1a0f0971e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/0acf7285-aa6e-4da4-982f-e7e590918210/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/29337a5e-0b3f-4f65-bede-21798c19597d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/42b83a04-99dd-4f69-bd8d-be850e776c6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/e7f17a21-1a42-476a-ac13-969e4bcb46ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/cd682b3f-d505-4bbd-b2b0-606add2b34c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/a121696b-a550-4b12-8382-43b1fe84cde9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/bba28f14-c90c-40cc-9d0b-8783916daa34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W2ZXSN1575TGBKK91X35615M34/199bdb00-d38c-482b-8300-e2a544614b1a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "mnrrealestate-976584127",
+    "listed_days_ago": 42,
+    "broker_license": "82181",
+    "agency_license": "1096452",
+    "zone_name": "Sulafa Tower",
+    "dld_permit": "7127256000",
+    "rera_authority": "M N R REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=esbyy2tt30kt591x33274inhf25t4ww64yceiqigiqznpelcz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -15.07,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

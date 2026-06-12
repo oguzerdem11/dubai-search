@@ -1,0 +1,90 @@
+{
+  "listing_id": "90055910",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers-green-lakes-towers-2-90055910.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Green Lakes Towers 2",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "Green Lakes Towers",
+  "address_full": "Green Lakes Towers 2, Green Lakes Towers, JLT Cluster S, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.07839012145996,
+    "lng": 55.148658752441406
+  },
+  "price_aed_yearly": 109999,
+  "price_aed_monthly": 9166.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 988,
+  "size_m2": 91.79,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Fahad",
+    "agency": "Pioneer Homes Properties L.L.C",
+    "phone": "+971543939311",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Pioneer Homes is delighted to be offering this one Bedroom apartment for rent within Green Lakes Tower, Cluster S, in the ever-popular area of Jumeirah Lake Towers.\n\nProperty Features:\n\n- Available \n- Fully Furnished\n- Spacious\n- Built-In Kitchen Appliances (inc. Dishwasher)\n- Built-In Wardrobes\n- Metro Cluster\n\nBuilding and Community Amenities:\n\n- Swimming Pool\n- Gym\n- Spa\n- Walking distance to Dubai Metro Line\n- Close proximity to restaurants, cafes & shops\n\nSet around three large lakes and one area of parkland, JLT’s buildings hold a mix of offices, apartments and hotels, with shops, restaurants, cafes and other outlets at the base of nearly every tower.\n\nFor more information or to arrange your private viewing, please contact Muhammad Fahad.\nPioneer homes are the Brightest and Fastest Growing Real Estate Brokerage Firm in Dubai, so let us source your next property!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/896df74a-0037-48a6-9da0-33db8231ac69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/16ae323c-eca4-4141-a36d-f4453653cb90/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/4e3c446b-58a0-4ea7-bc8e-d877ba7f4112/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/302b6ed3-a4ec-40ae-b20d-385f05e45af3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/701d4689-8bb6-4db4-a068-c4579ab386af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/253dbe95-6cff-4cf3-899a-cc653020bacc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/97198996-9777-4226-adc5-b4f8e3082e51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/00ac2e7a-7df0-4134-80e3-dd6d63e77d62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GAZASQBDHY228GKY1P9FVNHBRR/dcb82594-79f1-417e-ad89-64cfb8422c9c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "GAZASQBDHY228GKY1P9FVNHBRR",
+    "listed_days_ago": 26,
+    "broker_license": "81315",
+    "agency_license": "1195511",
+    "zone_name": "Green Lakes Towers 2",
+    "dld_permit": "7119335400",
+    "rera_authority": "PIONEER HOMES PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ucprazmjv1rk23l62nlqvqviwg41l83bxdmuvwzuqonnkjbkm"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.77,
+    "size_vs_average_pct": 14.75,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

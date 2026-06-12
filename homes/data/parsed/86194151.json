@@ -1,0 +1,91 @@
+{
+  "listing_id": "86194151",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-promenade-beauport-tower-86194151.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Beauport Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Promenade",
+  "address_full": "Beauport Tower, Marina Promenade, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.074792861938477,
+    "lng": 55.13376235961914
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1023,
+  "size_m2": 95.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nesrine Belaid",
+    "agency": "Dacha Real Estate",
+    "phone": "+97144232006",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "1 Bedroom\nFurnished \nBuilt-in wardrobes\nUpgraded \nLow Floor\nSpacious 1023 sqft  \nEmaar \nClose To Beach\n\nDacha Real Estate is pleased to offer this amazing 1 bedroom apartment in Beauport tower in marina promenade. \n\nThis unit has been tastefully furnished and upgraded ,  this property features modern kitchen,  one bedroom with en-suite bathroom, powder room and balcony showing beautiful community view. The layout is spacious 1023 sqft  offering abundance  of natural light.\n\nMarina Promenade offers squash courts, BBQ area, gym and pool. It also offers easy access to SZR and is a 5 minute walk to the beach.\n\nCall Nesrine immediately to view\n\nFor further information or to arrange a viewing appointment please contact our head office or alternatively visit www.dacha.ae where you will find an extensive selection of properties available for sale and for rent.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/04921612-704f-400b-bdc8-5f501eb53eeb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/5df64e2d-db98-43cd-a41d-542d33719bb7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/b78a46ba-35dd-45b7-ae1e-00b325152fbb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/8cc10383-5579-4f19-8b23-3bbdbc7dbf0c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/4ca43053-f3b7-4f63-9ef6-723fb53a9f6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/1cc46b9e-2217-4abc-b459-6f4879379c02/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/83fd2468-c3ba-4537-ae7e-ce27149ea55a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/fc07ba07-febf-4f6e-ab52-4bb710c7bebd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/28d04b01-f5bf-4d16-a491-989ca453122d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2DWP67MT25Y2FPXXMM0VY5X8QM/1adcc85a-2c4c-40cf-97e6-3d965a4a3eb4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DREL-8495",
+    "listed_days_ago": 35,
+    "broker_license": "46464",
+    "agency_license": "560462",
+    "zone_name": "Beauport Tower",
+    "dld_permit": "7124011000",
+    "rera_authority": "DACHA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1c78g7f2dgam3w7lnlnbq2ngzuhuzjg62k5wxdmwxkjnqffnq"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": 18.95,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

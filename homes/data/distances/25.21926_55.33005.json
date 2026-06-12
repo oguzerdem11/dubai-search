@@ -1,0 +1,18 @@
+{
+  "lat": 25.21926,
+  "lng": 55.33005,
+  "building_name": "Al Jadaf Building",
+  "community": "Al Jaddaf",
+  "driving_km": 32.79,
+  "driving_min": 31.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 37.19,
+  "walking_min": 495,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 28.28,
+  "marina_driving_min": 26.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 35.98,
+  "marina_walking_min": 479,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

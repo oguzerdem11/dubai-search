@@ -1,0 +1,18 @@
+{
+  "lat": 25.03134,
+  "lng": 55.22369,
+  "building_name": "Bermuda Views",
+  "community": "Dubai Sports City",
+  "driving_km": 14.01,
+  "driving_min": 18.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 484.66,
+  "walking_min": 6661,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 16.21,
+  "marina_driving_min": 20.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.46,
+  "marina_walking_min": 6645,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

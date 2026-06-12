@@ -1,0 +1,18 @@
+{
+  "lat": 25.09386,
+  "lng": 55.31467,
+  "building_name": "Aras Heights",
+  "community": "Majan",
+  "driving_km": 25.38,
+  "driving_min": 24.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 487.9,
+  "walking_min": 6704,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 25.74,
+  "marina_driving_min": 27.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 486.7,
+  "marina_walking_min": 6688,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

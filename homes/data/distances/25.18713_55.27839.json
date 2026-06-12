@@ -1,0 +1,18 @@
+{
+  "lat": 25.18713,
+  "lng": 55.27839,
+  "building_name": "South Ridge 4",
+  "community": "Downtown Dubai",
+  "driving_km": 25.87,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.55,
+  "walking_min": 326,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.36,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.34,
+  "marina_walking_min": 310,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

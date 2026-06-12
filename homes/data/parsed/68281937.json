@@ -1,0 +1,89 @@
+{
+  "listing_id": "68281937",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-68281937.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 67000,
+  "price_aed_monthly": 5583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 469,
+  "size_m2": 43.57,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jonathan Lisika",
+    "agency": "K A I REAL ESTATE LLC",
+    "phone": "+971504641172",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "German"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "KAI Real Estate is pleased to present this modern one-bedroom apartment in Zada Tower by DAMAC, ideally located in the heart of Business Bay.\n\nDesigned for contemporary city living, this residence offers bright interiors and a private balcony with city views. Perfect for professionals and couples alike, it combines comfort, practicality, and style within one of Dubai’s most dynamic and well-connected neighborhoods.\n\nProperty Features:\nOne bedroom with built-in wardrobes\nTwo bathroom\nOpen-plan living and dining area\nBright interiors with floor-to-ceiling windows\nPrivate balcony with city views\nHigh-quality finishes\nCentral air conditioning\nWell-designed layout with ample natural light\n\nFacilities and Amenities:\n24/7 security with CCTV and concierge services\nShared swimming pool\nFully equipped gymnasium\nLandscaped gardens and outdoor spaces\nResident lounge and lobby areas\nCovered and dedicated parking\n\nPrime Location:\nSituated in Business Bay, the property offers quick access to Sheikh Zayed Road, Downtown Dubai, and Dubai Mall. Residents enjoy close proximity to cafés, restaurants, retail outlets, and the Dubai Canal promenade, along with convenient access to public transport including Business Bay Metro Station.\n\nAbout Business Bay:\nBusiness Bay is one of Dubai’s most vibrant districts, known for its modern skyline, waterfront lifestyle, and excellent connectivity. The area offers a mix of residential, commercial, and leisure spaces, making it a preferred destination for both living and investment.\n\nContact KAI Real Estate today to arrange a viewing or to learn more about this exceptional property.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/6f899c82-176c-4d5a-88d6-6a08d7222436/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/45e86e55-38d4-4328-8160-a728ce57ef22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/3deca860-fe17-4f66-914d-2a999d95398d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/67d8ea7a-a620-46cb-9589-6acba66a67ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/36361c68-a255-433c-be18-87c9ed18aca3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/6d7f0f9b-f5dd-4f29-9621-d8ddf8152247/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/c3f9f3dc-ba15-4dc1-941b-2bc4660fbb7c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G54XWPDQ3B8GK14XPEZJRQ1SKW/a93feddb-869a-4a09-b80c-c391de56e502/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ZT1BRFRAND-PF-KAIRE",
+    "listed_days_ago": 78,
+    "broker_license": "86966",
+    "agency_license": "1527855",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249150972",
+    "rera_authority": "K A I REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jb9c43atz7q1e2z7gzu77clgqe584ngcut83sirbbqaqrlwwt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.37,
+    "size_vs_average_pct": -48.91,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

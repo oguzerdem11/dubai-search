@@ -1,0 +1,88 @@
+{
+  "listing_id": "73868273",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-studio-city-azizi-beach-oasis-73868273.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Azizi Beach Oasis",
+  "community": "Dubai Studio City",
+  "sub_area": "Dubai Studio City",
+  "address_full": "Azizi Beach Oasis, Dubai Studio City, Dubai",
+  "coordinates": {
+    "lat": 25.037128448486328,
+    "lng": 55.23801040649414
+  },
+  "price_aed_yearly": 68000,
+  "price_aed_monthly": 5666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 595,
+  "size_m2": 55.28,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Inna Metlina",
+    "agency": "DIAMOND HILLS REAL ESTATE L.L.C",
+    "phone": "+971586401249",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "High floor. Furnished\n\nProperty Features:\n- 1 Bedroom\n- Built up area : 595 sq. ft\n- 1 Bathroom\n- Living Room\n- Fully Fitted Kitchen\n- Balcony\n- Unfurnished\n- 1 Parking Space\n- Amazing Amenities",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/46e757ef-7f89-4f6e-95f7-896de91c6d99/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/562700aa-60ca-4489-9471-0021e8bd3c7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/69827bea-3a57-4653-95fb-6732232b8fbc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/fbbc1035-2466-4ddf-b89c-7c54ff047c22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/08d67bd4-ff4a-4e52-b7a5-c0026b65420c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/b3c60b90-dd38-448d-bf4c-f95d76f4e93d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/4b20a4e0-dd0e-49b3-8c79-6cb1f56e39d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14BE9951526JGS3RTB3C48JR30/634ff882-cdc4-4181-88f1-ac8536ac0110/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "14BE9951526JGS3RTB3C48JR30",
+    "listed_days_ago": 65,
+    "broker_license": "57612",
+    "agency_license": "1120174",
+    "zone_name": "Azizi Beach Oasis",
+    "dld_permit": "71543430125",
+    "rera_authority": "DIAMOND HILLS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=64lof3a66sa00e9skoarizbsuj82xo7y4ya8dztmkjhwvfqhe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -8.46,
+    "size_vs_average_pct": -13.89,
+    "area_average_rent": 74281,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

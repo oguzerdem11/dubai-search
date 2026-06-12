@@ -1,0 +1,89 @@
+{
+  "listing_id": "87035983",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-binghatti-phoenix-87035983.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Binghatti Phoenix",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Binghatti Phoenix, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.049514770507812,
+    "lng": 55.2103271484375
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 797,
+  "size_m2": 74.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Constantin Gueulieu Moukam",
+    "agency": "Metropolitan Premium Properties",
+    "phone": "+971586488888",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Metropolitan Premium Properties is proud to present this modern 1-bedroom apartment in Binghatti Phoenix, District 13, Jumeirah Village Circle.\n\nThis brand-new high-floor unit offers strong ROI potential and is vacant, making it an excellent opportunity for both investors and end users.\n\nProperty Details and Features:\n\n1 Bedroom\nViews: Community view\nHigh floor\nBrand new condition\nVacant and ready to move in\nBright living and dining area\nModern kitchen with contemporary finishes\nBuilt-in wardrobes\nFloor-to-ceiling windows\nHigh ROI potential\nTemperature-controlled swimming pool\nFully equipped fitness studio\nLandscaped podium deck\nOutdoor seating and relaxation areas\nRetail outlets within the building\nSmart access control system\nCovered parking\n24-hour security and concierge service\n\nDistrict 13 in Jumeirah Village Circle is a well-established residential enclave known for its landscaped parks, peaceful surroundings, and convenient connectivity to major highways. Residents enjoy easy access to schools, supermarkets, cafés, fitness centers, and key destinations across Dubai.\n\nThe Metropolitan Group is the leading real estate agency in the UAE. We speak 44+ languages and offer our local and international clients exceptional service, expert advice, and comprehensive property sales, purchases, and rental support.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/14991ad5-3f44-47bf-8835-0c4b861a7ccf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/4f7dad4f-d25b-40f0-a40c-c5d2dadc7353/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/07176314-7d22-4f90-8c48-e46d4526ea61/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/2d875b76-efe2-4483-b0a2-25044f0ae56c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/d61b85a2-5d1d-4f6a-813c-70373ebb1dba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/d7eeda59-3e3b-4756-baab-7ef55eea852f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/cb0ca8d7-3bd0-45ba-a30a-268901636f8c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/5cca9750-7241-48c0-a27a-3e243d9b68af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EWE26Z4SQ944D68AKK4X4CWFXC/4416cd8e-d8f6-4939-8762-9e6b2cc1c79e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MPR-9878",
+    "listed_days_ago": 33,
+    "broker_license": "93517",
+    "agency_license": "679325",
+    "zone_name": "Binghatti Phoenix",
+    "dld_permit": "71610385056",
+    "rera_authority": "METROPOLITAN PREMIUM PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jtn7o33rknc8a2oq7cef2cnz1u6lbtxwrrqoumkyxmzsdqcyr"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.55,
+    "size_vs_average_pct": -3.04,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "94009765",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-heights-94009765.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Marina Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.0870418548584,
+    "lng": 55.14838409423828
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 746,
+  "size_m2": 69.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohamed Ibnomer",
+    "agency": "VIVID LIVING REAL ESTATE L.L.C",
+    "phone": "+971552465182",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience comfortable waterfront living in this spacious 1-bedroom apartment in Marina Heights, perfectly located in the heart of Dubai Marina. Offering 746 sqft of well-designed living space, this unit is ideal for professionals or couples looking for convenience, style, and value.\n\nThe apartment comes fully furnished with modern interiors, allowing for a hassle-free move-in. With a bright layout, generous living area, and a well-appointed bedroom, this property combines both comfort and practicality.\n\nKey Features:\n\nFully furnished and ready to move in\nSpacious 746 sqft layout\nBright living and dining area\nBuilt-in wardrobes\nWell-maintained unit\nOpen/closed kitchen with appliances\nHigh floor (optional if true)\nBalcony (optional if applicable)\n\nBuilding Amenities:\n\nSwimming pool\nFully equipped gym\n24/7 security & concierge\nCovered parking\nEasy access to Marina Walk\nClose to метро (DMCC Metro Station)\n\nLocation Highlights:\n\nSituated in Dubai Marina, one of the most sought-after waterfront communities in Dubai, residents enjoy:\n\nWalking distance to Marina Walk\nClose to restaurants, cafes & supermarkets\nEasy access to Sheikh Zayed Road\nNear Dubai Marina Mall",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/6d9d807f-28a5-449f-919e-adab0f135e74/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/cecd5336-cf9c-4cbc-979e-0de9bb7ab777/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/348ce9f2-c2e0-49a3-a08a-24cfcb6792c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/ccebcbb9-c91f-4f19-a597-0c9e350d17ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/ece0bd26-b725-4be0-9e80-657112a2cca0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/495ea9a5-40e5-468d-acc1-5702106cb9a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/fdcf7e2c-57a7-4555-bf90-e99295677793/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/366e0615-c5ac-4fd6-ae94-91ebdd66003c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/193535A83SDW4ZDZCERNJSQZAC/2dfb4b45-8aae-4299-950d-578b292b01ac/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "L-2323",
+    "listed_days_ago": 17,
+    "broker_license": "96093",
+    "agency_license": "1439657",
+    "zone_name": "Marina Heights",
+    "dld_permit": "7115325300",
+    "rera_authority": "VIVID LIVING REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ix3hog04y56lme8mr2de5j64yk5bzdq86xphzxlepxegisjbu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.04,
+    "size_vs_average_pct": -13.26,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

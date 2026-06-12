@@ -1,0 +1,18 @@
+{
+  "lat": 25.19978,
+  "lng": 55.27766,
+  "building_name": "Kempinski Central Avenue",
+  "community": "Downtown Dubai",
+  "driving_km": 26.82,
+  "driving_min": 26.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.39,
+  "walking_min": 338,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.31,
+  "marina_driving_min": 21.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.19,
+  "marina_walking_min": 322,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

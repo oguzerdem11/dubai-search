@@ -1,0 +1,18 @@
+{
+  "lat": 25.07104,
+  "lng": 55.12545,
+  "building_name": "Dubai Eye View | Deluxe Stay | Bright Unit",
+  "community": "5242 Tower 1",
+  "driving_km": 4.33,
+  "driving_min": 7.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.92,
+  "walking_min": 39,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.22,
+  "marina_driving_min": 10.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.17,
+  "marina_walking_min": 29,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

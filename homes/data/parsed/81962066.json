@@ -1,0 +1,90 @@
+{
+  "listing_id": "81962066",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-ocean-heights-81962066.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Ocean Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "price_aed_yearly": 158000,
+  "price_aed_monthly": 13166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1157,
+  "size_m2": 107.49,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Marvie Mae Castillo",
+    "agency": "E H PROPERTIES L.L.C",
+    "phone": "+971502713560",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Tagalog"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Marvie from E H Properties is thrilled to present this modern and furnished 1-bedroom apartment in the iconic Ocean Heights Tower. Features a bright open-plan layout, stylish interiors, and a balcony with open city view. Prime Marina location with top-tier amenities and easy access to the beach, tram, and Marina Walk.\n\nHighlights:\n\n- Furnished 1-bedroom apartment\n- Bright open-plan living area\n- Balcony with city view\n- Modern kitchen with built-in appliances\n- En-suite bedroom with ample storage\n- Access to pool, gym, spa & 24/7 security\n- 1 covered parking space\n- Steps from Marina Walk, cafés, transport & beach\n\nLocation — Where exactly it is & What’s nearby\n- Ocean Heights sits in Dubai Marina — a vibrant waterfront district with promenades, beaches, restaurants, shops, and a dynamic urban-coast lifestyle. \n- From Ocean Heights you have easy access to top Dubai attractions, malls, and major roads; public transport (metro, tram, water-taxi) is also within reach.\n\nFor more information or to schedule a viewing, contact E H Properties today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/0d794463-9dc7-47f9-982e-6510d90a85d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/94bf716c-9a09-4476-929e-b8db68114010/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/81651a6d-d763-426c-8cdb-cc19aaed0eec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/a9e3a1de-4fe9-4a7a-9b29-5104646b96cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/878134f2-d370-4039-a190-349b7aa925ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/31766e58-d08c-497d-8796-244b03ca1171/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/49c66a54-5355-47f7-b2b8-3857a25753fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/2848962f-8766-45d7-8069-96856f58f295/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/8479cb3d-435c-4b60-b6b0-c4c3e5d8e3ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DCND2WNBZYDGERD28ZG8Q1AJQR/ca4d1277-7614-4994-9c3f-799f0473e413/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "EH-R-1814",
+    "listed_days_ago": 45,
+    "broker_license": "67389",
+    "agency_license": "00000",
+    "zone_name": "Ocean Heights",
+    "dld_permit": "7127434300",
+    "rera_authority": "Regulatory Authority",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 37.48,
+    "size_vs_average_pct": 34.53,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

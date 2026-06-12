@@ -1,0 +1,91 @@
+{
+  "listing_id": "91355642",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-remraam-al-thamam-al-thamam-45-91355642.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Al Thamam 45",
+  "community": "Remraam",
+  "sub_area": "Al Thamam",
+  "address_full": "Al Thamam 45, Al Thamam, Remraam, Dubai",
+  "coordinates": {
+    "lat": 25.003372192382812,
+    "lng": 55.24662780761719
+  },
+  "price_aed_yearly": 55000,
+  "price_aed_monthly": 4583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 689,
+  "size_m2": 64.01,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Heba Elharery",
+    "agency": "Classic Properties Real Estate",
+    "phone": "+97142711116",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Korean"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Classic Properties Real Estate proudly presents this spacious and sunlit 1-bedroom apartment in the well-established community of Remraam.\n\nRemraam is a thoughtfully designed residential community offering a perfect blend of comfort, convenience, and modern living. Nestled amidst lush greenery, it provides a peaceful yet vibrant atmosphere, ideal for families and professionals alike.\n\nUNIT DETAILS:\n\n- 1 Bedroom\n- BUA 688.89 square ft.\n- 1 Bathroom\n- Open Kitchen\n- Balcony\n\nAMENITIES:\n\n- Swimming Pool\n- Gymnasium\n- High-Speed Elevators\n- 24-Hour Security\n- Retail Shops\n- Kids’ Play Area\n\nRemraam offers a mix of low and high-rise Moorish style buildings with a choice of studios and one- two- or three-bedroom apartments. The neighbourhood is friendly and quiet with parks and walking paths as well as shaded open spaces for children to play and spacious terraces. Communal swimming pools, lawns, barbecue areas and a mosque complete the picture.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/f18b9a54-f161-4513-9d22-67b64169db78/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/ad56ad80-69e4-4e8c-89d5-3599ad222cf6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/6df8a0af-aa4e-47bf-b28b-4f8d81d62de2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/31a062af-98aa-4488-9611-b055aad83c46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/741b9304-bffa-4495-8c1e-f08c41e58aa5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/6492a6a0-7102-4097-8e22-4b4f55a1124a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/8885dfb5-f36b-4fa3-beb0-74a17d2fcc83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/48b697d9-3b4b-4415-9f74-c9cfc239b205/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/6500a7fb-616d-4915-ac69-1f2f8940e2b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CM94VW2AKCXZWKETZDX4BCQXC/5b40b0d9-02ca-413e-9c25-73c8adefa4e2/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CPR1792",
+    "listed_days_ago": 23,
+    "broker_license": "49048",
+    "agency_license": "778323",
+    "zone_name": "Al Thamam 45",
+    "dld_permit": "7131994700",
+    "rera_authority": "CLASSIC PROPERTIES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=z6l57wcpjk9udkb6xriu912uri5uuvlt5np9jcoahjtxglryt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.89,
+    "size_vs_average_pct": -8.13,
+    "area_average_rent": 61035,
+    "area_average_size_sqft": 750
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

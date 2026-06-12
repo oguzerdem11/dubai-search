@@ -1,0 +1,92 @@
+{
+  "listing_id": "81923917",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-furjan-pg-one-81923917.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "PG One",
+  "community": "Al Furjan",
+  "sub_area": "Al Furjan",
+  "address_full": "PG One, Al Furjan, Dubai",
+  "coordinates": {
+    "lat": 25.034671783447266,
+    "lng": 55.14276123046875
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 922,
+  "size_m2": 85.66,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sema Abourian",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Armenian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Huspy is delighted to present you with this 2 bedroom apartment in the sought-after PG One, located in the vibrant Al Furjan community. \n\nApartment Specs:\n\n- Chiller free\n- Unfurnished\n- 3 bathrooms\n- Spacious layout\n\nStep into a modern haven with an open floor plan that maximizes space and natural light throughout the day. The apartment features a contemporary kitchen that flows seamlessly into the living and dining areas, ideal for entertaining guests or enjoying quality time with family. Each bedroom is generously sized, complemented by large windows to enhance the welcoming ambiance, while the master bedroom boasts an en-suite bathroom for added privacy.\n\nIn addition to the stylish architecture, residents can take advantage of the community’s excellent amenities, including parks and recreational facilities. Conveniently located, Al Furjan is just moments away from major attractions, including shopping, dining, and transport links, ensuring a lifestyle of ease and accessibility. Contact Sema Abourian today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/bddc67ee-1402-4adc-b11d-fde54df22ce5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/d7541c54-2bc4-4efd-9510-af46a655a92e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/b8fdbf66-dd33-405d-8e40-25bad65484d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/00602ceb-1372-41e0-919c-81b962946195/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/db71b497-95c1-4dfb-87ad-4719f3c9113c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/36c01ad8-1aaa-4eb3-b11c-4086ea85bc6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/8946050a-f29e-446d-9e61-78808b221b19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/c97fa9ed-fcc4-4af4-b5ea-306c43d60a12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/13cf5f86-ebe2-4664-bca5-221e87e1ef7a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8FPCDY9H44YNZD0B56WQA70ENM/dab7c72a-a922-4230-98bc-ec6871ecc435/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-8FPCDY9H44YNZD0B56WQA70ENM",
+    "listed_days_ago": 45,
+    "broker_license": "96401",
+    "agency_license": "584276",
+    "zone_name": "PG One",
+    "dld_permit": "71563920188",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=c1dzlr58ssnp0g440te8nnqgm0q9itxwfowvkszpuuoihhqre"
+  },
+  "market_data": {
+    "price_vs_average_pct": -1.94,
+    "size_vs_average_pct": -25.88,
+    "area_average_rent": 112174,
+    "area_average_size_sqft": 1244
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

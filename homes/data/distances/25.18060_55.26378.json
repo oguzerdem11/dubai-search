@@ -1,0 +1,18 @@
+{
+  "lat": 25.1806,
+  "lng": 55.26378,
+  "building_name": "ATRIA RA",
+  "community": "Business Bay",
+  "driving_km": 24.67,
+  "driving_min": 25.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 22.77,
+  "walking_min": 303,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.16,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.57,
+  "marina_walking_min": 287,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

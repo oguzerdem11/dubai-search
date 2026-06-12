@@ -1,0 +1,91 @@
+{
+  "listing_id": "80272941",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-14-belgravia-square-80272941.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Belgravia Square",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 14",
+  "address_full": "Belgravia Square, District 14, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.048561096191406,
+    "lng": 55.20402526855469
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1226,
+  "size_m2": 113.9,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Christina Saade ",
+    "agency": "PATRIMOINE SIGNATURE REAL ESTATE L.L.C",
+    "phone": "+971585743648",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This elegant and modern home offers a modern layout with quality finishes, stylish furnishings and a relaxing balcony overlooking the pool. Ideal for end-users seeking comfort, convenience, and premium community living.\n\nProperty Features:\n\n2 Bedrooms\nFully Furnished\nBalcony with Pool View\nWell Maintained Unit\nSpacious Living and Dining Area\nModern Open Kitchen\nBuilt-in Wardrobes\nCovered Parking\n\nBuilding Amenities:\n\nSwimming Pool\nFully Equipped Gym\nKids Play Area\nLandscaped Areas\n24/7 Security\nPremium Ellington Quality Development\n\nLocated in the heart of JVC, Belgravia Square offers easy access to main roads, parks, retail, and dining options.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/1d97ec9e-acf7-435c-8612-9d02c4d38225/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/fe9c1f11-5a48-474e-9389-03b542a4c0a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/19a5cd85-513c-4eb9-a268-975f864a13ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/1bee28f9-ade2-49cb-8e3e-35e685cb46d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/3c361908-c021-4365-827f-1fc9bfd25bd1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/cb0b4085-7f4f-4d27-9122-c3c0fa8f3210/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/030bfbb7-55de-4b10-904f-044742906ff7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/a2163d52-77e2-4183-8da4-bac2f8b91b7f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/56f70f05-8e97-45dc-bdff-b7ccd9fef15e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SDH9N1349NZYXAKATTZBF48WKC/a21487f7-5951-4b76-ba98-d68c03c56a0f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SDH9N1349NZYXAKATTZBF48WKC",
+    "listed_days_ago": 49,
+    "broker_license": "92146",
+    "agency_license": "1581456",
+    "zone_name": "Belgravia Square",
+    "dld_permit": "71236851751",
+    "rera_authority": "PATRIMOINE SIGNATURE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xwz0qki44rt4lmr1w74m4kzqsizf5a2zcugertldtlcfvchzw"
+  },
+  "market_data": {
+    "price_vs_average_pct": 20.73,
+    "size_vs_average_pct": -8.58,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

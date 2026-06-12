@@ -1,0 +1,88 @@
+{
+  "listing_id": "87886643",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-reva-residences-87886643.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Reva Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18700408935547,
+    "lng": 55.283016204833984
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 471,
+  "size_m2": 43.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Morteza Mohammadi",
+    "agency": "TEX & TEX REAL ESTATE L.L.C",
+    "phone": "+971557771011",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "TEX & TEX Real Estate is pleased to present this fully furnished 1-bedroom apartment for rent in Reva Residences, offering modern urban living in the heart of Business Bay.\n\nProperty Features:\n1 Bedroom | 1 Bathroom\n471 sq. ft.\nBalcony\nBuilt-in wardrobes\nFully fitted kitchen with appliances\nFully furnished\n\nBuilding Amenities:\nSwimming pool & fully equipped gym\nSpa, sauna & steam rooms\nLandscaped gardens & kids’ play area\n24/7 security & concierge services\nCovered parking & high-speed elevators\nPet-friendly community\n\nIdeally located with easy access to Sheikh Zayed Road, Al Khail Road, Downtown Dubai, and Dubai International Airport.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/16355c79-ef40-4f93-b2fc-33008e2f32f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/0bfe7df6-2b6c-463d-9c74-8c4e73e4c8b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/8aa85cdc-d20f-493f-ac53-bc26b61a0073/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/71254328-e731-4208-af89-9dc2e6411f49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/52500727-4f09-4210-83f1-6ee47c7d20fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/c6c33aaa-68de-4f00-8c38-50b32e117140/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/a18978b6-1d99-4bc5-b454-bd91c93147c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P44C1C48Y6CMJG5ZVP5DQCH9VC/995b7f7c-f66b-40eb-91d7-3c9b61a09d03/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Reva-KD",
+    "listed_days_ago": 31,
+    "broker_license": "58873",
+    "agency_license": "1129682",
+    "zone_name": "Reva Residences",
+    "dld_permit": "71157156730",
+    "rera_authority": "TEX & TEX REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vsmbtsggomr2babwdikvef4b7j1swnk5vldmrrjnfrojbprso"
+  },
+  "market_data": {
+    "price_vs_average_pct": -36.61,
+    "size_vs_average_pct": -48.69,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "77390921",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-crown-77390921.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Marina Crown",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Crown, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090208053588867,
+    "lng": 55.148292541503906
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 839,
+  "size_m2": 77.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate is pleased to offer you this amazing 1-bedroom apartment in Marina Crown Tower, Dubai Marina.\n\nPROPERTY SNAPSHOT:\n\n1 Bedrooms Apartment\n2 Bathrooms\nFully-furnished\nSpacious Living Room\nBalcony\nFitted Kitchen with Kitchen Appliances\nVacant\n\n\nFACILITIES AND AMENITIES:\n\nSwimming Pool\nFully Equipped Gymnasium\nChildren’s Play Area\nSauna and Steam Rooms\nJacuzzi\nBarbecue Area\nLandscaped Gardens\n24-Hour Security and Concierge Services\nPrivate Parking\nPet-Friendly Environment\nRetail Outlets on the Ground Floor\nHigh-Speed Elevators\nCommunity Lounge and Social Spaces\nWalking and Jogging Paths\n\n\nPROJECT HIGHLIGHTS:\n\nRising 52 storeys high, Marina Crown Tower offers a range of 1- to 5-bedroom apartments and penthouses. Known as one of Dubai Marina’s established residential towers, it combines prime location, impressive facilities, and timeless design.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/661eb453-1756-4f5a-8da9-b6ec3fdf7b8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/9e5da8a4-1ad0-431c-a6ac-d958abe6bf05/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/9a545807-2b41-418e-b4eb-be64cbacb93a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/dee54053-5129-43cd-8c7e-e6bcc4789751/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/0e43a5b7-d6b0-446b-91e9-3563bf9c8f1e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/27064710-1b8b-4d5b-8632-85b84790e67e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/320496d9-cd8c-40f9-93dd-52058078794a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7C2SFMJRRSSGE0GJKEM7NW0SJW/7c9ad90c-b4a3-4e36-be1c-0bf7c92915ce/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7C2SFMJRRSSGE0GJKEM7NW0SJW",
+    "listed_days_ago": 56,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Crown",
+    "dld_permit": "7115522300",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5wx0xiww4uyrggqj3r4bznlq4h6orqaevfosavknkinwadcna"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -1.99,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

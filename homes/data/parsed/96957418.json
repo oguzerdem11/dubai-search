@@ -1,0 +1,91 @@
+{
+  "listing_id": "96957418",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-96957418.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Nauman Muhammad Irfan",
+    "agency": "Foot Print Real Estate - Branch",
+    "phone": "+971585942300",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Footprint Real Estate proudly presents this spacious 1-bedroom apartment in Elite Residence, Dubai Marina. \nSituated in one of the most iconic towers in Dubai Marina, this apartment offers an exceptional blend of luxury, comfort, and modern city living. Featuring elegant interiors, premium finishes, and floor-to-ceiling windows, the residence is filled with natural light and city views. \n\nProperty Features:\n1 Bedroom\n2 Bathrooms\nSpacious living and dining area\nFloor-to-ceiling windows\nBuilt-in wardrobes\nBright, thoughtfully designed layout\n\nBuilding Amenities:\nSwimming pool\nFully equipped gym\nChildren’s play area\nLeisure and relaxation spaces\n24/7 security and concierge services\nPremium high-rise facilities\n\nPrime Location:\nDubai Marina Walk – 2 minutes\nJBR Beach – 5 minutes\nPalm Jumeirah – 10 minutes\nDubai Marina Mall – 5 minutes\n\nAbout the Community:Dubai Marina is one of the city’s most vibrant waterfront destinations, offering a dynamic lifestyle surrounded by upscale dining, cafés, retail outlets, and leisure attractions. With excellent connectivity and a lively atmosphere, it remains one of the most desirable residential areas in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/83a2867e-8517-4f09-a5d2-dd25850a92b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/28ae8358-175e-4fc3-8201-895e94f78af5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/61d46b2b-f87a-43d1-91fd-8a05d07c485d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/6a44c119-7b7d-460c-a469-9c0eb3e13d4a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/3a35bf93-e650-426d-a78a-3b81a70fd193/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/36431424-614d-495d-a6c2-7582fd25f325/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/f2548f85-d497-40f1-8498-32a9a940c8e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/412844a9-170a-45b3-b3c5-940ed6ca8b56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/29179788-feee-43db-b325-caa3f9992a41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FM3A2TWSFMSA060H6EN9MPR4ZM/168b1ee4-5f3a-4dc3-8d25-84ebda792fac/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "107683-Cr4vog",
+    "listed_days_ago": 10,
+    "broker_license": "65286",
+    "agency_license": "609863",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148108450",
+    "rera_authority": "FOOT PRINT REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=agjbnmpksmfclyov1j9jedqifwaz7tp3rfgtjhnamadzbuixu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.74,
+    "size_vs_average_pct": -14.3,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

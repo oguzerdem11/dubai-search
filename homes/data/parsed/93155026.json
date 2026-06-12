@@ -1,0 +1,90 @@
+{
+  "listing_id": "93155026",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-b-lake-view-tower-93155026.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Lake View Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster B",
+  "address_full": "Lake View Tower, JLT Cluster B, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067476272583008,
+    "lng": 55.13835144042969
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1416,
+  "size_m2": 131.55,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Adeel Rauf Raja Muhammad  Rauf",
+    "agency": "ECOVIBE PROPERTIES L.L.C",
+    "phone": "+971585445597",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This 1-bedroom apartment in Lake View Tower in JLT Cluster B is offered for rent and features a contemporary, furnished interior. The home offers an open-plan living, dining, and kitchen layout with large windows that bring in natural light and provide a downtown city view. The unit includes two well-finished bathrooms and a modern bedroom setup, suitable for residents seeking a practical home in a central community. \n\n\nKey Features & Amenities:\n\n\n1 Bedroom\n\n2 Bathrooms\n\nFurnished unit\n\nOpen-plan living area\n\nModern fitted kitchen\n\nBuilt-in storage\n\nDowntown city view\n\nBalcony or terrace\n\nSwimming pool\n\nGym or health club\n\n\n\nAdditional Property Features:\n\n\nWalk-in closet storage\n\nContemporary primary bedroom\n\nFreestanding bathtub\n\nWalk-in shower\n\nRecessed ceiling lighting\n\nLobby in building\n\nReception/waiting area\n\nCCTV security\n\nSecurity staff\n\n24-hours concierge\n\nFreehold building\n\nJLT parks nearby\n\n\n\nSituated in Jumeirah Lake Towers, this apartment benefits from a community known for its lakefront setting, landscaped areas, and mixed-use environment. Residents have access to restaurants, cafes, and retail outlets within walking distance, with additional fitness and leisure options spread across the community. Public transport and main road access enhance daily commuting for professionals and families living in this well-connected area.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/c5283bf7-7bf1-418c-b6a0-30353beda2e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/c8d48721-8b7b-45e0-b491-6b7641fa5135/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/69e84f3d-4708-4dd2-9b28-bc4fabab8fe5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/616cd161-fcb3-4796-b54a-8bb1d2b1c890/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/b5e1d0c1-6b47-45c1-9dc4-3802f368775c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/7aa55b74-f2df-4ac1-9dc5-0064b3167018/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/8b48648b-fa50-412a-a296-7ed2ca8b8b09/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JW1BE58VYBRRRRKC1JHCMNBXWC/12850614-0e2b-4097-8e57-0cbb54a1df77/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Div-Lake",
+    "listed_days_ago": 19,
+    "broker_license": "93810",
+    "agency_license": "1461340",
+    "zone_name": "Lake View Tower",
+    "dld_permit": "7122560500",
+    "rera_authority": "ECOVIBE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=v2jlynyhjgdvn4sw9vhueld215xqdytnbdbvqxfxlxkgszynv"
+  },
+  "market_data": {
+    "price_vs_average_pct": 32.08,
+    "size_vs_average_pct": 64.46,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

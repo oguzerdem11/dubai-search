@@ -1,0 +1,18 @@
+{
+  "lat": 25.0795,
+  "lng": 55.1515,
+  "building_name": "Al Seef Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 6.1,
+  "driving_min": 9.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.44,
+  "walking_min": 32,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.83,
+  "marina_driving_min": 10.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.88,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

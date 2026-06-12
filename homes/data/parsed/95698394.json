@@ -1,0 +1,86 @@
+{
+  "listing_id": "95698394",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-the-crescent-taj-grandeur-residences-mughal-95698394.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Mughal",
+  "community": "Palm Jumeirah",
+  "sub_area": "Taj Grandeur Residences",
+  "address_full": "Mughal, Taj Grandeur Residences, The Crescent, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.09857940673828,
+    "lng": 55.12171936035156
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1096,
+  "size_m2": 101.82,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bermet Sagymbekova",
+    "agency": "City Star Real Estate Broker",
+    "phone": "+97144323465",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience resort-style living in this spacious apartment located in the prestigious Grandeur Residences, Palm Jumeirah. Offering generous living spaces, premium amenities, and an exclusive beachfront lifestyle, this property is perfect for those seeking comfort and luxury in one of Dubai’s most iconic destinations.\n\nProperty Features:\n\n* Built-up Area: 1100 sqft\n* Spacious layout with bright interiors\n* Large 2 private balconies\n* Dedicated parking space\n* Well-maintained residence\n* Access to private beach\n* Swimming pool and fully equipped gym\n* 24/7 security and concierge services\n* Family-friendly community\n\nLocation Highlights:\n\n* Prime location on Palm Jumeirah\n* Easy access to Nakheel Mall, restaurants, beach clubs, and luxury hotels\n* Short drive to Dubai Marina and Sheikh Zayed Road\n\nEnjoy the perfect blend of privacy, comfort, and waterfront living in one of Dubai’s most sought-after communities.\n\nContact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/7182c6e3-dc84-4f87-92e9-ed1857e40e07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/4396b634-733d-4c18-a041-11bfb2eb073c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/f9f768c8-9f2e-42f0-9933-2c1690bf4cf9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/cc946481-a539-4899-a7db-74f4c089a304/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/382047b4-ce76-4e17-bf6d-f60f1404e1bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TQQYX92AZ0Q1JJ7Y7PXRKGXDW/38ffd064-fd81-40d4-9221-3b2c0841f6cc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6TQQYX92AZ0Q1JJ7Y7PXRKGXDW",
+    "listed_days_ago": 13,
+    "broker_license": "47354",
+    "agency_license": "682085",
+    "zone_name": "Mughal",
+    "dld_permit": "7182703610",
+    "rera_authority": "CITY STAR REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3op1lqntgeljbval1csylvkfrk8hpr8dvj6hcesecpqylqljk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.9,
+    "size_vs_average_pct": -4.11,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

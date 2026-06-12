@@ -1,0 +1,89 @@
+{
+  "listing_id": "89643197",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-orra-the-embankment-orra-the-embankment-tower-1-89643197.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Orra The Embankment Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "Orra The Embankment",
+  "address_full": "Orra The Embankment Tower 1, Orra The Embankment, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06492042541504,
+    "lng": 55.141788482666016
+  },
+  "price_aed_yearly": 89400,
+  "price_aed_monthly": 7450.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 959,
+  "size_m2": 89.09,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 3,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nurmohomed Kassam",
+    "agency": "N M K REAL ESTATE L.L.C",
+    "phone": "+971543449789",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "We are pleased to present this stunning 1-bedroom apartment located in ORRA The Embankment, Jumeirah Lake Towers. Spanning 959 sqft and including a storage room, this fully furnished home offers a bright, spacious, and thoughtfully designed living environment.\n\nProperty Features:\n\n-2-3 Cheques \n-High Floor \n-959.39 sqft \n-Fully Furnished \n\n- Swimming pool\n- Fully equipped gym\n-Wellness and relaxation facilities\n-24/7 security and concierge services\n-Covered parking\n\n\nThe living and dining areas are enhanced by large windows that allow for plenty of natural light, while the interiors feature modern décor and high-quality furnishings for both comfort and style. The bedroom includes built-in wardrobes, and the additional storage room provides extra convenience. The open-plan kitchen is fully equipped with modern appliances and ample cabinet space.\n\nAll information and measurements are provided to the best of our knowledge.\n\nFor more details or to arrange a viewing, please get in touch via WhatsApp, phone, or email.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/e417a426-9946-408e-bdb3-268d6700cfd9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/aeb28014-fad2-4a62-b328-dda67da3642e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/0321c640-3395-4214-95af-dba5934adc21/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/246fda11-9f40-4a7f-9c54-f7f647d6d053/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/65957403-2048-42f0-992b-719ae1744014/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FKZ4V36DJ375TP7MF66CWZY1DW/79cd0e44-dd6a-4d15-a517-a7df4b96a857/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "FKZ4V36DJ375TP7MF66CWZY1DW",
+    "listed_days_ago": 27,
+    "broker_license": "70910",
+    "agency_license": "1294057",
+    "zone_name": "Orra The Embankment Tower 1",
+    "dld_permit": "7116779772",
+    "rera_authority": "N M K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=j4h85uu9e35ea2t2ns30hd3oq8nqpexivrs1nfbpmnykbcjrh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.56,
+    "size_vs_average_pct": 11.38,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "85741547",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-b-lake-view-tower-85741547.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Lake View Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster B",
+  "address_full": "Lake View Tower, JLT Cluster B, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067476272583008,
+    "lng": 55.13835144042969
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1398,
+  "size_m2": 129.88,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Faheem Ulhassan",
+    "agency": "Kroft",
+    "phone": "+971585984408",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Features:\n-Bedrooms: 2\n-Bathrooms: 3\n-Size: 1,398.02 Sq. Ft.\n-Balcony with Lake View\n-Spacious Layout\n\nAmenities:\n-Dedicated Lobby\n-24/7 Security\n-Children’s Play Area\n\nConnectivity / Location Highlights:\n-Emirates International School – 1 km\n-Dubai International Airport – 30 km\n\nDescription:\nKroft Realty presents this well-designed apartment offering a balance of comfort and functionality, enhanced by serene lake views. The layout is thoughtfully planned to maximize natural light and living space, creating an inviting atmosphere suitable for both end-users and investors.\n\nPositioned within a vibrant and well-established community, residents benefit from access to a wide range of lifestyle amenities including parks, dining, and entertainment options. This property presents a strong opportunity for those seeking a refined urban setting with consistent rental demand.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/0043a350-99ac-4814-8fc1-5b00400431e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/24ab0c38-f021-49f3-8014-65c502569c20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/6ff16ad3-2283-4c20-b243-acb638cbe989/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/2fcddb02-43fc-4ddd-b397-efed65fb4e80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/e7c196f0-a36d-49f4-8798-6ca1892d2e21/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/7ecc625d-e1d5-4980-baf7-dc2efd8e3dae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/84J2V2EHC6BD7F367X2Q8QXMBW/6a013193-59ab-4e7d-9221-f30cc0f50827/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "KR-SH-JLT-260507",
+    "listed_days_ago": 36,
+    "broker_license": "33024",
+    "agency_license": "1486121",
+    "zone_name": "Lake View Tower",
+    "dld_permit": "7122527200",
+    "rera_authority": "CENTURY REALTORS REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=w5vonwr4wbw3gog16llxrzapte7ngowe424bfleakoztvzblb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.46,
+    "size_vs_average_pct": 1.9,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

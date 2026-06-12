@@ -1,0 +1,91 @@
+{
+  "listing_id": "94442521",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-damac-maison-the-distinction-94442521.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Damac Maison The Distinction",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Damac Maison The Distinction, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.187854766845703,
+    "lng": 55.279640197753906
+  },
+  "price_aed_yearly": 105000,
+  "price_aed_monthly": 8750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 772,
+  "size_m2": 71.72,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Imaduddin Ahmed Abdul Hameed ",
+    "agency": "ALHARAM ALZAHABI REAL ESTATE",
+    "phone": "+971509872515",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu",
+      "Kannada"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience modern and comfortable living in this fully furnished 1-bedroom apartment located in The Distinction, Downtown Dubai. Spanning 772 sq. ft., this stylish apartment is ideal for tenants seeking short-term stays or yearly contracts with flexible monthly payment options.\n\nThe apartment features elegant interiors, quality furnishings, a bright living space, and a fully equipped kitchen, offering a comfortable move-in-ready home in one of Dubai’s most sought-after locations. Perfect for professionals, couples, and corporate tenants looking for convenience and premium city living.\n\nDirectly from the landlord with transparent communication and absolutely no agent commission. Residents also enjoy free maintenance service and complimentary cleaning service once every month for added comfort and convenience.\n\nProperty Features:\n\n1 Bedroom\nFully Furnished\n772 Sq. Ft.\nModern Furniture & Interiors\nSpacious Living Area\nBuilt-in Wardrobes\nFully Equipped Kitchen\nCentral Air Conditioning\nReady to Move In\n\nBuilding Amenities:\n\nSwimming Pool\nFully Equipped Gym\nCovered Parking\n24/7 Security\nConcierge Service\nHigh-Speed Elevators\nLuxury Lobby & Facilities\n\nCommunity Highlights:\n\nPrime Downtown Dubai Location\nMinutes Away from Dubai Mall & Burj Khalifa\nNearby Restaurants, Cafes & Retail Outlets\nEasy Access to Business Bay & Sheikh Zayed Road\nVibrant Lifestyle & Entertainment Options\n\nAdditional Benefits:\n\nFree Maintenance Service\nComplimentary Cleaning Service Once Every Month\nNo Agent Commission\nDirect from Landlord\nFlexible Rental Options Available",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/fdbe76e6-60c4-444e-95e8-fd6b85883746/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/6126b614-7e3a-456a-ba42-d865bb7407eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/16fcc66c-83db-4a91-a4ea-7f30029225fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/44d9959b-e77d-4d37-adf5-336fed97729e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/13a9d1d4-c5d3-4baf-b7c4-2da1940c5d25/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/568c4e18-45f5-4a14-ba23-90e7c1de24fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/cfdf6801-70a3-4a86-b736-4913a0d9f1b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SQZBDFEMB3JR5M811F6R85J5YG/52de7534-c6f2-4259-ac65-177253929d41/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SQZBDFEMB3JR5M811F6R85J5YG",
+    "listed_days_ago": 16,
+    "broker_license": "86924",
+    "agency_license": "",
+    "zone_name": "Damac Maison The Distinction",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -27.27,
+    "size_vs_average_pct": -13.84,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

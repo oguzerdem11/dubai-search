@@ -1,0 +1,88 @@
+{
+  "listing_id": "83653374",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-west-five-business-bay-residences-83653374.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "West Five Business Bay Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "West Five Business Bay Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17854118347168,
+    "lng": 55.27231216430664
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 638,
+  "size_m2": 59.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Yana Kior",
+    "agency": "Domstar Real Estate Brokerage",
+    "phone": "+971585279041",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Domstar Real Estate Brokerage proudly presents this premium 1-bedroom apartment in West Five Business Bay Residences (Marriott Branded), offering a unique combination of luxury living, hotel-style services, and a prime location in the heart of Business Bay.\n\n6 MONTHS RENTAL: AED 45,000\nAnnual rent - 85,000 AED\n\nProperty Details:\n\n- 1 Bedroom\n- 1 Bathroom\n- Size: 638 sq ft\n- Floor: 5\n- Brand New\n- Unfurnished\n- Open Kitchen with Branded Appliances\n- Built-in Wardrobes\n- Floor-to-Ceiling Windows\n\nBuilding Features & Amenities:\n\n- Rooftop Infinity Pool with Lounge Area\n- Fully Equipped Gym\n- Spa & Sauna\n- Concierge & Valet Services\n- 24/7 Security\n- Business Lounge & Meeting Rooms\n- Reception & Dedicated Service Team\n\nLocation Highlights:\n\n- Prime Business Bay Location\n- 3 Minutes Walk to Promenade\n- Close to Dubai Water Canal\n- Easy Access to Downtown Dubai\n- Near Burj Khalifa & Dubai Mall\n\nExperience elevated living in a Marriott-branded residence with premium services and exceptional connectivity to Dubai’s key destinations.\n\nContact Domstar Real Estate Brokerage today to arrange a viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/2b34c34e-ce6e-4f83-9a75-1862e1e87446/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/451c2a7e-c8ae-431d-9b6b-571841276e10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/3315487e-368c-47a8-9e3a-f4e758b7a5e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/3e450ca7-96f9-47f1-b307-e10e1a32c713/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/192b3679-24f5-47fb-89df-82161ab9e569/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/8cdbf6f0-b59d-406c-a1c1-afe5e6803afa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXJW8R54WMWMXNVTWD51ZX7N44/f2dd1465-6d43-4116-b54d-10d9770bf6e4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RXJW8R54WMWMXNVTWD51ZX7N44",
+    "listed_days_ago": 41,
+    "broker_license": "60096",
+    "agency_license": "1040823",
+    "zone_name": "West Five Business Bay Residences",
+    "dld_permit": "71502348024",
+    "rera_authority": "DOMSTAR REAL ESTATE BROKERAGE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=lh224a5cfdz0g90wwlw6aens5vn65qlz44jjqgdmeemqzknth"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.16,
+    "size_vs_average_pct": -30.5,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.10849,
+  "lng": 55.19896,
+  "building_name": "Manazil Al Barsha 02",
+  "community": "Al Barsha",
+  "driving_km": 13.27,
+  "driving_min": 17.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 9.32,
+  "walking_min": 124,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.76,
+  "marina_driving_min": 13.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.36,
+  "marina_walking_min": 125,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

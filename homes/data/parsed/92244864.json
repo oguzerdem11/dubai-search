@@ -1,0 +1,92 @@
+{
+  "listing_id": "92244864",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-damac-towers-by-paramount-tower-d-92244864.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Tower D",
+  "community": "Business Bay",
+  "sub_area": "Damac Towers by Paramount",
+  "address_full": "Tower D, Damac Towers by Paramount, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.185823440551758,
+    "lng": 55.29192352294922
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 940,
+  "size_m2": 87.33,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rwaida Morcel",
+    "agency": "Keys Please Holiday Homes Rental",
+    "phone": "+971528116111",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Italian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Beautiful Paramount By Damac One Bed 10 minutes drive from Dubai Mall , Consider this spacious and fully equipped One Bedroom apartment at Business Bay \n\nPlease note :\n* Rental prices do not include 5% VAT and tourism dirham Tax. \n* Rates and availability vary depending on the booking dates and length of stay.\n*Required for minimum stay of 4 nights\n* Housekeeping, Breakfast, Transportation, Laundry, Excursions upon request and availability against extra charge\n*Security deposit is required, and will be given back on check out date provided that there are no changes or damages inside the unit\n*Rental prices does not include end of stay sanitation fee\n*Early check in request is subject to availability\n*Late check out request is subject to availability and charges may apply depending on the time of check out requested\n*Baby cot is available on request at a extra charge\n* Pet friendly \nAnnual rates \none cheque payment ,\n5% Agency Fee, 5 % Vat & 10% Deposit \nRenewable short Term Rental contract NO Ejari is offered \n\nAsk us for long term stay Specials rates with multiple cheques payment  with all bills included",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/a25d16af-638e-4144-98fd-ba9f3793d728/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/e8018f04-cd5e-4ffb-aeac-238f19f4247d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/c1e32a36-c10e-43a2-914b-594d64b761db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/6ef90b0f-806c-4fc3-b7e0-c9a091d5921a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/97293020-c4bb-4fd9-a495-3a52fdaff57c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/0b952812-03cf-461b-898a-24d2d001b4ee/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/0b3175bb-5fb6-41fd-b159-ea031d257abf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/6e9cbc3b-0e65-46b7-90c5-72dad24d1f92/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/a1ec15c5-9e21-4065-93e4-6b85014a4b73/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FGZCX0345Q604GKTEQAGKJMK7W/ab582d4b-ac26-41e8-b36f-4278e5bae7e6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "FGZCX0345Q604GKTEQAGKJMK7W",
+    "listed_days_ago": 21,
+    "broker_license": "727937",
+    "agency_license": "",
+    "zone_name": "Tower D",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": 2.4,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

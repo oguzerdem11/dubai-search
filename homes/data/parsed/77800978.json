@@ -1,0 +1,89 @@
+{
+  "listing_id": "77800978",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-fortunato-77800978.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Fortunato",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Fortunato, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06601333618164,
+    "lng": 55.212989807128906
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 857,
+  "size_m2": 79.62,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Nasir Abdullah",
+    "agency": "Mercury Real Estate",
+    "phone": "+971555800213",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu",
+      "Persian/Farsi",
+      "Baluchi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "large apartment with terrace\n\nwell maintained \n\nchiller free ( no AC bills )\n\nlocated near to circle mall\n\nvery easy access and reachable from hessa street\n\narea size: 857 sq ft\n\nRent Price: AED 65,000/-\n\nFor more info or viewing please contact \n\nMERCURY REAL ESTATE\n\nAMENITIES:\n\n24/7 MAINTENANCE\n24/7 SECURITY\nCHILDREN'S PLAY AREA\nGYM\nOUTDOOR SWIMMING POOLS\nPARKING\n\nwas already a vibrant community with more than 800 homes and an upcoming community retail and recreation center, will further enhance our newest community with convenient, every day facilities that residents want and need. The high-end homes will be built in clusters and be connected by a series of parks and walkway\n\nMECURY REAL ESTATE BROKER\n\nWe believe that property transactions should be a source of excitement, not stress. Our team of seasoned professionals combines decades of industry experience with innovative, forward thinking solutions designed to make your busy life more pleasant and your real estate goals more achievable.\n\nWhether you're looking for a quick and easy way to find your dream home, maximize the return on your investment, or navigate the complexities of a property sale, Mercury Real Estate is your trusted partner every step of the way.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/fa9ad057-4199-4036-8faf-2beb9ec67ca1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/39c1c192-5516-4272-ab51-c52c4592d051/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/dad653ee-78d9-4294-837f-1005489ec49d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/0a556326-7eec-4722-97bf-993e246856ee/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/c9326f07-78fb-4dd0-8db3-dead4fe1291f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/65DEN57VQZY54N52DQXMAYWK3W/14d7c0d9-0335-4903-bcdc-43817749b0d8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "M-R-18170426",
+    "listed_days_ago": 55,
+    "broker_license": "28493",
+    "agency_license": "991005",
+    "zone_name": "Fortunato",
+    "dld_permit": "7116010408",
+    "rera_authority": "MERCURY REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ja5wawyz20xgy91rxkmbq0yfvcbks4ite7rzhkficdaleewuo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.94,
+    "size_vs_average_pct": 3.88,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

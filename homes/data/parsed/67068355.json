@@ -1,0 +1,88 @@
+{
+  "listing_id": "67068355",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-pearl-house-67068355.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Pearl House",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Pearl House, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.053808212280273,
+    "lng": 55.210750579833984
+  },
+  "price_aed_yearly": 83000,
+  "price_aed_monthly": 6916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anton Pimenov",
+    "agency": "DDA Real Estate",
+    "phone": "+971509323748",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "DDA Real Estate is delighted to offer this fully furnished 1-bedroom apartment in Pearl House 1, located in the vibrant community of Jumeirah Village Circle. This stylish residence combines modern design with everyday convenience, making it an excellent choice for singles, couples, or young professionals.\n\nThe apartment features a contemporary layout with comfortable living spaces, quality finishes, and a private balcony, creating a bright and welcoming home.\n\nProperty Details:\n\n1 Bedroom\n1 Bathrooms\nSize: 736 Sq. Ft.\nFully Furnished\nPrivate Balcony\nBuilt-in Wardrobes\nFully Equipped Kitchen with Appliances\nCentral Air Conditioning\nSmart Home System\nCovered Parking\n\nLocation Highlights:\n\nSituated in Jumeirah Village Circle, residents benefit from a well-connected and family-friendly environment with easy access to supermarkets, mosques, cafés, and restaurants. The community also offers convenient connectivity to major roads, making daily commuting simple and efficient.\n\nThis apartment provides a perfect balance of comfort, convenience, and modern living in one of Dubai’s most popular residential neighborhoods.\n\nContact DDA Real Estate today to arrange a viewing.\n\n*Ijaz Shah",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/120493e8-9ec1-407d-9387-0b896ab4ae2b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/f46f1cea-51d4-4297-b851-5651c131bac4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/240d8a53-3895-420f-9550-fe914cf79ae4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/21b96b63-8c73-4b2a-8753-9ecf6172b59d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/d92508fc-ef3a-438a-9cb3-63272e4bf8cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/2c865732-8d26-422c-810d-571bf683105e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/1110403c-a889-4761-8204-6c80191ecda2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/072KG712J6HG7GRN10J5P6CQZ0/2174f98a-8f57-427d-9bae-4357c777fe41/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "072KG712J6HG7GRN10J5P6CQZ0",
+    "listed_days_ago": 81,
+    "broker_license": "92400",
+    "agency_license": "1084263",
+    "zone_name": "Pearl House",
+    "dld_permit": "71522807576",
+    "rera_authority": "D D A REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=87zops2spgw15kqxlju45ut2xrbkixtiktsokwuuurcikooor"
+  },
+  "market_data": {
+    "price_vs_average_pct": 6,
+    "size_vs_average_pct": -10.34,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

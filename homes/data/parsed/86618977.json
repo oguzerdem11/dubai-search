@@ -1,0 +1,90 @@
+{
+  "listing_id": "86618977",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-sadaf-sadaf-6-86618977.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Sadaf 6",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Sadaf",
+  "address_full": "Sadaf 6, Sadaf, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.081241607666016,
+    "lng": 55.13794708251953
+  },
+  "price_aed_yearly": 104448,
+  "price_aed_monthly": 8704.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1434,
+  "size_m2": 133.22,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Danyal Khan",
+    "agency": "Royal Home Real Estate",
+    "phone": "+971564043138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover a spacious 2-bedroom apartment in Sadaf 6, a prominent address within Jumeirah Beach Residence (JBR) that perfectly embodies premium coastal living. This exquisite property offers an impressive 1,434 sq ft of living space, ensuring ample room for both relaxation and entertainment. With three well-appointed bathrooms, each designed with modern finishes, convenience and comfort are paramount. This unfurnished residence presents a canvas for personalization, inviting prospective residents to bring their unique style to life.\n\nProperty Features:\n* Expansive 1,434 sq ft layout\n* En-suite bathrooms for ultimate privacy\n* Unfurnished, allowing for custom decor\n* Access to high-end facilities and services\n* Spectacular views of the iconic JBR skyline\n* State-of-the-art fitness center onsite\n* Direct beach access for ideal leisure\n* 24/7 security and concierge services available\n* Private parking included for convenience\n* Proximity to vibrant dining and shopping options\n\nNestled in one of Dubai's most sought-after locales, residents will relish the lively atmosphere and the diverse assortment of leisure activities at their doorstep. Just a stone's throw away from pristine beaches, JBR offers a wealth of entertainment options, grocery stores, and renowned restaurants. The community provides numerous parks and playgrounds, making it an ideal environment for families seeking an active lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/2709d2af-e7da-48e3-b720-2633c55e48bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/f26b77b6-d848-47c8-8536-18ae631866dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/ca936ba6-4bee-494c-90a3-1750ba047909/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/fff70ad0-e2de-4d6f-a042-f294cc209ffa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/d4025c04-9c79-4d96-af34-87b907b811ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/c2134464-9192-44d0-ac67-af092cee414f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/c7f757eb-321c-4ff8-8cf4-99ee0e4cec7f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/9977d480-d9cc-46e8-99cc-71fefaa4ff3d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/236edc7b-2786-42b4-a4f7-47a4f77b7b9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YS3XMVQ92TY9HYZXRS97GMYWV8/70897c96-5fdb-4c3e-bf51-d7f87b7886c6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-74281006",
+    "listed_days_ago": 34,
+    "broker_license": "76250",
+    "agency_license": "644917",
+    "zone_name": "Sadaf 6",
+    "dld_permit": "7115700800",
+    "rera_authority": "ROYAL HOME REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oqw4qztxdgco2fxus3t9bmrjk2bo6x66rbtmllikqexzflukt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -48.23,
+    "size_vs_average_pct": -1.98,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

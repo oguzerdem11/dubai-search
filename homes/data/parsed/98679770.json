@@ -1,0 +1,85 @@
+{
+  "listing_id": "98679770",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-ontario-tower-98679770.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "Ontario Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Ontario Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186038970947266,
+    "lng": 55.26225662231445
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 803,
+  "size_m2": 74.6,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-06-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Abbas",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "High Floor | Vacant | Prime Location\n\nApartment for rent in Ontario Tower, Business Bay\n\nPresenting this spacious 1-bedroom apartment in Ontario Tower, one of Business Bay's most sought-after residential towers. Offering 791.04 sqft of well-designed living space, this apartment is located on a high floor and is vacant, making it perfect for immediate occupancy.\n\nProperty Features:\n\n- 1 Bedroom\n- 2 Bathrooms\n- 803 Sqft\n- High Floor\n- Vacant\n- Ready to Move In\n- Spacious Layout\n- Well Maintained\n- Annual Rent: AED 69,999\n\nAmenities & Facilities:\n\n- Swimming Pool\n- Fully Equipped Gym\n- Health Club\n- Fitness Centre\n- Sauna & Steam Room\n- Covered Parking\n- High-Speed Elevators\n- 24/7 Security & CCTV\n- Concierge Services\n- Reception & Lobby Area\n- Guest Waiting Lounge\n- Central Air Conditioning\n- Maintenance Services\n- Easy Access to Public Transport\n- Close to Metro Station\n- Nearby Restaurants, Cafes & Supermarkets\n\nThe property features a bright and airy living area, a spacious bedroom with built-in wardrobes, a modern kitchen, and large windows that provide excellent natural light and stunning urban views.\n\nStrategically located in the heart of Business Bay, residents enjoy easy access to Sheikh Zayed Road, Downtown Dubai, Dubai Mall, Burj Khalifa, Dubai Canal, DIFC, and major transport links.\n\n\nEnjoy a vibrant lifestyle in Business Bay while staying connected to Dubai's major landmarks and business hubs. Contact us today to arrange a viewing and secure your new home in Ontario Tower.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FZE6P3HR7FCDQYHM1KMWPAS2DC/abce7d9d-41cf-42f6-b38f-0fd0d14dcc0f/1312x894.jpg?v=b4b8cc47fabc96d765eb17ad237b88bb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FZE6P3HR7FCDQYHM1KMWPAS2DC/82e9ad60-3999-49f2-b74e-be8875bf7f69/1312x894.jpg?v=a0e617cc3b6e79478d1486ecdbe946fb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FZE6P3HR7FCDQYHM1KMWPAS2DC/17aa0858-8d5d-4fe3-8f27-14635c9612db/1312x894.jpg?v=48264931465dc7a21aeabb976f4da151",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FZE6P3HR7FCDQYHM1KMWPAS2DC/fe432c6d-ab74-4e86-9754-bd4acde60cac/1312x894.jpg?v=3686e1b7da73c6fafd7587035bfef47d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FZE6P3HR7FCDQYHM1KMWPAS2DC/8afb7066-3a1d-45aa-a641-aae7f592d86c/1312x894.jpg?v=97d47508661d3dbb4c1a3712e4617373"
+  ],
+  "regulatory": {
+    "reference": "PP-1BHK",
+    "listed_days_ago": 6,
+    "broker_license": "87109",
+    "agency_license": "1085801",
+    "zone_name": "Ontario Tower",
+    "dld_permit": "7128763000",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2y81u2cd6779agc1s94oiddvh6fseiarqgiceskrkcqixsxkn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.74,
+    "size_vs_average_pct": -12.14,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

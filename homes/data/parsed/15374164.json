@@ -1,0 +1,90 @@
+{
+  "listing_id": "15374164",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-millennium-binghatti-residences-15374164.html",
+  "scraped_at": "2026-06-12T05:25:47Z",
+  "building_name": "Millennium Binghatti Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Millennium Binghatti Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18218994140625,
+    "lng": 55.27135467529297
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1481,
+  "size_m2": 137.59,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2025-10-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Majd  Alraii",
+    "agency": "fam Properties - Branch 29",
+    "phone": "+97143691700",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Located in the heart of Business Bay, Millennium Binghatti Residences offers the perfect blend of comfort, style, and convenience. This vibrant waterfront community embodies modern urban living, featuring a harmonious mix of residential, commercial, and leisure spaces.\n\nResidents can enjoy a wealth of nearby amenities, including caf s, restaurants, retail outlets, and scenic canal side walkways surrounded by lush green landscapes. The building s distinctive architecture and high quality finishes further enhance its appeal, making it one of the most sought after addresses in Dubai.\n\nFor more information or to arrange a viewing, please contact fam Properties.\n\n  View: Canal\n  Kitchen: Open and Fully Fitted\n  Bathrooms: 3\n  Built up Area: 1405 square feet\n  No. of Parking: 1\n  Furnished\n  No. of Cheques: 4\n  Security Deposit:10% Furnished",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/4d360fd5-badc-4386-b899-63d58b1c72d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/e947cc1b-6e19-4db6-9e80-6bf045e61b25/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/b0a505ed-14e5-4cdf-9f8a-f7d217ae1a79/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/91ad3393-257a-4e96-8f90-d5639032a28c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/3ace3bf6-d31b-4b7c-87bb-595ee2f437a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/eee33f74-dad8-4c80-b7ac-5a06d1cda8f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/94b3de5f-894b-41cc-9c4e-4be51f220fb6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/9ddfc8ed-ab61-4fa4-9b72-f02866f62a64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/e13c4568-f012-4114-9ad9-b30a2b0bad88/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K7ERG6CX2H611GBQC2GSRK9S/ad2864dd-9eb2-407a-a9e7-c584943da099/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-AR-149317",
+    "listed_days_ago": 241,
+    "broker_license": "67616",
+    "agency_license": "613164",
+    "zone_name": "Millennium Binghatti Residences",
+    "dld_permit": "71158746299",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6gntjjjmwalxwiui9impnhueci047cvaihk4iqiwrmntfzmyg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": 8.58,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

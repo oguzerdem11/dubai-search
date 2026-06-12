@@ -1,0 +1,88 @@
+{
+  "listing_id": "90948448",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-studio-city-azizi-mirage-90948448.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Azizi Mirage",
+  "community": "Dubai Studio City",
+  "sub_area": "Dubai Studio City",
+  "address_full": "Azizi Mirage, Dubai Studio City, Dubai",
+  "coordinates": {
+    "lat": 25.04072380065918,
+    "lng": 55.24815368652344
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 609,
+  "size_m2": 56.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul  Haseeb",
+    "agency": "NineKeys Real Estate Brokerage L.L.C",
+    "phone": "+971585916441",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Presented by Ninekeys Real Estate Brokerage LLC, one of the fastest-growing real estate brokerages in Dubai.\n\nNinekeys Real Estate Brokerage LLC proudly presents this luxury Pool View 1Bedroom apartment for rent in Azizi Beach Oasis (Azizi Mirage), located in the prime community of Studio City.\n\nWe have multiple options available in Azizi Mirage & Beach Oasis, Studio City.\n\nProperty Features:\n• Spacious 1 Bedroom \n• Modern 1 Bathroom\n• Open Style Kitchen\n• Balcony with Community View\n• High-Quality Finishing\n• Size: 609 SQ FT\n\nBuilding Amenities:\n• Swimming Pool\n• Fully Equipped Gymnasium\n• Kids Play Area\n• Landscaped Gardens\n• Covered Parking\n• 24/7 Security\n• High-Speed Elevators\n\nNearby Facilities:\n• Supermarkets\n• Restaurants & Cafés\n• Pharmacy\n• Saloon & Laundry\n• Schools & Nursery\n• Parks & Walking Areas\n• Easy Access to Main Roads\n\nLocated in Studio City, one of Dubai’s prime residential locations, this property offers excellent connectivity, premium amenities, and a comfortable family lifestyle.\n\nFor more information or to arrange a viewing, contact Ninekeys Real Estate Brokerage LLC today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/1105ce33-4538-4cd4-8b79-499224dcdf82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/f479eede-822d-43de-950f-7b5eda2c8567/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/a843ae52-e284-4b8f-a535-f039c20eac8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/56b00643-1fe8-4959-8b2c-a676931d336b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/d67df96c-b491-4946-b1ca-704ac95875c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/0daea32a-ad49-44db-828b-448e05978fa1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/9ae4e124-551c-41e2-aa01-e31ef1051dc5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T56BYF3HST30MXSHJWJMF9XJYR/55d0aabc-1dfa-4f6e-8e4f-74b743f370df/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "T56BYF3HST30MXSHJWJMF9XJYR",
+    "listed_days_ago": 24,
+    "broker_license": "89649",
+    "agency_license": "1217529",
+    "zone_name": "Azizi Mirage",
+    "dld_permit": "71543425891",
+    "rera_authority": "NINEKEYS REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=lnu3hok2cf35obmdouc5405h6limlkeohi9glmcqvkixdxeba"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.23,
+    "size_vs_average_pct": -11.87,
+    "area_average_rent": 74281,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

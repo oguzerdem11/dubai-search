@@ -1,0 +1,91 @@
+{
+  "listing_id": "79821931",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-azure-residences-79821931.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Azure Residences",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Azure Residences, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.106765747070312,
+    "lng": 55.15231704711914
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1143,
+  "size_m2": 106.19,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-04-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Amanda Pereira",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy is delighted to present you with this furnished 1 bedroom apartment in Azure Residences, located in the prestigious Palm Jumeirah. \n\nApartment Specs:\n\n- Upgraded interiors \n- 1 Bathroom plus guest bathroom \n- Spacious living area \n- 1 Allocated parking space \n- Annual Bills AED 20,000 (water, electricity, gas, and WiFi).\n\n\nStep into this stylish apartment with modern upgrades that enhance its appeal. The living area is designed for comfort, featuring contemporary furnishings and ample natural light, creating a warm and inviting atmosphere. The upgraded kitchen showcases sleek finishes and is equipped with high-quality appliances, perfect for culinary enthusiasts. \n\nResidents can enjoy easy access to nearby amenities, including exquisite dining, upscale shopping, and leisure facilities. Azure Residences is surrounded by the serene beauty of the Palm, offering a relaxed lifestyle with breathtaking views of the surrounding waters. \n\nDon't miss the chance to experience luxurious living in this prime location. Contact Amanda Pereira today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/45c5d333-2d32-4b70-a626-ecc402d25ad7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/0c098e60-171d-4f33-a8ba-2162b700eba0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/4e328717-2db7-4418-a368-90ce2c9a7b37/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/4dc6e06a-5af5-4db6-9b58-8c4f6ee34a0b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/65e00da5-6c64-4530-9d86-670e40dae97e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/d79e6e21-a5d2-4b2e-a112-c78c94a8a226/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/66b1e7ee-3049-4c0e-8268-8ea8a2154c54/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/3bf958e3-56ab-4479-bf00-94f9dc0008ae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/69cd801a-8f4b-455e-a20e-ddda74b9363b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GC1D6YKV93P2P6Z81K4FH4T23M/2af12e02-1bd5-405a-8955-2c5879df2b60/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-GC1D6YKV93P2P6Z81K4FH4T23M",
+    "listed_days_ago": 51,
+    "broker_license": "89858",
+    "agency_license": "584276",
+    "zone_name": "Azure Residences",
+    "dld_permit": "7116764518",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7mqunxe7nqo3x2g4jdfkyop9rrggjci77irshghdrznwgcydq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.18,
+    "size_vs_average_pct": 0,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

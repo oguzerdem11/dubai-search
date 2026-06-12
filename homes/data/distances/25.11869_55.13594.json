@@ -1,0 +1,18 @@
+{
+  "lat": 25.11869,
+  "lng": 55.13594,
+  "building_name": "Large One Bedroom in Palm Jumeirah with Beach Access",
+  "community": "Azizi Mina",
+  "driving_km": 13.33,
+  "driving_min": 17.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.7,
+  "walking_min": 116,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.83,
+  "marina_driving_min": 12.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.49,
+  "marina_walking_min": 100,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

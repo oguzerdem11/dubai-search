@@ -1,0 +1,18 @@
+{
+  "lat": 25.14876,
+  "lng": 55.40178,
+  "building_name": "L'horizon Residence",
+  "community": "Al Warsan",
+  "driving_km": 37.99,
+  "driving_min": 34.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 54.12,
+  "walking_min": 721,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 36.27,
+  "marina_driving_min": 36.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 52.92,
+  "marina_walking_min": 705,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

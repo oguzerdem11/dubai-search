@@ -1,0 +1,89 @@
+{
+  "listing_id": "91799320",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-seasons-community-summer-summer-1-91799320.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Summer 1",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Summer",
+  "address_full": "Summer 1, Summer, Seasons Community, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.059648513793945,
+    "lng": 55.20188903808594
+  },
+  "price_aed_yearly": 46000,
+  "price_aed_monthly": 3833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 584,
+  "size_m2": 54.26,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "AMIR HOSSEIN  AKBAR MANDEGAR",
+    "agency": "Shoaib Real Estate",
+    "phone": "+97145587118",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Details:\n\nRent = 46k in 3 to 4 chqs\nSize: 584.16 sq. ft.\nType: One B/R & 2 Bathrooms\n\nFacility includes:\nShared swimming pool\nShared gym\nPlaying ground area\nResidents have access to a fitness center (Gym) a garden and a swimming pool & free self-parking for residents & visitors\n\nDescription for Summer - 1\nSummer - 1 at JVC offers modern living in one of Dubai most family & friendly communities.\nLocated in the heart of Jumeirah Village Circle, the project provides easy access to major highways, schools parks shopping and key destination across Dubai.\nThe community combines comfort convenience and peaceful lifestyle making it ideal for both end & investor.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/e22323c5-4b59-422a-83dd-fe34b9d6f0bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/a876934f-d6e3-48ad-9d7c-4fa6d8653381/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/caa01a06-5647-4765-b0a8-e5660508cfb4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/78ed12f8-ad3b-435c-9a71-38f73dadaa6d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/60a61dc5-3c69-4f70-b235-b9f0a9548ece/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/4949bcbc-83d6-45b9-aa26-355003549c9c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/13a31ea6-8ceb-4067-866d-a0f3331b14ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0W74TMPM8RAA9SNRHZ6HJZD2E8/8d4ae612-66c3-41a2-8fad-6f88e876c0c3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "0W74TMPM8RAA9SNRHZ6HJZD2E8",
+    "listed_days_ago": 22,
+    "broker_license": "96931",
+    "agency_license": "585768",
+    "zone_name": "Summer 1",
+    "dld_permit": "7183770250",
+    "rera_authority": "SHOAIB REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8kzezjvfe0erlzlu8d7ytwh21x52tn6hifc1nxmktnjyjhfim"
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.22,
+    "size_vs_average_pct": -29.21,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

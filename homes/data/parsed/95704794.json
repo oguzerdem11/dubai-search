@@ -1,0 +1,86 @@
+{
+  "listing_id": "95704794",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-95704794.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1258,
+  "size_m2": 116.87,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Akram Ahmad Hantoli",
+    "agency": "Blue Palace Real Estate",
+    "phone": "+97144548900",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Dubai Marina\nPrincess Tower was the tallest residential building in the world from 2012 to 2015, when it was overtaken by 432 Park Avenue in New York City. The tower's engineering was performed by Syed Majid Hashmi as the Chief Structural Engineer and his deputy manager Mohammad Ali Alogaily. The development stands at 107 stories and includes basement floors, a ground floor and 100 levels above ground.[7] The tallest Princess Tower, which consists of standing at 414 metres, 23 Marina (395 metres), Elite Residence (380.5 metres), Almas Tower (363 metres) and the two JW Marriott Marquis towers (355 metres). \n\nPrincess Tower is situated at the north end of Dubai Marina on an area of land known as 'The Tallest Block In The World' owing to the many super-tall skyscrapers that are found there.\n\nFacilities and amenities include indoor and outdoor swimming pools, a fully-equipped gym, sauna, Jacuzzi, billiards hall, table tennis courts, electronic games hall and a children’s nursery. There is a large private lounge for residents on the 97th floor with a 360 degree view of Dubai.\n\nDescription:\n- Two bedroom\n- Low floor\n- Furnished\n\nPhotos for illustrative purposes only\n\nfor more details and viewing, please do not hesitate to contact us anytime",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/41baec25-25cf-4e90-9539-493fc423ad3d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/8d9c812f-d6dc-4520-a95e-13faf4273273/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/8ec63dc5-4118-47b3-b8f9-e6eee6bd444d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/9f9eb7fd-03b0-433f-8fd9-ba9fdbab55c1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/aef6158e-2991-4d69-b756-05b93af7696e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/b864bbf3-dff7-49df-84ec-bfd7dd117218/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/33a40b23-8e4c-4229-b883-816d9ba4d3d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/d3a1e5b6-3e35-4b31-b7e7-e323b4ac06da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/EJJC5PDFC7A76X77TAMZC3DBSW/9038d7c7-da83-4ef2-943c-e5081db3fc8c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "EJJC5PDFC7A76X77TAMZC3DBSW",
+    "listed_days_ago": 13,
+    "broker_license": "6838",
+    "agency_license": "604296",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7130373000",
+    "rera_authority": "BLUE PALACE REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=w442azikgu3ywl33qyxjc619a2vxti66egtvahevwekmynqhf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.14,
+    "size_vs_average_pct": -9.43,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "85764974",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-aurion-residence-85764974.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Aurion Residence",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Aurion Residence, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06389808654785,
+    "lng": 55.209224700927734
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 678,
+  "size_m2": 62.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-04-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Affan Ahmed Khan",
+    "agency": "fam Properties - Branch 16",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Fully Furnished 1 Bedroom Apartment for Rent | Prime Location | Close to Circle Mall\n\nDiscover comfortable living in this fully furnished 1 bedroom apartment, ideally located in a main road building within the vibrant community of Jumeirah Village Circle. Perfect for individuals or small families seeking convenience and accessibility.\n\n  Property Highlights:\n\n1 Bedroom (Fully Furnished)\nReady to Move In\nLocated in Main Road Building\nBright & Spacious Layout\nModern Furniture & Appliances\n\n  Location Benefits:\n\nWalking distance / close proximity to Circle Mall\nEasy access to major roads\nClose to supermarkets, restaurants, and daily essentials\n\n  Payment Terms:\n\nAvailable for 4 Cheques\n\nThis apartment offers the perfect balance of comfort, convenience, and prime location, making it an ideal choice for tenants in JVC.\n\n  Contact now to arrange a viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/ba40ee38-af68-48c1-bd06-c444c7f14411/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/97e8739f-7c58-471e-9138-507b50855e85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/5824ee03-72d5-45e6-a56f-1a65fe30597b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/7fd23330-698f-4a50-8c24-1dd596973c15/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/be16090b-5907-4782-b669-7d24e452bda5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/7b944efe-2a50-4d33-96fa-eb8ba40a5880/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/40f74b18-fe57-4458-a970-2cb03782f832/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/fc610c1d-153d-458d-9e3d-7e3b168f6934/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/2a7acefb-5e4f-4b8c-af21-707ed414dc5c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX0WP56TZY6BP8GYMA6V91E3P8/d144443a-4590-45d8-980d-8266f53f9b0f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-May-Six-Twenty-Six-AR-167541",
+    "listed_days_ago": 36,
+    "broker_license": "79086",
+    "agency_license": "613164",
+    "zone_name": "Aurion Residence",
+    "dld_permit": "71215608769",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=c19h47itwbnqf8nflg48rtydesetz3wfs7cxjkypxijpoxwsj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.61,
+    "size_vs_average_pct": -17.52,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.18854,
+  "lng": 55.28192,
+  "building_name": "Furnished | Covered parking | Prime Location",
+  "community": "The Sterling East",
+  "driving_km": 27.38,
+  "driving_min": 26.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.61,
+  "walking_min": 341,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.87,
+  "marina_driving_min": 22.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.41,
+  "marina_walking_min": 325,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

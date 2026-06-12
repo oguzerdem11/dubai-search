@@ -1,0 +1,89 @@
+{
+  "listing_id": "88735989",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-fortunato-88735989.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Fortunato",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Fortunato, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06601333618164,
+    "lng": 55.212989807128906
+  },
+  "price_aed_yearly": 69950,
+  "price_aed_monthly": 5829.17,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 997,
+  "size_m2": 92.62,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sandip Bhurtel",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Alarfeen Real Estate Brokers is delighted to present this elegant 2-bedroom duplex apartment in the highly sought-after Fortunato, Jumeirah Village Circle (JVC) — available for rent. \n\nProperty Features:\n\n• 1 Bedroom Apartment\n• 2 Bathrooms\n• Basement Parking,\n• Private Garden\n• Open kitchen\n• Bright and spacious layout\n• Direct Access to the apartment\n\nFeatures & Amenities:\n\n•24 Hours Security\n•Morden Elevator\n•Gymnasium\n•Swimming Pool\n•Fitness Center\n\nContact us for more details and arrange viewing Mr. \nSandip - Property Consultant\n\nAL ARFEEN REAL ESTATE:\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/1736902d-92cd-4641-b089-6835197dbcff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/c0d4f5dc-6743-4a03-b57e-0de17c06b4cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/5b835ce2-502c-4f2b-8458-7492cdd146b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/cd545696-17d7-421b-9328-79b91b4ef1db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/ac62a8d3-c911-46e0-a7f6-3ee2fee2690a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/bbd4a735-77fd-40b4-9a45-ff5ef3831842/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/155d4ee3-f78d-4fe6-9a2a-6fe952b94329/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XN722SZT5RWJCH9Z22798AAJC/fc273918-c873-4f2f-be98-c6e4c122fad7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "0XN722SZT5RWJCH9Z22798AAJC",
+    "listed_days_ago": 29,
+    "broker_license": "61701",
+    "agency_license": "1026605",
+    "zone_name": "Fortunato",
+    "dld_permit": "7116009267",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=czq5pesc8oy85fk0ectgoxavk44xjjd808emjcxpmcroftlgl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.67,
+    "size_vs_average_pct": 21.29,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

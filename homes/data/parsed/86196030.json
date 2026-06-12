@@ -1,0 +1,89 @@
+{
+  "listing_id": "86196030",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-studio-city-azizi-mirage-86196030.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Azizi Mirage",
+  "community": "Dubai Studio City",
+  "sub_area": "Dubai Studio City",
+  "address_full": "Azizi Mirage, Dubai Studio City, Dubai",
+  "coordinates": {
+    "lat": 25.04072380065918,
+    "lng": 55.24815368652344
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 595,
+  "size_m2": 55.28,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Moin Ur Rahman",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer an Affordable 1 Bedroom Apartment in Azizi Mirage for rent. Azizi Mirage 1 was a eight-storey residential building under development in Studio City, DubaiLand, Dubai. Azizi Mirage 1 will comprise a mix of studios, one- and two-bedroom apartments. The development will contain an estimated 444 units. The project was developed by Azizi Developments.\n\nThe Property Highlights are: \n1 Bedroom\n1 Bathroom\n1 Parking Space \nBalcony \nBuilt in Wardrobes \nFully Fitted Kitchen \nKitchen Appliances \nPets Allowed \nGymnasium \nShared Pool \n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/83d40774-a906-4430-a867-9fb70c5b44a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/a98cb5ee-79b3-4409-9015-d4ba0fc85cb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/c08c8bb0-bfdd-4339-b9c8-65cc988ccb4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/42ea7791-076e-44e9-a8fc-ceb84d2b3301/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/cd9dea57-a2fd-4690-b582-0823d1e5acd9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/9d018005-0081-4767-9270-50e3dfd6aeb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/4257e4f4-0ab5-4973-bc9e-38eb6810bada/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/409f7ca2-e348-4e55-a8c0-da051c716698/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XAPTYXQDMXVC47QNTWGP0BPRR/40e65092-6858-4b00-9ba4-4cc830487065/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-0XAPTYXQDMXVC47QNTWGP0BPRR",
+    "listed_days_ago": 35,
+    "broker_license": "86239",
+    "agency_license": "1386601",
+    "zone_name": "Azizi Mirage",
+    "dld_permit": "71543413593",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zdifaifjcexo3mob00ovrsnlhpo320oibqjteetqlxxyjtoiv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.23,
+    "size_vs_average_pct": -13.89,
+    "area_average_rent": 74281,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

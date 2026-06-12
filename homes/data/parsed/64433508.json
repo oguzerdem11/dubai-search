@@ -1,0 +1,91 @@
+{
+  "listing_id": "64433508",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-scala-tower-64433508.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Scala Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Scala Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18531036376953,
+    "lng": 55.2857780456543
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 747,
+  "size_m2": 69.4,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Joseph Youssef",
+    "agency": "Kalaani Realtors real estate LLC",
+    "phone": "+971585150094",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Kalaani Realtors is offering to the market this amazing one bedroom apartment for rent in The Scala Tower Tower located at Business Bay.\n\nProperty Details:\n\n- One Bedroom\n- Two Bathrooms\n- 747 Sqft\n- Fully Furnished\n- Gym\n- Pool\n- Serviced lobby\n- kids' play area\n- Covered Parking\n\nThe Scala Tower is a 23-storey waterfront residential building ideally located in the heart of Business Bay, directly overlooking the Dubai Water Canal. The tower offers residents a comfortable urban lifestyle with premium facilities including a state-of-the-art fitness club with sauna, steam room and Jacuzzi, high-speed internet connectivity, and access to digital and satellite TV. Residents also benefit from three high-speed elevators, shaded and underground parking, a convenient ground-floor retail area with shops and a coffee shop, as well as 24-hour CCTV security and maintenance services—making it an ideal choice for modern city living in one of Dubai’s most vibrant districts.\n\nAt Kalaani Realtors, we are dedicated to understanding the unique needs of our clients, listening to their stories, and empathetically guiding them toward the perfect home. Through unwavering commitment and world-class service, we transform dreams into reality, nurturing investments and safeguarding the vision of families, entrepreneurs, and dreamers. We pledge to be more than just a real estate company; we are partners in the journey toward a life rich in possibilities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/42bf806d-b5c2-4dbd-b802-9378de8c2612/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/65c5ecf0-e8a7-430a-8de9-a130f3538e4b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/58be7828-4585-4c50-9131-918c6c2a4ef4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/0c5ec003-f445-411d-8e77-83fe5d4fdbb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/183179dd-e041-43ce-9157-e835ea5d673f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/54e8be9b-fe35-4f43-bba1-75fa0651e736/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/f5421819-ec9a-418e-8818-1be072fb3c43/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/172cabb8-c1c6-4ae1-8dd9-905e4fab60c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/0b483a98-064e-49f9-8912-39ba06bc6adb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/93DKCFXW2J1QF5QS1P8Y139P2C/47183dfe-4361-40cb-8b6a-d4748c3337c4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "KR-0460",
+    "listed_days_ago": 87,
+    "broker_license": "54740",
+    "agency_license": "1281314",
+    "zone_name": "Scala Tower",
+    "dld_permit": "7127674400",
+    "rera_authority": "KALAANI REALTORS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=h4cy50mz2v1uaxgrlbatglo06dsfrcwhs60cuovbaixumevmo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.16,
+    "size_vs_average_pct": -18.63,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

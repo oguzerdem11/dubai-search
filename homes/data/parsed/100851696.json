@@ -1,0 +1,90 @@
+{
+  "listing_id": "100851696",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-bloom-towers-bloom-towers-a-100851696.html",
+  "scraped_at": "2026-06-12T05:25:45Z",
+  "building_name": "BLOOM TOWERS A",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Bloom Towers",
+  "address_full": "BLOOM TOWERS A, Bloom Towers, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06645393371582,
+    "lng": 55.202945709228516
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 700,
+  "size_m2": 65.03,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-06-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nadia Bas",
+    "agency": "PINAPPLE HOLIDAY HOMES L.L.C",
+    "phone": "+971554383906",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian",
+      "Belarusian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Welcome to this brand-new, beautifully furnished 1-bedroom apartment located on a high floor in the prestigious Bloom Towers. Designed with elegant white and neutral-toned furnishings, this modern home offers a bright, stylish, and comfortable living environment with stunning open views from its elevated position.\n\nFees to be paid : \nRent : AED 6000 Monthly \nAdmin fee : 10% \nSecurity deposit : AED 2000 (Refundable after checkout )\n\n\n\n\nThe fully equipped kitchen includes:\n\n* Refrigerator\n* Cooker and oven\n* Microwave\n* Electric kettle\n* Toaster\n* Pots and pans\n* Cutlery and crockery\n* Glassware\n* Cooking utensils and kitchen essentials\n\nAdditional amenities include:\n\n* High-speed Wi-Fi Internet\n* Smart TV\n* Central air conditioning\n* Washing machine\n* Iron and ironing board\n* Fresh bed linens and towels\n* Built-in wardrobes\n* Balcony with beautiful high-floor views\n* Dedicated parking space (subject to availability)\n\nResidents of Bloom Towers enjoy access to premium facilities including a swimming pool, fully equipped gym, landscaped areas, 24/7 security, and convenient access to major roads, supermarkets, restaurants, and retail outlets.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/e3988025-bbbe-4bcd-ae1b-eda4e6ea80e5/1312x894.jpg?v=0f23d0e6aa30f3dd6177dd4a245da29e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/a97509a0-4b46-4bc8-96e1-cef5eef94499/1312x894.jpg?v=d02b3b4e6f6df4cb9b27e44231a7a595",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/1252925b-2a3f-4798-8308-3f63e5d5bce1/1312x894.jpg?v=c8a9e97d50be0819738c9ae2e50f16bf",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/9cec829b-050a-4710-8a1b-dc82dfa3b1cc/1312x894.jpg?v=32ff93088a8912a38d8210a3fc87cb07",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/8f42224a-f960-49fb-8645-6db43ec82c69/1312x894.jpg?v=05cec7b9918c64953c47bbc6f68a39da",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/9872419b-4e1c-4f2f-a8c0-66af4e3d5510/1312x894.jpg?v=ff9b9923992eb7b1f5b74a8c167919e4",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/033849c2-dc04-46c5-b51d-7479be64abcd/1312x894.jpg?v=b37ff4e5e916b271849876ca83a4c58b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8HD1M76375MFJ9QFSMMEXB2CD8/0a5141a4-a01b-4234-9168-0284f27347e7/1312x894.jpg?v=ea7f02d8630c0a9846c30d89d0602ec8"
+  ],
+  "regulatory": {
+    "reference": "8HD1M76375MFJ9QFSMMEXB2CD8",
+    "listed_days_ago": 1,
+    "broker_license": "00000",
+    "agency_license": "",
+    "zone_name": "BLOOM TOWERS A",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -92.34,
+    "size_vs_average_pct": -14.84,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

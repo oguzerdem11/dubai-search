@@ -1,0 +1,18 @@
+{
+  "lat": 25.05598,
+  "lng": 55.19396,
+  "building_name": "Tranquil Wellness Tower",
+  "community": "Jumeirah Village Triangle",
+  "driving_km": 11.74,
+  "driving_min": 14.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.09,
+  "walking_min": 108,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.0,
+  "marina_driving_min": 17.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.27,
+  "marina_walking_min": 124,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

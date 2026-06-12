@@ -1,0 +1,88 @@
+{
+  "listing_id": "92267385",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-92267385.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 400,
+  "size_m2": 37.16,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muneeb Ur Rehman",
+    "agency": "NEXIO PROPERTIES",
+    "phone": "+971585730045",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "We are delighted to present this beautifully furnished 1-bedroom apartment in Dubai Gate 1, Jumeirah Lake Towers, Dubai.\n\nNOTE: UNIT WILL BE AVAILABLE AFTER 15TH JUNE 2026\n\nProperty Features:\n\n• Spacious 1 Bedroom\n• 1 Bathroom\n• Fully Furnished \n• Open Kitchen with Kitchen Appliances \n• High Floor Unit\n• Open Community Views\n• Well-Maintained Condition\n• 1 Parking Slot\n• No Balcony\n\nBuilding Amenities:\n\n• Temperature-Controlled Swimming Pool\n• Separate Gym Facilities for Ladies & Gents\n• Sauna, Steam Room & Jacuzzi\n• Kids Play Area\n• Outdoor & Indoor Lounge Areas\n• Barbecue Area\n• 24/7 Security\n• Weekly “Movies Under the Stars” Events\n\nPrime Location:\n\n• Minutes from Sobha Realty Metro Station\n• Located in Cluster Q, Jumeirah Lake Towers\n• Easy Access to Sheikh Zayed Road\n• Close to Dubai Marina, JBR & Bluewaters Island\n• Surrounded by Lakes, Parks & Jogging Tracks\n• Near Schools, Clinics & Business Hubs\n• Vibrant Walkable Community with Cafés & Restaurants\n\nAbout Dubai Gate 1:\n\nDubai Gate 1 is a striking residential tower in the heart of Jumeirah Lake Towers, offering modern living with stunning lake and skyline views. Designed with contemporary architecture and spacious interiors, the tower provides a comfortable lifestyle in one of Dubai’s most connected communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/a5ab807b-56ce-40c0-8527-7dcaa8fd6aff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/d871856a-bfe3-4bb9-b274-f6e6008d20a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/5d6f8df8-050c-43c7-8047-20f4fc98abf3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/d206ca3e-7e77-4cfb-b8ca-825807950be9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/0963b414-9555-4dc9-bd56-bc30be90464e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MYWAT33JB0T80YEWSVQ335T9NR/9511827c-7b9c-4fb5-82b7-8b855e28dca0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "DG1-NAZZ-60",
+    "listed_days_ago": 21,
+    "broker_license": "48540",
+    "agency_license": "1402334",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7124070200",
+    "rera_authority": "NEXIO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=uuojfacg5y8fcp3rhstun769z1n5xqgci74tgucsaluixvobl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.33,
+    "size_vs_average_pct": -53.54,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

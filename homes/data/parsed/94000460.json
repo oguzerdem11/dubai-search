@@ -1,0 +1,89 @@
+{
+  "listing_id": "94000460",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-views-burj-views-c-94000460.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Burj Views C",
+  "community": "Downtown Dubai",
+  "sub_area": "Burj Views",
+  "address_full": "Burj Views C, Burj Views, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.190874099731445,
+    "lng": 55.28166580200195
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 910,
+  "size_m2": 84.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 6,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Adnan Ahmad Khan Rana Mukhtar Ahmad",
+    "agency": "Scope Real Estate Broker",
+    "phone": "+97143467011",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Location:       DownTown\n\nBuilding:        Burj Tower C\n\nType:             1B/R\n\nSize:              910  SqFT\n\nRent:             85-K (6 Cheques)\n\nView:             Community View\n\n\n\nWith its three towers plus podium architecture, Burj Views is a unique development tucked comfortably along the outer edge of Downtown Burj Dubai. Dedicated elevators are provided for the podium units within each Burj Views tower. The podium will feature a leisure deck, garden courts and pool decks that can be accessed through common lobbies. Close proximity to the Burj Dubai and Boulevard and Dubai mall, it is designed to provide private garden courts, easy access to stores, cafes and restaurants.\n\nFACILITIES and AMENITIES\nSwimming Pools\nGymnasiums\nFitness Center\nSquash Courts\nIndoor Childrens playing area\nPrivate Garden Courts\n24-Hour Security..............",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/aa9b9bd2-6ce2-49e1-a438-d59026ad38d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/ee19aee5-947e-482c-a932-3cb3125cc64d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/a29a3284-de29-46fb-bc42-d7c03b53bad0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/abf291fd-e6a8-40d4-b1a1-4a52af43cdbe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/6576315d-e143-4ff4-a3ea-514c9ea180ca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/5d0cfd9d-1543-403f-9288-d70f160e6851/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/d99ad4f7-8352-4c72-8dfa-b121bd3ef6fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/b3086939-3eab-41f0-9b33-82c8089eb582/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/429E0AY2BERGDB4FFMMPHAPGCR/b8a52aa3-e800-491f-95ec-652b7a117ba3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "429E0AY2BERGDB4FFMMPHAPGCR",
+    "listed_days_ago": 17,
+    "broker_license": "27916",
+    "agency_license": "614662",
+    "zone_name": "Burj Views C",
+    "dld_permit": "7120491900",
+    "rera_authority": "SCOPE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=06talbxp9vlfhlbmw7ht5ldmpq6pxv367gqgogpjopwszmrzv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.04,
+    "size_vs_average_pct": 1.56,
+    "area_average_rent": 144177,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

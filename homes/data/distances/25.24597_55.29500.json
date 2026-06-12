@@ -1,0 +1,18 @@
+{
+  "lat": 25.24597,
+  "lng": 55.295,
+  "building_name": "Al Mankhool",
+  "community": "Bur Dubai",
+  "driving_km": 30.33,
+  "driving_min": 27.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 30.54,
+  "walking_min": 406,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 25.82,
+  "marina_driving_min": 23.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 29.33,
+  "marina_walking_min": 390,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

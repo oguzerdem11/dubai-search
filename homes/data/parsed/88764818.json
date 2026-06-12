@@ -1,0 +1,89 @@
+{
+  "listing_id": "88764818",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-88764818.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 469,
+  "size_m2": 43.57,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saeed Alizadeh",
+    "agency": "EIVAN PROPERTIES L.L.C S.O.C",
+    "phone": "+971545451000",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Eivan Properties presents this stylish 1-bedroom apartment in Zada Tower by DAMAC Properties, located in the heart of Business Bay near Downtown Dubai. This modern residence offers contemporary interiors, premium amenities, and exceptional city connectivity, making it ideal for both end-users and investors.\n\nProperty Details\n* 1 Bedroom | 1 Bathroom\n* Spacious layout\n* Equipped kitchen\n* Private balcony\n* Mid-floor & high-floor options\n* Furnished\n* Covered parking\n* Vacant & ready to move in\n\nFeatures & Amenities\n* Swimming pool\n* Fully equipped gymnasium\n* Open-air cinema\n* Steam room, sauna & Jacuzzi\n* Communal BBQ area\n* Landscaped gardens\n* Covered parking\n* 24/7 security & concierge services\n* Modern lobby & high-speed elevators\n\nLocation Highlights\n* Located in Business Bay\n* Near Downtown Dubai\n* Minutes from Dubai Mall\n* Close to Burj Khalifa\n* Near Business Bay Metro Station\n* Easy access to Marasi Drive & major highways\n* Convenient connectivity to Dubai International Airport\n\nThis apartment offers the perfect balance of modern city living, luxury amenities, and prime Downtown connectivity within one of Dubai’s most sought-after waterfront communities.\n\nYour next home is waiting – let our agent guide you!\n\ninfo@eivanproperties.ae",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/73c738fc-81d7-4a79-9b93-0a7a50d6add2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/fb35cf86-be8e-4b4e-a135-cbff4c02984d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/7a375d32-ef83-46cc-bdcf-60e259482846/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/1aab8475-9f14-4cc5-adb6-42ca5c734f60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/baccc752-c987-4af4-8a38-8532c1434be1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/f2ad482e-3aa1-47e8-aa18-7328387395b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/6f0a6fa2-3b3b-43b2-8f81-0a6e7e18036a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GQKYATFDJWKFB02DKQRH125GN4/7c706443-2e8e-4d51-b4ea-59e8686c909b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ZTB-MH-1BRP",
+    "listed_days_ago": 29,
+    "broker_license": "85058",
+    "agency_license": "1504936",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249161688",
+    "rera_authority": "EIVAN PROPERTIES L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=udtm4mfmtzstpeuv48n082iiepjijsczwgbjkmuhgtnqchcku"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -48.91,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

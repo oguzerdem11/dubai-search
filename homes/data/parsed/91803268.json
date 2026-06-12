@@ -1,0 +1,87 @@
+{
+  "listing_id": "91803268",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-fairview-residency-91803268.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Fairview Residency",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Fairview Residency, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18183135986328,
+    "lng": 55.279598236083984
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 780,
+  "size_m2": 72.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience city living in this well-maintained large 1-bedroom apartment in FAIRVIEW Business Bay. This unit is vacant faces the canal and available for immediate move-in.\n\nThe apartment offers a spacious and practical layout with an open-plan kitchen that seamlessly connects to the bright living and dining area. Large windows fill the space with natural light and showcase calming canal view, a place to call home.\n\nThe generously sized bedroom comes fitted with built-in wardrobes an ensuite bathroom and floor to celling windows. This unit also includes a separate guest washroom.\n\nA short walk allows you to access the canal promenade, multiples of restaurants, cafes and hotels.\n\nEase of connectivity makes FAIRVIEW the most sort after residential tower in Business Bay.\n\nProperty Features:\n- 1 Bedroom\n- 1 bathroom en-suite\n- 1 guest bathroom\n- Full Canal View\n- Bright and Spacious Layout\n- Vacant and Ready to Move In\n- Unfurnished\n\nEasy Access & Connectivity:\n- On Marasi Drive\n- Convenient connection to Al Khail Road\n- Minutes from Downtown Dubai and major business hubs",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/d1f6977a-e98f-48b2-910b-2be68c4d5b4a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/95649182-8ed9-4c70-a5ff-b48f5a4fbe76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/a6b50746-309f-47eb-915f-e71841797bda/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/ea18033c-1c4e-48ef-a7b2-7343059a5b8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/110bb889-9195-4db6-b2ec-db07fd575ee4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WDNEQJR55C5TXK1HSNK2EYJQ2R/e204226b-3828-4336-9229-8695d1241840/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-NEQJR55C5TXK1HSNK2EYJQ2R",
+    "listed_days_ago": 22,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Fairview Residency",
+    "dld_permit": "7113150221",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6o6uhfuibyogq3y8nd1zjbc693n41g0hr33ojsbfkzswpwdqh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -15.03,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

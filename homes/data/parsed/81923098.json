@@ -1,0 +1,88 @@
+{
+  "listing_id": "81923098",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-14-sh-living-1-81923098.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "SH Living 1",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 14",
+  "address_full": "SH Living 1, District 14, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.050622940063477,
+    "lng": 55.20631790161133
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 808,
+  "size_m2": 75.07,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Joyce Ann",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate is pleased to present you this 1 Bedroom Apartment in SH Livings, JVC. \n\nKey Highlights of the Apartment:\n\n1 Bedroom\n2 Bathrooms\nBalcony\nBuilt in wardrobes\nFully Fitted Kitchen\nCovered Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nLaundry Facility\nBalcony or Terrace\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\n\nContract Us: Miss Joyce Ann - Property Consultant\n\nAL ARFEEN REAL ESTATE:\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/240ff3ff-63bf-4f74-b097-f8437f4eeac0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/35801419-c7a3-48f8-b1e8-a46d50724c81/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/6bf6fef3-e3d9-4cb6-9be7-be37bd757173/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/8e76c1a3-687f-4940-987d-64c270574ef5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/80f9e811-c4e0-4548-bb2d-8692fc0477d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/c61303c5-0c20-493a-a265-3fb857213836/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/ebd20848-cadb-4986-9c3b-489d5609db4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/1d55c6b2-bddb-471f-ae6a-9b37699dc7da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3XZWP9WS91Y2SFJZV8NSVXHK1G/376bd488-09d6-47ef-8436-ed2d03d243b4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3XZWP9WS91Y2SFJZV8NSVXHK1G",
+    "listed_days_ago": 45,
+    "broker_license": "96359",
+    "agency_license": "1026605",
+    "zone_name": "SH Living 1",
+    "dld_permit": "71626440151",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=65z93cyvcbejzqr2odbb5xzq1g4v8bqvnbnxsmmeaqllthbod"
+  },
+  "market_data": {
+    "price_vs_average_pct": -0.33,
+    "size_vs_average_pct": -2.06,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

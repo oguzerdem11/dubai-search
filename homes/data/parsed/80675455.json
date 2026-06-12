@@ -1,0 +1,91 @@
+{
+  "listing_id": "80675455",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-23-marina-80675455.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "23 Marina",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "23 Marina, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089832305908203,
+    "lng": 55.1506233215332
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1616,
+  "size_m2": 150.13,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aisha Choudry",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Better Homes is pleased to offer in exclusivity this 2 Bedroom Unit in 23 Marina in Dubai Marina. The closest high quality residential tower to the Dubai Metro which transports you to the main attractions of Dubai, perfect for commuting as well as discovering new destinations at ease.\n\nProperty Features:\n* Upgraded with Wooden Parquet Flooring\n* Unfurnished\n* 2 Bedrooms + Store Room\n* En-Suite Bathrooms\n* Fully Fitted wardrobes\n* Mid Floor\n* Two Balconies\n* High speed Elevator\n\n\nAmenities:\n* Excellent Location\n* 24/7 Security\n* Jogging tracks\n* Equipped GYM\n* 7 Large Swimming Pools\n* Private Spas at Level 3\n* Exclusive Health Club\n* 24-Concierge Services\n* Sauna and Steam Room\n* Kids Play Area\n* Sundecks\n* Supermarket\n* Restaurants\n* Public transport\n* Metro station\nDo not hesitate to call better Homes to book your viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/39dc351c-8575-4e35-b604-cd86006091c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/e53947cd-b73c-43cb-9fc9-b2e91fcb88d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/90e385bf-087c-49fc-a5d9-c0f519d10ad6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/a9ca90bc-53bd-411a-94dd-12b3f8471f10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/3d095d60-90c1-49e2-849d-ed67e17a3f77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/a9e8d26c-dc4d-4fc7-9956-ed020ff0e164/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/3d7729a9-025a-4f04-8a7d-7d9f0a3bf7f4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/3d10cd14-21ef-46dc-81f8-5aea13761ffc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/86ee535a-470c-4a8f-820e-ab91d3cbb48a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/f72ec939-2482-4fc7-8a1a-19fb1adeee7b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JHXB55392PY1NKRP9CFK08R0ZC/ee88de53-28d3-45cf-abbb-c5b1f8e1996f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BH-R-226783",
+    "listed_days_ago": 49,
+    "broker_license": "70079",
+    "agency_license": "223306",
+    "zone_name": "23 Marina",
+    "dld_permit": "7154078770",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=v11k9tfu1uwg0ib8npnqapptd8e4kq0hau52zbhvnvatjbnlf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.07,
+    "size_vs_average_pct": 16.34,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

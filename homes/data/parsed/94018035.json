@@ -1,0 +1,89 @@
+{
+  "listing_id": "94018035",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-5242-5242-tower-1-94018035.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "5242 Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "5242",
+  "address_full": "5242 Tower 1, 5242, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.080541610717773,
+    "lng": 55.140342712402344
+  },
+  "price_aed_yearly": 149999,
+  "price_aed_monthly": 12499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1120,
+  "size_m2": 104.05,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hammad Butt",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "KDK Real Estate is proud to present this stylish 2-bedroom apartment in 5242 Tower 1, offering contemporary waterfront living in one of Dubai Marina’s most sought-after developments. \n\nSpanning 1,120 sqft., this residence is fully furnished to a high standard, featuring modern interiors, clean design, and a well-planned layout that maximizes both space and comfort. \n\nProperty Details:\n2 Bedrooms\n1,120 sq. ft. \nFully Furnished\nSpacious Living & Dining Area\nModern Fully Fitted Kitchen\nBuilt-in Wardrobes\nHigh-Quality Finishes\n1 Allocated Parking Space\nFeatures & Amenities:\nSwimming Pools\nFully Equipped Gymnasium\nLandscaped Areas\n24/7 Security & Concierge\nDirect Access to Marina & Beach Areas\nLifestyle\n\nFeel Free to contact Mr. Hammad Butt - Property Consultant. \n\n5242 is known for its sleek design and premium waterfront location, offering residents a relaxed yet vibrant lifestyle. With close proximity to the beach, dining, and retail, this development is ideal for those seeking modern comfort in a prime Dubai Marina setting. \n\nThis property presents an excellent opportunity to secure a turnkey home or investment in one of Dubai’s most desirable residential communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/d76c4cf1-46cb-46e5-9531-49386db7e942/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/3c6693cc-4307-446f-ab57-2f2128e1e0b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/1ad45545-6805-4f0e-9cd6-7f4160620e3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/0eccf05d-0b6e-4887-a1a1-ccb01304bab8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/20d8c672-dbcc-40dc-8be2-6432e52d9e0e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/ae6e643e-bb10-48df-9f46-661250086c93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/a231dc63-2ef1-4fe8-8e64-5e0f605563d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/1d47d84e-a997-484c-bdfb-8401dfb2d5cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PN60JZEBPYWS6R39PP35M1CXB4/f0eb4712-aef0-40bc-96f3-6492876d3c03/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PN60JZEBPYWS6R39PP35M1CXB4",
+    "listed_days_ago": 17,
+    "broker_license": "70951",
+    "agency_license": "1177702",
+    "zone_name": "5242 Tower 1",
+    "dld_permit": "7129930628",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9opz7yoxyl5kv0i9dujyyej60ro6mt5ztdscqamvdzktppevz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.14,
+    "size_vs_average_pct": -19.37,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

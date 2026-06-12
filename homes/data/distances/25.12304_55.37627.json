@@ -1,0 +1,18 @@
+{
+  "lat": 25.12304,
+  "lng": 55.37627,
+  "building_name": "Binghatti Views",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 32.54,
+  "driving_min": 29.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.41,
+  "walking_min": 778,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 32.9,
+  "marina_driving_min": 32.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 57.21,
+  "marina_walking_min": 762,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "92713479",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-silicon-oasis-palace-towers-palace-tower-2-92713479.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Palace Tower 2",
+  "community": "Dubai Silicon Oasis",
+  "sub_area": "Palace Towers",
+  "address_full": "Palace Tower 2, Palace Towers, Dubai Silicon Oasis, Dubai",
+  "coordinates": {
+    "lat": 25.11629867553711,
+    "lng": 55.3906135559082
+  },
+  "price_aed_yearly": 55000,
+  "price_aed_monthly": 4583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 765,
+  "size_m2": 71.07,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Rizwan",
+    "agency": "Stardom Real Estate Brokers L.l.c",
+    "phone": "+971585157380",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Kannada"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Stardom Real Estate Brokers L.L.C. proudly presents this fully furnished 1-bedroom apartment in a chiller-free building, offering a comfortable and practical lifestyle in a well-connected location. Situated on a high floor, the apartment is vacant and ready to move in, featuring bright interiors and convenient access to nearby amenities.\n\nProperty Features:\n1 Bedroom Apartment\nFully Furnished\nHigh-floor unit\nVacant and ready to move in\nBright and spacious layout\nChiller Free Building\nModern interiors\nComfortable living and dining area\nBuilding Amenities:\nSwimming Pool\nFully Equipped Gym\nCovered Parking in Commercial Tower\n24/7 Security\nWell-maintained building\nNearby Conveniences:\nVIVA Supermarket\nCafes and Restaurants\nPharmacy\nPublic Bus Stop\nNext to the Park\nEasy access to main exit roads\nUpcoming Metro Station within approximately 2 minutes\n\nThe property is ideally located for residents seeking convenience, accessibility, and everyday comfort with retail outlets, transport links, and lifestyle facilities all within close proximity.\n\nFor further details and viewing appointments, please contact Stardom Real Estate Brokers L.L.C.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/3c5bce35-6692-4780-95f6-ca71c9c40a4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/8d98507f-1760-40e6-8dd7-7b6f0b8f4ff8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/ebaed552-3fe7-41a6-ad1e-bac4169a107c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/a7a6731d-01e8-4837-b8ca-406841777f96/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/5af82bd4-da3a-4291-94a7-9b145cad3256/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/1649b239-2712-4024-bd66-a82bf5dbcd3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/2e9a13bf-b606-4a6a-a70e-1860b1398bd2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/S931ZE54HBXBFKAWX3M1KRNF6G/fc5701f3-8add-4433-8222-e948920c189b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-PALACE-T2",
+    "listed_days_ago": 20,
+    "broker_license": "81825",
+    "agency_license": "1279300",
+    "zone_name": "Palace Tower 2",
+    "dld_permit": "7124784100",
+    "rera_authority": "STARDOM REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9zct2dzyqak538ur5j5khegs9pw4n4k3fw9nxtdzctpjpzoxg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -17.69,
+    "size_vs_average_pct": -6.36,
+    "area_average_rent": 66817,
+    "area_average_size_sqft": 817
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

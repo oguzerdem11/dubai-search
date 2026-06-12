@@ -1,0 +1,18 @@
+{
+  "lat": 25.03295,
+  "lng": 55.14798,
+  "building_name": "Nadine Residences 1",
+  "community": "Al Furjan",
+  "driving_km": 7.13,
+  "driving_min": 9.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 5.93,
+  "walking_min": 79,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 11.44,
+  "marina_driving_min": 14.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.15,
+  "marina_walking_min": 95,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

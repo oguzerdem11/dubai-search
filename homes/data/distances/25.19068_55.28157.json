@@ -1,0 +1,18 @@
+{
+  "lat": 25.19068,
+  "lng": 55.28157,
+  "building_name": "Burj Views Podium",
+  "community": "Downtown Dubai",
+  "driving_km": 27.18,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.07,
+  "walking_min": 333,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.67,
+  "marina_driving_min": 21.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.86,
+  "marina_walking_min": 317,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

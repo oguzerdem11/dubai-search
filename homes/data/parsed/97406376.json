@@ -1,0 +1,88 @@
+{
+  "listing_id": "97406376",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-luxury-family-residences-luxury-family-residences-ii-97406376.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Luxury Family Residences II",
+  "community": "Business Bay",
+  "sub_area": "Luxury Family Residences",
+  "address_full": "Luxury Family Residences II, Luxury Family Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18099594116211,
+    "lng": 55.27226638793945
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 615,
+  "size_m2": 57.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ramanbir Singh",
+    "agency": "BRIKPRO REALESTATE L.L.C",
+    "phone": "+971504437365",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience upscale city living in this beautifully furnished 1-bedroom apartment located in a prestigious family-friendly residence in Business Bay. This stylish home offers modern interiors, premium furnishings, and exceptional connectivity to Dubai's key destinations.\n\nProperty Features:\n1 Spacious Bedroom\nFully Furnished\nModern Open Kitchen\nBright Living & Dining Area\nBuilt-in Wardrobes\nBalcony\nHigh-Quality Finishes\nCovered Parking\nBuilding Amenities:\nSwimming Pool\nFully Equipped Gym\n24/7 Security & Concierge\nFamily-Friendly Environment\nHigh-Speed Elevators\nChildren's Play Area\nRetail & Dining Options Nearby\nPrime Location:\nLocated in Business Bay\n5 Minutes to Downtown Dubai\nClose to Dubai Mall & Burj Khalifa\nEasy Access to Sheikh Zayed Road\nNear Metro Station\nSurrounded by Restaurants, Cafés & Business Hubs\n\nPerfect for professionals, couples, and small families seeking a luxurious lifestyle in one of Dubai's most vibrant and well-connected communities.\n\nContact BrikPro Real Estate today to schedule a viewing",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/fc093cc4-e75d-4c30-9829-fd025f1213ee/1312x894.jpg?v=42dc2e4986f3abb7fc631ca9d8c7fc8c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/a5898849-d54e-4ead-a412-c7773f056676/1312x894.jpg?v=694070b7957aad1413f2464e766dc8b6",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/9c259526-e745-49d3-8731-6a6b04ad98a9/1312x894.jpg?v=194bf431d17f29bfda8d7292f438e954",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/702ec9bc-bc97-4f52-a3a4-bcd8577a6869/1312x894.jpg?v=1028360bf88d0a6bba74e7a2492b614d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/e37bffda-bdfb-424d-bb26-5027a58ea874/1312x894.jpg?v=af6217a2a3ed8f0d319986ba550bb00b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/b4daef5e-ab17-4bea-8e5c-d30dd83f8240/1312x894.jpg?v=9880d17a8ac280eebd94602d212fb9ed",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6HEZ2N8TSD0KBJDSDZSN9WHK60/4d8d712e-3940-438c-95e2-e87d8b6bdac5/1312x894.jpg?v=288991c45859065a92900e7db59e1f0b"
+  ],
+  "regulatory": {
+    "reference": "6HEZ2N8TSD0KBJDSDZSN9WHK60",
+    "listed_days_ago": 9,
+    "broker_license": "71990",
+    "agency_license": "1485241",
+    "zone_name": "Luxury Family Residences II",
+    "dld_permit": "71440007831",
+    "rera_authority": "BRIKPRO REALESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2s76q93zjgqylrya7xgn7w059dxtviuel6a9wuvvepshdorwx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.04,
+    "size_vs_average_pct": -32.71,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

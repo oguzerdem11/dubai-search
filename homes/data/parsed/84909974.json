@@ -1,0 +1,89 @@
+{
+  "listing_id": "84909974",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-imperial-avenue-84909974.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Imperial Avenue",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Imperial Avenue, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.188282012939453,
+    "lng": 55.27410125732422
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 867,
+  "size_m2": 80.55,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Esraa Essam",
+    "agency": "LUXURY HUB PROPERTIES",
+    "phone": "+971502491241",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Luxury Hub Properties proudly presents this luxurious 1-bedroom apartment for rent in the prestigious Downtown Dubai — featuring elegant modern interiors and offering stunning views from a high-floor unit, perfect for those seeking an upscale lifestyle in the heart of the city. \n\nProperty Details -\n\n- Type: 1-Bedroom Apartment\n-Location: Downtown Dubai (Imperial Avenue)\n-Floor: Mid-floor\n-Bathrooms: 1\n-Kitchen: Fully fitted modern kitchen\n-Balcony: Private balcony with open views\n-Parking: 1 allocated parking space \n\nCommunity Amenities : \n\n-Grand Double-Height Lobby\n-Infinity Swimming Pools\n-Fully Equipped Gymnasium\n-Steam & Sauna Rooms\n-Mini-Theatre & Games Room\n-Children’s Play Area\n-Sky Lounge with Panoramic Views\n-Squash Courts\n-High-Speed Elevators\n-24/7 Security & Concierge Imperial Avenue is an iconic 45-storey tower developed by Shapoorji Pallonji, located in the heart of Downtown Dubai. With cutting-edge smart home technology and sustainable design features, the building redefines urban luxury living. Residents enjoy seamless access to the city’s most renowned landmarks including Burj Khalifa, Dubai Mall, and Dubai Opera — all just minutes away. \n\nContact us for a viewing today! \n\nLuxury Properties Hub, a prominent Dubai-based real estate company, takes great pride in our team of experienced agents who are renowned for their expertise in Dubai's most sought-after areas. Our specialization offers in each desired area ensure unmatched guidance for leasing, purchasing, and off-plan properties, promising clients the best possible opportunities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/034a8a1a-48e3-4ab6-8b4b-aee6758d52b3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/91bc6b6c-949e-4441-bfdd-ebd9f013a895/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/8c247e2c-f80f-43f1-8a08-18a968348d2e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/701987a4-0dcb-4eae-a533-792b15592e07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/e3ac4d3a-1a69-4d65-bb2e-3dc43138ec51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/702cfccb-cadd-4764-8ffd-3eee8ea89351/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/dc466c6a-8895-46c0-aa02-7a2c0f35758a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/5de14ce1-03bc-43d6-836e-66a69150a9f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MVSXQRME6Q3EKN9GPRCCYH1WM/4bd161d2-9c52-43f3-9e17-1c296bf3a208/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LPH-R-463050",
+    "listed_days_ago": 38,
+    "broker_license": "80646",
+    "agency_license": "1132911",
+    "zone_name": "Imperial Avenue",
+    "dld_permit": "7140660224",
+    "rera_authority": "LUXURY HUB PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=olphchg2dg7gn563hs17r5p82jlhlcdino2iottddrbhwpktl"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -3.24,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

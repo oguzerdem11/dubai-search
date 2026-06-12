@@ -1,0 +1,89 @@
+{
+  "listing_id": "96943082",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-urban-oasis-96943082.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Urban Oasis",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Urban Oasis, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18434715270996,
+    "lng": 55.259220123291016
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 641,
+  "size_m2": 59.55,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-08T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Leen Khadour",
+    "agency": "AGCO PROPERTIES",
+    "phone": "+971505088506",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Apartment for rent in Urban Oasis, Business Bay\n\n\nProperty Details:\n\n-One Bedroom\n-One Bathroom\n-Size: 641 sqft\n-Fully Furnished\n-Fitted Kitchen\n-Ready to Move In\n-Balcony\n-Built-in Wardrobes\n\n\nAmenities:\n-Kids Play Area\n-Gym or Health Club\n-Infinity Swimming Pool\n-Lobby in Building\n-Reception/Waiting Room\n-Security Staff\n-CCTV Security\n-24 Hours Concierge\n-Maintenance Staff\n\nCompany Name: AGCO Properties\n\nRERA ORN: 939893\n\nAddress: Office# 1707 Damac Smart Heights, Barsha Heights (Tecom), Dubai\n\nWebsite: [link not available]\n\n\nCompany Profile: AGCO Properties has been founded on a genuine passion for Real Estate and high standards. Specializing in Residential and Commercial properties, as well as Development Land and Capital Markets, Our Knowledgeable In-house team is the trusted partner of choice for Real Estate services in Dubai.\n\nOur business is beyond property, Our business is people”.\n\nOur core values are simple, and our advice is straightforward, honest, and up to date&Prices\n\nLeen Khadour",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/eed8140d-0d22-43ba-b9ad-5900f0ea7811/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/22562cf5-d06f-4885-bd3f-cfa3f1759a3f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/75b2f3c1-5bb9-47eb-921c-f87e38e6dc9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/7d0ef913-2cd7-490e-b816-f6bb4390659e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/34390530-079c-4380-9150-72ea16fdb983/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/d101c825-239a-4b7c-8968-cf922a448dbd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/2fe526dc-af5f-456f-8813-e48a6285fed3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/79814a22-6d43-41cb-bd06-b6189b72b829/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6EX846H6629T6RSGZFS0SA6STR/4671d211-23b6-48f7-9cbf-cbc0385fec29/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "agco-364288",
+    "listed_days_ago": 10,
+    "broker_license": "68533",
+    "agency_license": "939893",
+    "zone_name": "Urban Oasis",
+    "dld_permit": "71151309547",
+    "rera_authority": "AGCO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7dtc6vm4wi70mrop2rf7usfcyf7uh74nkk68fgbzqbrglusar"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.04,
+    "size_vs_average_pct": -29.87,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

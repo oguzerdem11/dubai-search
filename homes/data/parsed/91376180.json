@@ -1,0 +1,86 @@
+{
+  "listing_id": "91376180",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-e-global-lake-view-91376180.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Global Lake View",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster E",
+  "address_full": "Global Lake View, JLT Cluster E, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.071245193481445,
+    "lng": 55.140804290771484
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 639,
+  "size_m2": 59.37,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "kaleb  Habtamu",
+    "agency": "Regen Real  Estate Brokers",
+    "phone": "+97148840841",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Amharic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Regen Real Estate Brokers is pleased to offer you One Bedroom Apartment for Rent in Global Lake View, Jumeirah Lake Towers, Dubai\n\nProperty Features-:\n- Storage\n- Open Kitchen\n- Walking distance from DMCC Metro Station. \n- Central AC\n- One Car Parking\n- Built in Wardrobes\n- 24/7 Security\n- Pool\n- AC is by District Cooling\n- Gymnasium\n\nTenant Pays 5% Security Deposit and 5% Agency Commission. \n\nImages in the listing are just for indicative purposes. \n\nCall for More details.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/5e66d8fc-f878-46a7-9854-12285dad9058/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/c6a67b4d-cb69-4acc-966b-0bb59613d37c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/a925071c-be88-48d3-9fbf-83b0ffab993c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/3dc04ddc-4e65-449a-97c5-324679e52a92/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/16bb80cf-1464-485d-81d0-7d3882407529/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/83XFM7NDE0GSWKZ992GC9E8QSW/b7b56ee4-db35-4059-91bc-74f62b42009c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "83XFM7NDE0GSWKZ992GC9E8QSW",
+    "listed_days_ago": 23,
+    "broker_license": "87190",
+    "agency_license": "680902",
+    "zone_name": "Global Lake View",
+    "dld_permit": "7144458230",
+    "rera_authority": "REGEN REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9z8iu7grac4ykkzdoipifii1spun67hxlb8dejunzymknqaex"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32,
+    "size_vs_average_pct": -25.78,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

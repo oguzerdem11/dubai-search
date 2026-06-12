@@ -1,0 +1,87 @@
+{
+  "listing_id": "72316896",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-residence-marina-residence-b-72316896.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Marina Residence B",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Residence",
+  "address_full": "Marina Residence B, Marina Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.072315216064453,
+    "lng": 55.1374626159668
+  },
+  "price_aed_yearly": 89000,
+  "price_aed_monthly": 7416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 613,
+  "size_m2": 56.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this spacious, 1-bedroom Apartment in Marina Residence B, Dubai Marina, Dubai.\n\n\nPROPERTY SNAPSHOT:\n1 Bedroom Apartment\n2 Bathrooms\nFully-furnished\nDedicated Parking\nWell Kept Unit\nFitted Closed Kitchen\nBright and Clean Unit\n\n\nFACILITIES AND AMENITIES:\n24 Hour Security and Concierge\nSwimming Pool\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\nPublic parking\n\n\nPROJECT HIGHLIGHTS:\n\nDubai Marina is a popular, modern, waterfront district known for its man-made canal, high-rise buildings, and luxury lifestyle. It features a vibrant mix of residential towers, dining, entertainment, and shopping, centered around a 3km man-made canal along the Arabian Gulf shoreline. The area is a sought-after destination for both residents and tourists due to its amenities, scenic views, and proximity to other key Dubai locations like Jumeirah Beach Residence (JBR) and Dubai Media City.\n\nContact Us\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/2523a181-726b-44d8-92e6-7b50f0ab6ee2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/71d60bed-4173-437c-8789-f54e6cc9410a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/e7e67df4-38c2-41bc-b6f1-2e2a2c75698f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/b34be702-1a8a-4f1c-bca8-53f68483a7c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/10d14a7e-621f-4d95-ae81-b9a97ec36c6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/F69VBTZSXRMY4PPMH7YXM7SH28/f8fc246c-c806-4944-a31c-4c0f345c0aba/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "F69VBTZSXRMY4PPMH7YXM7SH28",
+    "listed_days_ago": 68,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Residence B",
+    "dld_permit": "7118915700",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=m1xrc6q3s4x63zmnbuqj2cxavm0ocjr9zxvsbyawfhjvrujvv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -22.27,
+    "size_vs_average_pct": -28.39,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

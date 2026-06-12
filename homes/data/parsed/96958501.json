@@ -1,0 +1,90 @@
+{
+  "listing_id": "96958501",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-saba-tower-2-96958501.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Saba Tower 2",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "Saba Tower 2, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.0762996673584,
+    "lng": 55.14533615112305
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1100,
+  "size_m2": 102.19,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": true,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hamza Jehangir",
+    "agency": "Luxhaus Real Estate L.L.C",
+    "phone": "+971585301744",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Luxhaus Real Estate is proud to present this well-maintained 2-bedroom apartment in Saba Tower 2, Jumeirah Lake Towers.\n\nSpanning 1,100 square feet, this fully furnished apartment offers a comfortable and practical layout with a semi-closed kitchen, bright living spaces, and a large terrace/balcony overlooking the Marina skyline. Positioned on a mid-floor, the unit enjoys excellent natural light and open views, making it an ideal home for tenants seeking both comfort and convenience in the heart of JLT. Ready to move in, the apartment is well maintained throughout and provides a warm, inviting living environment.\nProperty Highlights:\n\n\n- 2 Bedrooms\n- Size: 1,100 Square feet\n- 2 Bathrooms\n- Fully Furnished\n- Semi-Closed Kitchen\n- Large Terrace/Balcony\n- Marina View\n- Mid Floor\n- Well Maintained\n- Ready to Move In\n\nRental Price:\n\nAED 125,000 (negotiable)\n\n\nAbout Saba Tower 2:\n\nSaba Tower 2 is a well-established residential tower in JLT known for its spacious apartment layouts and convenient location within the community. Residents enjoy access to facilities including a swimming pool, gym, 24-hour security, and nearby retail and dining options, with easy connectivity to Sheikh Zayed Road and metro stations.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/facaa4e8-4482-43d2-9b4c-99f57fac71f8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/ba1669f4-5d1b-4d79-993e-13d18031e711/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/a77f4bf5-5e1e-4cca-b3d7-4e4b48754157/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/865687c2-469c-4bc1-ad26-092e83942a4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/5bf8aebc-63b8-4cef-8245-f551875fb7e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/04cd3351-176f-4107-9aaf-d33c145da624/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/44764339-ee2a-486e-888f-ae092baed190/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WFDVDYPGSBSTEMW1MYKJD4R5PG/f2f5c89d-92fd-4e91-96c5-9c042858eb80/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LH-BS-R072",
+    "listed_days_ago": 10,
+    "broker_license": "31630",
+    "agency_license": "1355432",
+    "zone_name": "Saba Tower 2",
+    "dld_permit": "7119661300",
+    "rera_authority": "LUXHAUS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9lz9yq8irdl45j39nj5dcw3p1bxzssu73xtkcedxygxylbygv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.84,
+    "size_vs_average_pct": -19.83,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

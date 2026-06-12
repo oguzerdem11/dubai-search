@@ -1,0 +1,91 @@
+{
+  "listing_id": "89623712",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-5-89623712.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Marina Diamond 5",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 5, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.081192016601562,
+    "lng": 55.14643478393555
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 714,
+  "size_m2": 66.33,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hasan Ahmed",
+    "agency": "YHU Properties",
+    "phone": "+971554355467",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "YHU Properties is proud to present this well-maintained and stylish 1-bedroom apartment for rent in Marina Diamond 5, offering comfortable living in the heart of Dubai Marina. Featuring a functional layout, modern interiors, and partial marina views, this apartment is ideal for residents seeking a vibrant waterfront lifestyle with excellent connectivity and convenience.\n\nDesigned to maximize space and natural light, the apartment offers a bright living and dining area, a semi-furnished setup, and a private balcony overlooking partial marina and city views. Located within one of Dubai Marina’s most established residential communities, residents enjoy easy access to lifestyle destinations, transport links, and leisure attractions.\n\nProperty Details:\n\n1 Bedroom\n1 Bathroom\nPrivate Balcony\nPartial Marina & City Views\n1 Covered Parking Space\n\nPrime Location Highlights:\n\nWalking Distance to DMCC Metro Station\nClose to Marina Walk and JBR Beach\nEasy Access to Sheikh Zayed Road\nSurrounded by Restaurants, Cafés, Supermarkets, and Retail Outlets\n\nBuilding Amenities:\n\nShared Swimming Pool\nSeparate Jacuzzi\nFully Equipped Gymnasium\nBBQ Area with Outdoor Seating\nWelcoming Lobby and Reception Area\n24/7 Security and CCTV Monitoring\n\nAbout the Community:\n\nMarina Diamond 5 is part of the highly popular Marina Diamonds development, perfectly positioned within Dubai Marina. Residents benefit from a dynamic waterfront lifestyle with direct access to scenic marina walkways, entertainment venues, shopping destinations, and excellent public transportation options.\n\nFor more information or to arrange a private viewing, contact YHU Properties today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/29d7d433-b2c2-4e7a-8825-e5c1016f94d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/aa6eb9d5-883d-4576-8cc6-b9b1e5706689/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/e9f7900c-fdf6-45ef-854e-5c271b0da889/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/d460da40-26d1-4e83-bb61-db4c10cbc0fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/7bb6e7ed-6f5b-4e8c-aad2-750eb6998bec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/a4138925-2672-4283-a942-a9d8f5e75142/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/613f3cda-efb8-4e44-90d5-665420f5e25b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PS41YMJEVQ737PMSFTA9E6BFR8/02e85857-7c46-4160-831d-ce006b8ea723/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1038501705325",
+    "listed_days_ago": 27,
+    "broker_license": "65300",
+    "agency_license": "1388880",
+    "zone_name": "Marina Diamond 5",
+    "dld_permit": "7118687900",
+    "rera_authority": "YHU PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cyoe89pzzuh9nwgzbk6ekaih9qwjcx9pr9wxgicqqyhlbvgiq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.49,
+    "size_vs_average_pct": -16.59,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "listing_id": "92725589",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-1-92725589.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Shams 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 1, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072572708129883,
+    "lng": 55.13100814819336
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1376,
+  "size_m2": 127.83,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aslan Patov",
+    "agency": "Gaia Living Real Estate Broker LLC",
+    "phone": "+971569980808",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Presented by Gaia Living Real Estate, Experience premium living in this spacious 2-bedroom apartment in Shams 1, located in the vibrant heart of Marsa Dubai, Jumeirah Beach Residences.\n\nUnit details:\n\nStatus: Ready\nFloor: middle\nView: Dubai Eye, Palm Jumeirah\nSize: 1,375 sq. ft.\nKitchen: semi-open; fully fitted\nBathrooms: 2\nParking: 1\nFurnished: fully furnished\n\nAmenities:\n-Shared Pool\n-Beach Access\n-Shared Fully equipped Gym\n-Children's Play Area\n- 24-hr security\n\nNearby areas:\n-Marina Walk\n-Marina Mall\n- JBR Beach\n-3 Minutes to Dubai Metro and 1 Minute 1 Dubai Tram\n\n\nGaia Living Real Estate is committed to providing top-notch services to our clients, including sales, rentals. Property management, consulting services, mortgage brokerage, and more.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/f64df7d1-e682-4c15-91a8-17ee9a1d3a47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/1a4bf181-8af1-4810-9cb6-4a437962cdb5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/b31f74ef-0a63-4461-ade5-005f3dad5696/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/1b9e187e-dac3-467d-ad77-3530877be9f4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/98d82104-7ed5-4276-ae6e-a1e51b72c3d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ABH5ATAB8P17PVM1F2P1S41E0C/06b89077-db1f-4c43-a9d8-b4939d39bcc0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HA-SH-2B",
+    "listed_days_ago": 20,
+    "broker_license": "56987",
+    "agency_license": "1110400",
+    "zone_name": "Shams 1",
+    "dld_permit": "7116094900",
+    "rera_authority": "GAIA LIVING REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=31fxf1uyihtsd6pgv8mffxk700v3nmv8gedhcxjqnqptwmeug"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.61,
+    "size_vs_average_pct": -5.95,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

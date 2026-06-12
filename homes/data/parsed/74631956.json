@@ -1,0 +1,91 @@
+{
+  "listing_id": "74631956",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-binghatti-house-74631956.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Binghatti House",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Binghatti House, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.062667846679688,
+    "lng": 55.20090866088867
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 525,
+  "size_m2": 48.77,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Fahad Haq",
+    "agency": "H&S Real Estate",
+    "phone": "+97143639980",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "This 1-bedroom apartment for rent in Binghatti House, Jumeirah Village Circle (JVC), offers a practical open-plan layout with a bright living area, modern kitchenette, and floor-to-ceiling windows. The home is unfurnished, allowing flexibility to arrange the space to your preference.\n\nKey Features:\n\n- 1-bedroom apartment\n- Unfurnished layout\n- Open-plan living and dining area\n- Floor-to-ceiling windows for natural light\n- Balcony with city and community views\n- Modern kitchenette with built-in appliances\n- In-unit washing machine\n- Contemporary bathroom with walk-in shower\n- Tile and wood-look flooring\n- Access to building swimming pool\n\nLocation & Connectivity:\n\nBinghatti House is located in JVC District 10, offering straightforward access to main roads connecting to Al Barsha, Dubai Marina, and Business Bay. The community includes parks, retail outlets, and everyday services within short driving distance. Major malls, schools, and healthcare facilities in nearby areas are easily reachable by car.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/2cbe17c3-70fe-4a78-bbb3-a9e32b9b3ece/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/27ca0642-2ff6-4108-b6b0-25ed649dd694/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/33063cc8-8139-4465-bdb0-f147b95848b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/74ee5c66-b37e-47ea-b5d5-4c05908cd109/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/bb3e7f77-b8b9-4b19-a7d0-b14440fc23e7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/cdf3e8bc-85c1-492d-b112-aea0771cb7cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/3e339d02-a69e-4c04-b185-b1298ec69649/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/4a5a1f0c-47e7-4af1-8674-d9dcfebc146e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/31c441cd-2d2e-4613-9bb6-29e86c4f6834/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/e575c94f-5996-409e-9115-b2b71441fec2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1Z3DC220PMNZ1EVCCFG8JZDWP4/64140a1c-af9f-4aef-a960-6a45ce13de01/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "walid-binghati",
+    "listed_days_ago": 63,
+    "broker_license": "39432",
+    "agency_license": "680301",
+    "zone_name": "Binghatti House",
+    "dld_permit": "71511141899",
+    "rera_authority": "H&S REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=z0af5m6l44ggzqsyfqmtd771fedpyo3ht2ykbmxvouqmzpaoh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.22,
+    "size_vs_average_pct": -36.13,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

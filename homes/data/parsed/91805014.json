@@ -1,0 +1,88 @@
+{
+  "listing_id": "91805014",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-binghatti-canal-91805014.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Binghatti Canal",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Binghatti Canal, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186084747314453,
+    "lng": 55.28614044189453
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 704,
+  "size_m2": 65.4,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience modern waterfront living in one of Dubai’s most sought-after communities. This beautifully designed apartment offers comfort, elegance, and convenience—perfect for professionals or couples looking for a premium lifestyle near Downtown Dubai.\n\nProperty Features:\n\nFully Furnished 1 Bedroom Apartment\nSpacious living and dining area with contemporary décor\nModern open kitchen with built-in appliances\nStylish bedroom with built-in wardrobes\nBalcony with relaxing canal/community views\nHigh-quality finishes throughout\nReady to move in\n\nBuilding Amenities:\n\nSwimming Pool & Fully Equipped Gym\nKids Play Area\n24/7 Security & CCTV\nCovered Parking\nElegant Lobby & High-Speed Elevators\n\nPrime Location:\n\nMinutes to Downtown Dubai & Burj Khalifa\nEasy access to Sheikh Zayed Road & Al Khail Road\nClose to Dubai Mall, restaurants, cafes, and business hubs",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/9e053bf2-d716-487e-8c0f-9e006e91d1a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/1bd50a33-e809-4a26-9439-7b4d537b6b50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/49f59a5f-2c2f-409f-acd1-96b0625cd466/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/6f767030-206d-4649-a0ac-d85489794d03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/e30cff8f-2b81-4543-ada7-49990ef6d3b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/ec91aa6c-a9d3-4a5a-93fd-56add0263b8e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VG17YJXC0Y5YXX3N033XXJF168/3b69dfd9-3c57-4ca1-83d2-14673e7b36b1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-C0Y5YXX3N033XXJF168",
+    "listed_days_ago": 22,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Binghatti Canal",
+    "dld_permit": "71404332298",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gb6q1hxcqejg8mnjhfmynikbgckz6hemomuaipevritouawsz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -23.31,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

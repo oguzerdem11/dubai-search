@@ -1,0 +1,88 @@
+{
+  "listing_id": "83663707",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-the-radisson-blu-residence-dubai-marina-83663707.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "The Radisson Blu Residence Dubai Marina",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "The Radisson Blu Residence Dubai Marina, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07828712463379,
+    "lng": 55.14321517944336
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 920,
+  "size_m2": 85.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mirza Burzic",
+    "agency": "Vero",
+    "phone": "+971523974701",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Vero are proud to present this fully upgraded apartment in Radisson Blu Residence, Dubai Marina.\n\nProperty Features:\n• 1 bedroom\n• Fully upgraded and elegantly furnished\n• Bright and spacious layout\n• Modern kitchen with built-in appliances\n• Premium finishes throughout\n• Multiple units are available\n• Available for yearly or monthly deal  option\n\n\nAll-Inclusive Living:\n• All utility bills included (DEWA, chiller, electricity, water)\n• Regular cleaning/housekeeping services included\n• Maintenance and support services provided\n\nBuilding Amenities:\n• Swimming pool\n• Fully equipped gym\n• 24/7 security and concierge services\n• Covered parking\n\nLocation Highlights:\n• Prime Dubai Marina location\n• Walking distance to Marina Walk, restaurants, and retail\n• Easy access to public transport and Sheikh Zayed Road\n\nEnjoy effortless luxury living in this fully upgraded apartment located in the prestigious Radisson Blu Residence, Dubai Marina. Designed for comfort and convenience, this beautifully furnished unit is ideal for professionals or couples seeking a turnkey home in a prime waterfront location.\n\nThe apartment features a spacious, modern layout with stylish interiors, high-quality finishes, and floor-to-ceiling windows that bring in plenty of natural light. Ready to move in, it offers a true luxury living experience. This is a perfect hassle-free rental option offering comfort, convenience, and luxury all in one.\n\nAt Vero, we are committed to delivering exceptional real estate outcomes through expertise, ambition, and results.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/cb7ac0a3-1df7-4bf2-9cfc-b964ef2f5993/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/babca9fc-c76b-4607-8c24-dbe20a6646bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/97c5156d-af45-469f-8778-4119fc02daaa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/43a86d79-64e3-4abb-b6d8-cdfd8f44feed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/20a327da-5c17-4ec3-93b0-2238e711de52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/46bf2762-f73e-4e42-a61e-c84ef060b1e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/5ea838ee-4404-46b7-a7e5-d3ca748b6a36/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/c3733662-bc7c-4cbc-a77f-e25c3300a5f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N1S57986AT5R5WBM1K44HQH9G0/052ee76b-9724-48c4-a768-6a194648c1c7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Vero-R-1531",
+    "listed_days_ago": 41,
+    "broker_license": "81891",
+    "agency_license": "1377495",
+    "zone_name": "The Radisson Blu Residence Dubai Marina",
+    "dld_permit": "6596309000",
+    "rera_authority": "VERO VENTURES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=nbhtw7yv03tt91r9yrvpajuve91ggegttcguiuyrdelfzovqc"
+  },
+  "market_data": {
+    "price_vs_average_pct": 30.52,
+    "size_vs_average_pct": 6.98,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

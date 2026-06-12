@@ -1,0 +1,91 @@
+{
+  "listing_id": "16219381",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-holland-gardens-16219381.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Holland Gardens",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "Holland Gardens, Town Square, Dubai",
+  "coordinates": {
+    "lat": 24.99838638305664,
+    "lng": 55.29935073852539
+  },
+  "price_aed_yearly": 69000,
+  "price_aed_monthly": 5750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 638,
+  "size_m2": 59.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Fazlan Fazy",
+    "agency": "INDEPENDENT LIFE REAL ESTATE BROKERAGE L.L.C",
+    "phone": "+971507022116",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Brand New One Bedroom Apartment in Holland Gardens, Townsquare available for immediate move in. \n\nRent 69000 multiple cheques accepted \nDeposit 4000\nAgency Fee 4000\nHigh Floor \nKitchen Appliances includes \nFitted Wardrobes \nPlenty of Storage \nLaundry Room \nDishwasher \n\nSerene Desert Views \nQuick access to Emirates Road \nLarge Gym \nSwimming Pool \nSmart Access \nCentral AC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/7226aca3-191b-450c-b038-35219c58d1e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/bdab2b0e-e51f-4268-8ce1-b12bfd86980a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/732acf15-fcd5-4c95-9d2e-2f66b6666f63/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/e672abc2-3005-4594-8cdb-5ae2a4016c7d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/90308ca6-b891-4c53-a7f3-e54af1e631ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/b2262702-4c1b-4918-b50b-04a3fe8c4e46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/cfc3c44b-1a48-4884-bb3f-e344713bd183/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/b615ce67-a3d4-4608-87fe-37224f9fc8dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/207a5439-143e-428d-ad07-38b69185cb54/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/c0f3e604-9f45-41f2-90c9-ec78c826fb36/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/0e760cbc-b307-4618-ae8d-1fced9734e4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B0PM0G7MBMYGHDRWA9BGRKR94C/2eee282d-9593-4beb-8189-acc0553ef2b3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HGTSA2",
+    "listed_days_ago": 121,
+    "broker_license": "75262",
+    "agency_license": "699315",
+    "zone_name": "Holland Gardens",
+    "dld_permit": "71503724586",
+    "rera_authority": "INDEPENDENT LIFE REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wikao8kzskedzi6yy3mn5k1u61fcaq6rg42pqusdnstdblgus"
+  },
+  "market_data": {
+    "price_vs_average_pct": 1.94,
+    "size_vs_average_pct": -1.39,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

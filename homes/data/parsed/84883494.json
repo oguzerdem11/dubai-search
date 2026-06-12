@@ -1,0 +1,89 @@
+{
+  "listing_id": "84883494",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-84883494.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bishnu Pandey",
+    "agency": "Modern Standards Real Estate",
+    "phone": "+97143388324",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Spacious 1 Bedroom Apartment High Floor Elite Residence Dubai Marina\n\nExperience comfortable living in one of Dubai Marina’s most iconic residential towers, Elite Residence. This well-maintained 1 bedroom apartment offers a smart layout, modern finishes, and a prime location close to the beach, tram, and Marina walk.\n\nAnnual Rent\nAED 80,000 in 4 cheques\n\n\nProperty Details:\n- 1 Bedroom with 2 Bathrooms\nSize: 736.68 sq ft\n- High Floor\n- 1 Parking Space\n- Bright Living and Dining Area\n-  Built-in Wardrobes\n- Open Kitchen Layout\n\nBuilding Features:\n- Swimming pools\n- Fully equipped gymnasium\n- Health club and spa facilities\n- Children play area\n- 24 hour security and concierge\n- Business centre and reception area\n\nElite Residence is a 91-storey tower developed by Tameer Holdings, known for its excellent location and premium lifestyle amenities. The building offers easy access to Sheikh Zayed Road, Marina Walk, and public transport including tram and metro stations.\n\nThis apartment is ideal for end users and professionals looking to live in the heart of Dubai Marina with easy access to key attractions and daily conveniences.\n\nFor more details or to arrange a viewing, contact Bishnu\nModern Standards Real Estate",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/808f6b3e-daf1-490e-a083-801a52559950/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/293014ba-7989-4957-9fe3-e6b7bbd7c470/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/2862f1f4-52bd-4e7d-9712-69f2b91754ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/6049768f-182a-46eb-a039-9c16ba7622af/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/264e8dd6-5605-4061-8797-ac03a20aad13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/e9adf9dd-9bbb-4c4f-9005-f15dd70c9e78/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/7485d997-cc73-4442-9c24-9910338cc3eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/543c1c4d-0e71-4cba-a690-a0f40b655ccb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/P7RVT61VMNCJRGRW05F66P9XN8/35841143-129c-4d89-b962-0daa1eca0820/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1-elite-1br-marina-rent",
+    "listed_days_ago": 38,
+    "broker_license": "77477",
+    "agency_license": "709487",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148118180",
+    "rera_authority": "MODERN STANDARDS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xk678et450u12dovkhm4lpglreywvd0pke79pbeyarjnxzlyu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.49,
+    "size_vs_average_pct": -13.9,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

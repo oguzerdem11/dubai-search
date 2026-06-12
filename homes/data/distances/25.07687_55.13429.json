@@ -1,0 +1,18 @@
+{
+  "lat": 25.07687,
+  "lng": 55.13429,
+  "building_name": "Best Price in Town | Spacious and Modern Interiors | Rimal 3",
+  "community": "Rimal 3",
+  "driving_km": 5.3,
+  "driving_min": 7.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.28,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.04,
+  "marina_driving_min": 8.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.01,
+  "marina_walking_min": 13,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

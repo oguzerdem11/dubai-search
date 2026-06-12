@@ -1,0 +1,18 @@
+{
+  "lat": 25.07295,
+  "lng": 55.12809,
+  "building_name": "Al Bateen Residences",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.26,
+  "driving_min": 7.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.66,
+  "walking_min": 35,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.28,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.92,
+  "marina_walking_min": 26,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

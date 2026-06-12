@@ -1,0 +1,89 @@
+{
+  "listing_id": "90915452",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-90915452.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ahmed Said",
+    "agency": "Savills Property Management",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Savills presents this 1-bedroom apartment in Elite Residence located in Dubai Marina. Elite Residence is located on King Salman Bin Abdulaziz Al Saud Street (D94) in Dubai Marina, a lively waterfront community known for its shopping, dining, and leisure spots like Dubai Marina Mall and Marina Walk, with easy access to Sheikh Zayed Road (E11). It sits along the marina promenade, within walking distance of The Beach at JBR, Bluewaters Island, and well-connected to public transport including tram, bus, and metro.\n\nKey Highlights:\n\n- Car parking available\n- Includes refrigerator, gas burner and oven, washing machine, and dish washer\n- With balcony\n- Shared indoor and outdoor swimming pool\n- Sauna and steam room\n- Gymnasium\n- Kid's play area\n- Function area\n\nNearby Facilities:\n- Nearest school: Dubai British School – 1.5 km\n- Nearest restaurant: Pier 7 – 0.5 km\n- Nearest airport: Dubai International Airport – 30 km\n- Nearest supermarket: Carrefour\n\nDubai Marina is a vibrant water front community located off the Arabian Sea. It is the largest man-made Marina in the World with a total development area of 50 million sq ft. Dubai Marina has a large canal spanning 3.5 km offering access to the sea from both ends.\n\nDubai Marina features several fascinating high-rises with luxury apartments as well as villas set against the backdrop of the Marina. With yachts moored along the Marina and some of the citys best dining, entertainment and leisure facilities\n\nContact Savills Middle East to learn more or schedule a viewing. \n\nReference no AP46536",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/4959cc1a-106e-443c-b724-cdb394559147/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/a7c4a5f8-0a4f-4ee0-b047-2bac6a2c55bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/dadb4f83-71c4-4e8b-8012-528fa56da2a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/24242310-ed46-4580-99c8-b7c900f75b45/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/22d5e34d-3d81-4800-b063-e286658db8f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/e278a230-bb8b-4841-b0dc-dae1ffb7a890/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/db4db99c-e3fd-43a5-85d2-cab410d52aac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/ea425809-37a0-4aab-b07b-be971b08530a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G52FENF3A89966P99JJDT5DJZG/ed3967cd-8a53-48f5-8305-baf4801d0dfa/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP46536",
+    "listed_days_ago": 24,
+    "broker_license": "70691",
+    "agency_license": "106589",
+    "zone_name": "Elite Residence",
+    "dld_permit": "6586181000",
+    "rera_authority": "SAVILLS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xembfx9qwnb87mh3mxv35xcll3hyzwmzku5mqlexjtaumugnx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -13.9,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

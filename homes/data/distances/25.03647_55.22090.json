@@ -1,0 +1,18 @@
+{
+  "lat": 25.03647,
+  "lng": 55.2209,
+  "building_name": "Eagle Heights",
+  "community": "Dubai Sports City",
+  "driving_km": 15.39,
+  "driving_min": 17.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.22,
+  "walking_min": 6669,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.44,
+  "marina_driving_min": 18.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.02,
+  "marina_walking_min": 6653,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07628,
+  "lng": 55.1453,
+  "building_name": "High Floor | Near Metro | Marina View",
+  "community": "Saba Tower 3",
+  "driving_km": 6.79,
+  "driving_min": 10.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.58,
+  "walking_min": 21,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.52,
+  "marina_driving_min": 11.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.9,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

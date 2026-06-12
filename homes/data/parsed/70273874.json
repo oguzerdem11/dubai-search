@@ -1,0 +1,91 @@
+{
+  "listing_id": "70273874",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-executive-towers-executive-tower-j-70273874.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Executive Tower J",
+  "community": "Business Bay",
+  "sub_area": "Executive Towers",
+  "address_full": "Executive Tower J, Executive Towers, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.19013786315918,
+    "lng": 55.26493835449219
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1155,
+  "size_m2": 107.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vijay Aswani",
+    "agency": "Darwish Al Falasi Real Estate Brokers",
+    "phone": "+971559233405",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Gujarati"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "COMMUNITY EXPERT\n\nMultiple Flats Available for Rent or Sale in Same Community. Executive Tower Specialist Agent DAF Real Est Offering you unique Apartment.\n\n\nBusiness Bay Executive Towers Close to Metro Station.\nSpacious 1 Bedroom with Large Hall and Storeroom.\nBest Layout, its Luxury Apartment 1.5 Bathrooms\nBuilt in Wardrobes Covered Parking. \nReady to Move in Biggest Size of Floor Plan.\nR Car Parking.\nHuge Living and Dining Area.\nONE bedroom are en-suite.\nViewing can be done on prior appointments24-hour. \nBusiness Bay is a trendy neighborhood in Dubai filled with high-rise buildings offering fabulous views of the Dubai Water Canal. An ideal location for work and entertainment, Business Bay is located close to Downtown Dubai, which is the city’s most popular destination. A bustling area, the Bay also offers its residents some seclusion as well. Executive Towers offer luxurious and spacious apartments in the area. The complex features 12 buildings, 11 of which are residential towers.\n\nThere are high-speed elevators in Executive Towers that provide fast access to all the floors.\n\nOffering Lower Price and Best Deal Always.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/8091f4c0-ddcb-494e-b6be-9816b60468b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/26418dee-fff6-45d1-ab6a-16d94caa8cab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/830b89ec-ac39-412f-b084-e6f816d1b2f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/8ad37812-6130-4346-9e28-0ce9ce0691a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/0bb5d98d-48e3-4d27-8f91-1236fddf207f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/11d3b89e-89f0-47ba-bdfd-68b738f27e31/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/ee1f8d14-2851-44d2-b4ea-e15e3c901e15/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/6f6d767f-9314-4b26-b834-e1b0e8fb2f0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7MEVZHQJ62CJP83QZY46ARN4KC/bb0ae5e5-f25e-4507-bef5-19a02357911a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "7MEVZHQJ62CJP83QZY46ARN4KCRP-603",
+    "listed_days_ago": 73,
+    "broker_license": "10697",
+    "agency_license": "603364",
+    "zone_name": "Executive Tower J",
+    "dld_permit": "7125575500",
+    "rera_authority": "DARWISH AL FALASI REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=eum1784mpnkqevtaaovyw5bws5d73as2ah8cqnnsmjrkrgmue"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": 25.82,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

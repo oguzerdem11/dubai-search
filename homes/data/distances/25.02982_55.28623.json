@@ -1,0 +1,18 @@
+{
+  "lat": 25.02982,
+  "lng": 55.28623,
+  "building_name": "Al Waha Villas",
+  "community": "Dubai Land",
+  "driving_km": 21.78,
+  "driving_min": 24.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 476.59,
+  "walking_min": 6554,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 24.4,
+  "marina_driving_min": 26.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 475.39,
+  "marina_walking_min": 6538,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

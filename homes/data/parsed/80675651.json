@@ -1,0 +1,89 @@
+{
+  "listing_id": "80675651",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-80675651.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 736,
+  "size_m2": 68.38,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Isobel Maria Donovan",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Betterhomes are proud to present this stunning Unfurnished 1 Bedroom Apartment, in one of he most sought after towers in Dubai Marina.\n\nLocated on a mid floor, apartment is ready for new tenants to move in. The property comprises of an entrance hall, with living area/ Dining area, open kitchen, a spacious bedroom with a balcony.\n\n- 1 Bedroom\n- Mid Floor\n- Partial Marina view\n- Underground Parking Spot\n- White Goods included\n- Next to Tram station\n- Shared Facilities\n- Near to Marina Walk\n- 24/7 Pharmacy, Restaurant and Carrefour express\n\nAmenities include a grand lobby, a gym, adult and children's swimming pools and kids play areas.\n\nThe Dubai Marina is a great place to live. A self-contained community with everything you need close at hand, including Dubai Marina Mall, Skydive Dubai, JBR beach, lots of supermarkets, restaurants and the Marina Walk.\n\nKindly please call for more details and to view the apartment.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/f7a03b0d-de38-4a87-94a6-8a06e9892a6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/0a0ed23b-2a4a-47d8-a506-6af664bc0751/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/0175fd4f-4d47-498e-909a-5e48014fd0f4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/6914e241-8f4a-43e4-b7bf-c80058a275b0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/c06b9be6-cd75-4612-9c7e-1909c7f617aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/6f1880dd-71f2-4dc9-8086-cfa29d7124f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/705c5db4-5df9-48ba-bf11-2c2a1e230c5f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/e77aa816-0165-4507-ad9c-c5a3d6b1edea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/4d07bacb-00fd-46d8-8aa1-a6de0f560ac5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RSQYDVAYXK400269V87GC1D2W0/ad058324-a5b7-428d-90aa-59e5659e9302/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP655407-1",
+    "listed_days_ago": 48,
+    "broker_license": "92634",
+    "agency_license": "223306",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148064730",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9p80vvg7kvicrih4kw1768812pq4e5dlchoxokrxzsoznkomn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -14.02,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

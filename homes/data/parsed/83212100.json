@@ -1,0 +1,91 @@
+{
+  "listing_id": "83212100",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-83212100.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 475,
+  "size_m2": 44.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mariam Aghekyan",
+    "agency": "LUXSQUARE REAL ESTATE",
+    "phone": "+971565823988",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Luxsquare Real Estate presents this modern 1-bedroom apartment for rent in Zada Tower, located in the vibrant Business Bay community. Situated on a high floor and offering 475 sqft of efficiently designed living space, this apartment provides contemporary city living in one of Dubai’s most sought-after districts.\n\nKey Features:\n\n1 Bedroom\n1 Bathroom\nSize: 475 sqft\nHigh Floor\nOpen-Plan Living and Dining Area\nModern Kitchen Layout\nBuilt-in Wardrobes\nBright and Functional Layout\nAllocated Parking\nFor Rent\n\nAmenities:\n\nSwimming Pool\nFully Equipped Gym\nSteam and Sauna\nChildren’s Play Area\n24/7 Security and Concierge\nRetail and Dining Options Nearby\n\nZada Tower by DAMAC is strategically located in Business Bay, offering residents convenient access to Downtown Dubai, Dubai Mall, and the Dubai Canal promenade. The building provides modern facilities and a lively urban environment, making it ideal for professionals seeking comfortable city living.\n\nFor more information or to arrange a viewing, contact Luxsquare Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/92fb6dcc-fbc7-467c-acb3-c710358056a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/f2134ee0-82d9-4ba7-be6a-053be40bfb68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/fdc9cba8-614d-44e6-9281-2caa8e2093ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/bd66000d-a73f-477f-9935-c877acbefae4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/970a5ce4-c511-487e-b85f-923d623feb0c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/0df255d6-0213-4a6f-a81e-d667e27b60ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/7d7b30c6-122d-4980-a941-f17938055273/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/6776f610-e1fb-455f-8fe7-1e610ce04308/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/07814257-c2d6-45b7-b13f-90c65fb3f180/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/010d043d-fe62-430d-b155-c061f94d8f42/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/976DB8M81KM1MZ6RP4T47BEBGR/3667d2e2-8970-4c4a-bf44-af1129ff8ed0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LRE-R-1915",
+    "listed_days_ago": 42,
+    "broker_license": "66822",
+    "agency_license": "1012751",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249179831",
+    "rera_authority": "LUXSQUARE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hbdxaehdy688tkpvb01fyvdee8ee878hete0arjeqvexvujyv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -48.26,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

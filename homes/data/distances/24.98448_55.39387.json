@@ -1,0 +1,18 @@
+{
+  "lat": 24.98448,
+  "lng": 55.39387,
+  "building_name": "Viridis C",
+  "community": "Damac Hills 2",
+  "driving_km": 43.33,
+  "driving_min": 42.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 473.97,
+  "walking_min": 6519,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 45.95,
+  "marina_driving_min": 43.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 472.76,
+  "marina_walking_min": 6503,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "88293940",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-furjan-avenue-residence-avenue-residence-5-88293940.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Avenue Residence 5",
+  "community": "Al Furjan",
+  "sub_area": "Avenue Residence",
+  "address_full": "Avenue Residence 5, Avenue Residence, Al Furjan, Dubai",
+  "coordinates": {
+    "lat": 25.03058433532715,
+    "lng": 55.151248931884766
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 884,
+  "size_m2": 82.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Lalit Kumar",
+    "agency": "EVANTIS REALTY PROPERTIES L.L.C",
+    "phone": "+971585583736",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Evantis Realty  present this 1-bedroom apartment for Rent in Avenue Residence 5, Jabal Ali First, Dubai. This well-designed unit offers the perfect balance of comfort, functionality, making it an excellent choice for end-users.\n\nType: 1-Bedroom Apartment / 2 bathroom\nLocation: Jabal Ali First\nSize: 884 sqft\nFurnishing: Unfurnished\nParking: 1 Parking Space\n\nAvenue Residence 5 is a premium residential development by Nabni Developments, offering stylish living in one of Dubai's most well-connected and fast-growing neighborhoods. The project is known for its high-quality construction, excellent amenities, and vibrant community atmosphere.\n\n5 minutes to Al Furjan Metro Station\n10 minutes to Ibn Battuta Mall\n15 minutes to Dubai Marina & JBR\n20 minutes to Downtown Dubai\nEasy connectivity to Sheikh Zayed Road & Sheikh Mohammed Bin Zayed Road\n\nFor more information, please contact Mr. Lalit Kumar",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/b2f55e18-121b-43e9-9b7c-6b2022f6ccfe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/7bd3067d-0a28-4d76-b6ec-dc2818f7b673/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/edde4015-7151-4de0-9108-24abd3b86f63/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/4ce69eb0-bc79-40e4-a335-05cf76c01cc9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/9b538a3f-f150-4dba-960f-02c400def63a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/9b30041f-b9d5-4bec-8e49-5083dd375961/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/a91a62ed-62ba-4c80-98c3-91708dd5da19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/ae46a215-3236-430e-b282-5a4c14970205/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/f26438f7-06f2-4dc2-a544-bb00f710afd9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/14Z0NMGJ07W82DJT0Q85FTGEGM/613a89e2-83ca-43a5-9f13-1cc7a9b6de00/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "14Z0NMGJ07W82DJT0Q85FTGEGM",
+    "listed_days_ago": 30,
+    "broker_license": "66055",
+    "agency_license": "1268641",
+    "zone_name": "Avenue Residence 5",
+    "dld_permit": "71532493484",
+    "rera_authority": "EVANTIS REALTY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xz7o81z960tqhusu0ifpqjamwgalqkjz0573qxfajcqqszpga"
+  },
+  "market_data": {
+    "price_vs_average_pct": 8.27,
+    "size_vs_average_pct": 8.73,
+    "area_average_rent": 78511,
+    "area_average_size_sqft": 813
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

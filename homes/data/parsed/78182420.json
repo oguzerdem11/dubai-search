@@ -1,0 +1,90 @@
+{
+  "listing_id": "78182420",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-jw-marriott-hotel-marina-78182420.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "JW Marriott Hotel Marina",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "JW Marriott Hotel Marina, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.077327728271484,
+    "lng": 55.140316009521484
+  },
+  "price_aed_yearly": 149999,
+  "price_aed_monthly": 12499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 879,
+  "size_m2": 81.66,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Chanel Mistry",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Chanel from White and Co. Real Estate is proud to present this fully furnished one-bedroom apartment in JW Marriott Dubai Marina. Ideally located in the heart of Dubai Marina, this stylish residence offers stunning Marina views, modern interiors, and a premium living experience with all bills included. The apartment features a bright open-plan living and dining area, 2 bathroom and high-quality finishes throughout, creating a perfect blend of comfort and convenience.\n\nProperty Details:\n\n1 Bedroom\nFully Furnished\nMarina View\nAll Bills Included\nOpen-Plan Layout\n1 Covered Parking Space\n\nAmenities:\n\nSwimming Pool\nState-of-the-Art Gym\n24-Hour Security & Concierge\nHousekeeping Services\nDirect Marina Walk Access\nRetail & Dining Access\n\nIdeally positioned within one of Dubai Marina’s most prestigious addresses, JW Marriott Dubai Marina offers residents an elevated lifestyle surrounded by fine dining, luxury retail, and leisure attractions—making it a highly desirable place to call home.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/5038f133-53c2-4c17-96a2-eb9f1b2ff3b9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/8870dfe7-4827-43f5-841e-778cad45b4fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/84a0f922-a7b0-4e2a-a1c8-87ed19b34e75/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/9709faac-359c-4f2c-9db1-5f8cb0c7124e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/b9abc395-7e72-46d9-ad7e-254d964768cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/c88f115d-9b1e-433f-9e28-e628c4b2ba32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/af763aac-5dc5-484d-ae25-7b47320fe496/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/458aca17-807e-45ca-b2db-db5ae84acc3c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/a100ba80-6a9d-47e9-ba44-dd361e1b7b81/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/500b78e0-bda4-4edb-bc2e-8b8936fc062a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D6NECSZA04V12WSHX4KFV4Z8HG/58f960d4-5dfd-4a69-9abb-22d501973d1b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-211140",
+    "listed_days_ago": 54,
+    "broker_license": "86594",
+    "agency_license": "923264",
+    "zone_name": "JW Marriott Hotel Marina",
+    "dld_permit": "7127008700",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=fcqjx02zv34cn5jfdoencl0dz96a6j7ebn73jzycyjmcssgad"
+  },
+  "market_data": {
+    "price_vs_average_pct": 30.52,
+    "size_vs_average_pct": 2.21,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

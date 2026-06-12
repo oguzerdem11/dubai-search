@@ -1,0 +1,84 @@
+{
+  "listing_id": "90072945",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-zahra-breeze-apartments-zahra-breeze-apartments-3-zahra-breeze-apartments-3b-90072945.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Zahra Breeze Apartments 3B",
+  "community": "Town Square",
+  "sub_area": "Zahra Breeze Apartments 3",
+  "address_full": "Zahra Breeze Apartments 3B, Zahra Breeze Apartments 3, Zahra Breeze Apartments, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.00555992126465,
+    "lng": 55.2949104309082
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 874,
+  "size_m2": 81.2,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Arsalan Aslam",
+    "agency": "PROPIFY REAL ESTATE L.L.C",
+    "phone": "+971503425284",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience modern community living in this beautifully designed apartment in Zahra Breeze Apartments at Town Square Dubai.\nThis bright and spacious unit offers a smart layout with contemporary finishes, large windows, and a comfortable living space perfect for both end-users and investors. Located in one of Dubai’s most family-friendly communities, residents enjoy access to landscaped parks, jogging tracks, retail outlets, cafes, swimming pools, and fitness facilities.\nProperty Features:\nSpacious and functional layoutBright living and dining areaModern open kitchenBuilt-in wardrobesBalcony with community viewsCovered parkingHigh-quality finishingCommunity Amenities:\nSwimming pool & gymChildren’s play areasParks and green spacesRunning & cycling tracksRestaurants, cafes & supermarkets nearbyEasy access to major roadsIdeal for families and professionals seeking comfort, convenience, and an active lifestyle in the heart of Town Square Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2HANMZ1ACM0XFEPYDPH05RP9V0/fe4d3e96-d925-45d0-81b7-ed14facb8a76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2HANMZ1ACM0XFEPYDPH05RP9V0/4600c9fb-a9c0-415f-a619-0abc53efcd82/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2HANMZ1ACM0XFEPYDPH05RP9V0/049038d6-84e1-47b3-a6eb-c382e9fd05f0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2HANMZ1ACM0XFEPYDPH05RP9V0/32cbb9ba-3cf9-4254-9c97-596c3f52e973/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PRFY-R-1009",
+    "listed_days_ago": 26,
+    "broker_license": "97200",
+    "agency_license": "1550177",
+    "zone_name": "Zahra Breeze Apartments 3B",
+    "dld_permit": "7125707515",
+    "rera_authority": "PROPIFY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jhwkr1af3zk5s2y0oqf105bhjizfepssw6oajokoxeaerdwyl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.27,
+    "size_vs_average_pct": 35.09,
+    "area_average_rent": 67900,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

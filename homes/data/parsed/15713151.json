@@ -1,0 +1,89 @@
+{
+  "listing_id": "15713151",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-sadaf-sadaf-1-15713151.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Sadaf 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Sadaf",
+  "address_full": "Sadaf 1, Sadaf, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.080326080322266,
+    "lng": 55.13821792602539
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1399,
+  "size_m2": 129.97,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anush Khalife",
+    "agency": "Investway Real Estate L.L.C",
+    "phone": "+971507783659",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Investway Real Estate is pleased to present you this Beautiful 2 Bedroom Apartment in Sadaf 1, Jumeirah Beach Residence, Dubai.\n\nProperty Details:\n- 2 Bedroom\n- 2 Washrooms\n- Size: 1400 SqFt.\n- Furnished\n- Marina View from All Rooms\n\n\nAmenities:\n- Swimming Pool\n- Kids Pool\n- Kids Play Area\n\nJumeirah Beach Residence (JBR) is a buzzing beachside boulevard offering shopping, dining, and entertainment experiences. Spanning across 1.7km, the beautiful promenade with its sun-soaked coastal vibes, brings vibrant retail options ranging from boutiques, international brands, premium fashion outlets and outdoor pop-ups. The destination also brings a mix of world-class dining options as well as beauty services, gyms and spas. Adventure seekers will also find thrilling attractions for the whole family located on the plaza level. JBR is an ideal meeting place for friends and families, sure to satisfy the needs of all visitor.\n\nInterested ! Please call to arrange a viewing.\n\nInvestway Real Estate is a boutique real estate agency dedicated to providing expert guidance and personalized service to clients looking to invest in or navigate the property market. Our team of seasoned professionals is passionate about delivering tailored solutions to meet the unique needs of each client, whether buying, selling, or renting properties.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/1c73f542-0434-4b9f-afa1-f6e9dfae34d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/2cf86788-d156-4ba7-b5e9-4e736745be39/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/90addd15-65f1-404a-8475-f06faf22e6d8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/e0566970-cd67-484e-9ddb-21b5d5e2f1c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/46777474-afa7-4205-98d3-76eea927f380/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/e93bf53b-b1a8-451d-8632-4ad713b7416a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/9a303648-da21-4f9a-8c02-ab533f0d1aaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KAZQQR0PY5HV3RFQ0SQDS8K6/fee6f57e-c6ae-4829-a576-554fe293b3f1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "sadafDEVESH",
+    "listed_days_ago": 197,
+    "broker_license": "82106",
+    "agency_license": "1484991",
+    "zone_name": "Sadaf 1",
+    "dld_permit": "6599690000",
+    "rera_authority": "INVESTWAY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ie7n5dojldqixy902e8qhbjpmm8kd1batl9nswuusuflcbnqi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.65,
+    "size_vs_average_pct": -4.37,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

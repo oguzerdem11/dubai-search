@@ -1,0 +1,86 @@
+{
+  "listing_id": "67459652",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-south-dubai-world-central-residential-district-damac-maison-de-ville-tenora-67459652.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Damac Maison de Ville Tenora",
+  "community": "Dubai South (Dubai World Central)",
+  "sub_area": "Residential District",
+  "address_full": "Damac Maison de Ville Tenora, Residential District, Dubai South (Dubai World Central), Dubai",
+  "coordinates": {
+    "lat": 24.9464168548584,
+    "lng": 55.21171951293945
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 845,
+  "size_m2": 78.5,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate is proud to present this stunning this stunning one bedroom apartment in TENORA, DUBAI SOUTH in DUBAI SOUTH. This offers modern design, thoughtful layout, and unparalleled convenience. Perfect for singles, young professionals, this property strikes the ideal balance between luxury and functionality.\n\nProperty Features:\n• One Bedroom apartment\n• 2 bathroom\n• Floor-to-ceiling windows\n• Views of the community\n• Balcony\n• High-end appliances\n• BuIlt-in wardrobes\n• Large windows\n• Premium fittings\n\nBuilding Amenities:\n\n• Swimming pool\n• State-of-the-art fitness centre\n• 24/7 security\n• Beautifully landscaped outdoor spaces\n• 24-hour security\n• Children's play area\n• Covered parking.\n\n\nDubai South offers a refined urban living experience that blends comfort, convenience, and contemporary design in one of Dubai’s rapidly developing districts. The development features a selection of well-designed studios and fully furnished apartments, thoughtfully planned to optimize space, functionality, and modern living standards.\n\n Distinguished by its elegant architecture and lifestyle-focused amenities, providing residents with access to facilities such as a swimming pool, fully equipped gym, landscaped surroundings, and dedicated leisure areas designed for relaxation and everyday enjoyment. The project emphasizes a hassle-free living environment with ready-to-move-in residences and high-quality finishes.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CYNVC2AC99SRPC1Y8QE0DFKFS4/c74a404c-ea48-4c0e-96b9-4b6d97e55b86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CYNVC2AC99SRPC1Y8QE0DFKFS4/c6269b19-992a-460d-86b8-1ffc49b395e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CYNVC2AC99SRPC1Y8QE0DFKFS4/ee9ecb56-1015-4148-b8fc-e72779c71499/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CYNVC2AC99SRPC1Y8QE0DFKFS4/508abca9-45b4-4590-97f0-224f8912d6d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CYNVC2AC99SRPC1Y8QE0DFKFS4/e0c172b3-fb5c-4bf6-b3d0-319a340b9434/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CYNVC2AC99SRPC1Y8QE0DFKFS4",
+    "listed_days_ago": 80,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Damac Maison de Ville Tenora",
+    "dld_permit": "7116809096",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5sjrgqsgs05vc28lfu6httjjzsaurlgb07slloafsvktxoqiy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.33,
+    "size_vs_average_pct": 22.64,
+    "area_average_rent": 62713,
+    "area_average_size_sqft": 689
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.08853,
+  "lng": 55.17184,
+  "building_name": "Tanaro",
+  "community": "The Views",
+  "driving_km": 8.77,
+  "driving_min": 13.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 5.59,
+  "walking_min": 75,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.38,
+  "marina_driving_min": 11.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.83,
+  "marina_walking_min": 78,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

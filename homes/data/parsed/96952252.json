@@ -1,0 +1,91 @@
+{
+  "listing_id": "96952252",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-1-96952252.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 1, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1286,
+  "size_m2": 119.47,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aibek Sabirakunov",
+    "agency": "Arbat Real Estate Brokers",
+    "phone": "+971503414581",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Kyrgyz",
+      "Turkish"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Arbat Realty is proud to offer this 2 Bedroom apartment in Bahar 1, JBR. \n\nApartment Details:\n2 Bedroom\n3 Baths (2 main, 1 guest toilet)\nUnfurnished\nBig Living Area\nBalcony\nKitchen Equipped\nParking Space\nClose to Beach\n\nFACILITIES AND AMENITIES:\nHigh Speed Elevators\nFire Fighting Equipment\nGymnasium \nSwimming Pool\nBasement Parking\n24 Hour Security\n\nBahar 1 is ideally positioned within Jumeirah Beach Residence, offering residents direct access to one of Dubai’s most vibrant beachfront lifestyles. Just moments from the beach and steps from The Walk at JBR, the tower is surrounded by cafés, dining spots, retail outlets, and entertainment venues. With close proximity to Dubai Marina and convenient access to Sheikh Zayed Road, Bahar 1 delivers a dynamic, walkable environment that blends seaside relaxation with urban energy—perfect for both end-users and investors seeking prime coastal living.\n\nARBAT REAL ESTATE BROKERS LLC\nRERA ORN: 23540\nAddress: Office 514, The Onyx Tower 2, The Greens, Dubai UAE",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/bfd23091-c633-4003-85cc-7de5f9d1b5f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/5b5e7d6d-be57-43b3-aff9-8b4e8b41b408/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/11b7eee2-2cdc-4351-8ad4-f0924a1e3acb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/0249e357-7812-44c7-8ec3-cdb36a568eba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/249943be-aacd-44f4-91d9-842669503ba1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/3d342d11-3389-4897-9ed8-3a32b747df08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/fc6bf5d7-dcd4-44e9-985e-2bcbded80e29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/7ed90286-a34f-4c4f-a160-033c46333d49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z0ENNPE9MKXVZ44KMTQFPVNTER/e3fdcd0d-e0b0-42c5-9316-be5dc08d6125/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AS-Bahar1-Rent-1",
+    "listed_days_ago": 10,
+    "broker_license": "26968",
+    "agency_license": "878054",
+    "zone_name": "Bahar 1",
+    "dld_permit": "7115678300",
+    "rera_authority": "ARBAT REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dvsuv7eunxa4uyfc8tv4fy1sp0m72xclw0ybpclzvzhulqpgf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.56,
+    "size_vs_average_pct": -12.1,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

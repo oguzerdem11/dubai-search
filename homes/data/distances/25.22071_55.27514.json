@@ -1,0 +1,18 @@
+{
+  "lat": 25.22071,
+  "lng": 55.27514,
+  "building_name": "Garden City 2",
+  "community": "Al Satwa",
+  "driving_km": 27.06,
+  "driving_min": 27.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.93,
+  "walking_min": 345,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.55,
+  "marina_driving_min": 22.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.72,
+  "marina_walking_min": 329,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

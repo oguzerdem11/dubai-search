@@ -1,0 +1,18 @@
+{
+  "lat": 25.07784,
+  "lng": 55.15947,
+  "building_name": "Vida Residence 3",
+  "community": "The Hills",
+  "driving_km": 5.15,
+  "driving_min": 8.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.14,
+  "walking_min": 28,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 3.74,
+  "marina_driving_min": 6.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 3.26,
+  "marina_walking_min": 44,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

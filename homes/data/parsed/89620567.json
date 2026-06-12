@@ -1,0 +1,88 @@
+{
+  "listing_id": "89620567",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-land-liwan-celine-by-vision-89620567.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Celine by Vision",
+  "community": "Dubai Land",
+  "sub_area": "Liwan",
+  "address_full": "Celine by Vision, Liwan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.10373878479004,
+    "lng": 55.37326431274414
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 655,
+  "size_m2": 60.85,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Umair",
+    "agency": "LUMINARY REAL ESTATE L.L.C",
+    "phone": "+971528646699",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience contemporary living in this beautifully designed 1-bedroom apartment in Celine by Vision, Liwan. This brand-new unit offers a perfect blend of comfort, style, and functionality—ideal for both end-users and investors.\n\nProperty Features:\n• Spacious 1 Bedroom\n• 2 Modern Bathrooms\n• Bright living and dining area\n• Floor-to-ceiling windows with abundant natural light\n• Fully fitted modern kitchen with premium appliances\n• Built-in wardrobes\n• Private balcony with open/community view\n• High-quality finishes throughout\n• Covered parking space\n\nBuilding Amenities:\n• Swimming pool & fully equipped gym\n• Kids play area & landscaped gardens\n• BBQ area & leisure spaces\n• 24/7 security with CCTV\n• Elegant lobby & concierge services\n\nLocation Highlights:\nLocated in the vibrant Liwan community, offering easy access to major highways like Al Ain Road and Sheikh Mohammed Bin Zayed Road, ensuring smooth connectivity to key areas of Dubai. Close to supermarkets, restaurants, parks, and daily essentials.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/71243481-1b0e-41b4-9557-904f3547d7ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/57310370-e1d0-43cb-9da1-81dab00b6152/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/d80940e3-ffd1-4bcd-bcfa-d949266560e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/49da1986-23e6-4020-8107-e6a300617a20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/47e63bb6-3846-4fd7-aca0-b21f0f2a83a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/17bdfcc7-7f93-4ee5-8b4c-061d14866f5f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/938474c1-2c5b-43ba-aa5e-85cc1b09dca4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24MXPYHCAH9JT849GNEVYN99FR/c11aebd3-54b5-4143-a73a-cbb72cbce25d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "24MXPYHCAH9JT849GNEVYN99FR",
+    "listed_days_ago": 27,
+    "broker_license": "93140",
+    "agency_license": "1292103",
+    "zone_name": "Celine by Vision",
+    "dld_permit": "71682557375",
+    "rera_authority": "LUMINARY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=w3kdmwtencrljgs5yrogiaxvl5t3623yfnszztrkxszyhozsd"
+  },
+  "market_data": {
+    "price_vs_average_pct": 17.48,
+    "size_vs_average_pct": -13.59,
+    "area_average_rent": 59584,
+    "area_average_size_sqft": 758
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

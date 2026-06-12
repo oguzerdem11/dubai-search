@@ -1,0 +1,90 @@
+{
+  "listing_id": "81125062",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dream-towers-dream-tower-1-81125062.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Dream Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "Dream Towers",
+  "address_full": "Dream Tower 1, Dream Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.070425033569336,
+    "lng": 55.13576889038086
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 635,
+  "size_m2": 58.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hossein Sabbagh",
+    "agency": "Sun Gate Real Estate",
+    "phone": "+971551066668",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "SUNGATE REAL ESTATE BROKERS LLC is excited to bring you this Property in the heart of Dubai Marina :\n\n• Dream Tower 1\n• 634.64 Sqft\n• 1 bedroom with a large Balcony\n• 1 bathroom only\n• Fully furnished\n• 1 allocated parking\n• Viewings to be Scheduled with Prior Notice - Only Potential Clients\n\n\n• Amenities: 2 swimming pools, outdoor sitting area for residents, supermarket at the building, located opposite the metro, walking distance to the Marina Mall.\n\nWe’re happy to assist you from 9 am to 6 pm (Monday to Saturday)\n\nWHO ARE WE?\n\nSun Gate Real Estate Brokers, LLC is a culturally diverse brokerage that brings together a team of multilingual, highly qualified real estate brokers. Sun Gate utilizes extensive expertise in the local market and international real estate. At Sun Gate, we exercise a client-centric approach that helps us to deliver end-to-end property management and real estate solutions.\n\nBuyers, Sellers, and Tenants can reach us anytime. Thank you for Choosing Sun Gate Real Estate",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/8aaf6e76-5e98-414d-b469-e44a5f321b17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/db7d216a-0341-419d-b948-551ece28f4ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/92ac8f02-2933-455a-8d0c-fe42ec50ffd5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/68e9efe3-59b4-42fd-91ed-7aa99884b2aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/35fbac59-768e-4389-81c9-c0c9f2c91277/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/4fb9318d-b728-4498-8665-d24f952b6d20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/6672b6a9-9031-4b32-bd0f-851de07a5320/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/e1bf2b61-ef06-4c69-9b26-e9149e8ec2b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3F2PT15430D64DWJ3FDDRMNJY8/ad0f0798-3de9-47a4-923a-5f3e2dcb0b65/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3F2PT15430D64DWJ3FDDRMNJY8",
+    "listed_days_ago": 47,
+    "broker_license": "61995",
+    "agency_license": "528531",
+    "zone_name": "Dream Tower 1",
+    "dld_permit": "7125869400",
+    "rera_authority": "SUN GATE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=a2tkef3ea38z7u2plm2kh51rlu61exxayienwwmwjyiwvfxyq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.23,
+    "size_vs_average_pct": -25.82,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

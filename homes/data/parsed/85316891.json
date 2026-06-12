@@ -1,0 +1,91 @@
+{
+  "listing_id": "85316891",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-belgravia-heights-belgravia-heights-1-85316891.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Belgravia Heights 1",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Belgravia Heights",
+  "address_full": "Belgravia Heights 1, Belgravia Heights, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.053102493286133,
+    "lng": 55.21824645996094
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 798,
+  "size_m2": 74.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kinza  Khan",
+    "agency": "AL DAR ALJADEED REAL ESTATE L.L.C",
+    "phone": "+971544226855",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Dar Aljadeed Real Estate LLC proudly presents this well-maintained and spacious 1 Bedroom apartment located in Belgravia Heights, in the heart of Jumeirah Village Circle (JVC) a perfect home for families and professionals seeking comfort, space, and convenience. This apartment offers a smart layout with generous living space, modern finishes, and a peaceful community view. The building is known for its quality construction, excellent amenities, and easy access to all main roads, parks, supermarkets, and restaurants.\n\nKey Features:\n* Bright living and dining area\n* Fully Equipped Kitchen\n* Built-in wardrobes\n* Balcony with community view\n* Floor-to-ceiling windows\n* Central air conditioning\n* Covered parking space\n* Well-maintained unit\n* Ready to move in\n* Resort Style Swimming pool\n* Fully equipped gymnasium\n* 24/7 security and CCTV monitoring\n* Elegant lobby & reception area\n* Family-friendly environment\n\nAbout Al Dar Aljadeed Real Estate LLC:\nAl Dar Aljadeed Real Estate LLC is dedicated to providing professional, transparent, and client-focused real estate services across Dubai, ensuring a smooth and trusted property experience.\nContact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/960d3483-f4d4-4b73-8667-a401e6a0ef07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/31e966a2-89ae-4c5d-9d30-66c788777008/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/18023c77-37a6-48b3-b650-77294865ea3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/cd6201be-5a56-4e36-b9c7-8c5c3796892f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/27a8bee5-9dff-46fc-acdd-1cc0e798d626/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/b35bd878-11ca-4513-838c-608249721ecd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/4433385c-1ad0-43c5-9c98-70f51c0f84c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/47fe6c5b-dfeb-4d92-98ab-7b1bf2de216b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/28564d7b-7e0e-4e13-b8df-47ef99c4049a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AGF7C2Y403NZHDTM8YZETW9DH0/1fdd5a9b-ddf9-4792-b1be-3f40d13aad02/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1020601677675",
+    "listed_days_ago": 37,
+    "broker_license": "60320",
+    "agency_license": "1191394",
+    "zone_name": "Belgravia Heights 1",
+    "dld_permit": "71183729102",
+    "rera_authority": "AL DAR ALJADEED REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1066wnfieqvub24bm7juf8uex3f99vsfnpgxmpqahrupudtxn"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.22,
+    "size_vs_average_pct": -3.27,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

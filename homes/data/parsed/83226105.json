@@ -1,0 +1,89 @@
+{
+  "listing_id": "83226105",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-soho-palm-jumeirah-83226105.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Soho Palm Jumeirah",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Soho Palm Jumeirah, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.10846710205078,
+    "lng": 55.14360427856445
+  },
+  "price_aed_yearly": 143999,
+  "price_aed_monthly": 11999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 888,
+  "size_m2": 82.5,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mitch Ashdown",
+    "agency": "Luxfolio Real Estate Brokers LLC",
+    "phone": "+971555038475",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Mitch Ashdown is pleased to bring to market this 1 bed apartment in Soho.\n\nThe apartment comes fully furnished and offers a clean, practical layout. The living space flows into an open kitchen, creating a comfortable area for both relaxing and hosting. Ceiling height windows allow strong natural light throughout the apartment while showcasing the view. The bedroom is well sized, offering privacy and an en suite bathroom.\n\nApartment features:\n\n- One bedroom\n- Two bathrooms\n- High-floor position\n- Open Palm views\n- Fully furnished\n- Open-plan living and kitchen\n- One allocated parking space\n- Vacant\n\nLocated in Soho Palm, residents are within close reach of beaches, restaurants, cafés, and lifestyle destinations across Palm Jumeirah. The building also benefits from convenient access on and off the Palm, balancing lifestyle and accessibility.\n\nThis apartment suits tenants seeking a well-located Palm home with views and immediate availability. For further details or to arrange a viewing, please contact Mitch Ashdown at Luxfolio Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/6a3473a8-ec01-4654-a755-7924e4b4daa7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/ce81d495-734c-4c54-91e6-9724bade7398/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/19b2e945-8730-407b-b505-85684741100e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/c3b90d4e-9607-4f27-ae29-af07333a0f08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/2f1a699e-a5ca-44f9-a8ca-7f290bef585b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/98956351-4476-4a3d-8d69-3fd08daf8b64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/0e61e45e-0239-4234-8de5-253332e17a8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/e3c13afd-2829-4585-ae84-96bc02cebd6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/86fadc8e-baf5-4cb6-a179-8689c0c19f41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Q57Y0Z21B28DME1WQWZJFESTY4/ede35514-d148-4e91-b063-69d801add55f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LXF-R-172871",
+    "listed_days_ago": 42,
+    "broker_license": "63163",
+    "agency_license": "854418",
+    "zone_name": "Soho Palm Jumeirah",
+    "dld_permit": "71732055309",
+    "rera_authority": "LUXFOLIO REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0vh3pxx53tgqkhpioq15yzxhdmiumbtsmfiybdfnzgidkksqk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.74,
+    "size_vs_average_pct": -22.31,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

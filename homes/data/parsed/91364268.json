@@ -1,0 +1,91 @@
+{
+  "listing_id": "91364268",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-century-tower-91364268.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Century Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Century Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18543815612793,
+    "lng": 55.29314422607422
+  },
+  "price_aed_yearly": 89000,
+  "price_aed_monthly": 7416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 751,
+  "size_m2": 69.77,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience refined city living in this elegant 1 bedroom residence located in Century Tower, strategically positioned next to SLS Dubai Hotel & Residences and Regalia Tower, and directly opposite Paramount Hotel. Thoughtfully designed with modern interiors and a spacious layout, this apartment offers the perfect combination of comfort, convenience, and a vibrant urban lifestyle.\n\nProperty Features & Amenities:\n• Spacious 1 bedroom apartment with modern layout\n• Bright living and dining area with elegant interiors\n• Fully equipped kitchen with quality fittings\n• Built in wardrobes and ample storage space\n• Floor to ceiling windows with community and skyline views\n• Balcony with relaxing outdoor space\n• Resort style swimming pool and landscaped leisure areas\n• Fully equipped gymnasium and wellness facilities\n• Covered parking space\n• 24/7 security.\n\nBuilding & Community:\n\n• Prime location in Business Bay\n• Next to SLS Dubai Hotel & Residences and Regalia Tower\n• Opposite Paramount Hotel\n• Minutes away from Downtown Dubai, Dubai Mall, and Burj Khalifa\n• Easy access to Sheikh Zayed Road and Al Khail Road\n• Nearby cafés, restaurants, supermarkets, and retail outlets\n• Family friendly and secure environment\n• Professional building management and maintenance services\n\nCentury Tower – Business Bay\n\nCentury Tower offers residents a vibrant lifestyle in one of Dubai’s most sought-after locations. Ideally positioned in the heart of Business Bay and surrounded by premium destinations, residents enjoy convenient access to business hubs, dining, shopping, and entertainment while enjoying a comfortable and connected city lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/dbe8f959-8475-432e-864f-fc505e53fd08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/51859e70-2ac4-4491-87b1-2b840b6c36fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/c0a2264f-7977-469e-8da6-e2bfe7408878/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/66f59e20-60b3-4175-94ad-8ae5fd777445/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/5172a08a-5f39-4535-b2bd-071b4e301e89/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/ca446647-421c-4a8b-9f6c-38116fd70668/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/386e716f-d368-4d62-9181-c64bdc2ddfa0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/d89983af-117a-4130-9b2c-866051f101fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/3ae3d4ef-b8fe-4706-b994-2c292e2ef8aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KV5GP0B220DJBCKHAQD521WDXC/441b72df-7880-4ed2-81f2-eea0c980cfc7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-kmj929",
+    "listed_days_ago": 23,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Century Tower",
+    "dld_permit": "71608928109",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pfgmi2mtozfo4wm7s8z24ry6moivf8wwsrcvzidpdvjcabscj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.78,
+    "size_vs_average_pct": -18.19,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

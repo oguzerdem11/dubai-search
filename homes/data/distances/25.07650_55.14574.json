@@ -1,0 +1,18 @@
+{
+  "lat": 25.0765,
+  "lng": 55.14574,
+  "building_name": "Saba Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 6.71,
+  "driving_min": 9.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.58,
+  "walking_min": 21,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.44,
+  "marina_driving_min": 10.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.9,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

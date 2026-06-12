@@ -1,0 +1,18 @@
+{
+  "lat": 25.10889,
+  "lng": 55.14235,
+  "building_name": "Fresh & Modern 1BR, Fairmont 5* Facilities",
+  "community": "The Fairmont Palm Residence South",
+  "driving_km": 10.71,
+  "driving_min": 13.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.01,
+  "walking_min": 93,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.2,
+  "marina_driving_min": 9.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.81,
+  "marina_walking_min": 77,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

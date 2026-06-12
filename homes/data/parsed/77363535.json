@@ -1,0 +1,88 @@
+{
+  "listing_id": "77363535",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-no-9-77363535.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "No.9",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "No.9, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.083330154418945,
+    "lng": 55.144752502441406
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 647,
+  "size_m2": 60.11,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-08T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Satveer Singh Sall",
+    "agency": "LOKHS REAL ESTATE L.L.C",
+    "phone": "+971582823786",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "LOKHS Real Estate is proud to bring to the rental market this 1-bedroom apartment in No.9, located in Dubai Marina. This modern apartment offers a stylish layout, bright interiors, and a prime waterfront location in one of Dubai’s most desirable residential communities.\n\nProperty Highlights:\n1 Spacious Bedroom \nBuilt-in wardrobes\n1 Modern Bathroom\nBright open-plan living and dining area\nFully fitted kitchen \nBalcony with marina views\nAllocated covered parking space\n\nBuilding & Community Amenities:\nInfinity swimming pool overlooking the Marina\nFully equipped gymnasium\nSauna and steam room\n24/7 security and concierge services\nElegant lobby and reception area\nHigh-speed elevators\nLandscaped outdoor areas\nRetail outlets and supermarkets nearby\nCovered parking for residents\\\n\nAbout the Location – Dubai Marina:\nOne of Dubai’s most popular waterfront communities\nWalking distance to Marina Walk with restaurants and cafés\nClose to JBR Beach and The Walk at JBR\nEasy access to Sheikh Zayed Road\nNear Dubai Marina Mall and entertainment venues\nAccess to Dubai Tram and Metro for convenient transport\n\nContact LOKHS Real Estate today to LOKH in your next deal!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/dc1506c5-282f-4d09-9843-02df9eff6389/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/d2d1ce3f-4fad-4fa4-a4c8-a75f8a5afa97/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/7d202f18-5406-46bf-a1b1-d70795187539/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/05b0af79-18f6-4d40-8d2f-da6bd3d73a6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/84195c53-5cd5-4538-99ec-2027905f82ee/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/e3280c3c-7aac-42d3-a9c9-e9f4299af949/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/a720ad4d-a7b9-4d8c-a2f2-7aaf52ccd7e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0HR3QYF5Q6XH0HEVWHGJY417GC/18957be5-b7fb-4576-8844-cbfd0fec4853/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "10381015901521",
+    "listed_days_ago": 56,
+    "broker_license": "82885",
+    "agency_license": "1433098",
+    "zone_name": "No.9",
+    "dld_permit": "7117763223",
+    "rera_authority": "LOKHS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mwe4wj28sfqm4cnvxcc7vk12djnfygua8wsocmcyieqznqckg"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": -24.77,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

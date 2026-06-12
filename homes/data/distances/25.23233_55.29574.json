@@ -1,0 +1,18 @@
+{
+  "lat": 25.23233,
+  "lng": 55.29574,
+  "building_name": "1 Residences - 2",
+  "community": "Bur Dubai",
+  "driving_km": 28.65,
+  "driving_min": 26.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 29.01,
+  "walking_min": 386,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 24.14,
+  "marina_driving_min": 22.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 27.81,
+  "marina_walking_min": 370,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

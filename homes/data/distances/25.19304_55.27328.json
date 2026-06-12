@@ -1,0 +1,18 @@
+{
+  "lat": 25.19304,
+  "lng": 55.27328,
+  "building_name": "The Residences 3",
+  "community": "Downtown Dubai",
+  "driving_km": 25.57,
+  "driving_min": 26.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.25,
+  "walking_min": 322,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.06,
+  "marina_driving_min": 21.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.04,
+  "marina_walking_min": 307,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

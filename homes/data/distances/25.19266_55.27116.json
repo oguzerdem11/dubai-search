@@ -1,0 +1,18 @@
+{
+  "lat": 25.19266,
+  "lng": 55.27116,
+  "building_name": "Act One",
+  "community": "Downtown Dubai",
+  "driving_km": 25.22,
+  "driving_min": 25.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.86,
+  "walking_min": 317,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.71,
+  "marina_driving_min": 21.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.66,
+  "marina_walking_min": 301,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

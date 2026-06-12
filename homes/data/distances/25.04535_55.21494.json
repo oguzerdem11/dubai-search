@@ -1,0 +1,18 @@
+{
+  "lat": 25.04535,
+  "lng": 55.21494,
+  "building_name": "Profile Residence",
+  "community": "Dubai Sports City",
+  "driving_km": 13.61,
+  "driving_min": 17.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 486.43,
+  "walking_min": 6685,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.57,
+  "marina_driving_min": 19.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 485.23,
+  "marina_walking_min": 6669,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

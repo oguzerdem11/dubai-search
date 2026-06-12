@@ -1,0 +1,89 @@
+{
+  "listing_id": "73123643",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-seven-palm-73123643.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Seven Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11219596862793,
+    "lng": 55.138633728027344
+  },
+  "price_aed_yearly": 114999,
+  "price_aed_monthly": 9583.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 640,
+  "size_m2": 59.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Daniel Sloey",
+    "agency": "Luxfolio Real Estate Brokers LLC",
+    "phone": "+971555038475",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Available 11th May\n\n- 1 bedroom and 2 bathrooms\n- Premium furnishings\n- Vacant\n- Rooftop infinity pool\n- On site dining and retail options\n- Private beach access\n- Covered parking\n- Fully equipped gym\n- 24hr security and concierge\n- Palm monorail nearby\n- Nakheel mall just meters away\n- Floor to ceiling windows\n- Smart design assures a spacious layout\n\n\nLocation Highlights:\nDirect access to West Beach\nWalking distance to Nakheel Mall\nClose to restaurants, cafes, and leisure attractions\nThis studio is suitable for everyone! A furnished unit in a well-connected beachfront development on Palm Jumeirah.\n\nSituated on the trunk of the world famous Palm Jumeirah. This apartment is an attainable piece of one of Dubais hottest communities. With stunning views of the Palm from the rooftop infinity pool, you do not want to miss this! Secure this today, get in contact for more information and viewings.........",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/7a4f0029-e87f-4bb9-8bed-39ba32677adb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/881cab1b-9924-49a5-bdce-e6d0d417e903/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/42b69922-089a-4102-b6fa-4bd809405d56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/66fe0ab7-672f-4187-b01a-15e6e9f7b8a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/43ffdf5f-dded-462c-93ce-e36b54a84062/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/68b4ea34-2fd9-4b6c-b69b-dd16d51b7545/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/36704b02-cb50-4b71-98a1-8a368354393a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/71819ad9-d129-490d-bdc3-f8a91f1b42ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/7116a418-4473-484e-a042-eff421a95699/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Y7TZTBNXZZWFGS2N9E0BEZ5KMW/e89ba106-7e0b-4a02-9127-bd3b271ab6a7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LXF-R-170819",
+    "listed_days_ago": 66,
+    "broker_license": "96781",
+    "agency_license": "854418",
+    "zone_name": "Seven Palm",
+    "dld_permit": "71156693769",
+    "rera_authority": "LUXFOLIO REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xg4qu66i5p9hbg62vo4n5haf6d4ob27z36jvdhzzggyitgzgv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.9,
+    "size_vs_average_pct": -44.01,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

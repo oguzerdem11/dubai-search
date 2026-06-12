@@ -1,0 +1,89 @@
+{
+  "listing_id": "86624253",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-16-rise-residences-86624253.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Rise Residences",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 16",
+  "address_full": "Rise Residences, District 16, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.068574905395508,
+    "lng": 55.21311950683594
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 715,
+  "size_m2": 66.43,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-08T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sabeeh Mirza",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate pleasure to offer this 1 Bedroom Apartment in Rise Residence, JVC.\n\nRise Residence features a stylish and smartly designed apartments. The community boasts vibrant leisure zones and neighborhood attractions that promise a fulfilling lifestyle. Relaxation and comfort are at the forefront of the design. \n\nPROPERTY DETAILS:\n- 1 Bedroom\n- 1 Bathroom\n- Built in Wardrobe\n- Balcony\n- Shared Pool\n- Shared Gym\n- Covered Parking\n- Kids Play Area\n\nAmenities\n- Steam Rooms\n- Fitness Center\n- Rooftop Pool and Terrace\n- BBQ Zone\n- Gallery Spaces\n- Retails Stores\n- Relaxing Spaces\n- Elevate Gardens\n\nContact Us: Mr. Ali Atique- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/45b7d92d-3727-4051-ae50-724e64b4f7c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/75ff988d-82f2-4eaf-813c-963d736f54fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/53487383-4c77-4f57-b06a-57cd5704cb47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/3f7f7a9b-cb79-4ac7-b46a-85b87d2aad27/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/9e087659-e30d-430d-b2e6-a92b54dfb10c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/1758b206-54e3-4335-aa4a-59763c7201c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/9fd06175-7575-469e-a30e-2045c184c05d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/049bd1f1-5de6-4d02-866f-d1be087f1154/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6829D388VBNXHT2RYTC5VATZNM/a8b18fce-f793-4657-880b-6b34754a3e56/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6829D388VBNXHT2RYTC5VATZNM",
+    "listed_days_ago": 34,
+    "broker_license": "70091",
+    "agency_license": "1026605",
+    "zone_name": "Rise Residences",
+    "dld_permit": "71532339468",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=d2ftjlohq9kb3e8jp97986875if0wedu2yxucdeotmqksunpa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.16,
+    "size_vs_average_pct": -13.33,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

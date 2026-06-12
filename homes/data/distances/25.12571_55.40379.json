@@ -1,0 +1,18 @@
+{
+  "lat": 25.12571,
+  "lng": 55.40379,
+  "building_name": "Axis Residences One 4",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 36.18,
+  "driving_min": 33.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 58.03,
+  "walking_min": 773,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 36.54,
+  "marina_driving_min": 36.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 56.83,
+  "marina_walking_min": 757,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

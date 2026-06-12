@@ -1,0 +1,18 @@
+{
+  "lat": 25.11152,
+  "lng": 55.13858,
+  "building_name": "High-floor View Equipped 2BDR, Free Infinity Pool",
+  "community": "Seven Palm",
+  "driving_km": 11.2,
+  "driving_min": 14.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.65,
+  "walking_min": 102,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.69,
+  "marina_driving_min": 9.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.45,
+  "marina_walking_min": 86,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

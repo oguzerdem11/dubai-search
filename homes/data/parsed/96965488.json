@@ -1,0 +1,88 @@
+{
+  "listing_id": "96965488",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-geepas-tower-96965488.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Geepas Tower",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Geepas Tower, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.06083869934082,
+    "lng": 55.23641586303711
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 936,
+  "size_m2": 86.96,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Javed Siddique",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate is pleased to present this well-maintained 1-bedroom apartment, offering modern amenities and a prime location—ideal for comfortable living.\n\nProperty Details:\n\n• Type: 1 Bedroom Apartment\n• Bathrooms: 2\n• Built-in wardrobes\n• Private balcony\n• Dedicated parking space\n\nAmenities & Features:\n\n• Kids’ play area\n• Fully equipped gym / health club\n• Swimming pool\n• Balcony or terrace\n• Service elevators\n• Reception / waiting area\n• 24/7 security staff\n• CCTV surveillance\n• 24-hour concierge service\n• Double-glazed windows\n• Central air conditioning\n• Central heating\n• On-site maintenance staff\n\nFor more information or to arrange a viewing, please contact:\nMr. Akhtar\nProperty Consultant\n\nWhy Choose Al Arfeen Real Estate?\n\nAl Arfeen Real Estate is a privately owned, RERA-certified real estate company based in Dubai. With a diverse portfolio of residential and commercial properties, we are committed to delivering:\n\n- Personalized property tours\n- Local and international investment opportunities\n- Transparent and professional service\n- Expert market knowledge and guidance",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/347a7744-6b18-48be-8a4e-0c60db1ceb13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/165ca38c-97e6-44d3-bf22-963a7c5a572f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/3ee44ca3-99c0-4467-b241-2229e43f4696/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/5d303a24-ca0b-4e1a-aeae-81f35dc31a02/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/8e277b21-0809-44e6-8035-292b10472735/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/c02f8462-437f-41de-92c2-076aeef3ab38/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/b4375ae6-d0bf-4166-a641-c8c5fdb564e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQ78Z9DWZYGA9QFVXMKEFWB47W/fdd64f2b-2b96-4277-a285-0cf182db7dd7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "WQ78Z9DWZYGA9QFVXMKEFWB47W",
+    "listed_days_ago": 10,
+    "broker_license": "66674",
+    "agency_license": "1026605",
+    "zone_name": "Geepas Tower",
+    "dld_permit": "71249219610",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pd9ykkyvzqndoqpivtm3x17e15k04aleux8mpikyfqhfzxscc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.63,
+    "size_vs_average_pct": 15.7,
+    "area_average_rent": 79471,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

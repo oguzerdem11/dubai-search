@@ -1,0 +1,86 @@
+{
+  "listing_id": "76565032",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-mohammed-bin-rashid-city-sobha-hartland-sobha-creek-vistas-tower-a-76565032.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Sobha Creek Vistas Tower A",
+  "community": "Mohammed Bin Rashid City",
+  "sub_area": "Sobha Hartland",
+  "address_full": "Sobha Creek Vistas Tower A, Sobha Hartland, Mohammed Bin Rashid City, Dubai",
+  "coordinates": {
+    "lat": 25.177818298339844,
+    "lng": 55.30853271484375
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 490,
+  "size_m2": 45.52,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdulaziz Abdeen",
+    "agency": "YUGEN PROPERTIES L.L.C",
+    "phone": "+971505489489",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Yugen Properties is delighted to present this stunning one-bedroom apartment for rent in Creek Vistas A, located in the prestigious Sobha Hartland community. This meticulously designed apartment offers a spacious layout with contemporary finishes and an abundance of natural light.\n\nThe open-plan living and dining area is perfect for both relaxation and entertaining, while the floor-to-ceiling windows offer breathtaking views of the Dubai Creek and skyline. The bedroom is generously sized, with built-in wardrobes and a serene ambiance. The modern kitchen is equipped with high-quality appliances and sleek cabinetry, providing both style and functionality.\n\nCreek Vistas A is a premium tower within Sobha Hartland, offering residents exclusive amenities such as a pool, state-of-the-art gym, landscaped gardens, and a jogging track. The community is perfectly situated close to Downtown Dubai, Dubai Mall, and offers easy access to major roadways.\n\nProperty Details: \n- 1 Bedroom\n- 1 Bath \n- 490 SQFT \n- Skyline and maydan mall View \n- Rent Price: 85,000 \n\n\nAt Yugen Properties, we pride ourselves on offering exceptional service and guiding you through every step of your rental journey. Whether you’re seeking a long-term home or a premium investment opportunity, we’re here to help.\n\nContact Yugen Properties today to schedule a viewing or for more details on this exceptional rental offering.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/86ddb2dc-ddb6-40e7-a80b-0ffc26ce7099/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/4d7c4bff-6f39-4bad-b857-f1a27ffe0879/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/072ad250-3827-47cd-8008-fd856fbdd75f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/6c2f1785-7543-46ee-a1f5-3ee6077cb24b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/ef1e890b-ace5-49b5-8426-8e64395d0c89/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/02X9KDTNP9G9AB1RNWQBJHMWT0/b1d68759-e4e8-4c4d-8f3d-7fcdc9d6a47c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "02X9KDTNP9G9AB1RNWQBJHMWT0",
+    "listed_days_ago": 58,
+    "broker_license": "56003",
+    "agency_license": "1094608",
+    "zone_name": "Sobha Creek Vistas Tower A",
+    "dld_permit": "71177050759",
+    "rera_authority": "YUGEN PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=h22ddusk5e3e6790xn4135ii0ueq4eucupglaxbrypnmtjzga"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.89,
+    "size_vs_average_pct": -34.75,
+    "area_average_rent": 107446,
+    "area_average_size_sqft": 751
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

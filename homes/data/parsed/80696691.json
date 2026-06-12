@@ -1,0 +1,92 @@
+{
+  "listing_id": "80696691",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-4-80696691.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Bahar 4",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 4, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.078121185302734,
+    "lng": 55.134761810302734
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1268,
+  "size_m2": 117.8,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Amine  Mansouri",
+    "agency": "Casa Nostra Real Estate",
+    "phone": "+97144385248",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Russian",
+      "Italian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Highlights:\n\n2 Bedrooms\n3 Bathrooms\nFully Furnished\nFull Sea & Dubai Eye View\nSpacious Layout\nDirect Beach Access\nPrime Location in Bahar 4\nCurrently rented on a short-term basis.\nFull unit video available upon request.\n\n\nNearby Attractions & Amenities:\n\nThe Walk at JBR\nThe Beach by Meraas\nBluewaters Island\nAin Dubai\nMarina Walk\nTop restaurants, cafés & beach clubs\nRetail outlets & supermarkets\n5-Star Hotels & Resorts\nEasy access to Sheikh Zayed Road & Dubai Marina\n\n\nFor End Users:\n Ready to move in — enjoy beachfront living with everything at your doorstep.\n\nFor Investors:\n Currently generating income, offering strong rental demand in one of Dubai’s most established waterfront communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/fb4e7256-cb8a-450a-b1f3-b461d7010342/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/ca5f6443-3b11-4a5d-9051-eefb3f488a56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/6c209067-f618-439c-b19c-576272bf24d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/91ed7654-e07c-4e4c-a8de-dbddb3b1d05d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/47e8ee53-92d0-4005-911d-93b25182c216/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/56156877-4703-434d-b0b5-12788996ad60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/0413e635-36f9-4287-a420-e5539c0c626d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/076dcb43-1446-491e-8126-df89524b7a26/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z37BQ4FMPRV183519DS5WXV86M/d72fad35-cf0d-46ef-ae9d-2000ef939d7a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1047701658003",
+    "listed_days_ago": 48,
+    "broker_license": "65147",
+    "agency_license": "673712",
+    "zone_name": "Bahar 4",
+    "dld_permit": "7115946600",
+    "rera_authority": "CASA NOSTRA REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=49xwpolmzlgrt0b9z08umqvxdl7bug3f5lg9ofohnyqxtbqwv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.13,
+    "size_vs_average_pct": -13.33,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

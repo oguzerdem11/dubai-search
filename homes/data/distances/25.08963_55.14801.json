@@ -1,0 +1,18 @@
+{
+  "lat": 25.08963,
+  "lng": 55.14801,
+  "building_name": "High Floor | Spacious with Balcony | Vacant",
+  "community": "Elite Residence",
+  "driving_km": 7.44,
+  "driving_min": 10.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.44,
+  "walking_min": 46,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 2.93,
+  "marina_driving_min": 6.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.23,
+  "marina_walking_min": 30,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

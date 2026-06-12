@@ -1,0 +1,18 @@
+{
+  "lat": 25.11072,
+  "lng": 55.13958,
+  "building_name": "The Fairmont Palm Residence North",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.06,
+  "driving_min": 14.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.36,
+  "walking_min": 98,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.55,
+  "marina_driving_min": 9.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.15,
+  "marina_walking_min": 82,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

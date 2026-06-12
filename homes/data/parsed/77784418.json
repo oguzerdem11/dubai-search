@@ -1,0 +1,91 @@
+{
+  "listing_id": "77784418",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-al-habtoor-city-amna-77784418.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Amna",
+  "community": "Business Bay",
+  "sub_area": "Al Habtoor City",
+  "address_full": "Amna, Al Habtoor City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.183345794677734,
+    "lng": 55.256229400634766
+  },
+  "price_aed_yearly": 109999,
+  "price_aed_monthly": 9166.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 809,
+  "size_m2": 75.16,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Adil Waqar",
+    "agency": "HILLS AND BAY REAL ESTATE L L C",
+    "phone": "+971547186476",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Description: Experience elevated urban living in this immaculate, fully\nfurnished 1-bedroom apartment located in the prestigious Amna Tower, Al Habtoor\nCity. Maintained to a \"brand new\" standard, this unit offers a seamless blend of\ncomfort and sophistication.\n\n\nKey Features:\n * Views: Breathtaking, unobstructed views of the Dubai Water Canal and the\n   sparkling community pool.\n * Layout: Spacious 1-bedroom with 2 modern bathrooms (guest powder room\n   included).\n * Condition: Fully furnished with high-end contemporary furniture; move-in\n   ready.\n * Location: Direct access to the Canal boardwalk.\n * Lifestyle: Steps away from world-class restaurants, trendy cafes, and 5-star\n   hotels (Hilton, V Hotel, Habtoor Palace).\n\n\nCondition: Like Brand New\nView: Full Canal & Pool View\nLocation: Heart of Sheikh Zayed Road\nReady to Move In",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/65ee874a-f017-43d4-8bab-678651bed32e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/cf7c1c57-b272-4bbe-95da-12217020c9e6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/945c6f19-a8f0-46d1-ae8b-2ce28ea9c88c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/2812a7c8-0f23-4395-a330-3493613c2ede/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/9b78f32c-70c8-444f-aac4-0ecafca53b71/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/0b64fe9e-0aaa-43a8-95af-34a5ede034dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/adb966bc-066b-4f45-b426-f180fd48ae4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/7048d028-e9ad-4b8d-b2a4-88ab1b33d43f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/6a21ab1c-b587-4f6c-bd21-4a4372e24d26/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PD7M5EN2TSQETHFH8W0STEFZM/4ce47545-3253-46ed-a4a1-9e382f7c2326/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RO-7049-1776413407081",
+    "listed_days_ago": 55,
+    "broker_license": "71874",
+    "agency_license": "1177503",
+    "zone_name": "Amna",
+    "dld_permit": "71361379458",
+    "rera_authority": "HILLS AND BAY REAL ESTATE L L C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=er275k1b0jotfm21lvnrtubddrricbjju4zlteyfqqrjkxpba"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.87,
+    "size_vs_average_pct": -11.49,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

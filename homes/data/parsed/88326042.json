@@ -1,0 +1,91 @@
+{
+  "listing_id": "88326042",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-west-five-business-bay-residences-88326042.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "West Five Business Bay Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "West Five Business Bay Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17854118347168,
+    "lng": 55.27231216430664
+  },
+  "price_aed_yearly": 82500,
+  "price_aed_monthly": 6875.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 687,
+  "size_m2": 63.82,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ankush Oswal",
+    "agency": "Eloquent Properties LLC",
+    "phone": "+971567644120",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Eloquent Properties present you to West Five , Business Bay, is the perfect choice for a luxurious and convenient home. The residence is pet-friendly, located next to a large park, and benefits from an easy exit from Business Bay, allowing quick access to Downtown Dubai, DIFC, Sheikh Zayed Road, and Dubai Mall.\n\nThe apartment opens into a welcoming entrance hall leading to a bright and spacious living area. The large living room features impressive floor-to-ceiling panoramic windows, filling the space with natural light and offering beautiful views towards the iconic Burj Khalifa and the Dubai skyline.\n\n\nResidents enjoy access to extraordinary lifestyle amenities, including a large Italian Technogym fitness center with panoramic windows, a resort-style swimming pool, landscaped park areas, BBQ spaces, a yoga deck, and saunas. The building also offers an elegant meeting room, a creative hobby room, and a private cinema, among many other premium facilities.\n\nBuilding Amenities:\n• Swimming pool\n• Fully equipped gymnasium\n• Multipurpose hall / party room\n• Elegant lobby and well-maintained common areas\n• High-speed elevators\n• 24/7 security and CCTV surveillance\n• Covered parking",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/a3cf18ee-ec46-4efa-a026-ba353d8dbe9a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/9e8385bf-6aa2-4f7e-93dc-ba6064cdaf1e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/6b21ade6-c7b9-4dd5-9edc-5f59a408f9b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/7d11eb1f-fc15-4181-83c5-3d3b0e8a819f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/8489d007-987c-4934-8455-e1ab99f2a2db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/19f223f5-6eb7-4a1d-9695-1aebf58cc2a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/df7d9915-134b-4474-af9e-c57d846aa958/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/84a2ce6a-32b1-4ed7-b24b-889de769f35d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/88ae7df2-e7ad-4f02-a878-833c9436b0fc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N16ZPQ06Y6TKDQPAGQMZ94BJQG/a1e98646-fa96-4440-9fed-973098e3cbed/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AOR 1WF 504",
+    "listed_days_ago": 30,
+    "broker_license": "65325",
+    "agency_license": "1198823",
+    "zone_name": "West Five Business Bay Residences",
+    "dld_permit": "71502354579",
+    "rera_authority": "ELOQUENT PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q62oeqmfsfj2b76z4b5mlslg165013t0xdoxeyfndpvcggpnd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.27,
+    "size_vs_average_pct": -25.16,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

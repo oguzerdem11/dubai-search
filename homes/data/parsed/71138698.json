@@ -1,0 +1,88 @@
+{
+  "listing_id": "71138698",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dream-towers-dream-tower-1-71138698.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Dream Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "Dream Towers",
+  "address_full": "Dream Tower 1, Dream Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.070425033569336,
+    "lng": 55.13576889038086
+  },
+  "price_aed_yearly": 69000,
+  "price_aed_monthly": 5750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 690,
+  "size_m2": 64.1,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-10-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this fully furnished 1-bedroom apartment in Dream Tower 1, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n 1 Bedroom Apartment\n 2 Bathrooms\n furnished\n Mid Floor\n 1 Parking Space\n Covered Parking\n Large Balcony\n\n\nFACILITIES AND AMENITIES:\n Swimming Pool\n Gymnasium and Fitness Center\n Children’s Play Area\n Barbecue Area\n High-Speed Elevators\n Supermarket, Cafes and Pharmacy on Ground Floor\n Pet-Friendly\n 24-Hour Security and CCTV\n Concierge Service\n\n\nPROJECT HIGHLIGHTS:\n\nDream Tower 1 is a 29-storey residential building in Dubai Marina, offering 1 and 2-bedroom apartments and a few large penthouses. It features modern design, spacious layouts, and scenic marina views. The building includes amenities such as a swimming pool, gym, kids’ play area, BBQ area, concierge, and 24/7 security. Located near Sheikh Zayed Road, it provides easy access to Marina Walk, metro, tram, and JBR. While the location and maintenance are praised, the gym is considered below average. It's a good option for both residents and investors.\n\n\nRoyal Manor Real Estate LLC is a company of dedicated real estate professionals with over 20 years of experience in the European and UAE market.\n\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/bf028908-4a85-4c63-9b1d-b48dee95d3bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/e394ffd2-2aae-4abc-9299-017351dcc855/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/62b9dd18-d987-4f87-bada-eba80daf9675/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/7d19e458-1ef5-4aee-87e0-2dde06a29a73/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/c0eb08ec-cf79-469a-a1ec-38803bc69219/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/43a351fb-e49c-423a-ae8f-5fa983fd79e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SX1TT3TMVZQF0D4WZHG8KAE5EM/7519df8e-2d3e-4139-86fa-8624fcb304b2/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SX1TT3TMVZQF0D4WZHG8KAE5EM",
+    "listed_days_ago": 71,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Dream Tower 1",
+    "dld_permit": "7125850500",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wphbxs1s432gfquxudi6idr9a1u1945nwzwfkehoitwdjrasm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.74,
+    "size_vs_average_pct": -19.39,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

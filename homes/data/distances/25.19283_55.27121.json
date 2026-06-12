@@ -1,0 +1,18 @@
+{
+  "lat": 25.19283,
+  "lng": 55.27121,
+  "building_name": "Luxurious 2BR in Downtown Dubai",
+  "community": "Act One | Act Two Towers",
+  "driving_km": 25.54,
+  "driving_min": 26.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.96,
+  "walking_min": 319,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.03,
+  "marina_driving_min": 22.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.76,
+  "marina_walking_min": 303,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

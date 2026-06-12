@@ -1,0 +1,18 @@
+{
+  "lat": 25.18684,
+  "lng": 55.27695,
+  "building_name": "South Ridge 1",
+  "community": "Downtown Dubai",
+  "driving_km": 26.47,
+  "driving_min": 27.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.61,
+  "walking_min": 327,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.97,
+  "marina_driving_min": 22.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.41,
+  "marina_walking_min": 311,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,87 @@
+{
+  "listing_id": "91800053",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-aykon-city-aykon-city-tower-b-91800053.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Aykon City Tower B",
+  "community": "Business Bay",
+  "sub_area": "Aykon City",
+  "address_full": "Aykon City Tower B, Aykon City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.180150985717773,
+    "lng": 55.252418518066406
+  },
+  "price_aed_yearly": 79999,
+  "price_aed_monthly": 6666.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 646,
+  "size_m2": 60.02,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Inzamam Haider",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Place Real Estate is pleased to present this elegant fully furnished 1-bedroom apartment located in Aykon City Tower B, one of the most prestigious developments in Business Bay.\n\nProperty Details:\n\n1 Bedroom\nVacant / Ready to Move In\n646 sq. ft\nFully Furnished\n\nApartment Highlights:\n\nStylish, hotel-inspired interiors with premium furnishings\nBright and well-designed living and dining area\nModern open-plan kitchen with built-in appliances\nSpacious bedroom with built-in wardrobes\nElegant bathroom with high-quality fittings\nFloor-to-ceiling windows allowing ample natural light\nPrivate balcony with community views\nCentral air conditioning\nCovered parking space\n\nBuilding Amenities:\n\n24/7 security and concierge services\nInfinity swimming pool with sundeck\nFully equipped gymnasium\nSpa, sauna, and wellness facilities\nResidents’ lounge and social areas\nChildren’s play area\nHigh-speed elevators\nRetail outlets and dining options within the building\nEasy access to Sheikh Zayed Road and Dubai Canal\n\nDeveloped by DAMAC, Aykon City is a premium mixed-use development in the heart of Business Bay. Offering stunning views of the Dubai Canal and close proximity to Downtown Dubai and Burj Khalifa, it provides a perfect blend of luxury, comfort, and convenience.\n\nFor more information or to arrange a viewing, please contact Royal Place Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/e89dd885-e8d4-4506-91fa-16d67b0fe360/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/6b4cdadf-1fc4-47ab-a33d-e11bd7520b6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/27db57a0-a788-46b3-bd56-0a745eb70fed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/4e02ad87-758b-4844-9ed3-e3be7c3c2724/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/5231cd57-fa72-4c19-b969-7cf08a4ccbf1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H8FQ0QF0BNGPHS08TTHX7AYYC/a0944eea-eaa1-4323-8772-0f651e3ac76c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SAB-R-Aykon-15748712984",
+    "listed_days_ago": 22,
+    "broker_license": "50560",
+    "agency_license": "1085801",
+    "zone_name": "Aykon City Tower B",
+    "dld_permit": "7128111972",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ppsp3y0dd9aoo9qjzaumrmz0urtayp2iaonizzgoyhrzgquxj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -29.63,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

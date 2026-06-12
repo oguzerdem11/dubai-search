@@ -1,0 +1,88 @@
+{
+  "listing_id": "96963361",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-la-fontana-96963361.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "La Fontana",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "La Fontana, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.0633544921875,
+    "lng": 55.23604202270508
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 909,
+  "size_m2": 84.45,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 2,
+  "payment_negotiable": false,
+  "available_from": "2026-06-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Najah Raghah",
+    "agency": "RAJHA REAL ESTATE BROKERS L.L.C",
+    "phone": "+971559000414",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Rajha Real Estate is pleased to present this spacious and well-maintained 1-bedroom apartment in La Fontana Di Trevi, Arjan, Dubai, available for rent.\n\nLa Fontana Di Trevi is a seven-storey residential development located in the heart of Arjan, Al Barsha South. Offering a range of lifestyle amenities and a family-friendly environment, the community provides comfortable living with excellent connectivity to major areas of Dubai.\n\nProperty Details\nAnnual Rent: AED 70,000 (2 Cheques)\nVacant on: 30 June 2026\nUnfurnished\n1 Bedroom\n2 Bathrooms\nBuilt-Up Area: 909 Sq. Ft.\nSpacious Balcony\nAllocated Parking Space\nCommunity View\nLow Floor\nBuilding Amenities\nSwimming Pool & Kids' Pool\nFully Equipped Gym & Sauna\nBasketball & Tennis Courts\nChildren's Play Area & Park\nLandscaped Gardens & Walking Paths\n24/7 Security & CCTV Monitoring\nPeaceful, Family-Friendly Environment\nLocation Highlights\nEasy access to Umm Suqeim Road\nDirect connectivity to Sheikh Mohammed Bin Zayed Road\nMinutes away from Dubai Motor City\nClose to Al Barsha South\nNear schools, supermarkets, retail outlets, and leisure destinations\n\nThis spacious apartment offers the perfect combination of comfort, convenience, and community living, making it an ideal home for families and professionals alike.\n\nFor more information or to schedule a viewing, please contact Rajha Real Estate today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/0a8aa1ba-07c5-4b80-9552-3beb44a719c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/aaf6588a-9d4f-4d27-8ed7-ee06e2232759/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/85380d0f-b284-4f64-924f-e564a74300f3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/60447d8d-fcc3-42a3-9b7e-742ef7dba4c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/27d920ff-e528-40c2-ad0b-baad307d8d61/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/c1345728-231f-45b2-8f40-fd9648b2b4d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/df65a0be-7f99-4341-a173-c42f489c75a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8BRPVEKVZJV6H30NDXXZJATZR4/8ddc5547-d630-4159-bc37-20c9c9fe2bed/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "8BRPVEKVZJV6H30NDXXZJATZR4",
+    "listed_days_ago": 10,
+    "broker_license": "55173",
+    "agency_license": "1116734",
+    "zone_name": "La Fontana",
+    "dld_permit": "7131804300",
+    "rera_authority": "RAJHA REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=59od0uy6jq18b3y6z0hsfmt66icv7wnst9ojoetwmtnswwxpw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.92,
+    "size_vs_average_pct": 12.36,
+    "area_average_rent": 79471,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

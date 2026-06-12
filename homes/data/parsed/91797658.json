@@ -1,0 +1,89 @@
+{
+  "listing_id": "91797658",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-tower-91797658.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Mayfair Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181621551513672,
+    "lng": 55.278160095214844
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 804,
+  "size_m2": 74.69,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mayuresh Mondkar",
+    "agency": "VIBGYOR Real Estate",
+    "phone": "+97144572104",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience luxury living in this fully furnished 1-bedroom in Mayfair Tower, Business Bay, \n\nProperty Features:\n Fully furnished with modern decor\n Open-plan layout with built-in wardrobes\n Fully equipped kitchen with appliances\n Balcony with stunning canal and city views\n High-quality bathroom fittings\n Central air conditioning\n\nBuilding Amenities:\n Swimming pool & sauna\n Fully equipped gym\n Retail shops & supermarkets nearby\n Covered parking space\n 24/7 security & CCTV monitoring\n\nPrime Location:\n 5 minutes to Downtown Dubai & Dubai Mall\n 10 minutes to DIFC & City Walk\n 15 minutes to Dubai Marina\n Easy access to Sheikh Zayed Road & Al Khail Road\n\nRent: AED 89,999\nFor more details or to schedule a viewing, contact us today!\n\nVIBGYOR REAL ESTATE LLC specializes in investment sales and leasing of both commercial and residential properties. We also offer portfolio management services across Dubai.\n\nRERA: 1881\nLicense: 565831",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/f76b5c1c-bb18-41ac-b762-33fbd2594158/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/4555bacf-519f-4d29-bb8a-71b3bf51fd86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/1eb9e265-6610-41c8-be11-53b3d050df16/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/db9fa100-68b1-42b8-94f0-ab9c3b659305/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/de64137e-91d4-42ad-8377-af8b1a83fe6d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/618e1b54-ecc7-407f-91c9-880c96bb6404/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/5ec423f4-322e-40bf-af59-3b8520a5381d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/4a29fed4-d415-4961-81ec-a18244d2347d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0MKDT1PX9RKXG6KP2XSMD8HRZG/18eef60b-8150-4a32-a05c-7b6a95d47e09/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1779109975983",
+    "listed_days_ago": 22,
+    "broker_license": "22913",
+    "agency_license": "1422021",
+    "zone_name": "Mayfair Tower",
+    "dld_permit": "7129177900",
+    "rera_authority": "VIBGYOR REAL ESTATE L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=iw81qo4o6vyrjr4du3duv7wv84fb0kznclt9cbigovwwofuiy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -12.42,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

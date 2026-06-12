@@ -1,0 +1,18 @@
+{
+  "lat": 25.19328,
+  "lng": 55.28102,
+  "building_name": "1BR + Study | Burj Khalifa View | Direct Dubai Mall Access",
+  "community": "Boulevard Point",
+  "driving_km": 27.02,
+  "driving_min": 26.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.13,
+  "walking_min": 334,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.51,
+  "marina_driving_min": 21.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.92,
+  "marina_walking_min": 318,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

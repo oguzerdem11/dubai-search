@@ -1,0 +1,87 @@
+{
+  "listing_id": "94877471",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-2-94877471.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 2, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 666,
+  "size_m2": 61.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vikas Dahiya",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this Ready to Move, 1 Bedroom apartment in Marina Diamond 2, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathroom\nFully-Furnished\nWith Balcony\nSheikh Zayed Road Open View\nChiller Free\nWell Kept and Excellent Condition Apartment\n\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nRooftop Swimming Pool\nGymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\n\nOne of the earliest real estate ventures in Dubai Marina, which is a significant landmark and an integral part of the city's history, is Marina Diamond. It has six buildings and 1300 completed flats, including studios, one- and two-bedroom homes that have been turned over to their respective owners. One of those residences is Marina Diamond 2.\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/64774af9-696f-4273-9c17-98c9ff21e6a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/5a6a5b30-ec4e-4fc1-9344-b67aea6ef50f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/cdd12b23-749e-4a0c-a03c-6bdd95ed2ad7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/97ee8d45-48e4-4b86-929f-5cf60b7470da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/a941b890-32dc-4941-a645-e809ea0a6be9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VK3G7TDRJY59B3SCX5MCE2TG74/d2f5d4cd-2396-497a-849f-ba257ed7c837/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "VK3G7TDRJY59B3SCX5MCE2TG74",
+    "listed_days_ago": 15,
+    "broker_license": "42572",
+    "agency_license": "1070176",
+    "zone_name": "Marina Diamond 2",
+    "dld_permit": "7116413800",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=g1tuyhllzragbn303hudittiixrvo8zht569nzdhkwcwcmzxn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -22.2,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

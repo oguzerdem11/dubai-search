@@ -1,0 +1,86 @@
+{
+  "listing_id": "99141148",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-production-city-impz-zaytouna-residence-99141148.html",
+  "scraped_at": "2026-06-12T05:26:18Z",
+  "building_name": "Zaytouna Residence",
+  "community": "Dubai Production City (IMPZ)",
+  "sub_area": "Dubai Production City (IMPZ)",
+  "address_full": "Zaytouna Residence, Dubai Production City (IMPZ), Dubai",
+  "coordinates": {
+    "lat": 25.032878875732422,
+    "lng": 55.19235610961914
+  },
+  "price_aed_yearly": 58000,
+  "price_aed_monthly": 4833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 799,
+  "size_m2": 74.23,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 6,
+  "payment_negotiable": false,
+  "available_from": "2026-06-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hana Elounais",
+    "agency": "OPALGREEN PROPERTIES",
+    "phone": "+97145578771",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Opal Green Properties is delighted to offer this apartment for rent. The building is situated in the heart of Production City.\n\nBuilding Highlights:\nZaytouna Residence is an Eight-story residential building in Production City, The development contains 207 units. Zaytouna Residence comprises a mix of studios and one-bedroom and two-bedroom apartments.\n\nProperty Highlights:\nLarge one-bedroom apartment\nBalcony\nOne Bathroom\nOne Guest Washroom\n799 SQFT\nFitted wardrobes \nReady to move in\nOne Covered Parking\n\nRent:   58K BY 4 chq and 60k by 6 chqs\n\nCompany name: OPAL GREEN PROPERTIES\nAddress: Control Tower, Motor City, DUBAI.\n\nOpal Green Properties is a real estate agency that operates in Dubai, United Arab Emirates. We specialize in the sale and lease of both residential and commercial.\n\nOpal Green Properties prides itself on extensive industry knowledge, unrivaled customer service, and commitment to excellence. With highly skilled professionals and an experienced and RERA-approved team of brokers, we strive to deliver exceptional results and create long-lasting relationships with our valued clients. Opal Green Properties devotes a significant portion of its resources to gaining an extensive understanding of the large Dubai property market. This allows our clients to make more informed and deliberate decisions.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/36e210e1-020a-4394-aae7-9cda7970ee01/1312x894.jpg?v=08490ae880708c4c770e3a3855fb3d08",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/8242d06a-bfd6-472b-9221-b9dd85541ab6/1312x894.jpg?v=e63ac7d2abb667836ba1fa7fde7270ba",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/b5b4bc28-7c15-4b88-9c55-1ab5e16e7595/1312x894.jpg?v=5cff2f8aa1de85b5375182b537dc43b8",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/afb1274c-1832-460d-9262-34b1627de92f/1312x894.jpg?v=ccf8a45367539033207a25c8fb76d95e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/790790fd-fd99-4625-b538-77aef4f853af/1312x894.jpg?v=eeab8c69f47e53c27871ba107e65fbe1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/TBGJCCN0QM2JXE5CW35MC8B5GC/94d9524d-c176-4fd3-a12f-377c6b525c1f/1312x894.jpg?v=e7bee98dec1bfb3b3eeb636b57a629ae"
+  ],
+  "regulatory": {
+    "reference": "502ZRI",
+    "listed_days_ago": 5,
+    "broker_license": "68503",
+    "agency_license": "1102688",
+    "zone_name": "Zaytouna Residence",
+    "dld_permit": "6512033141",
+    "rera_authority": "OPALGREEN PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2hzq05bqh7y5az4zwvgctpcrtz2gtc5sxblcntguqkcnlpovq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.4,
+    "size_vs_average_pct": 7.54,
+    "area_average_rent": 68558,
+    "area_average_size_sqft": 743
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

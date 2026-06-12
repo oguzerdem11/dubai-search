@@ -1,0 +1,88 @@
+{
+  "listing_id": "15459558",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-la-residenza-15459558.html",
+  "scraped_at": "2026-06-12T05:25:47Z",
+  "building_name": "La Residenza",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "La Residenza, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.067411422729492,
+    "lng": 55.20909118652344
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1127,
+  "size_m2": 104.7,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-10-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sameer Munaf",
+    "agency": "Four Apple Real Estate - Business Bay",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Description\nDiscover comfort and sophistication in this spacious 2-bedroom, 3-bathroom apartment located in the sought-after La Residenza community. With 1127 square feet of well-designed living space, this home offers a perfect blend of style and functionality.\n\nThe open-concept layout is ideal for entertaining, featuring a modern kitchen, bright living area, and private balcony. The master suite includes a luxurious en-suite bathroom, while the second bedroom is perfect for guests, a home office, or family.\n\nLocation: La Residenza, Jumeriah Village Circle\nProperty Type: Apartment\nSize: 1,127 Sqft\nBedrooms: 2\nBathrooms: 3\nParking: 1 Reserved Spot\nAvailability: Ready to move in \n\nFeatures & Amenities\nModern kitchen with premium fittings\nEn-suite master bathroom\nHigh-quality flooring and finishes\nSecure building with 24/7 surveillance\nFitness center / pool / clubhouse \nDedicated parking space\nElevator access\n\nPictures are used for illustrative purpose.\n\nFor more information kindly contact Muhammad Sameer.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/e82fcef5-92c2-44c6-a716-829a4d94d261/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/e80afbb7-a27e-45c6-91cd-af08fa3232b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/ad8aea18-5821-45b2-8b5c-4a0c193782ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/ebbb666a-2c3b-4be6-a692-1172c4aa2267/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/aaa706a0-37e7-4d3a-abdb-812eb57a721c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/795c0987-dfc4-4970-8a2a-3487b9818f3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/b031794d-366a-413e-89d9-aa75ace44a04/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K8AM557N4C8ASCTNCPMS2VFJ/e98de640-c7b3-4b2e-803c-36c8e45c581e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01K8AM557N4C8ASCTNCPMS2VFJ",
+    "listed_days_ago": 230,
+    "broker_license": "32245",
+    "agency_license": "866867",
+    "zone_name": "La Residenza",
+    "dld_permit": "71513336466",
+    "rera_authority": "FOUR APPLE REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wvvziquyk6h73zubj12tqj51uafzx3zw4ifatvwimobcvxaoe"
+  },
+  "market_data": {
+    "price_vs_average_pct": 7.8,
+    "size_vs_average_pct": -15.96,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

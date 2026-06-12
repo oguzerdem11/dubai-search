@@ -1,0 +1,89 @@
+{
+  "listing_id": "91362439",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-reva-residences-91362439.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Reva Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18700408935547,
+    "lng": 55.283016204833984
+  },
+  "price_aed_yearly": 68000,
+  "price_aed_monthly": 5666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 470,
+  "size_m2": 43.66,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Safi Ud  Din",
+    "agency": "FORTRESS REAL ESTATE BROKERAGE L.L.C",
+    "phone": "+971542430475",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Fortress Real Estate is pleased to present this elegant 1-bedroom apartment in Reva Residences, located in the heart of Business Bay, Dubai. This modern development by DAMAC offers contemporary living with stunning canal views and excellent connectivity to Downtown Dubai.\n\nProperty Details:\n\n1 Bedroom \n1 Bathrooms\nSize : 470 sqft\nSpacious living & dining area\nFully fitted kitchen\nBalcony with canal views\nCovered parking included\n\nBuilding Amenities:\n\nTemperature-controlled swimming pool\nFully equipped gymnasium\nSteam room & sauna\nLandscaped gardens & outdoor courtyard\nKids’ play area & children’s pool\n\nNearby Locations:\n\nDubai Mall – 5 minutes\nBurj Khalifa – 5 minutes\nSheikh Zayed Road – 3 minutes\nDubai Canal – walking distance\nDIFC – 10 minutes\n\nAbout the Area:\n\nBusiness Bay is one of Dubai’s most vibrant urban communities, offering a perfect mix of residential, commercial, and lifestyle developments. It provides residents with easy access to Downtown Dubai, major business hubs, and key landmarks, making it an ideal location for both end-users and investors.\n\nFor more details and viewings contact Mr. Safi Ud Din.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/47813049-c121-4a6e-adac-190f79517b1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/c6626d3c-b7b2-4a63-9c7c-9e59d6d88aa0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/7369d53e-6753-48e8-af89-56f0f3e91a93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/38d000c5-59d0-4863-84f8-49ba65267ccc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/92cf1fa6-f43c-45eb-a341-ffdfdc2faa69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/c0b1d580-7e27-4ac4-b44f-2c4723a48915/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/e29ed03d-1a74-45d7-a7a7-071c135a1a4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RAP2A3CD8WJND4VVK9G8FDEJDG/96f1b182-d73b-4153-9af2-da21407c2abf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RAP2A3CD8WJND4VVK9G8FDEJDG",
+    "listed_days_ago": 23,
+    "broker_license": "91533",
+    "agency_license": "1269306",
+    "zone_name": "Reva Residences",
+    "dld_permit": "71157149398",
+    "rera_authority": "FORTRESS REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gmrphn6dt42y392hmv158i4grexfzfoo2z3lpcqsflrrqvedc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -42.53,
+    "size_vs_average_pct": -48.8,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

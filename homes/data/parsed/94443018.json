@@ -1,0 +1,89 @@
+{
+  "listing_id": "94443018",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-sports-city-elite-sports-residence-elite-sports-residence-5-94443018.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Elite Sports Residence 5",
+  "community": "Dubai Sports City",
+  "sub_area": "Elite Sports Residence",
+  "address_full": "Elite Sports Residence 5, Elite Sports Residence, Dubai Sports City, Dubai",
+  "coordinates": {
+    "lat": 25.040586471557617,
+    "lng": 55.221797943115234
+  },
+  "price_aed_yearly": 60999,
+  "price_aed_monthly": 5083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 831,
+  "size_m2": 77.2,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "ZARKA Khan",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Place Real Estate proudly presents this beautifully maintained furnished 1-bedroom apartment in Elite Sports Residence 5, located in the vibrant community of Dubai Sports City. This comfortable home offers a spacious layout, modern interiors, and a peaceful community lifestyle with excellent connectivity across Dubai.\n\nProperty Features\n\n1 Bedroom\n2 Bathrooms\nFully Furnished\nSpacious Living & Dining Area\nOpen Kitchen with Appliances\nBuilt-in Wardrobes\nBright & Well-Maintained Apartment\nCommunity & Canal Views\nReady to Move In\n\nBuilding Amenities\n\nSwimming Pool\nFully Equipped Gymnasium\nSauna & Steam Room\nCovered Parking\n24/7 Security & Concierge Services\nFamily-Friendly Environment\n\nLocation Highlights\nElite Sports Residence 5 is surrounded by supermarkets, cafés, restaurants, pharmacies, schools, and sports facilities. The building also offers convenient access to Sheikh Mohammed Bin Zayed Road, making commuting across Dubai quick and easy.\n\nThis apartment is an excellent choice for professionals, couples, and small families looking for a furnished and ready-to-move-in home in a well-connected community.\n\nFor more information or to arrange a viewing, contact Royal Place Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/1a78f95c-f4f1-468c-97b4-e0428e5a0d41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/0e3c14e6-bdec-4ac5-bb71-83476f0784c3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/3fc30791-7aeb-4172-b884-0635d6e83a66/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/f5f2a83f-b90b-46ff-930f-dfd322b3cb4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/14d34906-a4a8-407d-aa1b-0788cdb6b414/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/0f1941fe-c688-41fc-865b-a6e3f8cdc65c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/608ebbf1-14f9-4505-980d-82694f5fd377/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/899ad226-4965-4fbc-a4eb-fd5776e16837/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AZAHB86NWSX4XH8QNRQJHGQQ30/b9f36d10-67a9-4db8-9f5d-d5250845bbf8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NAEEM-R-2074",
+    "listed_days_ago": 16,
+    "broker_license": "85713",
+    "agency_license": "1085801",
+    "zone_name": "Elite Sports Residence 5",
+    "dld_permit": "7111906036",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=nu8qs5imln8l4dsl8xaxjjz7fdm42em0or29eufrucdhkyeeg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.79,
+    "size_vs_average_pct": 0.12,
+    "area_average_rent": 69153,
+    "area_average_size_sqft": 830
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.01938,
+  "lng": 55.14634,
+  "building_name": "AZIZI Pearl",
+  "community": "Al Furjan",
+  "driving_km": 8.84,
+  "driving_min": 13.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.63,
+  "walking_min": 115,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 13.15,
+  "marina_driving_min": 18.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.32,
+  "marina_walking_min": 124,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

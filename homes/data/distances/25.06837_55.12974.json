@@ -1,0 +1,18 @@
+{
+  "lat": 25.06837,
+  "lng": 55.12974,
+  "building_name": "BEST OFFER || Upgraded || Spacious || Furnished || Marina View",
+  "community": "DEC Towers",
+  "driving_km": 4.75,
+  "driving_min": 7.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.39,
+  "walking_min": 32,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.18,
+  "marina_driving_min": 10.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.67,
+  "marina_walking_min": 22,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

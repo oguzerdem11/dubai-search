@@ -1,0 +1,18 @@
+{
+  "lat": 25.25897,
+  "lng": 55.30325,
+  "building_name": "Al Hamriya Building",
+  "community": "Bur Dubai",
+  "driving_km": 31.76,
+  "driving_min": 30.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 31.81,
+  "walking_min": 423,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 27.25,
+  "marina_driving_min": 25.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 30.61,
+  "marina_walking_min": 407,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

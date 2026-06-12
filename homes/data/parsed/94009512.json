@@ -1,0 +1,89 @@
+{
+  "listing_id": "94009512",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-murjan-murjan-1-94009512.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "Murjan 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Murjan",
+  "address_full": "Murjan 1, Murjan, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.08126449584961,
+    "lng": 55.139801025390625
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1393,
+  "size_m2": 129.41,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Valeria Maslakova",
+    "agency": "TOP HOUSE REAL ESTATE L.L.C",
+    "phone": "+971505077415",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Italian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience beachfront living in Murjan 1, one of the prime towers in Jumeirah Beach Residence. \n\nThese well-designed two-bedroom apartments offer generous layouts, modern finishes, and beautiful views of the sea, marina, or city skyline.\n\nKey Features:\n\n-2 Bedrooms with En-suite Bathrooms\n\n-Bright living and dining areas with large windows\n\n-Semi-open kitchen with built-in cabinets\n\n-Balcony with scenic views in select units\n\n-Options available as furnished or unfurnished\n\n-Shared facilities including gym, swimming pool, and 24-hour security\n\n-Covered parking and concierge service\n\nLocated just steps from the beach, JBR Walk, restaurants, cafes, and public transport, this is an ideal choice for families or professionals seeking comfort and convenience.\n\nContact now to book a viewing and make this your new home.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/7fa4e769-5ae9-4bf2-ba06-4a6bb9ee32b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/67de1b3b-80ed-4149-9d08-054aaa1b80ae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/76089793-e870-4546-97da-8a62b75b066d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/918f20f6-fd30-4014-9b17-054ed9d1e7e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/e5652a57-4fc7-44cd-b0d0-0683a6e2e7f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/4bd09666-5433-454a-b739-709642968e30/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/fa41b5b7-bb63-463a-ae96-ca47f2d54c55/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/00S56NG9KQDVHGMNP4HTMQDRS4/2059ddf7-8113-4eee-9c38-2b2dba2d1254/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "00S56NG9KQDVHGMNP4HTMQDRS4",
+    "listed_days_ago": 17,
+    "broker_license": "51219",
+    "agency_license": "1170028",
+    "zone_name": "Murjan 1",
+    "dld_permit": "7115408100",
+    "rera_authority": "TOP HOUSE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=f69yml3r6qlp9h50qgc9oahcx0rb236asqqpqvmkvpmmsanht"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.04,
+    "size_vs_average_pct": -4.78,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

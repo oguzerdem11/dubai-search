@@ -1,0 +1,91 @@
+{
+  "listing_id": "96530644",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-tower-96530644.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Mayfair Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181621551513672,
+    "lng": 55.278160095214844
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 575,
+  "size_m2": 53.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shabnam Sayyed",
+    "agency": "7v Properties",
+    "phone": "+971523728952",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "7v Properties is pleased to present this well-maintained 1-bedroom apartment in Mayfair Tower.\n\nProperty Details:\n\n* 1 Bedroom\n* 1 Bathroom\n* 574 sq. ft.\n* Unfurnished\n* Dedicated Laundry Area\n* Bright living and dining space\n* Open kitchen layout\n* Built-in wardrobes\n* Ready to move in\n\nBuilding Highlights:\n\n* Swimming pool\n* Fully equipped gym\n* 24/7 security and CCTV\n* High-speed elevators\n* Covered parking\n* Close proximity to supermarkets, cafés, and restaurants\n\nLocated in Business Bay, Mayfair Tower offers easy access to Downtown Dubai, Dubai Mall, and major road networks including Sheikh Zayed Road and Al Khail Road. The nearby canal promenade adds to the lifestyle appeal, perfect for evening walks and outdoor leisure.\n\nThis apartment is a great option for tenants seeking a functional unfurnished home in a well-connected location.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/57a02e4b-4630-4742-a5c4-1d3d155fa792/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/7dd6e544-fe4f-46e1-a726-8a9c6eec1258/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/0619122e-246b-4dd7-b1e9-31195cac9284/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/bb5693ee-8ef5-4d03-953c-d7aea1918c19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/de76bf3f-ab8b-441d-b46c-79b560db025c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/a8f59451-3475-4a13-bc9a-d5dac02ce78a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/8e000296-1f62-4dcd-8c2e-9a81536f5317/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/f6da46dc-1c38-490b-ac26-ec4ad9ca8828/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/f842d172-bd3f-4438-8210-5c9dd8a30a56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XWSRJHTHE603W0ZFVSX7GCD21G/6820922f-d1e4-44e4-a3a4-1ae8de5421e3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XWSRJHTHE603W0ZFVSX7GCD21G",
+    "listed_days_ago": 11,
+    "broker_license": "60164",
+    "agency_license": "1256170",
+    "zone_name": "Mayfair Tower",
+    "dld_permit": "7129169400",
+    "rera_authority": "7TH VIBE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=lizrcdfesor0yypqszzai44jcxeydmrvtm7squmfigfbsezbb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -37.36,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

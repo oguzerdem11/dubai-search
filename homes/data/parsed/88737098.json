@@ -1,0 +1,90 @@
+{
+  "listing_id": "88737098",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-1-88737098.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Marina Diamond 1",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 1, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07967185974121,
+    "lng": 55.1447639465332
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 708,
+  "size_m2": 65.78,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "MONICA JAVED",
+    "agency": "J AND A REAL ESTATE BROKERAGE L.L.C",
+    "phone": "+971553392268",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover a rare opportunity to rent an exclusive 1-bedroom apartment in Marina Diamond 1B, Dubai Marina, featuring a huge private garden and high ceilings, located on the ground floor. Perfect for those seeking space, privacy, and outdoor living in a prime marina location.\n\nProperty Details:\n-Location: Dubai Marina\n-Building: Marina Diamond 1B\n-Unit No.: G04\n-Type: 1-Bedroom Apartment\n-Floor: Ground Floor\n\nKey Features:\n-Large private garden with direct access\n-High ceiling enhancing natural light and space\n-Spacious living and dining area\n-Well-planned layout with excellent space utilization\n-Ideal for outdoor living and entertaining\n\nBuilding Amenities:\n-Swimming pool\n-Fully equipped gym\n-24/7 security\n-Covered parking\n-Easy access to Marina Walk, Metro, and retail outlets\n-A unique home offering comfort, privacy, and lifestyle convenience in Dubai Marina.\n\n Presented by  JnA House  – trusted experts in Dubai real estate, providing professional guidance, seamless property transactions, and dedicated support for tenants and investors alike.\nFor viewing and inquiries, contact JnA house today.\nwww.jnahouse.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/81007ec3-bf6e-4e42-8725-e14d230a93ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/592fd551-6cf8-4bfd-8fa4-e69994444969/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/db54d5e0-bc99-4548-bb69-aee7ec47c5bf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/8bc029c7-3c9c-4f03-835c-d32d0bd0d89e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/6cd7e578-dc58-4752-bfaf-96f11e130a20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/985534d3-43a4-4e89-82cb-5eed6bf3f34c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/0d252d4f-c7dd-48b1-a687-b32f7679aabc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/842a5b12-03c2-4927-9d20-3e69292f1a28/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFB966S1VRH0Y5GPMX5PYWEB8/30999c6f-64d3-48a2-b6ad-0bb9b7845556/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1778659279207",
+    "listed_days_ago": 29,
+    "broker_license": "88886",
+    "agency_license": "1385358",
+    "zone_name": "Marina Diamond 1",
+    "dld_permit": "7115844600",
+    "rera_authority": "J AND A REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tc7d0r395ffccwz9d4wgrv37mgpafow0mil7smnymrhvkpdpz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -17.29,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

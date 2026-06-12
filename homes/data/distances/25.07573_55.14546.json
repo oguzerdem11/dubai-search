@@ -1,0 +1,18 @@
+{
+  "lat": 25.07573,
+  "lng": 55.14546,
+  "building_name": "SPACIOUS 1BR FULLY FURNISHED l NEAR METRO",
+  "community": "Armada Tower 3",
+  "driving_km": 6.83,
+  "driving_min": 10.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.4,
+  "walking_min": 19,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.56,
+  "marina_driving_min": 10.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.03,
+  "marina_walking_min": 27,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,94 @@
+{
+  "listing_id": "86168291",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-bay-central-86168291.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Bay Central",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Bay Central, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.078475952148438,
+    "lng": 55.13777542114258
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 651,
+  "size_m2": 60.48,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jeffrey Asselstine",
+    "agency": "NELSONPARK REAL ESTATE BROKERAGE L.L.C",
+    "phone": "+971503314491",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "Urdu",
+      "Tagalog",
+      "Bulgarian",
+      "Serbian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Stylish 1-Bedroom Apartment | Marina Bay Central 1\n\nExperience modern waterfront living in this elegant 1-bedroom apartment located in Marina Bay Central 1. Thoughtfully designed with a spacious layout, this unit offers a bright open-plan living and dining area, complemented by large windows that invite natural light and showcase stunning Marina views.\n\nThe bedroom is generously sized with built-in wardrobes, while the contemporary kitchen comes fully equipped with high-quality finishes and ample storage. Perfect for professionals or couples, this apartment combines comfort, style, and convenience in one of the most sought-after locations.\n\nResidents enjoy access to premium amenities including a fully equipped gym, swimming pool, and 24-hour security. Ideally situated, the property is just minutes away from dining, retail outlets, and key transport links.\n\nKey Features:\n\n1 Spacious Bedroom\nModern Open Kitchen\nBright Living & Dining Area\nBuilt-in Wardrobes\nHigh-Quality Finishes\nAccess to Premium Amenities\nPrime Marina Location\n\nA perfect choice for those seeking luxury and convenience in the heart of the city.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/68507a50-31df-49d8-88a5-a388155c6367/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/e424ce06-6060-4bd4-a8e6-daba1f06bf06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/300c9bd7-a441-4a33-9e8d-4d29f9f08577/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/9f7d20c6-8fdb-4d91-ac12-6ff414e29f18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/03f74401-1d00-49a5-b92f-13643b90b52c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/928e51cd-8f86-4655-a9e7-1961183b7f0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/3d720628-623b-4be6-a02a-d63b8898049a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/6de0287e-c130-4305-829d-649b14cdc866/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/570009e6-98af-4555-8385-10a9ec6dcd93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21BWRQAXE17Z9QQ432SBXP63C0/5c093a05-4477-4b96-acee-854d789dfc71/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NPP-05052601-JN",
+    "listed_days_ago": 35,
+    "broker_license": "62901",
+    "agency_license": "1199702",
+    "zone_name": "Bay Central",
+    "dld_permit": "7155343180",
+    "rera_authority": "NELSONPARK REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wy51wye61kim7z9wuipxu4n59fm9xpopgnzzgondzyvrvvtra"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -23.95,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

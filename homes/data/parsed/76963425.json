@@ -1,0 +1,89 @@
+{
+  "listing_id": "76963425",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-barsha-heights-tecom-al-asmawi-building-76963425.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Al Asmawi Building",
+  "community": "Barsha Heights (Tecom)",
+  "sub_area": "Barsha Heights (Tecom)",
+  "address_full": "Al Asmawi Building, Barsha Heights (Tecom), Dubai",
+  "coordinates": {
+    "lat": 25.093582153320312,
+    "lng": 55.177337646484375
+  },
+  "price_aed_yearly": 69990,
+  "price_aed_monthly": 5832.5,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 864,
+  "size_m2": 80.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-04-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rashid  Mahmood",
+    "agency": "Patriot Pro Real Estate LLC",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Rental Amount start from\nRent 69,990/-\nSpacious 1 Bedroom\nLocation: - Tecom\n 2 bathroom\nBuilt-in cabinets\nWith balcony\nclosed fully fitted kitchen\nSpacious living room\nWalking distance to Metro Station\nChiller Free\nFamily Building\nVacant\n\n4 Cheques maximum\nSecurity deposit 5%-\nAdmin Fee and Ejari\nRequirement submission is mandatory for approval; booking will proceed upon approval.\n5 percent Commission\n\nNOT ALLOWED FOR: Sharing, Partitioning, or Short-Term Rental.\nSubmission of required documents is mandatory for approval.\n\nPets allowed\n\nGym and Fitness Facilities\nFeatures a state-of-the-art gymnasium\nOutdoor swimming pool.\n\nLifestyle Amenities\nResidents can enjoy a children’s play area\nLandscaped gardens.\n\nConcierge and Guest Services\nSpacious lobby, providing welcoming concierge and guest services.\n\nPublic transportation nearby includes\nBuses, the metro, and taxis\nDubai Internet City Metro Station is just a 4-minute drive from the building\n\nPopular restaurants nearby (multiple restaurants within walking distance.\nNear supermarkets\nNear schools and nurseries\n\nNearby landmarks include:\nAl Barsha Pond Park\nMall of the Emirates\nSkydive Dubai",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/69015cb2-6d51-4598-b868-bfecff3a8c6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/e67d96d1-a976-46cb-9b8c-bf311225a127/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/d510be1f-c3da-47fe-8409-2a27f78d5ce0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/c4262499-c215-4d33-85a5-8a38064317e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/77abbf57-40bf-487c-9805-46a52c63ca9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/15e1c767-ee0b-4679-96cc-e56442bb9bd6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5ZR4Q484NEGNVAM6PW0BQV6JGC/56a69848-03ff-494a-a6b7-6e8e4fb127a6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5ZR4Q484NEGNVAM6PW0BQV6JGC",
+    "listed_days_ago": 57,
+    "broker_license": "81797",
+    "agency_license": "1237836",
+    "zone_name": "Al Asmawi Building",
+    "dld_permit": "7131748500",
+    "rera_authority": "PATRIOT PRO REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7xr87da4nxqf2y1suwe3mvfhrhveeztd2rbzjbehaeimtytda"
+  },
+  "market_data": {
+    "price_vs_average_pct": -18.9,
+    "size_vs_average_pct": 0.58,
+    "area_average_rent": 86306,
+    "area_average_size_sqft": 859
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

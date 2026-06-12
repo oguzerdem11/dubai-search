@@ -1,0 +1,18 @@
+{
+  "lat": 25.19356,
+  "lng": 55.26353,
+  "building_name": "Falcon Tower",
+  "community": "Business Bay",
+  "driving_km": 24.39,
+  "driving_min": 24.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 22.97,
+  "walking_min": 305,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.88,
+  "marina_driving_min": 20.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.76,
+  "marina_walking_min": 289,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

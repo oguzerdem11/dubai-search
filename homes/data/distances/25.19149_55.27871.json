@@ -1,0 +1,18 @@
+{
+  "lat": 25.19149,
+  "lng": 55.27871,
+  "building_name": "Yansoon 8",
+  "community": "Downtown Dubai",
+  "driving_km": 27.04,
+  "driving_min": 26.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.55,
+  "walking_min": 327,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.53,
+  "marina_driving_min": 21.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.35,
+  "marina_walking_min": 311,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "84907275",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-binghatti-onyx-84907275.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Binghatti Onyx",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Binghatti Onyx, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.061687469482422,
+    "lng": 55.198795318603516
+  },
+  "price_aed_yearly": 69000,
+  "price_aed_monthly": 5750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 694,
+  "size_m2": 64.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Faizan Ahmed",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate pleasure to offer this 1 Bedroom Apartment in Bingahtti Onyx, JVC.\n\nBinghatti Onyx at JVC, Dubai is a premium class new development with brilliant apartments, featuring one-of-a-kind lifestyles that present exclusive access to top-rated shopping and dining destinations. These stylishly designed apartments ensure a peak of perfection in lifestyle, where your loved ones will enjoy the most enhanced standard of life. \n\nPROPERTY DETAILS:\n\n- 1 Bedroom\n- 2 Bathrooms\n- Built in Wardrobe\n- Balcony\n- Shared Pool\n- Shared Gym\n- Covered Parking\n\nContact Us: Mr. Faizan- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/94cd4648-c991-471b-8cdd-b994325e540f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/1332d9c5-6852-4b55-9e5b-915cc296c9f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/59be3554-a5f1-46e3-81e6-a541e0be6f6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/756edf9a-fd1f-4a7c-83ed-64a3f012ad6a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/d7451e9e-6937-4828-976b-5046ad75a81e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/352a359c-b336-4642-b73b-9dde724b55bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/60136506-e675-4608-b756-568bad088e9b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/1e53087b-be65-4878-94b8-3223629d18ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/234XEC5CSSFAMNE26TDEVSHPZG/ee6ddd13-b590-4d40-9fb8-0dedc04aaadf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "234XEC5CSSFAMNE26TDEVSHPZG",
+    "listed_days_ago": 38,
+    "broker_license": "67410",
+    "agency_license": "1026605",
+    "zone_name": "Binghatti Onyx",
+    "dld_permit": "71495824260",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pltvdr2gmfjhmm7bdnjadcpjo8zm2id5zmfqpiskkpsybqojl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.88,
+    "size_vs_average_pct": -15.57,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

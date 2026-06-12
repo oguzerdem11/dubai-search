@@ -1,0 +1,18 @@
+{
+  "lat": 25.07992,
+  "lng": 55.13412,
+  "building_name": "High Floor | Beach Access | Fully Furnished",
+  "community": "La Vie",
+  "driving_km": 5.75,
+  "driving_min": 8.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.72,
+  "walking_min": 36,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.48,
+  "marina_driving_min": 9.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.43,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

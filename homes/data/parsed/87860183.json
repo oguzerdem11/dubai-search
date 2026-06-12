@@ -1,0 +1,86 @@
+{
+  "listing_id": "87860183",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/townhouse-for-rent-dubai-dubai-land-rukan-rukan-1-87860183.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Rukan 1",
+  "community": "Dubai Land",
+  "sub_area": "Rukan",
+  "address_full": "Rukan 1, Rukan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.041959762573242,
+    "lng": 55.289459228515625
+  },
+  "price_aed_yearly": 95000,
+  "price_aed_monthly": 7916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 891,
+  "size_m2": 82.78,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "RAHID SALIM",
+    "agency": "Riva Maison Real Estate Brokerage L.L.C",
+    "phone": "+971523303756",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Experience modern living in this stylish loft-style townhouse located in the vibrant Rukan Community. Positioned on a premium corner plot, this beautifully designed 1-bedroom home offers enhanced privacy, abundant natural light, and a spacious open-plan layout perfect for comfortable everyday living.\n\nSpread across 891 sq. ft., the property features contemporary interiors, double-height ceilings, and a bright loft design that creates a unique and elegant atmosphere. Conveniently located within walking distance to the swimming pool and gym, and close to the main entrance gate for easy access, this home is ideal for professionals, couples, or small families seeking a peaceful community lifestyle.\n\nProperty Highlights:\n• 1 Bedroom Loft-Style Townhouse\n• Premium Corner Unit\n• Size: 891 sq. ft.\n• Bright & Spacious Layout\n• Modern Finishes & Contemporary Design\n• Walking Distance to Pool & Gym\n• Close to Main Entrance\n• Quiet & Family-Friendly Community\n\nAnnual Rent: AED 95,000",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/310cb230-60ec-4c62-802f-2a3887ab3551/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/e9748bc7-65f7-4a99-b3aa-721ec7897307/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/d113e78e-de1c-459e-bd74-ca44563213d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/db1e4339-d030-4f9b-adc2-ec91c0cfc626/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/229b34c6-a3f9-4d83-9936-125a9c117bfb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/58361fc2-1aeb-4bcf-bd63-2ceb3893bf61/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/b5ac9cb7-98a9-49e5-8509-3f185e1a1519/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/08c1deb2-ac9b-4ac6-a7e3-510b7036a5b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXAY841ZMHNZXTJKP37T215SBR/14869997-f814-465d-8454-b8edaa9e6e4c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RM130",
+    "listed_days_ago": 31,
+    "broker_license": "68641",
+    "agency_license": "1270127",
+    "zone_name": "Rukan 1",
+    "dld_permit": "65324029675",
+    "rera_authority": "RIVA MAISON REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2hpjadcch88y1gvbzihr7dqsf5cu6zcjfnxtfajlnbofmdqsu"
+  },
+  "market_data": {
+    "price_vs_average_pct": 15.39,
+    "size_vs_average_pct": 21.39,
+    "area_average_rent": 82328,
+    "area_average_size_sqft": 734
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

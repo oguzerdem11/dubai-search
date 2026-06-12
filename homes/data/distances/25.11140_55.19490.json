@@ -1,0 +1,18 @@
+{
+  "lat": 25.1114,
+  "lng": 55.1949,
+  "building_name": "Trio Building",
+  "community": "Al Barsha",
+  "driving_km": 12.96,
+  "driving_min": 17.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 10.6,
+  "walking_min": 141,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.45,
+  "marina_driving_min": 12.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.4,
+  "marina_walking_min": 125,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

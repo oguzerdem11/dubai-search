@@ -1,0 +1,18 @@
+{
+  "lat": 25.04631,
+  "lng": 55.24414,
+  "building_name": "Foxhill 5",
+  "community": "Motor City",
+  "driving_km": 16.82,
+  "driving_min": 18.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 486.43,
+  "walking_min": 6685,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 16.58,
+  "marina_driving_min": 20.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 485.23,
+  "marina_walking_min": 6669,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

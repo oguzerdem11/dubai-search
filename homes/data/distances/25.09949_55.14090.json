@@ -1,0 +1,18 @@
+{
+  "lat": 25.09949,
+  "lng": 55.1409,
+  "building_name": "Beach Mansion Tower 2",
+  "community": "Dubai Harbour",
+  "driving_km": 9.1,
+  "driving_min": 12.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 5.04,
+  "walking_min": 67,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.59,
+  "marina_driving_min": 8.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 3.84,
+  "marina_walking_min": 51,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

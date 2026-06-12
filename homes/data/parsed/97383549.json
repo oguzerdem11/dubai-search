@@ -1,0 +1,91 @@
+{
+  "listing_id": "97383549",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-a-lakeside-residence-97383549.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Lakeside Residence",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster A",
+  "address_full": "Lakeside Residence, JLT Cluster A, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06635856628418,
+    "lng": 55.138145446777344
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 801,
+  "size_m2": 74.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Faizan Ahmed",
+    "agency": "GRIFFIN PROPERTIES",
+    "phone": "+971527606919",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for Rent in Lakeside Residence, JLT Dubai\n\nExperience comfortable urban living in this beautifully upgraded 1-bedroom apartment located in the sought-after Lakeside Residence. Offering a spacious layout, premium furnishings, and modern finishes, this vacant unit is ready for immediate occupancy.\n\nProperty Details:\n\n1 Bedroom\n2 Bathrooms\nFully Furnished\nFully Upgraded\nVacant Unit\nSize: 800.73 Sq. Ft. | 74.39 Sq. M.\nRental Price: AED 90,000/- per year\n\nProperty Features:\n\nSpacious and bright living and dining area\nFully upgraded interiors with modern finishes\nElegant bedroom with built-in wardrobes\nContemporary bathrooms with quality fittings\nFully equipped kitchen with ample storage\nLarge windows allowing natural light throughout\nHigh-quality furnishings and tasteful décor\nWell-maintained and move-in ready\nDedicated parking space\n24/7 security and concierge services\n\nBuilding Amenities: \n\nSwimming pool\nFully equipped gymnasium\nSauna and steam rooms\nChildren's play area\nHigh-speed elevators\nCovered parking\nRetail outlets and supermarkets nearby\nPet-friendly community\n\nFor more details and schedule viewing of the Apartment, \nplease contact: FAIZAN AHMED",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/976b4638-4c00-4449-b5ea-d923bc9758c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/558d83bf-1d3a-483c-a7aa-8a7d9aeede62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/8785726b-814b-4ff7-b7ec-cc1473a0dec9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/b62ff8b4-c60b-4043-974c-faebfc63beaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/44b997a1-5c6c-4085-89eb-3722e639afaa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/50d54c72-c726-4bbe-a3fc-41b50c60ed65/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/7eb895a2-2851-4a49-968e-551fe54ca9cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/f70958c2-93f4-4b25-8146-14c45008bd08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/adaca2ba-98b8-492d-8ec2-113391994621/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6BN4KJQKKACWWHTTJTAS80GEZ4/073020c0-6274-4249-8d21-038fc4ccba59/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "griffin-2665002503",
+    "listed_days_ago": 9,
+    "broker_license": "46218",
+    "agency_license": "1077013",
+    "zone_name": "Lakeside Residence",
+    "dld_permit": "7127338400",
+    "rera_authority": "GRIFFIN PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=l4sau8dfzqptq4yfppez1kpt449rfrvwdc9yhhtnbabzvsiob"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.09,
+    "size_vs_average_pct": -6.97,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

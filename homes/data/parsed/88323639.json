@@ -1,0 +1,88 @@
+{
+  "listing_id": "88323639",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vezul-residence-88323639.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Vezul Residence",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Vezul Residence, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17984962463379,
+    "lng": 55.27721405029297
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 901,
+  "size_m2": 83.71,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Shory",
+    "agency": "Osac Properties L.L.C",
+    "phone": "+971582156397",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "OSAC Properties pleased to present this bright one-bedroom apartment in VEZUL Residence, Business Bay. Spanning a generous 901 sq. ft. , this unfurnished unit is a blank canvas ready for your personal style. The standout feature is the incredible view, offering a direct look at the Burj Khalifa with partial views of the Dubai Canal as well. This is a fantastic opportunity to live in one of Dubai's most dynamic and well-connected districts, perfect for professionals and couples. \n\nProperty Details:\n- 1 Bedroom\n- 2 Bathrooms\n- Unfurnished\n- Burj Khalifa View\n- Partial Canal View\n- Built-in Wardrobes\n- Covered Parking\n\nBuilding Amenities:\n- Swimming Pool & Modern Gym\n- 24/7 Security & Concierge\n- Children's Play Area\n- Landscaped Podium Dec\n\nLocated moments from Downtown Dubai, the building offers easy access to local supermarkets, schools, and Sheikh Zayed Road.  \n\n____________________________________\nCompany name: OSAC Properties LLC\nAddress: Office 2507, Churchill Executive Tower Business Bay, Dubai, UAE\nPrimary email: sales@osacproperties.com\nCompany Profile: A real estate firm specializing in investment sales and renting of both commercial and residential properties.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/498e54cc-a404-4e4f-bd38-a6d16f6f8c5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/212b1aba-57d9-4f56-b19f-bb5328f6a9be/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/97df0879-a14e-43b2-bae0-dbb8d2995b76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/d1f425b8-6441-4789-a661-0482d84cc165/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/c1f6d2bd-9706-4861-9a03-28d66f706073/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/899355de-6744-4cfe-b42b-9778ed27d4fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/022ed00c-c7f7-4eda-96b7-578c1b4db497/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W1ZYRHN553P2FTABNFR804B1WW/0b602df1-fea5-4f61-b411-35a3972327eb/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "OSAC-R-018-SHRY",
+    "listed_days_ago": 30,
+    "broker_license": "71399",
+    "agency_license": "1181577",
+    "zone_name": "Vezul Residence",
+    "dld_permit": "71248239635",
+    "rera_authority": "OSAC PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=qsehuc419q7cywt8y7h50oe34xifsblkiigulyxewwiayhwab"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -1.85,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

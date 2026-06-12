@@ -1,0 +1,89 @@
+{
+  "listing_id": "98680822",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-studio-one-98680822.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "Studio One",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Studio One, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.068933486938477,
+    "lng": 55.128814697265625
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 591,
+  "size_m2": 54.91,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mia Engledew",
+    "agency": "betterhomes - Dubai Marina",
+    "phone": "+97144081000",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Betterhomes is proud to present this stunning fully furnished One apartment in Studio One, offering beautiful Marina views in the heart of Dubai Marina.\n\nThis beautifully designed apartment features a modern and efficient layout, contemporary interiors, and floor-to-ceiling windows that fill the space with natural light. Located in one of Dubai Marina’s most vibrant residential towers, the property offers residents a luxurious lifestyle with premium amenities and convenient access to the city’s best dining, retail, and leisure destinations.\n\nProperty Features:\n• Unfurnished\n• Bright open-plan living space\n• Modern kitchen with built-in appliances\n• Floor-to-ceiling windows\n• One allocated parking space\n\nStudio One offers residents a vibrant waterfront lifestyle in one of Dubai Marina’s most sought-after locations, with convenient access to Sheikh Zayed Road, Dubai Tram, Dubai Marina Mall, Jumeirah Beach Residence, and a wide range of dining and entertainment destinations.\n\nContact Mia, our area specialist from Betterhomes, today to arrange your viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/3fc843a4-5023-40a7-bf0c-4a7d8c9b67e4/1312x894.jpg?v=721cce1e019311a0281140e63e05a32d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/d02acb3a-c540-474f-99c9-e862145c65e0/1312x894.jpg?v=947fb736ee62982cbe84ba05d102231e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/9d995c5a-4e05-4a32-8cb9-e3f0aebf6452/1312x894.jpg?v=870efb96f677ad2912104bef43612cb0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/76a107b5-82e4-4488-b912-374eac470cf3/1312x894.jpg?v=cbbbd0d5ba9db44a0d782bb3d30e7856",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/18c9d2e0-4c22-4395-8165-c9b9b0a2541a/1312x894.jpg?v=52ab5dc7e7bd29a00f361ef00bd7599b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/b2698771-d821-4f39-baf6-2cccb4f23125/1312x894.jpg?v=328b2b6c4433113e5f2dbfaaacb8abc6",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/0a5e5192-2460-42ba-957c-34f523c49257/1312x894.jpg?v=1b5647c8c9daebe846af74ad12d53d34",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/125acf76-6ce4-4091-b2fe-b27eaac0e134/1312x894.jpg?v=677c4e480cfcf40aeb3579a73a93d5ae",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/4a8c5190-f110-4939-8209-84760f97b54f/1312x894.jpg?v=e7b8f2fa3b0d486d7291209ae1c312cf",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6TTX2FPYPVD3DWFY5T0SYG5DBG/eccf49ac-e103-441a-8123-6c05a3a67db4/1312x894.jpg?v=7d0cb72d977cfbd07cf3fdd8f9ca5449"
+  ],
+  "regulatory": {
+    "reference": "BH-R-229953",
+    "listed_days_ago": 6,
+    "broker_license": "90733",
+    "agency_license": "223306",
+    "zone_name": "Studio One",
+    "dld_permit": "7135723866",
+    "rera_authority": "BETTER HOMES (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5gl1kaqyvvwedrp9xktexv99540qss49z0tueslxnzagrucut"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.09,
+    "size_vs_average_pct": -31.28,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

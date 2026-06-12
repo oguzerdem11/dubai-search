@@ -1,0 +1,89 @@
+{
+  "listing_id": "88297365",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-canal-bay-88297365.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Canal Bay",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Canal Bay, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181777954101562,
+    "lng": 55.276710510253906
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1228,
+  "size_m2": 114.08,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Michael Anthony Howie",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Michael Howie at White & Co Real Estate presents this unfurnished 2-bedroom apartment in Canal Bay, Business Bay. Spanning 1,228 sqft, this spacious unit offers a practical layout and is ideal for tenants seeking convenience and generous living space in a prime central location.\n\nProperty features:\n\n- 2 bedroom\n- 2 bathrooms\n- 1228 sqft\n- furnished\n- spacious living and dining area\n- closed kitchen\n- built-in wardrobes\n- floor-to-ceiling windows\n- allocated parking\n- ready to move in\n- canal view\n\nBuilding amenities:\n\n- swimming pool\n- fully equipped gym\n- 24/7 security\n- direct access to Sheikh Zayed Road\n- covered parking\n- concierge service\n\nBusiness Bay highlights:\nBusiness Bay is a vibrant mixed-use community located along the Dubai Canal, offering easy access to Downtown Dubai, Sheikh Zayed Road, and a wide range of dining, retail, and lifestyle options.\n\nFor more information or to arrange a viewing, contact:\nMichael Howie \nWhite & Co Real Estate",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/29684eca-9e42-4521-9286-58cef2521052/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/ec56a2a4-96ae-4797-ab11-73b2051a89eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/58f70b83-51f1-4a88-ab46-605e2020d4e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/cf3eac38-b5dc-429e-9d0f-a11a02295d22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/f4d80ea4-d211-4036-b818-e2e63466f6f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/aed61a2c-0de7-4404-a28d-5f75c6cb2f22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/5fe2114a-b6c8-4157-b361-1c6c6a7d96cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/68956f3a-1540-4ca8-8ce4-8674c8664db4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/305416d7-b3ac-49be-ae72-defb2854e369/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FQSZFSTPS8PY3RR3N57EF6SQQM/fd1fadce-b398-4615-bd4e-23f1819d468a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-213084",
+    "listed_days_ago": 30,
+    "broker_license": "96996",
+    "agency_license": "923264",
+    "zone_name": "Canal Bay",
+    "dld_permit": "71577383036",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=or28z7gv3zmkqymqaw1v7nxtnar90ycjdps9hxhqwzysdurbz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.29,
+    "size_vs_average_pct": -9.97,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

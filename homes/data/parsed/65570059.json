@@ -1,0 +1,85 @@
+{
+  "listing_id": "65570059",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-vida-residences-dubai-mall-vida-dubai-mall-tower-2-65570059.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Vida Dubai Mall Tower 2",
+  "community": "Downtown Dubai",
+  "sub_area": "Vida Residences Dubai Mall",
+  "address_full": "Vida Dubai Mall Tower 2, Vida Residences Dubai Mall, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.196439743041992,
+    "lng": 55.28358840942383
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 780,
+  "size_m2": 72.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saad Zafar",
+    "agency": "BLUE VENTURES REAL ESTATE L.L.C",
+    "phone": "+971523820745",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Living in the heart of Dubai means having the city's pulse at your doorstep, and this apartment in Vida Dubai Mall Tower 2 delivers exactly that. Positioned in the iconic Downtown Dubai area, you're minutes from Burj Khalifa, Dubai Mall, and the mesmerizing Dubai Fountain. This chic one-bedroom, two-bathroom apartment spans 780 sqft of sleek, modern design. The open-plan living and dining area flows effortlessly into a well-appointed kitchen adorned with top-tier appliances, making everyday living both stylish and functional. Natural light floods through expansive windows, highlighting the contemporary built-in wardrobes and creating an inviting atmosphere perfect for both relaxation and entertaining. The private balcony offers a serene retreat where you can unwind with a cup of coffee or watch the city lights come alive. The building itself is a testament to thoughtful design and luxury. Residents enjoy access to a pristine outdoor swimming pool where you can lounge on sunny days, complemented by a state-of-the-art fitness center for maintaining your wellness routine. Security and concierge services ensure peace of mind, while the elegant lobby sets a tone of sophistication as you come and go. Every detail, from covered parking to the building's seamless integration with Downtown's offerings, enhances your everyday experience. Downtown Dubai is more than a location—it's a vibrant, holistic community buzzing with activity. At 150,000 AED per year, this furnished gem represents exceptional value in one of Dubai's most coveted addresses. With its unbeatable location, premium amenities, and move-in-ready condition, it's an ideal opportunity to embrace a life of luxury and convenience. Don't miss your chance to call Downtown Dubai home—schedule a viewing today and experience the extraordinary lifestyle this apartment offers.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XZGCEKWMYDK0DQ5J5DM6S41HRR/75afc344-a708-4128-9926-9fba39316eeb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XZGCEKWMYDK0DQ5J5DM6S41HRR/1c18a017-725a-449c-abe5-9fc630ad826a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XZGCEKWMYDK0DQ5J5DM6S41HRR/2bea810e-eb37-40cb-be82-d0640c856238/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XZGCEKWMYDK0DQ5J5DM6S41HRR/143c7465-5786-406e-8643-e7e65317a97b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XZGCEKWMYDK0DQ5J5DM6S41HRR/d2640e7a-ce05-4dff-af5f-5d652cc8162e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XZGCEKWMYDK0DQ5J5DM6S41HRR",
+    "listed_days_ago": 85,
+    "broker_license": "82386",
+    "agency_license": "1221913",
+    "zone_name": "Vida Dubai Mall Tower 2",
+    "dld_permit": "71100169357",
+    "rera_authority": "BLUE VENTURES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=e0dxygf3a14yrjnciih8ilj49e0vrzrmhmdwyynfbifekfsxy"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -12.95,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

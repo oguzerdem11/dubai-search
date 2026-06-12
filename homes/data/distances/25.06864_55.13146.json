@@ -1,0 +1,18 @@
+{
+  "lat": 25.06864,
+  "lng": 55.13146,
+  "building_name": "Luxurious 1BHK || Fully Furnished || Marina Lake View",
+  "community": "Marina Star",
+  "driving_km": 4.52,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.2,
+  "walking_min": 29,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.41,
+  "marina_driving_min": 10.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.4,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

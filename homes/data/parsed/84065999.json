@@ -1,0 +1,89 @@
+{
+  "listing_id": "84065999",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-liva-84065999.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Liva",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "Liva, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.004287719726562,
+    "lng": 55.285213470458984
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 483,
+  "size_m2": 44.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kunal Kukreja",
+    "agency": "Union Square House Real Estate",
+    "phone": "+97144589090",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Union Square House is happy to offer you this 1-bedroom apartment in Liva by Nshama, located in the vibrant, family-oriented community of Town Square Dubai.\n\nUnit Highlights:\n• 482.98 Sq. ft \n• 1Bedroom\n• 1Bathroom\n• Fitted Kitchen\n• Desser Views\n• Cozy, Light-Filled Living Room\n\nTown Square Dubai – Community Features:\nLive in one of Dubai’s most complete and family-focused communities, packed with top-tier amenities:\n• Town Square Park, Cycling & Jogging Tracks\n• Swimming Pools, Splash Pads, and Fitness Clubs\n• Basketball, Football, Tennis & Padel Courts\n• Skate Park, Carousel, and Kids Train\n• Dog Park & Pet Shops\n• Restaurants & Cafés, Retail Outlets, and Outdoor Cinema\n• BBQ Areas, Beauty Salons, Tailoring, and Laundry Shops\n• Clinics, Pharmacies, Supermarkets, Nurseries, and Mosques\n\nLocation Proximities:\n• 29 mins – Dubai Mall\n• 28 mins – Dubai International Airport (DXB)\n• 25 mins – Al Maktoum International Airport (DWC)\n• 24 mins – Burj Al Arab\n• 20 mins – Dubai Hills Mall\n• 20 mins – District 2020\n\nWhether you’re starting a new chapter as a family or looking for the perfect balance of home and work life, this apartment delivers a peaceful atmosphere, premium comfort, and flexible furnishing options—all in one of Dubai’s most vibrant emerging communities.\n\nContact us today to schedule a viewing and discover how this home can be tailored to your lifestyle. Let’s make Town Square your next home!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/8db311d4-a0ae-4060-9f65-b1af41b74f53/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/3e97da0d-f28e-4eb5-8758-80614828839e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/e86e0b45-638a-498a-87b9-59bbe62d281c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/cd5d3e08-243d-4a4b-a217-bd2d7da47176/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/1be1fc48-67e9-470d-87fb-f58e3132b67b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/3848c3c4-cb05-4faf-abd8-3381c42a3eb6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/0d083236-8dc4-4d91-bd79-68640eae3353/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9AVYPQY1SBTTY9MZD16MDSA8QR/9130d661-0b19-4241-80af-2e680b5e2023/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-4799-At3cr32",
+    "listed_days_ago": 40,
+    "broker_license": "48163",
+    "agency_license": "1379886",
+    "zone_name": "Liva",
+    "dld_permit": "71447773271",
+    "rera_authority": "UNION SQUARE HOUSE REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9pnji995m4vfukt9jizg053gla8y9aqemyiclcyeufmacjfnu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.97,
+    "size_vs_average_pct": -25.35,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

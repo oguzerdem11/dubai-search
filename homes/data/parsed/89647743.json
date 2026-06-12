@@ -1,0 +1,93 @@
+{
+  "listing_id": "89647743",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-the-sterling-the-sterling-east-89647743.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "The Sterling East",
+  "community": "Business Bay",
+  "sub_area": "The Sterling",
+  "address_full": "The Sterling East, The Sterling, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18962287902832,
+    "lng": 55.282711029052734
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 827,
+  "size_m2": 76.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Dana Gtili ",
+    "agency": "ShellGrow Holiday Homes L.L.C",
+    "phone": "+971501061650",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Ukrainian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "LIMITED SUMMER DEAL | EXCLUSIVE RATE FOR 3-MONTH STAY (UNTIL END OF AUGUST)\n\n\nEnjoy a stylish stay in this modern 1-bedroom apartment located in the heart of Business Bay, one of Dubai’s most sought-after areas.\n\nThe apartment features a bright and elegant interior with a cozy bedroom, a comfortable living area, a fully equipped kitchen, and a sleek bathroom with a walk-in shower. Large windows bring in plenty of natural light, creating a warm and relaxing atmosphere.\n\nStep out onto the private balcony and enjoy city views — perfect for your morning coffee or unwinding after a long day.\n\nGuests have full access to premium building amenities, including:\n– a large swimming pool\n– a fully equipped gym\n– relaxing lounge areas\n\nThe location is unbeatable — just minutes away from Downtown Dubai, Burj Khalifa, and Dubai Mall, with easy access to major roads and transport links.\n\nPerfect for both short stays and longer visits, whether you're traveling for leisure or business.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/f5ec7091-c3ce-499f-8ae8-3cdabf283683/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/356e39c4-383e-469c-b90e-0d71f9e48cc1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/2b5ab231-9f45-4ec8-a15b-9a559e16e562/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/b45cd6bf-cacb-4e59-9eda-c8c46086fcbb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/8405e4c8-e3fc-4410-9981-d8db41ec5e8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/872608cd-b882-4d58-b308-a019ee98287e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/414c7593-cbd1-4450-b453-3f4c4d91c405/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/4cae32ca-e131-4831-89c7-38186ef79c95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/e1607b35-7e0c-4bf8-b075-d948f0cc99f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/366d53f0-efda-493a-b60d-5a9417f3012e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/f6031c63-42b8-4f5f-8e30-95e7da27d985/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CD2MVC4J17ZXZ347D99292BQ1W/c20d2cd2-525e-4b71-bb52-ce334c3e93b5/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "shellgrow-sterling-3",
+    "listed_days_ago": 27,
+    "broker_license": "00",
+    "agency_license": "",
+    "zone_name": "The Sterling East",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.27,
+    "size_vs_average_pct": -9.52,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.06818,
+  "lng": 55.13323,
+  "building_name": "Furnished | Spacious Layout | Available Now",
+  "community": "Escan Marina Tower",
+  "driving_km": 6.05,
+  "driving_min": 8.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.13,
+  "walking_min": 28,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.34,
+  "marina_driving_min": 13.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.55,
+  "marina_walking_min": 21,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

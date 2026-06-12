@@ -1,0 +1,18 @@
+{
+  "lat": 25.04301,
+  "lng": 55.21502,
+  "building_name": "Olympic Park 3",
+  "community": "Dubai Sports City",
+  "driving_km": 15.49,
+  "driving_min": 17.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 486.39,
+  "walking_min": 6684,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.53,
+  "marina_driving_min": 19.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 485.19,
+  "marina_walking_min": 6668,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

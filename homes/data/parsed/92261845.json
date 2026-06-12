@@ -1,0 +1,91 @@
+{
+  "listing_id": "92261845",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-yacht-bay-92261845.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Yacht Bay",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Yacht Bay, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07135581970215,
+    "lng": 55.136878967285156
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 801,
+  "size_m2": 74.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Saqib",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Place Real Estate is delighted to offer this 1 BHK Apartment available for rent in the heart of Dubai Marina\n\nProperty Details:\n* Yacht bay Tower\n* 1 BHK apartment\n* Furnished\n* 2 Bathroom\n* BUA 801\n* NO Balcony\n* 1 Car Parking\n\nFacilities and Amenities:-\n* Gym Area\n* Steam Room\n* Pool Area\n* Jacuzzi\n* next to Metro station\n* next to Tram station\n* to JBR beach 7 min by walk\n* to Dubai Marina Mall 5 min by walk\n\nDon't miss this rare opportunity to reside in a home that offers unrivaled views and a lifestyle of unparalleled luxury and convenience.\n\n\nDubai Marina is great for walking! You can walk the full length of the marina via Dubai Marina Walk, a 7km footpath running beside the water, which is lined with dozens of cafés, restaurants and shops – perfect for grabbing a refreshing drink in the middle of your walk, or enjoying a leisurely coffee while you watch the water.\n\n(Available on WhatsApp) or email : saqibs124@gmail.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/cb518923-0083-4255-bbc0-3713a60d448f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/508323bf-f7b8-4df0-972a-68cbd478269c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/6d5fbbf7-9a27-47fe-9c0a-41196e2dd78e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/107ca450-efc8-4c45-a11c-b5cf234fea6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/d726629a-3e67-474e-8f34-133243478206/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/fc2a8ade-4491-4e07-bf1f-674dc765e377/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/ef1401ed-d80b-4722-927e-5f4b9c85fd6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8C1G7RGG8PAMT3ZD8ZAS5VA2V0/56cbc165-f371-42e0-a2df-78bd1ee05785/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SA-R-Yacht-1278",
+    "listed_days_ago": 21,
+    "broker_license": "57466",
+    "agency_license": "1085801",
+    "zone_name": "Yacht Bay",
+    "dld_permit": "7118585200",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tr0ts7kfmfzum5exkhs0who6ykfgt5d2qfeqbnttaopxovgou"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -6.43,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

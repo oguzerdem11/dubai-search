@@ -1,0 +1,87 @@
+{
+  "listing_id": "15832531",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-17-7-park-central-15832531.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "7 Park Central",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 17",
+  "address_full": "7 Park Central, District 17, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06056785583496,
+    "lng": 55.21822738647461
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 615,
+  "size_m2": 57.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ahamed Azeez",
+    "agency": "ROYAL ESTATES L.L.C",
+    "phone": "+971509306682",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Tamil"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Estates is pleased to offer this 1-bedroom apartment with thoughtfully designed premium interiors in JVC.\n\nProperty Features\n* 1 Bedroom\n* 2 Bathroom\n* Handover in January\n* Condition: Semi-Furnished with White Goods\n* High ceilings\n* Wide Plank White Oak Flooring\n* Oversize Windows\n* Marble Kitchen Countertops\n* Custom Cabinetry\n* Porcelain Bathroom Floor Tiles\n* Custom Vanities and Mirrors with Integrated Lighting\n\n\nAmenities:\n* Outdoor Movie Theatre\n* Kids + Adults Swimming Pool\n* Gym\n* Children’s Play Area\n* Dedicated Retail Level\n* Entertainment Zone\n\n\nWelcome to 7 Park Central, one of JVC’s most design-focused residential communities by Meteora Developers. This residence blends refined aesthetics with smart functionality, offering a modern lifestyle in the heart of one of Dubai’s most in-demand neighbourhoods. Surrounded by parks, retail, dining options, and moments from Circle Mall, the building delivers an elevated urban living experience with architecture that emphasizes natural light, spaciousness, and contemporary elegance. Its central location provides seamless connectivity to Al Khail Road, Hessa Street, and major city districts, making it ideal for professionals, couples, and investors seeking a stylish home in a vibrant, fast-growing community. A perfect balance of luxury, convenience, and everyday comfort.\n\nContact Royal Estates for more details.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KC8YTMFPTN446DJ4BKHP14H6/cb930ef9-a659-4613-93b8-e814c0cb9b02/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KC8YTMFPTN446DJ4BKHP14H6/93c6896f-2041-4dce-93a1-cc322ab55f9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KC8YTMFPTN446DJ4BKHP14H6/8d2f003f-9095-4f92-8ca6-2e4175167d5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KC8YTMFPTN446DJ4BKHP14H6/3449934b-3768-418f-a637-d01025241b8c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KC8YTMFPTN446DJ4BKHP14H6/fbcf8c1e-8e7a-4191-8e29-eb76a12cd1ef/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NEMA-BXA-PAR-R",
+    "listed_days_ago": 181,
+    "broker_license": "48433",
+    "agency_license": "1293171",
+    "zone_name": "7 Park Central",
+    "dld_permit": "71474961060",
+    "rera_authority": "ROYAL ESTATES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ynflhhthdx49z1ww9wm8h23m753g8ugaquhzoxylfoiwoautk"
+  },
+  "market_data": {
+    "price_vs_average_pct": 14.94,
+    "size_vs_average_pct": -25.18,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

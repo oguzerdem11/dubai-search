@@ -1,0 +1,87 @@
+{
+  "listing_id": "74233399",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-bahar-bahar-1-74233399.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Bahar 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Bahar",
+  "address_full": "Bahar 1, Bahar, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.077150344848633,
+    "lng": 55.13551330566406
+  },
+  "price_aed_yearly": 124999,
+  "price_aed_monthly": 10416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1374,
+  "size_m2": 127.65,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mari Dagundaridze",
+    "agency": "DDA Real Estate",
+    "phone": "+971509323748",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "DDA Real Estate proudly presents this beautiful 2-bedroom apartment in Bahar 1, Jumeirah Beach Residence, offering a perfect blend of modern design, comfort, and breathtaking sea views. Located in one of Dubai’s most lively waterfront communities, this residence provides an exceptional lifestyle just steps away from the beach, dining, and entertainment.\n\nProperty Features:\n\n2 Spacious Bedrooms with built-in wardrobes\n3 Modern Bathrooms\nFully furnished with stylish, high-quality interiors\nPrivate balcony with stunning sea views\nBright and spacious living and dining area\nCentral air conditioning for maximum comfort\n\nBuilding Amenities:\n\nShared swimming pool\nFully equipped gymnasium\n24/7 security and building maintenance\nEasy access to retail outlets and dining options\nNearby Locations\nDubai British School – approximately 1.5 km\nThe Walk, JBR – around 200 m\nDubai International Airport – approximately 35 km\n\nEnjoy a premium beachfront lifestyle in the vibrant community of Jumeirah Beach Residence, where residents are surrounded by the beach, world-class restaurants, shopping destinations, and leisure attractions.\n\nContact Us:\nFor more information or to arrange a private viewing, please contact DDA Real Estate today. Our team will be happy to assist you in finding your perfect home.\n\n*Muhammad Hassan Younas",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/cd029bb4-ead4-4bf7-a605-1ace36b92eaf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/1a983035-eaeb-4f2c-ada8-7b0c82e658ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/3ba8e5ed-5cc3-44f5-ae15-000d17ac3876/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/947957ce-fa6b-46eb-9f87-6cc92431db7c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/5ab12b7e-5e7d-4dc4-b548-5386b218c4dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/22ae2540-0622-49e0-87a0-85396788ddf0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/92cde74e-e63d-4c79-b52c-c5bb4dd111d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8R7EYP90QNWG2BAMJ8HGP8ND90/2e3869a6-4da7-4967-96e0-5fb1b150a4ae/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "8R7EYP90QNWG2BAMJ8HGP8ND90",
+    "listed_days_ago": 64,
+    "broker_license": "93199",
+    "agency_license": "1084263",
+    "zone_name": "Bahar 1",
+    "dld_permit": "7115610200",
+    "rera_authority": "D D A REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wgyyrgelmgzf6mhcys8px61euh86jddl8emkxtuxntwsjhuef"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.04,
+    "size_vs_average_pct": -6.08,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.06591,
+  "lng": 55.13817,
+  "building_name": "JLT | Laguna Tower | Full lake View | now 85k 1 chq.",
+  "community": "Laguna Movenpick Tower",
+  "driving_km": 3.92,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.51,
+  "walking_min": 20,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.5,
+  "marina_driving_min": 11.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.96,
+  "marina_walking_min": 26,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

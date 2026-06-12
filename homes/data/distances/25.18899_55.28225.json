@@ -1,0 +1,18 @@
+{
+  "lat": 25.18899,
+  "lng": 55.28225,
+  "building_name": "Chic 1-Bedroom in Sterling Tower, Downtown Stay",
+  "community": "The Sterling West",
+  "driving_km": 27.32,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.55,
+  "walking_min": 340,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.81,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.35,
+  "marina_walking_min": 324,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

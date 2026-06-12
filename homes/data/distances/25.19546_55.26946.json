@@ -1,0 +1,18 @@
+{
+  "lat": 25.19546,
+  "lng": 55.26946,
+  "building_name": "BLVD Heights Tower 2",
+  "community": "Downtown Dubai",
+  "driving_km": 25.22,
+  "driving_min": 25.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.83,
+  "walking_min": 317,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.71,
+  "marina_driving_min": 21.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.62,
+  "marina_walking_min": 301,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

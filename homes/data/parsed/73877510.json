@@ -1,0 +1,87 @@
+{
+  "listing_id": "73877510",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-oxford-212-73877510.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Oxford 212",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Oxford 212, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.067638397216797,
+    "lng": 55.206661224365234
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1203,
+  "size_m2": 111.76,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anna Sturm",
+    "agency": "GERMAN PARTNERS REAL ESTATE L.L.C",
+    "phone": "+971564010094",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "German Partners Real Estate proudly presents this 2 Bedroom Apartment in Oxford 212.\n\nFeatures:\n\nGround Floor \nCommunity View\nHigh Ceilings\nFully Luxury Furnished\nSpacious Living Room \nLarge Private Terrace \nFully Furnished\n\n2 bedrooms\n2 full bathrooms \nFully fitted kitchen\nLiving and Dining room\n1 Private Parking Space\n\n\nDiscover the epitome of luxury living. Located in the prestigious Oxford 212, this property offers a lifestyle of unparalleled sophistication.\nPrime Location:\nOxford 212 is situated in the heart of JVC you will have easy access to the citys cultural attractions and a wide array of dining and shopping options.\n\n\nReady for Immediate Move in.\nThis remarkable Property is ready for you to move in and start living the life you have always dreamed of.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/042bd737-9527-46ea-bef1-0d9790440773/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/b1e292dd-9117-4206-8429-3bc7fcd651ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/e33b24de-0af1-4349-ace3-da49c9c827fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/aeefd3df-9da7-4ac0-9a43-09390faa2c87/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/abe3f72d-d3dc-4b33-a2b7-a079e750ece4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/44bd4896-9f8d-4fa1-84a8-ac4ae0432606/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YJW74V2XZS951PTHG4SX000QCM/dc844c28-4f09-42fe-a4d0-7264a26d57b9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "YJW74V2XZS951PTHG4SX000QCM",
+    "listed_days_ago": 65,
+    "broker_license": "49198",
+    "agency_license": "1125965",
+    "zone_name": "Oxford 212",
+    "dld_permit": "71401266919",
+    "rera_authority": "GERMAN PARTNERS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=poyfioy6fl24uvjrvllfu1no5a76asuo1p6ymtzgkolmvdoiu"
+  },
+  "market_data": {
+    "price_vs_average_pct": 29.36,
+    "size_vs_average_pct": -10.29,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

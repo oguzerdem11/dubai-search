@@ -1,0 +1,90 @@
+{
+  "listing_id": "77386942",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-1-77386942.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Shams 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 1, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072572708129883,
+    "lng": 55.13100814819336
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1199,
+  "size_m2": 111.39,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sahil Kumar",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Huspy is delighted to present you with this 1 bedroom apartment in the sought-after Shams 1, Jumeirah Beach Residence. \n\nApartment Specs:\n- High floor with breathtaking sea and community views\n- 1 bedroom with walk-in closet\n- 2 modern bathrooms\n- Furnished and move-in ready\n- Spacious balcony perfect for relaxing or entertaining\n\nExperience coastal living at its finest in this stylish 1 bedroom apartment featuring an open-plan layout and high-quality finishes throughout. The living area is bathed in natural light, enhancing the warm ambiance of this magnificent home. The fully fitted kitchen is equipped with top-notch appliances, making cooking a delight. Enjoy a range of community amenities, including a shared swimming pool, gym, and children's play area, perfect for family living. \n\nSituated in JBR, this apartment offers direct access to the beach and is conveniently close to restaurants, shopping malls, and public transportation. Don’t miss this opportunity to reside in one of Dubai’s most vibrant communities. Contact Sahil Kumar today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/6dfcad40-ac24-4efa-9f1c-40ad86367c24/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/6ea08020-50e4-4dc7-8203-9fb3acf8cf23/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/b3da943a-da0c-44c9-83eb-4628d50a5302/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/f22fab9f-8172-4188-a5cc-f750f36bd6c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/75c6afa4-7116-4473-9c4f-1792faaf2641/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/0f4d5c74-c8ed-401f-b821-9c475739fd52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/d6efcf06-74aa-4d5e-9016-269d12ef0454/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/5e494a1b-535e-4c6c-b7c5-1ffd218ec97b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/T8VDJPR6Q80VGSXC7NRT9FJRN8/2cb6a254-9581-4e4b-b864-d0463d0534f8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-T8VDJPR6Q80VGSXC7NRT9FJRN8",
+    "listed_days_ago": 56,
+    "broker_license": "74084",
+    "agency_license": "584276",
+    "zone_name": "Shams 1",
+    "dld_permit": "7116057200",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ec50fmit8s39bwgqswljmg409nstzwq40lxzqnpbgbmkikzip"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.46,
+    "size_vs_average_pct": 4.44,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

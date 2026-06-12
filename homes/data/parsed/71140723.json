@@ -1,0 +1,90 @@
+{
+  "listing_id": "71140723",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-reva-residences-71140723.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Reva Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18700408935547,
+    "lng": 55.283016204833984
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 471,
+  "size_m2": 43.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anas Amin",
+    "agency": "TTF Real Estate LLC",
+    "phone": "+971504086868",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "TTF Real Estate are pleased to Present this One Bedroom Apartment in Reva Residences, Business Bay. \n\nDetails:\n\n1 Bedroom\n1 Bathroom\nBuilt-in Wardrobes\nElegant Lobby with 24-hour Reception and Concierge Desk\n1 Parking Included\nCanal View\n\n\nEmbrace luxury living in close proximity to the vibrant Burj neighborhood. On one side, experience the allure of the worlds largest mall, tallest tower, and captivating fountains. On the other, enjoy serene strolls through covered walkways and lush parks along the Dubai Canals banks. \n\nBusiness Bay, an upscale mixed-use community, embodies an urban concept with commercial, residential, hospitality, and leisure facilities. It harmoniously blends with green spaces, water features, lakes, and fountains. Situated next to the Burj area, Business Bay offers convenient access to iconic landmarks like the famous boulevard, shopping mall, dancing fountains, and the worlds tallest tower.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/b9e20c94-fa9c-44d0-b143-5b5d51484f12/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/828aa77b-599a-49f5-bed8-cd1ee0096201/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/0f67eee1-1d0a-4e8b-ac46-3a1a1b13acdc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/83d3382d-d385-40c5-833c-47bd90321688/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/0d697489-c2b6-45fa-9d2d-6f0afa2b32ec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/8d8c94cb-906f-4cb3-b6d4-114c9cb6aef6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/5bfe6f1f-6aea-4d3e-b68f-b721b2bfde2a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/6978d3cc-6c0c-4bc4-a647-3497d0ed3c8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/C07RNSS5ATTJC36TTH5KQZJFGG/1bdd34b3-3807-4d97-aad2-98d6f9a45fd4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ANA-REV-R-001608",
+    "listed_days_ago": 71,
+    "broker_license": "73537",
+    "agency_license": "1486319",
+    "zone_name": "Reva Residences",
+    "dld_permit": "71157143570",
+    "rera_authority": "T T F REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hmybz9k8ng8oqb93c7m81925542f428ev3wqolqquevlwkcqf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -48.69,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.11056,
+  "lng": 55.38303,
+  "building_name": "Al Hikma Residence",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 32.2,
+  "driving_min": 28.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 59.78,
+  "walking_min": 796,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 32.56,
+  "marina_driving_min": 31.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 58.57,
+  "marina_walking_min": 780,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

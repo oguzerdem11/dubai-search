@@ -1,0 +1,90 @@
+{
+  "listing_id": "15549383",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-land-rukan-rukan-tower-rukan-tower-b-15549383.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Rukan Tower B",
+  "community": "Dubai Land",
+  "sub_area": "Rukan Tower",
+  "address_full": "Rukan Tower B, Rukan Tower, Rukan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.044111251831055,
+    "lng": 55.28537368774414
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 480,
+  "size_m2": 44.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aram Naji",
+    "agency": "ELEMENTS HOMES REAL STATE L.L.C",
+    "phone": "+971543444460",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Swedish"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Rukan is a vibrant residential development by Reportage Properties, situated in Dubailand, one of Dubai’s fastest-growing districts. Rukan Tower B offers affordable, high-quality apartment living in a lush, amenity-rich environment. The community is ideal for those who value peaceful suburban living without sacrificing proximity to key city landmarks.\nApartment Highlights:\n-1 bedroom\n-Contemporary bathroom\n-Fully furnished with tasteful, modern décor\n-Open-plan kitchen equipped with essential appliances\n-Built-in wardrobes for ample storage\n-Allocated parking space\n-Total area: 486 sq. ft.\n-Bright interiors with large windows\n\nFeatures & Amenities:\n-24/7 security and CCTV monitoring\n-Shared swimming pool and well-equipped gym\n-Landscaped gardens and walking paths\n-Designated children's play area\n-Easy access to Emirates Road and Sheikh Mohammed Bin Zayed Road\n\nThis apartment is designed to offer a functional layout with plenty of natural light, making it a relaxing space to unwind. The calm surroundings of Rukan, combined with convenient urban access, make this an excellent option for residents seeking both comfort and connectivity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/4ed435f7-91f9-48b2-86b4-354a89a7aafc-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/4858b886-35f3-4852-8e16-a871a8aa927d-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/7580e79a-b81b-4c7c-ad08-8e2ffbf03ee0-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/4124f1a6-68e6-4b55-a1dd-e95381ecf4c0-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/27d534ae-804e-44d1-83fd-7435b35f0d26-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/973b4a80-2268-48ad-864d-705f00a78001-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/65a98a58-f482-4f37-a008-6a92d1efcde0-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/9ce928db-feba-4807-b63e-d7c5ab32b6e2-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99J3M0AVH5RGTP4Y92GNVGB/17f97e14-5fb2-414c-a9d0-d3825c6282c2-watermarked/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01K99J3M0AVH5RGTP4Y92GNVGB",
+    "listed_days_ago": 218,
+    "broker_license": "77803",
+    "agency_license": "1432384",
+    "zone_name": "Rukan Tower B",
+    "dld_permit": "7192412341",
+    "rera_authority": "ELEMENTS HOMES REAL STATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ynbm0tdqdqlzwepdc3jqmko3atn9ffbim9ptmdvauvmlggiaz"
+  },
+  "market_data": {
+    "price_vs_average_pct": 9.09,
+    "size_vs_average_pct": -36.68,
+    "area_average_rent": 59584,
+    "area_average_size_sqft": 758
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

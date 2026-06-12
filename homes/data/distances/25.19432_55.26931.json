@@ -1,0 +1,18 @@
+{
+  "lat": 25.19432,
+  "lng": 55.26931,
+  "building_name": "luxury living with High-Floor 2 BR Premium Apt & Burj Khalifa Views",
+  "community": "Burj Crown",
+  "driving_km": 25.14,
+  "driving_min": 25.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.71,
+  "walking_min": 315,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.63,
+  "marina_driving_min": 21.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.5,
+  "marina_walking_min": 299,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

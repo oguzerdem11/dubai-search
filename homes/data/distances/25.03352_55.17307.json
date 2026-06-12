@@ -1,0 +1,18 @@
+{
+  "lat": 25.03352,
+  "lng": 55.17307,
+  "building_name": "Park One",
+  "community": "Jumeirah Village Triangle",
+  "driving_km": 6.72,
+  "driving_min": 10.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.63,
+  "walking_min": 88,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 9.84,
+  "marina_driving_min": 15.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 8.29,
+  "marina_walking_min": 111,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

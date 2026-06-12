@@ -1,0 +1,18 @@
+{
+  "lat": 25.08017,
+  "lng": 55.15281,
+  "building_name": "Spacious 1BHK | Bills Included | Next To Metro station",
+  "community": "JLT Cluster X (Jumeirah Bay Towers)",
+  "driving_km": 5.75,
+  "driving_min": 8.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.57,
+  "walking_min": 34,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.49,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.01,
+  "marina_walking_min": 27,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

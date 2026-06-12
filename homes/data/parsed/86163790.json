@@ -1,0 +1,89 @@
+{
+  "listing_id": "86163790",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-motor-city-rabdan-building-86163790.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Rabdan Building",
+  "community": "Motor City",
+  "sub_area": "Motor City",
+  "address_full": "Rabdan Building, Motor City, Dubai",
+  "coordinates": {
+    "lat": 25.044570922851562,
+    "lng": 55.2280158996582
+  },
+  "price_aed_yearly": 73999,
+  "price_aed_monthly": 6166.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 776,
+  "size_m2": 72.09,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kalim Rafiq  Salam",
+    "agency": "fam Properties - Branch 3",
+    "phone": "+97143691700",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "1 Bedroom Apartment | Spacious Layout | Motor City   High floor \n\nDiscover comfortable living in Rabdan Building, Motor City   a vibrant, family friendly community known for its greenery and peaceful atmosphere.\n\nProperty Details:\n\n1 Bedroom\nSize: 775.65 sqft\nWell sized living and dining area\nOpen / semi open kitchen (depending on unit)\nBuilt in wardrobes\nBright unit with natural light\n\nCommunity Features:\n\nSwimming pool\nFully equipped gym\n24/7 security\nCovered parking\nWalking distance to shops, cafes & restaurants\n\nLocation Highlights:\n\nEasy access to Hessa Street & Sheikh Mohammed Bin Zayed Road\nClose to schools and supermarkets\nQuiet, well maintained neighborhood\n\nCompetitive price   great for end users and investors",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/fe7ce1de-e86b-45fd-92ff-ec746ed6fe6c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/136a31d7-a299-4137-b804-0846aabcc30c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/af0ef586-70cc-466d-b14b-c58fac4ba20f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/48b51060-633d-4f84-925b-a4ecb639f96b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/08f3a556-2642-422d-be21-087c5d23bb07/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/eb7e328a-4f57-491b-95c0-c459dfaa6e92/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/bbb4ff21-5404-4b08-91d5-5819ffb59acc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/6b0e27c9-1dba-49f3-992d-1610ff4aa238/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/b99b91c3-ef70-4281-ae2b-2f89ab874f11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WQAHQ7XKKEDGTK8GV74H735Y14/ad84332f-41b7-4d57-b523-27f2a62debb6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-May-Seven-Twenty-Six-AR-166180",
+    "listed_days_ago": 35,
+    "broker_license": "94436",
+    "agency_license": "718828",
+    "zone_name": "Rabdan Building",
+    "dld_permit": "71299475433",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=s3zo6wy7pfdh1rvw7wvcsr1s6dr3ki9u7usfxikqbzxkozdko"
+  },
+  "market_data": {
+    "price_vs_average_pct": -8.68,
+    "size_vs_average_pct": -29.96,
+    "area_average_rent": 81031,
+    "area_average_size_sqft": 1108
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

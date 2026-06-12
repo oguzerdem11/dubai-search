@@ -1,0 +1,18 @@
+{
+  "lat": 25.01686,
+  "lng": 55.25401,
+  "building_name": "Loreto 3 B",
+  "community": "Damac Hills",
+  "driving_km": 19.45,
+  "driving_min": 21.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.04,
+  "walking_min": 6666,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 19.5,
+  "marina_driving_min": 23.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 483.84,
+  "marina_walking_min": 6650,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

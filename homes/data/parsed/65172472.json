@@ -1,0 +1,91 @@
+{
+  "listing_id": "65172472",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-executive-bay-executive-bay-a-65172472.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Executive Bay A",
+  "community": "Business Bay",
+  "sub_area": "Executive Bay",
+  "address_full": "Executive Bay A, Executive Bay, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17858123779297,
+    "lng": 55.266239166259766
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1116,
+  "size_m2": 103.68,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hussein Termos",
+    "agency": "Aile Properties L.L.C",
+    "phone": "+971505401340",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Aile Properties proudly offers this elegant semi furnished 2-bedroom apartment in Executive Bay Tower A, featuring high-quality finishes and a ready-to-move-in setup, perfectly located in the heart of Business Bay\n\nProperty Details:\n2 bedroom with modern furniture\n2 Bathrooms\nOpen-plan and fully fitted with appliances\nBuilt-in wardrobes for ample space\nWith Private Balcony\n1 dedicated parking space\n\nBuilding Amenities:\nResidents of Executive Bay Tower A enjoy access to premium facilities:\nState-of-the-art Gymnasium and Shared Swimming Pool\nLuxurious Sauna for relaxation\nSecure Kids' Play Area\n24-hour Security, CCTV, and professional Reception Area\nOn-site Supermarket and retail shops for daily convenience\n\nPrime Location Connectivity:\n10 Minutes: Dubai Mall & Burj Khalifa\n18 Minutes: Burj Al Arab\n20 Minutes: Palm Jumeirah\n23 Minutes: The Walk JBR",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/ebef6289-00cc-4712-910a-f72cd19d98df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/e96a69f9-3fb8-451a-9ead-5053b6515a0b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/3da7a925-46dc-4fee-bc2f-e68ed45b54f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/f7d15417-2822-4279-ab67-27cde65dec95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/20c2831b-095e-432d-9604-252aaf15ee52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/e7704730-cee0-4b4f-ad6f-c3436fb06e52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/d11b3551-dbc2-4d52-baa2-9a64998ca275/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/934e0a5a-8bfb-42ef-8cf4-b7978cc40bdc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/67dc73c4-a9de-456b-92e8-dda440777853/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/e41dc99e-14a7-4cdc-94d1-4eea309c51c6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B77XRH8YM467FGGKGMMBW0040/7677e202-c655-4925-a962-adb160939f05/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1011201608814",
+    "listed_days_ago": 86,
+    "broker_license": "42918",
+    "agency_license": "1359065",
+    "zone_name": "Executive Bay A",
+    "dld_permit": "7112956014",
+    "rera_authority": "AILE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dltn15yjpvgx28lukxt13uj5op9hrezntndjakyuxjwbfdhrw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.12,
+    "size_vs_average_pct": -18.18,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "listing_id": "79431032",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-2-79431032.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Marina Diamond 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 2, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.069473266601562,
+    "lng": 55.13477325439453
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 589,
+  "size_m2": 54.72,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this Ready to Move, 1 Bedroom apartment in Marina Diamond 2, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedroom Apartment\n1 Bathroom\nFully-Furnished\nWith Balcony\nSheikh Zayed Road Open View\nChiller Free\nWell Kept and Excellent Condition Apartment\n\n\n\nFACILITIES AND AMENITIES:\n\n24 Hour Security and Concierge\nRooftop Swimming Pool\nGymnasium\nHigh Speed Elevators\nRetail Outlets\nIndulgent Restaurant\n\n\nPROJECT HIGHLIGHTS:\nOne of the earliest real estate ventures in Dubai Marina, which is a significant landmark and an integral part of the city's history, is Marina Diamond. It has six buildings and 1300 completed flats, including studios, one- and two-bedroom homes that have been turned over to their respective owners. One of those residences is Marina Diamond 2.\n\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXA8TPDRV9ZBZM2S4GE51W0BC8/93085323-cac2-49fc-8b88-316d52efa967/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXA8TPDRV9ZBZM2S4GE51W0BC8/7d793289-fb1b-4b2f-95a7-c40366ac008a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXA8TPDRV9ZBZM2S4GE51W0BC8/c8b6a696-75de-4fb1-9ffc-27bbc4420689/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXA8TPDRV9ZBZM2S4GE51W0BC8/e070678b-f76d-413c-bbe4-37cb184d0787/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RXA8TPDRV9ZBZM2S4GE51W0BC8/1eddb465-e06a-4682-9c41-3a35edcd4bf1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RXA8TPDRV9ZBZM2S4GE51W0BC8",
+    "listed_days_ago": 51,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Marina Diamond 2",
+    "dld_permit": "7116341100",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=z6ty4s0b0g8077p1pjyczn97cxd6jhq6qgdjxgcxqktphxmjc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -31.19,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

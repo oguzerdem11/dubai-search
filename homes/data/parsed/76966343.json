@@ -1,0 +1,89 @@
+{
+  "listing_id": "76966343",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-76966343.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1329,
+  "size_m2": 123.47,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Neha Mandhyan",
+    "agency": "ONE STOP REALTY REAL ESTATE",
+    "phone": "+971556016489",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "One Stop Realty Real Estate is pleased to offer this fantastic and spacious 2-bedroom apartment in Elite Residence.\n\nProperty Features\n\n 2 Bedrooms\n 3 Bathrooms\n Unfurnished\n Bright  Spacious Layout\n Balcony\n 1 Allocated Parking Space\n\nThis well-maintained apartment offers a comfortable living space with a functional layout, ideal for families. The unit features a bright living and dining area, generously sized bedrooms, and a balcony to enjoy open views.\n\nTo schedule a viewing or for further details, contact NEHA MANDHYAN PRAKASH\nBRN-69373\n\nCompany Name One Stop Realty Real Estate\nRERA ORN 28231\nAddress Office- 3821, 38th Floor,\nBarsha Heights - Tecom, P. O. Box 31003. \n\nOur main motto is to help you Make Your Dream Home A Reality. \n\nWe are passionate about maintaining strong, long-lasting relationships with our clients and promise impeccable service standards and professionalism. We offer our clients personalized and expert property advice with our team of trained and certified real estate consultants and valuable up-to-date market data and trends. As a result, we successfully manage several properties and maintain a constant stream of repeat and referral business from our clients.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/a49d2094-0f8a-4b89-99d5-7701fc5780b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/b8490269-35e1-4c49-83b0-245c788198ec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/210a5381-cf66-4546-9e61-bc30a13730f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/21d7e6e6-9e56-4a35-99d4-a8015027502a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/12bb0c7c-4286-4ed2-b6d9-2d11d59a54df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/7e705906-5441-4e4d-b50c-1009acc7de30/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/bd2e6687-06c2-4c4a-9fd9-217e1f343999/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/88658dc5-f798-40f3-b3d2-8e770ba310e1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/X2HZQMTFSPQBEGFJS7451X3XKC/3f24ab74-dfa8-49ae-96c7-831c3dae0c7e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ON0000000218",
+    "listed_days_ago": 57,
+    "broker_license": "69373",
+    "agency_license": "1001013",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148065330",
+    "rera_authority": "ONE STOP REALTY REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oieb78xpo6d3blvpwepnp471ffnienny3y01wigehbumtgkey"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15.07,
+    "size_vs_average_pct": -4.32,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

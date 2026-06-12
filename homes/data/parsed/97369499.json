@@ -1,0 +1,89 @@
+{
+  "listing_id": "97369499",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-floarea-residence-97369499.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Floarea Residence",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Floarea Residence, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.0644474029541,
+    "lng": 55.231292724609375
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 775,
+  "size_m2": 72.0,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rose Enanga  Yogo",
+    "agency": "fam Properties - Branch 4",
+    "phone": "+97143691700",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "fam Properties is proud to present this stunning brand new 1 bedroom apartment in Floarea Residence, one of Arjan's most elegant and contemporary residential developments.\n\nDesigned with modern living in mind, this beautifully crafted home offers stylish interiors, premium finishes, and a thoughtfully designed layout, making it an ideal choice for both end users and investors.\n\nProperty Features:\nBrand New 1 Bedroom \n2 Modern Bathrooms\nFully Equipped Kitchen\nBright and Spacious Living Area\n\nAmenities:\nInfinity Swimming Pool\nFully Equipped Gym\nSauna & Steam Room\nBeautiful Garden Atrium\nRooftop BBQ Area\nChildren's Pool & Play Area\nCovered Parking\n24/7 Security & Concierge Services\n\nLocation Highlights:\nPrime Location in Arjan, Dubai\n2 Minutes to Dubai Miracle Garden & Dubai Butterfly Garden\n15 Minutes to Dubai Hills Mall\n15 Minutes to Mall of the Emirates\nEasy Access to Sheikh Mohammed Bin Zayed Road\n\nContact fam Properties today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/947a09f6-6ce7-48ff-b08d-0e9d95564ae9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/4f341623-ba9a-4c97-9655-1f2fdad5b27a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/9ac82cd0-6fdf-49d1-a11e-86b38a618572/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/50c5bedc-fb13-401b-b6c8-5669ff3078a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/612b84a8-103c-4ab9-a418-ae5efb5bbc19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/d89bfc96-3c1a-4785-bf1d-f84b2535295a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/53558cfe-bee0-4c1c-ac71-47bc29b7a68b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/d9d18b73-b394-477b-9654-48232d11289f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/236cd227-6e3b-47d0-b24b-ff052b45535e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/RRVSVVJH13EC879YA4584H4T2C/f910a661-66c7-492e-b4f6-c76ab3a9dec2/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-Jun-Two-Twenty-Six-AR-171923",
+    "listed_days_ago": 9,
+    "broker_license": "93044",
+    "agency_license": "613164",
+    "zone_name": "Floarea Residence",
+    "dld_permit": "71511984399",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9t0zio3bgd350j12nn5h4qsnt5po5zdcgxruntjavdqbgpttr"
+  },
+  "market_data": {
+    "price_vs_average_pct": 6.96,
+    "size_vs_average_pct": -4.2,
+    "area_average_rent": 79471,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

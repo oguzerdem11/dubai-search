@@ -1,0 +1,89 @@
+{
+  "listing_id": "68279404",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-motor-city-sherlock-house-sherlock-house-2-68279404.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Sherlock House 2",
+  "community": "Motor City",
+  "sub_area": "Sherlock House",
+  "address_full": "Sherlock House 2, Sherlock House, Motor City, Dubai",
+  "coordinates": {
+    "lat": 25.04670524597168,
+    "lng": 55.2467155456543
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1005,
+  "size_m2": 93.37,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Thomas Hassell",
+    "agency": "haus & haus",
+    "phone": "+97143025800",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Exclusive Listing\nUnfurnished 1 Bedroom Apartment\nExcellent Location\nMultiple Parks\nMid Floor\nAvailable Now\nCall for more information\nhaus & haus is proud to present this beautiful one-bedroom apartment in Sherlock House, Uptwon Motor City. Within the community, there are shared pools and gyms alongside residents' underground parking.\nThis well located property is within walking distance to First Avenue Mall plus everything else that Motor city has to offer - amenities, secure access, 24 hour security, supermarkets, cafes, entertainment hubs, and retail, whilst all surrounded by an abundance of greenery.\n\nBroker fee - 5,250 AED\nSecurity deposit - 5%\n\nPlease call for more information, to arrange a viewing or to make an offer.\n\nFor further details, please drop into our flagship office at the Gold & Diamond Park – or browse the incredible selection of properties we maintain at the haus & haus website. Our agents will be happy to answer any industry-related query you may have.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/62be95c9-6ee1-4d7a-8050-c5000ae5f128/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/7656e588-457a-4ed9-8bf2-2c773faa471f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/96fa88fc-2c23-4acd-8c1b-64d5e5625b50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/1bb641de-0cb8-4ca9-ac3f-04b7fa99a8f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/04a42cfc-4489-44fe-978c-8bb00f8f6f6b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/14b26d6a-72c6-4770-91e4-c96f00aa8dc6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/c78e4e41-e494-4530-b470-dd08d783a45f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/a2f765ce-5285-4baf-983c-4c043da5bf11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/f9e1b86f-4d44-428c-be77-40721684cc35/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/E9ZQQENFM9JFXB7R00DRVPXR4W/f0446464-9727-41da-9e4d-c670004900fe/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LOF252167",
+    "listed_days_ago": 78,
+    "broker_license": "93686",
+    "agency_license": "691087",
+    "zone_name": "Sherlock House 2",
+    "dld_permit": "7122823500",
+    "rera_authority": "HAUS & HAUS REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=yti3ibvzc9o7fdu5mtqvwqycwecxwx2retcdnuiewkakxnven"
+  },
+  "market_data": {
+    "price_vs_average_pct": -1.27,
+    "size_vs_average_pct": -9.3,
+    "area_average_rent": 81031,
+    "area_average_size_sqft": 1108
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

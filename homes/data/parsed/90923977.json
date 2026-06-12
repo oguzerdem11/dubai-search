@@ -1,0 +1,87 @@
+{
+  "listing_id": "90923977",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dec-towers-dec-tower-1-90923977.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "DEC Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "DEC Towers",
+  "address_full": "DEC Tower 1, DEC Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06829261779785,
+    "lng": 55.129180908203125
+  },
+  "price_aed_yearly": 82000,
+  "price_aed_monthly": 6833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 823,
+  "size_m2": 76.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Razel Ann Margareth liman",
+    "agency": "KEY ELEMENT REAL ESTATE BROKERAGE L.L.C S.O.C",
+    "phone": "+971562278737",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Keyelement Real Estate LLC is delighted to present this 1-bedroom apartment in DEC Tower 1, ideally located in the vibrant and highly sought-after Dubai Marina community.\n\nProperty Details:\n1 Bedroom Apartment\n2 Bathrooms\nBUA: 823.44 sq. ft\nUnfurnished\nBuilt-in Wardrobes\nBright & Spacious Living Area\nCovered Parking\n\nFacilities & Amenities:\nLarge Swimming Pool\nFully Equipped Gymnasium\nTennis Court\nJogging Track\nChildren’s Play Area\n24-Hour Security & Concierge Services\nHigh-Speed Elevators\nRetail Outlets & Supermarket at Ground Level\nProject Highlights:\n\nDEC Tower 1 is a well-established residential tower in Dubai Marina, renowned for its spacious layouts, excellent amenities, and exceptional connectivity. The building offers convenient access to key attractions such as Marina Walk, JBR Beach, Sheikh Zayed Road, Metro and Tram Stations, as well as a wide selection of restaurants, cafés, and retail outlets.\n\nWith its generous 823.44 sq. ft layout and prime waterfront location, this apartment is an excellent choice for professionals and couples seeking a high-quality lifestyle, as well as investors looking for a high-demand property in one of Dubai’s most desirable communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/38586571-9e38-4907-b9e0-2e78ec949ec9/1312x894.jpg?v=349116a5e70fb54c37e42a07e3f8d922",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/ab71a269-621d-4b43-aaab-fe816a2dad99/1312x894.jpg?v=aa19ce3d7f2e21889f150f0ef8c72294",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/b159e8c7-33fe-419f-9064-0bda2322851f/1312x894.jpg?v=e5e176ea504b4893cf476a46e4341259",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/7818cb1d-794b-43b4-928d-6f80b9cba25e/1312x894.jpg?v=9789b59f2967582193e9594927af2da0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/68f4eca4-0ad3-4f85-aac3-bc16c6a99728/1312x894.jpg?v=9328a1d35790b813a0486a2047b547c7",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/5db9a851-fbe8-49a9-a3db-9ee9e6637832/1312x894.jpg?v=edd5bf8db332ef683ab59e9fcf54e3c9",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/1d0dfe9d-2766-4d12-9861-edbd85c12e54/1312x894.jpg?v=e94ff139e120ca7d356f2a8a10291e53",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CXSTWMZ2CQJ1KV12777DBK4SSR/392b6b02-dfe2-44ff-b5d7-836ba54f76b9/1312x894.jpg?v=5e45908410b7e56f4d9e3f6676b50e83"
+  ],
+  "regulatory": {
+    "reference": "CXSTWMZ2CQJ1KV12777DBK4SSR",
+    "listed_days_ago": 24,
+    "broker_license": "97133",
+    "agency_license": "1562480",
+    "zone_name": "DEC Tower 1",
+    "dld_permit": "7123382500",
+    "rera_authority": "KEY ELEMENT REAL ESTATE BROKERAGE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=by2ehsvl82yuxwsu8a2j2pughn883h33n20sagvwyqghcaxaa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.65,
+    "size_vs_average_pct": -4.3,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

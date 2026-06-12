@@ -1,0 +1,85 @@
+{
+  "listing_id": "77395915",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-sls-dubai-hotel-residences-77395915.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "SLS Dubai Hotel & Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "SLS Dubai Hotel & Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448257446289,
+    "lng": 55.29234313964844
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1082,
+  "size_m2": 100.52,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Talha Tahir",
+    "agency": "Barika Real Estate",
+    "phone": "+971527427901",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "The apartment features a bright open-plan layout with floor-to-ceiling windows, allowing natural light to flow throughout the space while offering stunning skyline views. \nThe fully fitted kitchen comes with high-end appliances, and the spacious bedroom includes built-in wardrobes and an en-suite bathroom. A private balcony adds a relaxing outdoor space.\n\nProperty Features:\n\n1 Bedroom\n2 Bathrooms\nFully fitted kitchen\nBuilt-in wardrobes\nBalcony with city views\nHigh-end finishes\nAnnual Rent: AED 150,000/- (Payable in Multiple Payments)\nSize 1082 Sqft\n\nBuilding Amenities:\n\nTwo iconic rooftop infinity pools (among the highest in the world)\nState-of-the-art gym with Technogym equipment\nLuxury spa with steam rooms, plunge pools & treatment suites\nFine dining restaurants, cafés & rooftop lounges\n24/7 concierge, valet & security services\nHousekeeping, laundry & hotel services available\nMulti-purpose event & meeting spaces\nDedicated parking\n\nPrime Location:\n\n3 minutes to Burj Khalifa & Dubai Mall\n5 minutes to Dubai Design District\n7 minutes to Dubai International Financial Centre\n15 minutes to Dubai International Airport\nEasy access to major highways including Al Khail Road & Sheikh Zayed Road\n\nContact us today:\n\nBarika Real Estate Broker LLC:\nEmail: info@barikaestate.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/d2b32cac-a634-4c86-b328-42f014e3fd88/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/dbb5f9bc-8035-4e0c-9cf0-cf9b97e8565c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/459d7388-f00e-4862-8f50-966f8e2344aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/0e58cc37-f34e-446f-a8c4-7a17632fee18/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/af0df0e6-193c-462b-b7d5-ad94632d1cef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GKBFECDGDQTR7E95NT7DEDW60W/d771802e-6af8-40f7-b0ca-c8c92eca6317/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1776350980436",
+    "listed_days_ago": 56,
+    "broker_license": "87646",
+    "agency_license": "808449",
+    "zone_name": "SLS Dubai Hotel & Residences",
+    "dld_permit": "71241449492",
+    "rera_authority": "BARIKA REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=s0k9n9h3df70btnx1h390fodb28dad9hix1nnjvzcfegpqmqn"
+  },
+  "market_data": {
+    "price_vs_average_pct": 26.99,
+    "size_vs_average_pct": 18.38,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

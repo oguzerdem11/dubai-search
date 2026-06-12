@@ -1,0 +1,88 @@
+{
+  "listing_id": "76984482",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-remraam-al-ramth-76984482.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Al Ramth",
+  "community": "Remraam",
+  "sub_area": "Remraam",
+  "address_full": "Al Ramth, Remraam, Dubai",
+  "coordinates": {
+    "lat": 25.001785278320312,
+    "lng": 55.25369644165039
+  },
+  "price_aed_yearly": 54000,
+  "price_aed_monthly": 4500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 755,
+  "size_m2": 70.14,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nafeesa Jahangir",
+    "agency": "MADINAT ALRAFAHIA PROPERTIES L.L.C",
+    "phone": "+971528456800",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "MR Properties is proud to present this unfurnished one bedroom apartment for rent in Remraam.\n\nRemraam is a serene residential community situated in Dubailand, Dubai, developed by Dubai Properties. It offers a tranquil suburban lifestyle while maintaining convenient access to key areas of the city.\n\nProperty Details:\n● 1 bedroom\n● 1 Bathroom\n● Open Kitchen\n● Unfurnished\n● Balcony\n● Ready to move in\n● A gated community\n\n\nAMENITIES:\n● Swimming Pool\n● Basketball court\n● Tennis ball court\n● Well-Maintained Gym\n● Jogging Tracks\n● Football\n● Cricket\n● Volleyball\n● Communal Garden for small gatherings\n● Lawns\n● BBQ Areas\n● Huge Kid's Play Area\n\nAl Ramth is a sub-community within the larger Remraam development in Dubailand, Dubai. It offers a variety of residential options including apartments. Al Ramth is known for its affordability and family-friendly environment. The community features landscaped gardens, playground, swimming pools, and sports facilities. It also provides easy access to schools, retail centers, and other amenities within the Remraam community.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/c7ff5d40-76e0-4505-9961-8ae07ff5a2f8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/bb5e4ac9-8497-4e3e-9a2f-9cc65ac2c932/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/ef09e18b-d4fa-4dab-90c0-97177a917c9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/cc6b9867-d1ab-453d-a640-bee2e93ef1fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/5644d02c-02ea-4e5f-8816-000a3128d426/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/afd571f2-daf8-4c55-a611-83ae71a837a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/62add9bd-44bd-4d0d-b369-6f7ebf355ed4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/e24d54a5-8ace-4b44-ab8b-e0fb320edb1a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/75XCAJD92V8B06HYVWM3KE97PR/1cae62a7-34fe-4275-9723-10b491b73252/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Unit-R-828323",
+    "listed_days_ago": 57,
+    "broker_license": "92438",
+    "agency_license": "1411073",
+    "zone_name": "Al Ramth",
+    "dld_permit": "7144913060",
+    "rera_authority": "MADINAT ALRAFAHIA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0kih5gv0pt8vdi3y5d7hyf0zf9chzn998o06xpvzauexeivhi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.53,
+    "size_vs_average_pct": 0.67,
+    "area_average_rent": 61035,
+    "area_average_size_sqft": 750
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

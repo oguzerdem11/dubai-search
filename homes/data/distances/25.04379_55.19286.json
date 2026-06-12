@@ -1,0 +1,18 @@
+{
+  "lat": 25.04379,
+  "lng": 55.19286,
+  "building_name": "Golden Wood Views 1",
+  "community": "Jumeirah Village Triangle",
+  "driving_km": 8.25,
+  "driving_min": 12.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.34,
+  "walking_min": 111,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 13.87,
+  "marina_driving_min": 18.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 10.0,
+  "marina_walking_min": 133,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "71905130",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-soho-palm-jumeirah-71905130.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Soho Palm Jumeirah",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Soho Palm Jumeirah, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.10846710205078,
+    "lng": 55.14360427856445
+  },
+  "price_aed_yearly": 149999,
+  "price_aed_monthly": 12499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 957,
+  "size_m2": 88.91,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mitch Ashdown",
+    "agency": "Luxfolio Real Estate Brokers LLC",
+    "phone": "+971555038475",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Luxfolio Real Estate, represented by Mitch Ashdown, is pleased to offer this modern furnished apartment with direct access to west beach. \n\nThis well-presented home features a bright and functional layout with one bedroom, complemented by two bathrooms. The living space opens onto a private balcony. Offered fully furnished, the apartment is ideal for tenants seeking a ready to move in option with quality finishes throughout.\n\nResidents benefit from access to a shared swimming pool, fully equipped gym, steam room, and sauna, providing a complete lifestyle experience within the building.\n\nProperty highlights:\n\n- 1 bedroom plus maid’s room\n- 2 bathrooms\n- Fully furnished\n- Sea view\n- Private balcony\n- West Beach access\n- Shared pool and gym\n- Steam room and sauna\n\nLocation benefits:\n- Short walk to Golden Mile\n- Minutes from Nakheel Mall\n- Easy access to restaurants, cafés, and beach clubs\n\nFor further information or to arrange a viewing, please contact Mitch Ashdown at Luxfolio Real Estate.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/92da5442-0284-4101-a290-635dba3c078e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/8c226fb8-c3d2-4c7b-a8b8-e773c0e198b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/65a9daaf-5cfb-43fc-9965-3724de9d43bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/9e16e280-b4b1-4058-91a8-8662537470ec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/db68c972-58a9-4ad8-9acf-67f58070d422/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/a8f8fc0e-5370-4068-9ef1-c7457492e4c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/2c2ea42f-502b-40c8-b6b2-313e49d6376a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/525d6d91-242f-456a-8a90-6c7afb52c59c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/0bcc5a9d-73f7-4f91-b70d-d86ecee29e42/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z79H082KWBZSFZ8F17DSX8YGFR/8c69f566-4eb8-489d-bbd6-36513728521c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LXF-R-170685",
+    "listed_days_ago": 69,
+    "broker_license": "63163",
+    "agency_license": "854418",
+    "zone_name": "Soho Palm Jumeirah",
+    "dld_permit": "71732055285",
+    "rera_authority": "LUXFOLIO REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hf8956w14bkq4b50esylefnzoblyienxy71mkhqjxmxbmqqvo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.39,
+    "size_vs_average_pct": -16.27,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

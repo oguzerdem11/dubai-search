@@ -1,0 +1,94 @@
+{
+  "listing_id": "90058123",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-damac-towers-by-paramount-tower-a-90058123.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Tower A",
+  "community": "Business Bay",
+  "sub_area": "Damac Towers by Paramount",
+  "address_full": "Tower A, Damac Towers by Paramount, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186037063598633,
+    "lng": 55.291751861572266
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1517,
+  "size_m2": 140.93,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Muhammad  Inayat",
+    "agency": "MK REAL ESTATE L.L.C",
+    "phone": "+971585336568",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Available for immediate rent, this elegant 2-bedroom apartment is located in the heart of Business Bay, within the iconic Damac Tower A by Paramount. Positioned on a high floor, the apartment offers impressive city views and abundant natural light throughout.\n\nThe unit features two spacious bedrooms, three modern bathrooms, and a well-designed open-plan living and dining area. Fully furnished with stylish interiors inspired by Paramount Hotels & Resorts, the apartment is move-in ready—ideal for tenants seeking comfort and convenience.\n\nResidents enjoy access to premium amenities including a swimming pool, fully equipped gym, concierge services, and luxury lifestyle facilities. The prime location provides easy connectivity to Downtown Dubai, DIFC, and major highways.\n\nA perfect rental choice for those looking for a blend of luxury, location, and ready-to-live convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/9e8b11f2-eec0-4abb-b773-f7791519623a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/b23afc9c-116b-4f5e-9cec-5c8fe1532710/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/d39c4299-63ff-40e8-88f8-58412f20b00f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/7d826790-d228-42b6-99cf-c2f2426696ef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/90a2b0e4-c522-4819-bfd2-c23c7a110ee3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/7d07b254-ef4c-48df-b782-c33401d133a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/61cc0726-af0c-4a9f-b35d-b1df29ef719b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/8a6c9004-c1e7-4b9f-97ce-72a7edc46810/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/987164d4-3b1f-45a1-9fea-7da92413e934/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/bd506b66-4056-4a6f-bfd9-a9a075f03cd3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0Y5JZ34XGGV99773R2TT3DYRWM/3a2d227f-4cad-4535-948f-3601440bc328/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "paramountA2bed",
+    "listed_days_ago": 26,
+    "broker_license": "89303",
+    "agency_license": "981474",
+    "zone_name": "Tower A",
+    "dld_permit": "7136612650",
+    "rera_authority": "MK REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9mhaetqsot8t10x6drmp4ov7lllbjqcrestawqipaxgmyodwx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.25,
+    "size_vs_average_pct": 11.22,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

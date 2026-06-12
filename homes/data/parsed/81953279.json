@@ -1,0 +1,90 @@
+{
+  "listing_id": "81953279",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-sports-city-global-golf-residences-2-81953279.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Global Golf Residences 2",
+  "community": "Dubai Sports City",
+  "sub_area": "Dubai Sports City",
+  "address_full": "Global Golf Residences 2, Dubai Sports City, Dubai",
+  "coordinates": {
+    "lat": 25.039514541625977,
+    "lng": 55.21796417236328
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 767,
+  "size_m2": 71.26,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-05-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Arsalan Zaheer",
+    "agency": "Pyramid Star Real Estate Brokerage",
+    "phone": "+971551854686",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover this fully furnished apartment in Global Golf Residence 2, located in the vibrant community of Dubai Sports City. Offering a total area of 767.47 sq. ft, this unit is designed for comfortable and modern living.\nThe apartment features a stylish furnished living and dining area, a fully equipped kitchen with appliances, a spacious bedroom with built-in wardrobes, and a well-finished bathroom.\nRent Options:\n\n\nAED 72,000 per year\n\n\nAED 6,000 per month\n\n\nFully Furnished + All Amenities:\nSwimming Pool\nFully Equipped Gym\nCovered Parking\n24/7 Security & CCTV\nHigh-Speed Elevators\nCentral Air Conditioning\nChildren’s Play Area\nMaintenance Services\nNearby Supermarkets, Cafes & Restaurants\n\nConveniently located with easy access to major roads, this apartment offers a ready-to-move-in lifestyle in a well-connected and peaceful community.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/389fcb49-eb3e-457c-8528-00d473534e89/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/82462a76-f59e-40a5-a914-5a2841ae4175/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/b98d068f-41ab-4e61-8c1c-c4d58a8d0e02/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/88ae4877-3211-4942-99c4-d618eac8beca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/a94975bb-6980-4019-aaec-0852c4aa5539/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/c6bbf2ab-d73b-4247-ac88-5b6092af0bfe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/0efeef85-558f-43a5-8d3e-76980cde032e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/30650235-3da1-40df-99bb-b185c0158f93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/67a05f27-a64a-4702-a4d7-785bc0d85f5d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CFKSKY5JVQFTXPT0JBANNRAE0/585b9ba5-f21d-42f3-8b2d-d22580a9cbe9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6CFKSKY5JVQFTXPT0JBANNRAE0",
+    "listed_days_ago": 45,
+    "broker_license": "34097",
+    "agency_license": "702719",
+    "zone_name": "Global Golf Residences 2",
+    "dld_permit": "7117609145",
+    "rera_authority": "PYRAMID STAR REAL ESTATE BROKERAGE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mkui6kwzb0qsi3bhernb9dwenkykvye8i8d0afjrefmpifcal"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.74,
+    "size_vs_average_pct": -7.59,
+    "area_average_rent": 69407,
+    "area_average_size_sqft": 830
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

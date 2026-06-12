@@ -1,0 +1,18 @@
+{
+  "lat": 25.10589,
+  "lng": 55.15008,
+  "building_name": "Vacant | Park View | High Ceilings | View Today",
+  "community": "Al Khushkar",
+  "driving_km": 11.5,
+  "driving_min": 15.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.57,
+  "walking_min": 88,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.99,
+  "marina_driving_min": 10.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.37,
+  "marina_walking_min": 72,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

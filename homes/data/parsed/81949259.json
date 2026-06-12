@@ -1,0 +1,91 @@
+{
+  "listing_id": "81949259",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-seasons-community-summer-summer-2-81949259.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Summer 2",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Summer",
+  "address_full": "Summer 2, Summer, Seasons Community, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06000518798828,
+    "lng": 55.202308654785156
+  },
+  "price_aed_yearly": 81999,
+  "price_aed_monthly": 6833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1191,
+  "size_m2": 110.65,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Ateeq",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer an Unfurnished 2 Bedrooms Apartment in Season Community Summer 2 for rent.  Seasons Community Summer 2 is a five-storey residential building in Seasons Community Summer, JVC District 15, Jumeirah Village Circle, Dubai.\n\nThe Property Highlights are:\n\n•\t2 Bedrooms \n•\t3 Bathrooms\n•\t1 Parking Area\n•\tBalcony \n•\tBuilt in Wardrobes\n•\tUpgrade Interior\n•\tCentral A/C\n•\tShared Pool \n•\tGymnasium  \n•\tPets Allowed\n\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/7b77e72f-7211-4776-a77f-fa139ea4c12a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/6a4e9656-7418-4f11-81ed-78f5b3b4b830/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/46766e07-20e4-434c-8cf9-9d344748214e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/3189cd4e-1943-4d67-9e59-bc6db91a202e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/6ae3cd94-445a-4683-b9fd-69310110c2db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/e14d6f4d-4273-4ee5-b8ff-39281fc9eb75/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/1ae38439-7187-40a9-9fd2-5aa1f858523e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/a4d61844-416f-4501-8f53-b4fac08dd761/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/31706a03-028c-445e-8278-ce1ce5576f20/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0B7GZGTW0HVEKF40J76Q255KV4/32cb5b90-5ce2-4a95-908c-0e59fa93ae68/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-0B7GZGTW0HVEKF40J76Q255KV4",
+    "listed_days_ago": 45,
+    "broker_license": "73285",
+    "agency_license": "1386601",
+    "zone_name": "Summer 2",
+    "dld_permit": "7184595030",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cekt3bnw8xdhqsocl2il2s22fk268kwk5024ocqeesnkkkilh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.17,
+    "size_vs_average_pct": -10.79,
+    "area_average_rent": 115776,
+    "area_average_size_sqft": 1335
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

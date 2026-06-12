@@ -1,0 +1,18 @@
+{
+  "lat": 25.18666,
+  "lng": 55.2739,
+  "building_name": "BURJ KHALIFA VIEW: 2 Bedroom Apartment in Marquise Square, Business Bay",
+  "community": "Marquise Square",
+  "driving_km": 25.12,
+  "driving_min": 25.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.9,
+  "walking_min": 318,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.61,
+  "marina_driving_min": 20.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.7,
+  "marina_walking_min": 302,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

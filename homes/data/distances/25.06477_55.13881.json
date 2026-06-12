@@ -1,0 +1,18 @@
+{
+  "lat": 25.06477,
+  "lng": 55.13881,
+  "building_name": "Icon Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 3.14,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.08,
+  "walking_min": 14,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.12,
+  "marina_driving_min": 13.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.46,
+  "marina_walking_min": 33,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

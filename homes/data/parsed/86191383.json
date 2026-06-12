@@ -1,0 +1,92 @@
+{
+  "listing_id": "86191383",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-86191383.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 703,
+  "size_m2": 65.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Adil",
+    "agency": "A M P G Real Estate",
+    "phone": "+971561888012",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Bengali",
+      "Japanese",
+      "Sindhi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "AMPG Real Estate proudly presents this beautifully designed 1-bedroom furnished \napartment for rent in Escan Marina Tower, located in the heart of Dubai Marina.\n\nThis modern home features a spacious open-plan living and dining area, a fully fitted kitchen, and a private balcony offering stunning marina and city views—perfect for comfortable urban living.\n\nProperty Details\n1 Bedroom\n2 Bathrooms\nFully Furnished\nOpen-plan layout\nFully fitted kitchen\nBalcony with marina & city views\nBuilt-in lighting features\nBuilding Amenities\nRooftop-style swimming pool with panoramic views\nOutdoor showers & deck seating\n24-hour security\nConcierge services\nCovered parking\nRetail outlets within the vicinity\nLocation Highlights\n\nSituated in the vibrant Dubai Marina, residents enjoy:\nEasy access to Dubai Marina Mall\nWalking distance to Marina Walk\nClose proximity to JBR Beach\nQuick connectivity to Sheikh Zayed Road and public transport (including metro access)\n\nAbout AMPG Real Estate\nAMPG Real Estate is a trusted brokerage with extensive experience across Dubai’s property market, offering expert guidance in apartments, villas, offices, and investment opportunities.\n\nContact us today to arrange a viewing and experience this exceptional marina lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/b628a9f2-501f-443a-800a-f0799a866785/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/f8754cd3-fd67-47a2-8e32-6cc506e2e727/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/f9090bfe-d273-4d66-802e-b1505ac346c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/5dc5ba6b-1df7-4f5d-908c-d20f9c7766c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/009fedb4-c76a-45d4-8493-68911b74e4a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/e2ff9fe1-a767-461d-b824-270f22f7cae4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/fec699a3-cd83-4fa1-8ec3-043bac730d9b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/37E07PBCE9RAGPX79HEEW75QPC/d5d21f22-4da6-43ca-93e3-5d60da0fcebc/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "37E07PBCE9RAGPX79HEEW75QPC",
+    "listed_days_ago": 35,
+    "broker_license": "86444",
+    "agency_license": "1107157",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117660900",
+    "rera_authority": "A M P G REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wep45wgf5sl3u5xw31puvamoozl9dreh1alieookmnzxkzvau"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -17.87,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

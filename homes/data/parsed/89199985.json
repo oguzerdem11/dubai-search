@@ -1,0 +1,90 @@
+{
+  "listing_id": "89199985",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-seven-palm-89199985.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Seven Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11219596862793,
+    "lng": 55.138633728027344
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 640,
+  "size_m2": 59.46,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-09-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sergey Golubev",
+    "agency": "Rosenheim Luxury Properties",
+    "phone": "+971522887777",
+    "whatsapp": null,
+    "languages": [
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "- 1 Bedroom \n- Open-plan Kitchen\n- Built in Wardrobes\n- Floor to ceiling windows\n\nRosenheim Luxury Properties is delighted to present this impeccably furnished 1-bedroom apartment in the prestigious Seven Palm. Thoughtfully designed with contemporary elegance and exceptional comfort, this residence features high-end finishes that elevate the living experience to a new level of sophistication.\n\nSeven Palm is a prestigious development on the trunk of Palm Jumeirah, combining luxury and convenience. Residents enjoy access to world-class facilities such as an infinity rooftop pool, fully equipped gym, beach access, landscaped gardens, and 24/7 security. The building also offers restaurants, cafés, and retail outlets right on-site.\n\nPalm Jumeirah is one of Dubai’s most iconic destinations, offering a vibrant lifestyle by the sea. It is home to fine dining, beach clubs, five-star hotels, and boutique shopping. With direct access to Sheikh Zayed Road, Downtown Dubai, and Dubai Marina, residents enjoy both exclusivity and excellent connectivity.\n\nFor more information or to book a viewing appointment, please contact Sergey via sergey@rosenheimgroup.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/31251d1a-f5c5-409f-911d-288f3d64537a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/6f9cb048-57a0-4eb8-9132-fa4ed025dfe2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/01803a1e-1fe0-4eca-ba80-ec227c7b3092/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/724f2a78-4674-476b-85d5-bdd963ef94cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/ffe3ec7f-bfc3-4063-b5d8-512301457ad9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/566c3844-43b5-4331-9cb6-57df6fa69ba7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/b622abee-c857-46e0-b3f1-390645a010bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/a21a1227-f82a-497f-b90b-a998daef1d7a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/5cd74586-256c-4422-bc52-1e6a8a49686f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/02ef0273-2a4b-40ee-80fc-2063ebd3c8c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6FKVTFM73A7PAB1G4EW5PZNT4W/fd3e33c1-53a3-4037-a036-30395ded718e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6FKVTFM73A7PAB1G4EW5PZNT4W",
+    "listed_days_ago": 28,
+    "broker_license": "57742",
+    "agency_license": "934041",
+    "zone_name": "Seven Palm",
+    "dld_permit": "71156693769",
+    "rera_authority": "ROSENHEIM REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0laqgmhu7xyu0j1s0a62g8u2dknm8p9z5wq3vcsoxhscrdthe"
+  },
+  "market_data": {
+    "price_vs_average_pct": -35.9,
+    "size_vs_average_pct": -44.01,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

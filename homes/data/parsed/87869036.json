@@ -1,0 +1,89 @@
+{
+  "listing_id": "87869036",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-opera-district-grande-87869036.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Grande",
+  "community": "Downtown Dubai",
+  "sub_area": "Opera District",
+  "address_full": "Grande, Opera District, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.195236206054688,
+    "lng": 55.27145004272461
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 820,
+  "size_m2": 76.18,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Olivia Oxley",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Olivia of White and Co. a SuperAgent And TruBroker Proudly presents \n\nStep into elegance with this stunning 1-bedroom apartment in the heart of Downtown Dubai’s Grande Tower. This Spacious, unfurnished unit boasts modern design and breathtaking views.  \n\nApartment Features: \n- Spacious 1-bedroom layout with a bright, open-plan design  \n- Floor-to-ceiling windows \n- Modern kitchen with high-end fittings  \n- Premium-quality finishes throughout  \n- Ample storage space and built-in wardrobes  \n\nBuilding & Amenities: \n- Infinity swimming pool with breathtaking views  \n- Fully equipped gym with state-of-the-art facilities  \n- Landscaped gardens & children's play area\n- 24/7 security & concierge service \n- Luxury lobby & high-speed elevators  \n\nPrime Location:\n- Minutes from Dubai Mall, Burj Khalifa & Dubai Opera\n- Easy access to fine dining, luxury retail & vibrant nightlife\n- Convenient transport links to major roads\n\nAvailable now! Contact me today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/25bc7433-7073-4a84-bb41-98fdab8abe95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/deba82c1-6a21-42cf-8705-463f7f4d49ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/42bec6aa-cb41-4cfd-b143-df938f530829/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/95406c5f-08cc-4151-847a-014169236d8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/ca3d1c8e-f8af-481a-b7e8-a7774f958d08/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/579201d0-1f1a-4f18-8e3d-6110f610e04e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/266b8c14-b40c-4037-8b14-34b6e178c925/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/25f326fc-c396-40d0-9961-3d7cbc3bb2ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/cb9601ce-5973-4da9-a47a-fe438191a98b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JKM2HQVD52MYGCBANJJ5KQ0394/d0203e77-62da-482c-873e-665d88897111/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-99713",
+    "listed_days_ago": 31,
+    "broker_license": "91507",
+    "agency_license": "923264",
+    "zone_name": "Grande",
+    "dld_permit": "71175374029",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mx43grvdpajzn3wduv9b54pmmj4axmxq5hqtjzfvbxybblneb"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -8.48,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

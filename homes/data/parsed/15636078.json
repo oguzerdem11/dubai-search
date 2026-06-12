@@ -1,0 +1,88 @@
+{
+  "listing_id": "15636078",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-pantheon-elysee-iii-15636078.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Pantheon Elysee III",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Pantheon Elysee III, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.05562973022461,
+    "lng": 55.19694137573242
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1179,
+  "size_m2": 109.53,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Darren Purdon",
+    "agency": "XO",
+    "phone": "+971557657544",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "XO Property is proud to present to the market this 2 bedroom apartment in the highly sought and ideally located Pantheon Elysee 3 unit that is available now for rent.\n\nThe Pantheon Elysee 3 is a luxury residential tower in Jumeirah Village Circle, Dubai, offering stylish apartments with modern finishes, upscale amenities, and convenient access to Exits \n\nApartment amenities:\n- ⁠2 Bedrooms, \n- 3 Bathrooms \n- Over 1,100 sqft. \n- ⁠Fully Furnished \n\n\nBuilding amenities:\n-  ⁠Fully equipped gymnasium \n-  ⁠Resort-style swimming pool \n-  ⁠Covered parking \n-  ⁠Children's swimming pool \n-  ⁠Children's play area\n-  ⁠Conveniently located nearby to JVC's entrance/exit \n\nJumeirah Village Circle (JVC) is a highly desirable residential community in Dubai, known for its prime location, superb connectivity, and amazing facilities. The community boasts a wide array of amenities, including schools, health clubs, and retail outlets, creating a self-sufficient environment that meets all the needs of its residents.\n\nTo arrange a viewing, contact XO Property today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/79ac6516-c4c0-491b-bd75-f6953aa5307c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/e37d3fed-6916-41f2-9361-c7c97db023c1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/2fc6cabc-2671-4dea-9443-91aa6c8881aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/043441e5-e74a-4c23-b892-003ecede57d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/e40d84ee-0fa7-4f51-8d88-7159e9e8bba3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/ac829575-0af1-4cfc-a4ad-95b405340a14/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/397fcdc2-0d93-493a-943c-fd0d0a36b3cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/2fe38c95-513a-4f23-9496-a8b48db52948/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA86ENJ0FASMP7B01NRPZ1RJ/919ce53d-785f-4257-b314-08bf1a25d4c9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XO-20330",
+    "listed_days_ago": 206,
+    "broker_license": "42107",
+    "agency_license": "1044703",
+    "zone_name": "Pantheon Elysee III",
+    "dld_permit": "71385187782",
+    "rera_authority": "X O X O REAL ESTATE BROKERAGE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tz0vifvsbofvag8qvb50gmquvpp6bzo9yq9enzkorvnfexfkh"
+  },
+  "market_data": {
+    "price_vs_average_pct": 20.73,
+    "size_vs_average_pct": -12.08,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

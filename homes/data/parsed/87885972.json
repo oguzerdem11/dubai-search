@@ -1,0 +1,90 @@
+{
+  "listing_id": "87885972",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-87885972.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 60000,
+  "price_aed_monthly": 5000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 539,
+  "size_m2": 50.07,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "SYEDA MASHAL  ALI KAZMI",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience comfortable city living in this spacious semi-furnished apartment located in the popular Dubai Gate 1 tower in Jumeirah Lake Towers (JLT), just minutes away from Sobha Realty Metro Station. Offering 539 sqft of well-utilized living space, this apartment is ideal for professionals and residents seeking convenience, connectivity, and a vibrant community lifestyle.\nThe apartment features a bright and spacious layout with modern interiors, quality finishes, and large windows that allow ample natural light throughout the unit. The semi-furnished setup provides added convenience while still allowing flexibility to personalize the space according to your needs.\nDubai Gate 1 offers residents excellent amenities including a swimming pool, fully equipped gym, 24-hour security, covered parking, and easy access to nearby supermarkets, restaurants, cafes, and retail outlets. Its strategic location provides quick connectivity to Sheikh Zayed Road, Dubai Marina, JBR, and other major destinations across Dubai.\nProperty Features:\n• Spacious Apartment\n• 539 Sqft\n• Semi-Furnished\n• Bright & Modern Layout\n• Built-in Wardrobes\n• Swimming Pool & Gym\n• Covered Parking\n• 24/7 Security\n• Near Sobha Realty Metro Station\n• Prime JLT Location\nAnnual Rent: AED 60,000\nEnjoy convenient urban living in one of Dubai’s most sought-after communities. Contact us today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/7bbb5209-59ae-4bc7-af4b-0c8444404d22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/1be7f0d8-d3a4-450e-b9c8-ccbedb7bdca6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/ff960999-c3b8-4f62-ab24-a54fe22df495/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/0ccbeefd-583e-40ee-a890-6a7c7605be96/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/60918897-49d7-44a8-a29e-f71a08e5a5d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/91e706f5-e68b-4aaa-af72-911782c6c3d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/4aaf23f8-b475-45fb-a573-c059f9953060/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A0HMTQ488AET3RW3SDKESA9ACR/4ded0ab8-bc86-4717-981b-42e143dcb72c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MSM-194",
+    "listed_days_ago": 31,
+    "broker_license": "95767",
+    "agency_license": "1085801",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7124279100",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8zg89mpf9l4twl8lomk6ms3ry73qq1t2lpjibkarwqrukhqfn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.33,
+    "size_vs_average_pct": -37.4,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

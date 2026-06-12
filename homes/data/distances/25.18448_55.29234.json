@@ -1,0 +1,18 @@
+{
+  "lat": 25.18448,
+  "lng": 55.29234,
+  "building_name": "SLS Dubai Hotel & Residences",
+  "community": "Business Bay",
+  "driving_km": 27.66,
+  "driving_min": 28.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 26.3,
+  "walking_min": 350,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.15,
+  "marina_driving_min": 23.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 25.1,
+  "marina_walking_min": 334,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,92 @@
+{
+  "listing_id": "85311407",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-the-hamilton-85311407.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "The Hamilton",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "The Hamilton, Town Square, Dubai",
+  "coordinates": {
+    "lat": 24.999597549438477,
+    "lng": 55.29811096191406
+  },
+  "price_aed_yearly": 104999,
+  "price_aed_monthly": 8749.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 988,
+  "size_m2": 91.79,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Star Kalpana KC",
+    "agency": "HILLS AND BAY REAL ESTATE L L C",
+    "phone": "+971547186476",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Bright and spacious 2BR Hamilton apartment offering comfortable living in a\nprime location. This well-designed home features an open-plan living and dining\narea filled with natural light, creating a warm and inviting atmosphere. The\nmodern kitchen is equipped with quality appliances, sleek finishes, and ample\nstorage, ideal for everyday living and entertaining. Both bedrooms are\ngenerously sized with built-in wardrobes, while the bathrooms are clean,\ncontemporary, and functional. Step out onto a private balcony, perfect for\nrelaxing or enjoying fresh air. Conveniently located near shops, cafes, parks,\nand public transport, everything you need is within easy reach. Ideal for\nprofessionals, couples, or small families seeking a balanced lifestyle. Secure\nbuilding with dedicated parking included. Move-in ready and thoughtfully\ndesigned, this Hamilton home blends comfort, space, and convenience in one\nappealing package.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/74496c64-a157-4034-bf75-5f5302911586/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/61ddb156-7d84-4fd4-b6ae-9d064caf2966/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/90da8727-ad32-4e64-b61d-fc0d025a09b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/0fddc9f8-59c7-4786-a428-0a7f19d437ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/9b41818a-5055-44e1-894c-66af24b575f2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/c051e3ac-01c5-471a-8432-df38628cea49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/81f9e10e-ed86-47cd-88a8-2597c75300ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/6bd81bae-74b6-4030-b456-587ce0b373f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/2388fa0d-8db5-4fc3-a863-d9f83bf68b64/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/ec7f3612-14c4-4be4-9925-c846e4414231/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/a7cc9b15-2492-47dd-a831-dca963c9992e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2M2V363QSSQGBG251PW5M8YXDR/87e7682f-24d2-4a65-b15f-c2cc36cda596/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RO-8761-1777532207257",
+    "listed_days_ago": 37,
+    "broker_license": "90531",
+    "agency_license": "1177503",
+    "zone_name": "The Hamilton",
+    "dld_permit": "71518883334",
+    "rera_authority": "HILLS AND BAY REAL ESTATE L L C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=52crytdbre72p7fn57wt7xrptmtupng2so7ppbwelbqocggsx"
+  },
+  "market_data": {
+    "price_vs_average_pct": 11.18,
+    "size_vs_average_pct": 4.33,
+    "area_average_rent": 94440,
+    "area_average_size_sqft": 947
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

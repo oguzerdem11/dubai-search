@@ -1,0 +1,18 @@
+{
+  "lat": 25.22972,
+  "lng": 55.27011,
+  "building_name": "Al Badaa Street",
+  "community": "Al Badaa",
+  "driving_km": 28.36,
+  "driving_min": 27.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.79,
+  "walking_min": 343,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.85,
+  "marina_driving_min": 23.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.58,
+  "marina_walking_min": 327,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.1902,
+  "lng": 55.27632,
+  "building_name": "Upgraded 2BR | Iconic Burj Khalifa View | Premium Luxe Apartment",
+  "community": "Zaafaran 1",
+  "driving_km": 27.28,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.82,
+  "walking_min": 330,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.77,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.62,
+  "marina_walking_min": 314,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

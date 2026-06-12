@@ -1,0 +1,18 @@
+{
+  "lat": 25.12666,
+  "lng": 55.40244,
+  "building_name": "Mirage Residence",
+  "community": "Dubai Silicon Oasis",
+  "driving_km": 35.62,
+  "driving_min": 32.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 57.86,
+  "walking_min": 771,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 35.98,
+  "marina_driving_min": 34.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 56.66,
+  "marina_walking_min": 755,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

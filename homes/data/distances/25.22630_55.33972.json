@@ -1,0 +1,18 @@
+{
+  "lat": 25.2263,
+  "lng": 55.33972,
+  "building_name": "Dubai Wharf Tower 3",
+  "community": "Al Jaddaf",
+  "driving_km": 34.1,
+  "driving_min": 32.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 36.56,
+  "walking_min": 487,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 29.59,
+  "marina_driving_min": 27.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 35.36,
+  "marina_walking_min": 471,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

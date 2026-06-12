@@ -1,0 +1,18 @@
+{
+  "lat": 25.19401,
+  "lng": 55.26941,
+  "building_name": "Burj Crown",
+  "community": "Downtown Dubai",
+  "driving_km": 25.07,
+  "driving_min": 25.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.69,
+  "walking_min": 315,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.56,
+  "marina_driving_min": 21.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.48,
+  "marina_walking_min": 299,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

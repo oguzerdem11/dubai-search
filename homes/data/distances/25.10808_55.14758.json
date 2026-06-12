@@ -1,0 +1,18 @@
+{
+  "lat": 25.10808,
+  "lng": 55.14758,
+  "building_name": "Negotiable | Beach Club | Maids Room",
+  "community": "Abu Keibal",
+  "driving_km": 10.26,
+  "driving_min": 12.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.98,
+  "walking_min": 93,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.76,
+  "marina_driving_min": 8.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.78,
+  "marina_walking_min": 77,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07851,
+  "lng": 55.13628,
+  "building_name": "Bahar 6",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.48,
+  "driving_min": 7.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.42,
+  "walking_min": 32,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.2,
+  "marina_driving_min": 8.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.13,
+  "marina_walking_min": 15,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "94002650",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-satwa-jumeirah-garden-city-coral-by-vision-94002650.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Coral by Vision",
+  "community": "Al Satwa",
+  "sub_area": "Jumeirah Garden City",
+  "address_full": "Coral by Vision, Jumeirah Garden City, Al Satwa, Dubai",
+  "coordinates": {
+    "lat": 25.223400115966797,
+    "lng": 55.278564453125
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 648,
+  "size_m2": 60.2,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohamed Yousri  Ahmed",
+    "agency": "Coldwell Banker - Swap",
+    "phone": "+971556730401",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Coldwell Banker Swap is proud to present this exceptional 1 Bedroom apartment for Rent in Coral By Vision, Al Satwa.\n\nJumeirah Garden City (Al Satwa) is one of the most central areas in Dubai, making daily commuting quick and convenient.\n\nProperty Features And Amenities:\n\n- 1 Bedroom\n- 2 Bathroom\n- Built in wardrobes\n- Balcony\n- 1 Covered parking\n- Fully equipped gym\n- Swimming pool\n- Barbecue area\n- Smart home system\n- 24 Hour smart security\n- Modern lifestyle facilities\n\nAbout Coldwell Banker Swap:\n\nColdwell Banker Swap Branch is one of the UAE franchises of the American Real Estate brand Coldwell Banker, offers a variety of services ranging from seller owner services, and property management services to concierge services, as well as providing sales and marketing solutions to developers. With over 3600 offices and 126,000 Sales Associates worldwide, Coldwell Banker secures its title as being one of the largest global real estate organizations. Swap Real Estate is guided by Coldwell Bankers commitment to professionalism and customer service which remains the core of its business philosophy.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/505895c7-a2e8-4cbe-b15d-120153681320/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/bd73cd0a-c3d6-4f58-8315-e0ad99ccf0d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/35855311-6d30-4619-b7d7-819168b121d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/ed15d1c7-3b01-412b-9639-caac23a6c802/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/b25ffdf4-b569-4f6b-b01e-50175f59e16a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/4ceb97e0-b673-4156-a362-0e0f408702c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/73add286-a6b3-49b5-beab-630475e4e3cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/e15d640f-ae50-48d0-885b-52f38ad12d0e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1VYK414D8M525YV6MVR24M16Y8/29ab04ae-19b3-4080-8bac-2ea1778c296a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CB-R-07316",
+    "listed_days_ago": 17,
+    "broker_license": "90042",
+    "agency_license": "909585",
+    "zone_name": "Coral by Vision",
+    "dld_permit": "71609216740",
+    "rera_authority": "SWAP REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=nhniqkn9sr239ibmi90pok8iyqsercambvftdzoetuizkvuvp"
+  },
+  "market_data": {
+    "price_vs_average_pct": 33.36,
+    "size_vs_average_pct": -22.3,
+    "area_average_rent": 86230,
+    "area_average_size_sqft": 834
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

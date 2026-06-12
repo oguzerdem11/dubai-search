@@ -1,0 +1,89 @@
+{
+  "listing_id": "84074857",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-aykon-city-aykon-city-tower-c-84074857.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Aykon City Tower C",
+  "community": "Business Bay",
+  "sub_area": "Aykon City",
+  "address_full": "Aykon City Tower C, Aykon City, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18020248413086,
+    "lng": 55.25243377685547
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 532,
+  "size_m2": 49.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mansoor Alkhaja",
+    "agency": "AURA CAPITAL REAL ESTATE BROKER L.L.C",
+    "phone": "+971582157005",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Aura Capital is proud to present this fully furnished 1-bedroom apartment in Aykon City Tower C, offering modern living in a prime central location.\n\n**Property Details:**\n* 1 Bedroom\n* Fully Furnished\n* Size: 532 sq. ft.\n* Modern and efficient layout\n* Bright unit with large windows\n\n**Key Highlights:**\n* Ready to move in\n* Competitive rental price\n* Ideal for professionals and couples\n* Located in a high-demand area\n* Excellent value for a furnished unit\n\n**Community Overview:**\nAykon City is a vibrant development on Sheikh Zayed Road, offering a dynamic lifestyle with excellent connectivity. Residents enjoy:\n\n* Swimming pool and fully equipped gym\n* Close proximity to Downtown Dubai and Business Bay\n* Easy access to major roads and public transport\n* Surrounded by retail, dining, and leisure options\n\n**Rental Price: AED 90,000/year**\n*Furnished | Prime Location | Great Value*",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/c8099c9f-eecc-4164-99e8-2eb6c1407d1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/9a93d2d7-fed4-4544-9518-184df272056a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/119ab40f-d4e8-4172-9271-559976e263f4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/185ca11d-094a-44bc-9edb-a5ded78adced/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/b0ef53cf-6142-4e55-9aa9-e8d427f9cd52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/877d8858-9218-40e5-a6fe-1ecf3fa5c52b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/648785a4-4696-404e-94a2-db95502561d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/8b54cd99-5d69-4f20-8a63-da8516c3f505/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5XJRKD2A1BEFXD58TXTTGDRQVR/bb24b8d8-bc6e-45c3-86c6-aa727786b422/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "5XJRKD2A1BEFXD58TXTTGDRQVR",
+    "listed_days_ago": 40,
+    "broker_license": "62611",
+    "agency_license": "1209357",
+    "zone_name": "Aykon City Tower C",
+    "dld_permit": "7129362421",
+    "rera_authority": "AURA CAPITAL REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tfgnjt5j6zx892wnkk97f181qnuuzuk3b8opmmrhluuxtnixx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -42.05,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

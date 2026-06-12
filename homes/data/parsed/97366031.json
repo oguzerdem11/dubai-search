@@ -1,0 +1,88 @@
+{
+  "listing_id": "97366031",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-shoreline-apartments-al-das-97366031.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Al Das",
+  "community": "Palm Jumeirah",
+  "sub_area": "Shoreline Apartments",
+  "address_full": "Al Das, Shoreline Apartments, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.113876342773438,
+    "lng": 55.14162063598633
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1252,
+  "size_m2": 116.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Cornelia Onea",
+    "agency": "IMPERA PROPERTIES",
+    "phone": "+971552302309",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Romanian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Enjoy comfortable living in this spacious 1-bedroom apartment located in the prestigious Palm Jumeirah, offering beautiful community direct beach access.\nThis fully furnished apartment is perfect for those seeking a peaceful lifestyle with access to premium amenities.\n\nPROPERTY DETAILS:\n\n\t•\tSize: 1,252 Sqft\n\t•\t1 Bedroom with large dressing room\n\t•\t2 Bathrooms \n\t•\tFully furnished\n\t•\tLarge terrace with Club Vista & Burj Al Arab view\n\t•\tBright and spacious layout\n\nFEATURES & AMENITIES:\n\n\t•\tDirect beach access\n\t•\tSwimming pool\n\t•\tFully equipped gym\n\t•\t24/7 security\n\t•\tCovered parking\n\t•\tMedical clinic on the ground floor\n\t•\tChoithrams supermarket within the building\n\nRENT DETAILS:\n\n\t•\tAED 155,000 per year\n\t•\t4 cheques\n\nPerfect for those looking for a relaxed, resort-style lifestyle in one of Dubai’s most iconic communities.\nContact us today to schedule a viewing or to explore more options.\n\nWe offer a variety of 1, 2, and 3-bedroom apartments to suit your needs.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/c378654e-9882-46d9-986f-76d396a66fd7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/865c07bc-516b-4f50-93ae-a2e0ea0e9049/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/5bff01cc-76c1-480a-ae6b-dde202be80c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/b2d7cfde-e7ed-496a-a0f3-68a2235c62cc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/51e3ff7d-8b8b-4667-a088-134d7d7ef636/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/ee7df7e8-553a-4412-92a1-431b77149943/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/ec485e18-9abf-44e7-b312-65b2116c86fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/41N71REQT940173D0ERB3PWS24/daa875ca-e2ae-4f35-9928-4b03af5a3eaa/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1780382706532",
+    "listed_days_ago": 9,
+    "broker_license": "55851",
+    "agency_license": "1074241",
+    "zone_name": "Al Das",
+    "dld_permit": "6590252000",
+    "rera_authority": "IMPERA PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=354xs39adhw52uzrmhrepixkk6y8dnxqakvykjcyastulbzug"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.6,
+    "size_vs_average_pct": 9.54,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

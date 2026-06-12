@@ -1,0 +1,90 @@
+{
+  "listing_id": "95706438",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-15-binghatti-onyx-95706438.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Binghatti Onyx",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 15",
+  "address_full": "Binghatti Onyx, District 15, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.061687469482422,
+    "lng": 55.198795318603516
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 689,
+  "size_m2": 64.01,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-29T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Tayyab",
+    "agency": "POSH PROPERTIES L.L.C",
+    "phone": "+971551256730",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "POSH  properties is proud to present this modern apartment for rent in Binghatti Onyx, District 15\nProperty Features\n• 1 Bedroom\n• 2 Bathroom\n• Spacious Living Area\n• Built-in Wardrobes\n• Modern Kitchen Layout\n• Balcony\n• Bright & Well Maintained\n\nSituated in JVC, one of Dubai’s most sought-after residential communities, the building provides convenient access to key destinations across the city:\n• 5 minutes to Circle Mall\n• 15 minutes to Mall of the Emirates\n• 20 minutes to Dubai Marina\n• Quick access to Al Khail Road & Sheikh Mohammed Bin Zayed Road\n\nThe apartment offers a bright and airy living space with large windows that fill the interior with natural light, creating a warm and inviting atmosphere. The bedroom includes built-in wardrobes, while the open-plan kitchen flows seamlessly into the living and dining area, enhancing both comfort and functionality.\nThis apartment is perfect for professionals and couples seeking a modern lifestyle in the heart of JVC, one of Dubai’s fastest-growing and most sought-after residential communities.\nJVC is well known for its parks, supermarkets, restaurants, and family-friendly environment, making it one of Dubai’s most popular and in-demand residential communities for renting.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/d9634f18-b512-4a00-b6d2-b86d47b939f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/0b928147-13de-42b7-8d71-95ca72ebdffe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/148b171a-5d69-40dc-9189-e7e5d82b8376/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/c63313b0-cc8f-42b7-837b-71685b01da68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/fb722206-bfce-467a-8c96-d1154015194e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/595edd22-c607-4c16-bdff-5600f2ad4c73/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/25a0a168-a98b-44b0-8868-4edd88c76139/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/79f77e0e-597d-4cf4-af89-02305b56bd1b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/837aa508-bd61-4156-8e7f-5ceb24baee95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/131ba12b-8da9-4f70-92d1-18679f5124c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/284JDPEPPZT1FXEJZMND5Y091C/02133610-a611-4bae-8d18-5c966778ee33/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ONYXBHKZESHAN",
+    "listed_days_ago": 13,
+    "broker_license": "69344",
+    "agency_license": "1328123",
+    "zone_name": "Binghatti Onyx",
+    "dld_permit": "71495801460",
+    "rera_authority": "POSH PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2n52i115lkrdr3m7ddv5sjcjs8d2d978sx7wgwvhqjkxpbfnx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.61,
+    "size_vs_average_pct": -16.18,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

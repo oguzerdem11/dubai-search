@@ -1,0 +1,18 @@
+{
+  "lat": 25.04437,
+  "lng": 55.24516,
+  "building_name": "Widcombe House 2",
+  "community": "Motor City",
+  "driving_km": 16.49,
+  "driving_min": 19.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 486.76,
+  "walking_min": 6689,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 16.53,
+  "marina_driving_min": 20.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 485.56,
+  "marina_walking_min": 6673,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

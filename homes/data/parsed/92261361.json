@@ -1,0 +1,91 @@
+{
+  "listing_id": "92261361",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-diamonds-marina-diamond-5-92261361.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Marina Diamond 5",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Diamonds",
+  "address_full": "Marina Diamond 5, Marina Diamonds, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.081192016601562,
+    "lng": 55.14643478393555
+  },
+  "price_aed_yearly": 64999,
+  "price_aed_monthly": 5416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 707,
+  "size_m2": 65.68,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 2,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sonia Chhabra",
+    "agency": "Range International",
+    "phone": "+97145548489",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Range International Property Investment invites you to experience the charm of urban living in this fully furnished 1-bedroom apartment, ideally located in the heart of Dubai Marina at Marina Diamond 5.\n \nOffering bright interiors, modern furnishings, and a convenient location close to Metro and Tram access, this apartment presents exceptional value in one of Dubai’s most sought-after waterfront communities.\n \nProperty Features:\n- Fully Furnished 1-Bedroom Apartment\n- Kitchen Equipped\n- Bright & Spacious Layout\n- Built-In Wardrobes\n- Prime Location Close to Metro & Tram\n- All Bills to be Paid by Tenant\n \nRental Options:\n- AED 64 999 (1 Cheque)\n- AED 67,000 (2 Cheques)\n- 10% Security Deposit\n- AED 5,000 plus VAT Commission\n \nAmenities:\n- Swimming Pool\n- Gymnasium\n- Sauna & Steam Room\n- Children’s Play Area\n \nDubai Marina offers a vibrant waterfront lifestyle with scenic walks along Marina Walk, trendy cafés, retail outlets, and easy access to JBR Beach and Dubai Marina Mall.\n \nFor more information or to arrange a viewing, don’t hesitate to contact us today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/3d7c475f-be33-4ff5-9a26-4d85e4d96922/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/db525fa4-dc38-46bb-9f72-f184fec08a59/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/069318af-e536-4804-a918-d1b9ffa09c80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/91381b6b-9d50-4693-8414-5620835e23f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/c983556e-771d-4db5-90b9-3f97063f0e58/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/43056933-ebcf-4208-96e3-145db848ab74/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/17c852f4-7399-4dae-bf37-ea8d900d55de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/8c3f00d2-204f-4465-a471-34cce807db9a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/29WZFRTK4Y8YQZAM6DNVECBQCR/2f214122-44fc-4caf-bf4c-8bb2e7ad745d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RNP-R-4631",
+    "listed_days_ago": 21,
+    "broker_license": "30625",
+    "agency_license": "771800",
+    "zone_name": "Marina Diamond 5",
+    "dld_permit": "7118610200",
+    "rera_authority": "RANGE INTERNATIONAL PROPERTY INVESTMENT ONE PERSON COMPANY L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wvpirzc97rsiolfz8gqk9m3y818hfj4802fttvclgqmzpgibc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.23,
+    "size_vs_average_pct": -17.41,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

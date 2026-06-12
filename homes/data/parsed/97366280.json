@@ -1,0 +1,89 @@
+{
+  "listing_id": "97366280",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-seven-palm-97366280.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Seven Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11219596862793,
+    "lng": 55.138633728027344
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 715,
+  "size_m2": 66.43,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ben Lynd",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Lauren from White and Co. presents this fresh-to-market 1-bed apartment in Seven Palm, Palm Jumeirah.\n\nProperty Details:\n\n- 715.15 sqft\n- Sea Views\n- Beach access\n- Vacant\n- Fully furnished\n- High ceilings\n- Floor-to-ceiling windows\n- Visitor parking\n- 24/7 security\n\nThe apartment is bright and well laid out, with floor-to-ceiling windows allowing plenty of natural light throughout the day. It comes fully furnished and finished to a high standard.\n\nBedrooms feature walk-in wardrobes with soft-close drawers and en-suite bathrooms with rain showers and floating vanities. The kitchen is fully fitted with white goods and cooking range appliances, complemented by a breakfast counter. Each apartment benefits from separate air-conditioning controls.\n\nBuilding Amenities:\n\n- Rooftop infinity swimming pool\n- Fully equipped gym\n- Direct beach access\n- Food & beverage outlets\n- Gourmet grocery store\n- Laundry services\n- Pharmacy\n\nSeven Palm is ideally located opposite Nakheel Mall and next to Dukes Dubai Hotel, on the trunk of Palm Jumeirah.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/75a534fc-7d70-4ea2-be70-17083bf4bc51/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/420eaccc-5e97-4d19-8e3c-96c9d1596787/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/7fb8a311-2780-4525-a3ce-7048e3061f53/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/90dd95f9-0761-4705-9f90-cf1142eb8015/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/9041b5ab-80c1-4925-8767-2d76667f0135/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/40d593a7-92f3-4049-86a3-4b0bbebc551b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/a55e1c15-46ca-40c6-bc98-47dcb93d5b41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/c0367728-bbd0-42d8-9435-5d1383f7d301/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/8aba14fd-b585-49f2-9fa6-2991da4266c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HE6FAP4DCQNRPWNEQCCFCMZ3ZR/839bab61-559d-46af-b330-7f5195594cca/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-221741",
+    "listed_days_ago": 9,
+    "broker_license": "77115",
+    "agency_license": "923264",
+    "zone_name": "Seven Palm",
+    "dld_permit": "71156757595",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3caz9406hv76xod80o3sjcqxyvosqw3isfuwfxowflhlaknji"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.69,
+    "size_vs_average_pct": -37.45,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

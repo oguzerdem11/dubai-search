@@ -1,0 +1,83 @@
+{
+  "listing_id": "16244193",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-crown-16244193.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Burj Crown",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Burj Crown, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.19400978088379,
+    "lng": 55.269405364990234
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 648,
+  "size_m2": 60.2,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muntaz Abdul Satar Ossumane Bacai",
+    "agency": "Mahel Real Estate",
+    "phone": "+971507189284",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Mahel Real Estate is delighted to present this beautifully furnished 1-bedroom apartment in Burj Crown, ideally located in the heart of Downtown Dubai.\n\nProperty Details:\n1 Bedroom Apartment\nFully Furnished\nHigh Floor\nBurj Khalifa View\nOpen-Plan Living & Dining Area\nFully Equipped Modern Kitchen\nBuilt-In Wardrobes\nBalcony\nVacant & Ready to Move In\nCovered Parking\n\nAmenities:\nSwimming Pool & Sun Deck\nFully Equipped Gym\nConcierge & 24/7 Security\nResidents’ Lounge\nChildren’s Play Area\n\nThis elegant residence offers a perfect blend of luxury and comfort, featuring floor-to-ceiling windows that showcase breathtaking Burj Khalifa views. The apartment’s contemporary interiors and modern finishes create a welcoming space ideal for both living and entertaining.\n\nAsk us about:\n* Mortgage Advisory\n* Property Management\n* Holiday Homes\n* Interior Design\n\nCall today to schedule a viewing!\n\n\nGround Floor, Building Burj Khalifa, Downtown Dubai, Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XG92HNJVENN59S6TPPYANCY6W/39965ef1-44ef-4e7a-bc59-eda223c6cd69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XG92HNJVENN59S6TPPYANCY6W/1c373e55-ebd4-43d1-a4c6-ef35392f38f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0XG92HNJVENN59S6TPPYANCY6W/40772e6f-215f-40aa-9b01-3e34e4db7cc1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MR-PF-REF-BC-WSAH",
+    "listed_days_ago": 126,
+    "broker_license": "26515",
+    "agency_license": "622032",
+    "zone_name": "Burj Crown",
+    "dld_permit": "71298385213",
+    "rera_authority": "MAHEL REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rfzvdisak4qwm48ojolij7xb79i3inc5bj8ssffubphtkscfs"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -27.68,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

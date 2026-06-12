@@ -1,0 +1,92 @@
+{
+  "listing_id": "93136151",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-elite-business-bay-residence-93136151.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Elite Business Bay Residence",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Elite Business Bay Residence, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.179868698120117,
+    "lng": 55.265445709228516
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 932,
+  "size_m2": 86.59,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Malik Mohd Umar",
+    "agency": "Homes 4 Life Real Estate - 71",
+    "phone": "+97143387300",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Homes4life present this elegant fully furnished 1-bedroom apartment in Elite Business Bay Residence, ideally located in the heart of Business Bay, one of Dubai’s most vibrant and fast-growing districts.\n\nProperty Features:\n1 Bedroom\nFully Furnished\n2 Bathroom\nSpacious Living and Dining Area\nModern Fully Equipped Kitchen\nBuilt-in Wardrobes\nBalcony with City/Canal Views\nHigh-Quality Finishes\nCovered Parking Space\n\nThis well-maintained apartment offers a spacious layout with contemporary interiors, a bright living and dining area, a fully equipped modern kitchen, built-in wardrobes, and a private balcony with open city or canal views depending on the unit. Designed for comfort and convenience, it is perfect for professionals or couples seeking a central Dubai lifestyle.\n\nFeel free to contact for the viewing and more details\nM Khubaib",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/4fc53acc-59c5-4b25-94a5-a15fb946f8f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/4dfb674c-27cf-4ca4-8bdf-15340dfe8331/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/e683e2e1-484d-41f5-be02-e6d9d93c4d62/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/2baee29a-a902-42b1-bb13-fb945b91e19c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/dc04aadc-794b-46a4-9e7a-f59a8148cde9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/8764ba57-c8ac-42e4-9b20-414b8a14517e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/92bbf0bc-da2b-49b4-9c3e-4eb4acdc6877/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/c6b41d29-0b57-40d8-b6f5-9559d9e3d5f3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/90babdf7-1981-470d-9877-0eb90d02ade5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CCPMJ9MR2DK4JRXDW74YRJDMR/b0f4789b-2b36-4b6a-8870-b70ac38dd34a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "H4L-3624183",
+    "listed_days_ago": 19,
+    "broker_license": "68012",
+    "agency_license": "831343",
+    "zone_name": "Elite Business Bay Residence",
+    "dld_permit": "7153245063",
+    "rera_authority": "HOMES  4 LIFE REAL ESTATE BROKER (L.L.C) (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zdp9e30vvzkdn6zkgq9tz9jr8sqxvgg3mksyifgmvqipfxwss"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": 1.53,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

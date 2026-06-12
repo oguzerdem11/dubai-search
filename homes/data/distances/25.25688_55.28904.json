@@ -1,0 +1,18 @@
+{
+  "lat": 25.25688,
+  "lng": 55.28904,
+  "building_name": "Al Raffa",
+  "community": "Bur Dubai",
+  "driving_km": 31.81,
+  "driving_min": 30.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 30.0,
+  "walking_min": 399,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 27.3,
+  "marina_driving_min": 25.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 28.8,
+  "marina_walking_min": 383,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

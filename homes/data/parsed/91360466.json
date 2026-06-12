@@ -1,0 +1,91 @@
+{
+  "listing_id": "91360466",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-a-new-dubai-gate-2-91360466.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "New Dubai Gate 2",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster A",
+  "address_full": "New Dubai Gate 2, JLT Cluster A, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.065736770629883,
+    "lng": 55.137451171875
+  },
+  "price_aed_yearly": 79900,
+  "price_aed_monthly": 6658.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 694,
+  "size_m2": 64.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Bilal Shah",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis properties to present furnished 1 bedroom apartment in Dubai gate 2 in JLT Cluster A for Rent.\nProperty Details:\n-Vacant Ready to move\n- 1 BEDROOM\n- 2 Bathroom\n- Bright Living and Dining area\n- open Kitchen\n- Built in wardrobes\n- 1 Car Parking space\n- Size: 694 Square feet\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, \nWith each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\nNexxis Real Estate, Al Barsha, Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/f663c6ec-47fe-464f-b2d1-9fe477342f5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/2eeab909-945b-40a1-85dd-b4788eb35fa1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/89840a11-da7f-4e4b-a441-02d7d1383a43/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/4ad461d0-08f5-46e9-8121-65518a2a718d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/609fb367-cfb2-4f7a-9524-9e4c6e556433/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/c75f9455-d925-406d-9b12-a1028283b634/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/88583353-2017-4edb-8310-31edc0e7f2d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/d11dafb9-658c-4df6-85c2-cc48f91ecc3a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/e053f4db-63fd-4bdb-9e5d-8321b117b228/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/59D7A4VET7NJARXPCQTGS3A29W/c9b82431-6e30-45ac-bd26-697fb962d0a6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AH-DG2-2BR-FUR-R1",
+    "listed_days_ago": 23,
+    "broker_license": "50581",
+    "agency_license": "1376976",
+    "zone_name": "New Dubai Gate 2",
+    "dld_permit": "7117451535",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=d35r8kxfg660raygvot30bgn7l38luan2chzdtguepcbwovxa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.54,
+    "size_vs_average_pct": -19.4,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

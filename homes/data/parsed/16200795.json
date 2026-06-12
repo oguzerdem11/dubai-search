@@ -1,0 +1,88 @@
+{
+  "listing_id": "16200795",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-crown-16200795.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Marina Crown",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Crown, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090208053588867,
+    "lng": 55.148292541503906
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 749,
+  "size_m2": 69.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Naseerullah Mum Nawaz",
+    "agency": "Triangle City Real Estatebroker L.L.C",
+    "phone": "+971553543246",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Pashto"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Skyline Elegance | Fully Furnished | Prime Location\n\nWelcome to Marina Crown, a prestigious apartment situated in the heart of Dubai Marina. This exquisite 1-bedroom, 2-bathroom residence boasts a generous built-up area of 749.92 sq.ft and offers breathtaking views, making it the perfect sanctuary for both relaxation and entertainment.\n\nKey Highlights:\n- Spacious layout with an open-plan design\n- 1 bedroom with built-in wardrobes and walk-in closet\n- 2 modern bathrooms\n- Central A/C & heating\n- Expansive balcony with stunning landmark views\n- Premium amenities including shared pool, gym, and children's play area\n- Covered parking available\n- Pet-friendly community\n- Ideal for end-users or investment opportunities\n\nNearby Facilities:\nNearest school: Dubai British School – 1.5 km  \nNearest restaurant: Pier 7 – 500 m  \nNearest airport: Dubai International Airport – 30 km  \n\nThis beautifully designed apartment features elegant finishes, maximizing the lifestyle of luxury and comfort. Enjoy easy access to world-class shopping, dining, and entertainment options right at your doorstep in this vibrant community.\n\nDiscover your new home at Marina Crown. For more details or to book a viewing, contact Triangle City Real Estate today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/d0381cf2-ee2b-4b6c-980e-19bec4b68418/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/fdd8adbe-80fe-49c2-a97d-9f8e9ed989cd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/04ba1728-2301-48b1-bcde-5246e45f152b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/1ba9cf08-2144-4466-a2b5-7d62984760a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/75174d32-844a-473d-aa10-ff080ba42003/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XM55PV5YQCB9A2M9RK9JVRYN5C/b0e09cc6-28ec-4768-9e38-dabb90be6ee1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "APM9744",
+    "listed_days_ago": 132,
+    "broker_license": "22243",
+    "agency_license": "641964",
+    "zone_name": "Marina Crown",
+    "dld_permit": "7115629500",
+    "rera_authority": "TRIANGLE CITY REAL ESTATEBROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=as193uyely2v7d317xpkzkozvsa7cq20b8jnzfuagfnfzizyp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.13,
+    "size_vs_average_pct": -12.5,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

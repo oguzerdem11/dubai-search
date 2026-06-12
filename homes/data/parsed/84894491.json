@@ -1,0 +1,88 @@
+{
+  "listing_id": "84894491",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-emirates-gardens-1-rose-2-84894491.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Rose 2",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Emirates Gardens 1",
+  "address_full": "Rose 2, Emirates Gardens 1, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.052326202392578,
+    "lng": 55.21482849121094
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 865,
+  "size_m2": 80.36,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shagufta Rehman",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "KDK Real Estate proudly presents this beautifully maintained 1-bedroom apartment in Rose 2, offering modern living designed for comfort, convenience, and a contemporary lifestyle.\n\nProperty Details:\n\n• 1 Spacious Bedroom\n• 2 Bathrooms\n• Open Kitchen with Appliances\n• Parking Space\n• Built-in Wardrobes\n• Private Balcony\n• Pool View\n• High Floor\n\nAmenities & Features:\n\n• Kids Play Area\n• Fully Equipped Gym / Health Club\n• Swimming Pool\n• Balcony / Terrace\n• Pets Friendly\n• Near to Exit and Entrance\n\n\n For more details or to arrange a viewing, contact Ms. Shagufta today!\n•\t\nWhy Choose KDK Real Estate?\n\nKDK Real Estate is a dynamic, RERA-certified brokerage based in Dubai, committed to delivering results with integrity and expertise. With a strong portfolio across residential and commercial properties, we provide:\n\n• Tailored property tours designed around your exact needs\n• Exclusive access to high-potential local & international investments\n• Complete transparency with a professional, client-first approach\n• In-depth market insights backed by expert guidance\n\nWith KDK Real Estate, you don’t just find a property, you secure the right opportunity",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/b4f17b6c-94f5-41b1-b67c-4537dbc013c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/a0c04055-4d84-42ae-b745-06fb8358d335/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/9cc76715-493a-4a4d-9aa8-60629fff04ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/9b108741-79ea-4b8d-9711-1873b59c8082/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/bc8d9239-e8ba-4be8-9554-448eb25cb8e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/ffb88252-cb8b-4945-a956-7e7060b9510d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/380e7a9c-a816-436f-9a63-cb304eca0dc2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1QH9J38GE5XB4Z8K4E1ZE26MBC/90c1f076-4771-4f8d-bc65-2d1b01c5d3ae/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1QH9J38GE5XB4Z8K4E1ZE26MBC",
+    "listed_days_ago": 38,
+    "broker_license": "78418",
+    "agency_license": "1177702",
+    "zone_name": "Rose 2",
+    "dld_permit": "7126003200",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pznqr0r31ll4u4w1efs8aumcgv9fctx36u05drzvlmkzjzbdt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.33,
+    "size_vs_average_pct": 4.85,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

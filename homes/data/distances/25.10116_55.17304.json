@@ -1,0 +1,18 @@
+{
+  "lat": 25.10116,
+  "lng": 55.17304,
+  "building_name": "Mercure Dubai Barsha Heights Hotel Suites & Apartments",
+  "community": "Barsha Heights (Tecom)",
+  "driving_km": 11.19,
+  "driving_min": 16.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 5.34,
+  "walking_min": 71,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.67,
+  "marina_driving_min": 12.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.48,
+  "marina_walking_min": 73,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

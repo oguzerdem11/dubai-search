@@ -1,0 +1,89 @@
+{
+  "listing_id": "89191105",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-e-global-lake-view-89191105.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Global Lake View",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster E",
+  "address_full": "Global Lake View, JLT Cluster E, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.071245193481445,
+    "lng": 55.140804290771484
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 570,
+  "size_m2": 52.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Musadique Shahzad",
+    "agency": "Sygma Real Estate",
+    "phone": "+97142432670",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Jumeirah Lake Towers\nGlobal Lake View\n1 Bedroom\n1 Bathroom\n570 Square Feet\nUnfurnished\nWell Maintained \nIn front Of Metro Station\nRent AED 72,000.00\n\nGlobal Lake View is a landmark of residential magnificent and not just mere residence but an absolute life style. Situated in the heart of Jumeirah Lake Towers the Global Lake View is designed to measure up to the exacting standards of a perceptive new breed of homeowners.\n\nJumeirah Lake Towers is a sought-after community with various restaurants, cafes and shops in the vicinity. The community features numerous high-rise towers built around a beautiful lake. This is why apartments for sale in JLT are very much in demand.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/612f5c45-4f3a-4b7a-ab49-8850038881db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/ae578197-cdde-495c-9493-0f5c44e338e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/ac4b08ed-f734-4765-9e48-f6caae1c3e6b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/75e3e9d5-38c8-4b8f-9b9a-2bda3a5c2143/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/e040030d-e36b-4656-b06b-c767c639351e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/1d7d6060-6ed3-4beb-916d-224da847cb50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/a0cd06d3-6187-4571-8d0d-d35e7629a5e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/37700f32-f7ee-48da-a4a6-a79ad9e6bb45/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/M6Z438MA8TPX84GC146T1H4H9G/5af234b9-9305-438d-b1d5-3b17cc9a8925/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SR-R-ME-4441",
+    "listed_days_ago": 28,
+    "broker_license": "36015",
+    "agency_license": "775185",
+    "zone_name": "Global Lake View",
+    "dld_permit": "7144457090",
+    "rera_authority": "SYGMA REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=qeohn51ae90ozlqxxty5xa21wsg0s3on231xaqpjucbkbwutm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32,
+    "size_vs_average_pct": -33.8,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

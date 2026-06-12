@@ -1,0 +1,88 @@
+{
+  "listing_id": "84904199",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-arcade-tower-84904199.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Marina Arcade Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Marina Arcade Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.09013557434082,
+    "lng": 55.1503791809082
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1653,
+  "size_m2": 153.57,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mahmoud Abouelella",
+    "agency": "MASAR ALAMEEN REAL ESTATE L.L.C",
+    "phone": "+971522417744",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Ghassan & Mare Properties LLC is delighted to present this furnished 2-bedroom apartment for rent in Marina Arcade Tower in Dubai Marina offers a practical layout with an open-plan living and dining area. The home features multiple well-appointed bedrooms with modern decor, along with three bathrooms that support everyday convenience. Large windows bring in good natural light and frame attractive city and downtown views, creating a bright interior in a well-known Marina address. \n\nKey Features:\n2 Bedrooms\n3 Bathrooms\nFurnished\nOpen-plan living area\nModern dining space\nBuilt-in wardrobes\nBalcony\nCity view\nDowntown skyline view\nTile flooring\nAdditional Features:\nFloor-to-ceiling windows\nSheer and blackout curtains\nPendant ceiling lights\nArea rugs in living spaces\nUpholstered beds\nSound-insulated building\nFitted Bosch kitchen appliances\nCovered parking\nBuilding lobby\n24-hour concierge\nCCTV security\nValet parking for visitors\n\nLocated in Dubai Marina, Marina Arcade Tower offers a gym, swimming pool and a community hall for events, supporting an active and social lifestyle. Residents benefit from a rooftop sky garden with jogging track and relaxation areas, as well as an interactive kids’ play area. The building is designed to provide practical facilities such as a large modern gym, steam and sauna, and soundproofed apartments and common areas. \nDubai Marina is a waterfront community with a wide range of dining, retail and leisure options, along with easy access to major roads and public transport. Dubai Marina Mall is around 3 minutes away, while Dubai Marina Walk and Skydive Dubai can be reached in about 7 minutes. This location combines convenient connectivity with a well-established residential environment close to key Dubai attractions.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/56e2a792-c168-4964-97d4-fe3721623d31/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/0032713e-c155-4b00-ba7b-8e7cfacb645e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/283792e6-1e35-4853-9513-17e5908ace79/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/66be67a0-109b-4207-a24f-f9509eb26845/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/17a89db3-a204-422c-8837-25689b0a2efd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/cd738b78-de25-41c8-8c1c-60a5aa754336/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/30294bce-3772-4897-8e79-d0f8b34d1a9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB66JQDGTWEY5BSSBRA4ZAGM0C/636cf6c7-087c-4379-b0fb-59249ec3457c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XB66JQDGTWEY5BSSBRA4ZAGM0C",
+    "listed_days_ago": 38,
+    "broker_license": "54254",
+    "agency_license": "1120082",
+    "zone_name": "Marina Arcade Tower",
+    "dld_permit": "7118049895",
+    "rera_authority": "MASAR ALAMEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=kcsshrmbqkv04xgq16j8qv54zvkcxpzee169ndiijnrehhhck"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.21,
+    "size_vs_average_pct": 19.01,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

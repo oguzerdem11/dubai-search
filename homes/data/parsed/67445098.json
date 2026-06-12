@@ -1,0 +1,86 @@
+{
+  "listing_id": "67445098",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-damac-heights-15551967.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Damac Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Damac Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.087251663208008,
+    "lng": 55.145572662353516
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 959,
+  "size_m2": 89.09,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Harris Sajed",
+    "agency": "Williams International Real Estate",
+    "phone": "+971501147166",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Stunning Views | Contemporary Design | Prime Location\n\nDiscover a luxurious lifestyle at Damac Heights, a prestigious apartment located in the heart of Dubai Marina. This stylish one-bedroom residence boasts breathtaking views of the marina, offering a blend of comfort and sophistication. With its expansive built-up area of 959 sq.ft, this apartment is perfect for both discerning homeowners and astute investors looking for a prime property.\n\nKey Highlights:\n- 1 spacious bedroom with en-suite bathroom\n- 959 sq.ft built-up area\n- tastefully furnished with high-end finishes\n- sensational marina views \n- exclusive amenities including a swimming pool and gym \n- secure parking available \n- excellent rental yield potential \n\nNearby Facilities:\nNearest school: Emirates International School – 1.5 km  \nNearest restaurant: The Cheesecake Factory – 500 m  \nNearest airport: Dubai International Airport – 30 min \n\nBoasting a modern layout, Damac Heights encompasses premium features that cater to your every need. Enjoy an unparalleled marina lifestyle with easy access to vibrant dining, retail, and entertainment options. Embrace the perfect balance of luxury and convenience in a community that radiates energy and elegance.\n\nFor further details or to schedule a viewing of this magnificent apartment, reach out to Williams International today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/93701fdc-c371-4c55-90be-168504edf684/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/a3e1293f-5e8b-4ce6-8deb-9f02ea33d836/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/b0093e8b-46b5-4584-a604-704ecfd440df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/97a5a2f8-3f07-40d5-ab5b-32cbf5ecc635/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/540cd64e-0437-4216-90d1-018795991787/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/761ac09e-e181-4412-a14b-9f700e9efca5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01K99X63GJF6BR158ZPMTR23VT/53036c74-0f03-4c0e-8e04-13fd12501a62/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP29104",
+    "listed_days_ago": 218,
+    "broker_license": "85899",
+    "agency_license": "951444",
+    "zone_name": "Damac Heights",
+    "dld_permit": "7116765988",
+    "rera_authority": "MARC WILLIAMS INTERNATIONAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=k7ry97xfrk6xdjs3ehbevz02ep0s70kd3bv0nohqgtluxnwai"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": 11.51,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

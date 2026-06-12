@@ -1,0 +1,90 @@
+{
+  "listing_id": "75013809",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-75013809.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 87000,
+  "price_aed_monthly": 7250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 836,
+  "size_m2": 77.67,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": true,
+  "available_from": "2026-04-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Faisal",
+    "agency": "LUXURY DISTRICT REAL ESTATE",
+    "phone": "+971555363858",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Thank You For Choosing Luxury District Real Estate!!\n\nWe are happy to present this 1 bedroom apartment in Escan Tower, perfectly located in the heart of Dubai Marina.\n\nEscan Marina Tower is ideally situated close to all local amenities such as the Dubai Metro, supermarkets, cafes, restaurants, and Marina Walk. Residents enjoy quick access to Sheikh Zayed Road and the vibrant lifestyle Dubai Marina is known for.\n\nBuilding Amenities:\nTemperature-controlled Swimming Pool\nFully Equipped Gymnasium\n24/7 Security & CCTV Surveillance\nHigh-Speed Elevators\nConcierge & Reception Area\nCovered Parking\nWell-maintained Common Areas\n\n No of cheques can be negotiable.\n\nResidents benefit from premium amenities including 24/7 security, a swimming pool, fitness facilities, and secure parking within a professionally managed tower. Located in a vibrant marina community, the property offers easy access to restaurants, retail outlets, leisure destinations, and major transport routes.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/cf7f1112-a7fd-4d0d-966a-032aa184b4c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/ab265d5f-c1c4-4bf8-a5e4-42e8819a43a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/77994b50-ae80-492e-b218-5defe7e8fbe5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/2beb7093-5654-47f3-808d-74b5ad07f3f0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/20fb8626-0620-45cf-ad28-9fb470c52691/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/8b16200b-0446-45e0-aacf-02ffab0aee31/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/d8c3f0b7-c73b-4a78-8d05-b91300fff15f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/06d4c74f-806f-4e23-841a-f2c16780ba77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NR0JZ3Q8KCZDB127V4S0F9K4T4/a6f58bff-c20e-4156-8baf-c97ce744f150/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NADSHAH-ESCANTOWER",
+    "listed_days_ago": 62,
+    "broker_license": "39344",
+    "agency_license": "1136077",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117661051",
+    "rera_authority": "LUXURY DISTRICT REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=57sdyslm2bfwcby3j6swkrf4kdzdmjt3exjeuqbyscemnbeqh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.01,
+    "size_vs_average_pct": -2.34,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

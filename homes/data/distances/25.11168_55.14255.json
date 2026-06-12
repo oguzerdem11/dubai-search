@@ -1,0 +1,18 @@
+{
+  "lat": 25.11168,
+  "lng": 55.14255,
+  "building_name": "Al Sarrood",
+  "community": "Palm Jumeirah",
+  "driving_km": 10.91,
+  "driving_min": 14.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.29,
+  "walking_min": 97,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.4,
+  "marina_driving_min": 9.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.08,
+  "marina_walking_min": 81,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

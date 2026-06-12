@@ -1,0 +1,92 @@
+{
+  "listing_id": "79428934",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-barsha-al-barsha-1-art-residence-79428934.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Art Residence",
+  "community": "Al Barsha",
+  "sub_area": "Al Barsha 1",
+  "address_full": "Art Residence, Al Barsha 1, Al Barsha, Dubai",
+  "coordinates": {
+    "lat": 25.11124610900879,
+    "lng": 55.18742752075195
+  },
+  "price_aed_yearly": 66000,
+  "price_aed_monthly": 5500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1046,
+  "size_m2": 97.18,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Waqas Abdul Hye",
+    "agency": "UNIQE STYLE REAL ESTATE L.L.C",
+    "phone": "+97142710153",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Uniqe Style Real Estate is proud to present virtual tours for most of our properties.\n360 virtual tours will allow users to view and inspect every space and corner of the unit at your own pace and convenient. Virtual tours are available in our ads 24/7.\n\n1 Bedroom                                                                                                                                     \n2 Bathrooms\nKitchen with Wooden Cabinets\nBuilt-in Wardrobes\nPool\nGym\n1 Parking Space\nFree General Maintenance\n\nThe location of the building gives easy access to public transportation. Several cafeterias and restaurant are also near the building.\n\nFore more information, please contact us or visit our website where you can find extensive selections of residential and commercial units available in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/69042d24-66aa-414a-95be-54b6e2091386/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/b9b16a5d-74b8-42a8-9000-fb569ed1a2cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/16d565de-e41d-4481-b609-d06c44ea06d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/d6dfd5bc-00d9-49ed-ad12-7b7c5e03eed1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/94e4e421-73c2-4e7d-9245-35d4d9f1cfe4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/c23e6650-7277-4c00-a7d7-457dc0ae3d70/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/4d8df84b-1f94-4f72-8252-899f781cce02/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/47849329-39d3-4a3d-a309-76d8ce671897/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/30c4ed16-efe7-45a5-9c0e-69b914211daa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GQ57Z73GD5D630K2Q99M3VJ10/66433c15-eb4c-498a-81b7-7a7a1b7111d9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ARTRES-16",
+    "listed_days_ago": 51,
+    "broker_license": "40312",
+    "agency_license": "1093190",
+    "zone_name": "Art Residence",
+    "dld_permit": "72300206516",
+    "rera_authority": "UNIQE STYLE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5fei45qkiwn0qflv9gmmtkqrg7obm3eqnzh7olaueczvkgecx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.36,
+    "size_vs_average_pct": 25.27,
+    "area_average_rent": 72817,
+    "area_average_size_sqft": 835
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

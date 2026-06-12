@@ -1,0 +1,89 @@
+{
+  "listing_id": "16337076",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-m-icon-tower-1-16337076.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Icon Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster M",
+  "address_full": "Icon Tower 1, JLT Cluster M, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.064767837524414,
+    "lng": 55.13881301879883
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1097,
+  "size_m2": 101.91,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": 3,
+  "payment_negotiable": false,
+  "available_from": "2026-03-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anila Rehman",
+    "agency": "Reliable Home Properties",
+    "phone": "+971561883983",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for rent in Icon Tower 1, JLT Cluster M\nReliable Home Properties is Delighted to Present this Fully Furnished  to 2 -Bedroom Apartment for Rent in Icon Tower 1, Jumeirah Lake Towers (JLT), Dubai, UAE\n\nDiscover comfortable and modern living in the heart of JLT. This well-maintained, fully furnished apartment offers a peaceful lake view, a smart layout  to a 2-bedroom, and generous living spaces — ideal for professionals and small families seeking convenience and lifestyle in a prime location.\nPrice Details: 125, 000 Only one Cheque\n                        130,000 Only Three Cheques\n\nSize: 1097.92 Sq. Ft\n\nPROPERTY DETAILS:\n* 2 Bedrooms\n* 3 Modern Bathrooms\n* Fully furnished\n* Large living & dining area\n* Well-designed layout with excellent space utilization\n\n\nCommunity Highlights – Icon Tower 1:\n* Swimming pool\n* Fully equipped gym\n* 24/7 security\n* Covered parking\n* High-speed elevators\n* Retail outlets & supermarkets nearby\n* Easy access to Sheikh Zayed Road\n* Walking distance to Metro station\n\nAbout Icon Tower 1:\nIcon Tower 1 is a well-established residential tower in Jumeirah Lake Towers, offering residents a comfortable lifestyle with easy access to dining, retail, and public transport. The tower is known for its spacious layouts, community surroundings, and convenient connectivity across",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/db9cd272-65a3-4b12-95f4-ed7c5978724b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/65caaf9d-db16-4cb1-9eff-66fda08f6fef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/8bbc7590-97fa-4d14-b13e-e17ec094971a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/38e0bd72-eacc-47b0-b569-a43fcd51b147/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/70abb559-d026-4a57-ae81-35c8cb956722/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/12c1d2ad-0f5a-4d32-9c02-9fef73052f41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2RQRGCSGG6CMAVJZQW0RZ9SFK8/154c7537-3bfe-40ff-a9df-3f94d935d687/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RHP174AR",
+    "listed_days_ago": 115,
+    "broker_license": "53887",
+    "agency_license": "978595",
+    "zone_name": "Icon Tower 1",
+    "dld_permit": "7127782700",
+    "rera_authority": "RELIABLE HOME PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hyi558sq6l27dly4r9izki04cfc6fb1rp5cwaiypjhyxqtfsa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.84,
+    "size_vs_average_pct": -20.04,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.18422,
+  "lng": 55.2758,
+  "building_name": "Damac Maison Prive B",
+  "community": "Business Bay",
+  "driving_km": 26.06,
+  "driving_min": 26.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.16,
+  "walking_min": 321,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.55,
+  "marina_driving_min": 21.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.96,
+  "marina_walking_min": 305,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

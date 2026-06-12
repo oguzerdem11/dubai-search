@@ -1,0 +1,18 @@
+{
+  "lat": 25.14838,
+  "lng": 55.39787,
+  "building_name": "Prestige Building",
+  "community": "Al Warsan",
+  "driving_km": 38.24,
+  "driving_min": 34.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 54.69,
+  "walking_min": 728,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 36.52,
+  "marina_driving_min": 36.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 53.48,
+  "marina_walking_min": 712,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

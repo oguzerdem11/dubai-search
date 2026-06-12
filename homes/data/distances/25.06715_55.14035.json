@@ -1,0 +1,18 @@
+{
+  "lat": 25.06715,
+  "lng": 55.14035,
+  "building_name": "High floor | Modern interiors | Prime JLT location",
+  "community": "MBL Royal",
+  "driving_km": 2.78,
+  "driving_min": 5.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.83,
+  "walking_min": 11,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.76,
+  "marina_driving_min": 11.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.3,
+  "marina_walking_min": 31,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

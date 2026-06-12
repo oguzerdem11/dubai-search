@@ -1,0 +1,89 @@
+{
+  "listing_id": "90907090",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-art-xv-90907090.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Art XV",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Art XV, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18180274963379,
+    "lng": 55.279075622558594
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 811,
+  "size_m2": 75.34,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This 1-bedroom residential apartment for rent is located in Art XV Tower, Business Bay. The home is unfurnished and positioned on a mid floor, offering a practical layout with a bright living area, separate bedroom, and full bathroom. Large windows and a sliding glass door connect to a covered balcony with open downtown city views.\n\nKey Amenities/Features:\n- 1-bedroom apartment\n- Unfurnished layout\n- Covered balcony with downtown city view\n- Spacious living and dining area\n- Enclosed kitchen with cabinets and built-in oven\n- Full bathroom with bathtub and marble finishes\n- Guest washroom with modern fittings\n- Tiled flooring throughout\n- Access to outdoor swimming pool\n- Canal and skyline views from the building\n\nComprehensive List of Property Features:\n- Balcony with glass railing for open views\n- Bedroom with built-in wardrobe\n- Sliding glass doors for natural light\n- Multiple city, canal and skyline view corridors\n- High-rise residential tower with modern façade\n- Lobby and common circulation areas\n- Close to community facilities in Business Bay\n- Easy access to nearby retail and dining options\n- Short drive to Downtown Dubai landmarks\n- Proximity to main business and commercial hubs\n- Public transport and road links in the wider area\n- Suitable for long-term residential use",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/48326d73-f1d8-4da8-9885-0a397113002a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/399f2a06-45a5-419a-b42d-4e5c69dc0165/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/893bc6c6-6810-4fe2-ab46-0d080bf8db11/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/142b7910-6a3d-4c70-ac94-142d910e0a8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/ded02f20-a130-45e3-9381-a5a141dd7a40/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/055a4e9b-e78a-4244-9edc-f4400c3b4054/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/fb36652a-e4c1-463c-836a-ca5d1109769b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GB7WKZDPW736C0RYGXE2GJBHX0/4b48c544-71d3-4b80-a4cb-58831b0c7dac/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-KZDPW736C0RYGXE2GJBHX0",
+    "listed_days_ago": 24,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Art XV",
+    "dld_permit": "7144013597",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ujidquu4fvmxvza7ay5slux4qil1wi7xfdkiytulogrbshymm"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.16,
+    "size_vs_average_pct": -11.66,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

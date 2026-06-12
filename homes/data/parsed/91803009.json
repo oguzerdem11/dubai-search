@@ -1,0 +1,86 @@
+{
+  "listing_id": "91803009",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-scala-tower-91803009.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Scala Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Scala Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18531036376953,
+    "lng": 55.2857780456543
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 747,
+  "size_m2": 69.4,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Atif Shahzad",
+    "agency": "FUTURE EMPIRE REAL ESTATE",
+    "phone": "+971563603973",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Details:\n\n- One Bedroom\n- Two Bathrooms\n- 747 Sqft\n- Fully Furnished\n- Gym\n- Pool\n- Serviced lobby\n- kids' play area\n- Covered Parking\n\nThe Scala Tower is a 23-storey waterfront residential building ideally located in the heart of Business Bay, directly overlooking the Dubai Water Canal. The tower offers residents a comfortable urban lifestyle with premium facilities including a state-of-the-art fitness club with sauna, steam room and Jacuzzi, high-speed internet connectivity, and access to digital and satellite TV. Residents also benefit from three high-speed elevators, shaded and underground parking, a convenient ground-floor retail area with shops and a coffee shop, as well as 24-hour CCTV security and maintenance services—making it an ideal choice for modern city living in one of Dubai’s most vibrant districts.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JSCA2A5DY30K3T61YGG414A1K0/7770d0d7-63d9-4456-987c-4113f8233398/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JSCA2A5DY30K3T61YGG414A1K0/80c07746-5148-41e5-ac8e-27e6f3355097/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JSCA2A5DY30K3T61YGG414A1K0/b431640a-ee21-48d2-ad3c-bcc5d5d2bc85/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JSCA2A5DY30K3T61YGG414A1K0/f91c8711-e7a9-4431-b5c5-8c235c5b37da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JSCA2A5DY30K3T61YGG414A1K0/3f1e252c-76bd-4a39-abe2-69c1c801818c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Wa-5DY30K3T61YGG414A1K0",
+    "listed_days_ago": 22,
+    "broker_license": "55041",
+    "agency_license": "885805",
+    "zone_name": "Scala Tower",
+    "dld_permit": "7127674400",
+    "rera_authority": "FUTURE EMPIRE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=95mgb4oa88262ugtq4zebvz723duwbkgiwl5yawncpchugxyn"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -18.63,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

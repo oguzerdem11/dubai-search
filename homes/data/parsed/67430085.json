@@ -1,0 +1,91 @@
+{
+  "listing_id": "67430085",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-y-lake-shore-tower-67430085.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Lake Shore Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Y",
+  "address_full": "Lake Shore Tower, JLT Cluster Y, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.078487396240234,
+    "lng": 55.15309143066406
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 967,
+  "size_m2": 89.84,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Kazim Hussain Shabbir Hussain",
+    "agency": "EVH Real Estate",
+    "phone": "+971551280285",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Urban energy meets refined living in this inviting one-bedroom apartment at Lake Shore Tower. Designed for those who appreciate space and light, the layout unfolds seamlessly from a generous living area to a private balcony where city breezes offer constant refreshment. Every corner feels purpose-built for comfort, with floors that echo the rhythm of modern Dubai life just beyond your windows. The apartment’s thoughtful design makes daily routines feel effortless. Natural light floods through expansive windows, casting soft patterns across contemporary surfaces.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/840a2adc-09c0-41da-9da9-719559e1beb6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/6d551da0-c9e5-4409-aee2-4100e1c2c46a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/4eb0b538-a76a-41bd-997a-10b68fe9306d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/23973cee-cc65-4e5f-8cd9-7f964f499460/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/547760fa-0cf0-47f7-91f7-e7381cfa6408/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/6ba8c271-22be-4994-908e-d97f1017e3e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/a9f31d19-4432-48f8-9411-77498fbb76e7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/52005bbb-a61f-4f6c-b27e-a23b70be21c3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/cc26656b-1e15-4197-8a4a-93400567dc44/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/aca2c96d-2dc8-456a-9185-94eae3021e79/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CE9EBZR9WSFXND9F4KDXDTKPKR/eb7fc118-3a14-4c14-b8af-f99c05a9f5cf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CE9EBZR9WSFXND9F4KDXDTKPKR",
+    "listed_days_ago": 80,
+    "broker_license": "72980",
+    "agency_license": "1125271",
+    "zone_name": "Lake Shore Tower",
+    "dld_permit": "7125530400",
+    "rera_authority": "E V H REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=jjkdftmc1gk61zrnf9zzioy1p7iy94p36prlimebwlmkkfbnr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -19.72,
+    "size_vs_average_pct": 12.31,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

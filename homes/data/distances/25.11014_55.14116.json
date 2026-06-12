@@ -1,0 +1,18 @@
+{
+  "lat": 25.11014,
+  "lng": 55.14116,
+  "building_name": "Ready to move in | Unfurnished | North Residence",
+  "community": "The Fairmont Palm Hotel & Resort",
+  "driving_km": 11.03,
+  "driving_min": 14.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.33,
+  "walking_min": 98,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.52,
+  "marina_driving_min": 9.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.12,
+  "marina_walking_min": 82,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

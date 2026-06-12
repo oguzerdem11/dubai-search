@@ -1,0 +1,18 @@
+{
+  "lat": 25.02507,
+  "lng": 55.14616,
+  "building_name": "Al Furjan",
+  "community": "Al Furjan",
+  "driving_km": 8.6,
+  "driving_min": 12.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.26,
+  "walking_min": 97,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 12.91,
+  "marina_driving_min": 17.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 8.47,
+  "marina_walking_min": 113,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

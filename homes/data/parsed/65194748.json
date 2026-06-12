@@ -1,0 +1,88 @@
+{
+  "listing_id": "65194748",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/hotel-apartment-for-rent-dubai-business-bay-royal-continental-suites-65194748.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Royal Continental Suites",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Royal Continental Suites, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18297576904297,
+    "lng": 55.28345489501953
+  },
+  "price_aed_yearly": 119999,
+  "price_aed_monthly": 9999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 778,
+  "size_m2": 72.28,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Prince Abongnuk Akum",
+    "agency": "Olasor Holiday Homes",
+    "phone": "+971582795769",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience the gold standard of city living. Olasor Holiday Homes is proud to present this spacious, elegantly furnished Studio sanctuary. Spanning 789 sq. ft., this bright and modern residence offers an unmatched lifestyle for those who value service, convenience, and stunning views.\n\nThe Olasor Service Advantage\n\nUnlike traditional apartments, our hotel-residence suites offer a refined, stress-free lifestyle:\n\n24/7 Professionalism: Dedicated concierge, valet parking, and round-the-clock reception and security.\n\nModern Comforts: High-quality finishes, built-in wardrobes, and a bright, open living and dining area.\n\nPanoramic Views: Large windows overlooking the Full Dubai Canal.\n\nAll-Inclusive Living: Your stay includes DEWA (Electricity/Water) and high-speed Wi-Fi—no extra bills.\n\nPremium Building Amenities\n\nRooftop Retreat: Take a dip in the stunning rooftop swimming pool with city views.\n\nWellness Center: Full access to a state-of-the-art gymnasium and spa facilities.\n\nConvenience: One dedicated covered parking space.\n\nFully Equipped: A fitted kitchen and stylish furniture throughout, ready for immediate move-in.\n\nThe Heart of Business Bay\n\nLocated in the city's most vibrant professional hub, you are minutes away from Downtown Dubai, the Burj Khalifa, and the finest dining the city has to offer.\n\nReady to Experience Elevated Living?\n\nBook your next Dubai stay with Olasor Holiday Homes.\n\nContact Olasor Holiday Homes today for bookings and more information!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/03736ff8-fd20-4d39-a946-f18ea41e8d03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/aa628a77-d6ad-4b80-b46e-066fe6819085/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/9aaac259-03e3-493b-a260-de4403013812/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/aed08eec-4358-4e75-95aa-68848d5274bc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/ce3d9f06-c833-48d7-a9cd-ddbf7d156612/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/91d89b96-8635-48b9-9fcd-f8405b841215/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/aaee1746-ac8c-4850-bc75-aa5fb4c03fb7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QYWZW52CXVP8C0WJKZQ5RJ0WC/4e9aa57a-3099-4a92-9f69-fcf751c8efba/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "0QYWZW52CXVP8C0WJKZQ5RJ0WC",
+    "listed_days_ago": 86,
+    "broker_license": "000",
+    "agency_license": "",
+    "zone_name": "Royal Continental Suites",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": null,
+    "size_vs_average_pct": null,
+    "area_average_rent": null,
+    "area_average_size_sqft": null
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

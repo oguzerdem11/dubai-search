@@ -1,0 +1,18 @@
+{
+  "lat": 25.07321,
+  "lng": 55.13164,
+  "building_name": "Family-Friendly 2BR | Amwaj JBR | 2 Min Walk to Tram | Beach Access | All Bills Included",
+  "community": "Amwaj 4",
+  "driving_km": 4.61,
+  "driving_min": 6.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.26,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.65,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.43,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "89180998",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-satwa-jumeirah-garden-city-89180998.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Jumeirah Garden City",
+  "community": "Al Satwa",
+  "sub_area": "Al Satwa",
+  "address_full": "Jumeirah Garden City, Al Satwa, Dubai",
+  "coordinates": {
+    "lat": 25.227275848388672,
+    "lng": 55.2792854309082
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 770,
+  "size_m2": 71.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hasnain Gul",
+    "agency": "BAIT AL SAHER PROPERTIES",
+    "phone": "+971525960659",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Jumeirah Garden City timeless charm creates an atmosphere where heritage meets modern living, offering a residence that balances history with contemporary comfort. This 770 sqft unfurnished one-bedroom apartment features two bathrooms, built-in wardrobes, and a spacious walk-in closet that maximizes every inch of space. Central air conditioning ensures year-round comfort, while the balcony becomes your private retreat, framed by a sweeping view of a distinguished landmark. The layout’s intelligent design flows seamlessly from the inviting living space into the sleek bedroom sanctuary. Thoughtful touches like the lobby in the building elevate everyday entries into graceful moments, and the covered parking spot eliminates the stress of urban commuting. Each detail reflects a dedication to creating a livable, stylish canvas for you to make your own. Residents benefit from a fitness center and a pristine outdoor pool—perfect for maintaining wellness routines or cooling off after a long day. Security personnel are always present, providing peace of mind whether you’re at home or away. The building itself is a testament to elegant living, where classic meet modern in every corridor and common area. Al Satwa captivates with its rich historical vibe and convenient connectivity. The neighborhood thrums with budget-friendly shops, diverse eateries, and vibrant murals that tell stories of the past. Parks like Al Satwa Park and Al Khazzan Park invite relaxed weekends, while nearby malls such as Citywalk and the Dubai Mall satisfy every shopping desire. Public transportation via the Satwa bus station makes commuting effortless, positioning you minutes from downtown attractions. At just 75,000 AED for the year, spread across four convenient cheques, this apartment represents exceptional value in a community that preserves Dubai’s roots while embracing its future. It’s more than a place to live—it’s a gateway to experiencing the city’s soul.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/c2bf04ac-1c62-4ce8-9de4-0869c84b0e9e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/500431aa-9f2c-4cd5-90d3-061e843df468/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/95f932f2-8193-4b39-8df9-5d6c4271f8ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/89f6bcce-2c65-435d-8a45-45d3879d4ae5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/80eeb259-1aec-407e-a42d-e0e87e6d8312/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/fb086c8b-49b6-4c04-b619-9fec4c3fd187/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/8ba6f426-fa59-4375-826c-503732a07e81/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/ESJWBVQ42FGWWSP5CSG4JGAWQC/18b88738-f0ab-432c-84cd-35a2b7096f46/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "JGC-KRMIAN1B",
+    "listed_days_ago": 28,
+    "broker_license": "86488",
+    "agency_license": "1200186",
+    "zone_name": "Jumeirah Garden City",
+    "dld_permit": "71894812845",
+    "rera_authority": "BAIT AL SAHER PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5s54u1qdy1iuz5w5ohggh2fi40pvhwei6u05vahqvcjisohoj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.02,
+    "size_vs_average_pct": -7.67,
+    "area_average_rent": 86230,
+    "area_average_size_sqft": 834
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

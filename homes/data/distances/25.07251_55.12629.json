@@ -1,0 +1,18 @@
+{
+  "lat": 25.07251,
+  "lng": 55.12629,
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.26,
+  "driving_min": 8.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.86,
+  "walking_min": 38,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.28,
+  "marina_driving_min": 10.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.12,
+  "marina_walking_min": 28,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

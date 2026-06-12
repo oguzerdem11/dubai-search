@@ -1,0 +1,91 @@
+{
+  "listing_id": "84065795",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-mohammed-bin-rashid-city-district-one-residences-20-84065795.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Residences 20",
+  "community": "Mohammed Bin Rashid City",
+  "sub_area": "District One",
+  "address_full": "Residences 20, District One, Mohammed Bin Rashid City, Dubai",
+  "coordinates": {
+    "lat": 25.159460067749023,
+    "lng": 55.28763961791992
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 832,
+  "size_m2": 77.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Awais",
+    "agency": "Blue Homes Properties",
+    "phone": "+971553649768",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "BLUE HOMES PROPERTIES is pleased to present you with a One-bedroom apartment in District One ,Dubai, United Arab Emirates.\n\nOur Companies First Priority is to Fulfill Your Demands.\nRental Details\n\n\n\n\n100K YEARLY RENT .\n5% Refundable Security Deposit\n5% Agency Fee\n\n\n\n\n\nApartment Details:-\n\nSpacious Hall with Sunny Window\n1 Bright Capacious bedroom\n2 Bathroom\nBig Size Kitchen with Appliances \n Central AC\nOPEN VIEW \nBalcony\nCovered Free Parking\n\nBLUE HOMES PROPERTIES is established in 2016 manage to help thousands of customers find their dream home either it’s rental or purchasing own house.\n\nWe keep crying requirement in mind and find them their dream home according to their expectation\n\n\nWe will give you the best one according to your desires.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/e41d754e-f2ec-40bd-b8f3-0b6744c1a1ff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/6d8dd33a-64e7-4bb8-ba5f-727718993415/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/ea209b6b-25dc-4285-81c6-20fd9c48c27c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/c2467329-0e8c-4f51-9748-04806cefc2bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/9f127845-fa2f-4edc-9543-9f64ad7cc31b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/50cb4702-364d-4758-ab98-5c78e8b76542/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/7e63c7e0-345e-43ce-982a-5eb665197cb0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/56acfb91-4109-4375-802c-a125c1950846/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/fd5eb517-c519-4dd9-b138-5c5d03ccc3f6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8CQ0M4M036XGBEYNVENV5WF638/634d36e6-0fe5-4db9-afb4-ccfc553e16e3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "8CQ0M4M036XGBEYNVENV5WF638",
+    "listed_days_ago": 40,
+    "broker_license": "57429",
+    "agency_license": "718652",
+    "zone_name": "Residences 20",
+    "dld_permit": "71371129434",
+    "rera_authority": "BLUE HOMES PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=plpmxnmf943ihty49qdsq8h5ad6eq3w15xw1sjluvxodipbiz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.93,
+    "size_vs_average_pct": 10.79,
+    "area_average_rent": 107446,
+    "area_average_size_sqft": 751
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

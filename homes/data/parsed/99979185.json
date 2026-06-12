@@ -1,0 +1,85 @@
+{
+  "listing_id": "99979185",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-ocean-heights-99979185.html",
+  "scraped_at": "2026-06-12T05:26:19Z",
+  "building_name": "Ocean Heights",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Ocean Heights, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.090417861938477,
+    "lng": 55.148738861083984
+  },
+  "price_aed_yearly": 79990,
+  "price_aed_monthly": 6665.83,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 710,
+  "size_m2": 65.96,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed  Saqib",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "1-Bedroom Apartment | Fully Furnished | High Floor | Ocean Heights\n\nRoyal Place Real Estate is pleased to offer this beautifully furnished 1-bedroom apartment in Ocean Heights, Dubai Marina, providing comfortable living and excellent value in a prime waterfront location.\n\nProperty Details\n1 Bedroom Apartment\n2 Bathrooms\nFully Furnished\nHigh Floor\nSpacious and functional layout\nBright living and dining area\nModern fitted kitchen\nBuilt-in wardrobes\nLarge windows with stunning marina and city views\nWell-maintained unit\nBuilding & Community Features\nSwimming Pool\nFully Equipped Gymnasium\nSauna and Steam Rooms\nCovered Parking\nHigh-Speed Elevators\n24/7 Security and Concierge Services\nLocation Highlights\nPrestigious Dubai Marina address\nWalking distance to Dubai Tram\nEasy access to Sheikh Zayed Road\nClose to Marina Walk and JBR Beach\nSurrounded by restaurants, cafés, supermarkets, and retail outlets\n\n\nRoyal Place Real Estate is your trusted partner for property leasing, sales, investment, and management across the UAE.\n\n\n\n\nContact us today to schedule a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB80TZWA84DY1DAA0GZNGRJB9W/f2202e1c-b7ca-460e-8092-c8e35b7ff001/1312x894.jpg?v=4cafb3df78bf3d573e52ba57b993fa46",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB80TZWA84DY1DAA0GZNGRJB9W/0dd2cf6b-528d-421e-9b02-a482e986cd66/1312x894.jpg?v=95194f89b53b95cb5a55f60488528536",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB80TZWA84DY1DAA0GZNGRJB9W/a94d2f5b-9c6c-4b83-afd3-c3303d94147d/1312x894.jpg?v=ac07dc7520b10c7689074a29907d3f2c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB80TZWA84DY1DAA0GZNGRJB9W/df8989b0-2c42-422d-a5e2-047b5aee6491/1312x894.jpg?v=eadfcad0ec8f60455853ae5bc68302e8",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XB80TZWA84DY1DAA0GZNGRJB9W/fc6a15d3-3ae5-496e-ac93-dc3b2b283e18/1312x894.jpg?v=86b255e5c7c1ec517ef9e40f896405dd"
+  ],
+  "regulatory": {
+    "reference": "NAV-R-Ocean-117",
+    "listed_days_ago": 3,
+    "broker_license": "57466",
+    "agency_license": "1085801",
+    "zone_name": "Ocean Heights",
+    "dld_permit": "7127428700",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=aqwhvzgrrtkybqa65fmuuz0yj6o6y200fswjrafpueeeypott"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.4,
+    "size_vs_average_pct": -17.44,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

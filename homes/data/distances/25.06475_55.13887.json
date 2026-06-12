@@ -1,0 +1,18 @@
+{
+  "lat": 25.06475,
+  "lng": 55.13887,
+  "building_name": "Lake View | High Floor | Maid Room",
+  "community": "Icon Tower 1",
+  "driving_km": 3.14,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.09,
+  "walking_min": 14,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.12,
+  "marina_driving_min": 13.6,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.47,
+  "marina_walking_min": 33,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

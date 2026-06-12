@@ -1,0 +1,86 @@
+{
+  "listing_id": "92247308",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-nad-al-sheba-nad-al-sheba-gardens-serene-a-92247308.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Serene A",
+  "community": "Nad Al Sheba",
+  "sub_area": "Nad Al Sheba Gardens",
+  "address_full": "Serene A, Nad Al Sheba Gardens, Nad Al Sheba, Dubai",
+  "coordinates": {
+    "lat": 25.15773582458496,
+    "lng": 55.294498443603516
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 725,
+  "size_m2": 67.35,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hina Tahir",
+    "agency": "MODERN REAL ESTATE (L.L.C)",
+    "phone": "+97143987337",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Located in Nad Al Sheba, this well-designed 1-bedroom apartment in Serene A offers a comfortable lifestyle with modern interiors and practical living spaces in a peaceful residential community. \n\nProperty Features\n\n* Spacious 1 bedroom apartment\n* Bright and good-sized living and dining area\n* Contemporary open-plan kitchen with modern finishes\n* Master bedroom with built-in wardrobes\n* Separate guest powder room / toilet\n* Large windows allowing natural light throughout\n* Well-maintained bathroom fittings\n* Dedicated covered car parking space\n\nCommunity Amenities\n\n* Shared swimming pool\n* Secure and family-friendly environment\n* Clean and well-maintained building\n* Easy access to main roads and nearby facilities\n\nThis apartment is ideal for professionals or couples looking for a modern home in a quiet and accessible location within Dubai. The smart layout, open kitchen concept, and spacious living area provide both comfort and functionality for everyday living.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/90be74da-ce84-47f4-8106-f6054b8e9dae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/3b271a92-d1f0-40f6-bd49-81773d4fdc10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/5931eb33-f9b4-4c2d-84c0-efc0ec5cbd36/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/eb45df46-ecda-47c4-9370-a9f662b3ffbd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/3408f6b8-c655-4665-a225-430caa4ec79e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/dbe5addc-e168-4f78-b10b-393309609b22/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/7287c813-6bb7-4c3f-9061-17ffe3966a06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/eb553abd-765e-4431-acd4-796013ccdca1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/B1X2JC2RK9ZHDV5P5J4FSP9SVW/b7ea1af6-4572-4e93-abf3-32efbd7db7b3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Mre-SerA-606",
+    "listed_days_ago": 21,
+    "broker_license": "32181",
+    "agency_license": "222436",
+    "zone_name": "Serene A",
+    "dld_permit": "71911198962",
+    "rera_authority": "MODERN REAL ESTATE (L.L.C.)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=gu0v6jypjdnepvlrqxdi3ed99w1o1seoy72sdniyhnpihjraa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.04,
+    "size_vs_average_pct": -16.86,
+    "area_average_rent": 86250,
+    "area_average_size_sqft": 872
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

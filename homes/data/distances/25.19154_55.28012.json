@@ -1,0 +1,18 @@
+{
+  "lat": 25.19154,
+  "lng": 55.28012,
+  "building_name": "Maison Privee - Elevated Living w/ Spectacular Burj Khalifa Views",
+  "community": "Burj Royale",
+  "driving_km": 27.13,
+  "driving_min": 26.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.92,
+  "walking_min": 331,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.62,
+  "marina_driving_min": 22.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.71,
+  "marina_walking_min": 315,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

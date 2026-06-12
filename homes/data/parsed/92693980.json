@@ -1,0 +1,89 @@
+{
+  "listing_id": "92693980",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-silverene-silverene-tower-a-92693980.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Silverene Tower A",
+  "community": "Dubai Marina",
+  "sub_area": "Silverene",
+  "address_full": "Silverene Tower A, Silverene, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07501792907715,
+    "lng": 55.137996673583984
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1062,
+  "size_m2": 98.66,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-07-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Alexter Smith",
+    "agency": "Williams International Real Estate",
+    "phone": "+971501147166",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "2 Bedroom Apartment in Silverene Tower A\n\n- 2 Bed\n- 2 Bath\n- Full Marina View\n- Floor to Ceiling Windows\n- 1062 Sq.Ft\n- Easy Access to Mall, Marina Walk and Metro\n- Luxury Pool and Modern Gyms\n\nThis 2-bedroom apartment in the popular Silverene development is in immaculate condition and benefits from one of the best views in the whole of Dubai. Every room has floor-to-ceiling windows and offers access to the balcony so the view can be enjoyed internally and externally, wherever you are in the apartment. \n\nSilverene benefits from a strategic location close to Marina Mall, DMCC Metro and Marina Walk. Facilities include stunning pool and modern gym.\n\nFor more information or to arrange a viewing, please call directly. Please feel free to visit our website at www.williamsinternationalgroup.com where you will find a selection of all of our available properties for sale and rent.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/50817074-4b9b-4fe6-b353-6923fc3efa05/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/5d037233-db7b-440d-8bc9-e7c06208b313/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/023f442f-0f59-4f4a-a442-4fc58124a5b0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/7c1ddad5-a006-49e3-81e8-5604af888d65/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/110fcc24-459f-4e49-84f6-ad94d63d79e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/53b58b66-4b5e-450a-ba5b-23cccb5e4771/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/b8a81d63-971e-4082-a297-36fd8a5ec740/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/cac79404-784d-4f48-9274-917120817cf3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/e8e7f94c-2867-47e8-8ee3-a3a1f1d6a38f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6H80VDWKVHHYE7S73MAHTKK7J8/a614ce4c-98f4-4a95-a806-572c5710ada6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP20592-3",
+    "listed_days_ago": 20,
+    "broker_license": "63418",
+    "agency_license": "951444",
+    "zone_name": "Silverene Tower A",
+    "dld_permit": "7152892650",
+    "rera_authority": "MARC WILLIAMS INTERNATIONAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4ng28o48p0fd5vv7de41mke5wl6m3bv86cqyryvlnzltirwuu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.21,
+    "size_vs_average_pct": -23.54,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "listing_id": "90931094",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-18-tower-108-90931094.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Tower 108",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 18",
+  "address_full": "Tower 108, District 18, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.0541934967041,
+    "lng": 55.19756317138672
+  },
+  "price_aed_yearly": 66999,
+  "price_aed_monthly": 5583.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 943,
+  "size_m2": 87.61,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shahid  Hussain",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Arfeen Real Estate proudly presents this beautifully maintained 1-bedroom apartment in Tower 108, offering modern living in a prime location. Designed for comfort and convenience. \n\nProperty Details:\n\n• 1 Spacious Bedroom\n• 2 Bathrooms\n• Open Kitchen with Appliances\n• Parking Space\n• Built-in Wardrobes\n• Private Balcony \n• Pool View\n• High Floor\n\nAmenities & Features:\n\n• Kids Play Area\n• Fully Equipped Gym / Health Club\n• Swimming Pool\n• Balcony / Terrace\n• Pets Friendly\n• Near to Exit and Entrance\n\n\n For more details or to arrange a viewing, contact Mr.  M Irfan  today!   \n\nWhy Choose Al Arfeen Real Estate?\n\nAt Al Arfeen Real Estate, we don’t just deal in properties — we deliver results. As a RERA-certified brokerage in Dubai, we bring you:\n\n• Tailored property viewings that fit your exact needs\n• Exclusive access to high-value local & international investments\n• Transparent, professional service you can trust\n• Expert market insights that give you the edge\n\nSmart decisions start with the right team, and that’s us.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/f99d8bca-6187-4315-9a95-897ff4124f2e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/fdeba2d9-a838-4e45-abf9-b255cda1e77e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/df41190e-9282-4585-ba73-3a340968d0b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/712add0b-a38f-4f8e-bc05-07977c2166d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/1834d8c4-72d9-49f9-9212-5dde350665d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/a33653ed-fcc2-4e57-998b-6ca52c34b2fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6CDCR1RV39NA5Y0MN5FARNVQER/ce570607-5fe0-4689-983f-d54fb051a00c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "6CDCR1RV39NA5Y0MN5FARNVQER",
+    "listed_days_ago": 24,
+    "broker_license": "96972",
+    "agency_license": "1026605",
+    "zone_name": "Tower 108",
+    "dld_permit": "7117616164",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=2sccubr7nrf9r336kgjz4u5ya457uuau0l0vxkosfvuvalcoa"
+  },
+  "market_data": {
+    "price_vs_average_pct": -14.39,
+    "size_vs_average_pct": 14.3,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

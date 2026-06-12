@@ -1,0 +1,87 @@
+{
+  "listing_id": "81946866",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-cascades-tower-81946866.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Cascades Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Cascades Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.072832107543945,
+    "lng": 55.13800811767578
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 891,
+  "size_m2": 82.78,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-27T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hammad Roshan",
+    "agency": "Tahani Real Estate",
+    "phone": "+971529266099",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Presenting well-maintained 1-bedroom unfurnished apartment in Cascades Tower, located in the heart of Dubai Marina—one of Dubai’s most vibrant waterfront communities.\n\nThis property offers an excellent opportunity for tenants seeking connectivity, convenience, and value in a prime Marina location.\n\n- Property Details\n1 Bedroom Apartment\nUnfurnished\nApprox. Size: ~891 sq. ft.\nSpacious living and dining area\nOpen-style kitchen layout\nBuilt-in wardrobes\nBalcony access\nWell-maintained condition\n- Building Features & Amenities\nResidents of Cascades Tower enjoy access to:\n\nTemperature-controlled swimming pool\nFully equipped gymnasium\nKids play area\n24/7 security & concierge services\nCovered parking\nHigh-speed elevators\nRetail outlets, cafes & restaurants within proximity\nLounge and landscaped surroundings\n -Prime Location & Connectivity\nStrategically positioned for seamless connectivity:\n\nWalking distance to DMCC Metro Station (Red Line)\nClose to Dubai Tram access\nApprox. 8-minute walk to Dubai Marina Mall\nEasy access to Sheikh Zayed Road\nSurrounded by supermarkets, cafes, and restaurants\nShort distance to Marina Walk & JBR Beach\nThe nearby metro station connects directly to key hubs across Dubai, making daily commuting highly efficient.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/1c430fb6-2765-4bfd-a657-658c84b0ee01/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/b63f36b0-04d9-4f61-a7a4-eb339a919299/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/d93a1559-1c10-4785-b518-795ac9cb6f4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/99ebba50-d7c7-4b57-818a-b91449feee46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/9df89a48-df7c-40b5-872b-71b03aa591d3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8GZZ21JT2TJED40MPVF1S3H8W8/c3dea417-43e5-4aa7-bf6d-a129053fe4bb/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "8GZZ21JT2TJED40MPVF1S3H8W8",
+    "listed_days_ago": 45,
+    "broker_license": "47636",
+    "agency_license": "922954",
+    "zone_name": "Cascades Tower",
+    "dld_permit": "7122254600",
+    "rera_authority": "TAHANI REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cnbkigpccd2gjkq8hydfw8fih554en9zvtb4ikikijlhicdmb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": 4.09,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

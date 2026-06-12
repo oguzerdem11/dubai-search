@@ -1,0 +1,91 @@
+{
+  "listing_id": "76173116",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-sulafa-tower-76173116.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Sulafa Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Sulafa Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089462280273438,
+    "lng": 55.148929595947266
+  },
+  "price_aed_yearly": 74999,
+  "price_aed_monthly": 6249.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 910,
+  "size_m2": 84.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bashir Barkat Ali",
+    "agency": "Scope Real Estate Broker",
+    "phone": "+97143467011",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Living in Sulafa Tower means waking each morning with the Arabian Gulf stretching before you, its waters shimmering through floor-to-ceiling windows that fill your sanctuary with natural light. This meticulously designed 1-bedroom apartment offers precisely what modern urban life demands—space to breathe, thoughtful storage solutions, and an atmosphere that feels both sophisticated and welcoming. The open-concept layout seamlessly connects the living and sleeping areas, creating a flow that makes everyday living feel effortless. Thoughtful built-in wardrobes line one wall, maximizing organization without sacrificing style. The bedroom, tucked away for privacy, features ample space for comfortable furniture arrangements. The en-suite bathroom delivers contemporary fixtures that combine functionality with aesthetics, while the separate living area provides room to relax or entertain. Residents here appreciate the suite of lifestyle-enhancing amenities designed for comfort and convenience. Start your day with an invigorating workout in the state-of-the-art gym or unwind in the serene sauna after a long day. The pristine outdoor pool becomes your private oasis on warm evenings, while the dedicated children’s play area keeps younger residents engaged safely. Every need is anticipated by the attentive concierge service and around-the-clock security, allowing you to focus on what truly matters. Positioned within the prestigious Dubai Marina, this residence places you steps from the celebrated Marina Walk and its constellation of premium restaurants, chic boutiques, and vibrant nightlife.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/effb27d0-001f-41b0-a3b0-38f915deb5ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/8f9792d9-49ca-42ae-9527-745ed8c47567/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/909c1bfa-f15a-441c-9935-b6b05cb6544b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/717575e6-1c03-4bb9-9b39-216d7acc6881/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/a8bc62b8-7f9d-4844-a4e0-e435002b76fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/623403c7-736b-4176-894e-5da5b5261069/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/65b9be89-1cbf-435e-b91a-c2532c16e31f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/6518e511-0892-4ff5-9fdf-fe97baa0a2c1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/c58bb315-f923-4e96-96ce-b67551b7013e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7J4FPY1EZKZ0FFE7N7N6JA9YZR/1dd1db4c-52f2-45bc-a2e2-d8860d134819/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "BB-R-SULAFA1",
+    "listed_days_ago": 59,
+    "broker_license": "69025",
+    "agency_license": "614662",
+    "zone_name": "Sulafa Tower",
+    "dld_permit": "7127242200",
+    "rera_authority": "SCOPE REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xv5tth0juvakyagw5j94rwmcqihtc66xivb4gzhcyhuvgzvsz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.5,
+    "size_vs_average_pct": 6.31,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

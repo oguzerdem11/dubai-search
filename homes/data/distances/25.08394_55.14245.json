@@ -1,0 +1,18 @@
+{
+  "lat": 25.08394,
+  "lng": 55.14245,
+  "building_name": "Marina View | Sleeps 4 | Close to Beach",
+  "community": "Skyview Tower",
+  "driving_km": 6.3,
+  "driving_min": 9.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.2,
+  "walking_min": 43,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.22,
+  "marina_driving_min": 7.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.25,
+  "marina_walking_min": 17,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "15880357",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-hills-estate-park-horizon-park-horizon-tower-2-15880357.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Park Horizon Tower 2",
+  "community": "Dubai Hills Estate",
+  "sub_area": "Park Horizon",
+  "address_full": "Park Horizon Tower 2, Park Horizon, Dubai Hills Estate, Dubai",
+  "coordinates": {
+    "lat": 25.10774803161621,
+    "lng": 55.240501403808594
+  },
+  "price_aed_yearly": 108000,
+  "price_aed_monthly": 9000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 658,
+  "size_m2": 61.13,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hossam Elsakran",
+    "agency": "FamLuxe - Branch 23",
+    "phone": "+971552799999",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "fam Properties is pleased to offer this brand new 1 bedroom apartment for rent in Park Horizon, ideally located directly on Dubai Hills Park and offering an exceptional lifestyle in one of Dubai s most sought after communities.\n\nProperty Highlights:\n\nBrand New\n\nVacant &amp; Ready to Move In\n\nBest Price in the Market\n\nOpen plan living and dining area\n\nModern kitchen with premium finishes\n\nBuilt in wardrobes\n\nBalcony with direct views of Dubai Hills Park\n\nFloor to ceiling windows with abundant natural light\n\nCommunity Features:\n\nDirect access to the park\n\nSwimming pool &amp; fully equipped gym\n\nKids  play areas\n\nWalking &amp; cycling tracks\n\nMinutes from Dubai Hills Mall and major road networks\n\nSet within Dubai Hills Estate, this apartment is perfect for end users seeking quality living or tenants looking for a prime park facing home.\n\n  Contact fam Properties today to arrange a viewing and secure this exceptional opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/0db41faf-3f60-47e1-a749-7b2e62c18bf5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/a1c682f0-b791-46a5-9f23-adb0e317c413/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/801ed88e-e015-46fb-8cc5-4f67095a7e60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/e8559a19-31d3-47e2-a836-2d7b418ddbe1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/523f14a0-eca5-4665-b2bd-5c722b72a80b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/a8dc0575-ef92-4843-a1ed-4a3e2ef5a768/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/20780397-6ada-44e2-8c6a-caffd708ab2a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/5d3a58e2-893e-49d6-ae95-eae6fd6a6f8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/7e5f026b-ec77-4ed3-abd5-8814aac3fd29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KDAFDP1G58XY0GGKWB5SDEV6/27bb501d-affe-4f8f-99cb-546d226efae7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-Dec-Nineteen-Twenty-Five-AR-155587",
+    "listed_days_ago": 174,
+    "broker_license": "77954",
+    "agency_license": "718828",
+    "zone_name": "Park Horizon Tower 2",
+    "dld_permit": "71450496521",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=cjb8edwkxt1if75a2ac6iw3rp9xx3f99j1zsbzlaaotckinod"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.72,
+    "size_vs_average_pct": -2.95,
+    "area_average_rent": 115781,
+    "area_average_size_sqft": 678
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "97369710",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-k-mbl-royal-97369710.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "MBL Royal",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster K",
+  "address_full": "MBL Royal, JLT Cluster K, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06648063659668,
+    "lng": 55.13993453979492
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 879,
+  "size_m2": 81.66,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Muhammad Sarwar Alam",
+    "agency": "SIXHATS REAL ESTATE L.L.C",
+    "phone": "+97145507881",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "German",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "MBL Royal in Cluster K features high-end, modern lifestyle amenities distributed across its podium and recreational levels.\n\nHealth & Wellness\n-State-of-the-Art Gymnasium: Fully equipped health club.  \n-Spa Facilities: Dedicated steam room and sauna.  \n-Jacuzzis / Hot Tubs: Placed within the relaxation zones.\n\nLeisure & Outdoors\n-Infinity Swimming Pool: Temperature-controlled family pool.  \nAdult Pool: Separate quiet pool area.  \nBarbecue Patio: Dedicated outdoor BBQ area for residents.  \nLandscaped Decks: Outdoor seating and community spaces.  \n\nFamily & Services\n-Kids Playgrounds: Secure indoor and outdoor play areas.  \n-Retail & Dining: Ground-level promenade featuring cafes, restaurants, and retail shops.  \n-Concierge & Security: 24/7 lobby concierge, access control, and security.  \n-Covered Parking: Secure basement levels for residents.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/8a297bf6-2efb-46e0-9b74-a2a617cbc4a4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/4702a2a2-f776-4a4c-b3a0-cec08d8be48d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/1b008a64-0836-494f-8c1b-d4ea9ddf6b32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/37485396-4f10-4877-80c7-dbc2edc6b9a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/d9fb9084-cc8a-4cf3-8ea3-85edbc73eecb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/7d7869f4-dd57-4e7f-a044-83af97bfdf70/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/5fa0542d-cc42-4338-b9a9-39671527d870/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/0ba94712-c4fa-419e-bd8a-ca977288e3c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4WM052XPP4QM4CNMH29G594MZ4/08cabcbb-6ddd-4bef-bfce-79a4ce1f45cd/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SH-R-1BR-JLT-MBL",
+    "listed_days_ago": 9,
+    "broker_license": "48964",
+    "agency_license": "1404585",
+    "zone_name": "MBL Royal",
+    "dld_permit": "71427681161",
+    "rera_authority": "SIXHATS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1a1dwe3dfr38rsp6wfyhyr98vfm4te82981hmcgbnyodheggq"
+  },
+  "market_data": {
+    "price_vs_average_pct": 22.64,
+    "size_vs_average_pct": 2.09,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

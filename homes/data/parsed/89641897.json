@@ -1,0 +1,89 @@
+{
+  "listing_id": "89641897",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-executive-bay-executive-bay-a-89641897.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Executive Bay A",
+  "community": "Business Bay",
+  "sub_area": "Executive Bay",
+  "address_full": "Executive Bay A, Executive Bay, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17858123779297,
+    "lng": 55.266239166259766
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 870,
+  "size_m2": 80.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shridhar Moti",
+    "agency": "MOTI ASSOCIATES PROPERTIES L.L.C",
+    "phone": "+971561543190",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati",
+      "Telugu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "MOTI PROPERTIES is proud to present this stylish 1-bedroom apartment in Executive Bay, Business Bay. Featuring a modern layout and affordable luxury, this residence offers the ideal setting for both end-users and investors.\n\nUnit Details:\n• 1 Bedroom\n• 2 Bathrooms\n• Size: 869 Sq. Ft.\n• Kitchen Appliances Included\n• Built-in Wardrobes\n• Huge Balcony\n• Pool View\n\nBuilding Features & Amenities:\n• Swimming Pool\n• Fully Equipped Gymnasium\n• Kids Playground\n• Steam & Sauna\n• Outdoor Cinema\n• Recreational Courts\n• Shops & Restaurants Nearby\n• Public Transport Links\n• 24/7 Security\n\nNearby Locations:\n• 10 Minutes to Dubai Mall\n• 15 Minutes to Palm Jumeirah\n• 15 Minutes to Dubai International Airport\n• 20 Minutes to Dubai Marina\n\nExperience chic urban living in Executive Bay – where comfort, style, and skyline views come together.\n\nTo arrange a viewing or for more information, contact us today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/9ee63858-4a5c-4def-bc7d-33e793ef552b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/8aeb0c9a-211d-4de4-9f8e-15c8f082412a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/a283f42e-3179-41b0-a3a9-12a822579130/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/69116110-ca14-4ce7-98a0-dcee3fc5e6f5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/23343aa2-2a0f-4e01-a4f8-fd55cbeaa3a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/428f1eea-c0c6-4bf9-b2e0-a830b77b758b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/Z7NCGR1ZG6XEQ79W8RYHBTP1PG/443892f7-ae54-4d24-b60c-3a4d4c29176c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-73999011",
+    "listed_days_ago": 27,
+    "broker_license": "42228",
+    "agency_license": "1017151",
+    "zone_name": "Executive Bay A",
+    "dld_permit": "7112956398",
+    "rera_authority": "MOTI ASSOCIATES PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vlezgimvjfj2jmfzdcebd6fgncor330ypmqffzzvxczqthbca"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -5.23,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

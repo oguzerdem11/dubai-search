@@ -1,0 +1,89 @@
+{
+  "listing_id": "91353960",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-reva-residences-91353960.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Reva Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Reva Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18700408935547,
+    "lng": 55.283016204833984
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 474,
+  "size_m2": 44.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mansoor Alkhaja",
+    "agency": "AURA CAPITAL REAL ESTATE BROKER L.L.C",
+    "phone": "+971582157005",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Aura Capital is proud to present this fully furnished 1-bedroom apartment in Reva Residences, Business Bay, offering a premium living experience with stunning canal views.\n\n**Property Details:**\n* 1 Bedroom Apartment\n* Fully Furnished\n* High Floor\n* Canal View\n* Modern layout and finishing\n* Bright and well-maintained\n\n**Key Highlights:**\n* Ready to move in\n* Ideal for professionals and couples\n* Prime location in Business Bay\n* Strong demand area with excellent connectivity\n\n**Community Overview:**\nReva Residences is a modern development in the heart of Business Bay, one of Dubai’s most dynamic districts. Residents enjoy:\n* Swimming pool and fully equipped gym\n* Walking distance to retail and dining outlets\n* Close proximity to Downtown Dubai and Dubai Mall\n* Easy access to Sheikh Zayed Road and major business hubs\n\n**Rental Price: AED 80,000/year** 1 CHEQUE PREFERRED",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/f43a3bdb-0398-44b7-941f-72c0aeab1ede/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/ae153b5b-3df5-4e59-9ae3-c9f42592d8c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/bf604966-693b-4496-9e94-429a5ee94c4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/6c871df6-5f8a-411d-8987-70b267968818/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/74e2b70c-56df-4450-bdeb-c3973a1e713d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/2cf834a4-c743-40c4-b713-d3beb9f5255f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/3e1ddc0c-74d6-4a87-8b99-1b8a4b7cff69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/12259f02-cf1e-40b7-8d42-5f6ec08d69f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/WPG0NFCPZXZK8A3FT1AFJZKY74/e07147e5-ed60-446f-91a9-e6d9c958751d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "WPG0NFCPZXZK8A3FT1AFJZKY74",
+    "listed_days_ago": 23,
+    "broker_license": "62611",
+    "agency_license": "1209357",
+    "zone_name": "Reva Residences",
+    "dld_permit": "71157154850",
+    "rera_authority": "AURA CAPITAL REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pmy5cnxf19sb1pq81taldtczb4x3ipp5c4lfyqptikagpavar"
+  },
+  "market_data": {
+    "price_vs_average_pct": -32.39,
+    "size_vs_average_pct": -48.37,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

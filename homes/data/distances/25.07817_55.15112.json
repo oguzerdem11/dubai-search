@@ -1,0 +1,18 @@
+{
+  "lat": 25.07817,
+  "lng": 55.15112,
+  "building_name": "Goldcrest Views 1",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 5.08,
+  "driving_min": 8.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.28,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.81,
+  "marina_driving_min": 9.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.49,
+  "marina_walking_min": 33,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

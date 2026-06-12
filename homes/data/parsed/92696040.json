@@ -1,0 +1,89 @@
+{
+  "listing_id": "92696040",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-difc-limestone-house-92696040.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Limestone House",
+  "community": "DIFC",
+  "sub_area": "DIFC",
+  "address_full": "Limestone House, DIFC, Dubai",
+  "coordinates": {
+    "lat": 25.212017059326172,
+    "lng": 55.278770446777344
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1305,
+  "size_m2": 121.24,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammed Naushad",
+    "agency": "A1 Properties LLC",
+    "phone": "+971502347245",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience upscale city living in the prestigious Limestone House, located in the heart of Dubai International Financial Centre. This elegant 1-bedroom apartment offers a spacious and well-designed layout with premium finishes, perfect for professionals and investors seeking comfort and convenience in one of Dubai’s most sought-after communities.\n\nWith a generous built-up area of 1,305 sq. ft., this residence features bright interiors, a functional layout, and direct access to DIFC’s vibrant lifestyle destination filled with fine dining, retail, and entertainment options.\n\nProperty Features\n\n• 1 Bedroom\n• 2 Modern Bathrooms\n• Built-Up Area: 1,305 sq. ft.\n• Built-in Wardrobes\n• Floor-to-Ceiling Windows\n• High-Quality Finishes\n• Covered Parking\n• Annual Rent: AED 155,000\n\nBuilding Amenities\n\n• Swimming Pool\n• Fully Equipped Gymnasium\n• 24/7 Security & Concierge\n• Residents Lounge\n• Direct Access to Gate Avenue\n• Walking-Friendly Community\n\nNearby Locations\n\n• Walking Distance to Gate Avenue\n• Minutes away from The Dubai Mall\n• Easy access to Burj Khalifa\n• Close to Museum of the Future\n• Near DIFC Metro Station\n• Easy access to Sheikh Zayed Road",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/d55dbea5-8070-466d-95ab-c9dbce5217fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/829903de-8884-4635-8626-ecdc046916c2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/20ffef2a-15c6-4434-90b1-773812367e10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/29a30fd4-a490-43b7-a718-e1425fbff2ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/96c854d3-a2c0-4542-bc23-dd14b54c8567/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/b1e5fd92-f5b8-4f2a-97ce-be6bceb70805/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/92166177-7e93-496e-af8d-eb6206ac4820/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/ffd04d09-28a2-4322-8b0a-710a71d3a780/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/3608003e-336f-4f76-af9b-3aa1cd9372d6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80P2P1ZDGQKP04509VEWE6JGC4/bca15a3f-48bb-4e8c-a13f-bfab7f77d6e1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "A1-R-1034533",
+    "listed_days_ago": 20,
+    "broker_license": "69474",
+    "agency_license": "591888",
+    "zone_name": "Limestone House",
+    "dld_permit": "0780760813",
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.42,
+    "size_vs_average_pct": 22.54,
+    "area_average_rent": 141576,
+    "area_average_size_sqft": 1065
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

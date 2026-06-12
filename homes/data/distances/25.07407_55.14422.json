@@ -1,0 +1,18 @@
+{
+  "lat": 25.07407,
+  "lng": 55.14422,
+  "building_name": "Upgraded | Furnished | Available | Multi Cheques",
+  "community": "O2 Residence",
+  "driving_km": 7.08,
+  "driving_min": 10.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.13,
+  "walking_min": 15,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.81,
+  "marina_driving_min": 11.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.17,
+  "marina_walking_min": 29,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

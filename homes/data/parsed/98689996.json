@@ -1,0 +1,88 @@
+{
+  "listing_id": "98689996",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-west-avenue-tower-98689996.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "West Avenue Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "West Avenue Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07428550720215,
+    "lng": 55.13895034790039
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1237,
+  "size_m2": 114.92,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Martin Sarkis",
+    "agency": "Housess Global Real Estate",
+    "phone": "+971565256087",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover modern Marina living in this beautifully upgraded 2-bedroom apartment in West Avenue, Dubai Marina. Situated on a high floor, this fully furnished residence offers stylish interiors, contemporary finishes, and stunning views, making it an ideal home for professionals and small families alike.\n\nProperty Features:\n\n2 Spacious Bedrooms\n2 Bathrooms\nFully Furnished\nUpgraded Throughout\nHigh-Floor Unit\nVacant and Ready to Move In\nBright Open-Plan Living and Dining Area\nModern Kitchen with Quality Finishes\nBuilt-in Wardrobes\nFloor-to-Ceiling Windows\n\nCommunity Highlights:\n\nPrime Dubai Marina Location\nWalking Distance to Marina Walk\nEasy Access to Public Transport and Metro\nClose to Restaurants, Cafés, Retail, and Entertainment\nPremium Building Amenities\n\nOffering a perfect blend of comfort, convenience, and contemporary style, this upgraded apartment presents an excellent opportunity to enjoy the vibrant Dubai Marina lifestyle.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/fd46d88c-4cc9-4e92-a1d0-e5985cb2c78a/1312x894.jpg?v=22806ea5831528755eedaa956d57af5c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/5370f8c7-8c3e-42d6-95f6-324caac5ffc9/1312x894.jpg?v=afee9b3860dab7aab2953d8870f2da78",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/04747350-c1e5-4a40-91c3-deab9b4c7aa9/1312x894.jpg?v=57b41593f420155e875ad526e9b538bb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/de1c898d-6766-44fd-aad6-40e2e9b47101/1312x894.jpg?v=f4e72f44c288dde59acf395ab5b23b6d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/cc385096-0e9f-4321-9509-0f1aba077829/1312x894.jpg?v=e8a3ec43045991624c39abcbcc2722fb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/9fa58642-1133-4770-ab31-1f356c78dd13/1312x894.jpg?v=4d4a7661bccb43609b1dd047cc923dd1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/bfcd2e5a-4b48-4246-9182-952aaf287bc1/1312x894.jpg?v=78b20e43059798238d9d144ee9c52d5c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NWWMJSG39FRPANCQJMZNR90AZG/db41a587-a4ca-4087-877b-5e11f848a4bf/1312x894.jpg?v=d4ebb4d6d2526f949bcd3c55c3f40086"
+  ],
+  "regulatory": {
+    "reference": "Housess-5558",
+    "listed_days_ago": 6,
+    "broker_license": "84538",
+    "agency_license": "801994",
+    "zone_name": "West Avenue Tower",
+    "dld_permit": "7114958623",
+    "rera_authority": "HOUSESS GLOBAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=aztisszri2kutoozrccimxr5rh9g99gg6s57kvceycudzstgl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -12.14,
+    "size_vs_average_pct": -10.94,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

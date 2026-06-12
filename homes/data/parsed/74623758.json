@@ -1,0 +1,86 @@
+{
+  "listing_id": "74623758",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-liv-residence-74623758.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "LIV Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "LIV Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.082216262817383,
+    "lng": 55.14262390136719
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 850,
+  "size_m2": 78.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rosey Bautista",
+    "agency": "OBG Real Estate Broker",
+    "phone": "+97145616900",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Rosey Bautista is pleased to offer this fully furnished 1 bedroom apartment for rent in Liv Residence, Dubai Marina exclusively for direct clients only. \n\nPROPERTY SPECIFICATIONS:\nLow Floor\nFully Furnished\nUpgraded \nOpen Kitchen Plan\n1 Bedroom\n2 Bathroom\nFull Marina View\nBuilt-in Wardrobes\nBalcony access\n849.6 sq. ft.\n1 Basement Parking Slot\n\nABOUT LIV RESIDENCE:\nNestled in the heart of Dubai Marina, LIV Residence feels less like a building and more like a personal retreat shaped around the rhythm of waterfront living. Every day begins with sunlight pouring through floor-to-ceiling windows, casting a soft glow across thoughtfully designed interiors, where modern finishes and open spaces create a sense of calm and effortless elegance.\n\nABOUT OBG REAL ESTATE\nWe are a multi‑award‑winning master broker agency specializing in the sale of Dubai’s most iconic residential properties. Recognized by the Dubai Land Department as the top agency for transaction volume in 2022, we lead the UAE’s dynamic real estate market. With unmatched expertise and integrity, we guide clients to the finest homes and strongest investment opportunities.\n\nPlease call or whatsApp Rosey to book an exclusive viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/41f84210-e431-4bd1-8636-d836fb882c98/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/ba36807b-6596-424a-a9f9-11299880fdc4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/bc9f84ab-61bb-45ef-8102-214405ed654e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/659f647d-f08a-40da-9fb2-3143fdaf94a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/21805608-3d7b-4f0a-9f1e-1758dde3736e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/8d18c19d-4a67-48e3-8be8-c2e0221c9375/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9ZFTVXXNMWHECZFNB3ZKBR15H0/aa80dd5e-f937-4149-8521-0933dbaf5c99/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "OBG-002695",
+    "listed_days_ago": 63,
+    "broker_license": "46692",
+    "agency_license": "763159",
+    "zone_name": "LIV Residence",
+    "dld_permit": "7196839848",
+    "rera_authority": "O B G REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3yu5r6dw2xzfwvjakoivhh4ycx93kfm90769yreuzoapqoncj"
+  },
+  "market_data": {
+    "price_vs_average_pct": 26.17,
+    "size_vs_average_pct": -1.16,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

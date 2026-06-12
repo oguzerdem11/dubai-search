@@ -1,0 +1,88 @@
+{
+  "listing_id": "88767985",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-the-residences-at-business-central-88767985.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "The Residences at Business Central",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "The Residences at Business Central, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.189281463623047,
+    "lng": 55.28915786743164
+  },
+  "price_aed_yearly": 74000,
+  "price_aed_monthly": 6166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 730,
+  "size_m2": 67.82,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aysha Sayed",
+    "agency": "Chic House Real Estate Brokers LLC",
+    "phone": "+97144516161",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "RBC | 1 Br | Vacant | Ready To Move\n\n1 Bedroom\n2 Bathroom\n730 sqft\n74,000/- AED\n\nChic House Real Estate offering 1 Bedroom for rent in the The Residence at Business Central, Business Bay, Dubai.\n\nThe Residences at Business Central (RBC Tower) is a project developed by DAMAC Properties, a leading private property developer in the Middle East. It is close to the world's tallest tower, the Burj Khalifa Tower, and the world's largest shopping mall, Dubai Mall, both of which are located in the Burj Area, a brand new upscale mixed-use community development combining residential, commercial, hotel, entertainment.\nThe Residences at Business Central ( RBC Tower ) is a project developed by DAMAC Properties, one of the leading private property developers in the Middle East region.\n\nRBC Tower Bus stop is just 2-minute walk away from The Residences. Other bus stops are located outside Coral Towers and Empire Heights Towers, 8 to 12-minute walk away from The Residences at Business Central.\n\nFor Viewing of this property or any other property contact Aysha \n\nPermit :- 7174217310",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/5e6dadab-245a-4be8-a4c2-3e99f43bb276/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/78f21509-5171-4fb0-90fd-ba0e06d6288d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/0a819a78-4135-47d6-808f-9a8e6f9c22e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/4c280e8c-318e-4075-9011-c97e0b61fffb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/78c8a871-cfb7-446a-9e84-5efd924c9f5b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/e69fac05-046e-4b50-ac03-e4e173bb9633/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0QTVCVK7ESGCE9H22Z0Q4ZEFV0/aadf19f1-37bc-4f44-b9d3-d43636abb9c4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RBC/1Br/Ay",
+    "listed_days_ago": 29,
+    "broker_license": "62694",
+    "agency_license": "576575",
+    "zone_name": "The Residences at Business Central",
+    "dld_permit": "7174217310",
+    "rera_authority": "CHIC HOUSE REAL ESTATE BROKERS (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=eylbaaizpdtgehpq339gnl1nau2sw8vxk24vwbvlzndsoeapy"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.46,
+    "size_vs_average_pct": -20.48,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

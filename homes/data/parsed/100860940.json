@@ -1,0 +1,89 @@
+{
+  "listing_id": "100860940",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-gate-marina-gate-2-100860940.html",
+  "scraped_at": "2026-06-12T05:25:45Z",
+  "building_name": "Marina Gate 2",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Gate",
+  "address_full": "Marina Gate 2, Marina Gate, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.086376190185547,
+    "lng": 55.147361755371094
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 770,
+  "size_m2": 71.54,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-04-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Samantha Scott",
+    "agency": "ANANI HOUSES FOR REAL ESTATE",
+    "phone": "+971585512550",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Samantha & Anani Houses are delighted to present this 1-bedroom apartment located in the highly anticipated Marina Gate 2, Dubai Marina. \n\nProperty Details:\n- 1 Bedroom\n- 2 Bathrooms\n- Balcony\n- Furnished\n- 4 Cheques \n- High Floor\n- Floor to Ceiling windows\n- Open Plan Kitchen\n- En-Suite Bathroom\n- Vacant\n\nAbout the Community:\nMarina Gate 2 is one of Dubai Marina’s most sought-after towers, known for its premium finishes, prime waterfront location, and direct access to Marina Walk. Residents enjoy world-class amenities including an infinity swimming pool overlooking the marina, fully equipped gym, squash and basketball courts, sauna and steam rooms, children’s play area, and 24/7 security and concierge services. The building also offers easy access to restaurants, cafés, retail outlets, and public transport.\n \nContact Samantha today for more details or to secure this exceptional original-price opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/451d21a3-00b6-45a2-947e-be075ed43769/1312x894.jpg?v=16b762506009fbfa37f118a3ebdec938",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/7b00a653-8caf-4d37-8628-b8a4519ce1c2/1312x894.jpg?v=76221bc0ad0ec3c91e59e7802bb5442e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/9485d485-9472-400c-84fa-d422a59ad1e8/1312x894.jpg?v=2c4624c77343abfea5f5c09e989d11fc",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/4eb09b81-b90f-4ac7-87fd-0953e95aaef2/1312x894.jpg?v=f2986517c64211ac6b708f3a651ba2ea",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/6072a505-3c35-4773-977c-19b4578d2434/1312x894.jpg?v=c1604aacd30c260cea64969afcf910bb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/3f9b934c-b280-48b0-91b0-5ebec3baca06/1312x894.jpg?v=4e0aefe8d79ef1ef8348d8871d172464",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/936ea060-104a-4782-8e07-8203a0a7f663/1312x894.jpg?v=7b8512487501991bd832e3c7656de0b6",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/358b4501-7d82-4518-bee9-0cc181db7a13/1312x894.jpg?v=86f22fb95b1a074a08d07662b2bb775b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/dcb3dd87-d5bf-4de2-9e43-684d376a62ee/1312x894.jpg?v=8df7f4fbd096ffc939bf6296580bd842",
+    "https://static.shared.propertyfinder.ae/media/images/listing/CDH97TM05YBWK6Q8X68H4QVSYG/81279bde-8f3b-48b0-839f-3ffe0663b098/1312x894.jpg?v=3b86dcd474a14946e54ce97ba16f2042"
+  ],
+  "regulatory": {
+    "reference": "CDH97TM05YBWK6Q8X68H4QVSYG",
+    "listed_days_ago": 1,
+    "broker_license": "52951",
+    "agency_license": "1457983",
+    "zone_name": "Marina Gate 2",
+    "dld_permit": "7117905273",
+    "rera_authority": "ANANI HOUSES FOR REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ikiecksl0nhyo01timm18o8sd7lxyiopaqdphmupsdewexiua"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": -10.47,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

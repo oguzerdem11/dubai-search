@@ -1,0 +1,90 @@
+{
+  "listing_id": "16160759",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-16160759.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 64999,
+  "price_aed_monthly": 5416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 775,
+  "size_m2": 72.0,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal Manor Real Estate LLC is proud to offer you this spacious, fully furnished 1-bedroom apartment in The Escan Marina Tower, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n 1 Bedroom Apartment\n 2 Bathrooms\n Furnished\n Dedicated Parking\n Well Kept Unit\n Fitted Closed Kitchen\n Bright and Clean Unit\n Brand New Furnishings\nVacant and Ready to Move-in\n\n\nFACILITIES AND AMENITIES:\n 24 Hour Security and Concierge\n Swimming Pool\n High Speed Elevators\n Retail Outlets\n Indulgent Restaurant\n Direct Access to Marina Walk\n Public parking\n\n\nPROJECT HIGHLIGHTS:\nEscan Tower is a 32-storey residential skyscraper located in the heart of Dubai Marina. Completed in 2016 by Escan Real Estate, the tower offers 397 modern apartments designed to maximize natural light and provide panoramic views of the marina and city skyline.\nEnjoy easy access across Dubai with nearby metro and road links.\n\nContact Us\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/81698c7e-7a75-414c-8bd1-4abc9368670e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/fe5fd7e9-d597-48b1-9a29-7e9471bdc429/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/54d3370f-0443-43ef-b31a-9c667b6c34c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/837e9367-5462-4815-b780-9e4f4bd42e4d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/61203379-a481-48b2-87bf-80a762cdaccc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/ac3927a6-8b21-4147-a630-14da57d9451f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/1d72367d-58fe-458f-9586-83d7e360460d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/10387d9a-a76f-493d-9b4e-901ce597b52c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XCBBEPE8TXS9R282QXN892FZ5C/5ec75459-569b-4070-a4d7-51a8cf85ad8b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XCBBEPE8TXS9R282QXN892FZ5C",
+    "listed_days_ago": 136,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117660835",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=9ti8f2nuokmu17oqwirs151kfiyzwsnt39t6hlrjvordirixv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.23,
+    "size_vs_average_pct": -9.46,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

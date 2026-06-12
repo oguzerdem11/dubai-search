@@ -1,0 +1,88 @@
+{
+  "listing_id": "97364441",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-damac-maison-the-distinction-97364441.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Damac Maison The Distinction",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Damac Maison The Distinction, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.187854766845703,
+    "lng": 55.279640197753906
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1242,
+  "size_m2": 115.39,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rabia Khalil Baig",
+    "agency": "Asico Real Estate LLC (Branch)",
+    "phone": "+971504951218",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience luxury city living in this fully furnished 2-bedroom apartment in The Distinction, Business Bay, offering stunning Burj Khalifa views and a premium lifestyle in one of Dubai’s most vibrant locations.\n\nProperty Details\n\n• 2 Bedrooms\n• Size: 1,242 Sq.ft\n• Fully Furnished\n• Spacious layout\n• Premium finishes\n• Burj Khalifa View\n\nRent: AED 145,000 Yearly\n\nKey Features\n\n• Bright living and dining area\n• Modern kitchen with appliances\n• Built-in wardrobes\n• Floor-to-ceiling windows\n• Balcony with iconic skyline views\n\nAmenities\n\n• Swimming pool\n• Fully equipped gym\n• 24/7 security and concierge\n• Covered parking\n• Premium tower facilities\n\nLocation Highlights\n\n• Located in Business Bay\n• Minutes from Downtown Dubai and Dubai Mall\n• Easy access to Sheikh Zayed Road\n• Close to metro, restaurants, and retail outlets\n\nA great opportunity to rent a furnished apartment with iconic views, offering comfort, convenience, and a premium urban lifestyle in the heart of Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/531e9d6c-578b-4150-8a8b-f1708611e4bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/933f3728-02c6-4619-a4ad-d573f7f5db4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/56dad430-4810-432f-b126-3448d3e369b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/e26dbe68-0e69-44c0-92c7-96f5a54d8269/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/f0fe9dea-ec73-456a-ad19-7abbbf263c15/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/f90e07ed-4f7a-448e-8910-bc1123500422/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/23b4d6c0-0db0-477c-a843-75836febde43/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/FNQQFP9AKAHWGPN4BQN1AWJY38/8f6ad03b-7187-422c-aa36-a0983665a0f9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ASC-01826",
+    "listed_days_ago": 10,
+    "broker_license": "75920",
+    "agency_license": "13194",
+    "zone_name": "Damac Maison The Distinction",
+    "dld_permit": "7117842525",
+    "rera_authority": "ASICO REAL ESTATE L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ctu0snfyok2m2zfvbmwgfoyfinz170797lkopyfywxjhfkmlz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -37.44,
+    "size_vs_average_pct": -14.23,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

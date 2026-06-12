@@ -1,0 +1,18 @@
+{
+  "lat": 25.0795,
+  "lng": 55.142,
+  "building_name": "Exclusive | 2 Bedroom | Marina View | Near Metro",
+  "community": "Marina View Tower B",
+  "driving_km": 6.1,
+  "driving_min": 9.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.57,
+  "walking_min": 34,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.46,
+  "marina_driving_min": 7.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.62,
+  "marina_walking_min": 8,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

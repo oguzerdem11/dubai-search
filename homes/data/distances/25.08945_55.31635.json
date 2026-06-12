@@ -1,0 +1,18 @@
+{
+  "lat": 25.08945,
+  "lng": 55.31635,
+  "building_name": "OST 6",
+  "community": "Wadi Al Safa 3",
+  "driving_km": 23.61,
+  "driving_min": 21.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 487.62,
+  "walking_min": 6701,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 23.97,
+  "marina_driving_min": 24.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 486.41,
+  "marina_walking_min": 6685,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

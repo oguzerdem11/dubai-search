@@ -1,0 +1,90 @@
+{
+  "listing_id": "86626777",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-86626777.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 54900,
+  "price_aed_monthly": 4575.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 450,
+  "size_m2": 41.81,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Bilal Shah",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis properties to present unfurnished 1 BEDROOM apartment in DUBAI GATE 1 in JLT Cluster Q for Rent.\nProperty Details:\n-Vacant Ready to move\n- 1 BEDROOM\n- 1 Bathroom\n- Bright Living and Dining area\n- open Kitchen\n- Built in wardrobes\n- 1 Car Parking space\n- Size: 450 Square feet\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, \nWith each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\nNexxis Real Estate, Al Barsha, Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/5cd9af8c-2f21-4c5b-9578-c12a1201fcc8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/8e7fa768-d689-4765-a788-ba611c80b427/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/934a3273-5ce7-47af-92af-55b4fb728c29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/77baa0d4-1e93-4fa6-b24b-01e2de3c53a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/af096489-a567-4be0-83c6-f16aa7fd6bc4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/c0449221-e6a8-438f-a583-527fc247ead4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/33867678-f9af-4ea3-8cbc-95d5f53d3858/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/f4c0e4b4-030b-4423-a567-a35a6b81291e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/5R64M0GB2JZJ9640V3330RRRA0/2de6b565-d0f8-4503-bac1-aac3fbb5583e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AH-STU-DG1-UNFUR-R1",
+    "listed_days_ago": 34,
+    "broker_license": "50581",
+    "agency_license": "1376976",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7124151000",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8iv2bhdrk0kohz67eerq2kk9bl9s97afn3s9tymccwikxtbwl"
+  },
+  "market_data": {
+    "price_vs_average_pct": -48.15,
+    "size_vs_average_pct": -47.74,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

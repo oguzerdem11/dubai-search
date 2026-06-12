@@ -1,0 +1,18 @@
+{
+  "lat": 25.07665,
+  "lng": 55.13409,
+  "building_name": "Rimal 3",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.07,
+  "driving_min": 7.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.28,
+  "walking_min": 30,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.11,
+  "marina_driving_min": 10.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.01,
+  "marina_walking_min": 13,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

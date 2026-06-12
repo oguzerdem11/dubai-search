@@ -1,0 +1,18 @@
+{
+  "lat": 25.15511,
+  "lng": 55.39168,
+  "building_name": "Olive Park Residence",
+  "community": "Al Warsan",
+  "driving_km": 36.58,
+  "driving_min": 31.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 54.86,
+  "walking_min": 731,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 34.86,
+  "marina_driving_min": 34.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 53.66,
+  "marina_walking_min": 715,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

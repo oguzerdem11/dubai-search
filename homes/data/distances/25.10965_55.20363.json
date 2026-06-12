@@ -1,0 +1,18 @@
+{
+  "lat": 25.10965,
+  "lng": 55.20363,
+  "building_name": "Barsha Valley",
+  "community": "Al Barsha",
+  "driving_km": 15.5,
+  "driving_min": 17.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 9.9,
+  "walking_min": 132,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.99,
+  "marina_driving_min": 13.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.94,
+  "marina_walking_min": 133,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

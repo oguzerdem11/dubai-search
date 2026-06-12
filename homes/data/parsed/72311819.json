@@ -1,0 +1,89 @@
+{
+  "listing_id": "72311819",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-11-binghatti-amber-72311819.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Binghatti Amber",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 11",
+  "address_full": "Binghatti Amber, District 11, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.062835693359375,
+    "lng": 55.209686279296875
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 682,
+  "size_m2": 63.36,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Seyed Hossein",
+    "agency": "TRUSTKEY REAL ESTATE L.L.C",
+    "phone": "+971503912406",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi",
+      "Azerbaijani"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "TrustKey Real Estate proudly presents this stylish and brand 1-bedroom apartment in Binghatti Amber, located in the heart of Jumeirah Village Circle (JVC).\n\nThis apartment is thoughtfully designed to offer a modern and comfortable lifestyle, featuring a smart layout, high-quality finishes, and a spacious private balcony. With bright and functional space, it’s ideal for tenants looking for a fresh, contemporary home in a well-connected community.\n\nProperty Details:\n1 Bedroom Apartment\n2 Bathrooms\nBalcony\nBuilt-in Wardrobes\nCentral Air Conditioning\nUnfurnished\n1 Covered Parking Space\n\nBuilding Features & Amenities:\nTemperature-Controlled Swimming Pool\nFully Equipped Gym\nChildren’s Play Area\n24/7 Security & CCTV\nConcierge & Reception Area\nStylish Lobby\nRetail Shops Within the Building\n\nLocation Benefits – JVC:\nEasy access to Al Khail Road & Sheikh Mohammed Bin Zayed Road\n12 minutes to Mall of the Emirates\n15 minutes to Dubai Marina\n18 minutes to Downtown Dubai\nSurrounded by supermarkets, cafes, and daily essentials\n\nContact TrustKey Real Estate today to book your viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/c9bb8211-bc92-42b8-9e0a-d3c72e9b0de1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/6349154a-cb46-427c-9874-6fb8e17fd176/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/2a141f22-80ee-495f-a8cf-43c34c29aaf9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/0f33e8dc-7abc-4ac9-a8de-9f077edd54ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/53acdc6d-fd41-43f7-859a-4949f7a6e334/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/a5b06907-b780-4505-8f1f-b244e2541bfd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/a0940f98-4ff4-4193-a255-8d3fbaafdff8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/7DATHT7PK4TV87VVD8EJGEWK90/a820291c-c861-40b2-9fd2-abdf41e86201/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Ahmed-BinghattiAmber-Rent",
+    "listed_days_ago": 68,
+    "broker_license": "80195",
+    "agency_license": "1314394",
+    "zone_name": "Binghatti Amber",
+    "dld_permit": "71517919905",
+    "rera_authority": "TRUSTKEY REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=rfh37omkgr2wl7li470owu2fdmvqzsfevie5plifdrsekjrun"
+  },
+  "market_data": {
+    "price_vs_average_pct": -10.55,
+    "size_vs_average_pct": -17.33,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

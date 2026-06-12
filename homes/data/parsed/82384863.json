@@ -1,0 +1,90 @@
+{
+  "listing_id": "82384863",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-k-mbl-residence-82384863.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "MBL Residence",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster K",
+  "address_full": "MBL Residence, JLT Cluster K, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067018508911133,
+    "lng": 55.139827728271484
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 751,
+  "size_m2": 69.77,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ranjan Thalagala",
+    "agency": "Lavinia Properties L.L.C",
+    "phone": "+971508750420",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Sinhalese"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "LAVINIA PROPERTIES pleased to offer you this Fully furnished 1-bedroom apartment available for rent in the sought-after JLT, located in MBL Residence.\n\nThis well-maintained unit offers a comfortable and modern living space, perfect for professionals or couples or Family.\nThe apartment comes with stylish furniture, a spacious bedroom, a bright living area, and a fully equipped kitchen with quality appliances. Large windows allow plenty of natural light, creating a warm and inviting atmosphere.\n\nResidents can enjoy excellent building amenities including a swimming pool, gym, 24/7 security, and covered parking. The tower is conveniently located in Jumeirah Lakes Towers (Al Thanyah Fifth), with easy access to public transport, supermarkets, restaurants, and major roads.\n\nKey Features:\n\nFully furnished\n1 spacious bedroom\nModern kitchen with appliances\nBalcony (if applicable)\nCovered parking\nAccess to premium amenities\n\nLavinia Properties LLC is a dynamic and forward-thinking real estate company committed to delivering unparalleled services in the U.A.E. It was formed by experts who have been in the Dubai Real Estate industry for over 2 Decades working with the Leading holding companies with vast experience in Property Management, Community Management, Master Community Management, Facilities Management, Sales and Rental of Commercial and Residential Properties.\n\nWe focus on integrity, professionalism, and client satisfaction, we strive to exceed expectations in every real estate transaction.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/9f31f368-0dbf-4111-a9ac-669abea30195/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/459d3b52-48f8-4ea2-9f7b-0ab841f81d2f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/8c732091-6b5c-41b1-9f5a-f9ba36ecb478/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/c769a0c6-161f-4e57-a799-ab1733b516b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/74e5b38d-495e-40c7-b398-cbd5a70df347/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/34327b25-d028-44ea-a07f-4b3b18c7b223/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/953a3425-596c-4635-8157-e94f10ce6bf2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/3f62a52c-4ab1-4571-b516-6c590e3e750c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/cadadc5b-3bf9-4154-8548-8c2cc4299408/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VKDYKMSN88VNST6SSTDMQ83MBR/6660d81d-4ef5-4bf7-8039-1e4d62292d0c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "LP-1979",
+    "listed_days_ago": 44,
+    "broker_license": "37533",
+    "agency_license": "1457234",
+    "zone_name": "MBL Residence",
+    "dld_permit": "71172359601",
+    "rera_authority": "LAVINIA PROPERTIES L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=83f14c8l0ggoc3yhppkt79riyh8gq8bxn9najrrmpjjwpdaqk"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.77,
+    "size_vs_average_pct": -12.78,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

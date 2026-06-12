@@ -1,0 +1,91 @@
+{
+  "listing_id": "81113015",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-bay-s-edge-81113015.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Bay's Edge",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Bay's Edge, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18768310546875,
+    "lng": 55.269901275634766
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 855,
+  "size_m2": 79.43,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mohammad Naser Sarwari",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Persian/Farsi",
+      "Pashto"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "KDK Real Estate pleasure to offer this 1 Bedroom Apartment in Bays Edge, Business Bay.\n\nThis well-designed apartment features a bright open-plan layout combining the living and dining areas with a modern kitchenette. Large windows and a private balcony allow for abundant natural light and offer attractive downtown and skyline views, creating a comfortable and practical living space in a prime central location\n\nPROPERTY DETAILS:\n\n- 1 Bedroom\n- 2 Bathroom\n- Built in Wardrobe\n- Balcony\n- Shared Pool\n- Shared Gym\n- Covered Parking\n\nContact Us: Mr. Naser- Property Consultant\n\nKDK Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/e371175f-9916-4b4b-afe9-681562d8cf69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/e275fd93-d8b2-4689-b4a9-2bafbad47209/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/c3ad1e97-ddb5-4802-8c58-31ac38ab84cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/4fb466ef-6913-4b59-9a14-7b445d6043c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/b55f559a-f9cc-4356-bf85-95bd0966ff80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/56e75818-f048-4b12-943f-f75c10022e29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/71dc3046-0ebb-49fa-8d9b-d84d3bbb4de5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VJP8PKN5WTGVE3QNMJV5NZR0KW/91b3926e-52c5-46a9-a265-341c4e1c0356/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "VJP8PKN5WTGVE3QNMJV5NZR0KW",
+    "listed_days_ago": 47,
+    "broker_license": "80912",
+    "agency_license": "1177702",
+    "zone_name": "Bay's Edge",
+    "dld_permit": "7116786290",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=8r1ajibk17nxo89bjpq7z1pi4hhcqjgwes3ixvpwtgnzavznr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.94,
+    "size_vs_average_pct": -6.86,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.07369,
+  "lng": 55.13739,
+  "building_name": "GuestReady - Bright Marina Escape Near Marina Walk",
+  "community": "Al Majara 3",
+  "driving_km": 4.37,
+  "driving_min": 7.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.68,
+  "walking_min": 22,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.88,
+  "marina_driving_min": 8.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.69,
+  "marina_walking_min": 9,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

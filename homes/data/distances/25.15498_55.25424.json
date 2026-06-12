@@ -1,0 +1,18 @@
+{
+  "lat": 25.15498,
+  "lng": 55.25424,
+  "building_name": "Al Khail Heights",
+  "community": "Al Quoz",
+  "driving_km": 21.55,
+  "driving_min": 23.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 17.91,
+  "walking_min": 239,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.04,
+  "marina_driving_min": 18.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 18.79,
+  "marina_walking_min": 250,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

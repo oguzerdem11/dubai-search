@@ -1,0 +1,89 @@
+{
+  "listing_id": "84067560",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-zahra-breeze-apartments-zahra-breeze-apartments-3-zahra-breeze-apartments-3b-84067560.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Zahra Breeze Apartments 3B",
+  "community": "Town Square",
+  "sub_area": "Zahra Breeze Apartments 3",
+  "address_full": "Zahra Breeze Apartments 3B, Zahra Breeze Apartments 3, Zahra Breeze Apartments, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.00555992126465,
+    "lng": 55.2949104309082
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 877,
+  "size_m2": 81.48,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Qadri Razi Ahmed",
+    "agency": "Prophunters Real Estate LLC",
+    "phone": "+971565433564",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Skyline Simplicity | Engaging Community | Family-Friendly Living\n\nIntroducing Zahra Breeze Apartments, located in the vibrant Town Square community of Dubai. This stylish 2-bedroom apartment offers a spacious 877.15 sq.ft of thoughtfully designed living space, perfect for modern families seeking comfort and accessibility.\n\nKey Highlights:\n- 2 bedrooms with built-in wardrobes\n- 2 well-appointed bathrooms\n- Generous 877.15 sq.ft built-up area\n- Contemporary furnishings enhancing style\n- Scenic community views\n- Ample parking space available\n- Ideal investment potential or cozy family home\n\nNearby Facilities:\nNearest school: Town Square School – 1 km  \nNearest restaurant: The Commons – 500 m  \nNearest airport: Dubai International Airport – 30 mins  \n\nStep inside, and you'll discover an inviting layout filled with natural light, modern finishes, and a family-friendly ambiance. The open-plan living area seamlessly connects to the kitchen, fostering a functional yet elegant atmosphere. Residents enjoy access to top-notch amenities and lush green spaces that enhance their lifestyle.\n\nThe Town Square community is a hub of activity, featuring parks, shops, and recreational facilities at your doorstep. Don't miss the opportunity to call this thriving location your home. Contact PROPHUNTERS REAL ESTATE today to schedule a viewing or inquire for more details.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/7e874a56-3c9e-4888-bb67-645ee59aaf83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/ed0bcc83-b51d-4f28-a07a-5b38ffca571e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/72bb0f4d-cd0f-4bf7-a3e1-212b2e3cb84c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/eb7311bb-4acd-42fb-afcd-79edb606c8d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/0522803c-1e72-4367-8f68-52c1eb715fe7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/23a4db3e-8317-4c28-9d44-041f15dd027e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6X204J0469T3YHE557RM21DC7C/538e608a-c4b6-4efd-9c01-c6f3c3e8bb18/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP3854-4",
+    "listed_days_ago": 40,
+    "broker_license": "77076",
+    "agency_license": "955221",
+    "zone_name": "Zahra Breeze Apartments 3B",
+    "dld_permit": "7125707963",
+    "rera_authority": "PROPHUNTERS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=04g7ebpoaidyyvikcxnw20duxicfu87kqxb1aesensztytflb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.3,
+    "size_vs_average_pct": -7.39,
+    "area_average_rent": 94048,
+    "area_average_size_sqft": 947
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

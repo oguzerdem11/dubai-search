@@ -1,0 +1,18 @@
+{
+  "lat": 25.08197,
+  "lng": 55.1403,
+  "building_name": "Murjan 6",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.98,
+  "driving_min": 8.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.89,
+  "walking_min": 39,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.41,
+  "marina_driving_min": 8.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.93,
+  "marina_walking_min": 12,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

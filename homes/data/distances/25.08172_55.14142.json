@@ -1,0 +1,18 @@
+{
+  "lat": 25.08172,
+  "lng": 55.14142,
+  "building_name": "Spacious Stylish One Bedroom Suite with Full Marina View",
+  "community": "Sanibel Tower",
+  "driving_km": 6.44,
+  "driving_min": 11.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.08,
+  "walking_min": 41,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 4.17,
+  "marina_driving_min": 8.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.13,
+  "marina_walking_min": 15,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

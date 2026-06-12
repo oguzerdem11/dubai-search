@@ -1,0 +1,91 @@
+{
+  "listing_id": "96949516",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-96949516.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 864,
+  "size_m2": 80.27,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2024-08-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sabida Eraj Ali Azharian",
+    "agency": "Hamptons International",
+    "phone": "+97142678667",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Seize the chance to live in a prime location in one of Dubais most sought-after addresses. This stunning 1-bedroom apartment in the prestigious Princess Tower offers unrivaled sea views and a premier location in the Marina district.\n\nKey Features:\n-Partial Marina View: Enjoy breathtaking, unobstructed views of the Arabian Gulf from the comfort of your home.\n-Prime Location: Situated in the heart of Dubai Marina, with easy access to upscale dining, shopping, and entertainment options.\n-Elegant Living Space: Spacious and stylishly designed with modern finishes, perfect for both personal use and rental income.\n-Fitted Appliances\nPrincess Tower is renowned for its high rental yields and strong market demand, making this property a lucrative investment opportunity.\nThis apartment combines luxury with convenience, offering an exceptional lifestyle and substantial return on investment.\n\nContact us today to explore this outstanding property!\n\nHamptons UAE\nEmaar Business Park, bldg no 3\nThe Greens, Dubai, UAE",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/93499a1b-0a89-4a3e-9358-ac1609b72e46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/9b66164f-3961-4512-aacb-04b055eaa2e0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/b41141b4-84f9-4154-866c-bf40cfddc86d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/c68afe4b-714e-40d3-97ee-9070af32949d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/05252355-e494-4704-a022-6e9dcd402c9a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/714d929a-b3b3-4047-b531-cc909cfbfba4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/c62020fe-ac17-4046-9035-42016020810b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/99750289-0369-4b13-a7f3-3ed9ea704dc8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/105dd61f-f641-4932-80a9-3eb8dd62922e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K9RC0K8M121B8W1DEG9MFN6J9R/1a8a8f00-d82d-468b-a0e0-dfb7d04fcdcd/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HI-R-12441",
+    "listed_days_ago": 10,
+    "broker_license": "11451",
+    "agency_license": "568725",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7146017500",
+    "rera_authority": "HAMPTONS INTERNATIONAL DUBAI (L L C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pj209ruecns9mpr2nzdtgc145a9qqx5owyu3xedbfgtpvslxc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.09,
+    "size_vs_average_pct": 0.47,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

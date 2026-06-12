@@ -1,0 +1,91 @@
+{
+  "listing_id": "90063465",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dream-tower-90063465.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Dream Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Dream Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08363914489746,
+    "lng": 55.14213562011719
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 635,
+  "size_m2": 58.99,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Riane Chergui",
+    "agency": "LUXARABIA REAL ESTATE L.L.C",
+    "phone": "+971553661971",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Experience comfortable city living in this beautifully maintained 1-bedroom apartment in Dream Tower, ideally located in the heart of Dubai Marina, just steps away from the Metro and Tram.\n\n\nProperty Features:\n\n• Spacious 1 Bedroom\n\n• Bright Living & Dining Area\n\n• Fully Furnished / Ready to Move In\n\n• Modern Kitchen with Appliances\n\n• Balcony with Community/Marina Views\n\n• Built-in Wardrobes\n\n• Covered Parking\n\n• High-Speed Elevators\n\n\nBuilding Amenities:\n\n• Swimming Pool\n\n• Fully Equipped Gym\n\n• 24/7 Security & Concierge\n\n• Walking Distance to DMCC Metro Station\n\n• Close to Marina Walk, JBR & Restaurants\n\n\nPerfect for professionals and couples seeking convenience, connectivity, and vibrant marina living.\n\nContact now to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/2993cf13-d7ac-479a-bdc0-f56cc8a46743/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/8f044276-b0e6-48ad-8173-88710259a3c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/ecead7e9-3baf-4c10-9b81-4747d9ef2cc8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/77e4aa87-c90e-4cd3-89f4-4a5536e8da73/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/b68f4bb4-308f-4241-993f-fcf33402deff/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/7a79bac4-1a0b-4448-b67d-3a51e61eb9fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/fade19a9-0528-490d-84f4-ebe251a7f130/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/0883bddf-7040-4b97-b47e-55667bbeca8e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/f33a2cb1-3baa-4796-ab98-607caffb4cec/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/45A2PX2CQ2SMYTM8C4HNK9FQDM/8be4d8de-a49f-49e9-bf4a-5cf02aa747f0/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "45A2PX2CQ2SMYTM8C4HNK9FQDM",
+    "listed_days_ago": 26,
+    "broker_license": "95056",
+    "agency_license": "1407000",
+    "zone_name": "Dream Tower",
+    "dld_permit": "7125866600",
+    "rera_authority": "LUXARABIA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=aqdtxjjounaq65ly8bthveo1opynjkwqx5f9hnsjqzjufubva"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.86,
+    "size_vs_average_pct": -25.82,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

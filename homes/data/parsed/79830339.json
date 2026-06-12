@@ -1,0 +1,86 @@
+{
+  "listing_id": "79830339",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-bellevue-towers-bellevue-tower-1-79830339.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Bellevue Tower 1",
+  "community": "Downtown Dubai",
+  "sub_area": "Bellevue Towers",
+  "address_full": "Bellevue Tower 1, Bellevue Towers, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.18722915649414,
+    "lng": 55.27570724487305
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1292,
+  "size_m2": 120.03,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Yasaman  Khandagh",
+    "agency": "Arta Properties LLC",
+    "phone": "+971522631396",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Details:\n\n- Area Size: 1292 sqft\n- 2 Bedrooms\n- 2 Bathrooms\n- Unfurnished\n- Spacious living and dining area\n- Modern kitchen with quality fittings\n- Built-in wardrobes\n- Floor-to-ceiling windows with ample natural light\n\nBuilding Amenities :\n\n- Temperature-controlled swimming pool\n- Fully equipped fitness center\n- 24-hour security and CCTV surveillance\n- Elegant lobby and reception area\n- High-speed elevators\n- Covered parking\n- Professional building management and maintenance services\n\n\nArta Properties is pleased to offer this spacious 2-bedroom unfurnished apartment for rent in Bellevue Tower.\n\nDesigned for comfortable modern living, this well-laid-out residence features bright interiors and generous living spaces, making it ideal for professionals or small families seeking a prime Dubai address. The apartment offers an excellent opportunity to create a personalized home within a well-managed and upscale residential tower.\n\nBellevue Tower is ideally located in Downtown Dubai, along Burj Khalifa Boulevard. The tower is just minutes away from iconic landmarks such as Dubai Mall, Burj Khalifa, and Dubai Opera, while providing easy access to Sheikh Zayed Road and Business Bay. Residents enjoy a central, well-connected lifestyle surrounded by world-class retail, dining, and entertainment options, all within a premium residential setting.\n\nThe building itself is a modern residential development known for its contemporary architecture, well-maintained common areas, and thoughtfully designed apartments that balance comfort with functionality. Its strategic location and quality standards make Bellevue Tower an ideal choice for convenient and refined city living.\n\nContact us today to arrange a viewing or for more information.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/f60ce7a2-8344-4694-b9c6-e2ed72cd0792/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/0033c498-2149-4083-ac3b-3ac255446125/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/4ce06aea-9437-4e50-8b7b-6d7d04ea8141/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/4ac61a99-c816-4401-9aed-16a40da43cfd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/c8eacecf-5776-43d9-9d04-53aaff1ede19/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/PJGABMDRJ389SAP1E4Z7B1XK68/d05c7a69-f430-4523-8c6d-77d1efe52c70/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PJGABMDRJ389SAP1E4Z7B1XK68",
+    "listed_days_ago": 50,
+    "broker_license": "91429",
+    "agency_license": "722670",
+    "zone_name": "Bellevue Tower 1",
+    "dld_permit": "71156357994",
+    "rera_authority": "ARTA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mf2gcx8zmwtqmogugfad4vyd0vqxy2hm79wvxhfnszcqvervj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.12,
+    "size_vs_average_pct": -10.77,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

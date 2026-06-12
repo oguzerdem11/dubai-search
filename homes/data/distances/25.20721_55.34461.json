@@ -1,0 +1,18 @@
+{
+  "lat": 25.20721,
+  "lng": 55.34461,
+  "building_name": "Creekside 18 B",
+  "community": "Dubai Creek Harbour (The Lagoons)",
+  "driving_km": 35.56,
+  "driving_min": 35.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 42.01,
+  "walking_min": 559,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 31.05,
+  "marina_driving_min": 31.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 40.81,
+  "marina_walking_min": 543,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

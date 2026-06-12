@@ -1,0 +1,18 @@
+{
+  "lat": 25.20583,
+  "lng": 55.25896,
+  "building_name": "Myrtle",
+  "community": "City Walk",
+  "driving_km": 25.75,
+  "driving_min": 24.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.12,
+  "walking_min": 307,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.24,
+  "marina_driving_min": 19.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.92,
+  "marina_walking_min": 291,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

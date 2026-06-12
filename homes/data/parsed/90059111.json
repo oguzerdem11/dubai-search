@@ -1,0 +1,90 @@
+{
+  "listing_id": "90059111",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-90059111.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 836,
+  "size_m2": 77.67,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vladislava Ruban",
+    "agency": "Homes 4 Life Real Estate - 71",
+    "phone": "+97143387300",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "The spacious apartment has 1 bedroom, a living room with a flat-screen TV, an equipped kitchen, and 1 bathroom with a hot tub and a hair dryer. Escan Marina Tower in Dubai Marina presents a waterfront residential setting characterized by mid-rise buildings overlooking the marina's waterways. \n\nSituated within Dubai Marina, the development benefits from proximity to Sheikh Zayed Road and easy access to Dubai Marina Metro, facilitating connections to Downtown Dubai and other key districts. Just 5 minutes from Marina Mall. \n\nLocated just steps away from the metro, this beautifully fully furnished apartment offers the perfect blend of convenience and comfort. Wake up to stunning panoramic views that fill the space with natural light and create a serene living atmosphere.\n\nDesigned with modern interiors and high-quality furnishings, every detail has been thoughtfully curated to provide a stylish and move-in-ready home. Whether you're commuting, relaxing, or entertaining, this property delivers an exceptional living experience in a prime location.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/9c9e9324-c9cb-4745-9ce8-00f59a9928f8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/fe18a7fb-2a11-44ad-a40d-cf98b44b405b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/98662f48-7683-4e33-bc9b-d5c1ed64ccbb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/c76b9f27-37db-40c8-a4f3-f1f7f3611958/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/6cb54597-a6f0-4cd9-a1ff-58b902124a8b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/d91c8685-bce2-48c9-bc78-e081ca840bea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/3d016aad-51c4-4f45-80b5-bfe8a317eec7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/79c9369d-f309-4bad-8730-edb0ffe8f941/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/56364752-6d5f-40b6-99a1-969bca7a4803/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D9FZVDAXRKJANSKW4ZYK5YGPZW/19f9bcd3-f99c-42ec-9d33-13984804f952/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "H4L-3623876",
+    "listed_days_ago": 26,
+    "broker_license": "68043",
+    "agency_license": "618821",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117660854",
+    "rera_authority": "HOMES  4 LIFE REAL ESTATE BROKER (L.L.C)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ucwwfdjco31k432rh7c4pgg9slhttc1k6vxapcvwphhpajifr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.74,
+    "size_vs_average_pct": -2.79,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

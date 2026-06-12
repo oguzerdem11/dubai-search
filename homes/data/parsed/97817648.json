@@ -1,0 +1,88 @@
+{
+  "listing_id": "97817648",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-damac-hills-golf-vita-golf-vita-tower-a-97817648.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "Golf Vita Tower A",
+  "community": "Damac Hills",
+  "sub_area": "Golf Vita",
+  "address_full": "Golf Vita Tower A, Golf Vita, Damac Hills, Dubai",
+  "coordinates": {
+    "lat": 25.016576766967773,
+    "lng": 55.25315856933594
+  },
+  "price_aed_yearly": 55000,
+  "price_aed_monthly": 4583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 417,
+  "size_m2": 38.74,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sude Ozcan",
+    "agency": "AKORD REAL ESTATE L.L.C",
+    "phone": "+971585630603",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Azerbaijani",
+      "Turkish"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "AKORD Real Estate LLC presents this exquisite one-bedroom apartment in the Golf Vita tower A, offering panoramic views of the renowned Trump golf course and the charming villa communities surrounding Damac Hills.\n\nProperty Details:\n* 1 Bedroom / 1 Bathroom\n* Floor-to-ceiling windows\n* Open Kitchen & Best layout \n* Built-up Area: 417 sq ft / 39 sq mt\n* Balcony with Golf view\n* Hight floor\n* 1 Parking place\n* Semi Furnished \n* Central A/C\n\nContact for more information and arrange a viewing with our Broker!\nFeatures:\n- Gym and Pool\n- Running Track\n- Basketball Court\n- Sauna and steam room\n- Security\n- Public transport\n- Public parking\n- Shops\n\nDamac Hills (formerly known as Akoya) is developed by Damac Properties. A well-established self-contained community comprising villas, apartments and a hotel set around an 18-hole PGA championship golf course.\n\n2 Mins to Supermarket \n5 Mins to Damac Mall \n5 Mins to Saudi German Clinic \nEducational facilities and schools.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/247c79a0-efdc-452b-a302-178394257a18/1312x894.jpg?v=ca765f72b1e979b5fc591ef279d70cee",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/10336ed8-6ef8-4289-b5d2-31f59e132db5/1312x894.jpg?v=fa499e2ee73cd34a4e142666a1175fe5",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/0b7dca7c-261a-446e-a7f0-a4807895cf98/1312x894.jpg?v=681f74448492d49c0fb8fd1cb13384b3",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/3e5c48e2-7da1-45e8-bd2e-0a5152a060bc/1312x894.jpg?v=f341c299c0ff668904f135b7d01c863d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/419def08-c96d-48d1-ae1f-4635805898fc/1312x894.jpg?v=a49320fb62ba189a7a65f6d68408fbca",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/388e425a-62e9-4632-89e8-c82cdfd50ac3/1312x894.jpg?v=31ce2905400a36d6498420f3d5e2978d",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8F2QFPVPR185VJ43SQ4QA8P2T0/283573ff-9a4f-4cc0-b268-cc67eb0c620a/1312x894.jpg?v=959497b4cad35e115e36ce8c41d1a657"
+  ],
+  "regulatory": {
+    "reference": "Rent_Golf Vita",
+    "listed_days_ago": 8,
+    "broker_license": "76134",
+    "agency_license": "1102164",
+    "zone_name": "Golf Vita Tower A",
+    "dld_permit": "71103596846",
+    "rera_authority": "AKORD REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=71c31huba32myuvn1dvrelen3t1i6k73g8mdtnpjaayxxlpvr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.03,
+    "size_vs_average_pct": -49.21,
+    "area_average_rent": 82129,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

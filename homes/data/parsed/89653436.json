@@ -1,0 +1,87 @@
+{
+  "listing_id": "89653436",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-residency-89653436.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Mayfair Residency",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Residency, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181949615478516,
+    "lng": 55.27723693847656
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 614,
+  "size_m2": 57.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Anas",
+    "agency": "Huts Real Estate",
+    "phone": "+971585784871",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "HUTS REAL ESTATE LLC brigs for you  a  SPACIOUS 1 BEDROOM WITH BALCONY | BRIGHT & AIRY | PREMIUM LIVING in Mayfair Residency. Discover comfortable and stylish living in this beautifully maintained unfurnished studio apartment located in the sought-after Mayfair Residency. Offering a bright and airy ambiance along with a private balcony, this immaculate apartment is perfect for professionals and individuals seeking a premium lifestyle in a prime location.\nDesigned with modern living in mind, this unit combines elegance, comfort, and functionality.\nPROPERTY FEATURES\nSpacious Unfurnished 1 Bedroom Apartment\nPrivate Balcony with Open Views\nBright & Airy Layout with Large Windows\nImmaculate Condition – Just Like Brand New\nWell-Planned & Functional Living Space\nModern Open Kitchen Layout\nPremium Quality Finishing\nElegant Bathroom with Contemporary Fixtures\nBuilt-in Wardrobes\nReady to Move In\nBUILDING AMENITIES\nSwimming Pool\nFully Equipped Gymnasium\n24/7 Security & CCTV Surveillance\nCovered Parking\nHigh-Speed Elevators\nElegant Lobby & Reception Area\nFamily-Friendly Environment\nEasy Access to Major Roads & Public Transport\nNearby Restaurants, Cafes & Retail Outlets\nEnjoy premium urban living in a well-maintained residential community with excellent facilities and connectivity.\nContact now to schedule a viewing and secure this beautiful apartment today!\n\nContact our Sales Executive for more Details\n\nMr. Muhmmad Anas",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/7362cf06-370a-461e-a957-0c5135f6fc84/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/da5e3723-66a6-46e0-badb-dad000cabaa1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/140a1398-39b7-409c-a642-75300f6b1199/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/2823cb03-34de-4cbf-80be-2f5845b0217b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/f7d156c9-f663-41ae-add0-332592dd6eb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3P0VCMRK7E6D7FR80W6CFHAQKR/47ebdd50-5f12-45ee-882b-04e8b86bdaba/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "rent-mayfair-studio-01",
+    "listed_days_ago": 27,
+    "broker_license": "59166",
+    "agency_license": "1121186",
+    "zone_name": "Mayfair Residency",
+    "dld_permit": "7129255100",
+    "rera_authority": "HUTS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=bvl46r44qhdnbqp8lea9nd499asvw4u40wv2zayejrnbullfd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -33.12,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.10663,
+  "lng": 55.14927,
+  "building_name": "Vacant May | White goods | Reduced price",
+  "community": "Al Hamri",
+  "driving_km": 11.85,
+  "driving_min": 15.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.79,
+  "walking_min": 91,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.34,
+  "marina_driving_min": 11.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.59,
+  "marina_walking_min": 75,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

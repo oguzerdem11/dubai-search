@@ -1,0 +1,90 @@
+{
+  "listing_id": "90923519",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-mayfair-tower-90923519.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Mayfair Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Mayfair Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.181621551513672,
+    "lng": 55.278160095214844
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 807,
+  "size_m2": 74.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Fatemeh Feili",
+    "agency": "EIVAN PROPERTIES L.L.C S.O.C",
+    "phone": "+971545451000",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "Persian/Farsi",
+      "Italian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Eivan Properties presents this well-maintained 1-bedroom apartment in Mayfair Tower, a residential development by Deyaar Development, located in the heart of Business Bay. Designed for professionals seeking convenience and comfort, this unit offers a prime urban lifestyle with excellent connectivity to Dubai’s key landmarks.\n\nProperty Details\n* 1 Bedroom | 2 Bathroom\n* Ready to move in\n* Spacious layout\n* Built-in wardrobes\n* Central AC\n* Private balcony\n* Modern finishing\n\nFeatures & Amenities\n* Shared swimming pool\n* Fully equipped gym\n* Sauna & steam room\n* Covered parking\n* 24/7 security & CCTV\n* High-speed elevators\n* Gated building access\n* Professional maintenance services\n\nLocation Highlights\n* Located in Business Bay\n* Near Dubai Mall\n* Close to Burj Khalifa\n* Along Dubai Water Canal\n* Easy access to Sheikh Zayed Road and Al Khail Road\n* Walking distance to Business Bay Metro Station and Bay Avenue\n\nRental Highlights\n* Prime executive location in Business Bay\n* Strong rental demand for professionals\n* High occupancy and rental stability\n* Excellent connectivity across Dubai\n* Pet-friendly and secure community\n* Ideal for long-term leasing\n* Strong rental yield potential\n\nThis apartment delivers the perfect balance of location, lifestyle, and convenience in the centre of Dubai’s business hub.\n\nYour next investment starts here – let our agent guide you!\n\ninfo@eivanproperties.ae",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/6b912bec-9649-4502-b029-c26e8eea8c91/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/eec4e229-9cd0-49ba-a84d-5d9ce56b1b29/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/9ed12482-fa15-489a-b4b3-6f8a75c402fd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/c81ef7c6-014b-4463-b2f2-66fa1cb55917/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/daf25bad-962d-4786-b1b6-389bfaa59d60/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/a1fd6823-ad2d-4886-b613-ef2e08f7b2bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/2945fa7b-8af1-49eb-9190-ebf53a7ed626/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KPAJK9SAFFAZ5P8QVNCJ3YVSE0/1aaa8696-9f0d-48c8-8afb-91c3e02e651c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MT-MD-1BRP",
+    "listed_days_ago": 24,
+    "broker_license": "92728",
+    "agency_license": "1504936",
+    "zone_name": "Mayfair Tower",
+    "dld_permit": "7129172100",
+    "rera_authority": "EIVAN PROPERTIES L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=q7pg2m3xjr2snx6n48i9dptlbkvrxw9urrweiwhcpjcopqwfw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -12.09,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

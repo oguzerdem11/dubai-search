@@ -1,0 +1,89 @@
+{
+  "listing_id": "89176478",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dec-towers-dec-tower-1-89176478.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "DEC Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "DEC Towers",
+  "address_full": "DEC Tower 1, DEC Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06829261779785,
+    "lng": 55.129180908203125
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1491,
+  "size_m2": 138.52,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hiba Azemat",
+    "agency": "ENGEL & VÖLKERS Dubai - L1",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Engel & Volkers are proud to present this two (2) bedroom luxurious fully renovated apartment with brand new high quality furnishings in the desired community of Dubai Marina!\n\nLocated on a top floor this two bedroom apartment is available from the 13th of May ready for new tenants to move in. From the entrance hallway tenants can expect ample storage space leading onto a semi closed kitchen and open living/dining room. Two large double bedrooms with master being ensuite and separate washroom for guests. The apartment has a large balcony giving you lots of outdoor space to enjoy the Marina views. \n\nSpecial Features:\n\n- Available 13th May \n- High floor \n- Large Balcony with Full Marina View\n- Very Well Maintained\n- Luxury Furnished\n- Fully Upgraded \nAmenities:\n\n- Swimming Pool\n- Covered Parking \n- Fully Equipped Gym\n- Kids Play Area \n- Tennis & Squash Courts\n- Running Track\n- 24/7 Security & CCTV\n- Concierge & Guest Services\n- Supermarkets & Retail Shops in the Building\n- 5 Minutes to Marina Tram, 10 Minutes to Dubai Metro\nTo arrange your viewing contact Brent our area specialist today!\n\nOur team in Dubai consists of over 200 trusted agents, each specializing in premium residential and commercial properties, serving as experts in their respective areas.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/39a81d09-8367-4b2d-b2e0-fe218505e152/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/95d78422-0fa1-4482-b645-ce2c165552c3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/91bf3c7d-d110-4500-82f6-059b62993ad6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/a3963cdb-4a78-40fb-a76d-73c5f3465ac9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/7a79c2fd-866c-4c76-afd0-16350da78047/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/fce36a63-136b-4b88-a712-2678e04d39d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/d54e46ff-4381-45fa-94a0-63eee0927450/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3X1ZDB8KB274WANVN31DCSWHZ4/c8da9686-a709-49e1-b5f0-df0328d560f8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "W-049UG2",
+    "listed_days_ago": 28,
+    "broker_license": "95992",
+    "agency_license": "723355",
+    "zone_name": "DEC Tower 1",
+    "dld_permit": "7122871700",
+    "rera_authority": "ENGEL AND VOELKERS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=b04pnvmw99smwemkw1cysyh5aw5ehfs5eogostfirgjcymsif"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.28,
+    "size_vs_average_pct": 7.34,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

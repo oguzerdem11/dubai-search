@@ -1,0 +1,85 @@
+{
+  "listing_id": "97827349",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-the-address-jumeirah-resort-and-spa-jumeirah-gate-tower-1-97827349.html",
+  "scraped_at": "2026-06-12T05:26:15Z",
+  "building_name": "Jumeirah Gate Tower 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "The Address Jumeirah Resort and Spa",
+  "address_full": "Jumeirah Gate Tower 1, The Address Jumeirah Resort and Spa, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072513580322266,
+    "lng": 55.12628936767578
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 703,
+  "size_m2": 65.31,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Jad Kobeissi",
+    "agency": "HABITAS HOMES L.L.C",
+    "phone": "+971585896851",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Habitas Homes is proud to offer this beautifully upgraded and fully furnished 1-bedroom apartment for rent in Jumeirah Gate Tower 1, The Address Beach Resort, Jumeirah Beach Residence (JBR).\nOffering stunning Marina views and access to world-class resort facilities, this apartment is ideal for those seeking a luxury beachfront lifestyle in one of Dubai's most prestigious addresses.\nProperty Details:\n- 1 Bedroom\n- 2 Bathrooms\n- BUA: 703.21 sq. ft.\n- Fully Furnished\n- Low floor\n- Spacious Balcony\n- Fully Equipped Kitchen\n- Vacant / Ready to Move In\nThe apartment features a bright and spacious living area with floor-to-ceiling windows, a modern fully fitted kitchen, a generously sized bedroom with an en-suite bathroom, and a guest powder room. The balcony offers beautiful views of Dubai Marina, creating the perfect setting to relax and unwind.\nAmenities & Facilities:\n- Private Beach Access\n- Resort-Style Swimming Pools\n- Fully Equipped Gymnasium\n- Luxury Spa Facilities\n- Concierge Service\n- Valet Parking\n- 24/7 Security\n- Covered Parking\n- High-Speed Elevators\n- Children's Pool\n- Direct Access to The Walk at JBR\nLocated in the iconic Address Beach Resort, residents enjoy a unique blend of five-star hospitality, beachfront living, and convenient access to Dubai Marina, Bluewaters Island, and Sheikh Zayed Road.\nContact Habitas Homes today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/KY44J1TBZDQ541GFB3M6WFZTNC/01512289-3d52-4fab-9315-eda6ad1ee506/1312x894.jpg?v=f8b400f6c58a2aa0ecd001241da07c92",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KY44J1TBZDQ541GFB3M6WFZTNC/ba1d4c78-bf53-4ab8-b21d-0c109b2033d5/1312x894.jpg?v=1b71e9eda9a785a0694871d32415e14b",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KY44J1TBZDQ541GFB3M6WFZTNC/bccea06a-a61b-4f7a-aafa-5f4e63881a7d/1312x894.jpg?v=b7f7ff19f00d4b5c29c9b2ab84a77c5e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KY44J1TBZDQ541GFB3M6WFZTNC/0ac4ed11-a9a3-495b-bab2-530b0a838c51/1312x894.jpg?v=9b0c70c31fe37a74b2bd077a98453a81",
+    "https://static.shared.propertyfinder.ae/media/images/listing/KY44J1TBZDQ541GFB3M6WFZTNC/bacfbd92-4776-4b83-ba9d-860645b33dd9/1312x894.jpg?v=e9d2e61d14de00f9bb3af6ae53e0db0c"
+  ],
+  "regulatory": {
+    "reference": "HBE-R-1016",
+    "listed_days_ago": 8,
+    "broker_license": "81655",
+    "agency_license": "1546102",
+    "zone_name": "Jumeirah Gate Tower 1",
+    "dld_permit": "7135245660",
+    "rera_authority": "HABITAS HOMES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ymxnkhq5fjkrqcw6tedzc6cnbdjmbzy4bktbgnnrvneqbqkou"
+  },
+  "market_data": {
+    "price_vs_average_pct": -2.64,
+    "size_vs_average_pct": -38.76,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

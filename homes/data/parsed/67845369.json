@@ -1,0 +1,92 @@
+{
+  "listing_id": "67845369",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-shams-shams-1-67845369.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Shams 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Shams",
+  "address_full": "Shams 1, Shams, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.072572708129883,
+    "lng": 55.13100814819336
+  },
+  "price_aed_yearly": 100000,
+  "price_aed_monthly": 8333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1198,
+  "size_m2": 111.3,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-24T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Richa Kapoor",
+    "agency": "ROYAL ESTATES L.L.C",
+    "phone": "+971509306682",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Tamil"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Estates is delighted to present this exceptional one-bedroom apartment in Shams 1, Jumeirah Beach Residence (JBR). Perfectly positioned just a short walk from the pristine JBR Beach and the vibrant Dubai Marina, this property offers the ultimate beachfront lifestyle in one of Dubai’s most sought-after communities.\n\nThe apartment is fully furnished with modern, stylish interiors and boasts a spacious living area that opens onto two private balconies, allowing you to enjoy stunning views and natural light throughout the day. The design seamlessly combines comfort and elegance, making it ideal for relaxing, entertaining, or even short-term rental opportunities.\n\nResidents of Shams 1 enjoy access to world-class amenities, including swimming pools, gyms, retail outlets, and dining options, all within walking distance. Whether you are seeking a personal residence or a high-return investment, this apartment represents an excellent opportunity to experience the best of Dubai’s beachfront living.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/c989d153-56fe-4dc4-bfd2-731a6645a773/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/df47cbb7-3d45-4465-8324-af1b28336894/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/f26de764-83b4-4814-bbc5-d3e1be509c10/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/6eb0e299-d902-42b3-8c83-3c9d8367b42a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/927232a5-dbe1-4a21-8aba-6c8bdd7cca95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/53d2bf14-f2cf-48c3-a2e4-6d9991bc99f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/cd5622c0-e493-43a9-80a1-4ef4f8a9f8e5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/137f71b9-c0d2-44a7-b948-1a4d41dcb56c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/27d9e6fd-3af4-49f2-99d7-87eff097ffb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/G8PQM5H8X11D1HXK45RHEZZHPM/4ad15ce0-c4df-4650-9192-577fb75798b9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RI-JOXB-SHAM-R",
+    "listed_days_ago": 79,
+    "broker_license": "91213",
+    "agency_license": "1293171",
+    "zone_name": "Shams 1",
+    "dld_permit": "7116057200",
+    "rera_authority": "ROYAL ESTATES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=7dtecf1opi1k53xcrpthlpv2sqjogffzhks8mwxtljlywjjmf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -30.46,
+    "size_vs_average_pct": 4.36,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.19151,
+  "lng": 55.27092,
+  "building_name": "Boulevard Crescent Tower 2",
+  "community": "Downtown Dubai",
+  "driving_km": 25.57,
+  "driving_min": 26.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.91,
+  "walking_min": 318,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.06,
+  "marina_driving_min": 21.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.71,
+  "marina_walking_min": 302,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

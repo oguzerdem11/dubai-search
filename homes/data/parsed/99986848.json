@@ -1,0 +1,89 @@
+{
+  "listing_id": "99986848",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-meydan-meydan-one-azizi-riviera-99986848.html",
+  "scraped_at": "2026-06-12T05:26:19Z",
+  "building_name": "Azizi Riviera",
+  "community": "Meydan",
+  "sub_area": "Meydan One",
+  "address_full": "Azizi Riviera, Meydan One, Meydan, Dubai",
+  "coordinates": {
+    "lat": 25.173728942871094,
+    "lng": 55.31093978881836
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 543,
+  "size_m2": 50.45,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Akhmed Idigov",
+    "agency": "Idigov Real Estate",
+    "phone": "+971552132277",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Welcome to Azizi Riviera 41, a stunning apartment nestled in the heart of Meydan, Dubai. This elegant one-bedroom, one-bathroom residence showcases a modern design with an efficient layout, making it an ideal choice for both end-users and investors alike.\n\nKey Highlights:\n- 1 spacious bedroom and 1 bathroom\n- Built-up area: 543.9 sqft\n- Modern finishing and design\n- Breathtaking skyline views\n- Access to premium community amenities\n- Designated parking space\n- Excellent investment potential in a vibrant neighborhood\n\nNearby Facilities:\n- Nearest school: Meydan Academy – 5 mins\n- Nearest restaurant: Le Gourmet – 3 mins\n- Nearest airport: Dubai International Airport – 15 mins\n\nExperience an upscale lifestyle in this meticulously designed apartment, featuring floor-to-ceiling windows that flood the space with natural light. The contemporary kitchen and open-plan living area create a warm and inviting atmosphere perfect for modern living. \n\nMeydan is rich with lifestyle offerings, including parks, dining, and retail outlets, providing endless opportunities for leisure and convenience. \n\nDon’t miss out—contact Idigov Real Estate LLC for further details or to schedule a viewing today!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/5861ff85-92d8-40e3-a891-0837eb3ce6f6/1312x894.jpg?v=d7160b9223213e1c942034221f875267",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/34a04958-1138-4a3a-80c2-fd637c3f8833/1312x894.jpg?v=231c67fbebc0b3c9094c2b18d152bdf1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/7fd91839-9078-4901-9e53-1548009d82f7/1312x894.jpg?v=257b333c8b9a41571defd1bfed13d5c1",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/3b86a798-ccee-4a58-8110-94c18a6f5a51/1312x894.jpg?v=3d7143a8c524efd8bd9ab2ca3bb6ba8c",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/71c34050-c3d7-4a9e-9570-d7c369fe85f0/1312x894.jpg?v=8d8dfa3c3b557837ccfd008e7357c002",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/b461a9d6-9ff9-4fd1-b787-e6a528df3c97/1312x894.jpg?v=39f51fc60a006f379e43aa2d6949c294",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BJ54X15ZVMBB5E6BZXTNSV9H0W/6c5652af-ec81-4231-b377-87ac3bb03f4c/1312x894.jpg?v=19e66271838eebc9439bff0f082673b3"
+  ],
+  "regulatory": {
+    "reference": "AP14617",
+    "listed_days_ago": 3,
+    "broker_license": "46853",
+    "agency_license": "888994",
+    "zone_name": "Azizi Riviera",
+    "dld_permit": "71399710234",
+    "rera_authority": "IDIGOV REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=t4cpumdmcqoz5dqxvckviflcr7inimps1itdmbjbiwvsmbdfr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.82,
+    "size_vs_average_pct": -21.42,
+    "area_average_rent": 87031,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

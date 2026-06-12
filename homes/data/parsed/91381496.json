@@ -1,0 +1,89 @@
+{
+  "listing_id": "91381496",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/townhouse-for-rent-dubai-dubai-land-rukan-rukan-3-91381496.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Rukan 3",
+  "community": "Dubai Land",
+  "sub_area": "Rukan",
+  "address_full": "Rukan 3, Rukan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.047107696533203,
+    "lng": 55.28630828857422
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 568,
+  "size_m2": 52.77,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Valeryia Aliakseyeva",
+    "agency": "F A M Real Estate Broker - Warriors",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "fam Properties is delighted to offer this amazing brand new Unit 1 bedroom loft townhouse\n\n  Mid Unit\n  Fully Furnished \n  Ready to Move\n  Vacant\n  1 Bedroom\n  2 bathrooms \n  Near The entrance \n\nRukan residential compound has something for everyone. It s not just an investment in a home, but a community, and an environment that enriches the lives of its residents with positive energy and happiness.\nLocated in Dubai Land, Rukan redefines Arabian culture in a modern context, not only by providing exquisite homes but by cultivating the choicest of lifestyles. The luxurious Rukan residential compound provides an unparalleled opportunity to acquire the ultimate comfort and rewarding sense of happiness.\nEquipped with the highest quality of facilities and homes, it serves as the ideal setting for the creation of eternal memories, making it the essence of beauty itself.\nRukan is located in Wadi El Safa, Dubai Land. Behind Arabian Ranches. \n\n\nRukan Highlights:\n\nStrategic Located next door to Arabian Ranches\nVillas and Twin Houses with swimming pool included\nCommunity includes 3 swimming pools, running track, gym, Nursery, School and community center\nAll villas single row\nVillas with customization option.\n\nPictures area only for Illustration",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/a9a71e1c-e337-4dfa-b8da-b8033083b0c8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/30ad475e-8d5b-499a-b1ab-7b5d47f03d0a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/cd7ed6aa-47e4-4a88-828e-6e726a276402/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/34b30140-8a58-4c31-a1aa-b1f300b9713f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/50ac4a8f-2ac5-4032-ad19-b5005b39148c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/438e8995-1052-46e4-9465-f0c3652dc127/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/33360886-c570-49de-83a9-b11fd6a5d7a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/9c8a233e-a89f-405a-a4f0-9c2e293662a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/56B07HBB27ERT4GKKQT3Z19BXW/59e63e75-07f6-4f55-9800-e2a3c9ebcffe/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PF-May-Nineteen-Twenty-Six-VR-128661",
+    "listed_days_ago": 23,
+    "broker_license": "93548",
+    "agency_license": "718828",
+    "zone_name": "Rukan 3",
+    "dld_permit": "69389703783",
+    "rera_authority": "F A M REAL ESTATE BROKER L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vzujp6nuz87kk1b555unis85xlifm2qvpkdznzyvnktdhwhcj"
+  },
+  "market_data": {
+    "price_vs_average_pct": -0.68,
+    "size_vs_average_pct": -20.89,
+    "area_average_rent": 80544,
+    "area_average_size_sqft": 718
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "88743787",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-marina-promenade-beauport-tower-88743787.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Beauport Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Marina Promenade",
+  "address_full": "Beauport Tower, Marina Promenade, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.074792861938477,
+    "lng": 55.13376235961914
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1033,
+  "size_m2": 95.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-13T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Daniel Heywood",
+    "agency": "Williams International Real Estate",
+    "phone": "+971501147166",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Skyline Living | Spacious 1-Bedroom | Prime Marina Location\n\nWelcome to Beauport Tower located in the heart of Dubai Marina’s Marina Promenade. This stunning 1-bedroom apartment features a spacious layout that epitomizes modern luxury living, offering a contemporary lifestyle with panoramic views of the vibrant marina.\n\nKey Highlights:\n- 1 bedroom, 2 bathrooms \n- Generous built-up area of 1,033 sq.ft \n- Stylishly furnished \n- Breathtaking marina views \n- Access to premium amenities \n- Dedicated parking space \n- Excellent investment potential available \n\nNearby Facilities:\nNearest school: Emirates International School – 1.5 km \nNearest restaurant: The Scene – 0.5 km \nNearest airport: Dubai International Airport – 30 km \n\nThe apartment boasts an open-plan living area flooded with natural light, modern fittings, and extensive storage options, ideal for both relaxation and entertainment. Residents can indulge in a host of community amenities, including pools, gyms, and proximity to the Marina Walk, enhancing the vibrant coastal lifestyle.\n\nDiscover the allure of Dubai Marina living at Beauport Tower. Contact Williams International today for more details or to schedule your private viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/d64b960d-e9b6-4a6c-9fa4-1b5c1e988dae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/bbd7696a-b0e5-4a1e-9b86-ca1d7669eab1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/a3afec19-6232-4d00-b618-876333a8783e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/5e390ef1-f87d-4449-8634-dba8708f65b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/6d509d2c-ce13-4d3a-9d22-ea647a272aef/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/5fc03227-056c-41a4-a34e-d5a904e9542c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/cda56611-abd1-4827-acfa-16de93616c9f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/9868d929-a820-4330-a47f-fb6268b88333/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/b134e33c-9988-42b5-8c94-7a6751a67e77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/98689PNMBZKYMJ43WXT9XV0NAG/d0ddd0af-526d-4a59-9f31-6ba0cf6a6a25/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AP30696-2",
+    "listed_days_ago": 29,
+    "broker_license": "37490",
+    "agency_license": "951444",
+    "zone_name": "Beauport Tower",
+    "dld_permit": "7124011000",
+    "rera_authority": "MARC WILLIAMS INTERNATIONAL REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oowxbi5h1etxecx4p7lpjfqjp91r1mib9a9nkwjufjurcyvwb"
+  },
+  "market_data": {
+    "price_vs_average_pct": 39.22,
+    "size_vs_average_pct": 20.12,
+    "area_average_rent": 114927,
+    "area_average_size_sqft": 860
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "94442397",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-the-address-residences-dubai-opera-the-address-residences-dubai-opera-tower-1-94442397.html",
+  "scraped_at": "2026-06-12T05:26:11Z",
+  "building_name": "The Address Residences Dubai Opera Tower 1",
+  "community": "Downtown Dubai",
+  "sub_area": "The Address Residences Dubai Opera",
+  "address_full": "The Address Residences Dubai Opera Tower 1, The Address Residences Dubai Opera, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.197656631469727,
+    "lng": 55.271209716796875
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 801,
+  "size_m2": 74.42,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-26T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "VRINDA SAWLANI",
+    "agency": "CITY HARBOR REAL ESTATE BROKERS",
+    "phone": "+971527257820",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati",
+      "Sindhi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Address Residences Dubai Opera Tower 1 is one of the most prestigious branded residential towers in the Opera District of Downtown Dubai, developed by Emaar Properties under the renowned Address Hotels + Resorts brand. Inspired by the elegant sailboats of the Arabian Gulf, the tower features sophisticated contemporary architecture with floor-to-ceiling glass façades and breathtaking panoramic views of Burj Khalifa and the Dubai Fountain.\n\nThe residence offers luxurious 1 to 5-bedroom apartments and penthouses designed with premium finishes, spacious layouts, and hotel-style living. Residents enjoy world-class amenities including an infinity swimming pool, state-of-the-art gym, spa facilities, concierge services, elegant lounges, kids’ play areas, landscaped terraces, and fine dining options.\n\nLocated directly on Sheikh Mohammed Bin Rashid Boulevard, the tower provides seamless connectivity to major Dubai landmarks such as Dubai Opera, Dubai Mall, and Sheikh Zayed Road, making it highly desirable for both end-users and investors seeking luxury urban living in the heart of Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/b5351a0b-34f3-4609-bc21-b054c48bf837/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/2bbca3ab-1feb-4753-b501-bd828d216488/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/f80a0a35-8aea-4ec5-85cc-af8d47e85118/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/b30732fa-ea2c-44ef-9f96-8e1ee9e3f01f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/1c2031ee-e4fb-4507-aea4-3588ed18135e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/b2aa0712-d8f1-4774-89d7-f12cddf5463d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/2a6c5eac-d1c3-493c-9639-e88e07d6f4ce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/N6DQJV637PJZV7VTMC88WBDW4W/af3fb284-e1e8-4628-b74b-6211b6008803/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "N6DQJV637PJZV7VTMC88WBDW4W",
+    "listed_days_ago": 16,
+    "broker_license": "95640",
+    "agency_license": "1608271",
+    "zone_name": "The Address Residences Dubai Opera Tower 1",
+    "dld_permit": "7131139822",
+    "rera_authority": "CITY HARBOR REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5nksje5z2rba9qwp77t0lfq6r233v3mcuaewnturtmbymlmud"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.91,
+    "size_vs_average_pct": -10.6,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

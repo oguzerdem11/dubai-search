@@ -1,0 +1,18 @@
+{
+  "lat": 25.11233,
+  "lng": 55.14161,
+  "building_name": "Livbnb Suites - 1 Bedroom Near Palm Mall/Beach",
+  "community": "Al Anbara",
+  "driving_km": 11.03,
+  "driving_min": 13.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.41,
+  "walking_min": 99,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.52,
+  "marina_driving_min": 9.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.2,
+  "marina_walking_min": 83,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

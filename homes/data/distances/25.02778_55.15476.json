@@ -1,0 +1,18 @@
+{
+  "lat": 25.02778,
+  "lng": 55.15476,
+  "building_name": "Azizi Liatris",
+  "community": "Al Furjan",
+  "driving_km": 8.74,
+  "driving_min": 11.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.79,
+  "walking_min": 91,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 13.05,
+  "marina_driving_min": 16.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 8.01,
+  "marina_walking_min": 107,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

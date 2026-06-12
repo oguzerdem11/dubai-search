@@ -1,0 +1,18 @@
+{
+  "lat": 25.19476,
+  "lng": 55.27667,
+  "building_name": "Burj Khalifa View I Furnished I All Bills Included",
+  "community": "Souk Al Bahar",
+  "driving_km": 25.94,
+  "driving_min": 27.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.71,
+  "walking_min": 329,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.44,
+  "marina_driving_min": 22.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.51,
+  "marina_walking_min": 313,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

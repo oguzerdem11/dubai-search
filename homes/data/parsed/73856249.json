@@ -1,0 +1,91 @@
+{
+  "listing_id": "73856249",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-executive-towers-executive-tower-b-73856249.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Executive Tower B",
+  "community": "Business Bay",
+  "sub_area": "Executive Towers",
+  "address_full": "Executive Tower B, Executive Towers, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.192522048950195,
+    "lng": 55.26631546020508
+  },
+  "price_aed_yearly": 149000,
+  "price_aed_monthly": 12416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1606,
+  "size_m2": 149.2,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Safa Magri",
+    "agency": "NOBEL CASA REAL ESTATE L.L.C",
+    "phone": "+971565442007",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover the epitome of modern luxury living in this expansive 2-bedroom apartment located in the highly sought-after Executive Tower B in Business Bay. Offering 1,606 sqft of refined space, this residence invites you with a welcoming ambiance complemented by floor-to-ceiling windows that flood the interiors with natural light. Enjoy an open concept layout ideal for both relaxation and entertaining, featuring three immaculate bathrooms with contemporary finishes designed for ultimate convenience.\n\n* Premium kitchen with high-end appliances\n* Expansive living and dining area with canal views\n* Built-in wardrobes for optimized storage\n* State-of-the-art amenities including a gym and pool\n* 24/7 security and concierge services for your peace of mind\n* Proximity to major business hubs, restaurants, and boutiques\n\nSituated in the heart of Business Bay, this property offers unmatched connectivity, being just minutes away from the iconic Burj Khalifa and Dubai Mall, making it the perfect blend of urban lifestyle and luxury. For investors, the area showcases high rental demand, promising excellent returns and steady capital appreciation due to continuous market growth. With the property being vacant on transfer, this opportunity is perfectly positioned for either an investor or an end-user looking to embrace the dynamic city life. Seize the chance to elevate your living experience in one of Dubai's most prestigious neighborhoods.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/f0e93b36-7fbd-4b93-8e2d-201f747d174c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/ebb7297f-d191-4df6-8b93-aee7e8e2267a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/21e03f24-46b8-4df7-9f3c-5fa08c06278d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/2455d317-1cd6-40cf-b27e-96e731373641/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/3f01214b-92af-452a-ba3b-6582106ab641/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/582d6a73-d710-4f41-b09d-28cf8301b121/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/711bc8dc-8106-4db9-8e9e-1c94261c596c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/3ebf8487-99d7-43f7-9e3c-4189528e0e93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/78201edb-213e-4a8d-8e41-b474fe71bcdd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/c07d8472-6e2d-4edf-a33f-ad4e3d49a13f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YRZ137D58H96WEEH5DJSXXHAEG/eed35441-e6f3-42d7-b3b3-81a7adc1a347/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-46709004",
+    "listed_days_ago": 65,
+    "broker_license": "73057",
+    "agency_license": "1091634",
+    "zone_name": "Executive Tower B",
+    "dld_permit": "7125219800",
+    "rera_authority": "NOBEL CASA REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=t4hqj6ahl2qwfndcaspgt68pckj910g145bkrupypauuncgip"
+  },
+  "market_data": {
+    "price_vs_average_pct": -11.88,
+    "size_vs_average_pct": 17.74,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

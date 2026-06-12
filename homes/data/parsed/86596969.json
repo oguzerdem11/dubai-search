@@ -1,0 +1,89 @@
+{
+  "listing_id": "86596969",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-continental-tower-86596969.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Continental Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Continental Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.080215454101562,
+    "lng": 55.13917922973633
+  },
+  "price_aed_yearly": 84000,
+  "price_aed_monthly": 7000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 738,
+  "size_m2": 68.56,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-08T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Charlie Newman",
+    "agency": "Huspy Dubai",
+    "phone": "+971589404895",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Huspy proudly presents this spacious and well-appointed 1-bedroom apartment in Continental Tower, ideally located in the heart of Dubai Marina.\n\nProperty Features:\n\n- Full Marina views \n- Vacant and ready to move in\n- Furnished\n- High-floor unit\n- Spacious layout with excellent natural light\n- Covered parking\n\n\nPositioned on a mid floor, this bright residence offers stunning full Marina views from One private balcony, with every room enjoying a scenic waterfront outlook. The layout is thoughtfully designed, featuring a generous living area, functional pantry space, and ample room for comfortable everyday living.\n\n\nResidents benefit from quality amenities including a swimming pool, fully equipped gym, and children’s play area, all within a well-maintained building.\n\nLocated in one of Dubai’s most vibrant communities, you’re just moments from Marina Walk, Dubai Marina Mall, JBR Beach, and a wide selection of restaurants, cafés, and retail outlets.\n\nContact us today to arrange your viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/e1f0ddc2-2bab-413d-8a4f-6f71b1bcbcfa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/5ad78e2c-e59e-49f6-b6b7-84f50cd228d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/5545379f-f061-4179-b5c3-2a06fc4cbfb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/ef168f05-f05a-41c8-b408-bdb9a1976ced/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/a7c6a32c-67dd-471a-8be2-68340eff1a52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/48aad61a-0a23-4b11-84b8-c75802a5c13b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/87ab257d-e6a6-4c64-a01b-05c947020f3b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/9da9d1f6-9c35-48ed-bf9c-6948f28ec569/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/c98155dd-7a92-4996-8823-dc46d34d2fd2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/V3ZW9EJJ4QRDQW2DTGXAW6YK3W/47dff800-c5b6-4b4a-be65-54631effedd3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Huspy-V3ZW9EJJ4QRDQW2DTGXAW6YK3W",
+    "listed_days_ago": 34,
+    "broker_license": "97182",
+    "agency_license": "584276",
+    "zone_name": "Continental Tower",
+    "dld_permit": "7118055677",
+    "rera_authority": "HUSPY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=sgrqe14pp51obek33p2vntbce0mifbq5c321nkcxbypskbylv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.63,
+    "size_vs_average_pct": -13.79,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

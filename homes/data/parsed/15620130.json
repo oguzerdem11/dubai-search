@@ -1,0 +1,87 @@
+{
+  "listing_id": "15620130",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-art-parkview-15620130.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Art Parkview",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Art Parkview, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.062461853027344,
+    "lng": 55.23686981201172
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 807,
+  "size_m2": 74.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-11-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Bashiruddin Sharafuddin",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Art Park View, Arjan.  \n\nKey highlights of the apartment:\n\n1 Bedroom\n2 Bathrooms\nKitchen\nBuilt In Wardrobes\nBalcony\n1 Parking\n\nAmenities:\n\nKids Play Area\nGym or Health Club\nSwimming Pool\nBalcony or Terrace\nLobby in Building\nService Elevators\nReception/Waiting Room\nSecurity Staff\nCCTV Security\n24 Hours Concierge\nSatellite/Cable TV\nDouble Glazed Windows\nCentrally Air-Conditioned\nCentral Heating\nElectricity Backup\nMaintenance Staff\nChildren's Play Area\n\nContact Us: Mr. Bashir- Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/d5c8914b-557f-4471-acbd-59fde8cb69b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/887202fd-b071-4bd6-8511-5ac66babb17c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/9d393254-759e-49c4-98f0-fbe9a6328803/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/432c2541-db11-4cf3-b018-c9ad50cf99ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/8c1b15ef-8477-44f8-931a-3fe39bd48acb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA0HM3E69ZM6N14XPPDZ0HZB/01785105-211b-4732-8d28-68e2c1928f54/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "01KA0HM3E69ZM6N14XPPDZ0HZB",
+    "listed_days_ago": 209,
+    "broker_license": "91113",
+    "agency_license": "1026605",
+    "zone_name": "Art Parkview",
+    "dld_permit": "71691926454",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=20jwmd4qm2kc2sqhvupu3fdlu3abw74u759wqmqmfqngsodlf"
+  },
+  "market_data": {
+    "price_vs_average_pct": 0.97,
+    "size_vs_average_pct": -0.25,
+    "area_average_rent": 79234,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

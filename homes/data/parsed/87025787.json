@@ -1,0 +1,89 @@
+{
+  "listing_id": "87025787",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-12-binghatti-nova-87025787.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Binghatti Nova",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 12",
+  "address_full": "Binghatti Nova, District 12, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.052139282226562,
+    "lng": 55.219276428222656
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 637,
+  "size_m2": 59.18,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-09T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Faraz Hassan Kazmi",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to present you a Modern 1 Bedroom Apartment in Binghatti Nova for rent. Binghatti Nova is a residential building under development in JVC District 12, Jumeirah Village Circle, Dubai. Construction began in 2022. Binghatti Nova will comprise a mix of studios, one-, two- and three-bedroom apartments. The project is being developed by Binghatti Developers.\n\nThe Property Highlights are: \n1 Bedroom\n2 Bathrooms\n1 Parking Space \nBalcony \nBuilt in Wardrobes\nCentral A/C\nFully Fitted Kitchen\nKitchen Appliances\nGymnasium\nShared Pool\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/88cd080d-5d24-4102-9f78-1eb40e8e6582/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/06b42053-7ff7-41ba-8d6e-28b4f8a574f9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/4350fd77-4295-4fdb-897a-a68ab3f98ff9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/84922d79-400b-4fdc-a950-a35dbf5881ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/3ab07748-1dbb-4205-ad02-e52fc2471e1b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/46daa1a2-aafb-4ade-8fcc-43a00ff76c7f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MYG6CW8XS1HD9SH4QHSMFY85C/cc33ecfd-4e59-484a-9a08-c6aa164758c6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-4MYG6CW8XS1HD9SH4QHSMFY85C",
+    "listed_days_ago": 33,
+    "broker_license": "45808",
+    "agency_license": "1076721",
+    "zone_name": "Binghatti Nova",
+    "dld_permit": "71449676666",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=zv9i5eb821jq0ofz12wjyocfymflz669yjy4ihbzkbefgywfd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -4.22,
+    "size_vs_average_pct": -22.51,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

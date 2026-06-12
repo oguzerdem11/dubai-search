@@ -1,0 +1,86 @@
+{
+  "listing_id": "70691970",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-upper-crest-70691970.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Upper Crest",
+  "community": "Downtown Dubai",
+  "sub_area": "Downtown Dubai",
+  "address_full": "Upper Crest, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.193641662597656,
+    "lng": 55.28466033935547
+  },
+  "price_aed_yearly": 140000,
+  "price_aed_monthly": 11666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1219,
+  "size_m2": 113.25,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": "2026-03-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Gevorg Narinyan",
+    "agency": "ARAMI VACATION HOMES RENTAL CO. L.L.C",
+    "phone": "+971558661589",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Stay in comfort at this elegant 2-bedroom apartment in DAMAC Upper Crest, located in the heart of Downtown Dubai. Ideal for families, professionals, or extended stays, this fully furnished apartment offers a spacious layout, modern interiors, and a convenient location just minutes from Dubai Mall, Burj Khalifa, and a wide range of restaurants, cafes, and entertainment options.\n\nThe apartment includes 2 comfortable bedrooms, a bright living and dining area, a fully equipped kitchen, and everything needed for a smooth and relaxing monthly stay. Residents can also enjoy access to quality building amenities and the convenience of living in one of Dubai’s most central areas.\n\nAvailable for monthly rental with no commission and no deposit.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/19256933-cdf2-4a03-877e-534838b77f00/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/4a5df623-8688-416f-be31-587b9bd3a3d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/1d31465f-6c13-4c14-a7ea-6c42123d0a7f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/cc12328c-3344-47e3-8be2-ac4199d0c602/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/3c68f118-8d55-4b45-9b78-f0ea760324f1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/981f69ea-0d5d-4f1d-a629-5d7247b1c2e7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/db108a29-257d-4edd-b0f6-9d5f74518e8c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/2422daad-2d7c-42fc-8cc3-a94eb9424743/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/828KVC3VF32XYCRMC8Q021FYTW/163aaab7-2648-467d-971d-505cc9fc1a55/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "UpperCrest_2222511",
+    "listed_days_ago": 72,
+    "broker_license": "0000",
+    "agency_license": "",
+    "zone_name": "Upper Crest",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.59,
+    "size_vs_average_pct": -15.81,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

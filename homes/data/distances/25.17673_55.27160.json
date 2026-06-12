@@ -1,0 +1,18 @@
+{
+  "lat": 25.17673,
+  "lng": 55.2716,
+  "building_name": "Capital Bay Tower A",
+  "community": "Business Bay",
+  "driving_km": 25.21,
+  "driving_min": 24.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.27,
+  "walking_min": 323,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.7,
+  "marina_driving_min": 20.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.06,
+  "marina_walking_min": 307,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

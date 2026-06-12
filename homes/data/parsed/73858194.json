@@ -1,0 +1,89 @@
+{
+  "listing_id": "73858194",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-dream-towers-dream-tower-1-73858194.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Dream Tower 1",
+  "community": "Dubai Marina",
+  "sub_area": "Dream Towers",
+  "address_full": "Dream Tower 1, Dream Towers, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.070425033569336,
+    "lng": 55.13576889038086
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 731,
+  "size_m2": 67.91,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Arslan Azeez",
+    "agency": "XPAND HOMES REAL ESTATE L.L.C",
+    "phone": "+971556146831",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Xpand Homes Real Estate is pleased to present you this fully furnished 1bhk apartment in the heart of Dubai Marina.\n\nProperty Details:\n  \n   \nFully furnished one-bedroom apartment with brand-new furniture\nTwo stylish bathrooms\nSpacious living and dining area\nFully equipped modern kitchen\nBuilt-in wardrobes\nPrivate balcony\nCovered parking\n\nBuilding Amenities:\nResidents of Dream Tower 1 enjoy access to an array of premium facilities, including a temperature-controlled swimming pool, a fully equipped gymnasium, 24/7 security with concierge services, high-speed elevators, and secure covered parking.\n\nLocation Benefits – Dubai Marina:\nPositioned in one of Dubai’s most sought-after waterfront communities, the property offers unparalleled convenience and lifestyle appeal. Enjoy a short stroll to Marina Walk and easy access to JBR Beach. With close proximity to DMCC Metro Station and seamless connectivity to Sheikh Zayed Road, commuting is effortless. The surrounding area is rich with renowned dining, café, and retail destinations, completing this exceptional living experience.\n\nFor more details about the property or to schedule a viewing, reach out to the team member of Xpand Homes Mr. Arslan \nWe are happy to serve you! Buyers, Sellers, and Tenants can reach us anytime.\n\nThank you for choosing Xpand Homes Real Estate",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/082b9d61-b872-4f55-aae3-f724a65158d7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/9f073873-a34a-4324-94e1-01f69b711806/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/636fcaa9-4be0-4777-a5da-e0a8ca5c69eb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/9b875e4b-eaad-4e35-b147-3816de1ab745/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/233d1381-ce1d-4512-a74d-7ab50ecd7ba4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/f4988c15-0b61-4b3f-90ae-43c4cc03658f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/12ce750e-c658-4de1-b9e8-2ce01da96419/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GRQAPYJ5GJMHD4FDVDDWZV4D84/2e866ad7-6f6a-4584-8e4e-639669c30f98/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AA-DREAM",
+    "listed_days_ago": 65,
+    "broker_license": "49493",
+    "agency_license": "1176611",
+    "zone_name": "Dream Tower 1",
+    "dld_permit": "7125869100",
+    "rera_authority": "XPAND HOMES REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=d8sb9oave4owvfrnd8801bhti5tky6ajeypsyqvahcxvdkbbk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -31.87,
+    "size_vs_average_pct": -14.6,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "75014974",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-al-sahab-al-sahab-1-75014974.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Al Sahab 1",
+  "community": "Dubai Marina",
+  "sub_area": "Al Sahab",
+  "address_full": "Al Sahab 1, Al Sahab, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.075714111328125,
+    "lng": 55.1351432800293
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 947,
+  "size_m2": 87.98,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Radhika Nemani",
+    "agency": "Enara Properties",
+    "phone": "+971585958465",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover the epitome of sophisticated living in this exquisite apartment located in Al Sahab Tower 1, Dubai Marina. This wonderful residence offers a stunning balcony with breathtaking views of the marina, providing a perfect setting for relaxation. With an expansive layout of 947 sqft, the open plan design maximizes space and natural light, creating a warm, inviting ambiance tailored for the elite lifestyle. The apartment features premium finishes and high-end appliances, ensuring comfort and luxury at every corner. \n\n- * State-of-the-art gym equipped with modern facilities  \n- * Refreshing swimming pool ideal for leisure and fitness  \n- * Dedicated kids play area ensuring safety and fun for children  \n- * Concierge service available to cater to your every need  \n- * Walk-in closet providing ample storage space  \n- * Central A/C and heating for year-round comfort  \n- * Inviting lobby area enhancing community living  \n- * Pets allowed, welcoming your furry companions  \n \nSituated in Dubai Marina, this apartment is at the heart of one of the most prestigious communities in Dubai. Enjoy easy access to a range of vibrant retail outlets, gourmet dining options, and leisure activities that this vibrant location has to offer. The meticulous planning of Dubai Marina ensures a secure environment, perfect for those seeking a family-friendly neighborhood, while simultaneously providing long-term investment potential. The strategic setting elevates this property’s appeal, offering both an outstanding lifestyle and incredible rental yields. Perfect for investors or end-users, this opportunity promises to enhance your portfolio with significant appreciation potential. Don't miss out on securing a high-demand rental unit in an area known for its exquisite lifestyle and constant growth. Schedule your viewing today to experience the luxurious marina living firsthand.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/fb7eeb83-feb2-48c9-853c-df315dd744a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/0502a3cb-f673-4842-a620-51c9aa1e761f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/6804fed1-005f-4d31-b47b-5fc22b4a19b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/55d7ca5f-7e35-482b-a84a-15468991ff23/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/d8ef2c7b-b3bf-40a1-9667-0bba7955fcb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/c032c3de-ebce-4d00-bc4f-5ec0227fc3ea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/dc3a0874-4121-404a-8739-3f66a7accec0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SPH51GNMG425W98E186SB3ZPHW/5fbb6f35-9bec-4888-8fcf-f907f7c45097/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SH-SAHAB-1BR",
+    "listed_days_ago": 62,
+    "broker_license": "48989",
+    "agency_license": "1239243",
+    "zone_name": "Al Sahab 1",
+    "dld_permit": "7115624600",
+    "rera_authority": "ENARA PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ulssarm311hxfp2vtj8hinf9aubgxlfxotldmctfuipqcibvc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": 10.63,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

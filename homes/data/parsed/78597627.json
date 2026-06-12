@@ -1,0 +1,87 @@
+{
+  "listing_id": "78597627",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-vera-residences-78597627.html",
+  "scraped_at": "2026-06-12T05:25:56Z",
+  "building_name": "Vera Residences",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Vera Residences, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.186681747436523,
+    "lng": 55.282569885253906
+  },
+  "price_aed_yearly": 59999,
+  "price_aed_monthly": 4999.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 474,
+  "size_m2": 44.04,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unknown",
+  "payment_cheques": 3,
+  "payment_negotiable": false,
+  "available_from": "2026-04-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "SAUD",
+    "agency": "OPULUX PROPERTIES L.L.C",
+    "phone": "+971528966694",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Discover the perfect blend of comfort and convenience in this Fully furnished 1-bedroom apartment at the Vera Residences, nestled in the heart of Business Bay. Priced 59999/- AED  annually 03 CHEQUE , this property offers a lifestyle that's both luxurious and practical. Enjoy the convenience of built-in wardrobes, a private gym, and a walk-in closet, ensuring your living space is both stylish and functional. The apartment features a private jacuzzi and a barbecue area, perfect for relaxing or entertaining guests. With kitchen appliances included, cooking meals at home is a breeze. The maids room and shared pool add to the ease of living here, making daily chores more manageable. Safety and security are paramount, with 24/7 security and covered parking available. The shared spa and gym facilities are ideal for maintaining your wellness routine. Families will appreciate the children's play area and children's pool, ensuring there's always something fun for the kids to do. Situated in one of Dubai's most iconic neighborhoods, Business Bay, this property offers proximity to the Dubai Mall, making shopping and dining a delightful experience. The stunning Dubai Canal view from your apartment adds to the serene and picturesque living environment. Nearby, you'll find an array of amenities including restaurants like Tasting Bay and Galitos, grocery stores such as View City Mini Mart, and schools like Hartland International School. Healthcare facilities, religious centers, and public transport links are also within easy reach, ensuring all your needs are met with ease. Embrace a vibrant lifestyle in a community that offers the best of urban living. This apartment at Vera Residences is more than just a place to stay; it's a gateway to a lifestyle filled with convenience, luxury, and community spirit.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/8124a522-e334-40f6-8d16-cf66937edff1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/80d1879e-38a4-4e67-91db-7f19762dfafb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/4602bdd9-b28c-4b67-a298-74de2e660c83/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/9dcb71fe-32d6-4697-a018-9b7e5af1c465/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/70e68b76-46c2-4b91-ad42-999bb50ff06a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/8a8c18af-418a-41ce-a93d-fb650f2c0acf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/35165646-ce41-4a9e-9c62-2821c221957b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/XEJQYS09HXFSVC9Y9WVHQ0Z5XW/78247c6c-14c5-44c1-b1b1-b96a8d9ea0f3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "XEJQYS09HXFSVC9Y9WVHQ0Z5XW",
+    "listed_days_ago": 53,
+    "broker_license": "48030",
+    "agency_license": "1486648",
+    "zone_name": "Vera Residences",
+    "dld_permit": "71105819582",
+    "rera_authority": "OPULUX PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xh7yjp7c7i16iigt2b9hceebzdor038rhak7bwqvtpzyxdhuv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -49.29,
+    "size_vs_average_pct": -48.37,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

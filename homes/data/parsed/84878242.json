@@ -1,0 +1,93 @@
+{
+  "listing_id": "84878242",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-elite-residence-84878242.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Elite Residence",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Elite Residence, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.089393615722656,
+    "lng": 55.147796630859375
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 737,
+  "size_m2": 68.47,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aibek Sabirakunov",
+    "agency": "Arbat Real Estate Brokers",
+    "phone": "+971503414581",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian",
+      "Kyrgyz",
+      "Turkish"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Arbat Realty is proud to offer this 1 Bedroom apartment in Elite Residence, Dubai Marina.\n\nApartment Details:\n1 Bedroom\n2 Bath (1 main, 1 guest toilet)\nFully Furnished\nBig Living Area\nBalcony\nFully Equipped Kitchen\nHigh Floor\nParking Space\n\nFACILITIES AND AMENITIES:\nHigh Speed Elevators\nFire Fighting Equipment\nGymnasium \nSwimming Pool\nBasement Parking\n24 Hour Security\n\nElite Residence in Dubai Marina is an iconic, luxury residential skyscraper offering stunning panoramic views of the Arabian Gulf, Palm Jumeirah and Dubai skyline. This prestigious tower features exquisitely designed apartments, world-class amenities including modern fitness facilities, swimming pools, children’s play areas, concierge services and secure parking. Positioned in the heart of Dubai Marina, Elite Residence delivers sophisticated urban living with unparalleled convenience and refined comfort.\n\n\nARBAT REAL ESTATE BROKERS LLC\nRERA ORN: 23540\nAddress: Office 514, The Onyx Tower 2, The Greens, Dubai UAE",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/7bb6ba7e-fb96-4e24-9b6f-c37e6f69f66b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/3784d465-5e7d-45fb-9c30-3609a7093bfa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/c0656347-ae51-4d86-996d-2293793df4d4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/9d08acc7-54e3-4942-b3ea-5330d4800e32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/f73fa79e-e520-4773-90fd-8e7173389f39/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/aa0399ff-7e55-431d-9422-fde333dad375/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/e9195e7e-cfd2-47ee-8805-7e60d7fbc46e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/3e9ad111-8c25-4fdc-87be-19b5a1eb8a23/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/9cfe5e3d-b752-4dab-8e7b-e3427bc66f80/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/49d75176-12ec-497c-ad0a-668f51a4c366/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9MW6JHZ8QNRSTZM369SCXVNWZM/a385a0db-4a54-4f71-8eab-351687bbd13d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Rent-Elite-Furnished-1",
+    "listed_days_ago": 38,
+    "broker_license": "26968",
+    "agency_license": "878054",
+    "zone_name": "Elite Residence",
+    "dld_permit": "7148117100",
+    "rera_authority": "ARBAT REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6wa6bw042eamjhzqouvn7chei0byyz6c2cppubdlgppuvbhva"
+  },
+  "market_data": {
+    "price_vs_average_pct": -21.39,
+    "size_vs_average_pct": -13.9,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

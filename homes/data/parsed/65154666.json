@@ -1,0 +1,90 @@
+{
+  "listing_id": "65154666",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-sports-city-red-residency-65154666.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Red Residency",
+  "community": "Dubai Sports City",
+  "sub_area": "Dubai Sports City",
+  "address_full": "Red Residency, Dubai Sports City, Dubai",
+  "coordinates": {
+    "lat": 25.040416717529297,
+    "lng": 55.22331619262695
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 825,
+  "size_m2": 76.64,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Vladislav Voronin ",
+    "agency": "HOME LIGA REAL ESTATE",
+    "phone": "+971585846956",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Home Liga Real Estate presents to you spacious and bright 1-bedroom apartment available for rent in Red Residency, Dubai Sports City. The apartment offers a comfortable layout and a pleasant view of the football field, making it perfect for individuals or couples looking for a peaceful community with great facilities.\n\nProperty Features:\n\n* 1 Bedroom\n* 1 Bathroom\n* Bright living area\n* Football field view\n* Ready to move in\n\nBuilding Amenities:\n\n* Swimming pool\n* Fully equipped gym\n* Covered parking\n* Access card entry\n* Well-maintained building\n\nLocated in the vibrant Dubai Sports City, Red Residence provides easy access to supermarkets, cafes, restaurants, and major roads, offering both convenience and an active lifestyle.\n\nContact Home Liga Real Estate today and schedule your viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/4f65b9f9-0c0d-46c5-874f-b64e306be8d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/cdb70a93-2246-460f-988e-7ebdb2459fd2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/8f048462-6ec2-4f9c-8efc-75673d00e7e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/870b65b7-3ae3-43f4-8e35-1200e767d9bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/8506f297-70e6-4a8a-a5b8-0552d78f7c4e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/b42ec1a7-2c69-4086-85f5-5260bc38fa86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/68511436-c18c-4a53-b505-61c7d1994836/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/cd8d60e7-0494-4c84-979b-c9c431a0406a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/23b1cba9-22a0-4d67-b2c3-eb53d453e0a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AXY9EF2E8BAJY897MPKPZJHMQW/0860f522-79d5-4052-85b4-3ab8e7d4006c/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PM-B77E5.",
+    "listed_days_ago": 86,
+    "broker_license": "67289",
+    "agency_license": "1070113",
+    "zone_name": "Red Residency",
+    "dld_permit": "7117529262",
+    "rera_authority": "HOME LIGA REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=t1lnj33p8fycexbcws9k59920dqo65axp0l9ptgyivallhchy"
+  },
+  "market_data": {
+    "price_vs_average_pct": 29.67,
+    "size_vs_average_pct": -0.6,
+    "area_average_rent": 69407,
+    "area_average_size_sqft": 830
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

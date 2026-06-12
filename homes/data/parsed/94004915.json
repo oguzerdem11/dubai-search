@@ -1,0 +1,88 @@
+{
+  "listing_id": "94004915",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-m-icon-tower-1-94004915.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Icon Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster M",
+  "address_full": "Icon Tower 1, JLT Cluster M, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.064767837524414,
+    "lng": 55.13881301879883
+  },
+  "price_aed_yearly": 69900,
+  "price_aed_monthly": 5825.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 810,
+  "size_m2": 75.25,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Ashraf",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis properties to present Unfurnished 1 BEDROOM apartment in ICON 1 in JLT Cluster M for Rent.\nProperty Details:\n-Vacant Ready to move\n- 1 BEDROOM\n- 2 Bathroom\n- Bright Living and Dining area\n- CLOSED Kitchen\n- Built in wardrobes\n- 1 Car Parking space\n- Size 810 Square feet\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, \nWith each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\nNexxis Real Estate, Al Barsha, Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/fecc2001-a3d2-42c5-bbc0-34f8b8c7b232/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/672c07bd-42af-40e2-a3db-8530d55b7f8a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/2d2a7709-1574-4f25-9fbc-1774658121e6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/65cc49b4-a2d2-4a75-93a9-40e3f4815c8f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/0b5052e4-e81e-47f5-bb0e-ee71dd70169d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/cdd76b63-2f89-4acf-bfa5-7c06b3a2959b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0SKP10CTBCXBH6HXBY9EEFFNF0/8abf5dc4-5867-4d66-8ef4-c868b820a929/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AHM-ICON1-1BR-UNF-R3",
+    "listed_days_ago": 17,
+    "broker_license": "81049",
+    "agency_license": "1376976",
+    "zone_name": "Icon Tower 1",
+    "dld_permit": "7127771900",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=m4g6o9g27z1ow5te6younz8lkuootczvz8z3mlviwnmdbcmhg"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.98,
+    "size_vs_average_pct": -5.92,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

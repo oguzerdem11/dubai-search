@@ -1,0 +1,90 @@
+{
+  "listing_id": "86171657",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-binghatti-heights-86171657.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Binghatti Heights",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Binghatti Heights, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06475830078125,
+    "lng": 55.20195007324219
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 665,
+  "size_m2": 61.78,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shah Nam",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer a Fully Furnished 1 Bedroom Apartment in Binghatti Heights for rent. Binghatti Heights is a 36-storey residential building under development in JVC District 10, Jumeirah Village Circle, Dubai. Binghatti Heights is a new residential project located in the JVC area (Jumeirah village circle), under construction by Binghatti properties developer and will be handed over by Oct 2023\n\nThe Property Highlights are:\n1 Bedroom\n2 Bathrooms\n1 Parking Space\nBuilt in Wardrobes  \nBalcony \nCentral A/C\nGymnasium \nShared Pool \nChildren’s Play Area  \n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/85d941c4-4faf-42f0-b75b-a6fd4c7efd6e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/417c6271-0759-4448-b507-753c2308504e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/7f23e185-ae8e-4442-8788-7140ccf96aca/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/ae4e8458-7dc8-4ca1-a0ca-72207b5c22bb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/9e8177c5-3c83-4665-af6a-e1d2cc19be04/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/8496f00e-c368-4a7e-8cbe-db9897c51ba5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/669e9217-d61c-41d4-b47f-6662eb0fae93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/9e5bb31d-3f9d-4844-8004-22c002488c5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/66ae88eb-26b5-427a-b610-905015c49885/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/caa1914f-31e3-452b-a102-c2dca37ec8a9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/AHASEEGE9RM4PDNZECS959AR04/a6de92dc-d3e6-4297-951e-26f96b24b832/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-AHASEEGE9RM4PDNZECS959AR04",
+    "listed_days_ago": 35,
+    "broker_license": "96501",
+    "agency_license": "1386601",
+    "zone_name": "Binghatti Heights",
+    "dld_permit": "71423463489",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C (BRANCH)",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vgevw5sos19hdxelpxrl74xt02nph4wim0etvyapzpiwmfvnp"
+  },
+  "market_data": {
+    "price_vs_average_pct": 2.22,
+    "size_vs_average_pct": -19.39,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

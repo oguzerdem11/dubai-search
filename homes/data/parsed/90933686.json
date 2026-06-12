@@ -1,0 +1,90 @@
+{
+  "listing_id": "90933686",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-saba-tower-3-90933686.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Saba Tower 3",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "Saba Tower 3, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.077028274536133,
+    "lng": 55.146026611328125
+  },
+  "price_aed_yearly": 79999,
+  "price_aed_monthly": 6666.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 794,
+  "size_m2": 73.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Usama Ali",
+    "agency": "Maxwell Real Estate",
+    "phone": "+971522537750",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Maxwell Real Estate is present to this beautifully designed 1-bedroom apartment in Saba Tower 3, Jumeirah Lake Towers (JLT), offering a perfect blend of comfort, style, and prime location.\n\nSituated on a high floor, the apartment enjoys stunning Marina views along with abundant natural light throughout the day. The well-planned layout features a spacious bedroom with built-in wardrobes, two modern bathrooms, and a fully fitted kitchen equipped with quality appliances—ideal for comfortable urban living.\n\nThis fully furnished unit is perfectly suited for both end-users and investors seeking a property in a high-demand location.\n\nProperty Details:\n\n1 Bedroom\n2 Bathrooms\nBalcony with Marina View\nFully Furnished\nFully Fitted Kitchen with Appliances\nMid Floor\nBright & Spacious Layout\n\n\nBuilding & Community Amenities:\n\nSwimming Pool (Adult & Kids)\nFully Equipped Gym\nKids Play Area\nSauna\n24/7 Security\nElegant Lobby\nWalking Distance to Metro\n\nLocated in the vibrant JLT community, Saba Tower 3 offers residents a convenient lifestyle with easy access to Sheikh Zayed Road, public transport, restaurants, supermarkets, and a wide range of leisure options.\n\nWhether you're looking for a stylish home or a high-potential investment, this property delivers exceptional value in one of Dubai’s most sought-after locations.\n\nFor more information or to arrange a viewing, feel free to contact us.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/0d53eb4a-4aec-46de-a7ae-d983ba779855/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/6f2afa4b-de6e-48de-9e67-44f791dadcf0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/a3508030-6322-444a-b2ec-8633d8a10829/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/f3786e6b-ec1f-4e92-8229-d34ea3955fd1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/80f53606-3e45-4232-a5f6-5384f85f895e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/4ffe729b-757d-4dac-ac55-c2da247990b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/c4d696e4-1802-4050-b086-8b6d0d148109/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/6GZAD3Q1MDY6TNX47R52NVKQGG/33f6f91d-a0b9-47a4-ab1a-b32aa07dbe87/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "002usama01sB3T1b",
+    "listed_days_ago": 24,
+    "broker_license": "87003",
+    "agency_license": "960362",
+    "zone_name": "Saba Tower 3",
+    "dld_permit": "7119418900",
+    "rera_authority": "MAXWELL REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=5xc09qtrrsh7kqnagfviz3pb1tp4xvwn04m2lfuigojslbobw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -24.44,
+    "size_vs_average_pct": -7.78,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

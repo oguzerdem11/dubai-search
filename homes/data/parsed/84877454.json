@@ -1,0 +1,90 @@
+{
+  "listing_id": "84877454",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-triangle-district-4-al-manara-tower-84877454.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Al Manara Tower",
+  "community": "Jumeirah Village Triangle",
+  "sub_area": "District 4",
+  "address_full": "Al Manara Tower, District 4, Jumeirah Village Triangle, Dubai",
+  "coordinates": {
+    "lat": 25.04328727722168,
+    "lng": 55.19355773925781
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 807,
+  "size_m2": 74.97,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Karan Singh Bhadauria",
+    "agency": "EVANTIS REALTY PROPERTIES L.L.C",
+    "phone": "+971585583736",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Evantis Realty presents this Unfurnished, 807 sq ft 1BR apartment in Al Manara Tower, Jumeirah Village Triangle (JVT). The modern layout includes a bright living area, fitted kitchen space and bathroom with quality finishes, plus a private balcony.\n\nBuilding Amenities – Al Manara Tower, JVT:\nSwimming pool\nModern gymnasium\nSauna and steam facilities\nChildren’s play area\nBBQ and outdoor leisure space\nBasement / covered parking\n24-hour security & CCTV\nHigh-speed lifts\nClean, well-maintained common areas\n\nCommunity Overview – Jumeirah Village Triangle (JVT):\nJVT is a peaceful residential neighborhood developed by Nakheel, offering a well-balanced lifestyle away from city congestion. The community is designed with open green spaces, walking paths, and sports facilities, making it ideal for families and working professionals. \n\nFor more info pls contact Mr. Karan Singh",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/b755f189-a794-4d8a-b9fe-d08f8a76155d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/36c5b83a-d8ac-4882-9030-92919b777dad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/7d59acff-ac40-47cb-bc03-08ebf6dcc8c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/9b198d1f-4bbb-4394-aafd-4e1d2db0f79c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/6b6847d9-6db7-442f-ae52-fc0ba8772062/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/9d7970be-42fd-4b22-b42b-d858f96d041d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/f20704d6-c420-4244-ab79-a890b29dd521/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/ee6e1d2f-5fac-43d3-a164-b199fef6594f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/D1S72KTMCADW9C4XXVJFNS7MMM/dddeab2d-72a7-48f7-897c-d9c5028a9009/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "D1S72KTMCADW9C4XXVJFNS7MMM",
+    "listed_days_ago": 38,
+    "broker_license": "95500",
+    "agency_license": "1268641",
+    "zone_name": "Al Manara Tower",
+    "dld_permit": "7127572173",
+    "rera_authority": "EVANTIS REALTY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=qo4tjtpvqrb77pgkuez5dn51hg3hyotl15qayikmkshkkjroi"
+  },
+  "market_data": {
+    "price_vs_average_pct": -16.07,
+    "size_vs_average_pct": 2.15,
+    "area_average_rent": 83398,
+    "area_average_size_sqft": 790
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "87036983",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-seven-palm-87036983.html",
+  "scraped_at": "2026-06-12T05:26:02Z",
+  "building_name": "Seven Palm",
+  "community": "Palm Jumeirah",
+  "sub_area": "Palm Jumeirah",
+  "address_full": "Seven Palm, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.11219596862793,
+    "lng": 55.138633728027344
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 715,
+  "size_m2": 66.43,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Niousha Shahsavan",
+    "agency": "Metropolitan Premium Properties",
+    "phone": "+971586488888",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Metropolitan Premium Properties is proud to present this modern 1-bedroom apartment in Seven Palm, Palm Jumeirah.\n\nProperty Details and Features:\n1 Bedroom\nBright open-plan living and dining area\nModern fully fitted kitchen with quality finishes\nBuilt-in wardrobes\nEn-suite bedroom\nFloor-to-ceiling windows\nPrivate balcony\nFully furnished interiors\nCovered parking\nPrivate beach access\nRooftop infinity swimming pool\nFully equipped fitness center\nRestaurants and cafés within the development\nDirect access to Nakheel Mall\nConcierge services\n24-hour security\n\nSeven Palm is a premium beachfront development on Palm Jumeirah, offering a resort-style lifestyle with direct beach access and world-class amenities. The development provides seamless connectivity to Sheikh Zayed Road, luxury dining destinations, and key attractions, making it ideal for both end-users and investors seeking high rental demand and long-term value.\n\nThe Metropolitan Group is the leading real estate agency in the UAE. We speak 44+ languages and offer our local and international clients exceptional service, expert advice, and comprehensive property sales, purchases, and rental support.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/48f099d6-1cbd-4c4c-a224-1da4708a17d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/5ff4e518-4189-49f7-ad6a-5824a28ea1a0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/d487a826-d6d7-4ae4-99b1-c9bbba0905b1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/cf83518d-7c9d-4c64-aecf-4799967fb95a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/8797f70d-d5a9-4d0f-a066-252936f5456c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/837eb665-1976-4163-acdf-23f1e13259b2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/d7f1eb46-536d-4286-adcb-57950fa2a8d2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/43aec32f-c40f-4aa2-8476-88478f205c87/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/0cb11938-3107-4396-a79f-1680178a3e95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/471WG4GEPEG8VR746VQY9VJBR4/2c897640-c5e9-417c-9ce8-3ad15b637cfb/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MPR-9839",
+    "listed_days_ago": 33,
+    "broker_license": "96194",
+    "agency_license": "679325",
+    "zone_name": "Seven Palm",
+    "dld_permit": "71156725259",
+    "rera_authority": "METROPOLITAN PREMIUM PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=wexr3feh6di99axqwc42ehxp2dhpkwjricnnpjsypaigzcykd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -27.54,
+    "size_vs_average_pct": -37.45,
+    "area_average_rent": 179406,
+    "area_average_size_sqft": 1143
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

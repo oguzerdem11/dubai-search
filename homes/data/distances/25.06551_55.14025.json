@@ -1,0 +1,18 @@
+{
+  "lat": 25.06551,
+  "lng": 55.14025,
+  "building_name": "Spacious layout | Prime JLT location | Bright interiors",
+  "community": "Icon Tower 2",
+  "driving_km": 2.57,
+  "driving_min": 5.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.87,
+  "walking_min": 12,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.54,
+  "marina_driving_min": 11.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 2.16,
+  "marina_walking_min": 29,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

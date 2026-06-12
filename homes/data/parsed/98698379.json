@@ -1,0 +1,86 @@
+{
+  "listing_id": "98698379",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-creek-harbour-the-lagoons-creek-beach-bayshore-at-creek-beach-bayshore-at-creek-beach-building-3-98698379.html",
+  "scraped_at": "2026-06-12T05:26:17Z",
+  "building_name": "Bayshore at Creek Beach Building 3",
+  "community": "Dubai Creek Harbour (The Lagoons)",
+  "sub_area": "Bayshore at Creek Beach",
+  "address_full": "Bayshore at Creek Beach Building 3, Bayshore at Creek Beach, Creek Beach, Dubai Creek Harbour (The Lagoons), Dubai",
+  "coordinates": {
+    "lat": 25.20241355895996,
+    "lng": 55.350135803222656
+  },
+  "price_aed_yearly": 79888,
+  "price_aed_monthly": 6657.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 690,
+  "size_m2": 64.1,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-05T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abhilasha Jain",
+    "agency": "GEMZ Properties L.l.c",
+    "phone": "+971557340326",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "GEMZ Properties presents this well-positioned 1-bedroom apartment for rent in Bayshore at Creek Beach Building 3, located within the lively and sought-after beachfront district of Dubai Creek Harbour. Offering a perfect mix of comfort, practicality, and location, this home is ideal for those looking to enjoy a relaxed yet connected lifestyle.\n\nThe apartment features a thoughtfully designed layout with a bright living and dining area that opens onto a private balcony, allowing natural light to enhance the living space. The bedroom is spacious and includes built-in wardrobes, while the kitchen is modern and functional with quality finishes and ample storage.\n\nBayshore is known for its community-focused environment, with landscaped courtyards, shaded walkways, and direct access to the vibrant Creek Beach. Residents can enjoy a range of amenities including a swimming pool, fully equipped gym, children’s play areas, and close proximity to cafes, restaurants, and retail outlets.\n\nWith easy connectivity to key areas of Dubai, including Downtown and Dubai International Airport, this property offers both convenience and a unique beachside lifestyle.\n\nProperty Features:\n\n1 Spacious Bedroom\nBright Living & Dining Area\nPrivate Balcony\nBuilt-in Wardrobes\nModern Kitchen\nCovered Parking\nSwimming Pool\nFully Equipped Gym\nKids Play Area\nLandscaped Courtyards\nWalking Distance to Creek Beach\n\nContact GEMZ Properties today to arrange a viewing and secure this excellent rental opportunity.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/02deb6c2-e1f1-42a6-b9c5-c64fbe3cbb6a/1312x894.jpg?v=205f3b0dea22960dc21c7a88ddfe0fad",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/5fd9af29-7efb-4868-9abb-eb1a42297f95/1312x894.jpg?v=a9916a5b6570b490f3983ca2a1b16fc2",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/708b4861-afdf-47d6-8cab-6b5b0e275ecd/1312x894.jpg?v=19cf5a372ca1949be5c976bd89e5eef0",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/324384d5-5f68-42fc-b98a-a02e627febb1/1312x894.jpg?v=fc776fbe0d6823255e561614d558ddbf",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/86ca25bb-daaf-47f9-a32e-8b761d81b279/1312x894.jpg?v=eafb589eb099c2f7bd3fae090161415f",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VXW7WD6EKFJCJVJTASWN2J72E4/a5822c62-5f2f-4d1c-a2e1-cbc51e95a6ab/1312x894.jpg?v=cc63c2fd9935f15138b9dc1f8ada113c"
+  ],
+  "regulatory": {
+    "reference": "ABBAYSHORE31BR79K05JUN",
+    "listed_days_ago": 6,
+    "broker_license": "70142",
+    "agency_license": "1177755",
+    "zone_name": "Bayshore at Creek Beach Building 3",
+    "dld_permit": "71244382474",
+    "rera_authority": "G E M Z PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=l9vvxcx9xvtf1tgqqcccckahciqi2rk0h1wvlrzzshmnaovmo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.94,
+    "size_vs_average_pct": -9.09,
+    "area_average_rent": 120924,
+    "area_average_size_sqft": 759
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

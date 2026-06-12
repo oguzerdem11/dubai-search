@@ -1,0 +1,91 @@
+{
+  "listing_id": "76561956",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-scala-tower-76561956.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Scala Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Scala Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18531036376953,
+    "lng": 55.2857780456543
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 965,
+  "size_m2": 89.65,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-14T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sohad Sallam",
+    "agency": "EMI WORLDWIDE REAL ESTATE",
+    "phone": "+971504425665",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "EMI Worldwide Real Estate is pleased to present this fully furnished 1-bedroom apartment for rent in Scala Tower, Business Bay.\n\nProperty Details:\n1 Bedroom apartment\nFully furnished\nHigh floor\nSpacious layout\nPrivate balcony\nCanal & Burj Khalifa view\nDedicated parking space\nReady to move in\nPrime location\n\nAbout Scala Tower:\nScala Tower is a well-maintained residential building located along the Dubai Canal, offering comfortable living with modern facilities. Residents benefit from amenities such as a swimming pool, fully equipped gym, sauna & steam room, high-speed elevators, and 24/7 security.\nLocation  Business Bay:\nSituated in the heart of Business Bay, the tower provides easy access to Downtown Dubai, Dubai Mall, and Sheikh Zayed Road. The area is surrounded by restaurants, cafs, supermarkets, and public transport, making it one of Dubais most convenient and vibrant locations.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/ec0dbb29-1286-4d83-b901-a99b3a2329e3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/1c4629f2-5f30-4e1d-9829-55855a500e47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/750b68f2-d729-4bbb-a3ae-bf8b9937bcba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/fc07e4dd-8b02-41d1-a2dc-de55dc448846/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/e1a940d8-0ced-46a8-8b5f-1428059da064/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/053a15d9-a3fe-491c-9a99-d94104241d99/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/475a7225-7811-4573-9bb3-6a80590e0fce/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/ab1bcedf-3d38-420a-8576-2d841a456f65/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/09d9c139-1c2c-4df8-b526-b677a893156d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/4e1a1d6f-d775-44ae-964b-56ae4a510bcc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/HN8PKKF7A80VQ0HRKNTT4T1Z0G/ee70c804-7775-4dcb-b81b-3ca5dc45b82f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SOHAD-ST-R-1BR",
+    "listed_days_ago": 58,
+    "broker_license": "76399",
+    "agency_license": "1235690",
+    "zone_name": "Scala Tower",
+    "dld_permit": "7127672000",
+    "rera_authority": "EMI WORLDWIDE REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=szd2c1v4x8empx40bcmplub9a28fi75uritlfbjnokwzhuqrb"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.04,
+    "size_vs_average_pct": 5.58,
+    "area_average_rent": 118115,
+    "area_average_size_sqft": 914
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

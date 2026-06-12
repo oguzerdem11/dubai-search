@@ -1,0 +1,88 @@
+{
+  "listing_id": "73737354",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-q-new-dubai-gate-1-73737354.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "New Dubai Gate 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Q",
+  "address_full": "New Dubai Gate 1, JLT Cluster Q, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.076446533203125,
+    "lng": 55.14601135253906
+  },
+  "price_aed_yearly": 64999,
+  "price_aed_monthly": 5416.58,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 449,
+  "size_m2": 41.71,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Andrew White",
+    "agency": "ALH PROPERTIES",
+    "phone": "+971509782593",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Apartment for rent in New Dubai Gate 1, JLT Cluster Q\n\nALH Presents a fully furnished 1-bedroom apartment in New Dubai Gate 1, JLT, offering a high-floor position, a practical layout, and convenient access to the Metro. Ideal for professionals or couples seeking a move-in-ready home in a well-connected location.\n\nThe apartment features a bright living and dining area, a separate bedroom with built-in wardrobes, an open kitchen, and a well-finished bathroom. With a built-up area of approximately 450 sqft, the unit is designed for efficient and comfortable everyday living.\n\nLocated in Cluster Q, the building is within walking distance of the Metro, providing excellent connectivity across Dubai. Residents also benefit from nearby supermarkets, cafes, and restaurants within the JLT community.\n\n⸻\n\nApartment Features:\n\n*1 Bedroom\n*Fully Furnished\n*High Floor\n*BUA: 450 Sqft\n*Open Kitchen\n*Bright Living & Dining Area\n*Built-in Wardrobes\n\n⸻\n\nBuilding Amenities:\n\n*Swimming Pool\n*Fully Equipped Gym\n*24/7 Security\n*High-Speed Elevators\n\n⸻\n\nLocation Highlights:\n\n*Walking distance to Metro\n*Located in JLT Cluster Q\n*Close to supermarkets, cafes, and restaurants\n*Easy access to Sheikh Zayed Road\n\n⸻\n\nContact ALH today to arrange a viewing.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/83e21aa3-1b0d-4769-bdeb-d3d43682cdb3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/f167e32e-9abb-4eff-8556-4d65c9499f0d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/bafa48cd-be96-4bbb-a9dc-02f743c34142/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/61cf0ecc-2df6-40b4-962f-1b94c6e751d5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/376d93f2-12fe-45ca-845e-7519c7b17af0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/09aa2646-44bf-4499-a4c7-39b2b9c29f6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/26c4e56b-84ce-4422-8a18-03a616bc8b69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/2d4f85fc-df97-47da-83a3-bce73b2981a7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K929CR0J0PHNZ3TCRGQNR9V06W/0540b629-bad8-4312-9459-49c8d7ffd0d3/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ALHP-R-12588",
+    "listed_days_ago": 65,
+    "broker_license": "63909",
+    "agency_license": " 861521",
+    "zone_name": "New Dubai Gate 1",
+    "dld_permit": "7124076200",
+    "rera_authority": "A L H PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=n5r9elht6tq8b7n8ohjcrd92lxje2xmurbbbtqfvqmbcxbvlp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -38.61,
+    "size_vs_average_pct": -47.85,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "92697099",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-green-diamond-1-green-diamond-1-tower-b-92697099.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Green Diamond 1 Tower B",
+  "community": "Arjan",
+  "sub_area": "Green Diamond 1",
+  "address_full": "Green Diamond 1 Tower B, Green Diamond 1, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.06360626220703,
+    "lng": 55.230682373046875
+  },
+  "price_aed_yearly": 84000,
+  "price_aed_monthly": 7000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 855,
+  "size_m2": 79.43,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ahsan Zaman",
+    "agency": "Xsite Real Estate Broker",
+    "phone": "+971544020625",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "XSITE Real Estate Brokers is pleased to offer an Unfurnished 2 Bedrooms Apartment in Green Diamond 1 for rent. Green Diamond One is an eight-storey residential building in Arjan, Al Barsha South 3, Al Barsha South, Dubai. The project was completed by August 2018. The development contains a total of 194 units. \n\n\nThe Property Highlights are:\n2 Bedrooms\n2 Bathrooms\n1 Parking Space\nBalcony \nBuilt in Wardrobes \nCentral A/C\nShared Pool\nGymnasium\n24/7Security\nLobby in Building\n\nAbout XSITE:\nXSITE Real Estate Brokers is a RERA licensed Organization established and run professionally, with integrity, accountability, and quality service. With the workforce of multilingual, multinational, expert realty consultants having in- depth knowledge of UAE, we provide our discerning clients with comprehensive & efficient real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/ef8b3e1e-d98e-41f9-adc6-9808cd1ecfa2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/f3310a44-4e5f-4179-98f7-3b823babb3e8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/46287ccf-965f-440b-bf90-0352325dac34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/209d1e3c-0dc9-40a1-b52a-0a11741f3ff8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/321ba434-0c3b-494e-9a41-3656c8cf2545/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/0e29b178-bd88-41c9-95aa-30a11e925ebc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/c2f88715-f091-4347-8a81-6869907c7140/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/8e211122-3b15-46c0-9a09-c883ae7da39f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/e50832e1-ed08-4825-900e-4de23374ce17/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/VTCHJGFT73KM0B02ZJ519KZNGW/772731b9-0dbb-42b3-bd42-54924b47751a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "R-VTCHJGFT73KM0B02ZJ519KZNGW",
+    "listed_days_ago": 20,
+    "broker_license": "96559",
+    "agency_license": "1076721",
+    "zone_name": "Green Diamond 1 Tower B",
+    "dld_permit": "7199854454",
+    "rera_authority": "XSITE REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6iy62zj0gsor3hstxvn2vco9n0ifjvm844nyfyfeddlmkxacw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.58,
+    "size_vs_average_pct": -28.51,
+    "area_average_rent": 112868,
+    "area_average_size_sqft": 1196
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

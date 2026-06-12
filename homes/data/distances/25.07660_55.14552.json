@@ -1,0 +1,18 @@
+{
+  "lat": 25.0766,
+  "lng": 55.14552,
+  "building_name": "Furnished 1 Bedroom | Lake View | Saba 2 | JLT | 774.03 Sq. Ft. | Close to metro",
+  "community": "Saba Tower 2",
+  "driving_km": 6.74,
+  "driving_min": 10.0,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.55,
+  "walking_min": 21,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.47,
+  "marina_driving_min": 10.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.87,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,87 @@
+{
+  "listing_id": "92722450",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-92722450.html",
+  "scraped_at": "2026-06-12T05:26:10Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 72000,
+  "price_aed_monthly": 6000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 566,
+  "size_m2": 52.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 2,
+  "payment_negotiable": false,
+  "available_from": "2026-05-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Mithil Kalianpur",
+    "agency": "YOHO PROPERTIES L.L.C",
+    "phone": "+971501502503",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "YOHO Properties presents this elegant 1 Bedroom Apartment in Zada Tower Business Bay. The Building is located in just 5-minute drive from the Downtown.\n\nKey Features:\n• 1 Bedroom\n• 1 Bathrooms\n• AED 72,000 | 2 Cheque\n• Prime Location\n• Unfurnished\n• Shared Gym\n• Shared Swimming Pool\n\nBuilding Amenities:\n- CCTV & concierge services\n- Prayer room & centralised AC\n- Emergency power backup\n- On-site restaurants, grocery & nursery\n- Visitor parking\n\nFor more information & viewing the property plz call/WhatsApp\nYOHO PROPERTIES (YOUR HOME AT YOUR COMFORT) is a boutique brokerage and advisory firm based in the UAE. Specializing in the real estate market, we pride ourselves on expertly matching clients with their perfect properties, whether they are buying, selling, or leasing. Additionally, we provide comprehensive support for all mortgage needs.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/6fd6843d-a807-49b4-a01d-9b8af39b31c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/9c1636bb-4d4d-4dc0-9966-e628623b4560/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/e469bd2c-7cca-4f68-b968-bc0833703c69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/2abb102a-6976-4bdc-9c39-975b86223aa5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/41bcb629-93df-4006-93b2-477c542daef5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/191VWGMSBJEG3XGH4X2EM40HKR/5ce18069-4754-47d2-9e85-2616b3c3d6f9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Bilal-Zada-",
+    "listed_days_ago": 20,
+    "broker_license": "50717",
+    "agency_license": "1224861",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249161782",
+    "rera_authority": "YOHO PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=p5zkswzyimps20j21q2jw4ocqpiun4h97jvfgvwzbmxqmetjc"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.15,
+    "size_vs_average_pct": -38.34,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "listing_id": "15671021",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-arjan-samana-hills-15671021.html",
+  "scraped_at": "2026-06-12T05:25:48Z",
+  "building_name": "Samana Hills",
+  "community": "Arjan",
+  "sub_area": "Arjan",
+  "address_full": "Samana Hills, Arjan, Dubai",
+  "coordinates": {
+    "lat": 25.067604064941406,
+    "lng": 55.24768829345703
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 589,
+  "size_m2": 54.72,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-12-01T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Prasit Sijapati",
+    "agency": "ROYAL ESTATES L.L.C",
+    "phone": "+971509306682",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Other"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Proudly introducing this stylish, modern 1-bedroom apartment for rent in Samana Hills—offering contemporary living in the vibrant community of Arjan, Dubai. Thoughtfully designed for comfort and convenience, this home perfectly blends functionality with resort-style luxury.\n\nProperty Features:\n\n1 Bedroom\n\n1 Bathroom\n\n589 sq. ft.\n\nFully Furnished\n\nPrivate Balcony\n\nFully Equipped Kitchen\n\nBuilt-In Wardrobes\n\n1 Parking Space\n\nCommunity Amenities:\n\nSwimming Pool\n\nState-of-the-Art Gym\n\n24/7 Security\n\nConcierge Services\n\nLandscaped Gardens & Park Areas\n\nClose to Shopping Malls, Restaurants & Cafés\n\nSamana Hills offers a resort-inspired lifestyle with an infinity pool, beautifully landscaped surroundings, family-friendly amenities, and private plunge pools in select units. The community also offers on-site retail outlets, a 24-hour coffee shop, excellent road connectivity, and convenient access to popular attractions such as Dubai Miracle Garden and Butterfly Garden.\n\nFor inquiries and viewing appointments, kindly contact our community expert!\n\nAbout Us:\nTHE ROYAL ESTATES LLC is your one-stop solution for all real estate needs.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/2323fefb-b932-435d-9db3-e78f49f4f9b0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/bd01e972-e88e-4e3e-b2a7-4d43d3749586/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/e1208198-5a96-43db-9022-ee17008934c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/01d14f1c-7736-4e1c-b261-19914c587aa5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/793b0e22-613b-44e0-8a94-4724eb372c68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/e634d5e8-ed1a-46bb-842d-adb8f42457c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/5b89862d-42af-4fe4-a539-597396fedf56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/5dfb77b1-1f84-4cb7-bd5f-15be427aa00d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01KA965C9W8JHQYJFD45PZD9RX/bec1c8ac-2db6-4e03-8fd6-37d21dc02531/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "VA-JAM-SAM-R",
+    "listed_days_ago": 203,
+    "broker_license": "91235",
+    "agency_license": "1293171",
+    "zone_name": "Samana Hills",
+    "dld_permit": "71292930922",
+    "rera_authority": "ROYAL ESTATES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=w8pj75kpfv19lovhbmyw7x0q48cm3ei27i1wsglbbuxngucyx"
+  },
+  "market_data": {
+    "price_vs_average_pct": 7.28,
+    "size_vs_average_pct": -27.19,
+    "area_average_rent": 79234,
+    "area_average_size_sqft": 809
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

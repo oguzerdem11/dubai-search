@@ -1,0 +1,88 @@
+{
+  "listing_id": "76982722",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-al-jaddaf-binghatti-avenue-76982722.html",
+  "scraped_at": "2026-06-12T05:25:55Z",
+  "building_name": "Binghatti Avenue",
+  "community": "Al Jaddaf",
+  "sub_area": "Al Jaddaf",
+  "address_full": "Binghatti Avenue, Al Jaddaf, Dubai",
+  "coordinates": {
+    "lat": 25.212392807006836,
+    "lng": 55.316261291503906
+  },
+  "price_aed_yearly": 80000,
+  "price_aed_monthly": 6666.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 671,
+  "size_m2": 62.34,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hamza Shahid",
+    "agency": "Sapphire Real Estate Brokers",
+    "phone": "+97144539614",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This 1-bedroom apartment for rent in Binghatti Avenue in Al Jaddaf is located on a high floor with a clear city outlook. The home is offered  features a practical layout with an open living and dining area, modern finishes, and access to outdoor spaces suitable for daily use.\nKey Features:\n1 Bedroom\nModern bathroom\nOpen-plan living area\nFitted kitchen\nBuilt-in wardrobe\nBalcony\nDowntown city view\nRoad view\nAllocated parking\nThe living room includes a large sectional sofa, wall-mounted TV and floor-to-ceiling windows that connect directly to the balcony, providing good natural light and an open city view. The bedroom offers a double bed, matching bedside tables, dresser, and built-in sliding-door wardrobe, with tiled flooring for easy maintenance.\nThe kitchen is equipped with upper and lower cabinets, black countertop and backsplash, freestanding gas cooker, full-size refrigerator and microwave, plus a compact dining setup. The bathroom presents a glass-enclosed shower with patterned accent tiles, wall-mounted rectangular sink on a wooden vanity, large mirror and contemporary sanitary fittings, creating a clean and functional space.\nOutdoor areas include a covered balcony with seating and a separate high-floor terrace-style corner featuring a hanging rattan chair, both overlooking the surrounding community and Downtown city view corridors. These spaces provide a practical setting for relaxation or light outdoor seating while maintaining privacy through the glass and metal railings.\nAl Jaddaf is a well-connected residential district between Dubai Creek and Business Bay Extension, offering convenient access to main roads and the metro for daily commuting. Residents benefit from proximity to major destinations such as Downtown Dubai, Dubai Festival City Mall, Creek Park, and Jameel Arts Centre, along with nearby schools, supermarkets, healthcare facilities and hospitality options.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/a0860964-3522-4459-850c-a166a911d892/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/d95925a5-067c-44d9-9798-030f524424de/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/20ede681-b5cc-4b2a-9ab3-301d4fb676dd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/f13b3b84-9aa2-4d01-9058-308e04d1d736/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/c9959619-36bb-482b-8bd2-70ecc61c6cb2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/4MKE0K1F1J3ZF6CK1XK206M910/26e15909-3a64-4a6e-a05c-c07b23e2ecb9/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HAMZA|AVENU1BR|",
+    "listed_days_ago": 57,
+    "broker_license": "54278",
+    "agency_license": "562560",
+    "zone_name": "Binghatti Avenue",
+    "dld_permit": "71292710004",
+    "rera_authority": "SAPPHIRE REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ee5g4r41b4aexvy3ghijtlaztrb0ew7c9u7crrptztpumjfrr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.5,
+    "size_vs_average_pct": -18.27,
+    "area_average_rent": 82898,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

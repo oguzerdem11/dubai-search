@@ -1,0 +1,89 @@
+{
+  "listing_id": "92262811",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-forte-forte-2-92262811.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "Forte 2",
+  "community": "Downtown Dubai",
+  "sub_area": "Forte",
+  "address_full": "Forte 2, Forte, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.195541381835938,
+    "lng": 55.26884078979492
+  },
+  "price_aed_yearly": 145000,
+  "price_aed_monthly": 12083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 697,
+  "size_m2": 64.75,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Ovais Khan",
+    "agency": "Elan Real Estate",
+    "phone": "+971554735755",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Apartment for rent in Forte 2, Downtown. \n\nExperience refined urban living in this stylish 1-bedroom, 1-bathroom apartment spanning 700 sq. ft. , located in the heart of Downtown Dubai at Forte Tower. Offered fully furnished and available for immediate move-in, this residence is ideal for professionals or couples seeking a premium lifestyle in a cultural and vibrant district. \n\nThe apartment features a well-planned layout with a bright living and dining area, a modern open-plan kitchen with appliances, a comfortable bedroom with built-in wardrobes, and a contemporary bathroom. Large windows allow ample natural light to enter, creating a warm and inviting living space. \n\nProperty Details\n\n-1 Bedroom\n-1 Bathroom\n-Size: 700 sq ft\n-Built-in wardrobes\n-Modern finishes\n\nBuilding Amenities\n\n-Swimming pool-\n-Fully equipped gymnasium\n-Yoga and fitness studios\n-Landscaped leisure areas\n-Children’s play area\n-24/7 security and concierge services\n-Covered parking\n\nLocation Highlights – Downtown Dubai\n\n-Close to The Dubai Mall and Burj Khalifa\n-Easy access to Sheikh Mohammed Bin Rashid Boulevard\n-Surrounded by cafés, restaurants, and retail outlets\n-Seamless connectivity to DIFC and Business Bay\n\nA perfect opportunity to live in one of Dubai’s most prestigious neighborhoods, combining comfort, culture, and convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/73c86bf2-a3ef-4c09-a7ea-2a192f7e0885/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/91d8449d-c1b3-4c91-a8c2-1a1a7fd60e0f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/c537ab5b-4141-4fdf-85a8-6c7c95f0e63b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/361335a6-6a1a-4617-8b4b-3cc9acb6225f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/8d78b924-91d0-4df3-9907-85e1dc2197d0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/eff3a725-9e65-416a-9f67-95e11914ef50/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/ce4f6d0d-8a03-4a27-86a1-9996b05bf9fa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8TR49K6X32F0JN1NG21R74MT2W/64ceac62-1480-49ce-95f1-63efa6408b9a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Forte2-1BR-HIR",
+    "listed_days_ago": 21,
+    "broker_license": "29512",
+    "agency_license": "981527",
+    "zone_name": "Forte 2",
+    "dld_permit": "7127236418",
+    "rera_authority": "ELAN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=4f2jrhey5vemn3n3ujzl8jpok36mt8qdmx3aozcwuaiylzpqj"
+  },
+  "market_data": {
+    "price_vs_average_pct": 0.44,
+    "size_vs_average_pct": -22.21,
+    "area_average_rent": 144362,
+    "area_average_size_sqft": 896
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

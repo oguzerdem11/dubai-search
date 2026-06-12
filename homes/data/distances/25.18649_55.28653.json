@@ -1,0 +1,18 @@
+{
+  "lat": 25.18649,
+  "lng": 55.28653,
+  "building_name": "High Floor | Modern | Burj Khalifa and Canal View",
+  "community": "15 Northside Tower 1",
+  "driving_km": 26.45,
+  "driving_min": 26.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.03,
+  "walking_min": 333,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.94,
+  "marina_driving_min": 22.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.83,
+  "marina_walking_min": 317,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

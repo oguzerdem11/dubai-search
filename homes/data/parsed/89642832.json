@@ -1,0 +1,90 @@
+{
+  "listing_id": "89642832",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-merano-tower-89642832.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Merano Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Merano Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18488311767578,
+    "lng": 55.26056671142578
+  },
+  "price_aed_yearly": 77000,
+  "price_aed_monthly": 6416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 644,
+  "size_m2": 59.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asmaa Sanaa Belkaid",
+    "agency": "Casa",
+    "phone": "+97145578046",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "French"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Casa Real Estate is delighted to present this modern and elegant unfurnished 1-bedroom apartment in Merano Tower, Business Bay. Featuring a bright layout, high-quality finishes, and a prime location.\nPROPERTY DETAILS:\n- 1 Bedroom\n- 2 Bathrooms\n- Size: 644 sq. ft.\n- High Floor\n- Swimming Pool\n- Balcony\n- 1 Covered Parking Space\n\nBuilding Amenities:\n- 24/7 Security & CCTV\n- Stylish Lobby with Concierge\n- Temperature-Controlled Pool\n- Fully Equipped Gym\n- High-Speed Elevators\n- Nearby Cafés, Supermarkets & Retail\n- Easy Access to Sheikh Zayed Road\n\nExperience contemporary urban living in this spacious apartment located in the heart of Business Bay. Set in the sought-after Merano Tower, this home offers stunning views of the Dubai Canal and a vibrant city lifestyle.\nEnjoy unparalleled convenience with easy access to major roadways, just minutes from Business Bay Metro Station and the iconic Downtown Dubai.\n\nTo inquire about availability or request further details, please don't hesitate to contact us.\nCASA REAL ESTATE LLC\nAddress: 2006, 20th Floor, Damac Business Tower, Business Bay, Dubai\nEmail: info@casaa.ae",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/0eade074-e666-48d6-aee8-114b82b6443b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/75bf5876-04c0-4b32-a346-7139f8f59385/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/7d0f3ea2-ed45-41da-b1dc-68934f22c20f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/d9bda154-0d04-4275-ae51-143ffc4d49b8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/a7c500a4-9ae1-4638-b817-ed9f0209fa41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/b33c7c02-379c-4190-ba3d-5f1d03427ad5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/7c765a50-ff65-4927-b6b3-618ea2981ee2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/4234e0da-ad7d-44a1-98a7-50a637f06beb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3T7ATWS2GYHYZ30JJRM5VBGRQG/9254c7f4-81bb-4d4d-9222-8dcb1cf389a6/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "CASA-R-1907",
+    "listed_days_ago": 27,
+    "broker_license": "90325",
+    "agency_license": "1353844",
+    "zone_name": "Merano Tower",
+    "dld_permit": "7125282677",
+    "rera_authority": "CASA SOLIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=6fj88yks1lxb7qvhern3om8wh7b7sk163qx8awhjgknlhznvp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.92,
+    "size_vs_average_pct": -29.85,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

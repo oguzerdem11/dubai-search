@@ -1,0 +1,91 @@
+{
+  "listing_id": "70293637",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-70293637.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 566,
+  "size_m2": 52.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-03-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Rinku Sheth",
+    "agency": "The Prive Hospitality Vacation Homes",
+    "phone": "+971504437125",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Sindhi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "1 BR Apartment - Unfurnished -  Community View - Zada Tower\n\nThis well designed one bedroom apartment in Zada Tower offers a comfortable and modern living space in a prime location. With a spacious layout and bright interiors, this unit is ideal for professionals and small families seeking convenience and connectivity.\n\nApartment Features\nSpacious one bedroom layout\nSeparate living area\nOpen kitchen\nPrivate balcony with community views\nCentral air conditioning\n\nNearby Attractions\nFifteen minutes to Burj Khalifa and Dubai Mall\nClose to Meydan Racecourse and Dubai Opera\nEasy access to Al Khail Road and Riyadh Street\n\nAirport Access\nTwenty minutes to Dubai International Airport\nThirty minutes to Al Maktoum International Airport\n\nIdeal For\nWorking professionals\nSmall families\nRelocating expats\nLong term tenants\n\nAdditional Information\nSecurity deposit 5 percent of annual rent\nAgency fee 5 percent of annual rent\n\nContact us today to arrange a viewing and secure this modern apartment at a competitive rental value",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/ea884b93-804f-4409-a769-0c8e8bbbc2e1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/267815a9-ae80-4e08-ba93-44f2ccd26733/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/140db63a-7c45-4698-a276-2486848dd392/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/566bc4e6-0a2b-4323-8340-5ab4884f0721/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/8e843d70-2a4a-44f5-a459-3d3cd00114fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/9ed31f69-7b4c-4d64-843c-e9f063f6b596/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/982a4310-efec-4260-95f1-d78fac4c1724/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/d846042b-ce29-4c36-ad3e-16652bc3aedf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3ATRDVGK9FA3HCM54JFHF9R2RR/f88fcfec-f34a-493c-90f6-a7dd3fe330de/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "3ATRDVGK9FA3HCM54JFHF9R2RR",
+    "listed_days_ago": 73,
+    "broker_license": "12345",
+    "agency_license": "",
+    "zone_name": "Zada Tower",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -40.84,
+    "size_vs_average_pct": -38.34,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

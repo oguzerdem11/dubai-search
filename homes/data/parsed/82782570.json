@@ -1,0 +1,89 @@
+{
+  "listing_id": "82782570",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-5242-5242-tower-2-82782570.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "5242 Tower 2",
+  "community": "Dubai Marina",
+  "sub_area": "5242",
+  "address_full": "5242 Tower 2, 5242, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.080541610717773,
+    "lng": 55.140342712402344
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1120,
+  "size_m2": 104.05,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": false,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "John Paul Wilson",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "jacob from White and Co Real Estate is delighted to offer you this bright and spacious apartment in the very popular tower 5242, which is located ideally at the top of the Dubai Marina and neighboring Bluewaters Island. This two bedroom apartment offers a great living space, the floor to ceiling windows allow ample sunlight to stream in and provide you with unobstructed views to wake up to.\n\nProperty Highlights\n\n- 2 bedrooms\n- 2 bathrooms\n- Balcony Marina facing\n- Modern finishes\n- Luxury Emaar building\n- Chiller Free\n- Available to move from 28th Jan\n\n5242 Tower by Emaar Properties is a luxury residential apartment in Dubai Marina which offers amazing views of the Dubai Marina and Arabian Sea. One of the newest Emaar projects in the Dubai Marina these apartments are ultra-modern offering sleek designs, modern kitchen fittings and stunning bathrooms.\n\n\nWhite and Co are the Brightest and Fastest growing Real Estate Brokerage Firm in Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/38a3be36-4fb9-45c9-8245-59ed72550b65/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/93d950bd-5d9b-480a-802b-3ad109050db7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/5b3e5826-677f-4e7b-915f-1c02f239c49e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/873768c6-b0a2-4856-9fbf-df9d1e94f249/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/f4e4d7de-149d-46ba-9f62-10b4c7bdcb42/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/72f40f55-e7c3-4619-b3b6-75c2f3c329ba/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/35c7513e-36f8-4443-b93e-bd08b2a0eabb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/a9fd8df5-a3b7-4571-b0fb-c1e2c91d17da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/c3bd5e18-c6a2-40d7-ac65-517109287185/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2N4JD4KD36KFE2SWD0SRD2DBXG/44d9803f-059e-4891-8f61-c73dd06f763d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-108607",
+    "listed_days_ago": 43,
+    "broker_license": "95830",
+    "agency_license": "923264",
+    "zone_name": "5242 Tower 2",
+    "dld_permit": "7129931685",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=vowfbdbpoofq96fs139pby6dkr80n9rv4lngvbcjlwcxtfdey"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.28,
+    "size_vs_average_pct": -19.37,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

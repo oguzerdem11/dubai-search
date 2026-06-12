@@ -1,0 +1,18 @@
+{
+  "lat": 25.20279,
+  "lng": 55.27777,
+  "building_name": "Roda Al Murooj",
+  "community": "Downtown Dubai",
+  "driving_km": 25.38,
+  "driving_min": 23.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 25.26,
+  "walking_min": 336,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.87,
+  "marina_driving_min": 19.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 24.05,
+  "marina_walking_min": 320,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

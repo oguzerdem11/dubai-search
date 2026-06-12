@@ -1,0 +1,18 @@
+{
+  "lat": 25.25698,
+  "lng": 55.32924,
+  "building_name": "Manazil Port Saeed 01",
+  "community": "Deira",
+  "driving_km": 34.16,
+  "driving_min": 31.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 34.54,
+  "walking_min": 460,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 29.65,
+  "marina_driving_min": 26.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 33.34,
+  "marina_walking_min": 444,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

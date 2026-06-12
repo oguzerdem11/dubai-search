@@ -1,0 +1,90 @@
+{
+  "listing_id": "80250335",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-n-lake-point-tower-80250335.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "Lake Point Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster N",
+  "address_full": "Lake Point Tower, JLT Cluster N, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06330108642578,
+    "lng": 55.13772964477539
+  },
+  "price_aed_yearly": 90000,
+  "price_aed_monthly": 7500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 979,
+  "size_m2": 90.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-22T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Saqib Shafi",
+    "agency": "Ajwa Properties LLC",
+    "phone": "+971502727615",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for rent in Lake Point Tower, JLT Cluster N\n\nProperty Features:\n\n- 1 Bedroom\n- 2 washrooms\n- Fully Upgraded\n- Bright Open-Plan Living\n- Pool, Gym & Sauna\n- Valet Parking\n- Close to Dubai Marina\n\nLake Point Tower provides residents with access to a swimming pool, fully equipped gym, sauna and a children’s play area. Ideally positioned in a prime JLT location, the building also benefits from valet parking and convenient access to Dubai Marina, major road links and the wider JLT community.\n\nFor Property Owners:\nList your property with Ajwa Properties today. Whether you are looking to lease, sell, or have your property professionally managed, we ensure maximum exposure, the best market price, and reliable, high-quality service.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/3ec55442-e9bb-443f-882c-6def4ae36902/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/a06a4592-2db4-4b7b-a7f6-e429a9c4b026/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/9a15291b-9862-4bcb-9f24-13b0f0360bcb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/89b169e5-ce0b-47e3-8f87-701b1833f112/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/5041d389-0d24-4c43-96d7-965288166bc4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/67031447-f3ad-40b1-a3a8-9ff81e8b767b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/e84e810d-b029-4dcd-918d-04350cacaa49/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/f84e1a92-53a5-4072-a130-3617c9e9c4ab/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/5fe0cd0d-bb9b-447d-a608-f3334383b979/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/161FCQKVSS8KVGX54V6HQ0J5AM/b2b6974a-c028-467f-b39a-c521a7fd25d7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "161FCQKVSS8KVGX54V6HQ0J5AM",
+    "listed_days_ago": 49,
+    "broker_license": "91770",
+    "agency_license": "606978",
+    "zone_name": "Lake Point Tower",
+    "dld_permit": "7123739100",
+    "rera_authority": "AJWA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pph5rcmfap1pzsk8qy84ke08gaxsyggcgp1evhjddcqndwtoq"
+  },
+  "market_data": {
+    "price_vs_average_pct": -15,
+    "size_vs_average_pct": 13.7,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

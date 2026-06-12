@@ -1,0 +1,87 @@
+{
+  "listing_id": "90936681",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-silverene-silverene-tower-b-90936681.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Silverene Tower B",
+  "community": "Dubai Marina",
+  "sub_area": "Silverene",
+  "address_full": "Silverene Tower B, Silverene, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.07495880126953,
+    "lng": 55.13854217529297
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1350,
+  "size_m2": 125.42,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-18T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asha Makwana",
+    "agency": "SAVOIR PRIVE PROPERTIES",
+    "phone": "+971506501299",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Welcome to Silverene Tower B, an exquisite 2-bedroom apartment in the prestigious Dubai Marina community. This stylish residence spans 1,350.01 sq. ft. and offers a perfect blend of comfort and modern elegance. Enjoy stunning skyline views and a vibrant lifestyle, ideally suited for both families and investors alike.\n\nKey Highlights:\n- 2 spacious bedrooms and 3 bathrooms\n- Generous built-up area of 1,350.01 sq. ft.\n- Open-layout design with a stunning balcony\n- Premium amenities including swimming pool and children's play area\n- Covered parking and 24/7 security\n- Central A/C & heating, built-in wardrobes\n- Ideal for investment potential or end-user enjoyment\n\nNearby Facilities:\n- Nearest school: Dubai International Academy – 1.2 km\n- Nearest restaurant: Pier 7 – 800 m\n- Nearest airport: Dubai International Airport – 30 km\n\nThe well-appointed layout offers an abundance of natural light and premium finishes, creating a serene atmosphere. Silverene Tower B is located near Dubai Marina's vibrant dining and entertainment options, providing an unmatched lifestyle.\n\nFor more details or to schedule a viewing, contact Savoir Properties today!\n\nAbout Us:\nSavoir Privé Properties (ORN 25900) is a boutique agency based in Emaar Business Park 4, Office 502A, specializing in luxury real estate across local and international markets.\n\nAs members of Leading Real Estate Companies of the World, we provide exclusive access to premium properties and global services.\n\nContact Savoir Properties to find your perfect home. ( Annie)",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/f45b00c2-f441-4202-9614-fffdfc96b480/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/d3b0fa05-d6dd-4dd5-af1b-8c50181986df/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/eb6979a4-728a-4835-b7bd-b1cc6773d487/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/13443fa5-5e8a-4802-9a9d-6de054ac4cd5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/3cbc9b0e-f879-41f9-bcbe-64d4dac3e9c4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/8e3abc65-c8dd-4b1f-8e43-f0c24bae06e9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/cc0f621b-742f-4f06-bcf1-f521a11fe02a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/SJPPXCW5KWS4ZZZSRJT45K5NB0/f17fd571-49a0-4df1-b377-e047b0149b6f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "10510-25654927",
+    "listed_days_ago": 24,
+    "broker_license": "96182",
+    "agency_license": "572695",
+    "zone_name": "Silverene Tower B",
+    "dld_permit": "7152931790",
+    "rera_authority": "SAVOIR PRIVE PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ko5pek9oafki5p1p621ll54ru8shccge0bosfaqiruvrzaeyt"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.28,
+    "size_vs_average_pct": -2.81,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

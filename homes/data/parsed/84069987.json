@@ -1,0 +1,89 @@
+{
+  "listing_id": "84069987",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-s-green-lakes-towers-green-lakes-towers-3-84069987.html",
+  "scraped_at": "2026-06-12T05:26:00Z",
+  "building_name": "Green Lakes Towers 3",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "Green Lakes Towers",
+  "address_full": "Green Lakes Towers 3, Green Lakes Towers, JLT Cluster S, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.07897186279297,
+    "lng": 55.148521423339844
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 979,
+  "size_m2": 90.95,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abhishek Sharma",
+    "agency": "Just Listed Properties LLC",
+    "phone": "+971559271528",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Gujarati"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Just Listed Properties are Proud to offer this furnished 1 Bedroom apartment for rent in Green Lakes Tower\n\n           ****This apartment is available & Ready to Move****\n\n              ****Pictures are only for an illustrative purpose****\n\n 1 Bedroom\n 2 Bathroom\n Fully Furnished\n Well Maintained\n Bright & Spacious \n Laundry Room\n Dedicated Parking\n\nFacilities & Amenities\n\nNext To Metro \nSwimming Pool\nGymnasium\n24-Hour Security\nHigh Speed Elevators\nHealth Club\nKey Card Security Access\nRetail Outlets\nSpa\n\nAbout Building :-\n\nGreen Lake Towers, located in Cluster S is the most well-located residential cluster in the JLT community. Not only is the location perfect with a metro station just in front of the Cluster, but the apartments are also finished to a high end and have been well maintained over the years since being completed.\n\nAbout Just Listed Properties:\n\nJust Listed Properties is Dubai-based real estate company that specializes in the sale, rental and off-plans properties in UAE. Our team of professional and knowledgeable individuals is our greatest asset. Our Property Consultants speak different languages and can help you to make a right choice according to your real estate requirements.\n\nFor more details get in touch with our property expert:",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/fdc8dd12-cb8f-4cd8-8eb1-b6811207c545/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/a7656917-f35a-430f-82de-be3ea8dc3c6f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/cf6bb459-a7c1-4921-ae74-689d8da6aad3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/ca4bcd16-c205-4019-b612-7d1d1fc210a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/c7cd7556-fd69-498e-a1fd-a5fd9b3ce16e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/3cd1a811-ce9e-402d-b2d4-830cf6cba5dc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/9cf2732a-f347-4a33-a899-73ed5ad41534/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/K6VKKT741TSBWBS8SX41NWNV0W/a9fd976c-490c-45b1-8f7c-06f81365908e/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "K6VKKT741TSBWBS8SX41NWNV0W",
+    "listed_days_ago": 40,
+    "broker_license": "53247",
+    "agency_license": "942829",
+    "zone_name": "Green Lakes Towers 3",
+    "dld_permit": "7119741100",
+    "rera_authority": "JUST LISTED PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=whjwpmny685jvu9ihwak9dlkwa1clk1z5hbmtzzhttiyqvyfx"
+  },
+  "market_data": {
+    "price_vs_average_pct": 3.77,
+    "size_vs_average_pct": 13.7,
+    "area_average_rent": 106000,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

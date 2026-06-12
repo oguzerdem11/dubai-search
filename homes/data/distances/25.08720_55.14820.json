@@ -1,0 +1,18 @@
+{
+  "lat": 25.0872,
+  "lng": 55.1482,
+  "building_name": "Upgraded 2BR | Fully Furnished | Prime Location",
+  "community": "Marina Heights Tower",
+  "driving_km": 7.38,
+  "driving_min": 9.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 3.04,
+  "walking_min": 41,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 2.87,
+  "marina_driving_min": 5.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.84,
+  "marina_walking_min": 25,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

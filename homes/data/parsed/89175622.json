@@ -1,0 +1,90 @@
+{
+  "listing_id": "89175622",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-palm-jumeirah-shoreline-apartments-al-khushkar-89175622.html",
+  "scraped_at": "2026-06-12T05:26:04Z",
+  "building_name": "Al Khushkar",
+  "community": "Palm Jumeirah",
+  "sub_area": "Shoreline Apartments",
+  "address_full": "Al Khushkar, Shoreline Apartments, Palm Jumeirah, Dubai",
+  "coordinates": {
+    "lat": 25.10599708557129,
+    "lng": 55.150142669677734
+  },
+  "price_aed_yearly": 155000,
+  "price_aed_monthly": 12916.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1589,
+  "size_m2": 147.62,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2025-07-07T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sumeet Gulabani",
+    "agency": "J M S Real Estate L.L.C",
+    "phone": "+971507596222",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Discover an exceptional yearly rental opportunity in the world-renowned Palm Jumeirah, featuring a spacious 1,589 sq ft 2-bedroom apartment .\n\nLocated on the 5th floor, this unfurnished property offers an impressive array of amenities including a balcony, private pool, shared gym, and covered parking. Perfectly positioned in a waterfront community, residents can enjoy breathtaking sea views and proximity to top restaurants like Peaches & Cream and Señor Pico. Conveniently near schools such as Dubai College and Regent International Private School, this property provides an ideal living environment for families and professionals. With pet-friendly facilities and easy access to groceries at Spinneys and Galleria Mall, this apartment represents an unparalleled living experience in one of Dubai's most prestigious locations. Developed by NAKHEEL, this property promises comfort, convenience, and a vibrant lifestyle in the heart of Palm Jumeirah.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/c80abf05-dc9f-450a-b60a-4b9e9254083c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/68bab7ee-eaf3-4185-8269-0a8b999c20f7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/393e6c2d-6e96-4a8e-8f7e-3025b57df06a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/db3c35a1-7b17-447b-83d9-576f099425b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/beed948d-1b27-45ed-bebb-7b5a3840c137/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/0532f841-ba2e-4590-9de6-c7b98c397616/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/f1648ad3-2963-48cb-87e2-cc4703624c47/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/9dd4b82f-f994-49dd-aca2-ec84cd954f34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/24616003-6b6d-4b51-a9bc-bb6765de2ff8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/44f0d041-8d09-4b9d-b8f8-77844811190e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NKPM2WK6Z1S86ZCMVRWBJ89EBC/1392b221-448e-4b24-9e87-39788ad7888b/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "NKPM",
+    "listed_days_ago": 29,
+    "broker_license": "9352",
+    "agency_license": "947606",
+    "zone_name": "Al Khushkar",
+    "dld_permit": "7118757300",
+    "rera_authority": "J M S REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ex3v68926tgwezmd8792x7h4y8kd7azagq3pvpflgvdbsolgr"
+  },
+  "market_data": {
+    "price_vs_average_pct": -45.16,
+    "size_vs_average_pct": -8.26,
+    "area_average_rent": 282635,
+    "area_average_size_sqft": 1732
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

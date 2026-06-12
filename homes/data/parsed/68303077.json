@@ -1,0 +1,86 @@
+{
+  "listing_id": "68303077",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-remraam-al-ramth-68303077.html",
+  "scraped_at": "2026-06-12T05:25:51Z",
+  "building_name": "Al Ramth",
+  "community": "Remraam",
+  "sub_area": "Remraam",
+  "address_full": "Al Ramth, Remraam, Dubai",
+  "coordinates": {
+    "lat": 25.001785278320312,
+    "lng": 55.25369644165039
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1009,
+  "size_m2": 93.74,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": 1,
+  "payment_negotiable": false,
+  "available_from": "2026-03-25T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Nafeesa Jahangir",
+    "agency": "MADINAT ALRAFAHIA PROPERTIES L.L.C",
+    "phone": "+971528456800",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Apartment for rent in Al Ramth, Remraam\n\nMR Properties presents this spacious two bedroom apartment located in Al Ramth, Remraam. This unit offers an abundance of space with 1009 sqft of living space, an open kitchen and an abudance of space beautifully maintained, with a  Balcony. Ideal for a family to enjoy the accomodation and excellent amenities the community has to offer. \n\nFeatures & Amenities:\nBright and spacious layout\nLower floor\nBalcony\nOne cheque – available options for exceeding cheques\nOpen kitchen \nPowder room \nMain bathroom\nCommunity view\n24/7 security and covered parking\nAccess to swimming pools, gyms, and children’s play areas\nClose to supermarkets, schools, and public transport\n\nAbout Al Ramth, Remraam:\n\nGreen oasis vibe – the whole sub community is tucked among parklands with jogging tracks, sports fields and plenty of shaded lawns where you can unwind or throw a BBQ with neighbours.\n\nLow rise, high comfort – 55 buildings of 6-8 storeys, offering studios up to 3 bed apartments, all with balconies and panoramic windows that frame the lush surroundings.\n\nRecreation hub – a shared swimming pool, a well equipped gym, children’s playgrounds, basketball and volleyball courts, plus safe pedestrian paths that wind through the gardens.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/b44ae671-2848-4931-a776-74514c81a521/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/491d6da0-ba13-4bc4-a751-e340f47995d9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/f4209ba8-a81f-41e0-954f-2a596fca9cdb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/ec3bcca9-cca3-440d-b4fb-898c490ac966/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/952d98dd-818c-4689-8e1c-a92cd3f1585d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/c64e871c-3a64-4cc0-a86f-d8b2317f1517/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1ZTS61C8JBCGT423QJ3N0XBA3M/440543c8-8f17-4dae-9a2c-3bf3fa2d2157/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Unit-R-402830",
+    "listed_days_ago": 78,
+    "broker_license": "92438",
+    "agency_license": "1411073",
+    "zone_name": "Al Ramth",
+    "dld_permit": "7144854900",
+    "rera_authority": "MADINAT ALRAFAHIA PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=1jeofel4nun8gm1t2nqo8pygsyi78tpbyb9cnmzphbzyeueic"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.79,
+    "size_vs_average_pct": -11.95,
+    "area_average_rent": 90227,
+    "area_average_size_sqft": 1146
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

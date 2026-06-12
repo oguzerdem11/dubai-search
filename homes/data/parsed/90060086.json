@@ -1,0 +1,90 @@
+{
+  "listing_id": "90060086",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-binghatti-heights-90060086.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Binghatti Heights",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 10",
+  "address_full": "Binghatti Heights, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.06475830078125,
+    "lng": 55.20195007324219
+  },
+  "price_aed_yearly": 125000,
+  "price_aed_monthly": 10416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1169,
+  "size_m2": 108.6,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-16T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": false,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "FURQAN TALIB",
+    "agency": "Al Furqan Properties",
+    "phone": "+971503078615",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Al Furqan Real Estate is pleased to offer this spacious and contemporary 2-bedroom apartment for rent in Binghatti Heights.\n\nAbout the Apartment\n\nThis thoughtfully designed residence features a sleek polygonal façade complemented by eco-friendly balconies. The apartment offers generous living spaces with premium-quality finishes, floor-to-ceiling windows, and integrated smart home technology — ideal for modern urban living.\n\nApartment Features\n2 Bedrooms\n2 Bathrooms\nSize: 1,169 sq. ft.\nUnfurnished\nSmart Home System\nBuilding Amenities\nFully Equipped Gym\nResort-Style Swimming Pool\nCovered Parking\nChildren’s Pool\nKids’ Play Area\nEasy Access to JVC Entrance & Exit\nLocation Highlights\n\nLocated in the heart of Jumeirah Village Circle, this apartment provides excellent connectivity to major roads and key destinations across Dubai. The community is surrounded by schools, fitness centers, retail outlets, parks, and dining options, making it one of Dubai’s most family-friendly and well-established neighborhoods.\n\nA perfect choice for residents",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/55ea47cc-1e87-4560-bfe7-1f61987317e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/d131a8b5-c8a8-455d-ab8e-87253198ef5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/8ae8413e-2e52-4bdf-80a9-e1a7c5eed88b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/825998b3-d11f-422d-99c4-4c318d85e6ac/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/ab2b5ad8-650b-4ac6-8ff1-725fd0e2fd77/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/022638e7-2b96-46b9-91d9-1bbd38030c3d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/3b363712-1c6f-4312-85b2-13e6f21927c0/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/76TCKTMDVFHSKHQZ8HA6W0HX44/4e29ae9c-00a7-4b10-b973-44523c80a237/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "76TCKTMDVFHSKHQ-Umer",
+    "listed_days_ago": 26,
+    "broker_license": "66177",
+    "agency_license": "1264266",
+    "zone_name": "Binghatti Heights",
+    "dld_permit": "71423465864",
+    "rera_authority": "AL FURQAN REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=pl456or6o6ak8q2vpoal5w79rme1280f7w1djlxnwyxkymilo"
+  },
+  "market_data": {
+    "price_vs_average_pct": 7.8,
+    "size_vs_average_pct": -12.83,
+    "area_average_rent": 115959,
+    "area_average_size_sqft": 1341
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

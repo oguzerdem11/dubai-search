@@ -1,0 +1,89 @@
+{
+  "listing_id": "88299070",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-y-lake-shore-tower-88299070.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Lake Shore Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster Y",
+  "address_full": "Lake Shore Tower, JLT Cluster Y, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.078487396240234,
+    "lng": 55.15309143066406
+  },
+  "price_aed_yearly": 115000,
+  "price_aed_monthly": 9583.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1298,
+  "size_m2": 120.59,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": false,
+    "covered_parking": false,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muneeka Younus",
+    "agency": "White & Co Real Estate",
+    "phone": "+971554228984",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Muneeka from White & Co Real Estate is pleased to present this 2 bedroom unfurnished apartment in Lakeshore Tower, Cluster Y , Located in the vibrant community of Jumeirah Lake Towers.\n\nProperty Features:\n\n-1,298.02 sqft\n- Unfurnished\n- Apartment filled with natural light\n- No Balcony\n- Parking\n\nBuilding and Community Amenities:\n- Swimming Pool\n- Gymnasium\n- Lobby in the Building\n- 24/7 Security\n- Walking distance to Dubai Metro Line\n- Close proximity to restaurants, cafes, and shops\n\nJumeirah Lake Towers (JLT) is one of Dubai’s most popular mixed-use communities, known for its lakeside setting, high-rise towers, and vibrant neighbourhood atmosphere. The community also benefits from excellent connectivity via the Dubai Metro and major road networks, providing convenient access to key areas across the city.\n\nFor more information or to arrange a viewing, please contact our JLT leasing specialist Carlene using the contact details: Muneeka.younus@whiteandcogroup.com",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/aa7c1398-5bb2-474b-81b8-9ca9a7fef995/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/cadb41ce-8b18-4af6-8dcf-b4f3bf7e7ec2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/ab88f4f0-0313-4eca-81cc-8f4454300846/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/e2f090e9-366d-4498-8d74-149875e3566a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/7da35535-9211-42f4-8389-3f64d6159e95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/6e802a70-ed31-4a0f-bbdb-d73db7c6dc5a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/6613c140-7cbf-4e4b-a28e-8a01bec04d86/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/c8cbadbb-8a73-48a8-bc46-97d2a0f0a199/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/87287712-a36b-482e-821a-0df4994a3021/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/BSH4QNFCPGGRT7FZZSX4MZ6QB0/cfbc5af1-0a16-4bbc-8d48-8365d3622442/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "RL-202673",
+    "listed_days_ago": 30,
+    "broker_license": "93998",
+    "agency_license": "923264",
+    "zone_name": "Lake Shore Tower",
+    "dld_permit": "7125503400",
+    "rera_authority": "WHITE AND WHITE REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oay6223gs87cw9dl1qj44i6l4v5vqmpts5efhcdukvoqwmivf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.26,
+    "size_vs_average_pct": -5.39,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

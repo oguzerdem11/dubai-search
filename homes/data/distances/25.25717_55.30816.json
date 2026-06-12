@@ -1,0 +1,18 @@
+{
+  "lat": 25.25717,
+  "lng": 55.30816,
+  "building_name": "Golden Sands 17",
+  "community": "Bur Dubai",
+  "driving_km": 31.51,
+  "driving_min": 28.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 32.4,
+  "walking_min": 431,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 27.0,
+  "marina_driving_min": 24.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 31.2,
+  "marina_walking_min": 415,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

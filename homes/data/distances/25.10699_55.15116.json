@@ -1,0 +1,18 @@
+{
+  "lat": 25.10699,
+  "lng": 55.15116,
+  "building_name": "Direct Access to the Beach |Right Side |Appliances",
+  "community": "Al Basri",
+  "driving_km": 11.45,
+  "driving_min": 15.1,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.46,
+  "walking_min": 86,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.94,
+  "marina_driving_min": 10.5,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 5.26,
+  "marina_walking_min": 70,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

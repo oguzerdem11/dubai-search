@@ -1,0 +1,18 @@
+{
+  "lat": 25.06907,
+  "lng": 55.13441,
+  "building_name": "Marina View - Close to Metro- 0 commission- Limited Time Offer",
+  "community": "Marina Living",
+  "driving_km": 4.06,
+  "driving_min": 7.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.87,
+  "walking_min": 25,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.8,
+  "marina_driving_min": 10.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.33,
+  "marina_walking_min": 18,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

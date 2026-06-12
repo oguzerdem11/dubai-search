@@ -1,0 +1,85 @@
+{
+  "listing_id": "13924656",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-parc-cite-building-13924656.html",
+  "scraped_at": "2026-06-12T05:25:46Z",
+  "building_name": "Parc Cite Building",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Parc Cite Building, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.053199768066406,
+    "lng": 55.20982360839844
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 936,
+  "size_m2": 86.96,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": false,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Salma Faisal ",
+    "agency": "Zephyr vacation Homes Rental L.L.C",
+    "phone": "+971502392010",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Spacious, Modern apartments are perfect for those looking for long stays at an affordable cost. Below are the inclusions:-\n\n*Spacious and furnished apartment.\n* All utilities included (rent, electricity, water, air conditioning etc.)\n* High-speed internet access\n* Free weekly cleaning\n* Fully furnished kitchen.\n* Free Wi-Fi.\n* Free Parking space.\n* Gym Access.\n* Towels/linens are provided.\n* Access to all building/community facilities for -residents such as the pool and the gym.\n* In house maintenance team\n* 24/7 Building security\n\n*  Dubai Autodrome is 10 km from the apartment.\n\n* Mall of the Emirates is 11 km from the property.\n\n* Nearby Hotels : •\tFIVE Jumeirah Village Hotel , Milano by Giovanni Boutique Suites\n\n* Nearby Public Transport :  Al Furjan Metro Station and The Gardens Metro Station on Route 2020 are the nearest Dubai Metro stations for neighbourhood residents\n\n* Nearby Supermarket :\tHoliday Minimar , Bluemart Supermarket , Choithrams, Manhattan Tower\nSpinneys, West Zone Supermarket.\n\n* Nearby Minimarts :  All Day Minimart, Aswaaq Mart and Holiday Minimart.\n\n* Nearby Nurseries :  Kids World Nursery , Little Wonders Nursery , Ladybird Early Learning Centre\n\n* Nearby Schools : JSS International School \n\n* Nearby  Clinics and Hospitals : Karama Medical Centre. Emirates Hospital Day Surgery in Motor City and Mediclinic Park View Hospital on Umm Suqeim Road are a 15-minute drive away.\n\n* Nearby Places : Circle Mall JVC , the Mall of the Emirates.\n\n* Nearby Restaurants : Wide Range JVC,  Socialicious, Defne Turkish Restaurant and Sticky Rice.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JR75QJDH7XP3902AJ8CX6XCE/c52ab760-a087-42be-83c4-edb7950c4b34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JR75QJDH7XP3902AJ8CX6XCE/a2d825a6-c635-4f44-b448-4523818c8d5b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JR75QJDH7XP3902AJ8CX6XCE/09bfff0a-88d3-4bd4-b11f-e904f9c77c04/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JR75QJDH7XP3902AJ8CX6XCE/aa937929-7fcb-49cc-9433-f0bffa5269a6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JR75QJDH7XP3902AJ8CX6XCE/5604c26a-263d-4382-bb62-c0c971ee3346/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1-115",
+    "listed_days_ago": 431,
+    "broker_license": "-",
+    "agency_license": "",
+    "zone_name": "Parc Cite Building",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -91.7,
+    "size_vs_average_pct": 13.87,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

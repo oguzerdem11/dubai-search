@@ -1,0 +1,92 @@
+{
+  "listing_id": "70696746",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-art-18-70696746.html",
+  "scraped_at": "2026-06-12T05:25:52Z",
+  "building_name": "ART 18",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "ART 18, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.17885971069336,
+    "lng": 55.27515411376953
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 808,
+  "size_m2": 75.07,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-31T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": true,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Maryam Achraghi",
+    "agency": "Four Apple Real Estate - JBR",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "French",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Four Apple Real Estate is proud to offer you a 1-bedroom apartment for rent in the fantastically-located Art-18 building, Business Bay.\n\nPrice: AED 85,000 per year\nSize: 808 sqft.\n\nProperty Details:\n•\t1 Bedroom with fitted wardrobes & en-suite bathroom\n•\tBalcony\n•\tClosed Kitchen\n•\t1 Parking Space (covered)\n•\tAvailable and ready-to-move\n\nAbout the area:\nOne of Dubai's central business, commercial, and residential areas, Business Bay is a charming neighbourhood with architecturally-striking buildings, strong transport links, a plethora of world-class amenities and all the attractions of Downtown Dubai at its doorstep. Proximity to nearby business centers such as Dubai Internet City, Dubai Media City, Dubai International Financial Center, and the metro line make it a beloved community for families and professionals alike.\n\nAbout Us:\nFour Apple Real Estate Brokers envisions becoming a leading provider of commercial and residential real estate, especially luxury properties, both in the UAE and across the Middle East.\n\nContact Maryam to schedule a viewing or for further information.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/4cda398a-d709-4a9a-9155-cb1febaae4c7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/34acf46b-7af3-47e3-88b0-f4145976bc0e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/c49f26c8-511c-4206-995b-f433cbf2e88a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/be28789b-88dc-4137-b100-8867c4804518/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/fc89981b-6620-4158-900d-43436e142941/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/b3abbb3f-a8ab-442b-9962-841c2f4a8aa7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/d864c337-e5b4-4908-86f3-cf61f054fcea/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/e32874e8-3dbd-4b99-99af-17a7a09e03b6/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/568d002a-4cfd-4676-9762-93a329fbf674/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/8e1441a9-da16-419b-b265-d1f7d52917ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/W31A6WC5WJD43H5H51N4C1R5RW/0a8bacbf-846b-4324-9705-f8ff1dc0c77f/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "W31A6WC5WJD43H5H51N4C1R5RW",
+    "listed_days_ago": 72,
+    "broker_license": "57111",
+    "agency_license": "866867",
+    "zone_name": "ART 18",
+    "dld_permit": "71263904269",
+    "rera_authority": "FOUR APPLE REAL ESTATE BROKERS L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=do6oqimfef5pb3sfgz0suli88mhnegoq4a91qerzokjgqlfgk"
+  },
+  "market_data": {
+    "price_vs_average_pct": -28.16,
+    "size_vs_average_pct": -11.98,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

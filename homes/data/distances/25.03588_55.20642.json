@@ -1,0 +1,18 @@
+{
+  "lat": 25.03588,
+  "lng": 55.20642,
+  "building_name": "Elite Sports Residence 10 Tower 1",
+  "community": "Dubai Sports City",
+  "driving_km": 11.56,
+  "driving_min": 14.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 487.21,
+  "walking_min": 6695,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.86,
+  "marina_driving_min": 19.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 486.01,
+  "marina_walking_min": 6679,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

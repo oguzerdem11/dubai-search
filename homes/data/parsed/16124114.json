@@ -1,0 +1,89 @@
+{
+  "listing_id": "16124114",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-18-tower-108-16124114.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Tower 108",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 18",
+  "address_full": "Tower 108, District 18, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.0541934967041,
+    "lng": 55.19756317138672
+  },
+  "price_aed_yearly": 73000,
+  "price_aed_monthly": 6083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 942,
+  "size_m2": 87.51,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sitt Naing",
+    "agency": "ROYAL ESTATES L.L.C",
+    "phone": "+971509306682",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Estates  is pleased to present this elegant 1-bedroom apartment  in Tower 108, located in the heart of Jumeirah Village Circle (JVC).\n\nProperty Details:\n1 Bedroom | 2 Bathrooms\n942 sq. ft | High Floor\nBig Balcony\nBuilt-in Wardrobes\nFully Fitted Kitchen\n\nAmenities:\nSwimming Pool - Gym\nBasement Parking\n24/7 Security - CCTV\nHigh-Speed Elevators\nGardens - Kids’ Play Area\n\nPrime Location:\n5 mins to Al Khail Road\n7 mins to Sheikh Mohammed bin Zayed Road\n10 mins to Mall of the Emirates\n15 mins to Dubai Marina, Palm Jumeirah & Downtown\n25 mins to DXB Airport\n\nCONTACT ROYAL ESTATES FOR MORE INFORMATION\n\nTower 108 offers modern living with stylish interiors, functional layouts, and abundant natural light—perfectly combining comfort and convenience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/78258e16-7e8f-480a-adb7-9c1b1f346456/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/ff2afb54-9672-46c3-a553-f451362d24e2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/d1905c0c-80e0-4323-a7ef-6bf48d7248cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/ffbc2209-f29e-4855-9467-4b6b6b0b469c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/3ad81465-6fdc-4f1f-b956-e085ebbdc016/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/0b000b4f-f236-4962-8a37-a0d266a54f21/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/95868bfe-654a-4ece-a471-390ba1eb0272/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/57d2144a-c73e-4b8c-8f38-204349ef7d34/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/c65d73cf-6725-49fc-94bd-160645cbbf41/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/1T765T9DVNQKKQ89VAKEFKHNSR/adb066dd-8ce7-4d19-89c4-56c5c869319a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SIAN-ASJA-TOW-R",
+    "listed_days_ago": 141,
+    "broker_license": "95893",
+    "agency_license": "1293171",
+    "zone_name": "Tower 108",
+    "dld_permit": "7117616164",
+    "rera_authority": "ROYAL ESTATES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=sf9c1zj3akiiffbmt19bv4bu7wc9ajcwp8fhjwraujxgizxgw"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.77,
+    "size_vs_average_pct": 14.6,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

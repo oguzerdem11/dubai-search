@@ -1,0 +1,88 @@
+{
+  "listing_id": "15972974",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-binghatti-phoenix-15972974.html",
+  "scraped_at": "2026-06-12T05:25:49Z",
+  "building_name": "Binghatti Phoenix",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Binghatti Phoenix, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.049514770507812,
+    "lng": 55.2103271484375
+  },
+  "price_aed_yearly": 89999,
+  "price_aed_monthly": 7499.92,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 792,
+  "size_m2": 73.58,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unknown",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-03T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Asbakh Khan",
+    "agency": "Alarfeen Real Estate",
+    "phone": "+971582218239",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Al Arfeen Real Estate is proud to offer you this 1 Bedroom Apartment in Binghatti Phoenix, JVC. \n\nProperty Details:\n\n•\tType: 1 Bedroom\n•\tBathroom: 2\n•\tBuilt-in Wardrobes\n•\tWith Kitchen appliances\n•\tBalcony\n•\tDedicated Parking Space\n\n\nAmenities:\n\n•\tKids Play Area\n•\tGym / Health Club\n•\tSwimming Pool\n•\tBalcony or Terrace\n•\tService Elevators\n•\tReception / Waiting Room\n•\t24/7 Security Staff\n•\tCCTV Surveillance\n•\t24-Hour Concierge\n•\tDouble Glazed Windows\n•\tCentral Air Conditioning\n•\tCentral Heating\n•\tOn-site Maintenance Staff\n\nContact Us: Mr. Asbakh khan Property Consultant\n\nAl Arfeen Real Estate:\n\nA privately-owned real estate company in Dubai certified by RERA. We have an extensive portfolio of residential and commercial and offer a wide range of services to local and foreign investors. We also provide a personalized service tour to our clients and pride ourselves on our industry knowledge, integrity, and professional approach to our real estate services.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/e865b6fd-fc02-4779-ab45-28fb32e4b35d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/b2403598-1a94-4682-a7d0-a72e81349419/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/525a7624-3f8d-4efe-a65d-c9f83163134f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/cb83dcb3-2567-447a-9b36-3305ae0af820/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/2bb21f9a-90e0-4f04-969f-9f31e41e6095/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/bf69fe15-0791-4327-b5f8-ae144e2d2579/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/081PNP3949AK38HHSP865ARHGM/7c37282b-eed5-4f0c-a57a-384cc2cbbd00/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "081PNP3949AK38HHSP865ARHGM",
+    "listed_days_ago": 159,
+    "broker_license": "61823",
+    "agency_license": "1026605",
+    "zone_name": "Binghatti Phoenix",
+    "dld_permit": "71610385824",
+    "rera_authority": "ALARFEEN REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3hc5zss6ach8t77zz96vi1ic4mv4kblxi154ckyxwmcltzluv"
+  },
+  "market_data": {
+    "price_vs_average_pct": 15,
+    "size_vs_average_pct": -4,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

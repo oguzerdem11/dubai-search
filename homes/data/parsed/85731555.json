@@ -1,0 +1,89 @@
+{
+  "listing_id": "85731555",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-10-bloom-towers-bloom-towers-b-85731555.html",
+  "scraped_at": "2026-06-12T05:26:01Z",
+  "building_name": "Bloom Towers B",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "Bloom Towers",
+  "address_full": "Bloom Towers B, Bloom Towers, District 10, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.067068099975586,
+    "lng": 55.20346450805664
+  },
+  "price_aed_yearly": 63888,
+  "price_aed_monthly": 5324.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 768,
+  "size_m2": 71.35,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-06T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Sanket  Katariya",
+    "agency": "GEMZ Properties L.l.c",
+    "phone": "+971557340326",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Gemz Properties Presenting a stylish and well-designed 1-bedroom apartment in Bloom Tower B, located in the heart of Jumeirah Village Circle (JVC), offering a perfect combination of comfort, convenience, and modern lifestyle.\n\nThis apartment features a smart and efficient layout designed for both functionality and aesthetics, with a bright living area that welcomes natural light throughout the day, creating a warm and inviting atmosphere. The bedroom is spacious with built-in wardrobes, while the kitchen comes fully fitted with quality finishes, making it ideal for everyday living. Whether you are a working professional or a couple, this home offers a perfect balance of privacy and open living.\n\nResidents of Bloom Towers enjoy access to premium lifestyle amenities including a fully equipped gym, swimming pool, jogging track, sauna and steam rooms, landscaped gardens, co-working spaces, and dedicated recreational areas. The building also offers 24/7 security, covered parking, and high-speed elevators, ensuring a safe and convenient living experience.\n\nStrategically located in JVC, the property provides easy connectivity to major roads like Al Khail Road and Sheikh Mohammed Bin Zayed Road, allowing quick access to key areas such as Dubai Marina, Downtown Dubai, and Dubai Hills. The community itself is known for its peaceful environment, parks, retail outlets, and family-friendly vibe, making it one of the most in-demand residential areas in Dubai.\n\nThis unit is ideal for tenants looking for a modern, well-maintained apartment in a vibrant yet serene community with excellent value for money.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/c3f62d10-9c8e-4cd2-81ec-1a376e95458d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/73279619-f7da-44ad-9ba0-2be3200b94ad/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/d7debb51-1754-4ae6-90a7-2a9f9d10bb03/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/9d53ecc9-4fac-4097-8372-082c14a2a2d1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/a2fa77dc-3782-4eb7-b97b-5309c5e7cd0d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/65d44025-7cf4-43ca-b53d-e3529da10d42/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/5f9548e6-7901-4a1f-8865-42f038800387/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/7cc144da-c850-4dff-90cb-bb5cf442ef4f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/24CR57GJR2AKT0X39EV3ZHA4MC/be14e29f-ef98-4916-b100-30b62e7d5187/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "SKBLOOMB1BR63K06MAY26",
+    "listed_days_ago": 36,
+    "broker_license": "95294",
+    "agency_license": "1177755",
+    "zone_name": "Bloom Towers B",
+    "dld_permit": "71101921159",
+    "rera_authority": "G E M Z PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=k24gm8azyfjy6diobj4xple8btpw4h28p7lhzmhqyejjppdrh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -18.36,
+    "size_vs_average_pct": -6.91,
+    "area_average_rent": 78259,
+    "area_average_size_sqft": 825
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.26152,
+  "lng": 55.32665,
+  "building_name": "Al Rigga Building",
+  "community": "Deira",
+  "driving_km": 33.53,
+  "driving_min": 30.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 34.56,
+  "walking_min": 460,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 29.02,
+  "marina_driving_min": 26.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 33.36,
+  "marina_walking_min": 444,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

@@ -1,0 +1,91 @@
+{
+  "listing_id": "96122437",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-silicon-oasis-al-khair-building-96122437.html",
+  "scraped_at": "2026-06-12T05:26:12Z",
+  "building_name": "Al Khair Building",
+  "community": "Dubai Silicon Oasis",
+  "sub_area": "Dubai Silicon Oasis",
+  "address_full": "Al Khair Building, Dubai Silicon Oasis, Dubai",
+  "coordinates": {
+    "lat": 25.11600112915039,
+    "lng": 55.377559661865234
+  },
+  "price_aed_yearly": 70000,
+  "price_aed_monthly": 5833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 849,
+  "size_m2": 78.87,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Muhammad Kamran Aziz",
+    "agency": "Dream Oshan Properties",
+    "phone": "+971529588539",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Life in Dubai Silicon Oasis unfolds with remarkable ease in this inviting one-bedroom apartment, perfectly positioned for those who value both practicality and comfort. Offering 849 square feet of versatile living space, this unfurnished unit allows you endless possibilities to craft a home that truly reflects your personality. The floor plan has been thoughtfully designed to maximize comfort and functionality, ensuring a harmonious blend of style and everyday living. Stepping inside, you'll immediately appreciate the generous proportions and natural light that floods through expansive windows and the private balcony—your perfect morning coffee spot or evening retreat. The open-plan living and dining area flows seamlessly into a sleek kitchen, ideal for both daily meals and entertaining guests. The bedroom features built-in wardrobes and a luxurious walk-in closet, while both bathrooms provide contemporary fixtures and ample storage. This layout not only optimizes space but also creates a tranquil environment where daily life feels effortlessly smooth. Beyond the unit itself, Dubai Silicon Oasis is a community thoughtfully designed to enhance your lifestyle. Residents here enjoy access to a serene barbecue area for weekend gatherings, a modern gymnasium to maintain wellness routines, and secure covered parking for complete convenience. Families will appreciate the pet-friendly policies, allowing furry companions to join in the fun. Enhanced security and a grand lobby welcome residents daily, creating a sense of warmth and belonging from the moment you arrive. Living here places you at the heart of a holistic community where work, leisure, and family life seamlessly intersect. Just minutes away lie supermarkets, academic institutions, healthcare base, this apartment provides the perfect canvas to build your Dubai life. Viewing appointments are filling quickly—contact us today to discover the unique potential this space offers.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/711f6dda-5f6b-43d5-9fd7-7d321b71b37e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/4dedcd4e-5cee-4b6a-9616-eace7946ff1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/f93afa9f-8538-4340-8f4b-e1c69febd987/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/d4d94318-2ee7-4171-a0e5-70d891f1b459/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/1a6cac0d-6169-43b1-9541-4f5588ff3efc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/2fdde5e0-0532-4700-9975-7e08d1965656/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/19d4140f-52c1-4a2a-ad14-ac4e807ff6a5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/345ee4bd-9f4e-4aef-b929-795923dc98a3/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/2PZH9QPV1TJVJKS8RV5RBEJ128/ec33f545-7374-473d-9201-d32c03d75694/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "2PZH9QPV1TJVJKS8RV5RBEJ128",
+    "listed_days_ago": 12,
+    "broker_license": "73254",
+    "agency_license": "1088362",
+    "zone_name": "Al Khair Building",
+    "dld_permit": "7145313126",
+    "rera_authority": "DREAM OSHAN PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=p7pdgz6opdf5zbmx6jrlfqh72w27dwkpt5k5nglpnkqguqipb"
+  },
+  "market_data": {
+    "price_vs_average_pct": 4.9,
+    "size_vs_average_pct": 3.66,
+    "area_average_rent": 66728,
+    "area_average_size_sqft": 819
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

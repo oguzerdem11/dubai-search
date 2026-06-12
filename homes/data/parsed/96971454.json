@@ -1,0 +1,86 @@
+{
+  "listing_id": "96971454",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-nobles-tower-96971454.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Nobles Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Nobles Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.184757232666016,
+    "lng": 55.29030990600586
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1258,
+  "size_m2": 116.87,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": false,
+    "central_ac": false,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Adar Bar",
+    "agency": "TRG",
+    "phone": "+971553624822",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Contemporary 2-bedroom apartment available for rent in a sought-after community, offering a practical layout, modern finishes, and comfortable everyday living.\n\nDesigned with both style and functionality in mind, the apartment features a spacious open-plan living and dining area enhanced by floor-to-ceiling windows that allow for plenty of natural light. The living space flows directly onto a private balcony overlooking the community, creating a bright and welcoming atmosphere.\n\nThe kitchen is sleek and efficiently designed, complete with fitted cabinetry, quality countertops, and ample storage space. Both bedrooms are well-sized with built-in wardrobes, providing privacy, comfort, and practicality for residents.\n\nProperty Features\n2 generously sized bedrooms\nOpen-plan living and dining space\nPrivate balcony with community views\nBuilt-in wardrobes in both bedrooms\nModern kitchen with fitted cabinetry\nBright interiors with large windows\nSmart and practical floorplan\nBuilding Amenities\nTemperature-controlled swimming pool\nFully equipped fitness gym\nCovered parking spaces\n24-hour security and CCTV surveillance\nHigh-speed lifts\nRetail shops and convenience stores nearby\n\nLocated within a well-connected neighbourhood, the property provides easy access to major roads, public transportation, schools, supermarkets, cafes, and lifestyle destinations, making it ideal for convenient urban living.\n\nPerfect for professionals, couples, or families looking for a modern home in a vibrant and accessible community.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/ffccd7d4-6294-41d2-a884-0e1c8807ef32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/4dc3e02f-b9b6-4c14-a8a1-1281ffb44457/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/2da7dc98-fd6e-483e-aef3-d5994d29288f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/81281ff5-df27-4ba7-850e-891cb0c4d79f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/6c00bc2f-7925-4573-871a-1212b1f632fe/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/c064b9a2-d9fb-4def-a799-93cbb2fc58db/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/DBWK360KZQTA77HYKX0WRERHFW/5caafe13-94c0-4ad9-885e-790a82c1e401/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1050501771478",
+    "listed_days_ago": 10,
+    "broker_license": "96652",
+    "agency_license": "1593736",
+    "zone_name": "Nobles Tower",
+    "dld_permit": "6512420238",
+    "rera_authority": "T R G REAL ESTATE BROKER L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ek7w020ukf24cavux1lsout5wzdlds8lv0cbkasahwcjyctee"
+  },
+  "market_data": {
+    "price_vs_average_pct": -5.38,
+    "size_vs_average_pct": -7.77,
+    "area_average_rent": 169096,
+    "area_average_size_sqft": 1364
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

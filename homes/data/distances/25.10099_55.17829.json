@@ -1,0 +1,18 @@
+{
+  "lat": 25.10099,
+  "lng": 55.17829,
+  "building_name": "Al Fahad Tower 2",
+  "community": "Barsha Heights (Tecom)",
+  "driving_km": 10.5,
+  "driving_min": 15.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.01,
+  "walking_min": 80,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.85,
+  "marina_driving_min": 12.0,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.16,
+  "marina_walking_min": 82,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

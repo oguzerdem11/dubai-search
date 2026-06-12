@@ -1,0 +1,18 @@
+{
+  "lat": 25.04244,
+  "lng": 55.18706,
+  "building_name": "Bali Residences",
+  "community": "Jumeirah Village Triangle",
+  "driving_km": 7.73,
+  "driving_min": 11.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 7.67,
+  "walking_min": 102,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 10.86,
+  "marina_driving_min": 17.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 9.33,
+  "marina_walking_min": 124,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

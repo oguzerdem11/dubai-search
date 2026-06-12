@@ -1,0 +1,90 @@
+{
+  "listing_id": "91380764",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-land-liwan-celine-by-vision-91380764.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Celine by Vision",
+  "community": "Dubai Land",
+  "sub_area": "Liwan",
+  "address_full": "Celine by Vision, Liwan, Dubai Land, Dubai",
+  "coordinates": {
+    "lat": 25.10373878479004,
+    "lng": 55.37326431274414
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1288,
+  "size_m2": 119.66,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unknown",
+  "payment_cheques": 4,
+  "payment_negotiable": false,
+  "available_from": "2026-05-19T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Rehman Khalid Khalid Mehmood",
+    "agency": "Dream Oshan Properties",
+    "phone": "+971529588539",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "2 Bedroom Apartment for Rent | Celine by Vision | Liwan\nExperience modern urban living in this spacious 2-bedroom apartment located in the well-maintained Celine by Vision, Liwan. Designed with comfort and functionality in mind, this unit offers generous space, quality finishes, and a family-friendly environment in a growing residential community.\nRent Details\nAnnual Rent: AED 110,000 (4 payments)\nOne Payment: AED 105,000\nSize: 1,288 Sq. Ft.\nType: 2 Bedroom Apartment\nStatus: Ready to Move In\nProperty Features\nBright and spacious living & dining area\nWell-designed layout with efficient space usage\nComfortable bedrooms with built-in storage space\nModern bathrooms with quality fittings\nBalcony (subject to unit layout)\nHigh-quality finishing throughout\nBuilding Amenities\n24/7 Security & CCTV Surveillance\nCovered Parking\nHigh-Speed Elevators\nWell-Maintained Common Areas\nFamily-Friendly Environment\nProfessional Building Management\nLocation Highlights - Liwan\nPrime residential community in Dubailand\nEasy access to Sheikh Mohammed Bin Zayed Road & Al\nAin Road\nClose to supermarkets, cafes, and daily conveniences Nearby schools and family facilities\nPeaceful yet well-connected neighborhood\nIdeal For Perfect for families looking for a spacious, modern apartment in a calm and accessible community with excellent value for money.\nContact Call / WhatsApp now to arrange a viewing and secure this unit.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/cad7742a-d8b7-43cb-a268-c1944e6c8be4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/d18af7c3-e323-4a4e-8c40-f67825402968/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/a2ca1704-1577-4f77-8a30-08c984490265/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/3736366d-5fe7-48af-b0c4-f834faca88cf/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/ad97bf45-073b-48e1-b34e-90e813730e93/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/90a2e9f7-ceaa-4b82-8a1b-998464e10e06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/3a886ae9-ec25-4105-8eb1-0ebdfde4e103/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/80PXVF29XKQ87027FXE1RN32N8/3a093dca-6bb9-4e5d-92c6-f3eb6c58d683/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "80PXVF29XKQ87027FXE1RN32N8",
+    "listed_days_ago": 23,
+    "broker_license": "73397",
+    "agency_license": "1088362",
+    "zone_name": "Celine by Vision",
+    "dld_permit": "71682557471",
+    "rera_authority": "DREAM OSHAN PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=tf13l657cigsbc7d16zihx9ng0s8zf9cn1ryztcloeockqnju"
+  },
+  "market_data": {
+    "price_vs_average_pct": 36.2,
+    "size_vs_average_pct": 9.62,
+    "area_average_rent": 80766,
+    "area_average_size_sqft": 1175
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

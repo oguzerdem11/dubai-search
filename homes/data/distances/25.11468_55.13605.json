@@ -1,0 +1,18 @@
+{
+  "lat": 25.11468,
+  "lng": 55.13605,
+  "building_name": "Vacant | Fully Furnished | Great Views",
+  "community": "Marina Residences 3",
+  "driving_km": 11.56,
+  "driving_min": 14.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.36,
+  "walking_min": 112,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.05,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.16,
+  "marina_walking_min": 96,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

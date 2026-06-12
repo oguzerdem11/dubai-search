@@ -1,0 +1,18 @@
+{
+  "lat": 25.11582,
+  "lng": 55.14267,
+  "building_name": "1 Bedroom | Sea And Burj Al Arab View | Low Floor",
+  "community": "Tanzanite",
+  "driving_km": 12.51,
+  "driving_min": 17.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.25,
+  "walking_min": 110,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 8.0,
+  "marina_driving_min": 12.7,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.05,
+  "marina_walking_min": 94,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

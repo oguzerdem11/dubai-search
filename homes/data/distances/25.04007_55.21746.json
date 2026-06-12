@@ -1,0 +1,18 @@
+{
+  "lat": 25.04007,
+  "lng": 55.21746,
+  "building_name": "Amal Tower",
+  "community": "Dubai Sports City",
+  "driving_km": 15.58,
+  "driving_min": 17.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.81,
+  "walking_min": 6677,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 15.62,
+  "marina_driving_min": 18.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.61,
+  "marina_walking_min": 6661,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

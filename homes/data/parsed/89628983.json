@@ -1,0 +1,87 @@
+{
+  "listing_id": "89628983",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-zada-tower-89628983.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Zada Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Zada Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18448829650879,
+    "lng": 55.261653900146484
+  },
+  "price_aed_yearly": 69000,
+  "price_aed_monthly": 5750.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 471,
+  "size_m2": 43.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Shahpour",
+    "agency": "DAY TO DAY PROPERTIES L.L.C",
+    "phone": "+97143205200",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Persian/Farsi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Nestled in the heart of Dubai, this inviting one-bedroom apartment in Zada Tower offers more than just a home—it’s a gateway to a lifestyle defined by comfort, convenience, and modern city living. Spanning 471 sqft, the apartment is thoughtfully designed to maximize space and functionality, making every corner practical yet comfortable.\n\nThe open-plan living and dining area connects seamlessly to a well-appointed kitchen, creating an ideal setting for both daily living and entertaining. Large windows fill the space with natural light, while the private balcony provides a peaceful retreat for morning coffee or quiet evenings overlooking the city.\n\nThe bedroom is a calm sanctuary with built-in wardrobes offering ample storage, complemented by a sleek, modern bathroom that completes the efficient layout.\n\nResidents of Zada Tower enjoy premium amenities including a swimming pool, fully equipped gym, BBQ area, children’s play area, and 24/7 security with concierge service. Covered parking adds everyday convenience, while select views of iconic Dubai landmarks enhance the living experience.\n\nLocated in Business Bay, the tower places you close to waterfront promenades, restaurants, cafés, and vibrant nightlife. Essential services such as supermarkets, schools, and healthcare facilities are all within easy reach. With direct access to Sheikh Zayed Road and Business Bay Metro Station, connectivity across Dubai is effortless.\n\nAvailable at 69,000 AED per year, this apartment presents an excellent opportunity to experience one of Dubai’s most dynamic neighborhoods. Combining modern design, lifestyle amenities, and a prime location, it is more than a residence—it is a complete urban living experience.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/41071913-cd80-4a36-88b0-cbc00dba2d7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/9093a6b6-1b8a-4ab2-89e1-2c22330b3186/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/49aee81c-fb0f-48b8-a6c1-6f8299d3593d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/1657bd98-54d3-4fa2-b36b-f390ec675818/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/652d2e3b-bfdc-47a6-8933-6e37b1937bd1/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/59230eb9-8628-4a59-ae95-3c67b1989edd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MN5H7G7K527AX22W3TEC8TDWKC/6041a9d4-3ac6-4040-a5f0-f510992462a4/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MN5H7G7K527AX22W3TEC8TDWKC",
+    "listed_days_ago": 27,
+    "broker_license": "92703",
+    "agency_license": "601403",
+    "zone_name": "Zada Tower",
+    "dld_permit": "71249161594",
+    "rera_authority": "DAY TO DAY PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=oobnipnryfp1xa7x4ftjk4iasb1c8qmx4i0ndrjwatzjvidyh"
+  },
+  "market_data": {
+    "price_vs_average_pct": -41.68,
+    "size_vs_average_pct": -48.69,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

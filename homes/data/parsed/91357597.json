@@ -1,0 +1,88 @@
+{
+  "listing_id": "91357597",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-murjan-murjan-2-91357597.html",
+  "scraped_at": "2026-06-12T05:26:07Z",
+  "building_name": "Murjan 2",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Murjan",
+  "address_full": "Murjan 2, Murjan, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.081954956054688,
+    "lng": 55.13886260986328
+  },
+  "price_aed_yearly": 130000,
+  "price_aed_monthly": 10833.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1108,
+  "size_m2": 102.94,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-17T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdullah Sheikh",
+    "agency": "JET HORIZON PROPERTIES L.L.C",
+    "phone": "+971566495055",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Jet Horizon Properties presents this vibrant waterfront lifestyle in the heart of Dubai’s with this spacious 1-bedroom apartment in Murjan 2, located within the prestigious Jumeirah Beach Residence community. Designed for comfort and convenience, this apartment features a generously sized hall, bright interiors, and a functional layout perfect for modern living.\n\nThe apartment offers a welcoming atmosphere with large living spaces, ideal for relaxing, entertaining guests, or working comfortably from home. Situated in one of Dubai’s most sought-after beachfront destinations, residents can enjoy direct access to The Walk, the beach, restaurants, cafes, and premium lifestyle attractions.\n\nProperty Features:\n* Spacious 1 Bedroom\n* Huge Hall & Living Area\n* Bright and Airy Layout\n* Built-in Wardrobes\n* Modern Kitchen\n* Balcony with Community Views\n* Well-Maintained Apartment\n* Covered Parking\n\nBuilding & Community Amenities:\n* Swimming Pool\n* Fully Equipped Gym\n* 24/7 Security & Concierge\n* Walking Distance to JBR Beach\n* Easy Access to Dubai Marina & Sheikh Zayed Road\n* Surrounded by Restaurants, Cafes & Retail Shops\n\nPerfect for individuals or couples seeking spacious beachfront living in a prime Dubai location with excellent connectivity and lifestyle convenience.\nContact Jet Horizon Properties for viewing!",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/49fe84b9-5c2d-4669-84a2-d515c4f77810/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/5fe883f2-7af3-4696-8d34-45e23659a132/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/a9c4be75-d332-48ad-9e5c-2f30bbeabbb7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/3f73e016-eb4d-4ba5-9b63-fd3f842e38bd/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/dff668d6-42f8-438b-ab00-e0101588563d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/d8dba74e-f667-42d8-86ca-b7af9fb4ec95/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/c801c72f-6010-494a-96d4-48ba39d9c092/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/18B6EG2KKQS3GAXA6S6R4S33AG/cfb31e6e-c526-4e7c-97e5-c57eac32d0a7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "1044901709507",
+    "listed_days_ago": 23,
+    "broker_license": "96608",
+    "agency_license": "1534606",
+    "zone_name": "Murjan 2",
+    "dld_permit": "7116096200",
+    "rera_authority": "JET HORIZON PROPERTIES L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=df5vc6ktn3dk2azfadkut3nleqrgjafkncc8qvzkzpyyavbzp"
+  },
+  "market_data": {
+    "price_vs_average_pct": -9.59,
+    "size_vs_average_pct": -3.48,
+    "area_average_rent": 143796,
+    "area_average_size_sqft": 1148
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "80285022",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-princess-tower-80285022.html",
+  "scraped_at": "2026-06-12T05:25:58Z",
+  "building_name": "Princess Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Princess Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.08863067626953,
+    "lng": 55.148170471191406
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 923,
+  "size_m2": 85.75,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-23T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anjelo Wilfred",
+    "agency": "Royal Manor Real Estate Broker",
+    "phone": "+971585244900",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Royal manor Real Estate LLC proudly presents this Fully furnished 1 Bedroom Apartment in Princess Tower, Dubai Marina.\n\n\nPROPERTY SNAPSHOT:\n\n1 Bedrooms\n1 Bathroom\nFully furnished\nUpgraded\nBalcony with View\nVacant and Ready to Move In\n\n\nFACILITIES AND AMENITIES:\n\nRooftop Infinity Pool and Multiple Swimming Pools\nFully Equipped Gymnasium\nChildren’s Play Areas\nGames and Leisure Area\n24-Hour Security and CCTV Monitoring\nConcierge and Valet Services\nHigh-Speed Elevators\nCovered Parking and Visitor Parking\nGround-Floor Retail and Dining Outlets\n\n\nPROJECT HIGHLIGHTS:\n\nPrincess Tower is a 101-storey residential building in Dubai Marina, Dubai. The project was developed by Tameer Holdings. Construction began in December 2006 and was completed by February 2013. The development contains a total of 763 units. Princess Tower comprises a mix of one- , two- and three-bedroom apartments as well as penthouses and duplexes. The master developer is Emaar Properties.\n\nDubai Marina is a popular, modern, waterfront district known for its man-made canal, high-rise buildings, and luxury lifestyle. It features a vibrant mix of residential towers, dining, entertainment, and shopping, centered around a 3km man-made canal along the Arabian Gulf shoreline. The area is a sought-after destination for both residents and tourists due to its amenities, scenic views, and proximity to other key Dubai locations like Jumeirah Beach Residence (JBR) and Dubai Media City.\n\n\nFor more information, Contact us:\nRoyal Manor Real Estate LLC",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/1f9bf2c3-9f75-48a2-b66c-1f02de4ce105/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/08997746-ebf0-450e-b81f-cd480150d567/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/afde835b-46c9-42b8-a1ae-eaf45f265274/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/40f024aa-274d-48a3-8468-785c2ebc7b2d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/864f1c09-f19f-4ca9-8643-e9c58d27ba44/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/71672aa2-5477-4128-82e4-5f9fc3d3a7c9/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/A3Y0PCB0KYXS5M5H741QBSM6C0/7e35d008-4a90-43d4-a985-8761538cce87/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "A3Y0PCB0KYXS5M5H741QBSM6C0",
+    "listed_days_ago": 49,
+    "broker_license": "95736",
+    "agency_license": "1070176",
+    "zone_name": "Princess Tower",
+    "dld_permit": "7146017110",
+    "rera_authority": "ROYAL MANOR REAL ESTATE BROKER",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=isawqd0ek9tr2trn74xi0gtahokp1qxo0dczqcamizbadhnel"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": 7.83,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

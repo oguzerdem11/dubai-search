@@ -1,0 +1,18 @@
+{
+  "lat": 25.03096,
+  "lng": 55.19384,
+  "building_name": "Viera Residences",
+  "community": "Dubai Production City (IMPZ)",
+  "driving_km": 13.29,
+  "driving_min": 16.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 489.36,
+  "walking_min": 6724,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 17.6,
+  "marina_driving_min": 21.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 488.16,
+  "marina_walking_min": 6708,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

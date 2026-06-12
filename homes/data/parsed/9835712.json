@@ -1,0 +1,83 @@
+{
+  "listing_id": "9835712",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-village-circle-district-13-penrose-place-9835712.html",
+  "scraped_at": "2026-06-12T05:26:16Z",
+  "building_name": "Penrose Place",
+  "community": "Jumeirah Village Circle",
+  "sub_area": "District 13",
+  "address_full": "Penrose Place, District 13, Jumeirah Village Circle, Dubai",
+  "coordinates": {
+    "lat": 25.05219078063965,
+    "lng": 55.21171188354492
+  },
+  "price_aed_yearly": 93600,
+  "price_aed_monthly": 7800,
+  "price_period": "monthly",
+  "price_unknown": false,
+  "size_sqft": 950,
+  "size_m2": 88.26,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": 12,
+  "payment_negotiable": false,
+  "available_from": null,
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Enda Fu",
+    "agency": "MIE Holiday Homes Rental",
+    "phone": "+971522069588",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Located in Jumeirah Village Circle (JVC), 25 mins away from Dubai International airport and 15 mins away from Dubai Downtown, as one of most popular urban stay location in Dubai, Penrose Place apartment is a perfect choice for holiday and business travelers or residential individual and family.  our property features  new and fully furnished rooms with spacious and wide-viewed balcony while housekeeping services are available. \nRates\nThe above unit rates are quoted on a per room per month basis and include all service charges and 5% VAT as well as Tourism Dirham. Any cards payment will be charged 3.5% transaction fee additionally.\n\nSecurity Deposit\nTenants shall pay the property a refundable security deposit in a sum of AED2000.00 for studio/AED2500 for one bedroom/AED5000.00 for two bedrooms at the time of check-in. The deposit shall be refunded to tenants at the time of check-out which has deducted any amount necessary for damaged amenities or unpaid rent.\n\nServices Included\n1)\tComplimentary WIFI and parking lot.\n2)\tRoom cleaning services twice a week.\n3)\tRoom linens and slippers replacement once a week.\n4)\tFree access to fitness center with fully equipped gymnasium and outdoor swimming pool.  \n\nElectricity &amp; Water\nAll bills included.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/ed7a04df-3dac-4e35-9044-51354bb1787a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/123be0b1-0b10-445c-837d-73bf99457154/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/2ab49852-7b07-46c3-b68b-5c9bbf06c8e7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/3d142da5-84f3-4cb9-9a5d-3165511b0479/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/b9344296-0142-4b10-96b9-f44b9e46a088/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JS3XM4277QES71MKW8B30KJN/ddbf9a4d-f6fa-41c6-9730-eb6d1b0cf34a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "MIE-JVC-002",
+    "listed_days_ago": 1102,
+    "broker_license": "962284",
+    "agency_license": "",
+    "zone_name": "Penrose Place",
+    "dld_permit": null,
+    "rera_authority": "",
+    "permit_validation_url": ""
+  },
+  "market_data": {
+    "price_vs_average_pct": -90.04,
+    "size_vs_average_pct": 15.57,
+    "area_average_rent": 78304,
+    "area_average_size_sqft": 822
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "lat": 25.01441,
+  "lng": 55.25043,
+  "building_name": "Golf Promenade 3A",
+  "community": "Damac Hills",
+  "driving_km": 18.26,
+  "driving_min": 19.8,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 485.27,
+  "walking_min": 6669,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 18.3,
+  "marina_driving_min": 21.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 484.07,
+  "marina_walking_min": 6653,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

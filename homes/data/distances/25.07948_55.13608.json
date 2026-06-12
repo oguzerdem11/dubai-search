@@ -1,0 +1,18 @@
+{
+  "lat": 25.07948,
+  "lng": 55.13608,
+  "building_name": "Exclusive | Upgraded | Sea and Dubai Eye View",
+  "community": "Al Fattan Marine Tower",
+  "driving_km": 5.77,
+  "driving_min": 8.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.61,
+  "walking_min": 35,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.49,
+  "marina_driving_min": 9.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.32,
+  "marina_walking_min": 18,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

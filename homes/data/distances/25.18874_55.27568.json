@@ -1,0 +1,18 @@
+{
+  "lat": 25.18874,
+  "lng": 55.27568,
+  "building_name": "Miska 5",
+  "community": "Downtown Dubai",
+  "driving_km": 25.91,
+  "driving_min": 26.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.35,
+  "walking_min": 324,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.4,
+  "marina_driving_min": 21.9,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.15,
+  "marina_walking_min": 308,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

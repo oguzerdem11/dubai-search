@@ -1,0 +1,18 @@
+{
+  "lat": 25.08033,
+  "lng": 55.13822,
+  "building_name": "Sadaf 1",
+  "community": "Jumeirah Beach Residence",
+  "driving_km": 5.68,
+  "driving_min": 8.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 2.73,
+  "walking_min": 36,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.41,
+  "marina_driving_min": 9.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 0.97,
+  "marina_walking_min": 13,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

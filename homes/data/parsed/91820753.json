@@ -1,0 +1,86 @@
+{
+  "listing_id": "91820753",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-n-lake-point-tower-91820753.html",
+  "scraped_at": "2026-06-12T05:26:08Z",
+  "building_name": "Lake Point Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster N",
+  "address_full": "Lake Point Tower, JLT Cluster N, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.06330108642578,
+    "lng": 55.13772964477539
+  },
+  "price_aed_yearly": 69999,
+  "price_aed_monthly": 5833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 901,
+  "size_m2": 83.71,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-20T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hala Hallak",
+    "agency": "PROMARK REAL ESTATE L.L.C",
+    "phone": "+971588201097",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "ProMark Real Estate is pleased to offer you this wonderful one bedroom for rent at Lake Point, JLT\n\nLocation:\n- 11 mins to Marina Walk\n- 15 mins to Mall of The Emirates\n- 20 mins to Burj Al Arab\n- 25 mins to Downtown\n\nUnit Details:\n- one bedroom\n- Two bathrooms\n- Size 901 sqft\n\n\nRental Details:\n- AED 69,999\n- 5% Security Deposit\n\n\nLake Point Tower is a 45-storey residential building in JLT Cluster N, Dubai. Developed by GGICO, it offers mainly 1-, 2-, and 3-bedroom apartments, many with lake and skyline views. The tower is popular for its larger layouts compared with newer JLT buildings.\n\nResidents have access to amenities including a swimming pool, gym, sauna, jacuzzi, children’s play area, covered parking, and 24/7 security. Its location also gives quick access to Sheikh Zayed Road and the DMCC Metro station, making it convenient for commuting to Dubai Marina, Media City, and Downtown Dubai.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/0503b103-f016-4359-b925-1e68eedfd363/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/f4c3717c-34ec-4f50-b3e8-ff1010308e48/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/1c676fce-4660-4154-851b-84fdcdb9db52/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/749817f9-d32a-4298-adbe-0d63c1253e1f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/f55a8413-f6c2-433c-871e-343c736c045b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/9F60MSJ6Z359Z866QS4PQS0CX4/1993834d-1bbe-4f78-a4cf-496b028a2e02/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "9F60MSJ6Z359Z866QS4PQS0CX4",
+    "listed_days_ago": 22,
+    "broker_license": "60065",
+    "agency_license": "1326044",
+    "zone_name": "Lake Point Tower",
+    "dld_permit": "7123737800",
+    "rera_authority": "PROMARK REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=a939eg4cfuqrfytxmfpywyhi8qgiusrjel09mmeifgjradrck"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.89,
+    "size_vs_average_pct": 4.65,
+    "area_average_rent": 105878,
+    "area_average_size_sqft": 861
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

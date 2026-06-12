@@ -1,0 +1,85 @@
+{
+  "listing_id": "90909426",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-business-bay-merano-tower-90909426.html",
+  "scraped_at": "2026-06-12T05:26:06Z",
+  "building_name": "Merano Tower",
+  "community": "Business Bay",
+  "sub_area": "Business Bay",
+  "address_full": "Merano Tower, Business Bay, Dubai",
+  "coordinates": {
+    "lat": 25.18488311767578,
+    "lng": 55.26056671142578
+  },
+  "price_aed_yearly": 78000,
+  "price_aed_monthly": 6500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 644,
+  "size_m2": 59.83,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Aqsa Rani",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Royal Place Real Estate is proud to offer this bright 1 Bedroom apartment for Rent in Merano Tower.\n\n\n\nApartment Features..\n\n\n\n-1 Bedroom Apartment\n\n-Fully equipped kitchen.\n\n-Spacious balconies with city or canal views\n\n-Large double-glazed windows for ample natural light\n\n-Premium fittings in bathrooms and kitchens\n\n-Built-in Wardrobes\n\n-Balcony offering cityscape views\n\n-Central Air Conditioning\n\n-Pet Friendly / Pets allowed\n\n\n\nAmenities\n\n\n\n-Temperature-controlled swimming pool\n\n-State-of-the-art gymnasium\n\n-Sauna and steam rooms\n\n-High-speed elevators\n\n-Covered parking spaces\n\n-Elegant lobby with reception desk\n\n-Basement parking\n\n-24-hour Security / CCTV\n\n-High-speed elevators\n\n\n\nLocation & Accessibility\n\n\n\n-Dubai Mall: Approximately 9 minutes by car\n\n-Burj Khalifa: Approximately 12 minutes by car\n\n-Habtoor City\n\n-JW Marriot\n\n-Near Business Bay Metro Station:\n\n-The area is well-connected via Sheikh Zayed Road and offers easy access to public transportation, including metro, buses, and taxis.\n\n\n\nMerano Tower is a 29-storey residential building in Business Bay. It was developed by DAMAC Properties. The skyscraper features a paradigm of urban design and architecture. It allows its residents to enjoy mesmerizing views of the bustling city and the sky reaching skyscrapers of Downtown Dubai. The apartments in Merano Tower are suitable for everyone as it includes studio units and 1, 2 and 3-bedroom units. The tower also offers an abundance of facilities to its residents with ample parking spaces, a high-end lobby, high-tech security system, a swimming pool and a gymnasium,",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/MD37ZBHNN4V6CYDBH5HJM8CE5M/979cbeb9-c9c3-4559-b875-e869fb57ac69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MD37ZBHNN4V6CYDBH5HJM8CE5M/7a302a11-55e1-4c4d-8811-e0c5a566b03c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MD37ZBHNN4V6CYDBH5HJM8CE5M/31fa63b1-9951-432d-b502-608b3595cd7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MD37ZBHNN4V6CYDBH5HJM8CE5M/7ec0ec1c-5a60-4b4c-9593-0ef76ec10976/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/MD37ZBHNN4V6CYDBH5HJM8CE5M/10012146-9aa9-410d-8d57-ba788b3d58ca/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "AR-09-MERANO",
+    "listed_days_ago": 24,
+    "broker_license": "86055",
+    "agency_license": "1085801",
+    "zone_name": "Merano Tower",
+    "dld_permit": "7125282137",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xypo3tksmr5m8j5yab2e8cuf1bs8ag6lzqthvwtgbrbiqbjtu"
+  },
+  "market_data": {
+    "price_vs_average_pct": -34.08,
+    "size_vs_average_pct": -29.85,
+    "area_average_rent": 118320,
+    "area_average_size_sqft": 918
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

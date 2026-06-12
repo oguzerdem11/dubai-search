@@ -1,0 +1,90 @@
+{
+  "listing_id": "83238940",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-downtown-dubai-burj-views-burj-views-c-83238940.html",
+  "scraped_at": "2026-06-12T05:25:59Z",
+  "building_name": "Burj Views C",
+  "community": "Downtown Dubai",
+  "sub_area": "Burj Views",
+  "address_full": "Burj Views C, Burj Views, Downtown Dubai, Dubai",
+  "coordinates": {
+    "lat": 25.190874099731445,
+    "lng": 55.28166580200195
+  },
+  "price_aed_yearly": 129999,
+  "price_aed_monthly": 10833.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1348,
+  "size_m2": 125.23,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-30T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Zakki Khan",
+    "agency": "Ardy Real Estate Brokerage",
+    "phone": "+971502159068",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Ardy Real Estate is pleased to present this Two-bedroom unit in Burj views c located in downtown\n\nProperty Details:\n- Two Bedrooms\n- Two Balconies\n- Size: 1,348 Sq. Ft.\n- Underground Parking\n- Ready to Move-in\n-Three Pools\n-2 Spacious Gym\n-Supermarket , Pharmacy , coffee shops ,restaurants, gym under the building\n\n\nKey Features:\n- kitchen\n- Prime location\n- Spacious balcony overlooking The downtown area\n\n\nAmenities:\n- 24/7 concierge and security services\n- Landscaped courtyards and family BBQ areas\n- Infinity swimming pool and fully-equipped gym\n- Children’s play zones and dedicated recreation spaces",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/046c5158-e060-44b5-93bc-1b9878a72e16/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/2cd4111b-78df-4be6-ad95-7d9525e7db06/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/ab336945-adca-460c-bfb9-94ea3698e1aa/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/41924f28-56f8-426b-962d-d5b3e0541171/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/e55d1385-7b70-4ba4-be1d-1adc16a2a646/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/278b5878-b30e-4f97-b4b3-6f94f15722b4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/eda69131-9e5b-4dbb-a1cd-c93859bd388b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/d414ff5d-c63d-4377-8d2c-8e14438776e4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/091b9074-80e2-423e-9dc5-3b5010770007/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/8H2962ZBY6ECRE9JA72605YV38/c5a92d57-8f41-4f2d-9b5e-440e1a8db4d7/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "Burjview",
+    "listed_days_ago": 42,
+    "broker_license": "79612",
+    "agency_license": "932818",
+    "zone_name": "Burj Views C",
+    "dld_permit": "7120508100",
+    "rera_authority": "ARDY REAL ESTATE BROKERAGE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=kbmftmzp7484d5gvxedlyy5xdulaf6n9t9jynzeoatghowqxd"
+  },
+  "market_data": {
+    "price_vs_average_pct": -43.91,
+    "size_vs_average_pct": -6.91,
+    "area_average_rent": 231763,
+    "area_average_size_sqft": 1448
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

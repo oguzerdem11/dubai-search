@@ -1,0 +1,18 @@
+{
+  "lat": 25.18524,
+  "lng": 55.29287,
+  "building_name": "Regalia By Deyaar",
+  "community": "Business Bay",
+  "driving_km": 27.21,
+  "driving_min": 26.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 26.26,
+  "walking_min": 349,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 22.7,
+  "marina_driving_min": 22.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 25.06,
+  "marina_walking_min": 333,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

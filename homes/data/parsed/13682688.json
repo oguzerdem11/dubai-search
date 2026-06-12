@@ -1,0 +1,91 @@
+{
+  "listing_id": "13682688",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-j-bonnington-tower-13682688.html",
+  "scraped_at": "2026-06-12T05:25:46Z",
+  "building_name": "Bonnington Tower",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster J",
+  "address_full": "Bonnington Tower, JLT Cluster J, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.067426681518555,
+    "lng": 55.142086029052734
+  },
+  "price_aed_yearly": 150000,
+  "price_aed_monthly": 12500.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 982,
+  "size_m2": 91.23,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2025-10-15T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Anila Rehman",
+    "agency": "Reliable Home Properties",
+    "phone": "+971561883983",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Reliable Home Properties pleased to present this full furnished 2 BR Apartment in Bonnington Tower in JLT.\n\n- Fully Furnished\n- Size 982.75 Sqf\n- Close To Metro\n- With Balcony \n- Roof Top Pool\n- Easy Access to Sheikh Zayed Road\n\nBuilding facilities:\nState-of- the-art gym featuring the latest equipment a swimming pool. Good location! High quality built and very cleans building! Separate kitchen equipped with qualitative appliances. In each room bathroom in the hall way guest washroom. Jumeriah Lake Tower is an artificial lake city. This area has quickly become one of the most sought after residential and tourist address with a large selection of five-star resorts, restaurants and coffee shops, retail and malls and all with easy access to the main highways of Dubai. \nReliable Home Properties is one of the leading real estate company operating in all areas of Dubai\n\nFOR VIEWING AND MORE INFORMATION, Contact Miss. Anila Rehman",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/c25fada0-aa92-4d74-90b4-1597fa3f306b-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/db1ee672-1661-4253-ab5b-32642d49dbdd-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/9ea7a3f2-aa7a-4067-b149-b3d93bfbedbb-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/527e0553-2635-4106-a9c3-1ebd714e367c-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/f68f2529-7649-4d98-9b28-5ad1914d97ed-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/9833ffe6-c629-4788-866b-f075bbe58795-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/ea91961b-eb7a-4515-9da5-bcad770dc54c-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/9a857d1a-e5a3-48d7-961c-3aaafb7e62f8-watermarked/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/01JPJ011RCG4NCRNQWJG2ZG0YT/579316e4-2fcf-4dc6-baba-0ca61a65a814-watermarked/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "fazalre-13060301",
+    "listed_days_ago": 465,
+    "broker_license": "53887",
+    "agency_license": "978595",
+    "zone_name": "Bonnington Tower",
+    "dld_permit": "7123926500",
+    "rera_authority": "RELIABLE HOME PROPERTIES",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=0kat44ojsdb0czfhjjzqiaekhyloig8hh38envppwcixwnicz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.81,
+    "size_vs_average_pct": -28.43,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

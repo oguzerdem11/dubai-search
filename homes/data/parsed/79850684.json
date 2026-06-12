@@ -1,0 +1,92 @@
+{
+  "listing_id": "79850684",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-town-square-the-regent-79850684.html",
+  "scraped_at": "2026-06-12T05:25:57Z",
+  "building_name": "The Regent",
+  "community": "Town Square",
+  "sub_area": "Town Square",
+  "address_full": "The Regent, Town Square, Dubai",
+  "coordinates": {
+    "lat": 25.000545501708984,
+    "lng": 55.292198181152344
+  },
+  "price_aed_yearly": 65000,
+  "price_aed_monthly": 5416.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 629,
+  "size_m2": 58.44,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-01-28T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Syed Suhail Ali",
+    "agency": "PROFOUND REALTORS REAL ESTATE",
+    "phone": "+971545674669",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "This unfurnished 1-bedroom apartment is located in The Regent, a well-maintained residential building in Al Yelayiss 2, offering a comfortable and practical living space ideal for individuals or couples.\n\nThe apartment features a functional layout with a spacious bedroom, a bright living and dining area, and well-finished interiors. Being unfurnished, it allows tenants the flexibility to personalize the space according to their preferences.\n\nProperty Highlights:\n\n- Unfurnished 1-bedroom apartment\n\n- Spacious bedroom with built-in storage\n\n- Bright living and dining area\n\n- Well-planned and practical layout\n\n- Modern residential building\n\nLocation Highlights:\n\n- Located in The Regent, Al Yelayiss 2\n\n- Easy access to major roads and highways\n\n- Close to schools, supermarkets, and retail outlets\n\n- Quiet and family-friendly community\n\n- Convenient connectivity to key areas of the city\n\nThis apartment presents an excellent opportunity to live in a well-connected and peaceful community. For more information or to arrange a viewing, please get in touch today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/07c0ca0a-4063-42f9-ab4b-6d8452f92092/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/3e5725cf-734c-48f7-a826-f29d66492c7e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/c835c651-a3b9-446d-9c28-37035bf7b59f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/d8ac8960-3ef6-4d0d-baf9-b4f15ea9669f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/8a0f7c87-74e3-4da6-8a13-c1bd266ccad4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/d87ee9e7-7f5a-40c4-ab89-f0c2362bdd13/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/b3e2b42a-035b-4d9f-a76c-9fdb024da4a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/01d0cdce-186c-47b4-a2c6-ad303a596081/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/f018f6b5-e4a6-47d3-ba82-93e566479b76/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/8b5b1d6e-3d51-4b7e-9979-4f128708f213/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/556A12VY9NYKMEPHPS0WG1NY88/23ac26a7-0701-4b4d-b54d-48b6efe40a4d/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "556A12VY9NYKMEPHPS0WG1NY88",
+    "listed_days_ago": 50,
+    "broker_license": "92553",
+    "agency_license": "1085794",
+    "zone_name": "The Regent",
+    "dld_permit": "71493204887",
+    "rera_authority": "PROFOUND REALTORS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=xn7ni16sktv5pt39gai5v7cwkmaf0sop00v0mvcurhhidmgot"
+  },
+  "market_data": {
+    "price_vs_average_pct": -3.97,
+    "size_vs_average_pct": -2.78,
+    "area_average_rent": 67690,
+    "area_average_size_sqft": 647
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

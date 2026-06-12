@@ -1,0 +1,18 @@
+{
+  "lat": 25.18189,
+  "lng": 55.27962,
+  "building_name": "Fairview Tower | Spacious layout | Prime Business Bay location",
+  "community": "Fairview Residency",
+  "driving_km": 25.51,
+  "driving_min": 25.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.1,
+  "walking_min": 320,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.0,
+  "marina_driving_min": 21.2,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.9,
+  "marina_walking_min": 304,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

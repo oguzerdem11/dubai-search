@@ -1,0 +1,18 @@
+{
+  "lat": 25.06574,
+  "lng": 55.13745,
+  "building_name": "New Dubai Gate 2",
+  "community": "Jumeirah Lake Towers",
+  "driving_km": 3.88,
+  "driving_min": 6.7,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 1.18,
+  "walking_min": 16,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 6.46,
+  "marina_driving_min": 10.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.95,
+  "marina_walking_min": 26,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

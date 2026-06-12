@@ -1,0 +1,89 @@
+{
+  "listing_id": "71512829",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-escan-tower-71512829.html",
+  "scraped_at": "2026-06-12T05:25:53Z",
+  "building_name": "Escan Tower",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "Escan Tower, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.06807518005371,
+    "lng": 55.13262939453125
+  },
+  "price_aed_yearly": 85000,
+  "price_aed_monthly": 7083.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 837,
+  "size_m2": 77.76,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Hanane Lachehab",
+    "agency": "WHITE BRICKS REAL ESTATE L.L.C",
+    "phone": "+971529309737",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "White Bricks Real Estate is proud to offer this spacious and fully furnished 1-bedroom apartment for rent in Escan Marina Tower, ideally located in the heart of Dubai Marina. \n\nThis apartment is perfect for tenants seeking a comfortable and vibrant waterfront lifestyle in one of Dubai’s most popular residential destinations. \n\nProperty Features: \n1 large bedroom with direct access to a private balcony  \n1 modern bathroom  \nBuilt-up area: 836 sq. ft.  \nFully furnished with stylish and functional interiors  \nBright and spacious living and dining area  \nWell-equipped kitchen with ample storage  \nFloor-to-ceiling windows allowing natural light  \n1 reserved parking space  \n\n Building Amenities: \nTemperature-controlled swimming pool  \nFully equipped gymnasium  \n24/7 security and CCTV surveillance  \nHigh-speed elevators  \nSauna and steam room facilities  \nWelcoming lobby and reception area  \n \nLocation Highlights: \nPrime location in Dubai Marina, a vibrant waterfront community  \nWalking distance to the Marina promenade, cafes, and restaurants  \nClose to Jumeirah Beach Residence (JBR) and the beach  \nEasy access to Sheikh Zayed Road  \nNear public transport options including tram and metro stations  \nSurrounded by retail outlets, supermarkets, and entertainment venues  \n\n This apartment offers a perfect combination of space, comfort, and location—ideal for professionals or couples looking to enjoy the dynamic Dubai Marina lifestyle. \n \nFor more details or to arrange a viewing, contact White Bricks Real Estate today. \n\n White Bricks Real Estate \n504 Bayswater Tower, Business Bay, Dubai \nORN #36215",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/7cc1ad37-6cad-48ff-845b-a45230e610ae/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/dbeeefc5-f750-42a3-8214-d0ca0a3cbe68/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/c4efafbc-ceca-4ec4-ba33-2c19091cc31d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/952a9e8a-6056-4368-8ac8-355590a4028b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/5701898b-479d-45ff-8cd3-f4e1274d2ab7/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/6dba52bf-b626-4316-8742-16490dda4e3e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/4faf95c6-59dc-4f3f-a929-440b5b0606cb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/681ba902-b38a-4733-b9da-a1be4c08bece/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/GDVP4SAEWY8DZKMR04XW42ZAEG/b2e70d92-5b43-4c23-834a-bf1522e0f7e1/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ireen-escan1BR",
+    "listed_days_ago": 70,
+    "broker_license": "60709",
+    "agency_license": "1196674",
+    "zone_name": "Escan Tower",
+    "dld_permit": "7117661051",
+    "rera_authority": "WHITE BRICKS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=092wa2jc3qwnc5z27fv0gdykoe1rzx4ffp9yutdrfmmsxbpnx"
+  },
+  "market_data": {
+    "price_vs_average_pct": -25.76,
+    "size_vs_average_pct": -2.22,
+    "area_average_rent": 114495,
+    "area_average_size_sqft": 856
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

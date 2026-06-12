@@ -1,0 +1,18 @@
+{
+  "lat": 25.06997,
+  "lng": 55.14033,
+  "building_name": "High floor | Spacious layout | Prime JLT location",
+  "community": "Indigo Tower",
+  "driving_km": 4.34,
+  "driving_min": 7.5,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 0.82,
+  "walking_min": 11,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 5.95,
+  "marina_driving_min": 10.4,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 1.42,
+  "marina_walking_min": 19,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

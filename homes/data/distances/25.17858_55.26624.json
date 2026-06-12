@@ -1,0 +1,18 @@
+{
+  "lat": 25.17858,
+  "lng": 55.26624,
+  "building_name": "Executive Bay A",
+  "community": "Business Bay",
+  "driving_km": 24.6,
+  "driving_min": 24.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 22.86,
+  "walking_min": 304,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.09,
+  "marina_driving_min": 20.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 21.65,
+  "marina_walking_min": 288,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

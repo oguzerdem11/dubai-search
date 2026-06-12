@@ -1,0 +1,18 @@
+{
+  "lat": 25.15028,
+  "lng": 55.38955,
+  "building_name": "Suncity Homes",
+  "community": "Al Warsan",
+  "driving_km": 37.12,
+  "driving_min": 35.4,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 55.45,
+  "walking_min": 739,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 37.48,
+  "marina_driving_min": 38.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 54.25,
+  "marina_walking_min": 723,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

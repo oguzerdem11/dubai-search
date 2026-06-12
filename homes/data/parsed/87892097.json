@@ -1,0 +1,87 @@
+{
+  "listing_id": "87892097",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-damac-hills-golf-vita-golf-vita-a-87892097.html",
+  "scraped_at": "2026-06-12T05:26:03Z",
+  "building_name": "Golf Vita A",
+  "community": "Damac Hills",
+  "sub_area": "Golf Vita",
+  "address_full": "Golf Vita A, Golf Vita, Damac Hills, Dubai",
+  "coordinates": {
+    "lat": 25.023029327392578,
+    "lng": 55.24272537231445
+  },
+  "price_aed_yearly": 49990,
+  "price_aed_monthly": 4165.83,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 437,
+  "size_m2": 40.6,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-11T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Wasim Jabbar",
+    "agency": "Ideal Shelters Real Estate Brokers",
+    "phone": "+971567176151",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Arabic",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Experience elevated living in this stylish 1-bedroom apartment located in the sought-after Golf Vita A, DAMAC Hills. Boasting breathtaking golf course views, this modern home offers a perfect blend of comfort, functionality, and contemporary design.\n\nProperty Details:\n1 Spacious Bedroom with built-in wardrobes\n1 Modern Bathroom with premium fittings\nBright open-plan living and dining area\nFloor-to-ceiling windows with stunning golf course views\nPrivate balcony\nFully fitted kitchen with quality finishes\n1 Covered parking space\nSmart home features and energy-efficient climate control\nAmenities & Features:\nTemperature-controlled swimming pool\nFully equipped gym\nLandscaped parks and outdoor leisure areas\nPet-friendly community\n24/7 security and CCTV surveillance\nCovered parking\nCommunity Highlights:\n\nLocated in the vibrant DAMAC Hills community, residents enjoy access to world-class amenities including green parks, sports facilities, skate park, stables, and the prestigious Trump International Golf Club Dubai. The community also offers retail outlets, supermarkets, schools, and recreational spaces, making it an ideal choice for comfortable family living.\n\nEnjoy serene golf course living in one of Dubai’s most desirable communities.\n\nFor more information or to schedule a viewing, contact us today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/21FYEJ7TYRFK41VKAJ0ACAW8V8/bc706165-2936-4e00-b228-333cee042388/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21FYEJ7TYRFK41VKAJ0ACAW8V8/4947756f-a7b6-45e6-9bf7-92aa713e8845/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21FYEJ7TYRFK41VKAJ0ACAW8V8/8e0c2eff-41d5-4a59-a09c-e48563b1bc23/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21FYEJ7TYRFK41VKAJ0ACAW8V8/f13e9bab-c48e-413d-b6dd-d15d5a52d645/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21FYEJ7TYRFK41VKAJ0ACAW8V8/f97a80df-0534-42e1-b097-2de7437e1da8/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "golfvita-1BHK-50k",
+    "listed_days_ago": 31,
+    "broker_license": "66298",
+    "agency_license": "769981",
+    "zone_name": "Golf Vita A",
+    "dld_permit": "71145429559",
+    "rera_authority": "IDEAL SHELTERS REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=n6z5mkyexvbaz0vkwx87oipcyjskskzajp50decsfyqgjtkvv"
+  },
+  "market_data": {
+    "price_vs_average_pct": -39.13,
+    "size_vs_average_pct": -46.77,
+    "area_average_rent": 82129,
+    "area_average_size_sqft": 821
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

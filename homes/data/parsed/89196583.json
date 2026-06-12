@@ -1,0 +1,90 @@
+{
+  "listing_id": "89196583",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-rimal-rimal-1-89196583.html",
+  "scraped_at": "2026-06-12T05:26:05Z",
+  "building_name": "Rimal 1",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Rimal",
+  "address_full": "Rimal 1, Rimal, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.07662010192871,
+    "lng": 55.135005950927734
+  },
+  "price_aed_yearly": 135000,
+  "price_aed_monthly": 11250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1290,
+  "size_m2": 119.84,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": 6,
+  "payment_negotiable": false,
+  "available_from": "2026-06-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Delorom Khudaykulova",
+    "agency": "Royal Home Real Estate",
+    "phone": "+971564043138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Beautifully furnished 2-bedroom apartment in Rimal 1, located on a high floor with a stunning Marina view.\n\nThis spacious apartment features a bright and modern layout with elegant furniture, a comfortable living and dining area, fully equipped kitchen, and large windows allowing plenty of natural light throughout the apartment. Both bedrooms are generously sized with built-in wardrobes, offering comfort and functionality in one of the most desirable waterfront communities in Dubai.\n\nProperty Features:\n* 2 Bedrooms\n* Fully Furnished\n* High Floor\n* Marina View\n* Spacious Balcony\n* Fully Equipped Kitchen\n* Built-in Wardrobes\n* Covered Parking\n* Swimming Pool & Gym Access\n* Prime JBR Location\n* Walking Distance to The Public Beach, Restaurants & Retail\n\nAnnual Rent: AED 135,000/6 cheques\n\nVacant From End of JUNE 2026",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/7adf4468-ce38-4e20-a1c8-bd948236db7f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/6a901560-088a-47c7-aaff-5b81c2dfc653/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/33bb9c09-2b59-43a9-90eb-b4c92809a3da/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/fa7fd98a-5d18-441a-b325-a502f1128feb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/fce0503d-2e5c-4e39-86a1-19616b32041c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/18f57ea6-0921-49bc-8dbb-57513aa97bb5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/b4b5fcb8-2573-404c-8a40-a4d59ed7b77a/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/1bd6f50c-65a3-4dd5-bfb5-4b2144a6535c/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/951bec6d-d4f6-44bc-8f37-9189bbb2ccfc/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/JF52MSB0ST6W8PTPV34CFYXXXM/bb6feab7-4c3e-43c1-b1a6-b3870edeff76/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "PL-80101005",
+    "listed_days_ago": 28,
+    "broker_license": "26024",
+    "agency_license": "644917",
+    "zone_name": "Rimal 1",
+    "dld_permit": "7115550900",
+    "rera_authority": "ROYAL HOME REAL ESTATE",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=ape1je32g4mysdvnizylmirk6a5cywiue9bdqeuwtcecrcfoo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -33.08,
+    "size_vs_average_pct": -11.83,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "listing_id": "96970127",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-m-icon-tower-1-96970127.html",
+  "scraped_at": "2026-06-12T05:26:13Z",
+  "building_name": "Icon Tower 1",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster M",
+  "address_full": "Icon Tower 1, JLT Cluster M, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.064767837524414,
+    "lng": 55.13881301879883
+  },
+  "price_aed_yearly": 110000,
+  "price_aed_monthly": 9166.67,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1182,
+  "size_m2": 109.81,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Abdul Baqi Ghulam Hussain",
+    "agency": "NEXXIS REAL ESTATE L.L.C",
+    "phone": "+971526785138",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Nexxis Real Estate presents this well maintained 2 bedroom apartment  in Icon 1 Tower, Jumairah Lake Towers\n\n\nProperty Details:\n- 2 Bedrooms\n- 2 Bathrooms\n- Store Room\n- Villas View\n- Well Maintained\n- Bright Living and Dining area\n- Close Kitchen\n- Built in wardrobes\n- 1 Car Parking space\n\n\nAmenities:\n- Shared Swimming Pool\n- Shared Gym\n- Parking Space\n- Security\n- Building Lobby\n- CCTV\n- Maintenance\n- Pet friendly\n- Elevators\n\n\nJumeirah Lake Towers (JLT) is a popular residential area in Dubai. The community has 26 clusters built around three artificial lakes, with each cluster having three high-rise residential buildings. Residents will find easy access to amenities like schools, restaurants, supermarkets, parks and healthcare facilities\n\n\nNexxis Real Estate: \nProperty brokerage in Al Barsha, Dubai  \nOffering a large selection of residential properties for sale and lease  \nKnown for professional realtors and certified specialist consultants",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/f9a97adb-a2b4-454c-954c-dc4dcd856824/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/1ac8e51e-841c-4678-9af9-de898dba7033/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/9c2c8b81-3923-4dd6-ad58-948b462e8028/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/5a8b82df-c712-4ae3-aa23-90b8fdfe1a32/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/5fc5862d-91f6-4ee1-b410-6d19c371af27/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0RDTTCHQREZERVWK29M1Y28N44/465e504f-8707-4874-a223-e9aefda9b452/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "ARS-JLT-ICN2BD",
+    "listed_days_ago": 10,
+    "broker_license": "53511",
+    "agency_license": "1376976",
+    "zone_name": "Icon Tower 1",
+    "dld_permit": "7127769700",
+    "rera_authority": "NEXXIS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=mik3kioci1ykr8vae657fqozxyvdj8wbytfitosduawfnpuzf"
+  },
+  "market_data": {
+    "price_vs_average_pct": -29.46,
+    "size_vs_average_pct": -13.85,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

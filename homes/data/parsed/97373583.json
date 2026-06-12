@@ -1,0 +1,85 @@
+{
+  "listing_id": "97373583",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-meydan-meydan-one-azizi-riviera-azizi-riviera-35-97373583.html",
+  "scraped_at": "2026-06-12T05:26:14Z",
+  "building_name": "Azizi Riviera 35",
+  "community": "Meydan",
+  "sub_area": "Azizi Riviera",
+  "address_full": "Azizi Riviera 35, Azizi Riviera, Meydan One, Meydan, Dubai",
+  "coordinates": {
+    "lat": 25.171560287475586,
+    "lng": 55.30544662475586
+  },
+  "price_aed_yearly": 75000,
+  "price_aed_monthly": 6250.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 788,
+  "size_m2": 73.21,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-06-02T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": true,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Shahzeb  Ahmed",
+    "agency": "Royal Place Real Estate",
+    "phone": "+971522683171",
+    "whatsapp": null,
+    "languages": [
+      "English"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Presented by Royal Place Real Estate, this beautifully furnished 1-bedroom apartment is available in Azizi Riviera, Building 35, located in Meydan.\n\nSpanning 788 sq. ft., this spacious apartment features a well-designed layout, contemporary interiors, and elegant furnishings. The unit offers a bright living area, a comfortable bedroom, and high-quality finishes throughout, making it an excellent choice for both end-users and investors.\n\nSituated in one of Dubai’s most sought-after communities, the property provides seamless connectivity to major landmarks while offering a vibrant and family-friendly lifestyle.\n\nKey Features & Amenities:\n1 Bedroom Apartment\nFully Furnished\nSize: 788 sq. ft.\nSpacious Layout\nModern Finishing\nSwimming Pool\nFully Equipped Gym\nLandscaped Gardens\nKids Play Area\nRetail & Dining Outlets\n24/7 Security\nCovered Parking\nNearby Places:\nDowntown Dubai – approx. 10 km\nBurj Khalifa – approx. 10 km\nDubai Mall – approx. 10 km\nBusiness Bay – approx. 9 km\nDubai International Airport – approx. 15 km\nMeydan Racecourse – approx. 5 km\nDubai Creek – approx. 8 km\nProperty Details:\nBuilding: Azizi Riviera 35\n1 Bedroom\nFully Furnished\nSize: 788 sq. ft.\nReady to Move In\nPrime Location\n\nA fantastic opportunity to enjoy modern living in a fully furnished home within one of Dubai’s fastest-growing waterfront-inspired communities.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/58d60506-61c8-4a52-951b-3fa11d4d4635/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/c246a0ec-1c1d-46e8-9833-afecff1b4116/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/e857a317-44ba-4bc0-a10d-a603ec76b14f/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/81645d33-33ea-4769-80d8-a67299e6b8a2/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/0a18d6bb-694f-4f89-8c25-6428fdd005ed/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/21S252NTHGP7J5Z28FEG9B1F8G/9e62cb75-2a34-402f-9fc0-468a4fcdb880/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "HU-0111-35",
+    "listed_days_ago": 9,
+    "broker_license": "93288",
+    "agency_license": "1085801",
+    "zone_name": "Azizi Riviera 35",
+    "dld_permit": "71169432411",
+    "rera_authority": "ROYAL PLACE REAL ESTATE L.L.C S.O.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=3r4kcgnzcfrpql8k17zis08spfs3l4xccmvroqxqsmpeffwto"
+  },
+  "market_data": {
+    "price_vs_average_pct": -13.82,
+    "size_vs_average_pct": 14.04,
+    "area_average_rent": 87031,
+    "area_average_size_sqft": 691
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

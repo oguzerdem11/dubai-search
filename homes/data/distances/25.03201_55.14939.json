@@ -1,0 +1,18 @@
+{
+  "lat": 25.03201,
+  "lng": 55.14939,
+  "building_name": "Azizi Orchid",
+  "community": "Al Furjan",
+  "driving_km": 7.51,
+  "driving_min": 11.2,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 6.11,
+  "walking_min": 82,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 11.82,
+  "marina_driving_min": 16.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 7.32,
+  "marina_walking_min": 98,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

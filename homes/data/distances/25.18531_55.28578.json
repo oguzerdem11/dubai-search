@@ -1,0 +1,18 @@
+{
+  "lat": 25.18531,
+  "lng": 55.28578,
+  "building_name": "Scala Tower",
+  "community": "Business Bay",
+  "driving_km": 26.31,
+  "driving_min": 26.3,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 24.87,
+  "walking_min": 331,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 21.8,
+  "marina_driving_min": 21.8,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 23.67,
+  "marina_walking_min": 315,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

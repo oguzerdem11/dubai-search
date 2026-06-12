@@ -1,0 +1,91 @@
+{
+  "listing_id": "75013715",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-hills-estate-collective-20-collective-20-tower-b-75013715.html",
+  "scraped_at": "2026-06-12T05:25:54Z",
+  "building_name": "Collective 2.0 Tower B",
+  "community": "Dubai Hills Estate",
+  "sub_area": "Collective 2.0",
+  "address_full": "Collective 2.0 Tower B, Collective 2.0, Dubai Hills Estate, Dubai",
+  "coordinates": {
+    "lat": 25.11510467529297,
+    "lng": 55.2476692199707
+  },
+  "price_aed_yearly": 84999,
+  "price_aed_monthly": 7083.25,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 486,
+  "size_m2": 45.15,
+  "size_unknown": false,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-04-10T00:00:00Z",
+  "amenities": {
+    "chiller_free": true,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": true,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Zaheer Abbas",
+    "agency": "K D K REAL ESTATE L.L.C",
+    "phone": "+97145840643",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "is_super_agent": false
+  },
+  "description_full": "Property Details:\n1 Bedroom\n1 Bathroom \nFully Furnished \nSize: 486 sq. ft\nBuilt-in Wardrobes\nchiller free \nBalcony\n1 Allocated Parking Space\n\nCommunity & Amenities:\nFully equipped gym, swimming pool & steam room\nCo-working spaces & social lounges\nCinema room & games zone\nConcierge services & 24/7 security\nBasement parking\nDirect access to Dubai Hills Park & Dubai Hills Mall\n\nContact Mohammad for details and viewing",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/1a5fdba9-e197-4c11-8a56-87d14fd2d987/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/f321f98d-27c2-418a-988f-56a66d6b966e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/af98e03c-3739-4fc4-9876-aab29d911cf8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/dfcb8a7d-feac-493a-a272-a1122c444cc8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/a432334b-fde3-4c79-807c-b7119c13541e/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/55234e38-dcd9-40f4-ab20-520d56239728/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/a935addc-0295-4ef6-91e4-9d1ca05a4f56/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/f13ee62b-c140-4a80-8cdf-039faac6f5f4/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/1fa1ad61-a199-4888-b6ef-1758c6299d81/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/82029766-cfd5-4ce3-977f-9467a0c40a69/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/0G0C38CKZNM93HZQSFF12T1Z4R/ac87e8fb-eab0-407c-bc3a-87e241e8f7cf/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "0G0C38CKZNM93HZQSFF12T1Z4R",
+    "listed_days_ago": 62,
+    "broker_license": "75544",
+    "agency_license": "1177702",
+    "zone_name": "Collective 2.0 Tower B",
+    "dld_permit": "71203147645",
+    "rera_authority": "K D K REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=dva53wbhgeo2y4sgenws8xg4vkrsf8i72ixdvwtxkctxjlcuz"
+  },
+  "market_data": {
+    "price_vs_average_pct": -26.02,
+    "size_vs_average_pct": -27.79,
+    "area_average_rent": 114902,
+    "area_average_size_sqft": 673
+  },
+  "must_have_check": {
+    "size_min_70m2": false,
+    "min_2_bathrooms": false,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": false
+  }
+}

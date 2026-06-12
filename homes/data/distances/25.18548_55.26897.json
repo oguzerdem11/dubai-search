@@ -1,0 +1,18 @@
+{
+  "lat": 25.18548,
+  "lng": 55.26897,
+  "building_name": "Peninsula Three | 2-BR Dual-View Waterfront Residence | Burj Khalifa & Canal Panorama",
+  "community": "Peninsula Three",
+  "driving_km": 24.6,
+  "driving_min": 24.6,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 23.32,
+  "walking_min": 310,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 20.09,
+  "marina_driving_min": 20.1,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 22.12,
+  "marina_walking_min": 294,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

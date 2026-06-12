@@ -1,0 +1,92 @@
+{
+  "listing_id": "65564726",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-beach-residence-sadaf-sadaf-7-65564726.html",
+  "scraped_at": "2026-06-12T05:25:50Z",
+  "building_name": "Sadaf 7",
+  "community": "Jumeirah Beach Residence",
+  "sub_area": "Sadaf",
+  "address_full": "Sadaf 7, Sadaf, Jumeirah Beach Residence, Dubai",
+  "coordinates": {
+    "lat": 25.08125114440918,
+    "lng": 55.138519287109375
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1291,
+  "size_m2": 119.94,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-03-12T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": false,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": false,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": false,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Ali Soomro",
+    "agency": "ENGEL & VÖLKERS Dubai - L1",
+    "phone": "",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu",
+      "Punjabi"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "Engel & Völkers is pleased to present this fully furnished 2-bedroom apartment located in the highly sought-after community of Sadaf 7, JBR. This well-maintained residence is situated on a mid floor and is ready for immediate occupancy.\n\nUpon entering, residents are welcomed into a spacious hallway leading to a close kitchen seamlessly connected to a comfortable lounge area.\n\nThe apartment features two generously sized bedrooms, This move-in-ready property is conveniently located within walking distance of JBR Beach, public transport links including the tram and metro stations, as well as shopping malls and a wide range of restaurants.\n\nProperty Details:\n\n• 2 Bedroom\n• BUA: 1,291.24\n- Closed Kitchen\n- Ensuite Room\n- Built-in wardrobes\n- Vacant Unit\n- Allotted Parking\n- Marina walk view\n- Bright & Spacious\n- Fully equipped Gym\n- Mid floor\n\nTo arrange your viewing contact Ali Soomro, your area specialist today.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/8d820d07-66e2-43db-b89f-24823d373958/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/be86bce2-d093-49c7-827b-a1e79163d1a8/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/da5d48a6-65e3-45af-93be-251af81aab46/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/5fee9151-5afb-4a89-9e33-3703c69ed722/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/f48be31e-626e-4abf-9e2e-79783d5454c5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/2e8e18f3-a2ba-4056-9997-56dbc7daab57/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/d09eeaec-b01d-4c10-8328-6db437258034/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/71c29bb0-82bb-471c-8e63-ceb86f3a3887/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/95805751-81b9-4ba8-8087-36cb59b56196/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/NPSWD4YKJ831YRVXBBZE89QDK0/b75dbe5a-e716-478b-a4a6-237971302f71/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "W-048XIB",
+    "listed_days_ago": 85,
+    "broker_license": "85551",
+    "agency_license": "723355",
+    "zone_name": "Sadaf 7",
+    "dld_permit": "7123254800",
+    "rera_authority": "ENGEL AND VOELKERS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=23rlig6yau095gwf025pgi4c7alnoyuo1yw9imrxbdhwukcax"
+  },
+  "market_data": {
+    "price_vs_average_pct": -20.69,
+    "size_vs_average_pct": -11.76,
+    "area_average_rent": 201745,
+    "area_average_size_sqft": 1463
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

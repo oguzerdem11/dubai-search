@@ -1,0 +1,88 @@
+{
+  "listing_id": "92286166",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-dubai-marina-mag-218-92286166.html",
+  "scraped_at": "2026-06-12T05:26:09Z",
+  "building_name": "MAG 218",
+  "community": "Dubai Marina",
+  "sub_area": "Dubai Marina",
+  "address_full": "MAG 218, Dubai Marina, Dubai",
+  "coordinates": {
+    "lat": 25.087926864624023,
+    "lng": 55.14922332763672
+  },
+  "price_aed_yearly": 160000,
+  "price_aed_monthly": 13333.33,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1723,
+  "size_m2": 160.07,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 3.0,
+  "furnishing": "furnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-05-21T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": true,
+    "pets_allowed": true,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": true,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Talgat Akishov",
+    "agency": "T & A Partners Real Estate",
+    "phone": "+971524127596",
+    "whatsapp": null,
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "is_super_agent": true
+  },
+  "description_full": "T&A Partners Real Estate LLC is proud to offer this beautifully fully renovated and fully furnished 2-bedroom apartment for rent in MAG 218, located in the heart of Dubai Marina.\n\nThis spacious apartment spans 1723 sqft and features a modern upgraded interior, offering both style and comfort. The unit is vacant and ready to move in, making it ideal for tenants looking for a hassle-free transition. With high-quality furnishings and a smart layout, the apartment provides a comfortable and contemporary living experience.\n\nProperty Features:\n2 Bedroom\nBalcony\nSize: 1723 sqft\nFully renovated\nFully furnished\nVacant / Ready to move in\nRental Price: AED 160,000\n\nMAG 218 is a well-maintained residential tower offering excellent amenities, including a swimming pool, fully equipped gym, cinema room, party room, and kids’ playroom. The building also features a newly renovated lobby and provides easy access to key locations. It is conveniently located close to Barasti Beach and the tram station, ensuring seamless connectivity and a vibrant lifestyle.\n\nLiving in Dubai Marina means enjoying one of the most dynamic waterfront communities in Dubai. Residents benefit from Marina Walk, beaches, restaurants, cafes, and entertainment options, all within close proximity. With excellent transport links and a lively atmosphere, Dubai Marina remains a top choice for both residents and investors.\n\nThis property is perfect for those seeking a stylish, move-in-ready home in a prime location.",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/ec9183ad-2935-4bf1-b230-85495939eb8d/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/a98b6e2b-5f4d-4660-b6a2-6085dcaa2b30/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/a730a5c0-00db-4ab8-9bd2-bc05f119020b/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/4dc46e29-fa10-4a0a-8829-f8fdcf9a45b5/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/31fd76b8-5464-47b5-814b-68c7519ce9fb/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/aed2d4c0-47d2-471f-b068-2a0299b58348/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/76541fc6-c861-49be-8f88-23579fc7e750/1312x894.jpg",
+    "https://static.shared.propertyfinder.ae/media/images/listing/YCWKTJG7ZNX7E615ZPXCDV1MHR/3d1bf871-5b90-4100-963e-50d9fbfa478a/1312x894.jpg"
+  ],
+  "regulatory": {
+    "reference": "YCWKTJG7ZNX7E615ZPXCDV1MHR",
+    "listed_days_ago": 21,
+    "broker_license": "47507",
+    "agency_license": "1019905",
+    "zone_name": "MAG 218",
+    "dld_permit": "7127070900",
+    "rera_authority": "T & A PARTNERS REAL ESTATE L.L.C",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=hrwezxdmo3tba3j9orzzem27wovbw9rc4ukjaazuyygbwqppo"
+  },
+  "market_data": {
+    "price_vs_average_pct": -6.28,
+    "size_vs_average_pct": 24.05,
+    "area_average_rent": 170728,
+    "area_average_size_sqft": 1389
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}

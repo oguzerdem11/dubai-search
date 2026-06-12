@@ -1,0 +1,18 @@
+{
+  "lat": 25.11451,
+  "lng": 55.13612,
+  "building_name": "Marina Residences 3",
+  "community": "Palm Jumeirah",
+  "driving_km": 11.56,
+  "driving_min": 14.9,
+  "driving_source": "OSRM router.project-osrm.org",
+  "walking_km": 8.15,
+  "walking_min": 109,
+  "walking_source": "OSM routing.openstreetmap.de routed-foot",
+  "marina_driving_km": 7.05,
+  "marina_driving_min": 10.3,
+  "marina_driving_source": "OSRM router.project-osrm.org",
+  "marina_walking_km": 6.95,
+  "marina_walking_min": 93,
+  "marina_walking_source": "OSM routing.openstreetmap.de routed-foot"
+}

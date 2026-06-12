@@ -1,0 +1,84 @@
+{
+  "listing_id": "101265704",
+  "listing_url": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-dubai-jumeirah-lake-towers-jlt-cluster-p-armada-tower-3-101265704.html",
+  "scraped_at": "2026-06-12T05:25:45Z",
+  "building_name": "Armada Tower 3",
+  "community": "Jumeirah Lake Towers",
+  "sub_area": "JLT Cluster P",
+  "address_full": "Armada Tower 3, JLT Cluster P, Jumeirah Lake Towers, Dubai",
+  "coordinates": {
+    "lat": 25.075363159179688,
+    "lng": 55.14530944824219
+  },
+  "price_aed_yearly": 120000,
+  "price_aed_monthly": 10000.0,
+  "price_period": "yearly",
+  "price_unknown": false,
+  "size_sqft": 1076,
+  "size_m2": 99.96,
+  "size_unknown": false,
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "furnishing": "unfurnished",
+  "payment_cheques": null,
+  "payment_negotiable": false,
+  "available_from": "2026-02-04T00:00:00Z",
+  "amenities": {
+    "chiller_free": false,
+    "pool": true,
+    "gym": true,
+    "central_ac": true,
+    "covered_parking": true,
+    "balcony": false,
+    "pets_allowed": false,
+    "built_in_wardrobes": true,
+    "kitchen_appliances": false,
+    "security_24_7": true,
+    "concierge": false,
+    "shared_pool": true,
+    "private_pool": false,
+    "maid_room": false,
+    "chiller_paid_by_landlord": false
+  },
+  "agent": {
+    "name": "Akram Ahmad Hantoli",
+    "agency": "Blue Palace Real Estate",
+    "phone": "+97144548900",
+    "whatsapp": null,
+    "languages": null,
+    "is_super_agent": false
+  },
+  "description_full": "Jumeirah Lake Towers\nArmada Towers stands as a magnificent trio of beautifully designed structures, blending residential, office, and commercial spaces within a serene lakeside community. Embrace a lifestyle of elegance and convenience with a variety of apartments and office spaces, complemented by top-tier recreational facilities. From vibrant retail units at the base to stunning rooftop amenities like a temperature-controlled pool and café, Armada Towers offers an unparalleled living experience. Enjoy freehold ownership, a residence visa, and proximity to Jumeirah Beach in a tax-free haven. Discover luxury and tranquility at Armada Towers, where every day feels like a getaway. \n\nJumeirah Lake Towers Dubai is been known as a community where people can live, work and enjoy their life with equal soothe and serenity. The waterfront outdoor cafes and restaurants allow late night walk or stroll along side the lake. Community retail stores cater to the basic needs of the inhabitants even available at the close quarters. Squares and gardens between the clusters creates huge and ease connectivity between the large districts of the community.\n\nDescription:\n- Two bedroom\n- High floor\n- Unfurnished\n- Community view\n- 24-Hour security\n- High speed lifts\n- Community Lakeside location\n- vacant ready for move in\n\nPhotos for illustrative purposes only\n\nfor more details and viewing, please do not hesitate to contact us anytime",
+  "images": [
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/7143cb00-22e2-4c9d-a36a-0905a4d9efa1/1312x894.jpg?v=c250acecb055c34120eda94f75b900cb",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/89580acb-753b-4808-a791-ab2ff67398dc/1312x894.jpg?v=3c1a7e0223a656b91f26c090aa40c182",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/e60db543-5038-46c2-80c0-a048ba765906/1312x894.jpg?v=5f49ef9b0a062eb78e258a0d24fcbeff",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/4f685853-9ebd-440d-9c79-ddc00fea6461/1312x894.jpg?v=bb6ac09d4ac3a812d025b05867985fb2",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/48263e24-0ebe-477c-bfc0-0aa0c4d34d5e/1312x894.jpg?v=3575a0667f0f1ecd03c3d87122a5046e",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/2a347fdf-d1ab-4425-8a3d-ee160eaf92ee/1312x894.jpg?v=6020c8fa37db6a2c444d959335229623",
+    "https://static.shared.propertyfinder.ae/media/images/listing/3VD3X841R71BY86D98931QEHA4/4ec10925-f4f1-4983-a0b4-d40b3a5c7484/1312x894.jpg?v=1b202750685aa067812faa1496702b3b"
+  ],
+  "regulatory": {
+    "reference": "3VD3X841R71BY86D98931QEHA4",
+    "listed_days_ago": 0,
+    "broker_license": "6838",
+    "agency_license": "604296",
+    "zone_name": "Armada Tower 3",
+    "dld_permit": "7123080400",
+    "rera_authority": "BLUE PALACE REAL ESTATE BROKERS",
+    "permit_validation_url": "https://trakheesi.dubailand.gov.ae/rev/madmoun/listing/validation?khevJujtDig=to5y7xghnv902f83yfx2b7yghronilx6vit7mnsmghfgkqbta"
+  },
+  "market_data": {
+    "price_vs_average_pct": -23.05,
+    "size_vs_average_pct": -21.57,
+    "area_average_rent": 155946,
+    "area_average_size_sqft": 1372
+  },
+  "must_have_check": {
+    "size_min_70m2": true,
+    "min_2_bathrooms": true,
+    "max_160k_aed": true,
+    "br_1_or_2": true,
+    "all_passed": true
+  }
+}
